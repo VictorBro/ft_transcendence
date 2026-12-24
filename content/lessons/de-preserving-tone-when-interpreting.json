@@ -1,0 +1,1481 @@
+{
+  "schemaVersion": 2,
+  "id": "de-preserving-tone-when-interpreting",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Ton und Register beim Sprachmitteln wahren",
+  "objective": {
+    "en": "When interpreting, convey not only the content but also the tone, irony and sharpness of what was said, and explain your choices.",
+    "fr": "En interprétant, rendre non seulement le contenu, mais aussi le ton, l’ironie et la dureté des propos, et expliquer tes choix.",
+    "de": "Beim Dolmetschen neben dem Inhalt auch Ton, Ironie und Schärfe wiedergeben und die eigene Wortwahl begründen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T13:16:47.926Z",
+    "inputHashes": {
+      "outline": "f6bac9cb7ad58b13f1b765470b8a53f0a5c9d4a3d48eb0789afc4c8919ce3021",
+      "brief": "aa78699261283f6bc52dbf43fb4020092f8d7ed21c926f6be0509090f7971d79"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["unterton", "spitze", "augenzwinkern", "abmildern", "schroff"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["schaerfer", "ironisch", "woertlich", "schwingt", "sinngemaess", "bewusst"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "verhandlungsfuehrer",
+                  "text": "Mein Kollege sagt, Frau Laurent sei mit dem Angebot „nicht ganz glücklich“.",
+                  "translation": {
+                    "en": "My colleague says Ms Laurent is “not entirely happy” with the offer.",
+                    "fr": "Mon collègue dit que Mme Laurent n’est « pas tout à fait satisfaite » de l’offre."
+                  },
+                  "note": {
+                    "en": "Sei (Konjunktiv I) marks reported speech.",
+                    "fr": "Sei (Konjunktiv I) marque le discours indirect.",
+                    "de": "Sei (Konjunktiv I) kennzeichnet die indirekte Rede."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "dolmetscherin",
+                  "text": "Das trifft es nicht. Sie hat das deutlich schärfer formuliert.",
+                  "translation": {
+                    "en": "That doesn’t capture it. She put that much more sharply.",
+                    "fr": "Ce n’est pas exact. Elle a formulé cela de façon nettement plus tranchante."
+                  },
+                  "note": {
+                    "en": "The interpreter corrects a summary that is too mild.",
+                    "fr": "L’interprète corrige un résumé trop doux.",
+                    "de": "Die Dolmetscherin korrigiert eine zu milde Zusammenfassung."
+                  },
+                  "expressionIds": ["schaerfer"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "verhandlungsfuehrer",
+                  "text": "Was genau hat sie denn gesagt?",
+                  "translation": {
+                    "en": "So what exactly did she say?",
+                    "fr": "Qu’a-t-elle dit exactement, alors ?"
+                  },
+                  "note": {
+                    "en": "Denn makes the question sound interested rather than abrupt.",
+                    "fr": "Denn donne à la question un ton intéressé plutôt que brusque.",
+                    "de": "Denn lässt die Frage interessiert statt barsch klingen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "dolmetscherin",
+                  "text": "Sinngemäß hat sie gesagt, das Angebot sei eine Zumutung. Ich gebe das bewusst ungeschönt wieder.",
+                  "translation": {
+                    "en": "In essence, she said the offer was an affront. I am deliberately not softening that.",
+                    "fr": "En substance, elle a dit que l’offre était inacceptable. Je restitue cela volontairement sans l’édulcorer."
+                  },
+                  "note": {
+                    "en": "She gives the gist but keeps the harshness, and says so openly.",
+                    "fr": "Elle donne l’idée générale, mais garde la dureté, et le dit ouvertement.",
+                    "de": "Sie gibt nur den Sinn wieder, behält aber die Härte bei und sagt das offen."
+                  },
+                  "expressionIds": ["sinngemaess", "bewusst"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "verhandlungsfuehrer",
+                  "text": "Das ist schroff. Aber sie hat uns doch zu unserem „großzügigen“ Zeitplan gratuliert.",
+                  "translation": {
+                    "en": "That’s brusque. But she did congratulate us on our “generous” schedule.",
+                    "fr": "C’est abrupt. Mais elle nous a pourtant félicités pour notre calendrier « généreux »."
+                  },
+                  "note": {
+                    "en": "He has taken the word großzügig at face value.",
+                    "fr": "Il a pris le mot großzügig au pied de la lettre.",
+                    "de": "Er hat das Wort großzügig für bare Münze genommen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "dolmetscherin",
+                  "text": "Das war ironisch gemeint. Der Zeitplan ist ihr viel zu eng.",
+                  "translation": {
+                    "en": "That was meant ironically. The schedule is far too tight for her.",
+                    "fr": "C’était ironique. Le calendrier est beaucoup trop serré pour elle."
+                  },
+                  "note": {
+                    "en": "After pointing out the irony, she states what was really meant.",
+                    "fr": "Après avoir signalé l’ironie, elle dit ce qui était vraiment visé.",
+                    "de": "Nach dem Hinweis auf die Ironie nennt sie das eigentlich Gemeinte."
+                  },
+                  "expressionIds": ["ironisch"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "verhandlungsfuehrer",
+                  "text": "Und der Satz, sie sei „ein wenig überrascht“?",
+                  "translation": {
+                    "en": "And the sentence about being “a little surprised”?",
+                    "fr": "Et la phrase où elle se dit « un peu surprise » ?"
+                  },
+                  "note": {
+                    "en": "He now asks about an understatement.",
+                    "fr": "Il s’interroge maintenant sur une litote.",
+                    "de": "Er fragt nun nach einer Untertreibung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "dolmetscherin",
+                  "text": "Wörtlich übersetzt klänge das zu harmlos. Im Original schwingt echter Ärger mit.",
+                  "translation": {
+                    "en": "Translated literally, that would sound too harmless. In the original there is a hint of real anger.",
+                    "fr": "Traduit littéralement, cela paraîtrait trop anodin. Dans l’original, on perçoit une vraie colère."
+                  },
+                  "note": {
+                    "en": "The two expressions work well together: first the problem, then the undertone.",
+                    "fr": "Les deux expressions se complètent bien : d’abord le problème, puis le sous-entendu.",
+                    "de": "Die beiden Ausdrücke ergänzen sich gut: erst das Problem, dann der Unterton."
+                  },
+                  "expressionIds": ["woertlich", "schwingt"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "verhandlungsfuehrer",
+                  "text": "Dann sollten wir ihre Kritik nicht abmildern, sondern darauf eingehen.",
+                  "translation": {
+                    "en": "Then we shouldn’t tone down her criticism but respond to it.",
+                    "fr": "Alors nous ne devrions pas atténuer sa critique, mais y répondre."
+                  },
+                  "note": {
+                    "en": "Auf etwas eingehen: to respond to something seriously.",
+                    "fr": "Auf etwas eingehen : répondre sérieusement à quelque chose.",
+                    "de": "Auf etwas eingehen: sich ernsthaft mit etwas befassen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "dolmetscherin",
+                  "text": "Dazu würde ich raten. Immerhin fiel ihr letzter Satz mit einem Augenzwinkern.",
+                  "translation": {
+                    "en": "I would advise that. At least her last sentence came with a wink.",
+                    "fr": "C’est ce que je conseillerais. Au moins, sa dernière phrase était accompagnée d’un clin d’œil."
+                  },
+                  "note": {
+                    "en": "Conciliatory signals belong to the tone too, so she passes them on.",
+                    "fr": "Les signaux conciliants font aussi partie du ton : elle les transmet donc.",
+                    "de": "Auch versöhnliche Signale gehören zum Ton, deshalb gibt sie sie weiter."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "schaerfer",
+                  "answerExplanation": {
+                    "en": "Schärfer is the comparative of scharf; deutlich strengthens it.",
+                    "fr": "Schärfer est le comparatif de scharf ; deutlich le renforce.",
+                    "de": "Schärfer ist der Komparativ von scharf; deutlich verstärkt ihn."
+                  }
+                },
+                {
+                  "id": "ironisch",
+                  "answerExplanation": {
+                    "en": "Gemeint is the participle of meinen: how something was intended.",
+                    "fr": "Gemeint est le participe de meinen : l’intention derrière les mots.",
+                    "de": "Gemeint ist das Partizip von meinen: Es geht um die Absicht."
+                  }
+                },
+                {
+                  "id": "woertlich",
+                  "answerExplanation": {
+                    "en": "Klänge (Konjunktiv II) describes a version you decide against.",
+                    "fr": "Klänge (Konjunktiv II) décrit une version que tu écartes.",
+                    "de": "Klänge (Konjunktiv II) beschreibt eine Fassung, gegen die du dich entscheidest."
+                  }
+                },
+                {
+                  "id": "schwingt",
+                  "answerExplanation": {
+                    "en": "From mitschwingen: a feeling resonates without being stated.",
+                    "fr": "De mitschwingen : un sentiment résonne sans être exprimé.",
+                    "de": "Von mitschwingen: Ein Gefühl klingt an, ohne ausgesprochen zu werden."
+                  }
+                },
+                {
+                  "id": "sinngemaess",
+                  "answerExplanation": {
+                    "en": "Sinngemäß: according to the sense, not word for word.",
+                    "fr": "Sinngemäß : selon le sens, et non mot à mot.",
+                    "de": "Sinngemäß: dem Sinn nach, nicht Wort für Wort."
+                  }
+                },
+                {
+                  "id": "bewusst",
+                  "answerExplanation": {
+                    "en": "Etwas wiedergeben is to render something; bewusst means on purpose.",
+                    "fr": "Etwas wiedergeben signifie restituer quelque chose ; bewusst, exprès.",
+                    "de": "Etwas wiedergeben heißt, es zu übermitteln; bewusst heißt absichtlich."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "unterton",
+                  "answerExplanation": {
+                    "en": "Der Unterton: what you hear beneath the words.",
+                    "fr": "Der Unterton : ce que l’on entend sous les mots.",
+                    "de": "Der Unterton: was man unter den Worten heraushört."
+                  }
+                },
+                {
+                  "id": "spitze",
+                  "answerExplanation": {
+                    "en": "Die Spitze: literally a point, here a barbed remark.",
+                    "fr": "Die Spitze : au sens propre une pointe, ici une remarque piquante.",
+                    "de": "Die Spitze: hier im übertragenen Sinn eine bissige Bemerkung."
+                  }
+                },
+                {
+                  "id": "augenzwinkern",
+                  "answerExplanation": {
+                    "en": "Das Augenzwinkern: from Auge and zwinkern.",
+                    "fr": "Das Augenzwinkern : de Auge (œil) et zwinkern (cligner).",
+                    "de": "Das Augenzwinkern: aus Auge und zwinkern."
+                  }
+                },
+                {
+                  "id": "abmildern",
+                  "answerExplanation": {
+                    "en": "Abmildern contains mild: to make something milder.",
+                    "fr": "Abmildern contient mild (doux) : rendre plus doux.",
+                    "de": "In abmildern steckt mild: etwas milder machen."
+                  }
+                },
+                {
+                  "id": "schroff",
+                  "answerExplanation": {
+                    "en": "Schroff also describes steep rocks; of a tone it means brusque.",
+                    "fr": "Schroff décrit aussi des rochers escarpés ; pour un ton, il signifie abrupt.",
+                    "de": "Schroff beschreibt auch steile Felsen; beim Ton heißt es abweisend."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["unterton", "spitze", "augenzwinkern"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "schaerfer",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Sie war also „etwas enttäuscht“?"
+              },
+              "roleId": "dolmetscherin",
+              "before": "„Enttäuscht“ ist viel zu schwach.",
+              "after": ", nämlich mit dem Wort „Frechheit“.",
+              "choiceExpressionIds": ["ironisch", "schaerfer", "woertlich", "schwingt"],
+              "answerExplanation": {
+                "en": "The mild version is corrected, and the sharper word follows: formuliert … mit dem Wort.",
+                "fr": "La version douce est corrigée, puis vient le mot plus dur : formuliert … mit dem Wort.",
+                "de": "Die milde Fassung wird korrigiert, dann folgt das schärfere Wort: formuliert … mit dem Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "ironisch",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Sie hat unsere Pünktlichkeit gelobt, obwohl wir eine Stunde zu spät kamen."
+              },
+              "roleId": "dolmetscherin",
+              "before": "",
+              "after": "und keineswegs als Lob.",
+              "choiceExpressionIds": ["schaerfer", "woertlich", "ironisch", "sinngemaess"],
+              "answerExplanation": {
+                "en": "Praise for punctuality after an hour’s delay is irony. Gemeint goes with als Lob.",
+                "fr": "Louer la ponctualité après une heure de retard, c’est de l’ironie. Gemeint se construit avec als Lob.",
+                "de": "Ein Lob der Pünktlichkeit nach einer Stunde Verspätung ist Ironie. Zu als Lob passt gemeint."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "woertlich",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Warum sagen Sie nicht einfach „Das ist interessant“? So hat sie es doch ausgedrückt."
+              },
+              "roleId": "dolmetscherin",
+              "before": "",
+              "after": "viel zu freundlich, denn sie meinte es abwertend.",
+              "choiceExpressionIds": ["woertlich", "sinngemaess", "ironisch", "schwingt"],
+              "answerExplanation": {
+                "en": "Klänge needs an adjective: viel zu freundlich. The literal version would mislead.",
+                "fr": "Klänge demande un adjectif : viel zu freundlich. Le mot à mot induirait en erreur.",
+                "de": "Zu klänge gehört ein Adjektiv: viel zu freundlich. Die wörtliche Fassung würde täuschen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "schwingt",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Klang ihre Frage wirklich so neutral wie in Ihrer Übersetzung?"
+              },
+              "roleId": "dolmetscherin",
+              "before": "Nicht ganz.",
+              "after": "ein leiser Vorwurf mit.",
+              "choiceExpressionIds": ["bewusst", "sinngemaess", "woertlich", "schwingt"],
+              "answerExplanation": {
+                "en": "The final mit belongs to mitschwingen.",
+                "fr": "Le mit final appartient à mitschwingen.",
+                "de": "Das mit am Satzende gehört zu mitschwingen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "sinngemaess",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Können Sie mir sagen, was sie uns vorgeworfen hat?"
+              },
+              "roleId": "dolmetscherin",
+              "before": "Nicht Wort für Wort.",
+              "after": ", wir hätten die Frist leichtfertig verstreichen lassen.",
+              "choiceExpressionIds": ["schwingt", "sinngemaess", "ironisch", "woertlich"],
+              "answerExplanation": {
+                "en": "Not word for word, so she gives the gist, followed by reported speech: wir hätten …",
+                "fr": "Pas mot à mot : elle donne donc l’idée générale, suivie du discours indirect : wir hätten …",
+                "de": "Nicht Wort für Wort, also dem Sinn nach; danach folgt indirekte Rede: wir hätten …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "bewusst",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Könnten Sie ihre Kritik nicht etwas diplomatischer übersetzen?"
+              },
+              "roleId": "dolmetscherin",
+              "before": "Lieber nicht.",
+              "after": ", damit Ihnen die Schärfe nicht entgeht.",
+              "choiceExpressionIds": ["bewusst", "ironisch", "sinngemaess", "woertlich"],
+              "answerExplanation": {
+                "en": "She refuses to soften the criticism and gives her purpose with damit.",
+                "fr": "Elle refuse d’adoucir la critique et indique son but avec damit.",
+                "de": "Sie lehnt es ab, die Kritik zu glätten, und nennt mit damit ihren Zweck."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "schaerfer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "deutlich" },
+                { "tokenId": "t5", "text": "schärfer" },
+                { "tokenId": "t6", "text": "formuliert," },
+                { "tokenId": "t7", "text": "als es" },
+                { "tokenId": "t8", "text": "im Protokoll" },
+                { "tokenId": "t9", "text": "steht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "Deutlich stands before the comparative; the comparison with als follows the participle.",
+                "fr": "Deutlich précède le comparatif ; la comparaison avec als suit le participe.",
+                "de": "Deutlich steht vor dem Komparativ; der Vergleich mit als folgt nach dem Partizip."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "ironisch",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "war" },
+                { "tokenId": "t3", "text": "ironisch" },
+                { "tokenId": "t4", "text": "gemeint," },
+                { "tokenId": "t5", "text": "auch wenn" },
+                { "tokenId": "t6", "text": "niemand" },
+                { "tokenId": "t7", "text": "gelacht" },
+                { "tokenId": "t8", "text": "hat." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Gemeint closes the main clause; in the auch wenn clause the verb hat comes last.",
+                "fr": "Gemeint ferme la principale ; dans la subordonnée avec auch wenn, le verbe hat est à la fin.",
+                "de": "Gemeint schließt den Hauptsatz; im Nebensatz mit auch wenn steht hat am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "woertlich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wörtlich" },
+                { "tokenId": "t2", "text": "übersetzt" },
+                { "tokenId": "t3", "text": "klänge" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "im Deutschen" },
+                { "tokenId": "t6", "text": "beinahe" },
+                { "tokenId": "t7", "text": "unverschämt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Wörtlich übersetzt fills the first position, so klänge comes next, before das.",
+                "fr": "Wörtlich übersetzt occupe la première position : klänge vient donc ensuite, avant das.",
+                "de": "Wörtlich übersetzt besetzt das Vorfeld, also folgt klänge direkt danach, vor das."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "schwingt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Im" },
+                { "tokenId": "t2", "text": "Original" },
+                { "tokenId": "t3", "text": "schwingt" },
+                { "tokenId": "t4", "text": "eine gewisse" },
+                { "tokenId": "t5", "text": "Herablassung" },
+                { "tokenId": "t6", "text": "mit," },
+                { "tokenId": "t7", "text": "die man" },
+                { "tokenId": "t8", "text": "leicht" },
+                { "tokenId": "t9", "text": "überhört." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "The prefix mit closes the main clause; the relative clause follows after the comma.",
+                "fr": "La particule mit ferme la principale ; la relative suit après la virgule.",
+                "de": "Die Verbpartikel mit schließt den Hauptsatz; nach dem Komma folgt der Relativsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "sinngemaess",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sinngemäß" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "sie" },
+                { "tokenId": "t4", "text": "gesagt," },
+                { "tokenId": "t5", "text": "wir" },
+                { "tokenId": "t6", "text": "hätten" },
+                { "tokenId": "t7", "text": "uns" },
+                { "tokenId": "t8", "text": "verrechnet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "After Sinngemäß the verb hat comes second; the reported clause without dass has main-clause order.",
+                "fr": "Après Sinngemäß, le verbe hat vient en deuxième position ; sans dass, le discours indirect suit l’ordre de la principale.",
+                "de": "Nach Sinngemäß steht hat an zweiter Stelle; die indirekte Rede ohne dass hat Hauptsatzstellung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "bewusst",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "gebe" },
+                { "tokenId": "t3", "text": "das bewusst" },
+                { "tokenId": "t4", "text": "ungeschönt" },
+                { "tokenId": "t5", "text": "wieder," },
+                { "tokenId": "t6", "text": "weil" },
+                { "tokenId": "t7", "text": "es" },
+                { "tokenId": "t8", "text": "auf den Ton" },
+                { "tokenId": "t9", "text": "ankommt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "Wiedergeben is separable: gebe comes second, wieder closes the main clause.",
+                "fr": "Wiedergeben est séparable : gebe est en deuxième position, wieder ferme la principale.",
+                "de": "Wiedergeben ist trennbar: gebe steht an zweiter Stelle, wieder schließt den Hauptsatz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "schaerfer",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Im Protokoll steht, sie habe „leichte Bedenken“ geäußert. Stimmt das so?"
+              },
+              "roleId": "dolmetscherin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ja, sie hatte nämlich nicht die geringsten Bedenken."
+                },
+                { "optionId": "o2", "text": "Nein. Sie hat das deutlich schärfer formuliert." },
+                { "optionId": "o3", "text": "Nein, „leichte Bedenken“ trifft ihren Ton genau." },
+                { "optionId": "o4", "text": "Ja, von Bedenken war überhaupt nicht die Rede." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Nein fits the correction that follows. In the other replies, ja or nein contradicts the rest.",
+                "fr": "Nein s’accorde avec la correction qui suit. Dans les autres réponses, ja ou nein contredit la suite.",
+                "de": "Nein passt zur Korrektur, die folgt. In den anderen Antworten widerspricht ja oder nein dem Rest."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "ironisch",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Sie nannte unseren Entwurf „ein wahres Meisterwerk“ und verdrehte dabei die Augen."
+              },
+              "roleId": "dolmetscherin",
+              "options": [
+                { "optionId": "o1", "text": "Offenbar war sie ohne jeden Vorbehalt begeistert." },
+                {
+                  "optionId": "o2",
+                  "text": "Die verdrehten Augen sprechen für echte Bewunderung."
+                },
+                { "optionId": "o3", "text": "Dann dürfen Sie das als aufrichtiges Lob verstehen." },
+                { "optionId": "o4", "text": "Das war ironisch gemeint, gefallen hat er ihr nicht." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Rolling her eyes shows that the praise was not sincere.",
+                "fr": "Lever les yeux au ciel montre que l’éloge n’était pas sincère.",
+                "de": "Das Augenverdrehen zeigt, dass das Lob nicht aufrichtig war."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "woertlich",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Warum haben Sie ihre Floskel nicht Wort für Wort übernommen?"
+              },
+              "roleId": "dolmetscherin",
+              "options": [
+                { "optionId": "o1", "text": "Wörtlich übersetzt klänge das viel zu unterwürfig." },
+                {
+                  "optionId": "o2",
+                  "text": "Weil die wörtliche Fassung den Ton genau getroffen hätte."
+                },
+                { "optionId": "o3", "text": "Weil ich jedes Wort unverändert übernommen habe." },
+                {
+                  "optionId": "o4",
+                  "text": "Weil im Deutschen dieselbe Floskel mit demselben Ton üblich ist."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She needs a reason against the literal version: its tone would be wrong.",
+                "fr": "Il faut une raison d’écarter le mot à mot : le ton serait faux.",
+                "de": "Gefragt ist ein Grund gegen die wörtliche Fassung: Ihr Ton wäre falsch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "schwingt",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Auf dem Papier klingt ihre Antwort völlig neutral. Ist mir etwas entgangen?"
+              },
+              "roleId": "dolmetscherin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, sie ist auch im Original ohne jeden Unterton." },
+                { "optionId": "o2", "text": "Nein, den spöttischen Unterton haben Sie überhört." },
+                { "optionId": "o3", "text": "Ja. Im Original schwingt deutliche Ungeduld mit." },
+                { "optionId": "o4", "text": "Nein, ihre Verärgerung haben Sie gar nicht bemerkt." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Yes, he missed something: the impatience in the original. The other replies contradict themselves.",
+                "fr": "Oui, quelque chose lui a échappé : l’impatience dans l’original. Les autres réponses se contredisent.",
+                "de": "Ja, ihm ist etwas entgangen: die Ungeduld im Original. Die anderen Antworten widersprechen sich selbst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "sinngemaess",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Den genauen Wortlaut brauche ich nicht. Worauf lief ihre Antwort hinaus?"
+              },
+              "roleId": "dolmetscherin",
+              "options": [
+                { "optionId": "o1", "text": "Dann lese ich Ihnen jetzt jede Silbe einzeln vor." },
+                {
+                  "optionId": "o2",
+                  "text": "Sinngemäß hat sie gesagt, ohne Nachbesserung gebe es keinen Vertrag."
+                },
+                { "optionId": "o3", "text": "Ihre Antwort kam erst nach der Mittagspause." },
+                { "optionId": "o4", "text": "Sie hat dafür kaum zwei Minuten gebraucht." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He wants the gist, and Sinngemäß introduces exactly that.",
+                "fr": "Il veut l’idée générale, et c’est ce que Sinngemäß introduit.",
+                "de": "Er möchte den Kern der Aussage, und genau den leitet Sinngemäß ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "bewusst",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "„Dilettantisch“? Müssen Sie das so hart übersetzen?"
+              },
+              "roleId": "dolmetscherin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, denn im Original ist es ein freundliches Lob." },
+                { "optionId": "o2", "text": "Nein, das Original ist nämlich genauso hart." },
+                {
+                  "optionId": "o3",
+                  "text": "Ja, sonst käme die Übersetzung dem Original zu nahe."
+                },
+                { "optionId": "o4", "text": "Ja. Ich gebe das bewusst ungeschönt wieder." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She confirms that the harshness is intentional. The reasons in the other replies make no sense.",
+                "fr": "Elle confirme que la dureté est voulue. Les raisons données dans les autres réponses sont illogiques.",
+                "de": "Sie bestätigt, dass die Härte Absicht ist. Die Begründungen der anderen Antworten sind unlogisch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-unterton",
+              "wordId": "unterton",
+              "prompt": {
+                "en": "undertone, in someone’s voice (noun, Unt…)",
+                "fr": "sous-entendu dans le ton (nom, Unt…)"
+              },
+              "accepted": { "answers": ["der Unterton"] },
+              "answerExplanation": {
+                "en": "Masculine, like der Ton: der Unterton.",
+                "fr": "Masculin, comme der Ton : der Unterton.",
+                "de": "Maskulin wie der Ton: der Unterton."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-spitze",
+              "wordId": "spitze",
+              "prompt": {
+                "en": "pointed remark, dig (noun, Spi…)",
+                "fr": "pique, remarque piquante (nom, Spi…)"
+              },
+              "accepted": { "answers": ["die Spitze"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Spitze.",
+                "fr": "Nom féminin : die Spitze.",
+                "de": "Feminines Nomen: die Spitze."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-augenzwinkern",
+              "wordId": "augenzwinkern",
+              "prompt": { "en": "wink (noun, Aug…)", "fr": "clin d’œil (nom, Aug…)" },
+              "accepted": { "answers": ["das Augenzwinkern"] },
+              "answerExplanation": {
+                "en": "Infinitives used as nouns are neuter: das Augenzwinkern.",
+                "fr": "Les infinitifs employés comme noms sont neutres : das Augenzwinkern.",
+                "de": "Als Nomen gebrauchte Infinitive sind neutral: das Augenzwinkern."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-abmildern",
+              "wordId": "abmildern",
+              "prompt": {
+                "en": "to tone down (criticism) (verb, abm…)",
+                "fr": "atténuer (une critique) (verbe, abm…)"
+              },
+              "accepted": { "answers": ["abmildern"] },
+              "answerExplanation": {
+                "en": "Ab- + mildern: abmildern.",
+                "fr": "Ab- + mildern : abmildern.",
+                "de": "Ab- + mildern: abmildern."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schroff",
+              "wordId": "schroff",
+              "prompt": {
+                "en": "brusque (adjective, schr…)",
+                "fr": "abrupt, cassant (adjectif, schr…)"
+              },
+              "accepted": { "answers": ["schroff"] },
+              "answerExplanation": {
+                "en": "Schroff is written with a double f.",
+                "fr": "Schroff s’écrit avec deux f.",
+                "de": "Schroff schreibt man mit zwei f."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "schwingt",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Ihre Stimme klang doch ganz freundlich."
+              },
+              "roleId": "dolmetscherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Im" },
+                { "tokenId": "t2", "text": "Original" },
+                { "tokenId": "t3", "text": "schwingt" },
+                { "tokenId": "t4", "text": "eine Verachtung" },
+                { "tokenId": "t5", "text": "mit," },
+                { "tokenId": "t6", "text": "die" },
+                { "tokenId": "t7", "text": "Ihnen" },
+                { "tokenId": "t8", "text": "entgangen" },
+                { "tokenId": "t9", "text": "ist." },
+                { "tokenId": "t10", "text": "schwankt" },
+                { "tokenId": "t11", "text": "bei," }
+              ],
+              "distractorTokenIds": ["t10", "t11"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "The verb is mitschwingen: schwingt … mit. Schwanken means to sway or waver.",
+                "fr": "Le verbe est mitschwingen : schwingt … mit. Schwanken signifie vaciller ou hésiter.",
+                "de": "Das Verb ist mitschwingen: schwingt … mit. Schwanken heißt sich hin und her bewegen oder zögern."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "bewusst",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Sagen Sie doch einfach, sie sei unzufrieden."
+              },
+              "roleId": "dolmetscherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "gebe" },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "bewusst ungeschönt" },
+                { "tokenId": "t5", "text": "wieder," },
+                { "tokenId": "t6", "text": "sonst" },
+                { "tokenId": "t7", "text": "unterschätzen" },
+                { "tokenId": "t8", "text": "Sie" },
+                { "tokenId": "t9", "text": "ihre Wut." },
+                { "tokenId": "t10", "text": "zurück," },
+                { "tokenId": "t11", "text": "unterschätze" }
+              ],
+              "distractorTokenIds": ["t10", "t11"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "Wiedergeben is to render words; zurückgeben is to give back. With Sie the verb is unterschätzen.",
+                "fr": "Wiedergeben : restituer des propos ; zurückgeben : rendre un objet. Avec Sie, le verbe est unterschätzen.",
+                "de": "Worte gibt man wieder, Gegenstände gibt man zurück. Zu Sie gehört unterschätzen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "woertlich",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Sie nannte den Vorschlag „mutig“. Übernehmen wir das so?"
+              },
+              "roleId": "dolmetscherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wörtlich" },
+                { "tokenId": "t2", "text": "übersetzt" },
+                { "tokenId": "t3", "text": "klänge" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "nach Anerkennung," },
+                { "tokenId": "t6", "text": "obwohl" },
+                { "tokenId": "t7", "text": "sie ihn" },
+                { "tokenId": "t8", "text": "für leichtsinnig" },
+                { "tokenId": "t9", "text": "hält." },
+                { "tokenId": "t10", "text": "klinge" },
+                { "tokenId": "t11", "text": "trotzdem" }
+              ],
+              "distractorTokenIds": ["t10", "t11"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "Klänge (Konjunktiv II) is hypothetical. With the verb hält at the end, the conjunction obwohl is needed, not trotzdem.",
+                "fr": "Klänge (Konjunktiv II) est hypothétique. Avec le verbe hält à la fin, il faut la conjonction obwohl, pas trotzdem.",
+                "de": "Klänge (Konjunktiv II) ist hypothetisch. Weil hält am Ende steht, braucht der Satz obwohl, nicht trotzdem."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "sinngemaess",
+              "context": {
+                "roleId": "verhandlungsfuehrer",
+                "text": "Fassen Sie ihren Ausbruch bitte kurz zusammen."
+              },
+              "roleId": "dolmetscherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sinngemäß" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "sie" },
+                { "tokenId": "t4", "text": "gesagt," },
+                { "tokenId": "t5", "text": "wir" },
+                { "tokenId": "t6", "text": "sollten" },
+                { "tokenId": "t7", "text": "unsere Ausreden" },
+                { "tokenId": "t8", "text": "für uns behalten." },
+                { "tokenId": "t9", "text": "gesprochen," },
+                { "tokenId": "t10", "text": "für uns halten." }
+              ],
+              "distractorTokenIds": ["t9", "t10"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"],
+                ["t1", "t2", "t3", "t4", "t7", "t6", "t5", "t8"]
+              ],
+              "answerExplanation": {
+                "en": "Sagen, not sprechen, introduces what was said. Etwas für sich behalten: to keep something to oneself.",
+                "fr": "C’est sagen, et non sprechen, qui introduit les propos. Etwas für sich behalten : garder quelque chose pour soi.",
+                "de": "Eine Aussage leitet man mit sagen ein, nicht mit sprechen. Etwas für sich behalten: es nicht aussprechen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses à la forme qui convient.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern in der richtigen Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "verhandlungsfuehrer",
+                  "before": "Laut meinem Kollegen hat Frau Laurent „kleine Vorbehalte“ gegen den neuen Zeitplan.",
+                  "translation": {
+                    "en": "According to my colleague, Ms Laurent has “minor reservations” about the new schedule.",
+                    "fr": "Selon mon collègue, Mme Laurent a de « petites réserves » sur le nouveau calendrier."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "dolmetscherin",
+                  "before": "Das ist stark untertrieben.",
+                  "translation": {
+                    "en": "That is a gross understatement. She put that much more sharply.",
+                    "fr": "C’est très en dessous de la vérité. Elle a formulé cela de façon nettement plus tranchante."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "schaerfer",
+                    "accepted": {
+                      "answers": [
+                        "Sie hat das deutlich schärfer formuliert",
+                        "Das hat sie deutlich schärfer formuliert",
+                        "Sie hat es deutlich schärfer formuliert",
+                        "Sie hat dies deutlich schärfer formuliert",
+                        "Sie formulierte das deutlich schärfer",
+                        "Das formulierte sie deutlich schärfer",
+                        "Sie formulierte es deutlich schärfer"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Scharf becomes the comparative schärfer, strengthened by deutlich.",
+                      "fr": "Scharf devient le comparatif schärfer, renforcé par deutlich.",
+                      "de": "Scharf steht im Komparativ, verstärkt durch deutlich: deutlich schärfer."
+                    }
+                  },
+                  "after": ". (deutlich, scharf, formulieren)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "verhandlungsfuehrer",
+                  "before": "Der genaue Wortlaut ist mir nicht wichtig. Was war der Kern?",
+                  "translation": {
+                    "en": "The exact wording doesn’t matter to me. What was the gist?",
+                    "fr": "Les mots exacts m’importent peu. Quelle était l’idée centrale ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "dolmetscherin",
+                  "before": "",
+                  "translation": {
+                    "en": "In essence, she said the schedule was pure wishful thinking.",
+                    "fr": "En substance, elle a dit que le calendrier relevait du vœu pieux."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "sinngemaess",
+                    "accepted": {
+                      "answers": [
+                        "Sinngemäß hat sie gesagt",
+                        "Sie hat sinngemäß gesagt",
+                        "Sinngemäß sagte sie",
+                        "Sie sagte sinngemäß",
+                        "Gesagt hat sie sinngemäß"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Sinngemäß signals the gist; reported speech with sei follows.",
+                      "fr": "Sinngemäß annonce l’idée générale ; le discours indirect avec sei suit.",
+                      "de": "Sinngemäß kündigt den Kern der Aussage an; danach folgt indirekte Rede mit sei."
+                    }
+                  },
+                  "after": ", der Zeitplan sei reines Wunschdenken. (sinngemäß, sagen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "verhandlungsfuehrer",
+                  "before": "Aber sie hat sich doch für unseren „grenzenlosen Optimismus“ bedankt!",
+                  "translation": {
+                    "en": "But she did thank us for our “boundless optimism”!",
+                    "fr": "Mais elle nous a pourtant remerciés pour notre « optimisme sans bornes » !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "dolmetscherin",
+                  "before": "",
+                  "translation": {
+                    "en": "That was meant ironically; it wasn’t real thanks.",
+                    "fr": "C’était ironique, ce n’était pas un vrai remerciement."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "ironisch",
+                    "accepted": {
+                      "answers": [
+                        "Das war ironisch gemeint",
+                        "Es war ironisch gemeint",
+                        "Dies war ironisch gemeint",
+                        "Das hat sie ironisch gemeint",
+                        "Sie hat das ironisch gemeint",
+                        "Sie hat es ironisch gemeint",
+                        "Das war von ihr ironisch gemeint",
+                        "Das ist ironisch gemeint gewesen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Ironisch gemeint: the words say the opposite of what she thinks.",
+                      "fr": "Ironisch gemeint : les mots disent le contraire de ce qu’elle pense.",
+                      "de": "Ironisch gemeint: Die Worte sagen das Gegenteil von dem, was sie denkt."
+                    }
+                  },
+                  "after": ", ein echter Dank war es nicht. (ironisch, gemeint)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "verhandlungsfuehrer",
+                  "before": "Und ihr Schlusssatz, sie „bewundere unseren Mut“? Geben wir den Wort für Wort weiter?",
+                  "translation": {
+                    "en": "And her closing remark that she “admires our courage”? Do we pass that on word for word?",
+                    "fr": "Et sa phrase finale, où elle dit « admirer notre courage » ? Est-ce qu’on la transmet mot pour mot ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "dolmetscherin",
+                  "before": "Besser nicht.",
+                  "translation": {
+                    "en": "Better not. Translated literally, that would sound too friendly.",
+                    "fr": "Mieux vaut éviter. Traduit littéralement, cela paraîtrait trop aimable."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "woertlich",
+                    "accepted": {
+                      "answers": [
+                        "Wörtlich übersetzt klänge das",
+                        "Wörtlich übersetzt, klänge das",
+                        "Wörtlich übersetzt klänge es",
+                        "Wörtlich übersetzt klänge dies",
+                        "Wörtlich übersetzt klänge er",
+                        "Das klänge wörtlich übersetzt",
+                        "Er klänge wörtlich übersetzt",
+                        "Es klänge wörtlich übersetzt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Klänge is the Konjunktiv II of klingen: a version she advises against.",
+                      "fr": "Klänge est le Konjunktiv II de klingen : une version qu’elle déconseille.",
+                      "de": "Klänge ist der Konjunktiv II von klingen: eine Fassung, von der sie abrät."
+                    }
+                  },
+                  "after": "zu freundlich. (wörtlich, übersetzt, klingen im Konjunktiv II ohne würde)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "verhandlungsfuehrer",
+                  "before": "Gut, dass Sie solche Spitzen nicht einfach glätten.",
+                  "translation": {
+                    "en": "It’s good that you don’t simply smooth over digs like that.",
+                    "fr": "Heureusement que vous ne gommez pas simplement ce genre de piques."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "dolmetscherin",
+                  "before": "Das gehört zu meiner Arbeit. Oft steckt die eigentliche Botschaft im Ton.",
+                  "translation": {
+                    "en": "That’s part of my job. Often the real message lies in the tone.",
+                    "fr": "Cela fait partie de mon travail. Souvent, le vrai message est dans le ton."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

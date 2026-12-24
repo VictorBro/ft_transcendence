@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-debating-at-a-high-level",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Si je vous suis bien… : porter la contradiction à un spécialiste",
+  "objective": {
+    "en": "Discuss a scholarly thesis with a specialist: restate it, draw out its consequences, show its limits and put forward a counter-example.",
+    "fr": "Discuter une thèse savante avec un spécialiste : la reformuler, en tirer les conséquences, en montrer les limites et proposer un contre-exemple.",
+    "de": "Mit einem Fachmann über eine wissenschaftliche These diskutieren: sie umformulieren, Folgerungen ziehen, Grenzen aufzeigen und ein Gegenbeispiel anführen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:22:59.214Z",
+    "inputHashes": { "outline": "d59d782f2ff52adce8fd02e4faf12c3103bb533c9560dc3ddd28c83227021206" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "At a linguistics conference, a discussant challenges the thesis a speaker has just presented.",
+    "fr": "Lors d’un colloque de linguistique, une discutante met à l’épreuve la thèse qu’un conférencier vient d’exposer.",
+    "de": "Auf einer Linguistiktagung stellt eine Diskutantin die These auf die Probe, die ein Referent gerade vorgestellt hat."
+  },
+  "coverageNotes": {
+    "en": "Restating (Si je vous suis bien, Cela revient à dire que), testing the model (Votre modèle rend-il compte), putting forward a counter-example (Je vous opposerais le cas), showing a limit (C’est là que le bât blesse, Votre thèse ne vaut que si). The words name what a debater looks for in a line of reasoning.",
+    "fr": "Reformuler (Si je vous suis bien, Cela revient à dire que), éprouver le modèle (Votre modèle rend-il compte), proposer un contre-exemple (Je vous opposerais le cas), montrer une limite (C’est là que le bât blesse, Votre thèse ne vaut que si). Les mots nomment ce qu’on cherche dans un raisonnement pour le discuter.",
+    "de": "Umformulieren (Si je vous suis bien, Cela revient à dire que), das Modell prüfen (Votre modèle rend-il compte), ein Gegenbeispiel anführen (Je vous opposerais le cas), eine Grenze aufzeigen (C’est là que le bât blesse, Votre thèse ne vaut que si). Die Wörter benennen, worauf man in einer Argumentation achtet, wenn man sie diskutiert."
+  },
+  "prerequisites": [
+    {
+      "en": "Conceding a point and answering an objection.",
+      "fr": "Concéder un point et répondre à une objection.",
+      "de": "Einen Punkt einräumen und auf einen Einwand antworten."
+    }
+  ],
+  "roles": [
+    {
+      "id": "conferencier",
+      "label": "le conférencier",
+      "translation": { "en": "the speaker", "de": "der Referent" }
+    },
+    {
+      "id": "discutante",
+      "label": "la discutante",
+      "translation": { "en": "the discussant", "de": "die Diskutantin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "si-je-vous-suis",
+      "text": "Si je vous suis bien",
+      "openEnd": true,
+      "translations": {
+        "en": ["If I follow you correctly", "If I understand you correctly"],
+        "de": ["Wenn ich Sie richtig verstehe", "Wenn ich Ihnen richtig folge"]
+      },
+      "explanation": {
+        "en": "Introduces a restatement of the other person’s idea and invites them to confirm it (formal, vous). Suis comes from suivre here, not from être.",
+        "fr": "Introduit une reformulation de l’idée de l’autre et l’invite à la confirmer (soutenu, vous). Suis vient ici de suivre, et non d’être.",
+        "de": "Leitet eine Umformulierung des fremden Gedankens ein und lädt zur Bestätigung ein (förmlich, vous). Suis kommt hier von suivre, nicht von être."
+      },
+      "example": {
+        "text": "Si je vous suis bien, l’orthographe serait une affaire de pouvoir.",
+        "translation": {
+          "en": "If I follow you correctly, spelling is a matter of power.",
+          "de": "Wenn ich Sie richtig verstehe, wäre die Rechtschreibung eine Frage der Macht."
+        }
+      }
+    },
+    {
+      "id": "cela-revient",
+      "text": "Cela revient à dire que",
+      "openEnd": true,
+      "translations": {
+        "en": ["That amounts to saying that"],
+        "de": ["Das läuft auf die Aussage hinaus, dass"]
+      },
+      "explanation": {
+        "en": "Spells out what a claim implies, often to show that it goes too far. Followed by a full clause.",
+        "fr": "Explicite ce qu’une affirmation implique, souvent pour montrer qu’elle va trop loin. Suivi d’une proposition complète.",
+        "de": "Macht deutlich, was eine Behauptung bedeutet, oft um zu zeigen, dass sie zu weit geht. Danach folgt ein ganzer Nebensatz."
+      },
+      "example": {
+        "text": "Cela revient à dire que les dialectes n’ont pas de grammaire.",
+        "translation": {
+          "en": "That amounts to saying that dialects have no grammar.",
+          "de": "Das läuft auf die Aussage hinaus, dass Dialekte keine Grammatik haben."
+        }
+      }
+    },
+    {
+      "id": "rend-il-compte",
+      "text": "Votre modèle rend-il compte",
+      "openEnd": true,
+      "translations": { "en": ["Does your model account for"], "de": ["Erklärt Ihr Modell"] },
+      "explanation": {
+        "en": "Tests a theory against a fact it should explain. Rendre compte de + noun: du cas de…, des exceptions.",
+        "fr": "Confronte une théorie à un fait qu’elle devrait expliquer. Rendre compte de + nom : du cas de…, des exceptions.",
+        "de": "Prüft eine Theorie an einer Tatsache, die sie erklären müsste. Rendre compte de + Nomen: du cas de…, des exceptions."
+      },
+      "example": {
+        "text": "Votre modèle rend-il compte du cas des langues des signes ?",
+        "translation": {
+          "en": "Does your model account for the case of sign languages?",
+          "de": "Erklärt Ihr Modell den Fall der Gebärdensprachen?"
+        }
+      }
+    },
+    {
+      "id": "opposerais-le-cas",
+      "text": "Je vous opposerais le cas",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would counter with the case of"],
+        "de": ["Dem würde ich folgenden Fall entgegenhalten:"]
+      },
+      "explanation": {
+        "en": "Puts forward a counter-example; the conditional softens the attack. Followed by de + noun: le cas du russe.",
+        "fr": "Avance un contre-exemple ; le conditionnel adoucit l’attaque. Suivi de de + nom : le cas du russe.",
+        "de": "Führt ein Gegenbeispiel an; der Konditional mildert den Angriff. Danach steht de + Nomen: le cas du russe."
+      },
+      "example": {
+        "text": "Je vous opposerais le cas de l’islandais, resté très conservateur.",
+        "translation": {
+          "en": "I would counter with the case of Icelandic, which has remained very conservative.",
+          "de": "Dem würde ich den Fall des Isländischen entgegenhalten, das sehr konservativ geblieben ist."
+        }
+      }
+    },
+    {
+      "id": "bat-blesse",
+      "text": "C’est là que le bât blesse.",
+      "openEnd": false,
+      "translations": {
+        "en": ["That is where the problem lies."],
+        "de": ["Genau da liegt der Haken."]
+      },
+      "explanation": {
+        "en": "Points to the weak spot in an argument. Un bât is a pack saddle: it hurts the animal where it rubs.",
+        "fr": "Désigne le point faible d’un raisonnement. Un bât est une selle de charge : il blesse l’animal là où il frotte.",
+        "de": "Zeigt auf die Schwachstelle einer Argumentation. Un bât ist ein Packsattel: Er verletzt das Tier dort, wo er scheuert."
+      },
+      "example": {
+        "text": "Vous généralisez à partir d’un seul village : c’est là que le bât blesse.",
+        "translation": {
+          "en": "You are generalising from a single village: that is where the problem lies.",
+          "de": "Sie verallgemeinern von einem einzigen Dorf aus: Genau da liegt der Haken."
+        }
+      }
+    },
+    {
+      "id": "ne-vaut-que-si",
+      "text": "Votre thèse ne vaut que si",
+      "openEnd": true,
+      "translations": { "en": ["Your thesis only holds if"], "de": ["Ihre These gilt nur, wenn"] },
+      "explanation": {
+        "en": "Limits a thesis to one condition without rejecting it outright. Here si is followed by the present indicative.",
+        "fr": "Restreint une thèse à une condition sans la rejeter en bloc. Ici, si est suivi du présent de l’indicatif.",
+        "de": "Schränkt eine These auf eine Bedingung ein, ohne sie ganz abzulehnen. Hier steht nach si der Indikativ Präsens."
+      },
+      "example": {
+        "text": "Votre thèse ne vaut que si l’on exclut les langues mixtes.",
+        "translation": {
+          "en": "Your thesis only holds if we exclude mixed languages.",
+          "de": "Ihre These gilt nur, wenn man die Mischsprachen ausschließt."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "contre-exemple",
+      "term": "contre-exemple",
+      "teachingForm": "un contre-exemple",
+      "translations": { "en": ["counter-example", "counterexample"], "de": ["Gegenbeispiel"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a case that contradicts a general claim.",
+        "fr": "Nom masculin : un cas qui contredit une affirmation générale.",
+        "de": "Maskulines Nomen: ein Fall, der einer allgemeinen Behauptung widerspricht."
+      },
+      "example": {
+        "text": "Un seul contre-exemple suffit à ébranler une loi universelle.",
+        "translation": {
+          "en": "A single counter-example is enough to shake a universal law.",
+          "de": "Ein einziges Gegenbeispiel genügt, um ein universelles Gesetz zu erschüttern."
+        }
+      }
+    },
+    {
+      "id": "cas-limite",
+      "term": "cas limite",
+      "teachingForm": "un cas limite",
+      "translations": { "en": ["borderline case"], "de": ["Grenzfall"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a case at the edge of a category, which tests its definition.",
+        "fr": "Nom masculin : un cas au bord d’une catégorie, qui en éprouve la définition.",
+        "de": "Maskulines Nomen: ein Fall am Rand einer Kategorie, der ihre Definition auf die Probe stellt."
+      },
+      "example": {
+        "text": "Ce parler est un cas limite entre langue et dialecte.",
+        "translation": {
+          "en": "This variety is a borderline case between language and dialect.",
+          "de": "Diese Mundart ist ein Grenzfall zwischen Sprache und Dialekt."
+        }
+      }
+    },
+    {
+      "id": "lacune",
+      "term": "lacune",
+      "teachingForm": "une lacune",
+      "translations": { "en": ["gap"], "de": ["Lücke"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: something missing from an argument, a body of knowledge or a text.",
+        "fr": "Nom féminin : ce qui manque à un raisonnement, à un savoir ou à un texte.",
+        "de": "Feminines Nomen: etwas, das in einer Argumentation, im Wissen oder in einem Text fehlt."
+      },
+      "example": {
+        "text": "Votre démonstration présente une lacune.",
+        "translation": {
+          "en": "There is a gap in your demonstration.",
+          "de": "Ihre Beweisführung weist eine Lücke auf."
+        }
+      }
+    },
+    {
+      "id": "presuppose",
+      "term": "présupposé",
+      "teachingForm": "un présupposé",
+      "translations": {
+        "en": ["unstated assumption", "presupposition"],
+        "de": ["stillschweigende Voraussetzung"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: an idea taken for granted without being stated.",
+        "fr": "Nom masculin : une idée tenue pour acquise sans être énoncée.",
+        "de": "Maskulines Nomen: ein Gedanke, der als gegeben gilt, ohne ausgesprochen zu werden."
+      },
+      "example": {
+        "text": "Ce présupposé mérite d’être discuté.",
+        "translation": {
+          "en": "This unstated assumption deserves to be discussed.",
+          "de": "Diese stillschweigende Voraussetzung verdient es, diskutiert zu werden."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

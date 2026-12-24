@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-ghostwriting-a-speech",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Dans votre bouche : écrire le discours d’un autre",
+  "objective": {
+    "en": "Write a speech for someone else in their own voice, suited to their position and audience, and leave them passages to make their own.",
+    "fr": "Rédiger un discours pour une autre personne en épousant sa voix, son statut et son public, et lui laisser des passages à adapter.",
+    "de": "Für eine andere Person eine Rede schreiben, die zu ihrer Stimme, ihrer Stellung und ihrem Publikum passt, und ihr Stellen zum Anpassen lassen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:10:04.934Z",
+    "inputHashes": { "outline": "9d44d0aec64381e9988d3109e92a5a7d693811427bc762125a480e3020c6be6f" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A speechwriter hands a factory director the speech she has written for him; they rework it together.",
+    "fr": "Une plume remet au directeur d’une usine le discours qu’elle a écrit pour lui ; ils le retouchent ensemble.",
+    "de": "Eine Redenschreiberin übergibt dem Direktor einer Fabrik die Rede, die sie für ihn geschrieben hat; gemeinsam überarbeiten sie den Text."
+  },
+  "coverageNotes": {
+    "en": "Voice: Dans votre bouche, and the client’s objection Je me vois mal dire. Status: Votre fonction vous oblige à. Audience: Devant un tel auditoire. Passages to adapt: Je vous ai laissé un blanc, with [anecdote personnelle ici], Libre à vous de, and the personal opening Je me souviens de mon premier jour. The words name the parts of a speech and its listeners.",
+    "fr": "La voix : Dans votre bouche, et l’objection du client Je me vois mal dire. Le statut : Votre fonction vous oblige à. Le public : Devant un tel auditoire. Les passages à adapter : Je vous ai laissé un blanc, avec [anecdote personnelle ici], Libre à vous de, et l’ouverture personnelle Je me souviens de mon premier jour. Les mots nomment les parties d’un discours et ceux qui l’écoutent.",
+    "de": "Die Stimme: Dans votre bouche und der Einwand des Kunden Je me vois mal dire. Die Stellung: Votre fonction vous oblige à. Das Publikum: Devant un tel auditoire. Stellen zum Anpassen: Je vous ai laissé un blanc mit [anecdote personnelle ici], Libre à vous de und der persönliche Einstieg Je me souviens de mon premier jour. Die Wörter benennen Teile einer Rede und ihre Zuhörer."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "plume",
+      "label": "la plume",
+      "translation": { "en": "the speechwriter", "de": "die Redenschreiberin" }
+    },
+    {
+      "id": "directeur",
+      "label": "le directeur",
+      "translation": { "en": "the director", "de": "der Direktor" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "dans-votre-bouche",
+      "text": "Dans votre bouche",
+      "openEnd": true,
+      "translations": { "en": ["Coming from you"], "de": ["Aus Ihrem Mund"] },
+      "explanation": {
+        "en": "Judges how a word would sound when this particular person says it. Often followed by a conditional: sonnerait faux.",
+        "fr": "Sert à juger l’effet d’un mot quand c’est cette personne-là qui le dit. Souvent suivi d’un conditionnel : sonnerait faux.",
+        "de": "Beurteilt, wie ein Wort wirkt, wenn gerade diese Person es sagt. Oft folgt ein Konditional: sonnerait faux."
+      },
+      "example": {
+        "text": "Dans votre bouche, cet adjectif paraîtrait affecté.",
+        "translation": {
+          "en": "Coming from you, that adjective would seem affected.",
+          "de": "Aus Ihrem Mund würde dieses Adjektiv gekünstelt wirken."
+        }
+      }
+    },
+    {
+      "id": "votre-fonction",
+      "text": "Votre fonction vous oblige à",
+      "openEnd": true,
+      "translations": {
+        "en": ["Your position requires you to"],
+        "de": ["Ihre Position verpflichtet Sie dazu"]
+      },
+      "explanation": {
+        "en": "Reminds the speaker of what their status demands. Followed by an infinitive or a noun; formal (vous).",
+        "fr": "Rappelle à l’orateur ce que son statut exige. Suivi d’un infinitif ou d’un nom ; registre soigné (vous).",
+        "de": "Erinnert den Redner daran, was seine Stellung verlangt. Danach steht ein Infinitiv oder ein Nomen; gehoben (vous)."
+      },
+      "example": {
+        "text": "Votre fonction vous oblige à remercier les élus.",
+        "translation": {
+          "en": "Your position requires you to thank the elected representatives.",
+          "de": "Ihre Position verpflichtet Sie dazu, den gewählten Vertretern zu danken."
+        }
+      }
+    },
+    {
+      "id": "tel-auditoire",
+      "text": "Devant un tel auditoire",
+      "openEnd": true,
+      "translations": {
+        "en": ["In front of an audience like this"],
+        "de": ["Vor einem solchen Publikum"]
+      },
+      "explanation": {
+        "en": "Justifies a choice of tone or content by the people who will be listening.",
+        "fr": "Justifie un choix de ton ou de contenu par les gens qui vont écouter.",
+        "de": "Begründet die Wahl von Ton oder Inhalt mit den Menschen, die zuhören werden."
+      },
+      "example": {
+        "text": "Devant un tel auditoire, bannissez les sigles.",
+        "translation": {
+          "en": "In front of an audience like this, avoid acronyms at all costs.",
+          "de": "Vor einem solchen Publikum sollten Sie auf Abkürzungen ganz verzichten."
+        }
+      }
+    },
+    {
+      "id": "laisse-un-blanc",
+      "text": "Je vous ai laissé un blanc",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’ve left you a blank"],
+        "de": ["Ich habe Ihnen eine Lücke gelassen"]
+      },
+      "explanation": {
+        "en": "Points to a passage the speaker must fill in, often marked with square brackets. Here vous is an indirect object, so laissé does not agree with it.",
+        "fr": "Signale un passage que l’orateur doit compléter, souvent marqué par des crochets. Ici, vous est complément indirect : laissé ne s’accorde pas avec lui.",
+        "de": "Weist auf eine Stelle hin, die der Redner selbst füllen soll, oft in eckigen Klammern. Vous ist hier indirektes Objekt, deshalb wird laissé nicht angeglichen."
+      },
+      "example": {
+        "text": "Je vous ai laissé un blanc pour le nom de votre premier chef.",
+        "translation": {
+          "en": "I’ve left you a blank for the name of your first boss.",
+          "de": "Ich habe Ihnen eine Lücke für den Namen Ihres ersten Chefs gelassen."
+        }
+      }
+    },
+    {
+      "id": "libre-a-vous",
+      "text": "Libre à vous de",
+      "openEnd": true,
+      "translations": { "en": ["You’re free to"], "de": ["Es steht Ihnen frei"] },
+      "explanation": {
+        "en": "Hands the decision to the other person: they may change the text as they wish. Followed by an infinitive.",
+        "fr": "Laisse la décision à l’autre : il peut modifier le texte à sa guise. Suivi d’un infinitif.",
+        "de": "Überlässt dem anderen die Entscheidung: Er darf den Text nach Belieben ändern. Danach steht ein Infinitiv."
+      },
+      "example": {
+        "text": "Libre à vous de couper ce passage.",
+        "translation": {
+          "en": "You’re free to cut this passage.",
+          "de": "Es steht Ihnen frei, diese Stelle zu streichen."
+        }
+      }
+    },
+    {
+      "id": "vois-mal-dire",
+      "text": "Je me vois mal dire",
+      "openEnd": true,
+      "translations": {
+        "en": ["I can’t really see myself saying"],
+        "de": ["Ich kann mir schlecht vorstellen zu sagen"]
+      },
+      "explanation": {
+        "en": "The client’s tactful objection: these words do not sound like him. The infinitive follows directly, without de.",
+        "fr": "L’objection pleine de tact du client : ces mots ne lui ressemblent pas. L’infinitif suit directement, sans de.",
+        "de": "Der taktvolle Einwand des Kunden: Diese Worte passen nicht zu ihm. Der Infinitiv folgt direkt, ohne de."
+      },
+      "example": {
+        "text": "Je me vois mal dire du bien de ce rapport.",
+        "translation": {
+          "en": "I can’t really see myself saying anything good about this report.",
+          "de": "Ich kann mir schlecht vorstellen, etwas Gutes über diesen Bericht zu sagen."
+        }
+      }
+    },
+    {
+      "id": "premier-jour",
+      "text": "Je me souviens de mon premier jour",
+      "openEnd": true,
+      "translations": {
+        "en": ["I remember my first day"],
+        "de": ["Ich erinnere mich an meinen ersten Tag"]
+      },
+      "explanation": {
+        "en": "A personal opening that the speaker completes with a true detail; it brings them closer to the audience.",
+        "fr": "Une ouverture personnelle que l’orateur complète par un détail vrai ; elle le rapproche du public.",
+        "de": "Ein persönlicher Einstieg, den der Redner mit einem wahren Detail ergänzt; er bringt ihn dem Publikum näher."
+      },
+      "example": {
+        "text": "Je me souviens de mon premier jour à l’atelier.",
+        "translation": {
+          "en": "I remember my first day in the workshop.",
+          "de": "Ich erinnere mich an meinen ersten Tag in der Werkstatt."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "auditoire",
+      "term": "auditoire",
+      "teachingForm": "un auditoire",
+      "translations": { "en": ["audience"], "de": ["Zuhörerschaft", "Publikum"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, despite its final -e: all the people listening to a speaker.",
+        "fr": "Nom masculin, malgré son -e final : l’ensemble des personnes qui écoutent un orateur.",
+        "de": "Maskulines Nomen trotz des -e am Ende: alle, die einem Redner zuhören."
+      },
+      "example": {
+        "text": "L’auditoire était suspendu à ses lèvres.",
+        "translation": {
+          "en": "The audience was hanging on his every word.",
+          "de": "Die Zuhörerschaft hing an seinen Lippen."
+        }
+      }
+    },
+    {
+      "id": "tournure",
+      "term": "tournure",
+      "teachingForm": "une tournure",
+      "translations": { "en": ["turn of phrase"], "de": ["Wendung", "Formulierung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a way of putting something into words.",
+        "fr": "Nom féminin : une manière de formuler quelque chose.",
+        "de": "Feminines Nomen: eine Art, etwas zu formulieren."
+      },
+      "example": {
+        "text": "Cette tournure est trop livresque pour lui.",
+        "translation": {
+          "en": "This turn of phrase is too bookish for him.",
+          "de": "Diese Wendung klingt für ihn zu sehr nach Papier."
+        }
+      }
+    },
+    {
+      "id": "accroche",
+      "term": "accroche",
+      "teachingForm": "une accroche",
+      "translations": { "en": ["opening hook", "hook"], "de": ["Aufhänger"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the opening words meant to catch the listeners’ attention.",
+        "fr": "Nom féminin : les premiers mots, destinés à capter l’attention.",
+        "de": "Feminines Nomen: die ersten Worte, die Aufmerksamkeit wecken sollen."
+      },
+      "example": {
+        "text": "Une bonne accroche tient en une phrase.",
+        "translation": {
+          "en": "A good opening hook fits into one sentence.",
+          "de": "Ein guter Aufhänger passt in einen Satz."
+        }
+      }
+    },
+    {
+      "id": "chute",
+      "term": "chute",
+      "teachingForm": "une chute",
+      "translations": { "en": ["closing line", "punchline"], "de": ["Schlusspointe", "Pointe"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: here, the final words of a text, the ones people remember. It also means a fall.",
+        "fr": "Nom féminin : ici, les derniers mots d’un texte, ceux que l’on retient. Il désigne aussi le fait de tomber.",
+        "de": "Feminines Nomen: hier die letzten Worte eines Textes, die im Gedächtnis bleiben. Es bedeutet auch Sturz."
+      },
+      "example": {
+        "text": "La chute doit surprendre sans paraître forcée.",
+        "translation": {
+          "en": "The closing line must surprise without seeming forced.",
+          "de": "Die Schlusspointe muss überraschen, ohne gewollt zu wirken."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

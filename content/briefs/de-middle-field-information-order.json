@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "id": "de-middle-field-information-order",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Bekanntes vor Neuem: Wortfolge im Mittelfeld",
+  "objective": {
+    "en": "Order the phrases in the middle field by their information value, putting what is known before what is new.",
+    "fr": "Ordonner les groupes du champ central selon leur valeur informative, en plaçant le connu avant le nouveau.",
+    "de": "Satzglieder im Mittelfeld nach ihrem Informationswert ordnen und Bekanntes vor Neues stellen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T13:07:12.511Z",
+    "inputHashes": { "outline": "acb34e1e980b82ccc663422bcbedf4782fda9f76c922d17a8befd754005ab19e" }
+  },
+  "kind": "grammar",
+  "topic": "information_structure_and_pragmatics",
+  "scopeBoundaries": {
+    "en": "Covers the order of noun objects, adverbials and subjects in the middle field according to context. Excludes the position of pronouns, the position of nicht, and the prefield and postfield.",
+    "fr": "Couvre l’ordre des objets nominaux, des compléments circonstanciels et du sujet dans le champ central selon le contexte. Exclut la place des pronoms, celle de nicht, ainsi que l’avant-champ et l’après-champ.",
+    "de": "Behandelt die Folge von nominalen Objekten, Angaben und Subjekt im Mittelfeld je nach Kontext. Ausgeschlossen sind die Stellung der Pronomen, die Stellung von nicht sowie Vorfeld und Nachfeld."
+  },
+  "prerequisites": [
+    {
+      "en": "The basic order of complements and adverbials in the middle field",
+      "fr": "L’ordre de base des compléments dans le champ central",
+      "de": "Die Grundfolge von Ergänzungen und Angaben im Mittelfeld"
+    },
+    {
+      "en": "Dative and accusative of nouns, including the n-declension",
+      "fr": "Le datif et l’accusatif des noms, y compris la déclinaison faible",
+      "de": "Dativ und Akkusativ der Nomen, auch in der n-Deklination"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-known-new",
+      "summary": {
+        "en": "What is known (often with a definite article) comes before what is new (often with an indefinite article): das Buch einem Freund, dem Freund ein Buch.",
+        "fr": "Le connu (souvent avec l’article défini) précède le nouveau (souvent avec l’article indéfini) : das Buch einem Freund, dem Freund ein Buch.",
+        "de": "Bekanntes (oft mit bestimmtem Artikel) steht vor Neuem (oft mit unbestimmtem Artikel): das Buch einem Freund, dem Freund ein Buch."
+      }
+    },
+    {
+      "id": "rule-question-test",
+      "summary": {
+        "en": "If both objects are definite, the question behind the sentence decides: what answers it goes to the right.",
+        "fr": "Si les deux objets sont définis, la question sous-jacente décide : ce qui y répond se place à droite.",
+        "de": "Sind beide Objekte bestimmt, entscheidet die Frage hinter dem Satz: Was sie beantwortet, steht rechts."
+      }
+    },
+    {
+      "id": "rule-adverbial-border",
+      "summary": {
+        "en": "Adverbials such as gestern or leider often mark the border: known objects before them, new ones after them.",
+        "fr": "Des adverbes comme gestern ou leider marquent souvent la frontière : les objets connus avant, les nouveaux après.",
+        "de": "Angaben wie gestern oder leider markieren oft die Grenze: bekannte Objekte davor, neue danach."
+      }
+    },
+    {
+      "id": "rule-late-subject",
+      "summary": {
+        "en": "With verbs such as unterlaufen, auffallen or gelingen, a new subject follows a known dative: dem Statiker ein Fehler.",
+        "fr": "Avec des verbes comme unterlaufen, auffallen ou gelingen, un sujet nouveau suit un datif connu : dem Statiker ein Fehler.",
+        "de": "Bei Verben wie unterlaufen, auffallen oder gelingen folgt ein neues Subjekt auf einen bekannten Dativ: dem Statiker ein Fehler."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-articles",
+      "title": {
+        "en": "Known before new: the article as a clue",
+        "fr": "Le connu avant le nouveau : l’article comme indice",
+        "de": "Bekanntes vor Neuem: der Artikel als Hinweis"
+      },
+      "ruleIds": ["rule-known-new"],
+      "explanationPlan": {
+        "en": "Contrast das Buch einem Freund with dem Freund ein Buch. Show that the article signals what is known and what is new, and that dative before accusative remains the usual order when both are equally known or new.",
+        "fr": "Opposer das Buch einem Freund à dem Freund ein Buch. Montrer que l’article signale le connu et le nouveau, et que le datif précède en général l’accusatif quand les deux ont le même statut.",
+        "de": "Das Buch einem Freund und dem Freund ein Buch gegenüberstellen. Zeigen, dass der Artikel Bekanntes und Neues anzeigt und dass bei gleichem Status meist der Dativ vor dem Akkusativ steht."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich habe das Buch einem Freund geliehen.",
+          "translation": {
+            "en": "I lent the book to a friend.",
+            "fr": "J’ai prêté le livre à un ami."
+          }
+        },
+        {
+          "text": "Ich habe dem Freund ein Buch geliehen.",
+          "translation": { "en": "I lent the friend a book.", "fr": "J’ai prêté un livre à l’ami." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put a new accusative object before a known dative object: ein Buch dem Freund sounds wrong.",
+          "fr": "Ne place pas un objet nouveau à l’accusatif avant un datif connu : ein Buch dem Freund sonne faux.",
+          "de": "Stell kein neues Akkusativobjekt vor ein bekanntes Dativobjekt: ein Buch dem Freund klingt falsch."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-articles-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-known-new"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-articles-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-known-new"],
+          "estimatedDurationS": 90
+        }
+      ]
+    },
+    {
+      "id": "block-question",
+      "title": {
+        "en": "Two definite objects: the question test",
+        "fr": "Deux objets définis : le test de la question",
+        "de": "Zwei bestimmte Objekte: die Frageprobe"
+      },
+      "ruleIds": ["rule-question-test"],
+      "explanationPlan": {
+        "en": "Show how the question behind a sentence decides the order of two definite objects. Explain that dative before accusative is neutral, while accusative before dative needs a context. Mention the role of stress in speech.",
+        "fr": "Montrer comment la question sous-jacente décide de l’ordre de deux objets définis. Expliquer que datif avant accusatif est neutre, alors que l’ordre inverse exige un contexte. Mentionner le rôle de l’accent à l’oral.",
+        "de": "Zeigen, wie die Frage hinter dem Satz die Folge zweier bestimmter Objekte entscheidet. Erklären, dass Dativ vor Akkusativ neutral ist, die umgekehrte Folge aber einen Kontext braucht. Die Rolle der Betonung erwähnen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ich habe das Auto dem Nachbarn verkauft.",
+          "translation": {
+            "en": "I sold the car to the neighbour.",
+            "fr": "C’est au voisin que j’ai vendu la voiture."
+          }
+        },
+        {
+          "text": "Ich habe dem Nachbarn das Auto verkauft.",
+          "translation": {
+            "en": "I sold the neighbour the car.",
+            "fr": "J’ai vendu la voiture au voisin."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use accusative before dative as a neutral order: it presupposes that the accusative object is already the topic.",
+          "fr": "N’emploie pas l’accusatif avant le datif comme ordre neutre : il suppose que l’objet à l’accusatif est déjà le thème.",
+          "de": "Verwende Akkusativ vor Dativ nicht als neutrale Folge: Sie setzt voraus, dass das Akkusativobjekt schon Thema ist."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-question-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-question-test"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-question-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-question-test"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-adverbs-subject",
+      "title": {
+        "en": "Adverbials and subjects in the middle field",
+        "fr": "Adverbes et sujet dans le champ central",
+        "de": "Angaben und Subjekt im Mittelfeld"
+      },
+      "ruleIds": ["rule-adverbial-border", "rule-late-subject"],
+      "explanationPlan": {
+        "en": "Show that adverbials such as gestern and leider often separate known from new. Then show that a new subject can follow a known dative with verbs such as unterlaufen, auffallen and gelingen.",
+        "fr": "Montrer que des adverbes comme gestern et leider séparent souvent le connu du nouveau. Montrer ensuite qu’un sujet nouveau peut suivre un datif connu avec des verbes comme unterlaufen, auffallen et gelingen.",
+        "de": "Zeigen, dass Angaben wie gestern und leider oft Bekanntes von Neuem trennen. Dann zeigen, dass ein neues Subjekt bei Verben wie unterlaufen, auffallen und gelingen auf einen bekannten Dativ folgen kann."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ich habe den Bericht gestern gelesen.",
+          "translation": {
+            "en": "I read the report yesterday.",
+            "fr": "Le rapport, je l’ai lu hier."
+          }
+        },
+        {
+          "text": "Leider ist dem Statiker ein Fehler unterlaufen.",
+          "translation": {
+            "en": "Unfortunately, the structural engineer made a mistake.",
+            "fr": "Malheureusement, l’ingénieur en structure a commis une erreur."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The subject does not always come straight after the verb when the prefield is occupied.",
+          "fr": "Quand l’avant-champ est occupé, le sujet ne suit pas toujours directement le verbe.",
+          "de": "Bei besetztem Vorfeld steht das Subjekt nicht immer direkt nach dem Verb."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-adverbs-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-adverbial-border", "rule-late-subject"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-adverbs-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-adverbial-border", "rule-late-subject"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": [
+          "rule-known-new",
+          "rule-question-test",
+          "rule-adverbial-border",
+          "rule-late-subject"
+        ],
+        "estimatedDurationS": 150,
+        "timeLimitS": 220
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 6,
+        "ruleIds": ["rule-known-new", "rule-adverbial-border", "rule-late-subject"],
+        "estimatedDurationS": 150,
+        "timeLimitS": 220
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

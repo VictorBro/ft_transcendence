@@ -1,0 +1,1519 @@
+{
+  "schemaVersion": 2,
+  "id": "de-managing-a-disruptive-participant",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Störenfried souverän bremsen",
+  "objective": {
+    "en": "Stop a seminar participant who keeps interrupting, firmly but without embarrassing him, and move personal matters to a private talk.",
+    "fr": "Freiner, dans un séminaire, un participant qui coupe sans cesse la parole, avec fermeté mais sans l’humilier, et renvoyer les questions personnelles à un entretien privé.",
+    "de": "Im Seminar jemanden, der ständig dazwischenredet, bestimmt bremsen, ohne ihn bloßzustellen, und Persönliches auf ein Gespräch unter vier Augen verlegen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:49:07.651Z",
+    "inputHashes": {
+      "outline": "0628a3921c24f5028e6eb0a804634577ac8c60cffe2aae77c2face12548264a8",
+      "brief": "ff2d7aa3677893c4e18aa0975b4189cd20d9dbfbc710a2dd10fa1a1d7224d608"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["wortmeldung", "zwischenruf", "plenum", "exkurs"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "unterbrechen",
+                "anliegen",
+                "wort-geben",
+                "zurueckkommen",
+                "rahmen",
+                "vier-augen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "teilnehmer",
+                  "text": "Moment, da muss ich sofort einhaken: In der Praxis funktioniert das nie, und das sage ich nach zwanzig Jahren im Schuldienst.",
+                  "translation": {
+                    "en": "Hang on, I have to jump in right there: that never works in practice, and I say that after twenty years in teaching.",
+                    "fr": "Un instant, là, je dois intervenir tout de suite : en pratique, ça ne marche jamais, et je le dis après vingt ans dans l’enseignement."
+                  },
+                  "note": {
+                    "en": "Einhaken means to cut in on a point someone has just made.",
+                    "fr": "Einhaken signifie rebondir sur ce que quelqu’un vient de dire en l’interrompant.",
+                    "de": "Einhaken heißt, bei einem gerade genannten Punkt ins Gespräch einzugreifen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "leiterin",
+                  "text": "Danke für den Hinweis, Herr Brandt. Frau Yilmaz war noch nicht fertig, ich komme gleich auf Sie zurück.",
+                  "translation": {
+                    "en": "Thank you for pointing that out, Mr Brandt. Ms Yilmaz hadn’t finished yet, I’ll come back to you in a moment.",
+                    "fr": "Merci pour cette remarque, Monsieur Brandt. Madame Yilmaz n’avait pas terminé, je reviens vers vous dans un instant."
+                  },
+                  "note": {
+                    "en": "She thanks him, gives a neutral reason and promises him a turn.",
+                    "fr": "Elle le remercie, donne une raison neutre et lui promet la parole.",
+                    "de": "Sie dankt, nennt einen neutralen Grund und sagt ihm das Wort für später zu."
+                  },
+                  "expressionIds": ["zurueckkommen"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "teilnehmer",
+                  "text": "Ja, aber das hängt doch alles zusammen! Schon bei der letzten Reform hat niemand auf uns gehört, und davor erst recht nicht, und überhaupt …",
+                  "translation": {
+                    "en": "Yes, but it’s all connected! Even with the last reform nobody listened to us, and before that even less so, and anyway …",
+                    "fr": "Oui, mais tout est lié ! Déjà lors de la dernière réforme, personne ne nous a écoutés, et avant encore moins, et d’ailleurs …"
+                  },
+                  "note": {
+                    "en": "Und überhaupt often introduces a general complaint that has no clear end.",
+                    "fr": "Und überhaupt introduit souvent une plainte générale qui n’en finit pas.",
+                    "de": "Und überhaupt leitet oft eine allgemeine Klage ohne klares Ende ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "leiterin",
+                  "text": "Herr Brandt, darf ich Sie kurz unterbrechen? Mir ist wichtig, dass wir beim Thema bleiben.",
+                  "translation": {
+                    "en": "Mr Brandt, may I interrupt you for a moment? It’s important to me that we stay on topic.",
+                    "fr": "Monsieur Brandt, puis-je vous interrompre un instant ? Il est important pour moi que nous restions dans le sujet."
+                  },
+                  "note": {
+                    "en": "Saying the name first gets his attention. Mir ist wichtig speaks about her aim, not about his mistake.",
+                    "fr": "Dire d’abord le nom attire son attention. Mir ist wichtig parle de son objectif à elle, pas de sa faute à lui.",
+                    "de": "Der Name am Anfang schafft Aufmerksamkeit. Mir ist wichtig nennt ihr Ziel, nicht seinen Fehler."
+                  },
+                  "expressionIds": ["unterbrechen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "teilnehmer",
+                  "text": "Ich bin doch beim Thema! Es geht mir darum, dass die Lehrkräfte endlich ernst genommen werden.",
+                  "translation": {
+                    "en": "But I am on topic! My point is that teachers should finally be taken seriously.",
+                    "fr": "Mais je suis dans le sujet ! Ce que je veux, c’est que les enseignants soient enfin pris au sérieux."
+                  },
+                  "note": {
+                    "en": "Now his real concern becomes clear. The leader can take it up.",
+                    "fr": "Sa vraie préoccupation apparaît. L’animatrice peut la reprendre.",
+                    "de": "Jetzt wird sein eigentliches Anliegen deutlich. Die Leiterin kann es aufgreifen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "leiterin",
+                  "text": "Ich verstehe Ihr Anliegen, möchte aber jetzt anderen das Wort geben. Es gibt noch drei Wortmeldungen.",
+                  "translation": {
+                    "en": "I understand your concern, but I’d now like to let others speak. There are three more requests to speak.",
+                    "fr": "Je comprends votre préoccupation, mais je voudrais maintenant donner la parole à d’autres. Il y a encore trois demandes de parole."
+                  },
+                  "note": {
+                    "en": "The key pattern: recognition first, then the limit with aber. The subject ich is not repeated.",
+                    "fr": "Le schéma clé : d’abord la reconnaissance, puis la limite avec aber. Le sujet ich n’est pas répété.",
+                    "de": "Das Grundmuster: erst Anerkennung, dann die Grenze mit aber. Das Subjekt ich wird nicht wiederholt."
+                  },
+                  "expressionIds": ["anliegen", "wort-geben"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "teilnehmer",
+                  "text": "Gut, aber wenigstens die Finanzierung der letzten Reform müssten wir noch im Einzelnen durchgehen.",
+                  "translation": {
+                    "en": "Fine, but we really ought to go through at least the funding of the last reform in detail.",
+                    "fr": "Bon, mais il faudrait au moins passer en revue en détail le financement de la dernière réforme."
+                  },
+                  "note": {
+                    "en": "Im Einzelnen means in detail; Einzelnen has a capital letter here.",
+                    "fr": "Im Einzelnen signifie en détail ; Einzelnen prend ici une majuscule.",
+                    "de": "Im Einzelnen heißt im Detail; Einzelnen wird hier großgeschrieben."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "leiterin",
+                  "text": "Das würde den Rahmen sprengen. Ich notiere den Punkt aber gern für die Schlussrunde.",
+                  "translation": {
+                    "en": "That would go beyond the scope. But I’ll gladly note the point down for the closing round.",
+                    "fr": "Cela dépasserait le cadre. Mais je note volontiers ce point pour le tour de table final."
+                  },
+                  "note": {
+                    "en": "A no to the topic, followed by an offer: this way he does not feel dismissed.",
+                    "fr": "Un non au sujet, suivi d’une proposition : ainsi, il ne se sent pas rejeté.",
+                    "de": "Ein Nein zum Thema, dann ein Angebot: So fühlt er sich nicht abgewiesen."
+                  },
+                  "expressionIds": ["rahmen"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "teilnehmer",
+                  "text": "Und dass man meinen Antrag auf Fördermittel abgelehnt hat, darüber redet hier auch keiner!",
+                  "translation": {
+                    "en": "And the fact that my application for funding was turned down, nobody here is talking about that either!",
+                    "fr": "Et le fait qu’on ait rejeté ma demande de subvention, personne n’en parle ici non plus !"
+                  },
+                  "note": {
+                    "en": "The matter becomes personal. It does not belong in front of the group.",
+                    "fr": "L’affaire devient personnelle. Elle n’a pas sa place devant le groupe.",
+                    "de": "Die Sache wird persönlich. Sie gehört nicht vor die Gruppe."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "leiterin",
+                  "text": "Das klären wir gern unter vier Augen. Haben Sie in der Pause kurz Zeit?",
+                  "translation": {
+                    "en": "We can gladly sort that out in private. Do you have a moment during the break?",
+                    "fr": "Nous réglerons cela volontiers en tête-à-tête. Avez-vous un moment pendant la pause ?"
+                  },
+                  "note": {
+                    "en": "A concrete time makes the offer credible.",
+                    "fr": "Un moment précis rend la proposition crédible.",
+                    "de": "Ein konkreter Zeitpunkt macht das Angebot glaubwürdig."
+                  },
+                  "expressionIds": ["vier-augen"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "teilnehmer",
+                  "text": "Einverstanden. Dann halte ich mich jetzt erst einmal zurück.",
+                  "translation": {
+                    "en": "Agreed. Then I’ll hold back for now.",
+                    "fr": "D’accord. Alors je me mets en retrait pour le moment."
+                  },
+                  "note": {
+                    "en": "Sich zurückhalten: to hold back. He can give way without losing face.",
+                    "fr": "Sich zurückhalten : se retenir, rester en retrait. Il peut céder sans perdre la face.",
+                    "de": "Sich zurückhalten: sich bremsen. Er kann nachgeben, ohne das Gesicht zu verlieren."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "leiterin",
+                  "text": "Vielen Dank, das weiß ich zu schätzen. Frau Yilmaz, Sie hatten das Wort.",
+                  "translation": {
+                    "en": "Thank you very much, I appreciate that. Ms Yilmaz, you had the floor.",
+                    "fr": "Merci beaucoup, j’y suis sensible. Madame Yilmaz, vous aviez la parole."
+                  },
+                  "note": {
+                    "en": "Etwas zu schätzen wissen: to appreciate something. She rewards his restraint and moves on.",
+                    "fr": "Etwas zu schätzen wissen : apprécier quelque chose. Elle salue sa retenue et poursuit.",
+                    "de": "Etwas zu schätzen wissen: etwas anerkennen. Sie würdigt seine Zurückhaltung und macht weiter."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "unterbrechen",
+                  "answerExplanation": {
+                    "en": "Unterbrechen means to interrupt; the question with darf keeps it polite.",
+                    "fr": "Unterbrechen signifie interrompre ; la question avec darf reste polie.",
+                    "de": "Unterbrechen heißt, jemandes Rede anzuhalten; die Frage mit darf bleibt höflich."
+                  }
+                },
+                {
+                  "id": "anliegen",
+                  "answerExplanation": {
+                    "en": "Das Anliegen is what matters to someone, their concern.",
+                    "fr": "Das Anliegen est ce qui tient à cœur à quelqu’un.",
+                    "de": "Das Anliegen ist das, was jemandem wichtig ist."
+                  }
+                },
+                {
+                  "id": "wort-geben",
+                  "answerExplanation": {
+                    "en": "Jemandem das Wort geben: to let someone speak.",
+                    "fr": "Jemandem das Wort geben : donner la parole à quelqu’un.",
+                    "de": "Jemandem das Wort geben: jemanden sprechen lassen."
+                  }
+                },
+                {
+                  "id": "zurueckkommen",
+                  "answerExplanation": {
+                    "en": "Auf jemanden zurückkommen: to come back to someone later.",
+                    "fr": "Auf jemanden zurückkommen : revenir vers quelqu’un plus tard.",
+                    "de": "Auf jemanden zurückkommen: sich ihm später wieder zuwenden."
+                  }
+                },
+                {
+                  "id": "rahmen",
+                  "answerExplanation": {
+                    "en": "Den Rahmen sprengen: to be too much for the time or scope available.",
+                    "fr": "Den Rahmen sprengen : être trop vaste pour le temps ou le cadre prévu.",
+                    "de": "Den Rahmen sprengen: für die Zeit oder den Umfang zu viel sein."
+                  }
+                },
+                {
+                  "id": "vier-augen",
+                  "answerExplanation": {
+                    "en": "Unter vier Augen: two people, four eyes, so in private.",
+                    "fr": "Unter vier Augen : deux personnes, quatre yeux, donc en tête-à-tête.",
+                    "de": "Unter vier Augen: zwei Menschen, vier Augen, also nur zu zweit."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "wortmeldung",
+                  "answerExplanation": {
+                    "en": "From sich zu Wort melden: to ask to speak.",
+                    "fr": "De sich zu Wort melden : demander la parole.",
+                    "de": "Von sich zu Wort melden: zeigen, dass man sprechen möchte."
+                  }
+                },
+                {
+                  "id": "zwischenruf",
+                  "answerExplanation": {
+                    "en": "Zwischen (between) + Ruf (call): something called out in the middle of a speech.",
+                    "fr": "Zwischen (entre) + Ruf (cri) : ce qu’on lance au milieu d’un discours.",
+                    "de": "Zwischen + Ruf: etwas, das man mitten in eine Rede ruft."
+                  }
+                },
+                {
+                  "id": "plenum",
+                  "answerExplanation": {
+                    "en": "Im Plenum: with everyone together.",
+                    "fr": "Im Plenum : tous ensemble.",
+                    "de": "Im Plenum: mit allen zusammen."
+                  }
+                },
+                {
+                  "id": "exkurs",
+                  "answerExplanation": {
+                    "en": "Der Exkurs leaves the main topic for a while.",
+                    "fr": "Der Exkurs quitte un moment le sujet principal.",
+                    "de": "Der Exkurs verlässt für eine Weile das Hauptthema."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["wortmeldung", "zwischenruf", "plenum", "exkurs"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "unterbrechen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "… und viertens, da muss ich etwas weiter ausholen, fehlt uns seit Jahren jede Unterstützung, und fünftens …"
+              },
+              "roleId": "leiterin",
+              "before": "Verzeihung, Herr Brandt.",
+              "after": "Nur für eine Zwischenfrage, dann dürfen Sie zu Ende sprechen.",
+              "choiceExpressionIds": ["zurueckkommen", "unterbrechen", "rahmen", "vier-augen"],
+              "answerExplanation": {
+                "en": "Nur für eine Zwischenfrage explains a short interruption; afterwards he may go on.",
+                "fr": "Nur für eine Zwischenfrage explique une brève interruption ; ensuite, il peut continuer.",
+                "de": "Nur für eine Zwischenfrage erklärt eine kurze Unterbrechung; danach darf er weitersprechen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "anliegen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ich will doch nur, dass die Praxis hier nicht zu kurz kommt!"
+              },
+              "roleId": "leiterin",
+              "before": "",
+              "after": "und teile es sogar, aber zuerst brauchen wir die theoretische Grundlage.",
+              "choiceExpressionIds": ["rahmen", "zurueckkommen", "anliegen", "wort-geben"],
+              "answerExplanation": {
+                "en": "Teile es needs ich as its subject, and es refers to das Anliegen.",
+                "fr": "Teile es a besoin du sujet ich, et es renvoie à das Anliegen.",
+                "de": "Teile es braucht das Subjekt ich, und es bezieht sich auf das Anliegen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "wort-geben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ich hätte dazu noch drei Anmerkungen."
+              },
+              "roleId": "leiterin",
+              "before": "Ich möchte jetzt erst einmal",
+              "after": ". Frau Yilmaz und Herr Okafor melden sich schon lange.",
+              "choiceExpressionIds": ["wort-geben", "anliegen", "rahmen", "unterbrechen"],
+              "answerExplanation": {
+                "en": "Möchte needs an infinitive at the end: geben. The two others have been waiting.",
+                "fr": "Möchte demande un infinitif à la fin : geben. Les deux autres attendent.",
+                "de": "Möchte verlangt am Ende einen Infinitiv: geben. Die beiden anderen warten schon."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "zurueckkommen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Aber ich melde mich doch schon die ganze Zeit!"
+              },
+              "roleId": "leiterin",
+              "before": "Das habe ich gesehen, Herr Brandt.",
+              "after": "Vor Ihnen ist nur noch Frau Yilmaz an der Reihe.",
+              "choiceExpressionIds": ["vier-augen", "unterbrechen", "wort-geben", "zurueckkommen"],
+              "answerExplanation": {
+                "en": "He is next but one, so she promises to come back to him shortly.",
+                "fr": "Il ne reste qu’une personne avant lui : elle promet donc de revenir vers lui très vite.",
+                "de": "Nur noch eine Person ist vor ihm dran, also sagt sie ihm das Wort für gleich zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "rahmen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Dann sollten wir jetzt die gesamte Geschichte der Schulreformen seit 1945 durchgehen!"
+              },
+              "roleId": "leiterin",
+              "before": "So spannend das wäre:",
+              "after": "Wir haben nur noch zwanzig Minuten.",
+              "choiceExpressionIds": ["anliegen", "rahmen", "unterbrechen", "wort-geben"],
+              "answerExplanation": {
+                "en": "Only twenty minutes are left, so the topic is far too big.",
+                "fr": "Il ne reste que vingt minutes : le sujet est bien trop vaste.",
+                "de": "Es bleiben nur zwanzig Minuten, das Thema ist also viel zu groß."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "vier-augen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Und warum wurde ausgerechnet mein Projekt abgelehnt?"
+              },
+              "roleId": "leiterin",
+              "before": "Das betrifft nur Sie persönlich.",
+              "after": "Kommen Sie nach dem Seminar zu mir, hier im Plenum möchte ich nicht darüber sprechen.",
+              "choiceExpressionIds": ["unterbrechen", "wort-geben", "vier-augen", "zurueckkommen"],
+              "answerExplanation": {
+                "en": "She does not want to discuss it in front of everyone, so she offers a private talk.",
+                "fr": "Elle ne veut pas en parler devant tout le monde : elle propose donc un tête-à-tête.",
+                "de": "Sie möchte nicht vor allen darüber sprechen, also bietet sie ein Gespräch zu zweit an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "unterbrechen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigen Sie, Herr Brandt," },
+                { "tokenId": "t2", "text": "darf" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "kurz" },
+                { "tokenId": "t6", "text": "unterbrechen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In the question the verb darf comes before ich; the infinitive stands at the end.",
+                "fr": "Dans la question, le verbe darf précède ich ; l’infinitif est à la fin.",
+                "de": "In der Frage steht das Verb darf vor ich, der Infinitiv am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "anliegen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "verstehe" },
+                { "tokenId": "t3", "text": "Ihr Anliegen," },
+                { "tokenId": "t4", "text": "würde aber gern" },
+                { "tokenId": "t5", "text": "beim Thema" },
+                { "tokenId": "t6", "text": "bleiben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Recognition first, then the limit. Ich also counts for würde and is not repeated.",
+                "fr": "D’abord la reconnaissance, puis la limite. Ich vaut aussi pour würde et n’est pas répété.",
+                "de": "Erst die Anerkennung, dann die Grenze. Ich gilt auch für würde und wird nicht wiederholt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "wort-geben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bevor wir fortfahren," },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "anderen das" },
+                { "tokenId": "t5", "text": "Wort" },
+                { "tokenId": "t6", "text": "geben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After the bevor clause the verb möchte comes directly, then the subject.",
+                "fr": "Après la subordonnée avec bevor vient directement le verbe möchte, puis le sujet.",
+                "de": "Nach dem Nebensatz mit bevor folgt direkt das Verb möchte, dann das Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "zurueckkommen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Einen Augenblick noch," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "komme" },
+                { "tokenId": "t4", "text": "gleich auf" },
+                { "tokenId": "t5", "text": "Sie" },
+                { "tokenId": "t6", "text": "zurück." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Zurückkommen is separable: zurück goes to the end.",
+                "fr": "Zurückkommen est séparable : zurück va à la fin.",
+                "de": "Zurückkommen ist trennbar: zurück steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "rahmen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "So reizvoll" },
+                { "tokenId": "t2", "text": "die Debatte" },
+                { "tokenId": "t3", "text": "auch ist," },
+                { "tokenId": "t4", "text": "das würde" },
+                { "tokenId": "t5", "text": "den Rahmen" },
+                { "tokenId": "t6", "text": "sprengen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "So reizvoll … auch ist concedes something; the main clause then starts anew with das würde.",
+                "fr": "So reizvoll … auch ist fait une concession ; la principale recommence ensuite avec das würde.",
+                "de": "So reizvoll … auch ist räumt etwas ein; der Hauptsatz setzt danach mit das würde neu ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "vier-augen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bitte nicht im Plenum:" },
+                { "tokenId": "t2", "text": "Das" },
+                { "tokenId": "t3", "text": "klären" },
+                { "tokenId": "t4", "text": "wir" },
+                { "tokenId": "t5", "text": "gern unter" },
+                { "tokenId": "t6", "text": "vier" },
+                { "tokenId": "t7", "text": "Augen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Das stands first, so the verb klären comes before wir.",
+                "fr": "Das est en première position, donc le verbe klären précède wir.",
+                "de": "Das steht am Anfang, deshalb kommt das Verb klären vor wir."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits and embarrasses nobody.",
+            "fr": "Écoute, puis choisis la réponse qui convient et ne met personne dans l’embarras.",
+            "de": "Hör zu und wähle dann die Antwort, die passt und niemanden bloßstellt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "unterbrechen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "… und sechstens war das schon 1998 so, als ich an meiner ersten Schule war, denn damals …"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Reden Sie eigentlich immer so viel?" },
+                {
+                  "optionId": "o2",
+                  "text": "Herr Brandt, darf ich Sie kurz unterbrechen? Ich möchte Ihren ersten Punkt aufgreifen."
+                },
+                { "optionId": "o3", "text": "Möchten Sie vielleicht auch einmal etwas sagen?" },
+                {
+                  "optionId": "o4",
+                  "text": "Ihre alten Geschichten will hier wirklich niemand hören."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She stops him politely and takes up one of his points. The other replies hurt him or ignore that he is talking.",
+                "fr": "Elle l’arrête poliment et reprend un de ses points. Les autres réponses le blessent ou ignorent qu’il parle.",
+                "de": "Sie stoppt ihn höflich und greift einen seiner Punkte auf. Die anderen Antworten verletzen ihn oder übersehen, dass er gerade spricht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits and embarrasses nobody.",
+            "fr": "Écoute, puis choisis la réponse qui convient et ne met personne dans l’embarras.",
+            "de": "Hör zu und wähle dann die Antwort, die passt und niemanden bloßstellt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "anliegen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Mir geht es doch nur darum, dass auch die kleinen Schulen gehört werden!"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Es geht Ihnen doch immer nur um sich selbst." },
+                { "optionId": "o2", "text": "Das interessiert hier außer Ihnen niemanden." },
+                {
+                  "optionId": "o3",
+                  "text": "Dann sind wir uns ja einig, dass kleine Schulen unwichtig sind."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Ich verstehe Ihr Anliegen und nehme den Punkt in unsere Liste auf."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She acknowledges the concern and does something with it. The others attack him or twist his words.",
+                "fr": "Elle reconnaît sa préoccupation et en fait quelque chose. Les autres réponses l’attaquent ou déforment ses propos.",
+                "de": "Sie erkennt das Anliegen an und hält es fest. Die anderen Antworten greifen ihn an oder verdrehen seine Worte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits and embarrasses nobody.",
+            "fr": "Écoute, puis choisis la réponse qui convient et ne met personne dans l’embarras.",
+            "de": "Hör zu und wähle dann die Antwort, die passt und niemanden bloßstellt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "wort-geben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Dazu möchte ich noch etwas sagen, und danach habe ich noch eine Frage!"
+              },
+              "roleId": "leiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ihre Frage merke ich mir, ich möchte aber zuerst anderen das Wort geben."
+                },
+                { "optionId": "o2", "text": "Schade, dass Sie nichts dazu sagen möchten." },
+                { "optionId": "o3", "text": "Können Sie nicht einmal fünf Minuten still sein?" },
+                { "optionId": "o4", "text": "Sie haben hier schon mehr als genug geredet." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She keeps his question in mind and gives the group priority. The others rebuke him or miss what he said.",
+                "fr": "Elle retient sa question et donne la priorité au groupe. Les autres réponses le réprimandent ou passent à côté de ses propos.",
+                "de": "Sie merkt sich seine Frage und gibt der Gruppe Vorrang. Die anderen Antworten weisen ihn zurecht oder gehen an seiner Aussage vorbei."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits and embarrasses nobody.",
+            "fr": "Écoute, puis choisis la réponse qui convient et ne met personne dans l’embarras.",
+            "de": "Hör zu und wähle dann die Antwort, die passt und niemanden bloßstellt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "zurueckkommen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ich weiß, Frau Yilmaz spricht noch, aber darf ich schnell etwas ergänzen?"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Typisch, Sie können einfach nicht warten." },
+                { "optionId": "o2", "text": "Natürlich, Frau Yilmaz redet ohnehin zu lange." },
+                {
+                  "optionId": "o3",
+                  "text": "Lassen Sie uns Frau Yilmaz noch zuhören, ich komme gleich auf Sie zurück."
+                },
+                { "optionId": "o4", "text": "Frau Yilmaz ist heute leider gar nicht da." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She protects Ms Yilmaz’s turn and promises him his own. The others embarrass someone or contradict the situation.",
+                "fr": "Elle protège la parole de Madame Yilmaz et lui promet la sienne. Les autres réponses humilient quelqu’un ou contredisent la situation.",
+                "de": "Sie schützt den Beitrag von Frau Yilmaz und sagt ihm seinen eigenen zu. Die anderen Antworten stellen jemanden bloß oder widersprechen der Situation."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits and embarrasses nobody.",
+            "fr": "Écoute, puis choisis la réponse qui convient et ne met personne dans l’embarras.",
+            "de": "Hör zu und wähle dann die Antwort, die passt und niemanden bloßstellt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "rahmen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Könnten wir nicht noch schnell die Lehrpläne aller sechzehn Bundesländer vergleichen?"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Auf so eine Idee können auch nur Sie kommen." },
+                {
+                  "optionId": "o2",
+                  "text": "Das würde den Rahmen sprengen, aber ich schicke Ihnen gern eine Übersicht."
+                },
+                { "optionId": "o3", "text": "Haben Sie überhaupt verstanden, worum es hier geht?" },
+                {
+                  "optionId": "o4",
+                  "text": "Schön, dass Sie Vergleiche genauso überflüssig finden wie ich."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She declines because of the scope and offers a substitute. The others mock him or claim the opposite of what he said.",
+                "fr": "Elle refuse à cause du cadre et propose une solution de rechange. Les autres réponses se moquent de lui ou affirment le contraire de ses propos.",
+                "de": "Sie lehnt wegen des Umfangs ab und bietet Ersatz an. Die anderen Antworten machen ihn lächerlich oder behaupten das Gegenteil seiner Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits and embarrasses nobody.",
+            "fr": "Écoute, puis choisis la réponse qui convient et ne met personne dans l’embarras.",
+            "de": "Hör zu und wähle dann die Antwort, die passt und niemanden bloßstellt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "vier-augen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Und was ist mit dem Streit zwischen mir und der Schulleitung? Dazu sagen Sie gar nichts!"
+              },
+              "roleId": "leiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Erzählen Sie doch bitte allen, was Sie falsch gemacht haben."
+                },
+                { "optionId": "o2", "text": "Kein Wunder, dass Sie mit allen Streit haben." },
+                {
+                  "optionId": "o3",
+                  "text": "Schön, dass Sie sich mit der Schulleitung so gut verstehen."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Das ist eine persönliche Angelegenheit. Das klären wir gern unter vier Augen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "A personal conflict belongs in a private talk. The others expose him or contradict what he said.",
+                "fr": "Un conflit personnel se règle en privé. Les autres réponses l’exposent devant tous ou contredisent ses propos.",
+                "de": "Ein persönlicher Konflikt gehört in ein Gespräch zu zweit. Die anderen Antworten stellen ihn bloß oder widersprechen seiner Aussage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-wortmeldung",
+              "wordId": "wortmeldung",
+              "prompt": {
+                "en": "request to speak, for example by raising your hand (Wortm…)",
+                "fr": "demande de parole, par exemple en levant la main (Wortm…)"
+              },
+              "accepted": { "answers": ["die Wortmeldung"] },
+              "answerExplanation": {
+                "en": "Feminine noun in -ung: die Wortmeldung.",
+                "fr": "Nom féminin en -ung : die Wortmeldung.",
+                "de": "Feminines Nomen auf -ung: die Wortmeldung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zwischenruf",
+              "wordId": "zwischenruf",
+              "prompt": {
+                "en": "interjection, called out while someone else is speaking (Zwischenr…)",
+                "fr": "interruption lancée à voix haute pendant que quelqu’un parle (Zwischenr…)"
+              },
+              "accepted": { "answers": ["der Zwischenruf"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Ruf: der Zwischenruf.",
+                "fr": "Nom masculin, comme der Ruf : der Zwischenruf.",
+                "de": "Maskulines Nomen, wie der Ruf: der Zwischenruf."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-plenum",
+              "wordId": "plenum",
+              "prompt": {
+                "en": "whole group, as opposed to small groups (Ple…)",
+                "fr": "grand groupe, par opposition aux petits groupes (Ple…)"
+              },
+              "accepted": { "answers": ["das Plenum"] },
+              "answerExplanation": {
+                "en": "Neuter noun from Latin: das Plenum.",
+                "fr": "Nom neutre venu du latin : das Plenum.",
+                "de": "Neutrales Nomen aus dem Lateinischen: das Plenum."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-exkurs",
+              "wordId": "exkurs",
+              "prompt": {
+                "en": "digression from the main topic (Exk…)",
+                "fr": "digression hors du sujet principal (Exk…)"
+              },
+              "accepted": { "answers": ["der Exkurs"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Kurs: der Exkurs.",
+                "fr": "Nom masculin, comme der Kurs : der Exkurs.",
+                "de": "Maskulines Nomen, wie der Kurs: der Exkurs."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "anliegen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ohne mehr Personal ist das doch alles sinnlos!"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich verstehe" },
+                { "tokenId": "t2", "text": "Ihr" },
+                { "tokenId": "t3", "text": "Anliegen," },
+                { "tokenId": "t4", "text": "möchte aber" },
+                { "tokenId": "t5", "text": "beim heutigen" },
+                { "tokenId": "t6", "text": "Thema bleiben." },
+                { "tokenId": "t7", "text": "Ihren" },
+                { "tokenId": "t8", "text": "Ihrem" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Das Anliegen is neuter; in the accusative it is Ihr Anliegen.",
+                "fr": "Das Anliegen est neutre ; à l’accusatif, on dit Ihr Anliegen.",
+                "de": "Das Anliegen ist ein Neutrum; im Akkusativ heißt es Ihr Anliegen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "wort-geben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ich bin aber noch lange nicht fertig!"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Trotzdem möchte" },
+                { "tokenId": "t2", "text": "ich jetzt" },
+                { "tokenId": "t3", "text": "anderen das" },
+                { "tokenId": "t4", "text": "Wort" },
+                { "tokenId": "t5", "text": "geben." },
+                { "tokenId": "t6", "text": "andere das" },
+                { "tokenId": "t7", "text": "gegeben." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Geben takes the dative for the person: anderen. After möchte the infinitive geben is needed.",
+                "fr": "Avec geben, la personne est au datif : anderen. Après möchte, il faut l’infinitif geben.",
+                "de": "Bei geben steht die Person im Dativ: anderen. Nach möchte folgt der Infinitiv geben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "rahmen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Lassen Sie uns doch auch noch alle früheren Reformen besprechen!"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich fürchte, das" },
+                { "tokenId": "t2", "text": "würde" },
+                { "tokenId": "t3", "text": "den" },
+                { "tokenId": "t4", "text": "Rahmen" },
+                { "tokenId": "t5", "text": "sprengen." },
+                { "tokenId": "t6", "text": "dem" },
+                { "tokenId": "t7", "text": "springen." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Sprengen (to burst something) takes the accusative: den Rahmen. Springen means to jump.",
+                "fr": "Sprengen (faire éclater) demande l’accusatif : den Rahmen. Springen signifie sauter.",
+                "de": "Sprengen verlangt den Akkusativ: den Rahmen. Springen bedeutet etwas anderes, nämlich hüpfen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "unterbrechen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "… und dann kam auch noch die nächste Reform, und die war, ehrlich gesagt, …"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Verzeihen Sie, darf" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "Sie kurz" },
+                { "tokenId": "t4", "text": "unterbrechen?" },
+                { "tokenId": "t5", "text": "Ihnen kurz" },
+                { "tokenId": "t6", "text": "unterbrochen?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Unterbrechen takes the accusative: Sie. After darf the infinitive is needed.",
+                "fr": "Unterbrechen demande l’accusatif : Sie. Après darf, il faut l’infinitif.",
+                "de": "Unterbrechen verlangt den Akkusativ: Sie. Nach darf steht der Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "teilnehmer",
+                  "before": "Da muss ich gleich widersprechen. Diese Methode haben wir vor zehn Jahren ausprobiert, und …",
+                  "translation": {
+                    "en": "I have to disagree right away. We tried this method ten years ago, and …",
+                    "fr": "Là, je dois tout de suite vous contredire. Nous avons essayé cette méthode il y a dix ans, et …"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "leiterin",
+                  "before": "Herr Brandt,",
+                  "translation": {
+                    "en": "Mr Brandt, may I interrupt you for a moment? Ms Yilmaz was still in mid-sentence.",
+                    "fr": "Monsieur Brandt, puis-je vous interrompre un instant ? Madame Yilmaz était encore au milieu de sa phrase."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "unterbrechen",
+                    "accepted": {
+                      "answers": [
+                        "darf ich Sie kurz unterbrechen",
+                        "dürfte ich Sie kurz unterbrechen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She stops him with a polite question: darf ich Sie kurz unterbrechen? Dürfte is even more polite.",
+                      "fr": "Elle l’arrête par une question polie : darf ich Sie kurz unterbrechen ? Dürfte est encore plus poli.",
+                      "de": "Sie stoppt ihn mit einer höflichen Frage: darf ich Sie kurz unterbrechen? Dürfte klingt noch höflicher."
+                    }
+                  },
+                  "after": "? Frau Yilmaz war noch mitten im Satz. (dürfen, kurz, unterbrechen)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "teilnehmer",
+                  "before": "Das war mir nicht bewusst. Aber meine Erfahrung ist dazu doch wirklich wichtig!",
+                  "translation": {
+                    "en": "I wasn’t aware of that. But my experience really is important here!",
+                    "fr": "Je ne m’en étais pas rendu compte. Mais mon expérience est vraiment importante sur ce point !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "leiterin",
+                  "before": "Das ist sie auch.",
+                  "translation": {
+                    "en": "Indeed it is. I’ll come back to you in a moment. First we’ll hear Ms Yilmaz.",
+                    "fr": "Elle l’est, en effet. Je reviens vers vous dans un instant. Écoutons d’abord Madame Yilmaz."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "zurueckkommen",
+                    "accepted": {
+                      "answers": [
+                        "Ich komme gleich auf Sie zurück",
+                        "Gleich komme ich auf Sie zurück",
+                        "Ich werde gleich auf Sie zurückkommen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She promises him a turn: Ich komme gleich auf Sie zurück.",
+                      "fr": "Elle lui promet la parole : Ich komme gleich auf Sie zurück.",
+                      "de": "Sie sagt ihm das Wort für später zu: Ich komme gleich auf Sie zurück."
+                    }
+                  },
+                  "after": ". Zuerst hören wir Frau Yilmaz. (gleich, auf, zurückkommen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "teilnehmer",
+                  "before": "In Ordnung. Ich befürchte nur, dass die schwächeren Schüler auf der Strecke bleiben.",
+                  "translation": {
+                    "en": "All right. I’m just afraid that the weaker pupils will be left behind.",
+                    "fr": "D’accord. Je crains seulement que les élèves les plus faibles soient laissés pour compte."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "leiterin",
+                  "before": "",
+                  "translation": {
+                    "en": "I understand your concern, and we’ll talk about it at length this afternoon.",
+                    "fr": "Je comprends votre préoccupation, et nous en parlerons longuement cet après-midi."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "anliegen",
+                    "accepted": {
+                      "answers": [
+                        "Ich verstehe Ihr Anliegen",
+                        "Ihr Anliegen verstehe ich",
+                        "Ich kann Ihr Anliegen verstehen",
+                        "Ihr Anliegen kann ich verstehen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She acknowledges his concern before she postpones it: Ich verstehe Ihr Anliegen.",
+                      "fr": "Elle reconnaît sa préoccupation avant de la reporter : Ich verstehe Ihr Anliegen.",
+                      "de": "Sie erkennt sein Anliegen an, bevor sie es verschiebt: Ich verstehe Ihr Anliegen."
+                    }
+                  },
+                  "after": ", und wir sprechen heute Nachmittag ausführlich darüber. (verstehen, Anliegen)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "teilnehmer",
+                  "before": "Könnten wir dann auch sämtliche Studien der letzten dreißig Jahre durchgehen?",
+                  "translation": {
+                    "en": "Could we then also go through all the studies from the last thirty years?",
+                    "fr": "Pourrions-nous alors aussi passer en revue toutes les études des trente dernières années ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "leiterin",
+                  "before": "",
+                  "translation": {
+                    "en": "That would go beyond the scope. You’ll find a selection in the accompanying booklet.",
+                    "fr": "Cela dépasserait le cadre. Vous en trouverez une sélection dans le livret d’accompagnement."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "rahmen",
+                    "accepted": {
+                      "answers": [
+                        "Das würde den Rahmen sprengen",
+                        "Dies würde den Rahmen sprengen",
+                        "Das würde unseren Rahmen sprengen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Thirty years of studies are too much for one seminar: Das würde den Rahmen sprengen.",
+                      "fr": "Trente ans d’études, c’est trop pour un séminaire : Das würde den Rahmen sprengen.",
+                      "de": "Studien aus dreißig Jahren sind zu viel für ein Seminar: Das würde den Rahmen sprengen."
+                    }
+                  },
+                  "after": ". Eine Auswahl finden Sie im Begleitheft. (würde, Rahmen, sprengen)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "teilnehmer",
+                  "before": "Schade. Und warum hat mir Ihr Institut den Zuschuss gestrichen?",
+                  "translation": {
+                    "en": "Pity. And why did your institute cut my grant?",
+                    "fr": "Dommage. Et pourquoi votre institut m’a-t-il supprimé la subvention ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "leiterin",
+                  "before": "",
+                  "translation": {
+                    "en": "We can gladly sort that out in private. Would after the seminar suit you?",
+                    "fr": "Nous réglerons cela volontiers en tête-à-tête. Après le séminaire, cela vous convient-il ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "vier-augen",
+                    "accepted": {
+                      "answers": [
+                        "Das klären wir gern unter vier Augen",
+                        "Das klären wir gerne unter vier Augen",
+                        "Das können wir gern unter vier Augen klären",
+                        "Das können wir gerne unter vier Augen klären"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The grant is a personal matter: Das klären wir gern unter vier Augen. Gern and gerne are both correct.",
+                      "fr": "La subvention est une affaire personnelle : Das klären wir gern unter vier Augen. Gern et gerne sont tous deux corrects.",
+                      "de": "Der Zuschuss ist eine persönliche Sache: Das klären wir gern unter vier Augen. Gern und gerne sind beide richtig."
+                    }
+                  },
+                  "after": ". Passt es Ihnen nach dem Seminar? (Das …, klären, gern, vier Augen)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "teilnehmer",
+                  "before": "Ja, das passt mir gut. Dann höre ich jetzt erst einmal zu.",
+                  "translation": {
+                    "en": "Yes, that suits me fine. Then I’ll just listen for now.",
+                    "fr": "Oui, cela me convient bien. Alors, pour l’instant, j’écoute."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "leiterin",
+                  "before": "Danke. Ich möchte nun",
+                  "translation": {
+                    "en": "Thank you. I would now like to let others speak. Who would like to start?",
+                    "fr": "Merci. Je voudrais maintenant donner la parole à d’autres. Qui veut commencer ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "wort-geben",
+                    "accepted": {
+                      "answers": [
+                        "anderen das Wort geben",
+                        "das Wort anderen geben",
+                        "das Wort an andere geben"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "With geben the person is in the dative: anderen das Wort geben. With an it is accusative: an andere.",
+                      "fr": "Avec geben, la personne est au datif : anderen das Wort geben. Avec an, c’est l’accusatif : an andere.",
+                      "de": "Bei geben steht die Person im Dativ: anderen das Wort geben. Mit an folgt hier der Akkusativ: an andere."
+                    }
+                  },
+                  "after": ". Wer möchte anfangen? (andere, Wort, geben)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1688 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-ghostwriting-a-speech",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Dans votre bouche : écrire le discours d’un autre",
+  "objective": {
+    "en": "Write a speech for someone else in their own voice, suited to their position and audience, and leave them passages to make their own.",
+    "fr": "Rédiger un discours pour une autre personne en épousant sa voix, son statut et son public, et lui laisser des passages à adapter.",
+    "de": "Für eine andere Person eine Rede schreiben, die zu ihrer Stimme, ihrer Stellung und ihrem Publikum passt, und ihr Stellen zum Anpassen lassen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:10:04.934Z",
+    "inputHashes": {
+      "outline": "9d44d0aec64381e9988d3109e92a5a7d693811427bc762125a480e3020c6be6f",
+      "brief": "5be63eb8d178378b821d30ada13ce08a77d17987217296c123749f50fed77aaa"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["auditoire", "tournure", "accroche", "chute"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "dans-votre-bouche",
+                "votre-fonction",
+                "tel-auditoire",
+                "laisse-un-blanc",
+                "libre-a-vous",
+                "vois-mal-dire",
+                "premier-jour"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "directeur",
+                  "text": "Alors, ce discours pour les cinquante ans de la maison, où en est-on ?",
+                  "translation": {
+                    "en": "So, this speech for the firm’s fiftieth anniversary, how is it coming along?",
+                    "de": "Also, die Rede zum fünfzigjährigen Bestehen des Hauses: Wie weit sind wir?"
+                  },
+                  "note": {
+                    "en": "La maison is an affectionate way of referring to one’s own company.",
+                    "fr": "La maison désigne ici l’entreprise, avec une nuance d’attachement.",
+                    "de": "La maison bezeichnet hier die eigene Firma, mit einem Ton von Verbundenheit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "plume",
+                  "text": "Voici une première version. J’ai repris vos phrases courtes et vos silences : c’est vous qu’on doit entendre.",
+                  "translation": {
+                    "en": "Here is a first draft. I’ve kept your short sentences and your pauses: you are the one people should hear.",
+                    "de": "Hier ist eine erste Fassung. Ich habe Ihre kurzen Sätze und Ihre Pausen übernommen: Sie soll man hören."
+                  },
+                  "note": {
+                    "en": "She imitates his rhythm as well as his vocabulary: that is what taking on a voice means.",
+                    "fr": "Elle imite son rythme autant que son vocabulaire : c’est cela, épouser une voix.",
+                    "de": "Sie ahmt seinen Rhythmus ebenso nach wie seinen Wortschatz: So übernimmt man eine Stimme."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "directeur",
+                  "text": "Voyons… « Notre résilience collective » ? Je me vois mal dire une chose pareille.",
+                  "translation": {
+                    "en": "Let’s see… ‘Our collective resilience’? I can’t really see myself saying something like that.",
+                    "de": "Mal sehen … „Unsere kollektive Resilienz“? Ich kann mir schlecht vorstellen, so etwas zu sagen."
+                  },
+                  "note": {
+                    "en": "He rejects the phrase without attacking the person who wrote it.",
+                    "fr": "Il écarte la formule sans attaquer celle qui l’a écrite.",
+                    "de": "Er lehnt die Formulierung ab, ohne die Verfasserin anzugreifen."
+                  },
+                  "expressionIds": ["vois-mal-dire"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "plume",
+                  "text": "Vous avez raison : dans votre bouche, cela sonnerait faux. Mettons plutôt « On a tenu bon ».",
+                  "translation": {
+                    "en": "You’re right: coming from you, it would ring false. Let’s put ‘We held on’ instead.",
+                    "de": "Sie haben recht: Aus Ihrem Mund würde das unecht klingen. Schreiben wir lieber: „Wir haben durchgehalten“."
+                  },
+                  "note": {
+                    "en": "She replaces an abstract noun with a simple verb and the everyday on.",
+                    "fr": "Elle remplace un nom abstrait par un verbe simple et par le on de tous les jours.",
+                    "de": "Sie ersetzt ein abstraktes Nomen durch ein einfaches Verb und das alltägliche on."
+                  },
+                  "expressionIds": ["dans-votre-bouche"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "directeur",
+                  "text": "Voilà, ça, c’est moi. Et si j’ouvrais sur une pique contre nos concurrents ?",
+                  "translation": {
+                    "en": "There, that’s me. What if I opened with a dig at our competitors?",
+                    "de": "Genau, das bin ich. Und wenn ich mit einer Spitze gegen unsere Konkurrenten anfinge?"
+                  },
+                  "note": {
+                    "en": "Une pique is a small, cutting remark.",
+                    "fr": "Une pique est une petite remarque blessante.",
+                    "de": "Une pique ist eine kleine, spitze Bemerkung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "plume",
+                  "text": "Je vous le déconseille. Votre fonction vous oblige à rester au-dessus de la mêlée.",
+                  "translation": {
+                    "en": "I’d advise against it. Your position requires you to stay above the fray.",
+                    "de": "Davon rate ich ab. Ihre Position verpflichtet Sie dazu, über den Dingen zu stehen."
+                  },
+                  "note": {
+                    "en": "The argument rests on his status, not on her own taste.",
+                    "fr": "L’argument repose sur le statut de l’orateur, pas sur ses goûts à elle.",
+                    "de": "Das Argument stützt sich auf seine Stellung, nicht auf ihren eigenen Geschmack."
+                  },
+                  "expressionIds": ["votre-fonction"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "directeur",
+                  "text": "Soit. Et les chiffres de l’année, on les garde ?",
+                  "translation": {
+                    "en": "Fair enough. And this year’s figures, do we keep them?",
+                    "de": "Na gut. Und die Zahlen des Jahres, behalten wir die?"
+                  },
+                  "note": {
+                    "en": "Soit, with the final t pronounced, accepts a point without enthusiasm.",
+                    "fr": "Soit, dont on prononce le t, accepte un argument sans enthousiasme.",
+                    "de": "Soit, mit gesprochenem t, nimmt ein Argument ohne Begeisterung an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "plume",
+                  "text": "Un seul suffira. Devant un tel auditoire, des ouvriers et leurs familles, mieux vaut raconter que compter.",
+                  "translation": {
+                    "en": "One will do. In front of an audience like this, workers and their families, telling stories is better than counting.",
+                    "de": "Eine genügt. Vor einem solchen Publikum, Arbeitern und ihren Familien, ist Erzählen besser als Zählen."
+                  },
+                  "note": {
+                    "en": "Raconter and compter echo each other: the line itself sounds like a speech.",
+                    "fr": "Raconter et compter se font écho : la réplique sonne déjà comme un discours.",
+                    "de": "Raconter und compter klingen aneinander an: Der Satz hört sich selbst schon wie eine Rede an."
+                  },
+                  "expressionIds": ["tel-auditoire"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "directeur",
+                  "text": "Raconter, je veux bien, mais raconter quoi ?",
+                  "translation": {
+                    "en": "I’m happy to tell stories, but what stories?",
+                    "de": "Erzählen, gern, aber was denn?"
+                  },
+                  "note": {
+                    "en": "Je veux bien accepts the idea while waiting for more.",
+                    "fr": "Je veux bien accepte l’idée en attendant la suite.",
+                    "de": "Je veux bien stimmt der Idee zu und wartet auf mehr."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "plume",
+                  "text": "Vos débuts. Je vous ai laissé un blanc entre crochets : [anecdote personnelle ici].",
+                  "translation": {
+                    "en": "Your early days. I’ve left you a blank in square brackets: [personal anecdote here].",
+                    "de": "Ihre Anfänge. Ich habe Ihnen eine Lücke in eckigen Klammern gelassen: [hier persönliche Anekdote]."
+                  },
+                  "note": {
+                    "en": "Square brackets show at a glance what is still to be written.",
+                    "fr": "Les crochets montrent d’un coup d’œil ce qui reste à écrire.",
+                    "de": "Eckige Klammern zeigen auf einen Blick, was noch zu schreiben ist."
+                  },
+                  "expressionIds": ["laisse-un-blanc"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "directeur",
+                  "text": "Quelque chose comme : « Je me souviens de mon premier jour, je n’osais pas toucher aux machines » ?",
+                  "translation": {
+                    "en": "Something like: ‘I remember my first day, I didn’t dare touch the machines’?",
+                    "de": "So etwas wie: „Ich erinnere mich an meinen ersten Tag, ich traute mich nicht, die Maschinen anzufassen“?"
+                  },
+                  "note": {
+                    "en": "A modest, concrete detail makes the memory believable.",
+                    "fr": "Un détail modeste et concret rend le souvenir crédible.",
+                    "de": "Ein bescheidenes, konkretes Detail macht die Erinnerung glaubwürdig."
+                  },
+                  "expressionIds": ["premier-jour"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "plume",
+                  "text": "C’est exactement le ton. Libre à vous de changer la chute si une autre image vous vient.",
+                  "translation": {
+                    "en": "That’s exactly the right tone. You’re free to change the closing line if another image comes to you.",
+                    "de": "Das ist genau der richtige Ton. Es steht Ihnen frei, die Schlusspointe zu ändern, wenn Ihnen ein anderes Bild einfällt."
+                  },
+                  "note": {
+                    "en": "She gives the text back to the person who will deliver it.",
+                    "fr": "Elle rend le texte à celui qui va le prononcer.",
+                    "de": "Sie gibt den Text dem zurück, der ihn halten wird."
+                  },
+                  "expressionIds": ["libre-a-vous"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "directeur",
+                  "text": "Et si l’on me demande qui a écrit tout cela ?",
+                  "translation": {
+                    "en": "And if someone asks me who wrote all this?",
+                    "de": "Und wenn man mich fragt, wer das alles geschrieben hat?"
+                  },
+                  "note": {
+                    "en": "Si l’on is a more polished variant of si on.",
+                    "fr": "Si l’on est une variante plus soignée de si on.",
+                    "de": "Si l’on ist eine gepflegtere Variante von si on."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "plume",
+                  "text": "Vous, bien sûr. Une bonne plume ne se voit pas.",
+                  "translation": {
+                    "en": "You did, of course. A good speechwriter goes unseen.",
+                    "de": "Sie natürlich. Eine gute Redenschreiberin bleibt unsichtbar."
+                  },
+                  "note": {
+                    "en": "Une plume, literally a pen or feather, also means a person who writes for someone else.",
+                    "fr": "Une plume désigne aussi, par métonymie, une personne qui écrit pour une autre.",
+                    "de": "Une plume, wörtlich Feder, bezeichnet auch eine Person, die für jemand anderen schreibt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "dans-votre-bouche",
+                  "answerExplanation": {
+                    "en": "Bouche means mouth: how the words sound when this person says them.",
+                    "fr": "L’effet des mots quand c’est cette personne-là qui les prononce.",
+                    "de": "Bouche heißt Mund: wie die Worte klingen, wenn diese Person sie sagt."
+                  }
+                },
+                {
+                  "id": "votre-fonction",
+                  "answerExplanation": {
+                    "en": "Fonction is the person’s official position; obliger à states what it demands.",
+                    "fr": "La fonction est la charge officielle ; obliger à dit ce qu’elle exige.",
+                    "de": "Fonction ist das Amt oder die Stellung; obliger à sagt, was sie verlangt."
+                  }
+                },
+                {
+                  "id": "tel-auditoire",
+                  "answerExplanation": {
+                    "en": "Un tel auditoire: an audience of this kind.",
+                    "fr": "Un tel auditoire : un public de cette nature.",
+                    "de": "Un tel auditoire: ein Publikum dieser Art."
+                  }
+                },
+                {
+                  "id": "laisse-un-blanc",
+                  "answerExplanation": {
+                    "en": "Un blanc is an empty space in a text, to be filled in later.",
+                    "fr": "Un blanc est un espace vide dans un texte, à remplir plus tard.",
+                    "de": "Un blanc ist eine leere Stelle im Text, die später gefüllt wird."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "libre-a-vous",
+                  "answerExplanation": {
+                    "en": "A shortened form of il est libre à vous de: the choice is yours.",
+                    "fr": "Tournure elliptique : c’est à toi, ou à vous, de choisir.",
+                    "de": "Eine verkürzte Wendung: Die Wahl liegt beim anderen."
+                  }
+                },
+                {
+                  "id": "vois-mal-dire",
+                  "answerExplanation": {
+                    "en": "Se voir mal + infinitive: to find it hard to imagine oneself doing something.",
+                    "fr": "Se voir mal + infinitif : avoir peine à s’imaginer en train de faire quelque chose.",
+                    "de": "Se voir mal + Infinitiv: sich kaum vorstellen können, etwas zu tun."
+                  }
+                },
+                {
+                  "id": "premier-jour",
+                  "answerExplanation": {
+                    "en": "Se souvenir de introduces the memory that opens the speech.",
+                    "fr": "Se souvenir de introduit le souvenir qui ouvre le discours.",
+                    "de": "Se souvenir de leitet die Erinnerung ein, mit der die Rede beginnt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "auditoire",
+                  "answerExplanation": {
+                    "en": "Un auditoire: the people listening to a speaker.",
+                    "fr": "Un auditoire : les personnes qui écoutent un orateur.",
+                    "de": "Un auditoire: die Menschen, die einem Redner zuhören."
+                  }
+                },
+                {
+                  "id": "tournure",
+                  "answerExplanation": {
+                    "en": "Une tournure: a way of phrasing something.",
+                    "fr": "Une tournure : une manière de formuler.",
+                    "de": "Une tournure: eine Art zu formulieren."
+                  }
+                },
+                {
+                  "id": "accroche",
+                  "answerExplanation": {
+                    "en": "Une accroche comes at the start and catches attention.",
+                    "fr": "Une accroche se place au début et capte l’attention.",
+                    "de": "Une accroche steht am Anfang und weckt Aufmerksamkeit."
+                  }
+                },
+                {
+                  "id": "chute",
+                  "answerExplanation": {
+                    "en": "Une chute comes at the very end of the text.",
+                    "fr": "Une chute se place tout à la fin du texte.",
+                    "de": "Une chute steht ganz am Ende des Textes."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["auditoire", "tournure", "accroche", "chute"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "dans-votre-bouche",
+              "context": {
+                "roleId": "directeur",
+                "text": "« Synergie », ce n’est pas un peu pompeux ?"
+              },
+              "roleId": "plume",
+              "before": "En effet.",
+              "after": ", le mot ferait sourire.",
+              "choiceExpressionIds": [
+                "votre-fonction",
+                "dans-votre-bouche",
+                "libre-a-vous",
+                "vois-mal-dire"
+              ],
+              "answerExplanation": {
+                "en": "She judges the effect of the word when he says it. The other three need something after them, not a comma.",
+                "fr": "Elle juge l’effet du mot quand c’est lui qui le dit. Les trois autres appellent une suite, pas une virgule.",
+                "de": "Sie beurteilt die Wirkung des Wortes, wenn er es sagt. Die drei anderen brauchen eine Ergänzung, kein Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "votre-fonction",
+              "context": {
+                "roleId": "directeur",
+                "text": "Puis-je me moquer du ministre dès l’ouverture ?"
+              },
+              "roleId": "plume",
+              "before": "Surtout pas.",
+              "after": "une certaine réserve.",
+              "choiceExpressionIds": [
+                "libre-a-vous",
+                "vois-mal-dire",
+                "laisse-un-blanc",
+                "votre-fonction"
+              ],
+              "answerExplanation": {
+                "en": "Obliger à can take a noun: une certaine réserve. Libre à vous de needs an infinitive here.",
+                "fr": "Obliger à peut être suivi d’un nom : une certaine réserve. Libre à vous de demande ici un infinitif.",
+                "de": "Auf obliger à kann ein Nomen folgen: une certaine réserve. Libre à vous de verlangt hier einen Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "tel-auditoire",
+              "context": {
+                "roleId": "directeur",
+                "text": "Cent cinquante chirurgiens dans la salle, et je ne suis pas médecin !"
+              },
+              "roleId": "plume",
+              "before": "Justement.",
+              "after": ", évitez de jouer les experts.",
+              "choiceExpressionIds": [
+                "tel-auditoire",
+                "dans-votre-bouche",
+                "premier-jour",
+                "libre-a-vous"
+              ],
+              "answerExplanation": {
+                "en": "The advice depends on who is listening: a room full of surgeons.",
+                "fr": "Le conseil dépend de ceux qui écoutent : une salle pleine de chirurgiens.",
+                "de": "Der Rat hängt von den Zuhörern ab: ein Saal voller Chirurgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "laisse-un-blanc",
+              "context": {
+                "roleId": "directeur",
+                "text": "Il manque quelque chose au milieu de la page deux."
+              },
+              "roleId": "plume",
+              "before": "C’est voulu.",
+              "after": "pour une anecdote de votre choix.",
+              "choiceExpressionIds": [
+                "premier-jour",
+                "libre-a-vous",
+                "laisse-un-blanc",
+                "tel-auditoire"
+              ],
+              "answerExplanation": {
+                "en": "The empty space is deliberate: he will put his own story there.",
+                "fr": "L’espace vide est volontaire : il y mettra sa propre histoire.",
+                "de": "Die leere Stelle ist Absicht: Dort setzt er seine eigene Geschichte ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "libre-a-vous",
+              "context": {
+                "roleId": "directeur",
+                "text": "Cette citation de Camus est-elle indispensable ?"
+              },
+              "roleId": "plume",
+              "before": "Pas du tout.",
+              "after": "la supprimer.",
+              "choiceExpressionIds": [
+                "vois-mal-dire",
+                "libre-a-vous",
+                "laisse-un-blanc",
+                "dans-votre-bouche"
+              ],
+              "answerExplanation": {
+                "en": "The quotation is optional, so she leaves the choice to him: libre à vous de + infinitive.",
+                "fr": "La citation est facultative, elle lui laisse donc le choix : libre à vous de + infinitif.",
+                "de": "Das Zitat ist entbehrlich, also überlässt sie ihm die Wahl: libre à vous de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "vois-mal-dire",
+              "context": {
+                "roleId": "plume",
+                "text": "Pour conclure, je vous propose « Que la fête commence ! »."
+              },
+              "roleId": "directeur",
+              "before": "Non, vraiment.",
+              "after": "cela juste après une minute de silence.",
+              "choiceExpressionIds": [
+                "dans-votre-bouche",
+                "premier-jour",
+                "libre-a-vous",
+                "vois-mal-dire"
+              ],
+              "answerExplanation": {
+                "en": "He cannot imagine saying these words at such a moment; cela is the object of dire.",
+                "fr": "Il ne s’imagine pas prononcer ces mots à un tel moment ; cela est le complément de dire.",
+                "de": "Er kann sich nicht vorstellen, diese Worte in so einem Moment zu sagen; cela ist das Objekt von dire."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "premier-jour",
+              "context": {
+                "roleId": "plume",
+                "text": "Par quoi aimeriez-vous commencer, devant les apprentis ?"
+              },
+              "roleId": "directeur",
+              "before": "Par un souvenir, tout simplement.",
+              "after": ": je tremblais comme une feuille.",
+              "choiceExpressionIds": [
+                "premier-jour",
+                "votre-fonction",
+                "dans-votre-bouche",
+                "libre-a-vous"
+              ],
+              "answerExplanation": {
+                "en": "He announces a memory, then gives it: his first day, when he was shaking with nerves.",
+                "fr": "Il annonce un souvenir, puis le donne : son premier jour, où il tremblait de peur.",
+                "de": "Er kündigt eine Erinnerung an und erzählt sie dann: seinen ersten Tag, an dem er vor Angst zitterte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "dans-votre-bouche",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dans" },
+                { "tokenId": "t2", "text": "votre" },
+                { "tokenId": "t3", "text": "bouche," },
+                { "tokenId": "t4", "text": "un tel" },
+                { "tokenId": "t5", "text": "jargon" },
+                { "tokenId": "t6", "text": "sonnerait" },
+                { "tokenId": "t7", "text": "creux." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The frame comes first, up to the comma, then the judgement: sonner creux, to ring hollow.",
+                "fr": "Le cadre d’abord, jusqu’à la virgule, puis le jugement : sonner creux.",
+                "de": "Zuerst der Rahmen bis zum Komma, dann das Urteil: sonner creux, hohl klingen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "votre-fonction",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Votre" },
+                { "tokenId": "t2", "text": "fonction" },
+                { "tokenId": "t3", "text": "vous" },
+                { "tokenId": "t4", "text": "oblige" },
+                { "tokenId": "t5", "text": "à peser" },
+                { "tokenId": "t6", "text": "chaque" },
+                { "tokenId": "t7", "text": "mot." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The object pronoun vous stands before oblige; à + infinitive follows.",
+                "fr": "Le pronom complément vous précède oblige ; à + infinitif vient ensuite.",
+                "de": "Das Objektpronomen vous steht vor oblige; danach folgt à + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "tel-auditoire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Devant" },
+                { "tokenId": "t2", "text": "un tel" },
+                { "tokenId": "t3", "text": "auditoire," },
+                { "tokenId": "t4", "text": "l’emphase" },
+                { "tokenId": "t5", "text": "serait" },
+                { "tokenId": "t6", "text": "malvenue." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The audience comes first, then its consequence for the tone.",
+                "fr": "Le public d’abord, puis sa conséquence sur le ton.",
+                "de": "Zuerst das Publikum, dann die Folge für den Ton."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "laisse-un-blanc",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "ai" },
+                { "tokenId": "t4", "text": "laissé" },
+                { "tokenId": "t5", "text": "un blanc" },
+                { "tokenId": "t6", "text": "après" },
+                { "tokenId": "t7", "text": "le deuxième" },
+                { "tokenId": "t8", "text": "paragraphe." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Vous stands before the auxiliary ai; the place comes at the end.",
+                "fr": "Vous se place devant l’auxiliaire ai ; le lieu vient à la fin.",
+                "de": "Vous steht vor dem Hilfsverb ai; die Ortsangabe kommt am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "libre-a-vous",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Libre" },
+                { "tokenId": "t2", "text": "à vous" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "remanier" },
+                { "tokenId": "t5", "text": "cette" },
+                { "tokenId": "t6", "text": "tournure." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The sentence opens with the adjective libre, without a verb, then à vous de + infinitive.",
+                "fr": "La phrase s’ouvre sur l’adjectif libre, sans verbe, puis à vous de + infinitif.",
+                "de": "Der Satz beginnt mit dem Adjektiv libre, ohne Verb, dann folgt à vous de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "vois-mal-dire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "vois mal" },
+                { "tokenId": "t4", "text": "dire" },
+                { "tokenId": "t5", "text": "« chers collaborateurs »" },
+                { "tokenId": "t6", "text": "à mes ouvriers." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Dire follows vois mal directly; then come the words and the people addressed.",
+                "fr": "Dire suit directement vois mal ; viennent ensuite les mots, puis leurs destinataires.",
+                "de": "Dire folgt direkt auf vois mal; danach kommen die Worte und dann die Angesprochenen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "premier-jour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "souviens" },
+                { "tokenId": "t4", "text": "de mon" },
+                { "tokenId": "t5", "text": "premier" },
+                { "tokenId": "t6", "text": "jour" },
+                { "tokenId": "t7", "text": "comme si" },
+                { "tokenId": "t8", "text": "c’était" },
+                { "tokenId": "t9", "text": "hier." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "Se souvenir de + the memory, then the comparison comme si c’était hier.",
+                "fr": "Se souvenir de + le souvenir, puis la comparaison comme si c’était hier.",
+                "de": "Se souvenir de + die Erinnerung, dann der Vergleich comme si c’était hier."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "dans-votre-bouche",
+              "context": {
+                "roleId": "directeur",
+                "text": "« Disruptif », c’est bien le mot qu’il faut ?"
+              },
+              "roleId": "plume",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Page trois, je vous ai laissé un blanc pour une anecdote."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Pas vraiment. Dans votre bouche, il sonnerait emprunté."
+                },
+                { "optionId": "o3", "text": "Libre à vous de choisir la date." },
+                { "optionId": "o4", "text": "Devant un tel auditoire, parlez plus fort." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about one word: she says how it would sound coming from him.",
+                "fr": "Il l’interroge sur un mot : elle dit comment ce mot sonnerait s’il le prononçait.",
+                "de": "Er fragt nach einem Wort: Sie sagt, wie es aus seinem Mund klingen würde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "votre-fonction",
+              "context": {
+                "roleId": "directeur",
+                "text": "Et si je réglais mes comptes avec le syndicat à la tribune ?"
+              },
+              "roleId": "plume",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Entre crochets, je vous ai laissé un blanc pour la date."
+                },
+                { "optionId": "o2", "text": "Dans votre bouche, ce prénom est parfait." },
+                { "optionId": "o3", "text": "Une accroche doit tenir en une phrase." },
+                {
+                  "optionId": "o4",
+                  "text": "Je vous arrête. Votre fonction vous oblige à rassembler."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He wants to settle scores in public: she reminds him what his position demands.",
+                "fr": "Il veut régler ses comptes en public : elle lui rappelle ce que son statut exige.",
+                "de": "Er will öffentlich abrechnen: Sie erinnert ihn daran, was seine Stellung verlangt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "tel-auditoire",
+              "context": {
+                "roleId": "directeur",
+                "text": "Il y aura surtout des lycéens. Faut-il changer le ton ?"
+              },
+              "roleId": "plume",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Oui. Devant un tel auditoire, soyez bref et concret."
+                },
+                { "optionId": "o2", "text": "Non, la salle est au deuxième étage." },
+                { "optionId": "o3", "text": "Je vous ai laissé un blanc pour le nom du préfet." },
+                { "optionId": "o4", "text": "Libre à vous de venir en train." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The question is about tone, and the answer follows from the young audience.",
+                "fr": "La question porte sur le ton, et la réponse découle de ce jeune public.",
+                "de": "Die Frage betrifft den Ton, und die Antwort ergibt sich aus dem jungen Publikum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "laisse-un-blanc",
+              "context": {
+                "roleId": "directeur",
+                "text": "Où pourrais-je parler de mon père, qui a fondé l’atelier ?"
+              },
+              "roleId": "plume",
+              "options": [
+                { "optionId": "o1", "text": "Dans votre bouche, « atelier » passe très bien." },
+                { "optionId": "o2", "text": "Votre fonction vous oblige à partir le premier." },
+                { "optionId": "o3", "text": "Page deux : je vous ai laissé un blanc pour lui." },
+                { "optionId": "o4", "text": "Devant un tel auditoire, évitez les sigles." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks where: she names the page and the space kept for his father.",
+                "fr": "Il demande où : elle indique la page et l’espace réservé à son père.",
+                "de": "Er fragt, wo: Sie nennt die Seite und die Stelle, die für seinen Vater frei ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "libre-a-vous",
+              "context": {
+                "roleId": "directeur",
+                "text": "Je peux remplacer votre chute par une phrase à moi ?"
+              },
+              "roleId": "plume",
+              "options": [
+                { "optionId": "o1", "text": "Non, il est tombé dans l’escalier." },
+                { "optionId": "o2", "text": "Bien entendu. Libre à vous de réécrire la fin." },
+                {
+                  "optionId": "o3",
+                  "text": "Devant un tel auditoire, le micro est indispensable."
+                },
+                { "optionId": "o4", "text": "L’accroche arrive juste après les salutations." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for permission; libre à vous de grants it. Here chute is the ending, not a fall.",
+                "fr": "Il demande la permission ; libre à vous de la lui donne. Ici, la chute est la fin du texte, pas un accident.",
+                "de": "Er bittet um Erlaubnis; libre à vous de gibt sie ihm. Chute ist hier der Schluss, kein Sturz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "vois-mal-dire",
+              "context": {
+                "roleId": "plume",
+                "text": "J’ai écrit « mes enfants » pour désigner vos salariés."
+              },
+              "roleId": "directeur",
+              "options": [
+                { "optionId": "o1", "text": "Les miens ont dix et douze ans." },
+                { "optionId": "o2", "text": "Je me souviens de mon premier jour d’école." },
+                { "optionId": "o3", "text": "Volontiers, faites-les entrer." },
+                { "optionId": "o4", "text": "C’est paternaliste. Je me vois mal dire cela." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He reacts to the wording: he cannot imagine using it for his staff.",
+                "fr": "Il réagit à la formule : il ne s’imagine pas l’employer pour ses salariés.",
+                "de": "Er reagiert auf die Formulierung: Er kann sich nicht vorstellen, seine Angestellten so zu nennen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "premier-jour",
+              "context": {
+                "roleId": "plume",
+                "text": "Il me faudrait un souvenir de vos débuts dans la maison."
+              },
+              "roleId": "directeur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je me souviens de mon premier jour : personne ne m’attendait."
+                },
+                { "optionId": "o2", "text": "Je me vois mal dire du mal d’un concurrent." },
+                { "optionId": "o3", "text": "Mon dernier jour est fixé au 30 juin." },
+                { "optionId": "o4", "text": "La maison sera vendue au printemps." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She wants a memory of his early days: he tells her about the very first one.",
+                "fr": "Elle veut un souvenir de ses débuts : il lui raconte le tout premier jour.",
+                "de": "Sie möchte eine Erinnerung an seine Anfänge: Er erzählt vom allerersten Tag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-auditoire",
+              "wordId": "auditoire",
+              "prompt": {
+                "en": "audience, the people listening to a speaker (audito…)",
+                "de": "Zuhörerschaft eines Redners (audito…)"
+              },
+              "accepted": { "answers": ["un auditoire", "l’auditoire"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un auditoire.",
+                "fr": "Nom masculin : un auditoire.",
+                "de": "Maskulines Nomen: un auditoire."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tournure",
+              "wordId": "tournure",
+              "prompt": { "en": "turn of phrase (tourn…)", "de": "Wendung, Formulierung (tourn…)" },
+              "accepted": {
+                "answers": [
+                  "une tournure",
+                  "la tournure",
+                  "une tournure de phrase",
+                  "la tournure de phrase"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: une tournure.",
+                "fr": "Nom féminin : une tournure.",
+                "de": "Feminines Nomen: une tournure."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-accroche",
+              "wordId": "accroche",
+              "prompt": {
+                "en": "opening hook of a speech (acc…)",
+                "de": "Aufhänger am Anfang einer Rede (acc…)"
+              },
+              "accepted": { "answers": ["une accroche", "l’accroche"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une accroche.",
+                "fr": "Nom féminin : une accroche.",
+                "de": "Feminines Nomen: une accroche."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-chute",
+              "wordId": "chute",
+              "prompt": {
+                "en": "closing line of a speech (ch…)",
+                "de": "Schlusspointe einer Rede (ch…)"
+              },
+              "accepted": { "answers": ["une chute", "la chute"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une chute.",
+                "fr": "Nom féminin : une chute.",
+                "de": "Feminines Nomen: une chute."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "votre-fonction",
+              "context": {
+                "roleId": "directeur",
+                "text": "Puis-je annoncer que je voterai pour le maire sortant ?"
+              },
+              "roleId": "plume",
+              "tokens": [
+                { "tokenId": "t1", "text": "Votre" },
+                { "tokenId": "t2", "text": "fonction" },
+                { "tokenId": "t3", "text": "vous" },
+                { "tokenId": "t4", "text": "oblige" },
+                { "tokenId": "t5", "text": "à rester" },
+                { "tokenId": "t6", "text": "neutre." },
+                { "tokenId": "t7", "text": "obligez" },
+                { "tokenId": "t8", "text": "Vôtre" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The subject is fonction, so the verb is oblige, not obligez. Before a noun, votre has no circumflex.",
+                "fr": "Le sujet est fonction : on écrit donc oblige, et non obligez. Devant un nom, votre s’écrit sans accent circonflexe.",
+                "de": "Das Subjekt ist fonction, also oblige und nicht obligez. Vor einem Nomen steht votre ohne Zirkumflex."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "laisse-un-blanc",
+              "context": {
+                "roleId": "directeur",
+                "text": "Et mon histoire de camion en panne, où la raconter ?"
+              },
+              "roleId": "plume",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "ai" },
+                { "tokenId": "t4", "text": "laissé" },
+                { "tokenId": "t5", "text": "un blanc entre crochets." },
+                { "tokenId": "t7", "text": "laissés" },
+                { "tokenId": "t8", "text": "suis" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Laisser takes avoir here, and laissé does not agree: vous is an indirect object and un blanc comes after the verb.",
+                "fr": "Laisser se conjugue ici avec avoir, et laissé reste invariable : vous est complément indirect et un blanc suit le verbe.",
+                "de": "Laisser steht hier mit avoir, und laissé wird nicht angeglichen: Vous ist indirektes Objekt, und un blanc folgt dem Verb."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "vois-mal-dire",
+              "context": {
+                "roleId": "plume",
+                "text": "J’ai glissé « mes chers sujets » pour faire sourire."
+              },
+              "roleId": "directeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "vois mal" },
+                { "tokenId": "t4", "text": "dire" },
+                { "tokenId": "t5", "text": "une énormité" },
+                { "tokenId": "t6", "text": "pareille." },
+                { "tokenId": "t7", "text": "de dire" },
+                { "tokenId": "t8", "text": "pareil." }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After se voir mal the infinitive has no de; pareille agrees with the feminine énormité.",
+                "fr": "Après se voir mal, l’infinitif se passe de de ; pareille s’accorde avec énormité, féminin.",
+                "de": "Nach se voir mal steht der Infinitiv ohne de; pareille richtet sich nach dem femininen énormité."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "dans-votre-bouche",
+              "context": {
+                "roleId": "directeur",
+                "text": "« Challenger nos process », on garde ?"
+              },
+              "roleId": "plume",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dans" },
+                { "tokenId": "t2", "text": "votre" },
+                { "tokenId": "t3", "text": "bouche," },
+                { "tokenId": "t4", "text": "ces anglicismes" },
+                { "tokenId": "t5", "text": "détonneraient." },
+                { "tokenId": "t6", "text": "détoneraient." },
+                { "tokenId": "t7", "text": "À" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The set phrase uses dans, not à. Détonner, with two n’s, means to clash; détoner, with one, means to explode.",
+                "fr": "L’expression se construit avec dans, et non avec à. Détonner, avec deux n, veut dire jurer avec le reste ; détoner, avec un seul, exploser.",
+                "de": "Die Wendung steht mit dans, nicht mit à. Détonner mit zwei n heißt aus dem Rahmen fallen, détoner mit einem n heißt explodieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson, using the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon, à l’aide des mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "directeur",
+                  "before": "J’ai relu votre texte pour le départ de Solange. C’est presque moi.",
+                  "translation": {
+                    "en": "I’ve reread your text for Solange’s leaving party. It’s almost me.",
+                    "de": "Ich habe Ihren Text zu Solanges Abschied noch einmal gelesen. Das bin fast ich."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "plume",
+                  "before": "Presque ? Dites-moi ce qui vous gêne.",
+                  "translation": {
+                    "en": "Almost? Tell me what bothers you.",
+                    "de": "Fast? Sagen Sie mir, was Sie stört."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "directeur",
+                  "before": "« Une collaboratrice d’exception » !",
+                  "translation": {
+                    "en": "‘An exceptional member of staff’! I can’t really see myself saying that to a friend of thirty years.",
+                    "de": "„Eine außergewöhnliche Mitarbeiterin“! Ich kann mir schlecht vorstellen, das zu einer Freundin zu sagen, die ich seit dreißig Jahren kenne."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "vois-mal-dire",
+                    "accepted": { "answers": ["Je me vois mal dire", "Je me verrais mal dire"] },
+                    "answerExplanation": {
+                      "en": "He objects tactfully: je me vois mal + infinitive, without de.",
+                      "fr": "Il objecte avec tact : je me vois mal + infinitif, sans de.",
+                      "de": "Er widerspricht taktvoll: je me vois mal + Infinitiv, ohne de."
+                    }
+                  },
+                  "after": "cela à une amie de trente ans. (se voir, mal, dire)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "plume",
+                  "before": "Vous avez raison.",
+                  "translation": {
+                    "en": "You’re right. Coming from you, the phrase would seem icy.",
+                    "de": "Sie haben recht. Aus Ihrem Mund würde die Formulierung eisig wirken."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "dans-votre-bouche",
+                    "accepted": { "answers": ["Dans votre bouche"] },
+                    "answerExplanation": {
+                      "en": "The phrase is not cold in itself; it would be if he said it: dans votre bouche.",
+                      "fr": "La formule n’est pas froide en soi ; elle le serait s’il la prononçait : dans votre bouche.",
+                      "de": "Die Formulierung ist nicht an sich kalt; sie wäre es, wenn er sie sagte: dans votre bouche."
+                    }
+                  },
+                  "after": ", la formule paraîtrait glaciale. (dans, bouche)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "directeur",
+                  "before": "Toute l’usine sera là, y compris les retraités. Je garde les chiffres de vente ?",
+                  "translation": {
+                    "en": "The whole factory will be there, including the pensioners. Do I keep the sales figures?",
+                    "de": "Die ganze Fabrik wird da sein, auch die Rentner. Behalte ich die Verkaufszahlen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "plume",
+                  "before": "Non.",
+                  "translation": {
+                    "en": "No. In front of an audience like this, they would fall flat.",
+                    "de": "Nein. Vor einem solchen Publikum würden sie nicht ankommen."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "tel-auditoire",
+                    "accepted": {
+                      "answers": [
+                        "Devant un tel auditoire",
+                        "Face à un tel auditoire",
+                        "Avec un tel auditoire"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The advice rests on who will be listening: devant un tel auditoire.",
+                      "fr": "Le conseil s’appuie sur ceux qui écouteront : devant un tel auditoire.",
+                      "de": "Der Rat stützt sich auf die Zuhörer: devant un tel auditoire."
+                    }
+                  },
+                  "after": ", ils tomberaient à plat. (tel, auditoire)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "directeur",
+                  "before": "Et à quel moment pourrai-je parler d’elle plus librement ?",
+                  "translation": {
+                    "en": "And at what point will I be able to talk about her more freely?",
+                    "de": "Und an welcher Stelle kann ich freier über sie sprechen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "plume",
+                  "before": "Page deux.",
+                  "translation": {
+                    "en": "Page two. I’ve left you a blank for your best shared memory.",
+                    "de": "Auf Seite zwei. Ich habe Ihnen eine Lücke für Ihre schönste gemeinsame Erinnerung gelassen."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "laisse-un-blanc",
+                    "accepted": {
+                      "answers": ["Je vous ai laissé un blanc", "Je vous y ai laissé un blanc"]
+                    },
+                    "answerExplanation": {
+                      "en": "She has kept a space for him to fill in; laissé stays unchanged after the indirect object vous.",
+                      "fr": "Elle lui a réservé un espace à remplir ; laissé reste invariable après vous, complément indirect.",
+                      "de": "Sie hat ihm eine Stelle zum Ausfüllen frei gelassen; laissé bleibt nach dem indirekten Objekt vous unverändert."
+                    }
+                  },
+                  "after": "pour votre plus beau souvenir commun. (laisser, blanc)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "directeur",
+                  "before": "J’ai trouvé : «",
+                  "translation": {
+                    "en": "I’ve got it: ‘I remember my first day: she was the one who handed me a helmet.’",
+                    "de": "Ich hab’s: „Ich erinnere mich an meinen ersten Tag: Sie war es, die mir einen Helm gereicht hat.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "premier-jour",
+                    "accepted": {
+                      "answers": [
+                        "Je me souviens de mon premier jour",
+                        "Je me souviens encore de mon premier jour"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A personal memory opens the passage: je me souviens de mon premier jour.",
+                      "fr": "Un souvenir personnel ouvre le passage : je me souviens de mon premier jour.",
+                      "de": "Eine persönliche Erinnerung eröffnet die Stelle: je me souviens de mon premier jour."
+                    }
+                  },
+                  "after": ": c’est elle qui m’a tendu un casque. » (se souvenir, jour)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "plume",
+                  "before": "Ne touchez plus à cette phrase : elle dit tout de votre amitié.",
+                  "translation": {
+                    "en": "Don’t touch that sentence again: it says everything about your friendship.",
+                    "de": "Ändern Sie an diesem Satz nichts mehr: Er sagt alles über Ihre Freundschaft."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "directeur",
+                  "before": "Et la fin ? Elle me paraît un peu longue.",
+                  "translation": {
+                    "en": "And the ending? It seems a little long to me.",
+                    "de": "Und der Schluss? Er kommt mir etwas lang vor."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "plume",
+                  "before": "",
+                  "translation": {
+                    "en": "You’re free to shorten it: it’s your speech, not mine.",
+                    "de": "Es steht Ihnen frei, ihn zu kürzen: Es ist Ihre Rede, nicht meine."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "libre-a-vous",
+                    "accepted": {
+                      "answers": ["Libre à vous de", "Vous êtes libre de", "Vous restez libre de"]
+                    },
+                    "answerExplanation": {
+                      "en": "She leaves the decision to him: libre à vous de + infinitive.",
+                      "fr": "Elle lui laisse la décision : libre à vous de + infinitif.",
+                      "de": "Sie überlässt ihm die Entscheidung: libre à vous de + Infinitiv."
+                    }
+                  },
+                  "after": "la raccourcir : c’est votre discours, pas le mien. (libre)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

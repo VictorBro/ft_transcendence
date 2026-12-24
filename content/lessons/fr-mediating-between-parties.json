@@ -1,0 +1,1568 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-mediating-between-parties",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Derrière les positions, les intérêts : mener une médiation",
+  "objective": {
+    "en": "Lead a mediation between two parties: have each position set out, reword the real interests and explore a way out.",
+    "fr": "Mener une médiation entre deux parties : faire exposer chaque position, reformuler les intérêts réels et chercher une issue.",
+    "de": "Eine Mediation zwischen zwei Parteien leiten: Positionen darlegen lassen, die wahren Interessen umformulieren und einen Ausweg suchen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:18:55.090Z",
+    "inputHashes": {
+      "outline": "71d0828b0cceb42a6b416cc57aa3392cde6e71909b7305adef34498b723c80ac",
+      "brief": "f9d47735008c80af363987aa0aaa1f5f6f12955c8a23b7d31f5413def07813e5"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["grief", "contrepartie", "protocole"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "invite-exposer",
+                "si-je-vous-entends",
+                "apporterait",
+                "vous-rejoignez",
+                "permettrait",
+                "a-supposer",
+                "serais-pret"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mediatrice",
+                  "text": "Madame Vasseur, vous aurez la parole juste après. Monsieur Lenoir, je vous invite à exposer votre position.",
+                  "translation": {
+                    "en": "Ms Vasseur, you will have the floor straight afterwards. Mr Lenoir, I invite you to set out your position.",
+                    "de": "Frau Vasseur, Sie haben gleich danach das Wort. Herr Lenoir, ich lade Sie ein, Ihre Position darzulegen."
+                  },
+                  "note": {
+                    "en": "She guarantees both parties time to speak before she starts.",
+                    "fr": "Elle garantit aux deux parties un temps de parole avant de commencer.",
+                    "de": "Sie sichert beiden Parteien Redezeit zu, bevor sie beginnt."
+                  },
+                  "expressionIds": ["invite-exposer"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "restaurateur",
+                  "text": "C’est simple : le comptoir a été livré avec trois semaines de retard. Je ne paierai pas le solde.",
+                  "translation": {
+                    "en": "It’s simple: the counter was delivered three weeks late. I will not pay the balance.",
+                    "de": "Ganz einfach: Die Theke wurde mit drei Wochen Verspätung geliefert. Den Restbetrag zahle ich nicht."
+                  },
+                  "note": {
+                    "en": "This is a position: what he demands, not yet why.",
+                    "fr": "C’est une position : ce qu’il exige, pas encore pourquoi.",
+                    "de": "Das ist eine Position: was er fordert, noch nicht warum."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mediatrice",
+                  "text": "Admettons que vous ne le payiez pas. Qu’est-ce que cela vous apporterait ?",
+                  "translation": {
+                    "en": "Let’s say you don’t pay it. What would that bring you?",
+                    "de": "Nehmen wir an, Sie zahlen ihn nicht. Was würde Ihnen das bringen?"
+                  },
+                  "note": {
+                    "en": "She does not dispute the refusal; she looks for the need behind it.",
+                    "fr": "Elle ne conteste pas le refus ; elle cherche le besoin qu’il cache.",
+                    "de": "Sie bestreitet die Weigerung nicht, sondern sucht das Bedürfnis dahinter."
+                  },
+                  "expressionIds": ["apporterait"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "restaurateur",
+                  "text": "Au moins, elle comprendrait que j’ai dû repousser mon ouverture sans que personne m’ait prévenu.",
+                  "translation": {
+                    "en": "At least she would understand that I had to postpone my opening without anyone having warned me.",
+                    "de": "Dann würde sie wenigstens verstehen, dass ich meine Eröffnung verschieben musste, ohne dass mich jemand gewarnt hatte."
+                  },
+                  "note": {
+                    "en": "The real grievance appears: the silence, more than the delay.",
+                    "fr": "Le vrai grief apparaît : le silence, plus que le retard.",
+                    "de": "Der eigentliche Vorwurf wird sichtbar: das Schweigen, mehr als die Verspätung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mediatrice",
+                  "text": "Si je vous entends bien, ce qui compte pour vous, c’est moins l’argent que le fait d’avoir été laissé dans l’ignorance.",
+                  "translation": {
+                    "en": "If I hear you correctly, what matters to you is less the money than the fact of having been left in the dark.",
+                    "de": "Wenn ich Sie richtig verstehe, geht es Ihnen weniger um das Geld als darum, dass man Sie im Unklaren gelassen hat."
+                  },
+                  "note": {
+                    "en": "Moins … que … ranks the two concerns without dismissing either.",
+                    "fr": "Moins… que… hiérarchise les deux préoccupations sans en écarter aucune.",
+                    "de": "Moins … que … gewichtet beide Anliegen, ohne eines abzutun."
+                  },
+                  "expressionIds": ["si-je-vous-entends"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "restaurateur",
+                  "text": "Exactement. Le comptoir est superbe, je ne l’ai jamais nié.",
+                  "translation": {
+                    "en": "Exactly. The counter is superb, I have never denied it.",
+                    "de": "Genau. Die Theke ist großartig, das habe ich nie bestritten."
+                  },
+                  "note": {
+                    "en": "Once he feels understood, he concedes a point of his own accord.",
+                    "fr": "Se sentant compris, il concède un point de lui-même.",
+                    "de": "Da er sich verstanden fühlt, räumt er von sich aus etwas ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mediatrice",
+                  "text": "C’est aussi ce qu’écrit Madame Vasseur. Je constate que vous vous rejoignez sur la qualité de l’ouvrage.",
+                  "translation": {
+                    "en": "That is also what Ms Vasseur writes. I note that you agree on the quality of the piece.",
+                    "de": "Das schreibt auch Frau Vasseur. Ich stelle fest, dass Sie sich über die Qualität der Arbeit einig sind."
+                  },
+                  "note": {
+                    "en": "She turns a remark into common ground. Un ouvrage is here a piece of craftsmanship.",
+                    "fr": "Elle transforme une remarque en point commun. Un ouvrage est ici le travail d’un artisan.",
+                    "de": "Sie macht aus einer Bemerkung eine Gemeinsamkeit. Un ouvrage ist hier eine Handwerksarbeit."
+                  },
+                  "expressionIds": ["vous-rejoignez"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "restaurateur",
+                  "text": "Soit. Mais qui me dit que cela ne se reproduira pas ? Il me reste des étagères à commander.",
+                  "translation": {
+                    "en": "Granted. But who’s to say it won’t happen again? I still have shelves to order.",
+                    "de": "Zugegeben. Aber wer sagt mir, dass das nicht wieder passiert? Ich muss noch Regale bestellen."
+                  },
+                  "note": {
+                    "en": "Soit concedes briefly; the final t is pronounced here.",
+                    "fr": "Soit concède en un mot ; on prononce ici le t final.",
+                    "de": "Soit räumt knapp etwas ein; das t am Ende wird hier gesprochen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "mediatrice",
+                  "text": "Justement. Qu’est-ce qui vous permettrait de lui refaire confiance ?",
+                  "translation": {
+                    "en": "Precisely. What would allow you to trust her again?",
+                    "de": "Eben. Was würde es Ihnen ermöglichen, ihr wieder zu vertrauen?"
+                  },
+                  "note": {
+                    "en": "The question turns from the past to the future.",
+                    "fr": "La question quitte le passé pour l’avenir.",
+                    "de": "Die Frage lenkt den Blick von der Vergangenheit auf die Zukunft."
+                  },
+                  "expressionIds": ["permettrait"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "restaurateur",
+                  "text": "Un calendrier écrit, et un appel au moindre contretemps.",
+                  "translation": {
+                    "en": "A written schedule, and a call at the slightest hitch.",
+                    "de": "Ein schriftlicher Zeitplan und ein Anruf bei der kleinsten Verzögerung."
+                  },
+                  "note": {
+                    "en": "He now names concrete conditions rather than a refusal.",
+                    "fr": "Il énonce désormais des conditions concrètes plutôt qu’un refus.",
+                    "de": "Er nennt nun konkrete Bedingungen statt einer Weigerung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "mediatrice",
+                  "text": "À supposer que Madame Vasseur s’y engage, que proposeriez-vous en contrepartie ?",
+                  "translation": {
+                    "en": "Supposing that Ms Vasseur commits to that, what would you offer in return?",
+                    "de": "Angenommen, dass Frau Vasseur sich dazu verpflichtet: Was würden Sie im Gegenzug anbieten?"
+                  },
+                  "note": {
+                    "en": "S’engage is in the subjunctive; the main verb is in the conditional.",
+                    "fr": "S’engage est au subjonctif ; le verbe principal est au conditionnel.",
+                    "de": "S’engage steht im Subjonctif, das Hauptverb im Conditionnel."
+                  },
+                  "expressionIds": ["a-supposer"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "restaurateur",
+                  "text": "Je serais prêt à régler le solde dès la signature du protocole d’accord.",
+                  "translation": {
+                    "en": "I would be prepared to pay the balance as soon as the settlement agreement is signed.",
+                    "de": "Ich wäre bereit, den Restbetrag gleich bei Unterzeichnung der Vergleichsvereinbarung zu zahlen."
+                  },
+                  "note": {
+                    "en": "The solution comes from the party, not from the mediator.",
+                    "fr": "La solution vient de la partie, non de la médiatrice.",
+                    "de": "Die Lösung kommt von der Partei, nicht von der Mediatorin."
+                  },
+                  "expressionIds": ["serais-pret"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "invite-exposer",
+                  "answerExplanation": {
+                    "en": "Gives someone the floor to present a position or the facts.",
+                    "fr": "Donne la parole à quelqu’un pour présenter une position ou les faits.",
+                    "de": "Erteilt jemandem das Wort, um eine Position oder die Fakten darzustellen."
+                  }
+                },
+                {
+                  "id": "si-je-vous-entends",
+                  "answerExplanation": {
+                    "en": "Rewords what really matters to the person.",
+                    "fr": "Reformule ce qui importe vraiment à la personne.",
+                    "de": "Formuliert neu, was der Person wirklich wichtig ist."
+                  }
+                },
+                {
+                  "id": "apporterait",
+                  "answerExplanation": {
+                    "en": "Asks what need lies behind a demand.",
+                    "fr": "Demande quel besoin se cache derrière une exigence.",
+                    "de": "Fragt, welches Bedürfnis hinter einer Forderung steckt."
+                  }
+                },
+                {
+                  "id": "vous-rejoignez",
+                  "answerExplanation": {
+                    "en": "Se rejoindre sur means to agree on a point.",
+                    "fr": "Se rejoindre sur un point, c’est être d’accord là-dessus.",
+                    "de": "Se rejoindre sur bedeutet, sich in einem Punkt einig zu sein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "permettrait",
+                  "answerExplanation": {
+                    "en": "Asks for the conditions that would make a step possible.",
+                    "fr": "Demande quelles conditions rendraient une démarche possible.",
+                    "de": "Fragt nach den Bedingungen, die einen Schritt möglich machen würden."
+                  }
+                },
+                {
+                  "id": "a-supposer",
+                  "answerExplanation": {
+                    "en": "Introduces a hypothesis, with the subjunctive.",
+                    "fr": "Introduit une hypothèse, avec le subjonctif.",
+                    "de": "Leitet eine Hypothese ein, mit dem Subjonctif."
+                  }
+                },
+                {
+                  "id": "serais-pret",
+                  "answerExplanation": {
+                    "en": "Announces a cautious concession, in the conditional.",
+                    "fr": "Annonce une concession prudente, au conditionnel.",
+                    "de": "Kündigt ein vorsichtiges Zugeständnis an, im Conditionnel."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "grief",
+                  "answerExplanation": {
+                    "en": "Un grief is a precise complaint against someone.",
+                    "fr": "Un grief est un reproche précis adressé à quelqu’un.",
+                    "de": "Un grief ist ein konkreter Vorwurf gegen jemanden."
+                  }
+                },
+                {
+                  "id": "contrepartie",
+                  "answerExplanation": {
+                    "en": "Une contrepartie is given in exchange for something.",
+                    "fr": "Une contrepartie se donne en échange de quelque chose.",
+                    "de": "Une contrepartie gibt man im Austausch für etwas."
+                  }
+                },
+                {
+                  "id": "protocole",
+                  "answerExplanation": {
+                    "en": "Un protocole d’accord records what has been agreed.",
+                    "fr": "Un protocole d’accord consigne ce qui a été convenu.",
+                    "de": "Un protocole d’accord hält fest, was vereinbart wurde."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["grief", "contrepartie", "protocole"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "invite-exposer",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Par où voulez-vous que je commence ?"
+              },
+              "roleId": "mediatrice",
+              "before": "Par le début.",
+              "after": "les faits tels que vous les avez vécus.",
+              "choiceExpressionIds": ["a-supposer", "invite-exposer", "permettrait", "serais-pret"],
+              "answerExplanation": {
+                "en": "Exposer takes a direct object: les faits. The other expressions need a verb after them.",
+                "fr": "Exposer prend un complément direct : les faits. Les autres expressions appellent un verbe.",
+                "de": "Exposer hat ein direktes Objekt: les faits. Die anderen Ausdrücke verlangen ein Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "si-je-vous-entends",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Qu’on me rembourse ou non, je veux surtout qu’on reconnaisse l’erreur."
+              },
+              "roleId": "mediatrice",
+              "before": "",
+              "after": "que l’erreur soit reconnue.",
+              "choiceExpressionIds": [
+                "invite-exposer",
+                "permettrait",
+                "si-je-vous-entends",
+                "vous-rejoignez"
+              ],
+              "answerExplanation": {
+                "en": "She rewords his interest: c’est que + subjunctive.",
+                "fr": "Elle reformule son intérêt : c’est que + subjonctif.",
+                "de": "Sie formuliert sein Interesse neu: c’est que + Subjonctif."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "apporterait",
+              "context": { "roleId": "restaurateur", "text": "J’exige des excuses publiques." },
+              "roleId": "mediatrice",
+              "before": "Imaginons que vous les obteniez.",
+              "after": "",
+              "choiceExpressionIds": ["apporterait", "a-supposer", "vous-rejoignez", "permettrait"],
+              "answerExplanation": {
+                "en": "This is the one complete sentence among the choices; it asks what the apology would change for him.",
+                "fr": "C’est la seule phrase complète parmi les choix ; elle demande ce que les excuses changeraient pour lui.",
+                "de": "Das ist der einzige vollständige Satz unter den Möglichkeiten; er fragt, was die Entschuldigung für ihn ändern würde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "vous-rejoignez",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Elle veut en finir avant l’été, et moi aussi."
+              },
+              "roleId": "mediatrice",
+              "before": "",
+              "after": "l’échéance.",
+              "choiceExpressionIds": ["permettrait", "serais-pret", "a-supposer", "vous-rejoignez"],
+              "answerExplanation": {
+                "en": "Both want the same date: se rejoindre sur + noun.",
+                "fr": "Les deux veulent la même date : se rejoindre sur + nom.",
+                "de": "Beide wollen denselben Termin: se rejoindre sur + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "permettrait",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Après ce qui s’est passé, je ne vois pas comment continuer avec elle."
+              },
+              "roleId": "mediatrice",
+              "before": "",
+              "after": "reprendre cette collaboration sereinement ?",
+              "choiceExpressionIds": [
+                "invite-exposer",
+                "permettrait",
+                "vous-rejoignez",
+                "a-supposer"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive reprendre follows permettre de, and the sentence is a question.",
+                "fr": "L’infinitif reprendre suit permettre de, et la phrase est une question.",
+                "de": "Der Infinitiv reprendre folgt auf permettre de, und der Satz ist eine Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "a-supposer",
+              "context": { "roleId": "restaurateur", "text": "Elle ne me fera jamais de remise." },
+              "roleId": "mediatrice",
+              "before": "",
+              "after": "Madame Vasseur vous en accorde une, signeriez-vous ?",
+              "choiceExpressionIds": [
+                "a-supposer",
+                "si-je-vous-entends",
+                "invite-exposer",
+                "permettrait"
+              ],
+              "answerExplanation": {
+                "en": "She tests a hypothesis: À supposer que + a full clause.",
+                "fr": "Elle teste une hypothèse : À supposer que + une proposition complète.",
+                "de": "Sie prüft eine Hypothese: À supposer que + ein ganzer Nebensatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "serais-pret",
+              "context": {
+                "roleId": "mediatrice",
+                "text": "Que pourriez-vous offrir en échange d’une livraison garantie ?"
+              },
+              "roleId": "restaurateur",
+              "before": "",
+              "after": "verser un acompte plus élevé.",
+              "choiceExpressionIds": [
+                "vous-rejoignez",
+                "a-supposer",
+                "serais-pret",
+                "invite-exposer"
+              ],
+              "answerExplanation": {
+                "en": "He makes an offer: Je serais prêt à + infinitive.",
+                "fr": "Il fait une offre : Je serais prêt à + infinitif.",
+                "de": "Er macht ein Angebot: Je serais prêt à + Infinitiv."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "invite-exposer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "invite" },
+                { "tokenId": "t4", "text": "à exposer" },
+                { "tokenId": "t5", "text": "vos griefs" },
+                { "tokenId": "t6", "text": "l’un après l’autre." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Inviter quelqu’un à + infinitive, then the object vos griefs.",
+                "fr": "Inviter quelqu’un à + infinitif, puis le complément vos griefs.",
+                "de": "Inviter quelqu’un à + Infinitiv, dann das Objekt vos griefs."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "si-je-vous-entends",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si je vous entends bien," },
+                { "tokenId": "t2", "text": "ce qui compte" },
+                { "tokenId": "t3", "text": "pour vous," },
+                { "tokenId": "t4", "text": "c’est" },
+                { "tokenId": "t5", "text": "que les délais" },
+                { "tokenId": "t6", "text": "soient respectés." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t3", "t2", "t4", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "Ce qui compte is taken up by c’est, then que + subjunctive (soient).",
+                "fr": "Ce qui compte est repris par c’est, puis que + subjonctif (soient).",
+                "de": "Ce qui compte wird mit c’est aufgenommen, dann que + Subjonctif (soient)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "apporterait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Une rupture du contrat," },
+                { "tokenId": "t2", "text": "qu’est-ce que" },
+                { "tokenId": "t3", "text": "cela" },
+                { "tokenId": "t4", "text": "vous" },
+                { "tokenId": "t5", "text": "apporterait ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The topic comes first, and cela takes it up in the question.",
+                "fr": "Le thème vient en tête, et cela le reprend dans la question.",
+                "de": "Das Thema steht vorn, und cela nimmt es in der Frage wieder auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "vous-rejoignez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je constate" },
+                { "tokenId": "t2", "text": "que vous" },
+                { "tokenId": "t3", "text": "vous rejoignez" },
+                { "tokenId": "t4", "text": "sur" },
+                { "tokenId": "t5", "text": "la nécessité" },
+                { "tokenId": "t6", "text": "d’un calendrier clair." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The first vous is the subject, the second the reflexive pronoun.",
+                "fr": "Le premier vous est le sujet, le second le pronom réfléchi.",
+                "de": "Das erste vous ist das Subjekt, das zweite das Reflexivpronomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "permettrait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce qui" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "permettrait" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "reprendre" },
+                { "tokenId": "t6", "text": "le dialogue ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Qu’est-ce qui is the subject; permettre is followed by de + infinitive.",
+                "fr": "Qu’est-ce qui est sujet ; permettre est suivi de de + infinitif.",
+                "de": "Qu’est-ce qui ist Subjekt; auf permettre folgt de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "a-supposer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À supposer" },
+                { "tokenId": "t2", "text": "que le solde" },
+                { "tokenId": "t3", "text": "soit versé," },
+                { "tokenId": "t4", "text": "retireriez-vous" },
+                { "tokenId": "t5", "text": "votre plainte ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the hypothesis in the subjunctive, then the question in the conditional.",
+                "fr": "D’abord l’hypothèse au subjonctif, puis la question au conditionnel.",
+                "de": "Zuerst die Hypothese im Subjonctif, dann die Frage im Conditionnel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "serais-pret",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je serais" },
+                { "tokenId": "t2", "text": "prêt" },
+                { "tokenId": "t3", "text": "à oublier" },
+                { "tokenId": "t4", "text": "cet incident," },
+                { "tokenId": "t5", "text": "pourvu qu’il" },
+                { "tokenId": "t6", "text": "ne se reproduise pas." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The offer comes first, then its condition: pourvu que + subjunctive.",
+                "fr": "L’offre vient d’abord, puis sa condition : pourvu que + subjonctif.",
+                "de": "Zuerst das Angebot, dann die Bedingung: pourvu que + Subjonctif."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "invite-exposer",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "J’ai beaucoup à dire, mais elle me coupe sans cesse la parole."
+              },
+              "roleId": "mediatrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Puisque vous n’avez rien à dire, passons à la signature."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Je vous invite à exposer votre version ; Madame Vasseur vous répondra ensuite."
+                },
+                { "optionId": "o3", "text": "Madame Vasseur a raison de vous interrompre." },
+                { "optionId": "o4", "text": "Je serais prêt à vous livrer demain matin." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She protects his turn to speak and keeps one for the other party.",
+                "fr": "Elle protège son temps de parole et en réserve un à l’autre partie.",
+                "de": "Sie schützt seine Redezeit und sichert auch der anderen Partei eine zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "si-je-vous-entends",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Le prix, passe encore. Mais découvrir le retard le jour même, c’est humiliant !"
+              },
+              "roleId": "mediatrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Si je vous entends bien, ce qui compte pour vous, c’est de payer moins cher."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Vous vous réjouissez donc d’avoir été averti si tôt."
+                },
+                { "optionId": "o3", "text": "Vous avez tort de le prendre ainsi." },
+                {
+                  "optionId": "o4",
+                  "text": "Si je vous entends bien, ce qui compte pour vous, c’est d’être traité avec considération."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Passe encore sets the price aside: the hurt is about respect.",
+                "fr": "Passe encore met le prix de côté : la blessure touche au respect.",
+                "de": "Passe encore stellt den Preis zurück: Verletzt ist er wegen fehlenden Respekts."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "apporterait",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Je veux que le contrat soit annulé, un point c’est tout."
+              },
+              "roleId": "mediatrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "J’entends votre demande. Qu’est-ce que cela vous apporterait ?"
+                },
+                { "optionId": "o2", "text": "Vous souhaitez donc prolonger le contrat." },
+                { "optionId": "o3", "text": "Vous avez raison, elle est en faute." },
+                { "optionId": "o4", "text": "Très bien, le contrat vous convient donc tel quel." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She acknowledges the demand, takes no side and looks for the need behind it.",
+                "fr": "Elle accueille la demande sans prendre parti et cherche le besoin qu’elle cache.",
+                "de": "Sie nimmt die Forderung auf, ergreift nicht Partei und sucht das Bedürfnis dahinter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "vous-rejoignez",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Au fond, elle et moi, nous voulons éviter le tribunal."
+              },
+              "roleId": "mediatrice",
+              "options": [
+                { "optionId": "o1", "text": "Vous tenez donc l’un et l’autre à un procès." },
+                { "optionId": "o2", "text": "Je constate que tout vous oppose sur ce point." },
+                {
+                  "optionId": "o3",
+                  "text": "Je constate que vous vous rejoignez sur l’essentiel : trouver une solution amiable."
+                },
+                { "optionId": "o4", "text": "Vous êtes donc le seul à vouloir éviter le tribunal." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Elle et moi, nous voulons: both parties share this aim.",
+                "fr": "Elle et moi, nous voulons : les deux parties partagent ce but.",
+                "de": "Elle et moi, nous voulons: Beide Parteien teilen dieses Ziel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "permettrait",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Je voudrais bien tourner la page, mais je n’y arrive pas."
+              },
+              "roleId": "mediatrice",
+              "options": [
+                { "optionId": "o1", "text": "Puisque c’est déjà fait, signons." },
+                { "optionId": "o2", "text": "Qu’est-ce qui vous permettrait de le faire ?" },
+                { "optionId": "o3", "text": "Vous ne souhaitez donc pas tourner la page." },
+                { "optionId": "o4", "text": "Madame Vasseur, elle, n’a rien à se reprocher." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He wants to but cannot: she asks what would make it possible.",
+                "fr": "Il veut mais ne peut pas : elle demande ce qui rendrait la chose possible.",
+                "de": "Er will, kann aber nicht: Sie fragt, was es möglich machen würde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "a-supposer",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Sans garantie écrite, je ne signe rien."
+              },
+              "roleId": "mediatrice",
+              "options": [
+                { "optionId": "o1", "text": "Vous signez donc sans condition." },
+                {
+                  "optionId": "o2",
+                  "text": "Une promesse orale vous suffit, si je comprends bien."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "À supposer que vous l’obteniez, signeriez-vous aujourd’hui ?"
+                },
+                { "optionId": "o4", "text": "Vous n’attendez donc aucune garantie." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She turns his condition into a hypothesis and tests his commitment.",
+                "fr": "Elle transforme sa condition en hypothèse et teste son engagement.",
+                "de": "Sie macht aus seiner Bedingung eine Hypothese und prüft seine Bereitschaft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "serais-pret",
+              "context": {
+                "roleId": "mediatrice",
+                "text": "Madame Vasseur vous propose une remise de cinq pour cent. Qu’en dites-vous ?"
+              },
+              "roleId": "restaurateur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je serais prêt à l’accepter, à condition qu’elle figure dans l’accord."
+                },
+                { "optionId": "o2", "text": "Elle refuse la moindre remise, c’est bien dommage." },
+                { "optionId": "o3", "text": "C’est moi qui la lui ai accordée." },
+                {
+                  "optionId": "o4",
+                  "text": "Je vous invite à exposer vos griefs, Madame la médiatrice."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He accepts the offer cautiously and adds a condition.",
+                "fr": "Il accepte l’offre avec prudence et y ajoute une condition.",
+                "de": "Er nimmt das Angebot vorsichtig an und stellt eine Bedingung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-grief",
+              "wordId": "grief",
+              "prompt": { "en": "grievance (gr…)", "de": "Beschwerdepunkt (gr…)" },
+              "accepted": { "answers": ["un grief"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un grief, a precise complaint.",
+                "fr": "Nom masculin : un grief, un reproche précis.",
+                "de": "Maskulines Nomen: un grief, ein konkreter Vorwurf."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-contrepartie",
+              "wordId": "contrepartie",
+              "prompt": {
+                "en": "something given in return (contrepa…)",
+                "de": "Gegenleistung (contrepa…)"
+              },
+              "accepted": { "answers": ["une contrepartie"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like une partie: une contrepartie.",
+                "fr": "Nom féminin, comme une partie : une contrepartie.",
+                "de": "Feminines Nomen, wie une partie: une contrepartie."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-protocole",
+              "wordId": "protocole",
+              "prompt": {
+                "en": "settlement agreement (prot… d’…)",
+                "de": "Vergleichsvereinbarung (prot… d’…)"
+              },
+              "accepted": { "answers": ["un protocole d’accord"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un protocole d’accord.",
+                "fr": "Nom masculin : un protocole d’accord.",
+                "de": "Maskulines Nomen: un protocole d’accord."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "si-je-vous-entends",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Qu’elle me rembourse, ce serait bien. Qu’elle me parle franchement, ce serait mieux."
+              },
+              "roleId": "mediatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "soit franche." },
+                { "tokenId": "t2", "text": "ce que compte pour vous," },
+                { "tokenId": "t3", "text": "Si je vous entends bien," },
+                { "tokenId": "t4", "text": "c’est" },
+                { "tokenId": "t5", "text": "être franche." },
+                { "tokenId": "t6", "text": "ce qui compte pour vous," },
+                { "tokenId": "t7", "text": "qu’elle" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t3", "t6", "t4", "t7", "t1"]],
+              "answerExplanation": {
+                "en": "Ce qui is the subject of compte; after qu’elle the verb is in the subjunctive: soit.",
+                "fr": "Ce qui est le sujet de compte ; après qu’elle, le verbe est au subjonctif : soit.",
+                "de": "Ce qui ist Subjekt von compte; nach qu’elle steht das Verb im Subjonctif: soit."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "vous-rejoignez",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "Elle non plus ne veut pas d’un procès, je le reconnais."
+              },
+              "roleId": "mediatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "sur" },
+                { "tokenId": "t2", "text": "vous rejoindre" },
+                { "tokenId": "t3", "text": "Je constate" },
+                { "tokenId": "t4", "text": "ce refus du procès." },
+                { "tokenId": "t5", "text": "que vous" },
+                { "tokenId": "t6", "text": "de" },
+                { "tokenId": "t7", "text": "vous rejoignez" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t3", "t5", "t7", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "After que vous the verb is conjugated: vous vous rejoignez, followed by sur.",
+                "fr": "Après que vous, le verbe est conjugué : vous vous rejoignez, suivi de sur.",
+                "de": "Nach que vous ist das Verb konjugiert: vous vous rejoignez, gefolgt von sur."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "permettrait",
+              "context": {
+                "roleId": "restaurateur",
+                "text": "En l’état, je ne peux pas signer ce document."
+              },
+              "roleId": "mediatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "à" },
+                { "tokenId": "t2", "text": "vous permettrait" },
+                { "tokenId": "t3", "text": "Qu’est-ce que" },
+                { "tokenId": "t4", "text": "le signer ?" },
+                { "tokenId": "t5", "text": "Qu’est-ce qui" },
+                { "tokenId": "t6", "text": "de" }
+              ],
+              "distractorTokenIds": ["t1", "t3"],
+              "acceptedOrders": [["t5", "t2", "t6", "t4"]],
+              "answerExplanation": {
+                "en": "The question word is the subject, so qu’est-ce qui; permettre takes de + infinitive.",
+                "fr": "Le mot interrogatif est sujet, donc qu’est-ce qui ; permettre se construit avec de + infinitif.",
+                "de": "Das Fragewort ist Subjekt, also qu’est-ce qui; permettre steht mit de + Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "serais-pret",
+              "context": {
+                "roleId": "mediatrice",
+                "text": "Que feriez-vous si elle s’engageait sur une date ?"
+              },
+              "roleId": "restaurateur",
+              "tokens": [
+                { "tokenId": "t1", "text": "lui confier" },
+                { "tokenId": "t2", "text": "prête" },
+                { "tokenId": "t3", "text": "à" },
+                { "tokenId": "t4", "text": "Je serais" },
+                { "tokenId": "t5", "text": "les étagères." },
+                { "tokenId": "t6", "text": "en" },
+                { "tokenId": "t7", "text": "prêt" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t4", "t7", "t3", "t1", "t5"]],
+              "answerExplanation": {
+                "en": "The speaker is a man, so prêt; it is followed by à + infinitive.",
+                "fr": "C’est un homme qui parle, donc prêt ; il est suivi de à + infinitif.",
+                "de": "Es spricht ein Mann, also prêt; darauf folgt à + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Sers-toi des mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Nutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "mediatrice",
+                  "before": "Bonjour, Monsieur Lenoir.",
+                  "translation": {
+                    "en": "Good morning, Mr Lenoir. I invite you to set out the facts.",
+                    "de": "Guten Tag, Herr Lenoir. Ich lade Sie ein, die Fakten darzulegen."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "invite-exposer",
+                    "accepted": { "answers": ["Je vous invite à exposer"] },
+                    "answerExplanation": {
+                      "en": "She gives him the floor: Je vous invite à exposer + noun.",
+                      "fr": "Elle lui donne la parole : Je vous invite à exposer + nom.",
+                      "de": "Sie erteilt ihm das Wort: Je vous invite à exposer + Nomen."
+                    }
+                  },
+                  "after": "les faits. (inviter, exposer)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "restaurateur",
+                  "before": "Ma blanchisseuse, Madame Morel, a égaré quarante nappes la veille d’un mariage. J’exige des excuses écrites.",
+                  "translation": {
+                    "en": "The owner of the laundry I use, Ms Morel, lost forty tablecloths the day before a wedding. I demand a written apology.",
+                    "de": "Meine Wäscherin, Frau Morel, hat am Tag vor einer Hochzeit vierzig Tischdecken verloren. Ich verlange eine schriftliche Entschuldigung."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "mediatrice",
+                  "before": "Imaginons que vous les receviez.",
+                  "translation": {
+                    "en": "Let’s imagine you receive it. What would that bring you?",
+                    "de": "Stellen wir uns vor, Sie bekommen sie. Was würde Ihnen das bringen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "apporterait",
+                    "accepted": {
+                      "answers": [
+                        "Qu’est-ce que cela vous apporterait",
+                        "Qu’est-ce que ça vous apporterait"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She looks for the need behind the demand, in the conditional: apporterait.",
+                      "fr": "Elle cherche le besoin derrière l’exigence, au conditionnel : apporterait.",
+                      "de": "Sie sucht das Bedürfnis hinter der Forderung, im Conditionnel: apporterait."
+                    }
+                  },
+                  "after": "? (est-ce que, cela, apporter au conditionnel)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "restaurateur",
+                  "before": "La preuve qu’elle prend mon métier au sérieux. Et je veux aussi une indemnité.",
+                  "translation": {
+                    "en": "Proof that she takes my profession seriously. And I want compensation too.",
+                    "de": "Den Beweis, dass sie meinen Beruf ernst nimmt. Und ich will auch eine Entschädigung."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "mediatrice",
+                  "before": "",
+                  "translation": {
+                    "en": "Supposing that Ms Morel compensates you, would you drop the legal action?",
+                    "de": "Angenommen, dass Frau Morel Sie entschädigt: Würden Sie auf rechtliche Schritte verzichten?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "a-supposer",
+                    "accepted": {
+                      "answers": [
+                        "À supposer que",
+                        "A supposer que",
+                        "En supposant que",
+                        "Supposé que",
+                        "Supposons que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She tests a hypothesis: À supposer que + subjunctive.",
+                      "fr": "Elle teste une hypothèse : À supposer que + subjonctif.",
+                      "de": "Sie prüft eine Hypothese: À supposer que + Subjonctif."
+                    }
+                  },
+                  "after": "Madame Morel vous indemnise, renonceriez-vous aux poursuites ? (supposer)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "restaurateur",
+                  "before": "",
+                  "translation": {
+                    "en": "I would be prepared to drop it, but I want a guarantee for the future.",
+                    "de": "Ich wäre bereit, darauf zu verzichten, aber ich will eine Garantie für die Zukunft."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "serais-pret",
+                    "accepted": { "answers": ["Je serais prêt à"] },
+                    "answerExplanation": {
+                      "en": "A cautious offer from a man: Je serais prêt à + infinitive.",
+                      "fr": "Une offre prudente, faite par un homme : Je serais prêt à + infinitif.",
+                      "de": "Ein vorsichtiges Angebot eines Mannes: Je serais prêt à + Infinitiv."
+                    }
+                  },
+                  "after": "y renoncer, mais je veux une garantie pour l’avenir. (être prêt, au conditionnel)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "mediatrice",
+                  "before": "Quelle forme prendrait cette garantie ?",
+                  "translation": {
+                    "en": "What form would this guarantee take?",
+                    "de": "Welche Form hätte diese Garantie?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "restaurateur",
+                  "before": "Une livraison vérifiée avec moi, la veille de chaque réception.",
+                  "translation": {
+                    "en": "A delivery checked with me, the day before each reception.",
+                    "de": "Eine Lieferung, die am Tag vor jedem Empfang mit mir geprüft wird."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "mediatrice",
+                  "before": "Je le note. Nous allons soumettre cette proposition à Madame Morel.",
+                  "translation": {
+                    "en": "I’ll make a note of that. We will put this proposal to Ms Morel.",
+                    "de": "Ich notiere es. Wir werden Frau Morel diesen Vorschlag unterbreiten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "restaurateur",
+                  "before": "Entendu. Si elle accepte, je signe aujourd’hui même.",
+                  "translation": {
+                    "en": "Agreed. If she accepts, I’ll sign this very day.",
+                    "de": "Einverstanden. Wenn sie zustimmt, unterschreibe ich noch heute."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

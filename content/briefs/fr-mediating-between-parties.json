@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-mediating-between-parties",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Derrière les positions, les intérêts : mener une médiation",
+  "objective": {
+    "en": "Lead a mediation between two parties: have each position set out, reword the real interests and explore a way out.",
+    "fr": "Mener une médiation entre deux parties : faire exposer chaque position, reformuler les intérêts réels et chercher une issue.",
+    "de": "Eine Mediation zwischen zwei Parteien leiten: Positionen darlegen lassen, die wahren Interessen umformulieren und einen Ausweg suchen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:18:55.090Z",
+    "inputHashes": { "outline": "71d0828b0cceb42a6b416cc57aa3392cde6e71909b7305adef34498b723c80ac" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A mediator brings together a restaurant owner and a joiner who are in dispute; we follow her exchange with the restaurant owner while the joiner listens.",
+    "fr": "Une médiatrice réunit un restaurateur et une menuisière en conflit ; on suit son échange avec le restaurateur, pendant que la menuisière écoute.",
+    "de": "Eine Mediatorin bringt einen Restaurantbesitzer und eine Tischlerin zusammen, die im Streit liegen; wir verfolgen ihr Gespräch mit dem Restaurantbesitzer, während die Tischlerin zuhört."
+  },
+  "coverageNotes": {
+    "en": "Having a position set out (Je vous invite à exposer), rewording the real interests (Si je vous entends bien, ce qui compte pour vous, c’est ; Qu’est-ce que cela vous apporterait ?), naming common ground (Je constate que vous vous rejoignez sur), looking for a way out (Qu’est-ce qui vous permettrait de ; À supposer que ; Je serais prêt à).",
+    "fr": "Faire exposer une position (Je vous invite à exposer), reformuler les intérêts réels (Si je vous entends bien, ce qui compte pour vous, c’est ; Qu’est-ce que cela vous apporterait ?), nommer un point commun (Je constate que vous vous rejoignez sur), chercher une issue (Qu’est-ce qui vous permettrait de ; À supposer que ; Je serais prêt à).",
+    "de": "Eine Position darlegen lassen (Je vous invite à exposer), die wahren Interessen umformulieren (Si je vous entends bien, ce qui compte pour vous, c’est ; Qu’est-ce que cela vous apporterait ?), Gemeinsames benennen (Je constate que vous vous rejoignez sur), einen Ausweg suchen (Qu’est-ce qui vous permettrait de ; À supposer que ; Je serais prêt à)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "mediatrice",
+      "label": "la médiatrice",
+      "translation": { "en": "the mediator", "de": "die Mediatorin" }
+    },
+    {
+      "id": "restaurateur",
+      "label": "le restaurateur",
+      "translation": { "en": "the restaurant owner", "de": "der Restaurantbesitzer" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "invite-exposer",
+      "text": "Je vous invite à exposer",
+      "openEnd": true,
+      "translations": { "en": ["I invite you to set out"], "de": ["Ich lade Sie ein darzulegen"] },
+      "explanation": {
+        "en": "The mediator gives someone the floor without judging. A noun follows: votre position, les faits. Formal (vous).",
+        "fr": "La médiatrice donne la parole sans juger. Un nom suit : votre position, les faits. Registre formel (vous).",
+        "de": "Die Mediatorin erteilt das Wort, ohne zu urteilen. Es folgt ein Nomen: votre position, les faits. Formell (vous)."
+      },
+      "example": {
+        "text": "Monsieur Lenoir, je vous invite à exposer votre position sans être interrompu.",
+        "translation": {
+          "en": "Mr Lenoir, I invite you to set out your position without being interrupted.",
+          "de": "Herr Lenoir, ich lade Sie ein, Ihre Position darzulegen, ohne unterbrochen zu werden."
+        }
+      }
+    },
+    {
+      "id": "si-je-vous-entends",
+      "text": "Si je vous entends bien, ce qui compte pour vous, c’est",
+      "openEnd": true,
+      "translations": {
+        "en": ["If I hear you correctly, what matters to you is"],
+        "de": ["Wenn ich Sie richtig verstehe, geht es Ihnen vor allem um"]
+      },
+      "explanation": {
+        "en": "Rewords the interest behind a demand and lets the person correct you. Followed by a noun, de + infinitive or que + subjunctive.",
+        "fr": "Reformule l’intérêt caché derrière une exigence et laisse l’autre te corriger. Suivi d’un nom, de de + infinitif ou de que + subjonctif.",
+        "de": "Formuliert das Interesse hinter einer Forderung neu und lässt Raum für Korrektur. Es folgt ein Nomen, de + Infinitiv oder que + Subjonctif."
+      },
+      "example": {
+        "text": "Si je vous entends bien, ce qui compte pour vous, c’est d’être prévenu à temps.",
+        "translation": {
+          "en": "If I hear you correctly, what matters to you is being told in time.",
+          "de": "Wenn ich Sie richtig verstehe, geht es Ihnen vor allem darum, rechtzeitig informiert zu werden."
+        }
+      }
+    },
+    {
+      "id": "apporterait",
+      "text": "Qu’est-ce que cela vous apporterait ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What would that bring you?"],
+        "de": ["Was würde Ihnen das bringen?"]
+      },
+      "explanation": {
+        "en": "Moves from the demand to the need behind it. Ask it in a neutral tone, or it may sound ironic.",
+        "fr": "Fait passer de l’exigence au besoin qu’elle cache. Pose la question d’un ton neutre, sinon elle peut sembler ironique.",
+        "de": "Führt von der Forderung zum Bedürfnis dahinter. Stell die Frage in neutralem Ton, sonst kann sie ironisch klingen."
+      },
+      "example": {
+        "text": "Vous exigez des excuses écrites. Qu’est-ce que cela vous apporterait ?",
+        "translation": {
+          "en": "You are demanding a written apology. What would that bring you?",
+          "de": "Sie verlangen eine schriftliche Entschuldigung. Was würde Ihnen das bringen?"
+        }
+      }
+    },
+    {
+      "id": "vous-rejoignez",
+      "text": "Je constate que vous vous rejoignez sur",
+      "openEnd": true,
+      "translations": {
+        "en": ["I note that you agree on"],
+        "de": ["Ich stelle fest, dass Sie sich einig sind über"]
+      },
+      "explanation": {
+        "en": "Names what the two parties already share. Here vous means both of them; a noun follows sur.",
+        "fr": "Nomme ce que les deux parties partagent déjà. Ici, vous désigne les deux ; un nom suit sur.",
+        "de": "Benennt, was beide Parteien schon verbindet. Vous meint hier beide; nach sur steht ein Nomen."
+      },
+      "example": {
+        "text": "Je constate que vous vous rejoignez sur la qualité du travail.",
+        "translation": {
+          "en": "I note that you agree on the quality of the work.",
+          "de": "Ich stelle fest, dass Sie sich über die Qualität der Arbeit einig sind."
+        }
+      }
+    },
+    {
+      "id": "permettrait",
+      "text": "Qu’est-ce qui vous permettrait de",
+      "openEnd": true,
+      "translations": {
+        "en": ["What would allow you to"],
+        "de": ["Was würde es Ihnen ermöglichen"]
+      },
+      "explanation": {
+        "en": "Invites the person to imagine the conditions of a solution. An infinitive follows de.",
+        "fr": "Invite la personne à imaginer les conditions d’une solution. Un infinitif suit de.",
+        "de": "Lädt die Person ein, sich die Bedingungen einer Lösung vorzustellen. Nach de steht ein Infinitiv."
+      },
+      "example": {
+        "text": "Qu’est-ce qui vous permettrait de tourner la page ?",
+        "translation": {
+          "en": "What would allow you to move on?",
+          "de": "Was würde es Ihnen ermöglichen, einen Schlussstrich zu ziehen?"
+        }
+      }
+    },
+    {
+      "id": "a-supposer",
+      "text": "À supposer que",
+      "openEnd": true,
+      "translations": { "en": ["Supposing that"], "de": ["Angenommen, dass"] },
+      "explanation": {
+        "en": "Tests a solution without committing anyone. The verb after que is in the subjunctive.",
+        "fr": "Teste une solution sans engager personne. Le verbe après que est au subjonctif.",
+        "de": "Prüft eine Lösung, ohne jemanden festzulegen. Das Verb nach que steht im Subjonctif."
+      },
+      "example": {
+        "text": "À supposer que la facture soit réduite, la paieriez-vous dès cette semaine ?",
+        "translation": {
+          "en": "Supposing that the invoice were reduced, would you pay it this week?",
+          "de": "Angenommen, dass die Rechnung gekürzt wird: Würden Sie sie noch diese Woche bezahlen?"
+        }
+      }
+    },
+    {
+      "id": "serais-pret",
+      "text": "Je serais prêt à",
+      "openEnd": true,
+      "translations": { "en": ["I would be prepared to"], "de": ["Ich wäre bereit"] },
+      "explanation": {
+        "en": "One party makes an opening; the conditional keeps it cautious. An infinitive follows. A woman says prête.",
+        "fr": "Une partie fait une ouverture ; le conditionnel la rend prudente. Un infinitif suit. Une femme dit prête.",
+        "de": "Eine Partei macht ein Angebot; das Conditionnel hält es vorsichtig. Es folgt ein Infinitiv. Eine Frau sagt prête."
+      },
+      "example": {
+        "text": "Je serais prêt à régler le solde, pourvu qu’on me remette un calendrier.",
+        "translation": {
+          "en": "I would be prepared to pay the balance, provided I am given a schedule.",
+          "de": "Ich wäre bereit, den Restbetrag zu zahlen, sofern man mir einen Zeitplan gibt."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "grief",
+      "term": "grief",
+      "teachingForm": "un grief",
+      "translations": { "en": ["grievance"], "de": ["Beschwerdepunkt"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a precise complaint against someone, often in the plural (exposer ses griefs). It does not mean grief.",
+        "fr": "Nom masculin : un reproche précis adressé à quelqu’un, souvent au pluriel (exposer ses griefs).",
+        "de": "Maskulines Nomen: ein konkreter Vorwurf gegen jemanden, oft im Plural (exposer ses griefs)."
+      },
+      "example": {
+        "text": "Chaque partie expose ses griefs.",
+        "translation": {
+          "en": "Each party sets out its grievances.",
+          "de": "Jede Partei legt ihre Beschwerdepunkte dar."
+        }
+      }
+    },
+    {
+      "id": "contrepartie",
+      "term": "contrepartie",
+      "teachingForm": "une contrepartie",
+      "translations": { "en": ["something given in return"], "de": ["Gegenleistung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: what one side gives in exchange for something. Also en contrepartie, in return.",
+        "fr": "Nom féminin : ce qu’on donne en échange de quelque chose. On dit aussi en contrepartie.",
+        "de": "Feminines Nomen: was man im Austausch für etwas gibt. Auch en contrepartie, im Gegenzug."
+      },
+      "example": {
+        "text": "Il accepte de payer, mais il demande une contrepartie.",
+        "translation": {
+          "en": "He agrees to pay, but he is asking for something in return.",
+          "de": "Er ist bereit zu zahlen, verlangt aber eine Gegenleistung."
+        }
+      }
+    },
+    {
+      "id": "protocole",
+      "term": "protocole d’accord",
+      "teachingForm": "un protocole d’accord",
+      "translations": { "en": ["settlement agreement"], "de": ["Vergleichsvereinbarung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the document that records what the parties have agreed.",
+        "fr": "Nom masculin : le document qui consigne ce dont les parties sont convenues.",
+        "de": "Maskulines Nomen: das Dokument, das festhält, worauf sich die Parteien geeinigt haben."
+      },
+      "example": {
+        "text": "Les deux parties ont signé un protocole d’accord.",
+        "translation": {
+          "en": "Both parties have signed a settlement agreement.",
+          "de": "Beide Parteien haben eine Vergleichsvereinbarung unterschrieben."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1565 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-summarising-in-few-words",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Résumer un texte au quart de sa longueur",
+  "objective": {
+    "en": "Condense an argumentative text to a quarter of its length, without quoting or commenting, keeping the order of the ideas and the author’s voice.",
+    "fr": "Contracter un texte argumentatif au quart de sa longueur, sans citer ni commenter, en gardant l’ordre des idées et l’énonciation.",
+    "de": "Einen argumentativen Text auf ein Viertel kürzen, ohne zu zitieren oder zu kommentieren, und dabei Gedankenfolge und Sprecherperspektive beibehalten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:57:22.240Z",
+    "inputHashes": {
+      "outline": "81790915673a4e71f9c6a70e949685ef879762e76d393c913638e53775970083",
+      "brief": "85939f3bb90e85699ebc99c6fb2743a453c00e3719ff332e38ec8a07842d9ccd"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["enonciation", "redondance", "contresens", "decompte", "elaguer"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "au-quart",
+                "sans-citer",
+                "ordre-idees",
+                "seffacer",
+                "je-soutiens",
+                "on-mobjectera",
+                "jen-conclus"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "professeur",
+                  "text": "Alors, ce texte sur l’ennui, vous avez réussi à le ramener au quart de sa longueur ?",
+                  "translation": {
+                    "en": "So, that text on boredom, did you manage to cut it down to a quarter of its length?",
+                    "de": "Nun, dieser Text über die Langeweile, haben Sie es geschafft, ihn auf ein Viertel seiner Länge zu kürzen?"
+                  },
+                  "note": {
+                    "en": "Ramener à gives the size you reach after cutting.",
+                    "fr": "Ramener à indique la taille obtenue après réduction.",
+                    "de": "Ramener à nennt den Umfang nach dem Kürzen."
+                  },
+                  "expressionIds": ["au-quart"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "etudiante",
+                  "text": "Presque. J’en suis à deux cent quarante mots pour un texte de huit cents.",
+                  "translation": {
+                    "en": "Almost. I’m at two hundred and forty words for a text of eight hundred.",
+                    "de": "Fast. Ich bin bei zweihundertvierzig Wörtern für einen Text von achthundert."
+                  },
+                  "note": {
+                    "en": "J’en suis à … says how far you have got.",
+                    "fr": "J’en suis à … dit à quel point tu es arrivé dans un travail.",
+                    "de": "J’en suis à … sagt, wie weit man mit einer Arbeit ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "professeur",
+                  "text": "Visez deux cents mots, à dix pour cent près. Élaguez les redondances et les exemples secondaires.",
+                  "translation": {
+                    "en": "Aim for two hundred words, give or take ten per cent. Prune the redundancies and the minor examples.",
+                    "de": "Peilen Sie zweihundert Wörter an, plus/minus zehn Prozent. Streichen Sie Redundanzen und nebensächliche Beispiele."
+                  },
+                  "note": {
+                    "en": "À dix pour cent près: between 180 and 220 words here.",
+                    "fr": "À dix pour cent près : ici, entre 180 et 220 mots.",
+                    "de": "À dix pour cent près: hier zwischen 180 und 220 Wörtern."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "etudiante",
+                  "text": "J’ai pourtant tout reformulé sans citer ni commenter. Pourquoi avez-vous souligné ma première phrase ?",
+                  "translation": {
+                    "en": "But I reworded everything without quoting or commenting. Why did you underline my first sentence?",
+                    "de": "Ich habe doch alles umformuliert, ohne zu zitieren oder zu kommentieren. Warum haben Sie meinen ersten Satz unterstrichen?"
+                  },
+                  "note": {
+                    "en": "Sans + infinitive + ni + infinitive rules out both actions.",
+                    "fr": "Sans + infinitif + ni + infinitif exclut les deux actions.",
+                    "de": "Sans + Infinitiv + ni + Infinitiv schließt beide Handlungen aus."
+                  },
+                  "expressionIds": ["sans-citer"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "professeur",
+                  "text": "Vous écrivez : « L’auteur soutient que l’ennui est fécond. » Or il faut s’effacer derrière l’auteur.",
+                  "translation": {
+                    "en": "You write: “The author maintains that boredom is fruitful.” But you have to step back behind the author.",
+                    "de": "Sie schreiben: „Der Autor vertritt die Ansicht, dass Langeweile fruchtbar ist.“ Man muss aber hinter den Autor zurücktreten."
+                  },
+                  "note": {
+                    "en": "L’auteur soutient que shows someone reporting the text from outside.",
+                    "fr": "L’auteur soutient que fait entendre quelqu’un qui rapporte le texte de l’extérieur.",
+                    "de": "Bei L’auteur soutient que hört man jemanden, der den Text von außen wiedergibt."
+                  },
+                  "expressionIds": ["seffacer"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "etudiante",
+                  "text": "Je parle donc à sa place : « Je soutiens que l’ennui est fécond. »",
+                  "translation": {
+                    "en": "So I speak in his place: “I maintain that boredom is fruitful.”",
+                    "de": "Ich spreche also an seiner Stelle: „Ich vertrete die Ansicht, dass Langeweile fruchtbar ist.“"
+                  },
+                  "note": {
+                    "en": "The je of the summary is the author’s je.",
+                    "fr": "Le je de la contraction est celui de l’auteur.",
+                    "de": "Das je der Kurzfassung ist das je des Autors."
+                  },
+                  "expressionIds": ["je-soutiens"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "professeur",
+                  "text": "Voilà, l’énonciation est juste. Et l’objection des parents, qu’en avez-vous fait ?",
+                  "translation": {
+                    "en": "There, the speaking voice is right. And the parents’ objection, what did you do with it?",
+                    "de": "Genau, die Sprecherperspektive stimmt. Und der Einwand der Eltern, was haben Sie damit gemacht?"
+                  },
+                  "note": {
+                    "en": "An objection the author discusses is part of the argument: keep it.",
+                    "fr": "Une objection que l’auteur discute fait partie du raisonnement : garde-la.",
+                    "de": "Ein Einwand, den der Autor erörtert, gehört zur Argumentation: Behalte ihn."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "etudiante",
+                  "text": "Je l’ai gardée : « On m’objectera que l’oisiveté inquiète les parents. »",
+                  "translation": {
+                    "en": "I kept it: “People will object that idleness worries parents.”",
+                    "de": "Ich habe ihn behalten: „Man wird mir entgegenhalten, dass Müßiggang die Eltern beunruhigt.“"
+                  },
+                  "note": {
+                    "en": "The future shows that the author foresees the criticism.",
+                    "fr": "Le futur montre que l’auteur prévoit la critique.",
+                    "de": "Das Futur zeigt, dass der Autor die Kritik voraussieht."
+                  },
+                  "expressionIds": ["on-mobjectera"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "professeur",
+                  "text": "Très bien, mais vous l’avez placée tout à la fin. Vous devez respecter l’ordre des idées.",
+                  "translation": {
+                    "en": "Very good, but you put it right at the end. You must keep to the order of the ideas.",
+                    "de": "Sehr gut, aber Sie haben ihn ganz ans Ende gestellt. Sie müssen die Reihenfolge der Gedanken einhalten."
+                  },
+                  "note": {
+                    "en": "Moving an argument changes the reasoning.",
+                    "fr": "Déplacer un argument modifie le raisonnement.",
+                    "de": "Wer ein Argument verschiebt, verändert den Gedankengang."
+                  },
+                  "expressionIds": ["ordre-idees"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "etudiante",
+                  "text": "Je la remets donc avant la dernière phrase : « J’en conclus que les enfants ont besoin d’heures vides. »",
+                  "translation": {
+                    "en": "So I’ll put it back before the last sentence: “I conclude from this that children need empty hours.”",
+                    "de": "Ich setze ihn also wieder vor den letzten Satz: „Daraus schließe ich, dass Kinder leere Stunden brauchen.“"
+                  },
+                  "note": {
+                    "en": "En sums up all the reasoning that comes before.",
+                    "fr": "En reprend tout le raisonnement qui précède.",
+                    "de": "En greift die ganze vorangehende Argumentation auf."
+                  },
+                  "expressionIds": ["jen-conclus"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "professeur",
+                  "text": "Parfait. Il ne vous manque plus que le décompte des mots.",
+                  "translation": {
+                    "en": "Perfect. All you need now is the word count.",
+                    "de": "Perfekt. Jetzt fehlt Ihnen nur noch die Wortzahl."
+                  },
+                  "note": {
+                    "en": "Il ne vous manque plus que …: one last thing remains to be done.",
+                    "fr": "Il ne vous manque plus que … : il reste une dernière chose à faire.",
+                    "de": "Il ne vous manque plus que …: Eine letzte Sache bleibt zu tun."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "etudiante",
+                  "text": "Je l’indique au bas de ma copie. Merci, monsieur !",
+                  "translation": {
+                    "en": "I’ll put it at the bottom of my paper. Thank you, sir!",
+                    "de": "Ich gebe sie unten auf meinem Blatt an. Vielen Dank!"
+                  },
+                  "note": {
+                    "en": "Une copie is the paper a student hands in.",
+                    "fr": "Une copie est la feuille que l’étudiant rend.",
+                    "de": "Une copie ist das Blatt, das man als Schüler oder Student abgibt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "au-quart",
+                  "answerExplanation": {
+                    "en": "Un quart is one part in four: this is the target length.",
+                    "fr": "Un quart, c’est une part sur quatre : la longueur visée.",
+                    "de": "Un quart ist einer von vier Teilen: die Ziellänge."
+                  }
+                },
+                {
+                  "id": "sans-citer",
+                  "answerExplanation": {
+                    "en": "Sans … ni … rules out both quotations and opinions.",
+                    "fr": "Sans … ni … exclut à la fois les citations et les avis.",
+                    "de": "Sans … ni … schließt Zitate und Meinungen aus."
+                  }
+                },
+                {
+                  "id": "ordre-idees",
+                  "answerExplanation": {
+                    "en": "Respecter here means to follow without changing.",
+                    "fr": "Respecter signifie ici suivre sans modifier.",
+                    "de": "Respecter heißt hier: befolgen, ohne etwas zu ändern."
+                  }
+                },
+                {
+                  "id": "seffacer",
+                  "answerExplanation": {
+                    "en": "S’effacer means to make yourself unnoticed, so that the author is heard.",
+                    "fr": "S’effacer, c’est se faire oublier pour laisser entendre l’auteur.",
+                    "de": "S’effacer heißt, sich zurückzunehmen, damit man den Autor hört."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-soutiens",
+                  "answerExplanation": {
+                    "en": "Soutenir que introduces a thesis.",
+                    "fr": "Soutenir que introduit une thèse.",
+                    "de": "Soutenir que leitet eine These ein."
+                  }
+                },
+                {
+                  "id": "on-mobjectera",
+                  "answerExplanation": {
+                    "en": "Objecter que introduces an argument against the thesis.",
+                    "fr": "Objecter que introduit un argument contre la thèse.",
+                    "de": "Objecter que leitet ein Argument gegen die These ein."
+                  }
+                },
+                {
+                  "id": "jen-conclus",
+                  "answerExplanation": {
+                    "en": "Conclure que introduces the result of the reasoning; en means from this.",
+                    "fr": "Conclure que introduit le résultat du raisonnement ; en signifie de cela.",
+                    "de": "Conclure que leitet das Ergebnis der Argumentation ein; en bedeutet daraus."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "enonciation",
+                  "answerExplanation": {
+                    "en": "Une énonciation concerns who speaks in the text.",
+                    "fr": "L’énonciation concerne celui qui parle dans le texte.",
+                    "de": "Bei der énonciation geht es darum, wer im Text spricht."
+                  }
+                },
+                {
+                  "id": "redondance",
+                  "answerExplanation": {
+                    "en": "Une redondance repeats without adding anything.",
+                    "fr": "Une redondance répète sans rien ajouter.",
+                    "de": "Une redondance wiederholt, ohne etwas hinzuzufügen."
+                  }
+                },
+                {
+                  "id": "contresens",
+                  "answerExplanation": {
+                    "en": "Contre + sens: against the meaning.",
+                    "fr": "Contre + sens : à l’opposé du sens.",
+                    "de": "Contre + sens: gegen den Sinn."
+                  }
+                },
+                {
+                  "id": "decompte",
+                  "answerExplanation": {
+                    "en": "Décompte belongs to the family of compter, to count.",
+                    "fr": "Décompte appartient à la famille de compter.",
+                    "de": "Décompte gehört zur Wortfamilie von compter, zählen."
+                  }
+                },
+                {
+                  "id": "elaguer",
+                  "answerExplanation": {
+                    "en": "You prune a text as you prune a tree.",
+                    "fr": "On élague un texte comme on élague un arbre.",
+                    "de": "Man stutzt einen Text wie einen Baum."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["enonciation", "redondance", "contresens", "decompte"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "au-quart",
+              "context": {
+                "roleId": "etudiante",
+                "text": "Quelle longueur dois-je viser, monsieur ?"
+              },
+              "roleId": "professeur",
+              "before": "Le texte compte mille mots : ramenez-le",
+              "after": "(deux cent cinquante mots).",
+              "choiceExpressionIds": ["sans-citer", "au-quart", "ordre-idees", "seffacer"],
+              "answerExplanation": {
+                "en": "250 out of 1,000 words is a quarter, and ramener needs a target: au quart.",
+                "fr": "250 mots sur 1 000, c’est un quart, et ramener appelle un but : au quart.",
+                "de": "250 von 1000 Wörtern sind ein Viertel, und ramener verlangt ein Ziel: au quart."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "sans-citer",
+              "context": {
+                "roleId": "etudiante",
+                "text": "Ai-je le droit de reprendre une phrase entre guillemets et de dire ce que j’en pense ?"
+              },
+              "roleId": "professeur",
+              "before": "Non : vous devez tout reformuler",
+              "after": ".",
+              "choiceExpressionIds": ["sans-citer", "ordre-idees", "au-quart", "seffacer"],
+              "answerExplanation": {
+                "en": "She asks about quotation marks and her opinion: both are ruled out.",
+                "fr": "Elle parle de guillemets et de son avis : les deux sont exclus.",
+                "de": "Sie fragt nach Anführungszeichen und eigener Meinung: Beides ist ausgeschlossen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "ordre-idees",
+              "context": {
+                "roleId": "etudiante",
+                "text": "J’ai commencé par la conclusion du texte, elle me semblait plus frappante."
+              },
+              "roleId": "professeur",
+              "before": "C’est une erreur de construction : il faut",
+              "after": "telles que le texte les enchaîne.",
+              "choiceExpressionIds": ["seffacer", "au-quart", "sans-citer", "ordre-idees"],
+              "answerExplanation": {
+                "en": "The mistake is about order, and telles agrees with idées.",
+                "fr": "L’erreur porte sur l’ordre, et telles s’accorde avec idées.",
+                "de": "Der Fehler betrifft die Reihenfolge, und telles richtet sich nach idées."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "seffacer",
+              "context": {
+                "roleId": "etudiante",
+                "text": "J’ai écrit : « L’auteur a tort de mépriser la vitesse. »"
+              },
+              "roleId": "professeur",
+              "before": "Personne ne vous demande votre avis : vous devez",
+              "after": "et parler en son nom.",
+              "choiceExpressionIds": ["sans-citer", "je-soutiens", "seffacer", "au-quart"],
+              "answerExplanation": {
+                "en": "She judges the author; she should let him speak. Devoir is followed by an infinitive.",
+                "fr": "Elle juge l’auteur ; elle devrait le laisser parler. Devoir est suivi d’un infinitif.",
+                "de": "Sie beurteilt den Autor, statt ihn sprechen zu lassen. Auf devoir folgt ein Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "je-soutiens",
+              "context": {
+                "roleId": "professeur",
+                "text": "Comment transposez-vous « L’auteur soutient que la lenteur est une vertu » ?"
+              },
+              "roleId": "etudiante",
+              "before": "J’écris : «",
+              "after": "la lenteur est une vertu. »",
+              "choiceExpressionIds": ["jen-conclus", "je-soutiens", "on-mobjectera", "seffacer"],
+              "answerExplanation": {
+                "en": "The verb soutenir stays; only the person changes: l’auteur becomes je.",
+                "fr": "Le verbe soutenir reste ; seule la personne change : l’auteur devient je.",
+                "de": "Das Verb soutenir bleibt; nur die Person ändert sich: l’auteur wird zu je."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "on-mobjectera",
+              "context": {
+                "roleId": "professeur",
+                "text": "Ici, l’auteur anticipe une critique de ses adversaires. Que devient-elle ?"
+              },
+              "roleId": "etudiante",
+              "before": "Elle devient : «",
+              "after": "cette lenteur coûte cher. »",
+              "choiceExpressionIds": ["on-mobjectera", "je-soutiens", "seffacer", "jen-conclus"],
+              "answerExplanation": {
+                "en": "The idea comes from the opponents, so the author neither maintains nor concludes it.",
+                "fr": "L’idée vient des adversaires : l’auteur ne la soutient pas et ne la conclut pas.",
+                "de": "Der Gedanke stammt von den Gegnern: Der Autor vertritt ihn nicht und schließt nicht darauf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "jen-conclus",
+              "context": {
+                "roleId": "professeur",
+                "text": "Et la dernière phrase, celle où l’auteur tire la leçon de tout ce qui précède ?"
+              },
+              "roleId": "etudiante",
+              "before": "Je l’ai condensée ainsi : «",
+              "after": "la lenteur doit s’apprendre. »",
+              "choiceExpressionIds": ["on-mobjectera", "seffacer", "jen-conclus", "je-soutiens"],
+              "answerExplanation": {
+                "en": "Drawing the lesson from what comes before is concluding: en refers back to it.",
+                "fr": "Tirer la leçon de ce qui précède, c’est conclure : en y renvoie.",
+                "de": "Die Lehre aus dem Vorangehenden ziehen heißt schließen: en verweist darauf."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "au-quart",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Elle a ramené" },
+                { "tokenId": "t2", "text": "l’article" },
+                { "tokenId": "t3", "text": "au quart" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "sa longueur." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Ramener + the text + au quart de sa longueur.",
+                "fr": "Ramener + le texte + au quart de sa longueur.",
+                "de": "Ramener + der Text + au quart de sa longueur."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "sans-citer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Reformulez" },
+                { "tokenId": "t2", "text": "chaque argument" },
+                { "tokenId": "t3", "text": "sans citer" },
+                { "tokenId": "t4", "text": "ni" },
+                { "tokenId": "t5", "text": "commenter." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Ni stands between the two infinitives.",
+                "fr": "Ni se place entre les deux infinitifs.",
+                "de": "Ni steht zwischen den beiden Infinitiven."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "ordre-idees",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Une bonne" },
+                { "tokenId": "t2", "text": "contraction" },
+                { "tokenId": "t3", "text": "doit" },
+                { "tokenId": "t4", "text": "respecter" },
+                { "tokenId": "t5", "text": "l’ordre" },
+                { "tokenId": "t6", "text": "des idées." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Subject, then doit + infinitive, then the object.",
+                "fr": "Le sujet, puis doit + infinitif, puis le complément.",
+                "de": "Subjekt, dann doit + Infinitiv, dann das Objekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "seffacer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Cet exercice" },
+                { "tokenId": "t2", "text": "oblige" },
+                { "tokenId": "t3", "text": "l’élève" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "s’effacer" },
+                { "tokenId": "t6", "text": "derrière" },
+                { "tokenId": "t7", "text": "l’auteur." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Obliger quelqu’un à + infinitive.",
+                "fr": "Obliger quelqu’un à + infinitif.",
+                "de": "Obliger quelqu’un à + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "je-soutiens",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "soutiens" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "la lecture" },
+                { "tokenId": "t5", "text": "exige" },
+                { "tokenId": "t6", "text": "du temps." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Je soutiens que + a full clause in the indicative.",
+                "fr": "Je soutiens que + une proposition à l’indicatif.",
+                "de": "Je soutiens que + ein Nebensatz im Indikativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "on-mobjectera",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On" },
+                { "tokenId": "t2", "text": "m’objectera" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "le temps" },
+                { "tokenId": "t5", "text": "nous" },
+                { "tokenId": "t6", "text": "manque." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The pronoun nous stands before the verb manque.",
+                "fr": "Le pronom nous se place avant le verbe manque.",
+                "de": "Das Pronomen nous steht vor dem Verb manque."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "jen-conclus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’en" },
+                { "tokenId": "t2", "text": "conclus" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "l’école" },
+                { "tokenId": "t5", "text": "doit" },
+                { "tokenId": "t6", "text": "ralentir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "En stands before the verb: J’en conclus que.",
+                "fr": "En se place avant le verbe : J’en conclus que.",
+                "de": "En steht vor dem Verb: J’en conclus que."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "au-quart",
+              "context": {
+                "roleId": "etudiante",
+                "text": "Jusqu’où faut-il réduire ce texte, monsieur ?"
+              },
+              "roleId": "professeur",
+              "options": [
+                { "optionId": "o1", "text": "Commencez par la thèse de l’auteur." },
+                { "optionId": "o2", "text": "Réduisez-le au quart de sa longueur." },
+                { "optionId": "o3", "text": "Supprimez d’abord les redondances." },
+                { "optionId": "o4", "text": "Évitez surtout les contresens." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Jusqu’où asks how far to cut: the answer gives a length.",
+                "fr": "Jusqu’où interroge sur la limite : la réponse donne une longueur.",
+                "de": "Jusqu’où fragt nach dem Ausmaß: Die Antwort nennt eine Länge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "sans-citer",
+              "context": {
+                "roleId": "etudiante",
+                "text": "Puis-je recopier les meilleures formules et donner mon avis ?"
+              },
+              "roleId": "professeur",
+              "options": [
+                { "optionId": "o1", "text": "Oui, à condition d’ajouter des guillemets." },
+                { "optionId": "o2", "text": "Non, commencez par la conclusion." },
+                { "optionId": "o3", "text": "Oui, mais indiquez le décompte des mots." },
+                { "optionId": "o4", "text": "Non, résumez sans citer ni commenter." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Copying is quoting, and giving your opinion is commenting: neither is allowed.",
+                "fr": "Recopier, c’est citer ; donner ton avis, c’est commenter : ni l’un ni l’autre n’est permis.",
+                "de": "Abschreiben heißt zitieren, die eigene Meinung sagen heißt kommentieren: Beides ist nicht erlaubt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "ordre-idees",
+              "context": {
+                "roleId": "etudiante",
+                "text": "J’ai regroupé les arguments à ma façon : est-ce permis ?"
+              },
+              "roleId": "professeur",
+              "options": [
+                { "optionId": "o1", "text": "Non, il faut respecter l’ordre des idées." },
+                { "optionId": "o2", "text": "Oui, si votre plan est plus clair." },
+                { "optionId": "o3", "text": "Non, il faut corriger le décompte." },
+                { "optionId": "o4", "text": "Oui, une contraction est un commentaire." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The summary keeps the text’s own order, even if another plan seems clearer.",
+                "fr": "La contraction garde l’ordre du texte, même si un autre plan semble plus clair.",
+                "de": "Die Kurzfassung behält die Reihenfolge des Textes, auch wenn ein anderer Aufbau klarer scheint."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "seffacer",
+              "context": {
+                "roleId": "etudiante",
+                "text": "Pourquoi avez-vous barré « selon moi, l’auteur exagère » ?"
+              },
+              "roleId": "professeur",
+              "options": [
+                { "optionId": "o1", "text": "Parce que l’exemple est trop long." },
+                { "optionId": "o2", "text": "Parce qu’il faut citer l’auteur." },
+                { "optionId": "o3", "text": "Parce qu’il faut s’effacer derrière l’auteur." },
+                { "optionId": "o4", "text": "Parce que la conclusion vient trop tôt." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Selon moi brings in the student’s own judgement, which has no place here.",
+                "fr": "Selon moi introduit le jugement de l’étudiante, qui n’a pas sa place ici.",
+                "de": "Selon moi bringt das Urteil der Studentin ein, das hier nichts zu suchen hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "je-soutiens",
+              "context": {
+                "roleId": "professeur",
+                "text": "« L’auteur soutient que le silence instruit. » Transposez cette phrase pour votre contraction."
+              },
+              "roleId": "etudiante",
+              "options": [
+                { "optionId": "o1", "text": "« L’auteur affirme que le silence instruit. »" },
+                { "optionId": "o2", "text": "« Je soutiens que le silence instruit. »" },
+                { "optionId": "o3", "text": "« Il soutient que le silence instruit. »" },
+                { "optionId": "o4", "text": "« Je doute que le silence instruise. »" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The author speaks as je, and the thesis stays the same.",
+                "fr": "L’auteur parle à la première personne, et la thèse reste la même.",
+                "de": "Der Autor spricht in der ersten Person, und die These bleibt gleich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "on-mobjectera",
+              "context": {
+                "roleId": "professeur",
+                "text": "Comment condensez-vous la critique que l’auteur prête à ses adversaires ?"
+              },
+              "roleId": "etudiante",
+              "options": [
+                { "optionId": "o1", "text": "« Je soutiens que le silence isole. »" },
+                { "optionId": "o2", "text": "« J’en conclus que le silence isole. »" },
+                {
+                  "optionId": "o3",
+                  "text": "« Ses adversaires lui objecteront que le silence isole. »"
+                },
+                { "optionId": "o4", "text": "« On m’objectera que le silence isole. »" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "It is an objection, told in the author’s voice: m’, not lui.",
+                "fr": "C’est une objection, dite avec la voix de l’auteur : m’, et non lui.",
+                "de": "Es ist ein Einwand mit der Stimme des Autors: m’, nicht lui."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "jen-conclus",
+              "context": {
+                "roleId": "professeur",
+                "text": "Et la dernière phrase, où l’auteur tire la conséquence de son raisonnement ?"
+              },
+              "roleId": "etudiante",
+              "options": [
+                { "optionId": "o1", "text": "« J’en conclus que le silence s’enseigne. »" },
+                { "optionId": "o2", "text": "« Il en conclut que le silence s’enseigne. »" },
+                { "optionId": "o3", "text": "« On m’objectera que le silence s’enseigne. »" },
+                { "optionId": "o4", "text": "« L’auteur a raison de conclure ainsi. »" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "A consequence calls for conclure, in the first person and without judgement.",
+                "fr": "Une conséquence appelle conclure, à la première personne et sans jugement.",
+                "de": "Eine Folgerung verlangt conclure, in der ersten Person und ohne Urteil."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-enonciation",
+              "wordId": "enonciation",
+              "prompt": {
+                "en": "enunciation: who speaks in a text (éno…)",
+                "de": "Sprecherperspektive eines Textes (éno…)"
+              },
+              "accepted": { "answers": ["une énonciation", "l’énonciation"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une énonciation.",
+                "fr": "Nom féminin : une énonciation.",
+                "de": "Feminines Nomen: une énonciation."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-redondance",
+              "wordId": "redondance",
+              "prompt": { "en": "redundancy in a text (redo…)", "de": "Redundanz (redo…)" },
+              "accepted": { "answers": ["une redondance", "la redondance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une redondance.",
+                "fr": "Nom féminin : une redondance.",
+                "de": "Feminines Nomen: une redondance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-contresens",
+              "wordId": "contresens",
+              "prompt": { "en": "misinterpretation (cont…)", "de": "Fehldeutung (cont…)" },
+              "accepted": { "answers": ["un contresens", "le contresens"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with -s in the singular too: un contresens.",
+                "fr": "Nom masculin, avec un -s même au singulier : un contresens.",
+                "de": "Maskulines Nomen, auch im Singular mit -s: un contresens."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-decompte",
+              "wordId": "decompte",
+              "prompt": { "en": "count, tally (déc…)", "de": "Zählung (déc…)" },
+              "accepted": { "answers": ["un décompte", "le décompte"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un décompte.",
+                "fr": "Nom masculin : un décompte.",
+                "de": "Maskulines Nomen: un décompte."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-elaguer",
+              "wordId": "elaguer",
+              "prompt": { "en": "to prune (a text) (éla…)", "de": "(einen Text) straffen (éla…)" },
+              "accepted": { "answers": ["élaguer"] },
+              "answerExplanation": {
+                "en": "Verb: élaguer un texte, to cut what is superfluous.",
+                "fr": "Verbe : élaguer un texte, en retirer le superflu.",
+                "de": "Verb: élaguer un texte, Überflüssiges streichen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "je-soutiens",
+              "context": {
+                "roleId": "professeur",
+                "text": "« L’auteur soutient que la curiosité se cultive. » Transposez cette phrase à la première personne."
+              },
+              "roleId": "etudiante",
+              "tokens": [
+                { "tokenId": "t1", "text": "soutient" },
+                { "tokenId": "t2", "text": "Je" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "L’auteur" },
+                { "tokenId": "t5", "text": "soutiens" },
+                { "tokenId": "t6", "text": "se cultive." },
+                { "tokenId": "t7", "text": "la curiosité" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t2", "t5", "t3", "t7", "t6"]],
+              "answerExplanation": {
+                "en": "L’auteur soutient becomes Je soutiens: the author speaks directly.",
+                "fr": "L’auteur soutient devient Je soutiens : l’auteur parle directement.",
+                "de": "L’auteur soutient wird zu Je soutiens: Der Autor spricht direkt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "sans-citer",
+              "context": {
+                "roleId": "etudiante",
+                "text": "Puis-je recopier cette formule et ajouter ce que j’en pense ?"
+              },
+              "roleId": "professeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "citant" },
+                { "tokenId": "t2", "text": "ni" },
+                { "tokenId": "t3", "text": "Non, résumez le texte" },
+                { "tokenId": "t4", "text": "commenter." },
+                { "tokenId": "t5", "text": "sans" },
+                { "tokenId": "t6", "text": "pas" },
+                { "tokenId": "t7", "text": "citer" }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t3", "t5", "t7", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "Sans takes the infinitive (citer, not citant), and ni links the second verb.",
+                "fr": "Sans se construit avec l’infinitif (citer, et non citant), et ni relie le second verbe.",
+                "de": "Nach sans steht der Infinitiv (citer, nicht citant), und ni schließt das zweite Verb an."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "ordre-idees",
+              "context": {
+                "roleId": "etudiante",
+                "text": "J’ai placé la conclusion du texte en tête de ma contraction."
+              },
+              "roleId": "professeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "l’ordre" },
+                { "tokenId": "t2", "text": "respecté" },
+                { "tokenId": "t3", "text": "des idées." },
+                { "tokenId": "t4", "text": "Vous auriez dû" },
+                { "tokenId": "t5", "text": "d’idées." },
+                { "tokenId": "t6", "text": "respecter" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t4", "t6", "t1", "t3"]],
+              "answerExplanation": {
+                "en": "Auriez dû is followed by the infinitive respecter; the ideas are those of the text, so des idées.",
+                "fr": "Auriez dû est suivi de l’infinitif respecter ; ce sont les idées du texte, donc des idées.",
+                "de": "Auf auriez dû folgt der Infinitiv respecter; gemeint sind die Gedanken des Textes, also des idées."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "on-mobjectera",
+              "context": {
+                "roleId": "professeur",
+                "text": "Ici, l’auteur devance une critique : la curiosité disperserait l’esprit. Que devient-elle, à la première personne ?"
+              },
+              "roleId": "etudiante",
+              "tokens": [
+                { "tokenId": "t1", "text": "la curiosité" },
+                { "tokenId": "t2", "text": "lui objectera" },
+                { "tokenId": "t3", "text": "On" },
+                { "tokenId": "t4", "text": "disperser" },
+                { "tokenId": "t5", "text": "que" },
+                { "tokenId": "t6", "text": "m’objectera" },
+                { "tokenId": "t7", "text": "l’esprit." },
+                { "tokenId": "t8", "text": "disperse" }
+              ],
+              "distractorTokenIds": ["t2", "t4"],
+              "acceptedOrders": [["t3", "t6", "t5", "t1", "t8", "t7"]],
+              "answerExplanation": {
+                "en": "The author speaks of himself: m’objectera, not lui objectera. After que, the verb is conjugated: disperse.",
+                "fr": "L’auteur parle de lui-même : m’objectera, et non lui objectera. Après que, le verbe est conjugué : disperse.",
+                "de": "Der Autor spricht von sich selbst: m’objectera, nicht lui objectera. Nach que ist das Verb konjugiert: disperse."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets when there are any.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses quand il y en a.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern, wenn welche angegeben sind."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "professeur",
+                  "before": "Vous avez bien ramené ce texte sur la marche",
+                  "translation": {
+                    "en": "You have indeed cut this text on walking down to a quarter of its length: two hundred words out of eight hundred.",
+                    "de": "Sie haben diesen Text über das Gehen tatsächlich auf ein Viertel seiner Länge gekürzt: zweihundert von achthundert Wörtern."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "au-quart",
+                    "accepted": {
+                      "answers": ["au quart de sa longueur", "à un quart de sa longueur"]
+                    },
+                    "answerExplanation": {
+                      "en": "200 out of 800 words: au quart de sa longueur.",
+                      "fr": "200 mots sur 800 : au quart de sa longueur.",
+                      "de": "200 von 800 Wörtern: au quart de sa longueur."
+                    }
+                  },
+                  "after": ": deux cents mots sur huit cents."
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "etudiante",
+                  "before": "Merci, monsieur. Mais vous avez entouré « selon l’auteur » en rouge.",
+                  "translation": {
+                    "en": "Thank you, sir. But you circled “according to the author” in red.",
+                    "de": "Danke. Aber Sie haben „dem Autor zufolge“ rot eingekreist."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "professeur",
+                  "before": "Oui, car il faut",
+                  "translation": {
+                    "en": "Yes, because you have to step back behind the author and speak in his name.",
+                    "de": "Ja, denn man muss hinter den Autor zurücktreten und in seinem Namen sprechen."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "seffacer",
+                    "accepted": { "answers": ["s’effacer derrière l’auteur"] },
+                    "answerExplanation": {
+                      "en": "Selon l’auteur reports from outside; the summary must s’effacer derrière l’auteur.",
+                      "fr": "Selon l’auteur rapporte de l’extérieur ; il faut s’effacer derrière l’auteur.",
+                      "de": "Selon l’auteur berichtet von außen; man muss s’effacer derrière l’auteur."
+                    }
+                  },
+                  "after": "et parler en son nom. (s’effacer, derrière)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "etudiante",
+                  "before": "La thèse devient donc : «",
+                  "translation": {
+                    "en": "So the thesis becomes: “I maintain that walking helps us think.”",
+                    "de": "Die These lautet also: „Ich vertrete die Ansicht, dass Gehen beim Denken hilft.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-soutiens",
+                    "accepted": { "answers": ["Je soutiens que"] },
+                    "answerExplanation": {
+                      "en": "The author states the thesis in the first person: Je soutiens que.",
+                      "fr": "L’auteur énonce sa thèse à la première personne : Je soutiens que.",
+                      "de": "Der Autor nennt seine These in der ersten Person: Je soutiens que."
+                    }
+                  },
+                  "after": "marcher aide à penser. » (soutenir)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "professeur",
+                  "before": "C’est mieux. Et l’objection des gens pressés ?",
+                  "translation": {
+                    "en": "That’s better. And the objection from people in a hurry?",
+                    "de": "Das ist besser. Und der Einwand der Leute, die es eilig haben?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "etudiante",
+                  "before": "La voici : «",
+                  "translation": {
+                    "en": "Here it is: “People will object that walking wastes time.”",
+                    "de": "Hier ist er: „Man wird mir entgegenhalten, dass man beim Gehen Zeit verliert.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "on-mobjectera",
+                    "accepted": {
+                      "answers": [
+                        "On m’objectera que",
+                        "On objectera que",
+                        "On va m’objecter que",
+                        "On va objecter que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The author foresees a criticism: On m’objectera que, in the future.",
+                      "fr": "L’auteur prévoit une critique : On m’objectera que, au futur.",
+                      "de": "Der Autor sieht eine Kritik voraus: On m’objectera que, im Futur."
+                    }
+                  },
+                  "after": "la marche fait perdre du temps. » (on, objecter)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "professeur",
+                  "before": "Elle est bien à sa place, avant la réponse de l’auteur.",
+                  "translation": {
+                    "en": "It is in the right place, before the author’s answer.",
+                    "de": "Er steht an der richtigen Stelle, vor der Antwort des Autors."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "etudiante",
+                  "before": "Et je termine par : «",
+                  "translation": {
+                    "en": "And I finish with: “I conclude from this that walking is a school of thought.”",
+                    "de": "Und ich schließe mit: „Daraus schließe ich, dass das Gehen eine Schule des Denkens ist.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "jen-conclus",
+                    "accepted": { "answers": ["J’en conclus que"] },
+                    "answerExplanation": {
+                      "en": "En refers back to the reasoning: J’en conclus que.",
+                      "fr": "En renvoie au raisonnement : J’en conclus que.",
+                      "de": "En verweist auf die Argumentation: J’en conclus que."
+                    }
+                  },
+                  "after": "la marche est une école de la pensée. » (en, conclure)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "professeur",
+                  "before": "Parfait. N’oubliez pas le décompte des mots.",
+                  "translation": {
+                    "en": "Perfect. Don’t forget the word count.",
+                    "de": "Perfekt. Vergessen Sie die Wortzahl nicht."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "etudiante",
+                  "before": "Je l’ajoute tout de suite. Merci, monsieur !",
+                  "translation": {
+                    "en": "I’ll add it straight away. Thank you, sir!",
+                    "de": "Ich ergänze sie sofort. Vielen Dank!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

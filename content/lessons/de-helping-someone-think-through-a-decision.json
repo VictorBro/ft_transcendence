@@ -1,0 +1,1777 @@
+{
+  "schemaVersion": 2,
+  "id": "de-helping-someone-think-through-a-decision",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Jemandem helfen, eine Entscheidung zu durchdenken",
+  "objective": {
+    "en": "Support someone through a hard decision about care or treatment with open questions, without steering them.",
+    "fr": "Accompagner quelqu’un dans une décision difficile de soins ou de traitement par des questions ouvertes, sans l’orienter.",
+    "de": "Jemanden mit offenen Fragen durch eine schwere Entscheidung über Pflege oder Behandlung begleiten, ohne ihn zu lenken."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:55:51.520Z",
+    "inputHashes": {
+      "outline": "f4fa7a27b260439449176d540976414089a197d5220759694c5dbe536c93cbec",
+      "brief": "4172354235c218ec8b4d8780f28619f6deea441ff889ab253e66e1715213c036"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["zwiespalt", "tragweite", "bedenkzeit", "pflichtgefuehl"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "dafuer-dagegen",
+                "in-einem-jahr",
+                "angenommen",
+                "zu-denken",
+                "nicht-draengen",
+                "heraushoeren",
+                "gegeben-sein",
+                "sacken-lassen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "freundin",
+                  "text": "Du wirkst seit Tagen wie zerrissen. Geht es um deine Mutter?",
+                  "translation": {
+                    "en": "You’ve seemed torn for days. Is it about your mother?",
+                    "fr": "Tu as l’air déchiré depuis des jours. C’est à propos de ta mère ?"
+                  },
+                  "note": {
+                    "en": "She describes what she notices, then asks. That leaves him free to talk or not.",
+                    "fr": "Elle décrit ce qu’elle remarque, puis pose une question. Il reste libre d’en parler ou non.",
+                    "de": "Sie beschreibt, was ihr auffällt, und fragt dann nach. So bleibt ihm die Wahl, ob er reden will."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "sohn",
+                  "text": "Ja. Nach dem Schlaganfall kann sie nicht mehr allein leben. Entweder sie zieht zu uns, oder wir suchen einen Heimplatz.",
+                  "translation": {
+                    "en": "Yes. After the stroke she can’t live alone any more. Either she moves in with us, or we look for a place in a care home.",
+                    "fr": "Oui. Après son AVC, elle ne peut plus vivre seule. Soit elle s’installe chez nous, soit nous cherchons une place en maison de retraite."
+                  },
+                  "note": {
+                    "en": "Der Heimplatz is a place in a care home.",
+                    "fr": "Der Heimplatz désigne une place en maison de retraite.",
+                    "de": "Der Heimplatz ist ein Platz in einem Pflegeheim."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "freundin",
+                  "text": "Das ist eine Entscheidung von großer Tragweite. Ich will dich zu nichts drängen, aber ich denke gern mit dir laut nach.",
+                  "translation": {
+                    "en": "That’s a decision of far-reaching significance. I don’t want to push you into anything, but I’m happy to think out loud with you.",
+                    "fr": "C’est une décision d’une grande portée. Je ne veux te pousser à rien, mais je veux bien réfléchir à voix haute avec toi."
+                  },
+                  "note": {
+                    "en": "She offers support and makes clear that the decision is his.",
+                    "fr": "Elle propose son soutien et précise que la décision lui appartient, à lui.",
+                    "de": "Sie bietet Unterstützung an und stellt klar, dass die Entscheidung bei ihm liegt."
+                  },
+                  "expressionIds": ["nicht-draengen"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "sohn",
+                  "text": "Genau das brauche ich. Ratschläge habe ich schon genug bekommen.",
+                  "translation": {
+                    "en": "That’s exactly what I need. I’ve had enough advice already.",
+                    "fr": "C’est exactement ce qu’il me faut. Des conseils, j’en ai déjà reçu assez."
+                  },
+                  "note": {
+                    "en": "Ratschläge stands first for emphasis: advice is not what he is missing.",
+                    "fr": "Ratschläge est placé en tête pour insister : ce ne sont pas les conseils qui lui manquent.",
+                    "de": "Ratschläge steht betont am Anfang: Daran fehlt es ihm nicht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "freundin",
+                  "text": "Dann nehmen wir zuerst die Möglichkeit, dass sie zu euch zieht. Was spricht für dich dafür, was dagegen?",
+                  "translation": {
+                    "en": "Then let’s first take the possibility of her moving in with you. What speaks for it in your view, and what against?",
+                    "fr": "Alors prenons d’abord la possibilité qu’elle s’installe chez vous. Qu’est-ce qui, pour toi, plaide pour, et qu’est-ce qui plaide contre ?"
+                  },
+                  "note": {
+                    "en": "Both sides get the same weight, so the question does not steer.",
+                    "fr": "Les deux côtés ont le même poids : la question n’oriente pas.",
+                    "de": "Beide Seiten bekommen gleiches Gewicht, deshalb lenkt die Frage nicht."
+                  },
+                  "expressionIds": ["dafuer-dagegen"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "sohn",
+                  "text": "Sie wäre nicht unter Fremden. Aber ich müsste meine Stelle reduzieren, und nachts käme keiner von uns zur Ruhe.",
+                  "translation": {
+                    "en": "She wouldn’t be among strangers. But I’d have to cut my working hours, and none of us would get any rest at night.",
+                    "fr": "Elle ne serait pas parmi des inconnus. Mais je devrais réduire mon temps de travail, et la nuit, aucun de nous ne trouverait le repos."
+                  },
+                  "note": {
+                    "en": "The Konjunktiv II (wäre, müsste, käme) shows that he is only imagining the situation.",
+                    "fr": "Le Konjunktiv II (wäre, müsste, käme) montre qu’il ne fait qu’imaginer la situation.",
+                    "de": "Der Konjunktiv II (wäre, müsste, käme) zeigt, dass er sich die Lage nur vorstellt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "freundin",
+                  "text": "Und was gibt dir am meisten zu denken?",
+                  "translation": {
+                    "en": "And what gives you the most pause?",
+                    "fr": "Et qu’est-ce qui te préoccupe le plus ?"
+                  },
+                  "note": {
+                    "en": "After the list of arguments, she asks which one weighs most.",
+                    "fr": "Après la liste des arguments, elle demande lequel pèse le plus.",
+                    "de": "Nach der Aufzählung fragt sie, was am schwersten wiegt."
+                  },
+                  "expressionIds": ["zu-denken"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "sohn",
+                  "text": "Dass ich es ihr vor Jahren versprochen habe. Ein Heim käme mir wie Verrat vor.",
+                  "translation": {
+                    "en": "That I promised her years ago. A care home would feel like a betrayal.",
+                    "fr": "Le fait que je le lui aie promis il y a des années. Une maison de retraite me semblerait une trahison."
+                  },
+                  "note": {
+                    "en": "A dass clause alone can answer the question what.",
+                    "fr": "Une proposition avec dass peut suffire à répondre à la question was.",
+                    "de": "Ein dass-Satz allein kann auf die Frage mit was antworten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "freundin",
+                  "text": "Ich höre da heraus, dass dich vor allem dein Pflichtgefühl umtreibt. Oder liege ich falsch?",
+                  "translation": {
+                    "en": "What I’m hearing is that it’s mainly your sense of duty that’s troubling you. Or am I wrong?",
+                    "fr": "Ce que j’entends dans tes paroles, c’est que c’est surtout ton sens du devoir qui te travaille. Ou est-ce que je me trompe ?"
+                  },
+                  "note": {
+                    "en": "Oder liege ich falsch? invites him to correct her reading.",
+                    "fr": "Oder liege ich falsch? l’invite à corriger cette interprétation.",
+                    "de": "Oder liege ich falsch? lädt ihn ein, ihre Deutung zu korrigieren."
+                  },
+                  "expressionIds": ["heraushoeren"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "sohn",
+                  "text": "Nein, da ist etwas dran. Ob ich es wirklich will, habe ich mich nie gefragt.",
+                  "translation": {
+                    "en": "No, there’s something in that. I’ve never asked myself whether I really want it.",
+                    "fr": "Non, il y a du vrai là-dedans. Je ne me suis jamais demandé si je le voulais vraiment."
+                  },
+                  "note": {
+                    "en": "Da ist etwas dran: there is some truth in it.",
+                    "fr": "Da ist etwas dran : il y a du vrai là-dedans.",
+                    "de": "Da ist etwas dran heißt: Daran ist etwas Wahres."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "freundin",
+                  "text": "Angenommen, sie zieht zu euch: Wie würdest du dich in einem Jahr damit fühlen?",
+                  "translation": {
+                    "en": "Suppose she moves in with you: how would you feel about it a year from now?",
+                    "fr": "Supposons qu’elle s’installe chez vous : comment te sentirais-tu par rapport à cela dans un an ?"
+                  },
+                  "note": {
+                    "en": "First the scenario, then the look ahead.",
+                    "fr": "D’abord le scénario, puis la projection dans l’avenir.",
+                    "de": "Erst das Szenario, dann der Blick voraus."
+                  },
+                  "expressionIds": ["angenommen", "in-einem-jahr"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "sohn",
+                  "text": "Erleichtert und erschöpft zugleich, fürchte ich. Allein würde ich das nicht durchhalten.",
+                  "translation": {
+                    "en": "Relieved and exhausted at the same time, I’m afraid. I wouldn’t be able to keep it up on my own.",
+                    "fr": "Soulagé et épuisé à la fois, je le crains. Seul, je ne tiendrais pas le coup."
+                  },
+                  "note": {
+                    "en": "The question has brought two conflicting feelings to light.",
+                    "fr": "La question a fait apparaître deux sentiments opposés.",
+                    "de": "Die Frage hat zwei gegensätzliche Gefühle sichtbar gemacht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "freundin",
+                  "text": "Was müsste gegeben sein, damit es trotzdem ginge? Du musst nicht gleich antworten, lass das ruhig erst einmal sacken.",
+                  "translation": {
+                    "en": "What would have to be in place for it to work all the same? You don’t have to answer right away; feel free to let that sink in first.",
+                    "fr": "Quelles conditions faudrait-il réunir pour que ce soit quand même possible ? Tu n’as pas à répondre tout de suite, prends d’abord le temps de digérer tout ça."
+                  },
+                  "note": {
+                    "en": "She asks about conditions and takes the time pressure off at once.",
+                    "fr": "Elle interroge sur les conditions et enlève aussitôt la pression du temps.",
+                    "de": "Sie fragt nach Bedingungen und nimmt zugleich den Zeitdruck heraus."
+                  },
+                  "expressionIds": ["gegeben-sein", "sacken-lassen"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "sohn",
+                  "text": "Ein Pflegedienst, der täglich kommt, und jemand, der mich am Wochenende ablöst. Darüber schlafe ich noch ein paar Nächte.",
+                  "translation": {
+                    "en": "A home care service that comes every day, and someone to take over from me at weekends. I’ll sleep on it for a few nights.",
+                    "fr": "Un service de soins à domicile qui vienne tous les jours, et quelqu’un pour me relayer le week-end. Je vais laisser passer quelques nuits avant de décider."
+                  },
+                  "note": {
+                    "en": "He names his own conditions. Über etwas schlafen: to sleep on something.",
+                    "fr": "Il nomme ses propres conditions. Über etwas schlafen : laisser passer la nuit avant de décider.",
+                    "de": "Er nennt seine eigenen Bedingungen. Über etwas schlafen heißt: erst später entscheiden."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "dafuer-dagegen",
+                  "answerExplanation": {
+                    "en": "Dafür and dagegen name the two sides: for it and against it.",
+                    "fr": "Dafür et dagegen désignent les deux côtés : pour et contre.",
+                    "de": "Dafür und dagegen benennen die beiden Seiten."
+                  }
+                },
+                {
+                  "id": "in-einem-jahr",
+                  "answerExplanation": {
+                    "en": "In einem Jahr looks ahead: a year from now.",
+                    "fr": "In einem Jahr regarde vers l’avenir : dans un an.",
+                    "de": "In einem Jahr richtet den Blick in die Zukunft."
+                  }
+                },
+                {
+                  "id": "angenommen",
+                  "answerExplanation": {
+                    "en": "Angenommen introduces a scenario to think through.",
+                    "fr": "Angenommen introduit un scénario à examiner.",
+                    "de": "Angenommen leitet ein Szenario zum Durchspielen ein."
+                  }
+                },
+                {
+                  "id": "zu-denken",
+                  "answerExplanation": {
+                    "en": "Jemandem zu denken geben: to make someone thoughtful or uneasy.",
+                    "fr": "Jemandem zu denken geben : rendre quelqu’un songeur ou inquiet.",
+                    "de": "Jemandem zu denken geben: jemanden nachdenklich oder besorgt machen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "nicht-draengen",
+                  "answerExplanation": {
+                    "en": "Jemanden zu etwas drängen: to push someone into something.",
+                    "fr": "Jemanden zu etwas drängen : pousser quelqu’un à quelque chose.",
+                    "de": "Jemanden zu etwas drängen: Druck ausüben, damit er etwas tut."
+                  }
+                },
+                {
+                  "id": "heraushoeren",
+                  "answerExplanation": {
+                    "en": "Etwas heraushören: to pick up something said between the lines.",
+                    "fr": "Etwas heraushören : percevoir ce qui est dit entre les lignes.",
+                    "de": "Etwas heraushören: wahrnehmen, was zwischen den Zeilen steht."
+                  }
+                },
+                {
+                  "id": "gegeben-sein",
+                  "answerExplanation": {
+                    "en": "Gegeben sein is said of conditions that are met.",
+                    "fr": "Gegeben sein se dit de conditions réunies.",
+                    "de": "Gegeben sein sagt man von erfüllten Bedingungen."
+                  }
+                },
+                {
+                  "id": "sacken-lassen",
+                  "answerExplanation": {
+                    "en": "Etwas sacken lassen: to give yourself time to take something in.",
+                    "fr": "Etwas sacken lassen : se donner le temps de digérer quelque chose.",
+                    "de": "Etwas sacken lassen: sich Zeit geben, etwas zu verarbeiten."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "zwiespalt",
+                  "answerExplanation": {
+                    "en": "Der Zwiespalt: being torn between two sides.",
+                    "fr": "Der Zwiespalt : le fait d’être partagé entre deux côtés.",
+                    "de": "Der Zwiespalt: Man ist zwischen zwei Seiten hin- und hergerissen."
+                  }
+                },
+                {
+                  "id": "tragweite",
+                  "answerExplanation": {
+                    "en": "Die Tragweite: how far the consequences reach.",
+                    "fr": "Die Tragweite : l’étendue des conséquences.",
+                    "de": "Die Tragweite: wie weit die Folgen reichen."
+                  }
+                },
+                {
+                  "id": "bedenkzeit",
+                  "answerExplanation": {
+                    "en": "Die Bedenkzeit: time granted before a decision.",
+                    "fr": "Die Bedenkzeit : le temps accordé avant une décision.",
+                    "de": "Die Bedenkzeit: Zeit, die man vor einer Entscheidung bekommt."
+                  }
+                },
+                {
+                  "id": "pflichtgefuehl",
+                  "answerExplanation": {
+                    "en": "Das Pflichtgefühl: die Pflicht (duty) + das Gefühl (feeling).",
+                    "fr": "Das Pflichtgefühl : die Pflicht (le devoir) + das Gefühl (le sentiment).",
+                    "de": "Das Pflichtgefühl: die Pflicht + das Gefühl."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["zwiespalt", "tragweite", "bedenkzeit", "pflichtgefuehl"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "dafuer-dagegen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Ich könnte ein halbes Jahr zu Hause bleiben und sie pflegen. Aber ich drehe mich beim Abwägen im Kreis."
+              },
+              "roleId": "freundin",
+              "before": "Dann legen wir beide Seiten auf den Tisch:",
+              "after": "",
+              "choiceExpressionIds": [
+                "dafuer-dagegen",
+                "sacken-lassen",
+                "heraushoeren",
+                "gegeben-sein"
+              ],
+              "answerExplanation": {
+                "en": "Beide Seiten announces the question about arguments for and against.",
+                "fr": "Beide Seiten annonce la question sur le pour et le contre.",
+                "de": "Beide Seiten kündigt die Frage nach dem Dafür und dem Dagegen an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "in-einem-jahr",
+              "context": {
+                "roleId": "sohn",
+                "text": "Im Moment wäre ich einfach nur froh, wenn der Heimvertrag unterschrieben wäre."
+              },
+              "roleId": "freundin",
+              "before": "Das verstehe ich. Aber denk einmal über den Moment hinaus:",
+              "after": "",
+              "choiceExpressionIds": [
+                "nicht-draengen",
+                "in-einem-jahr",
+                "angenommen",
+                "sacken-lassen"
+              ],
+              "answerExplanation": {
+                "en": "Über den Moment hinaus calls for a look into the future.",
+                "fr": "Über den Moment hinaus appelle un regard vers l’avenir.",
+                "de": "Über den Moment hinaus verlangt einen Blick in die Zukunft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "angenommen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Auf der Warteliste des Heims stehen noch zwölf Leute vor uns."
+              },
+              "roleId": "freundin",
+              "before": "",
+              "after": ", der Platz wird trotzdem schon nächste Woche frei: Was würdest du tun?",
+              "choiceExpressionIds": ["gegeben-sein", "zu-denken", "angenommen", "in-einem-jahr"],
+              "answerExplanation": {
+                "en": "A scenario follows as a main clause: Angenommen, der Platz wird frei. The other choices are questions and cannot introduce it.",
+                "fr": "Un scénario suit sous forme de proposition principale : Angenommen, der Platz wird frei. Les autres choix sont des questions et ne peuvent pas l’introduire.",
+                "de": "Es folgt ein Szenario als Hauptsatz: Angenommen, der Platz wird frei. Die anderen Ausdrücke sind Fragen und können es nicht einleiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "zu-denken",
+              "context": {
+                "roleId": "sohn",
+                "text": "Die Risiken der Operation, die lange Reha, die Kosten: Mir schwirrt der Kopf."
+              },
+              "roleId": "freundin",
+              "before": "Das ist viel auf einmal. Greif einen Punkt heraus:",
+              "after": "",
+              "choiceExpressionIds": [
+                "heraushoeren",
+                "nicht-draengen",
+                "sacken-lassen",
+                "zu-denken"
+              ],
+              "answerExplanation": {
+                "en": "She asks for one point among many: the one that weighs most.",
+                "fr": "Elle demande un point parmi d’autres : celui qui pèse le plus.",
+                "de": "Sie fragt nach einem Punkt unter vielen: dem, der am schwersten wiegt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nicht-draengen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Du findest doch auch, dass ich sie zu uns holen sollte, oder?"
+              },
+              "roleId": "freundin",
+              "before": "Das kannst nur du beantworten.",
+              "after": ", auch wenn du gern eine Antwort von mir hättest.",
+              "choiceExpressionIds": [
+                "angenommen",
+                "nicht-draengen",
+                "heraushoeren",
+                "gegeben-sein"
+              ],
+              "answerExplanation": {
+                "en": "He wants her verdict; she declines to steer him. The other choices would leave the sentence incomplete.",
+                "fr": "Il veut son avis ; elle refuse de l’orienter. Les autres choix laisseraient la phrase incomplète.",
+                "de": "Er möchte ihr Urteil hören, sie will ihn nicht lenken. Mit den anderen Ausdrücken bliebe der Satz unvollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "heraushoeren",
+              "context": {
+                "roleId": "sohn",
+                "text": "Alle reden von Mutters Sicherheit. Wie es mir dabei geht, fragt keiner."
+              },
+              "roleId": "freundin",
+              "before": "",
+              "after": ", dass du dich mit deiner Erschöpfung alleingelassen fühlst.",
+              "choiceExpressionIds": [
+                "heraushoeren",
+                "zu-denken",
+                "nicht-draengen",
+                "dafuer-dagegen"
+              ],
+              "answerExplanation": {
+                "en": "She puts into words what he only hints at: Ich höre da heraus, dass …",
+                "fr": "Elle met des mots sur ce qu’il laisse seulement entendre : Ich höre da heraus, dass …",
+                "de": "Sie spricht aus, was er nur andeutet: Ich höre da heraus, dass …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "gegeben-sein",
+              "context": {
+                "roleId": "sohn",
+                "text": "So, wie es jetzt ist, kann ich sie unmöglich zu Hause pflegen."
+              },
+              "roleId": "freundin",
+              "before": "Und umgekehrt gefragt:",
+              "after": ", damit du es dir zutrauen würdest?",
+              "choiceExpressionIds": [
+                "nicht-draengen",
+                "heraushoeren",
+                "gegeben-sein",
+                "angenommen"
+              ],
+              "answerExplanation": {
+                "en": "Damit and the question mark call for the question about conditions.",
+                "fr": "Damit et le point d’interrogation appellent la question sur les conditions.",
+                "de": "Damit und das Fragezeichen verlangen die Frage nach den Bedingungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "sacken-lassen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Das Gespräch mit dem Palliativteam war erst heute Mittag. Muss ich mich jetzt sofort entscheiden?"
+              },
+              "roleId": "freundin",
+              "before": "Nein, bis Montag hast du Bedenkzeit.",
+              "after": ", bevor du dich festlegst.",
+              "choiceExpressionIds": [
+                "heraushoeren",
+                "dafuer-dagegen",
+                "angenommen",
+                "sacken-lassen"
+              ],
+              "answerExplanation": {
+                "en": "There is time until Monday, so he can take the news in first.",
+                "fr": "Il a jusqu’à lundi : il peut d’abord digérer ce qu’il a appris.",
+                "de": "Bis Montag ist Zeit, also kann er das Gehörte erst verarbeiten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "dafuer-dagegen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und was" },
+                { "tokenId": "t2", "text": "spricht für dich" },
+                { "tokenId": "t3", "text": "dafür," },
+                { "tokenId": "t4", "text": "was" },
+                { "tokenId": "t5", "text": "dagegen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb spricht is not repeated in the second half: was dagegen?",
+                "fr": "Le verbe spricht n’est pas répété dans la seconde partie : was dagegen?",
+                "de": "Das Verb spricht wird im zweiten Teil nicht wiederholt: was dagegen?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "in-einem-jahr",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "würdest" },
+                { "tokenId": "t3", "text": "du dich" },
+                { "tokenId": "t4", "text": "in einem Jahr damit" },
+                { "tokenId": "t5", "text": "fühlen," },
+                { "tokenId": "t6", "text": "wenn sie" },
+                { "tokenId": "t7", "text": "im Heim" },
+                { "tokenId": "t8", "text": "lebte?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Würdest stands second and fühlen closes the main clause; lebte ends the wenn clause.",
+                "fr": "Würdest est en deuxième position et fühlen ferme la principale ; lebte termine la proposition avec wenn.",
+                "de": "Würdest steht an zweiter Stelle, fühlen schließt den Hauptsatz; lebte beendet den wenn-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "angenommen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Angenommen," },
+                { "tokenId": "t2", "text": "der Pflegedienst" },
+                { "tokenId": "t3", "text": "fällt aus:" },
+                { "tokenId": "t4", "text": "Wer" },
+                { "tokenId": "t5", "text": "springt dann" },
+                { "tokenId": "t6", "text": "ein?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the scenario after Angenommen, then the question about it.",
+                "fr": "D’abord le scénario après Angenommen, puis la question qui s’y rapporte.",
+                "de": "Erst das Szenario nach Angenommen, dann die Frage dazu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "zu-denken",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "gibt dir" },
+                { "tokenId": "t3", "text": "am meisten" },
+                { "tokenId": "t4", "text": "zu denken," },
+                { "tokenId": "t5", "text": "wenn du" },
+                { "tokenId": "t6", "text": "an die Operation" },
+                { "tokenId": "t7", "text": "denkst?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Zu denken closes the main clause; denkst ends the wenn clause.",
+                "fr": "Zu denken ferme la principale ; denkst termine la proposition avec wenn.",
+                "de": "Zu denken schließt den Hauptsatz; denkst beendet den wenn-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "nicht-draengen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "will dich" },
+                { "tokenId": "t3", "text": "zu nichts" },
+                { "tokenId": "t4", "text": "drängen," },
+                { "tokenId": "t5", "text": "sondern dir" },
+                { "tokenId": "t6", "text": "nur zuhören." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Drängen takes the accusative (dich), zuhören the dative (dir).",
+                "fr": "Drängen demande l’accusatif (dich), zuhören le datif (dir).",
+                "de": "Drängen verlangt den Akkusativ (dich), zuhören den Dativ (dir)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "heraushoeren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "höre" },
+                { "tokenId": "t3", "text": "da heraus," },
+                { "tokenId": "t4", "text": "dass dir" },
+                { "tokenId": "t5", "text": "die Nähe zu ihr" },
+                { "tokenId": "t6", "text": "wichtig ist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Heraushören is separable: heraus closes the main clause before dass.",
+                "fr": "Heraushören est séparable : heraus ferme la principale avant dass.",
+                "de": "Heraushören ist trennbar: Heraus schließt den Hauptsatz vor dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "gegeben-sein",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "müsste" },
+                { "tokenId": "t3", "text": "gegeben sein," },
+                { "tokenId": "t4", "text": "damit du" },
+                { "tokenId": "t5", "text": "ruhigen Gewissens" },
+                { "tokenId": "t6", "text": "zustimmen könntest?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The condition comes first, then the aim with damit. Ruhigen Gewissens: with a clear conscience.",
+                "fr": "D’abord la condition, puis le but avec damit. Ruhigen Gewissens : la conscience tranquille.",
+                "de": "Erst die Bedingung, dann das Ziel mit damit. Ruhigen Gewissens heißt: ohne schlechtes Gewissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "sacken-lassen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Lass" },
+                { "tokenId": "t2", "text": "das" },
+                { "tokenId": "t3", "text": "ruhig erst einmal" },
+                { "tokenId": "t4", "text": "sacken," },
+                { "tokenId": "t5", "text": "bevor du" },
+                { "tokenId": "t6", "text": "jemandem zusagst." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The imperative Lass opens the sentence; the infinitive sacken closes the main clause.",
+                "fr": "L’impératif Lass ouvre la phrase ; l’infinitif sacken ferme la principale.",
+                "de": "Der Imperativ Lass eröffnet den Satz; der Infinitiv sacken schließt den Hauptsatz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "dafuer-dagegen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Ich schwanke, ob ich der Magensonde zustimmen soll. Hilf mir bitte, beide Seiten zu sehen."
+              },
+              "roleId": "freundin",
+              "options": [
+                { "optionId": "o1", "text": "Gern. Was spricht für dich dafür, was dagegen?" },
+                { "optionId": "o2", "text": "Gern. Unterschreib einfach, was man dir vorlegt." },
+                { "optionId": "o3", "text": "Schön, dass du dich schon festgelegt hast." },
+                { "optionId": "o4", "text": "Gern. Dann sehen wir uns nur die Vorteile an." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks to see both sides, and only this reply asks about both.",
+                "fr": "Il demande à voir les deux côtés, et seule cette réponse porte sur les deux.",
+                "de": "Er möchte beide Seiten sehen, und nur diese Antwort fragt nach beiden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "in-einem-jahr",
+              "context": {
+                "roleId": "sohn",
+                "text": "Heute fühlt sich das Heim richtig an. Aber ob das auch so bleibt?"
+              },
+              "roleId": "freundin",
+              "options": [
+                { "optionId": "o1", "text": "Dann hast du dich also gegen das Heim entschieden." },
+                { "optionId": "o2", "text": "Wie lange fährt man denn mit dem Auto dorthin?" },
+                {
+                  "optionId": "o3",
+                  "text": "Stell es dir vor: Wie würdest du dich in einem Jahr damit fühlen?"
+                },
+                { "optionId": "o4", "text": "Wie hast du dich denn vor einem Jahr gefühlt?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He wonders whether his feeling will last, so she asks about the future, not the past.",
+                "fr": "Il se demande si son sentiment va durer : elle l’interroge donc sur l’avenir, pas sur le passé.",
+                "de": "Er fragt sich, ob sein Gefühl anhält, also fragt sie nach der Zukunft, nicht nach der Vergangenheit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "angenommen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Ich habe keine Ahnung, was ich tue, wenn die neue Therapie nicht anschlägt."
+              },
+              "roleId": "freundin",
+              "options": [
+                { "optionId": "o1", "text": "Gut, dass die Therapie schon angeschlagen hat." },
+                {
+                  "optionId": "o2",
+                  "text": "Spielen wir es durch: Angenommen, sie schlägt nicht an, was wäre dir dann wichtig?"
+                },
+                { "optionId": "o3", "text": "Schön, dass du dafür schon einen festen Plan hast." },
+                {
+                  "optionId": "o4",
+                  "text": "Dann hat die Therapie ihr also von Anfang an geholfen."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She takes up the case he fears and thinks it through with him.",
+                "fr": "Elle reprend le cas qu’il redoute et l’examine avec lui.",
+                "de": "Sie greift den Fall auf, den er fürchtet, und spielt ihn mit ihm durch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "zu-denken",
+              "context": {
+                "roleId": "sohn",
+                "text": "An der geplanten Operation macht mir vieles Sorgen, nicht nur die Narkose."
+              },
+              "roleId": "freundin",
+              "options": [
+                { "optionId": "o1", "text": "Wie schön, dass du so unbesorgt bist." },
+                { "optionId": "o2", "text": "Dann ist die Narkose also deine einzige Sorge." },
+                { "optionId": "o3", "text": "Und wie hat sie die Operation damals überstanden?" },
+                {
+                  "optionId": "o4",
+                  "text": "Das glaube ich dir. Was gibt dir am meisten zu denken?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He has many worries; she asks which one weighs most. The operation has not happened yet.",
+                "fr": "Il a beaucoup d’inquiétudes ; elle demande laquelle pèse le plus. L’opération n’a pas encore eu lieu.",
+                "de": "Er hat viele Sorgen; sie fragt, welche am schwersten wiegt. Die Operation steht erst noch bevor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "nicht-draengen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Sag mir ehrlich: Willst du mich zum Heim überreden?"
+              },
+              "roleId": "freundin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nein, unterschreib den Heimvertrag am besten noch heute."
+                },
+                { "optionId": "o2", "text": "Nein, ich will dich zu nichts drängen." },
+                { "optionId": "o3", "text": "Ja, deshalb halte ich mich ganz heraus." },
+                {
+                  "optionId": "o4",
+                  "text": "Nein, aber gegen das Heim spricht nun wirklich gar nichts."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The other replies contradict themselves: they deny persuading and then push, or the reverse.",
+                "fr": "Les autres réponses se contredisent : elles nient vouloir convaincre puis insistent, ou l’inverse.",
+                "de": "Die anderen Antworten widersprechen sich: Sie verneinen das Überreden und drängen dann doch, oder umgekehrt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "heraushoeren",
+              "context": {
+                "roleId": "sohn",
+                "text": "Meine Schwester entscheidet, und ich erfahre es hinterher. So läuft das seit Wochen."
+              },
+              "roleId": "freundin",
+              "options": [
+                { "optionId": "o1", "text": "Ich höre da heraus, dass du dich übergangen fühlst." },
+                {
+                  "optionId": "o2",
+                  "text": "Ich höre da heraus, dass ihr alles gemeinsam entscheidet."
+                },
+                { "optionId": "o3", "text": "Dann hat sie dich also jedes Mal vorher gefragt." },
+                { "optionId": "o4", "text": "Schön, dass du das allein entscheiden darfst." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "His sister leaves him out; übergangen means passed over.",
+                "fr": "Sa sœur le tient à l’écart ; übergangen signifie laissé de côté.",
+                "de": "Seine Schwester bezieht ihn nicht ein, er wird also übergangen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "gegeben-sein",
+              "context": {
+                "roleId": "sohn",
+                "text": "Unter diesen Umständen kann ich der Verlegung nicht zustimmen."
+              },
+              "roleId": "freundin",
+              "options": [
+                { "optionId": "o1", "text": "Gut, dann ist deine Zustimmung ja da." },
+                { "optionId": "o2", "text": "Was hat dich denn bewogen, zuzustimmen?" },
+                {
+                  "optionId": "o3",
+                  "text": "Was müsste gegeben sein, damit du zustimmen könntest?"
+                },
+                { "optionId": "o4", "text": "Dann freut es mich, dass dir die Umstände zusagen." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He refuses under these circumstances, so she asks which ones would change that.",
+                "fr": "Il refuse dans ces conditions : elle demande donc lesquelles changeraient la donne.",
+                "de": "Er lehnt unter diesen Umständen ab, also fragt sie, welche Umstände das ändern würden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "sacken-lassen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Ich komme gerade vom Arzt. Das war so viel, ich kann noch gar nicht klar denken."
+              },
+              "roleId": "freundin",
+              "options": [
+                { "optionId": "o1", "text": "Dann entscheide dich am besten sofort." },
+                { "optionId": "o2", "text": "Gut, dass dir jetzt alles klar ist." },
+                { "optionId": "o3", "text": "Schade, dass der Arzt dir nichts gesagt hat." },
+                { "optionId": "o4", "text": "Dann lass das ruhig erst einmal sacken." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He is overwhelmed, so she gives him time to take it in.",
+                "fr": "Il est submergé : elle lui laisse le temps de digérer.",
+                "de": "Er ist überwältigt, also lässt sie ihm Zeit, das Gehörte zu verarbeiten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zwiespalt",
+              "wordId": "zwiespalt",
+              "prompt": {
+                "en": "inner conflict (Zw…, 9 letters)",
+                "fr": "conflit intérieur (Zw…, 9 lettres)"
+              },
+              "accepted": { "answers": ["der Zwiespalt"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Zwiespalt.",
+                "fr": "Nom masculin : der Zwiespalt.",
+                "de": "Maskulines Nomen: der Zwiespalt."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tragweite",
+              "wordId": "tragweite",
+              "prompt": {
+                "en": "far-reaching significance of a decision (Tr…)",
+                "fr": "portée d’une décision (Tr…)"
+              },
+              "accepted": { "answers": ["die Tragweite"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Tragweite, like die Weite.",
+                "fr": "Nom féminin : die Tragweite, comme die Weite.",
+                "de": "Feminines Nomen: die Tragweite, wie die Weite."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bedenkzeit",
+              "wordId": "bedenkzeit",
+              "prompt": { "en": "time to think it over (Be…)", "fr": "délai de réflexion (Be…)" },
+              "accepted": { "answers": ["die Bedenkzeit", "die Bedenkfrist"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Bedenkzeit, like die Zeit.",
+                "fr": "Nom féminin : die Bedenkzeit, comme die Zeit.",
+                "de": "Feminines Nomen: die Bedenkzeit, wie die Zeit."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-pflichtgefuehl",
+              "wordId": "pflichtgefuehl",
+              "prompt": { "en": "sense of duty", "fr": "sens du devoir" },
+              "accepted": { "answers": ["das Pflichtgefühl", "das Pflichtbewusstsein"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Pflichtgefühl. Das Pflichtbewusstsein is also right.",
+                "fr": "Nom neutre : das Pflichtgefühl. Das Pflichtbewusstsein est juste aussi.",
+                "de": "Neutrales Nomen: das Pflichtgefühl. Auch das Pflichtbewusstsein ist richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "dafuer-dagegen",
+              "context": {
+                "roleId": "sohn",
+                "text": "Soll Mutter zur Reha an die Ostsee? Ich bin hin- und hergerissen."
+              },
+              "roleId": "freundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "spricht für dich dafür," },
+                { "tokenId": "t4", "text": "was" },
+                { "tokenId": "t5", "text": "dagegen, sie" },
+                { "tokenId": "t6", "text": "hinzuschicken?" },
+                { "tokenId": "t7", "text": "davon," },
+                { "tokenId": "t8", "text": "dazu," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Something speaks für or gegen a plan, hence dafür and dagegen, not davon or dazu.",
+                "fr": "Quelque chose plaide für ou gegen un projet, d’où dafür et dagegen, et non davon ou dazu.",
+                "de": "Etwas spricht für oder gegen einen Plan, daher dafür und dagegen, nicht davon oder dazu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "in-einem-jahr",
+              "context": { "roleId": "sohn", "text": "Wenn ich ehrlich bin, neige ich zum Heim." },
+              "roleId": "freundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "würdest" },
+                { "tokenId": "t3", "text": "du dich" },
+                { "tokenId": "t4", "text": "in einem Jahr damit" },
+                { "tokenId": "t5", "text": "fühlen," },
+                { "tokenId": "t6", "text": "sie dort" },
+                { "tokenId": "t7", "text": "untergebracht zu haben?" },
+                { "tokenId": "t8", "text": "wurdest" },
+                { "tokenId": "t9", "text": "du dir" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Würdest with an umlaut is the Konjunktiv II; sich fühlen takes the accusative dich.",
+                "fr": "Würdest avec tréma est le Konjunktiv II ; sich fühlen demande l’accusatif dich.",
+                "de": "Würdest mit Umlaut ist der Konjunktiv II; sich fühlen steht mit dem Akkusativ dich."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "heraushoeren",
+              "context": {
+                "roleId": "sohn",
+                "text": "Natürlich könnte meine Schwester sie nehmen. Könnte! Angeboten hat sie es nie."
+              },
+              "roleId": "freundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich höre" },
+                { "tokenId": "t2", "text": "da heraus," },
+                { "tokenId": "t3", "text": "dass dich" },
+                { "tokenId": "t4", "text": "ihr Schweigen" },
+                { "tokenId": "t5", "text": "gekränkt hat." },
+                { "tokenId": "t6", "text": "da hinaus," },
+                { "tokenId": "t7", "text": "dass dir" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb is heraushören, not hinaus; kränken takes the accusative dich.",
+                "fr": "Le verbe est heraushören, pas hinaus ; kränken demande l’accusatif dich.",
+                "de": "Das Verb heißt heraushören, nicht hinaus; kränken steht mit dem Akkusativ dich."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "gegeben-sein",
+              "context": {
+                "roleId": "sohn",
+                "text": "Die Tagespflege kommt für mich nicht infrage. Jedenfalls nicht so, wie das Haus sie anbietet."
+              },
+              "roleId": "freundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "müsste" },
+                { "tokenId": "t3", "text": "gegeben sein," },
+                { "tokenId": "t4", "text": "damit du" },
+                { "tokenId": "t5", "text": "dem Angebot zustimmen" },
+                { "tokenId": "t6", "text": "könntest?" },
+                { "tokenId": "t7", "text": "gegeben haben," },
+                { "tokenId": "t8", "text": "das Angebot zustimmen" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Conditions are gegeben with sein; zustimmen takes the dative: dem Angebot.",
+                "fr": "Les conditions sont gegeben avec sein ; zustimmen demande le datif : dem Angebot.",
+                "de": "Bedingungen sind gegeben, also mit sein; zustimmen verlangt den Dativ: dem Angebot."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "sohn",
+                  "before": "Bis Freitag will die Klinik wissen, ob Mutter operiert werden soll. Sie ist nicht ansprechbar, also muss ich als ihr Bevollmächtigter entscheiden.",
+                  "translation": {
+                    "en": "The hospital wants to know by Friday whether Mum should be operated on. She is unresponsive, so I have to decide as her authorised representative.",
+                    "fr": "La clinique veut savoir d’ici vendredi si maman doit être opérée. Elle n’est pas en état de communiquer, je dois donc décider en tant que mandataire."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "freundin",
+                  "before": "Dann lass uns in Ruhe darüber reden. Keine Sorge,",
+                  "translation": {
+                    "en": "Then let’s talk about it calmly. Don’t worry, I don’t want to push you into anything.",
+                    "fr": "Alors parlons-en tranquillement. Ne t’inquiète pas, je ne veux te pousser à rien."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "nicht-draengen",
+                    "accepted": {
+                      "answers": [
+                        "ich will dich zu nichts drängen",
+                        "ich möchte dich zu nichts drängen",
+                        "ich will dich in keine Richtung drängen",
+                        "ich möchte dich in keine Richtung drängen",
+                        "ich will dich nicht zu etwas drängen",
+                        "ich möchte dich nicht zu etwas drängen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She leaves the decision to him: ich will dich zu nichts drängen.",
+                      "fr": "Elle lui laisse la décision : ich will dich zu nichts drängen.",
+                      "de": "Sie überlässt ihm die Entscheidung: ich will dich zu nichts drängen."
+                    }
+                  },
+                  "after": ". (drängen)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "sohn",
+                  "before": "Das weiß ich zu schätzen. Es gibt so vieles zu berücksichtigen: ihr Alter, die Narkose, die Zeit danach.",
+                  "translation": {
+                    "en": "I appreciate that. There is so much to take into account: her age, the anaesthetic, the time afterwards.",
+                    "fr": "J’apprécie. Il y a tant de choses à prendre en compte : son âge, l’anesthésie, la période d’après."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "freundin",
+                  "before": "Und",
+                  "translation": {
+                    "en": "And what gives you the most pause?",
+                    "fr": "Et qu’est-ce qui te préoccupe le plus ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "zu-denken",
+                    "accepted": {
+                      "answers": [
+                        "was gibt dir am meisten zu denken",
+                        "was gibt dir dabei am meisten zu denken",
+                        "was gibt dir davon am meisten zu denken",
+                        "was davon gibt dir am meisten zu denken"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the main worry: was gibt dir am meisten zu denken?",
+                      "fr": "Elle demande l’inquiétude principale : was gibt dir am meisten zu denken?",
+                      "de": "Sie fragt nach der größten Sorge: was gibt dir am meisten zu denken?"
+                    }
+                  },
+                  "after": "? (geben, denken)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "sohn",
+                  "before": "Dass sie danach vielleicht nie wieder selbstständig wird. Genau davor hatte sie immer Angst.",
+                  "translation": {
+                    "en": "That she may never be independent again afterwards. That’s exactly what she was always afraid of.",
+                    "fr": "Le fait qu’elle ne redevienne peut-être jamais autonome. C’est justement ce dont elle a toujours eu peur."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "freundin",
+                  "before": "Hat sie das je aufgeschrieben, etwa in einer Patientenverfügung?",
+                  "translation": {
+                    "en": "Did she ever write that down, for example in a living will?",
+                    "fr": "L’a-t-elle déjà écrit, par exemple dans des directives anticipées ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "sohn",
+                  "before": "Ja, aber nur für den Fall, dass keine Aussicht auf Besserung besteht. Hier ist alles offen.",
+                  "translation": {
+                    "en": "Yes, but only in case there is no prospect of improvement. Here everything is open.",
+                    "fr": "Oui, mais seulement pour le cas où il n’y aurait aucun espoir d’amélioration. Ici, tout est ouvert."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "freundin",
+                  "before": "",
+                  "translation": {
+                    "en": "Suppose she could sit here at the table with us: what would she say?",
+                    "fr": "Supposons qu’elle puisse être assise ici, à table avec nous : que dirait-elle ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "angenommen",
+                    "accepted": {
+                      "answers": ["Angenommen", "Mal angenommen", "Einmal angenommen"]
+                    },
+                    "answerExplanation": {
+                      "en": "She introduces an imagined scenario: Angenommen, …",
+                      "fr": "Elle introduit un scénario imaginaire : Angenommen, …",
+                      "de": "Sie leitet ein gedachtes Szenario ein: Angenommen, …"
+                    }
+                  },
+                  "after": ", sie könnte hier mit uns am Tisch sitzen: Was würde sie sagen? (annehmen, Partizip)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "sohn",
+                  "before": "Wahrscheinlich: Lasst es gut sein, Kinder. Das auszusprechen fällt mir schwer.",
+                  "translation": {
+                    "en": "Probably: let it be, children. It’s hard for me to say that out loud.",
+                    "fr": "Sans doute : n’insistez pas, les enfants. J’ai du mal à le dire à voix haute."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "freundin",
+                  "before": "Das merke ich. Heute Abend musst du nichts mehr entscheiden.",
+                  "translation": {
+                    "en": "I can tell. You don’t have to decide anything more this evening. Feel free to let that sink in first.",
+                    "fr": "Je le vois bien. Tu n’as plus rien à décider ce soir. Prends d’abord le temps de digérer tout ça."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "sacken-lassen",
+                    "accepted": {
+                      "answers": [
+                        "Lass das ruhig erst einmal sacken",
+                        "Lass das ruhig erst mal sacken",
+                        "Lass es ruhig erst einmal sacken",
+                        "Lass es ruhig erst mal sacken",
+                        "Lass das alles ruhig erst einmal sacken",
+                        "Lass das Ganze ruhig erst einmal sacken",
+                        "Lass das erst einmal ruhig sacken",
+                        "Lass es erst einmal ruhig sacken"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She takes the pressure off: Lass das ruhig erst einmal sacken.",
+                      "fr": "Elle enlève la pression : Lass das ruhig erst einmal sacken.",
+                      "de": "Sie nimmt den Druck heraus: Lass das ruhig erst einmal sacken."
+                    }
+                  },
+                  "after": ". (ruhig, erst einmal, sacken)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "sohn",
+                  "before": "Danke. Endlich jemand, der mir zuhört, statt mich zu lenken.",
+                  "translation": {
+                    "en": "Thank you. At last, someone who listens to me instead of steering me.",
+                    "fr": "Merci. Enfin quelqu’un qui m’écoute au lieu de m’orienter."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "freundin",
+                  "before": "Ruf mich an, wann immer du reden möchtest.",
+                  "translation": {
+                    "en": "Call me whenever you want to talk.",
+                    "fr": "Appelle-moi chaque fois que tu voudras parler."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

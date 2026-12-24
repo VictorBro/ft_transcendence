@@ -1,0 +1,1615 @@
+{
+  "schemaVersion": 2,
+  "id": "de-lobbying-the-local-council",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Den Gemeinderat schriftlich überzeugen",
+  "objective": {
+    "en": "Write a persuasive letter to the local council: state your concern, make an appeal, cite support, answer objections and offer to help.",
+    "fr": "Écrire une lettre convaincante au conseil municipal : exposer une inquiétude, lancer un appel, montrer le soutien obtenu, répondre aux objections et proposer son aide.",
+    "de": "Den Gemeinderat in einem Schreiben überzeugen: Sorge äußern, appellieren, Rückhalt belegen, Einwände aufgreifen und Mitarbeit anbieten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T13:08:05.623Z",
+    "inputHashes": {
+      "outline": "a0df110f19965ade0939d3ebc3820e12e5361ba07c3e1260c24f119ec8cd4e72",
+      "brief": "c69cf83dddeeadc2a78e24ce321251b80210cf119ed1f709e3e144dd5b1807ce"
+    }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["buergerinitiative", "bauvorhaben", "baumbestand", "unterschriftenliste"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "sorge",
+                "appell",
+                "unterschriften",
+                "bedenken",
+                "verkennen",
+                "ersuchen",
+                "loesung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "schriftfuehrer",
+                  "text": "Der Brief gegen das Bauvorhaben muss heute noch raus. Womit fangen wir an?",
+                  "translation": {
+                    "en": "The letter against the building project has to go out today. What do we start with?",
+                    "fr": "La lettre contre le projet de construction doit partir aujourd’hui. Par quoi commençons-nous ?"
+                  },
+                  "note": {
+                    "en": "The two talk informally; the sentences for the letter are formal.",
+                    "fr": "Les deux se parlent familièrement ; les phrases de la lettre sont formelles.",
+                    "de": "Die beiden sprechen locker miteinander; die Sätze für den Brief sind förmlich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "sprecherin",
+                  "text": "Mit dem Anlass: „Mit großer Sorge haben wir erfahren, dass der Stadtpark einem Parkhaus weichen soll.“",
+                  "translation": {
+                    "en": "With the reason: “It is with great concern that we have learned that the park is to make way for a multi-storey car park.”",
+                    "fr": "Par le motif : « C’est avec une vive inquiétude que nous avons appris que le parc municipal doit céder la place à un parking à étages. »"
+                  },
+                  "note": {
+                    "en": "The opening shows concern without attacking anyone.",
+                    "fr": "L’ouverture exprime l’inquiétude sans attaquer personne.",
+                    "de": "Der Einstieg zeigt Sorge, ohne jemanden anzugreifen."
+                  },
+                  "expressionIds": ["sorge"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "schriftfuehrer",
+                  "text": "Gut, sachlich und trotzdem deutlich. Und dann gleich die Forderung?",
+                  "translation": {
+                    "en": "Good, factual and yet clear. And then straight to the demand?",
+                    "fr": "Bien, factuel et pourtant clair. Et ensuite, tout de suite la demande ?"
+                  },
+                  "note": {
+                    "en": "An early demand tells the council at once what the letter is about.",
+                    "fr": "Une demande placée tôt montre tout de suite au conseil de quoi il s’agit.",
+                    "de": "Eine frühe Forderung zeigt dem Rat sofort, worum es geht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "sprecherin",
+                  "text": "Ja, in einem Satz: „Wir appellieren an den Gemeinderat, den Park zu erhalten.“",
+                  "translation": {
+                    "en": "Yes, in one sentence: “We appeal to the local council to preserve the park.”",
+                    "fr": "Oui, en une phrase : « Nous appelons le conseil municipal à préserver le parc. »"
+                  },
+                  "note": {
+                    "en": "Appellieren takes an + accusative, then zu + infinitive.",
+                    "fr": "Appellieren se construit avec an + accusatif, puis zu + infinitif.",
+                    "de": "Appellieren steht mit an + Akkusativ, dann folgt zu + Infinitiv."
+                  },
+                  "expressionIds": ["appell"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "schriftfuehrer",
+                  "text": "Dahinter setze ich die Zahl: „Über 800 Menschen haben unterschrieben.“ Die Unterschriftenliste legen wir bei.",
+                  "translation": {
+                    "en": "After that I’ll put the number: “Over 800 people have signed.” We’ll enclose the list of signatures.",
+                    "fr": "Après, je mets le chiffre : « Plus de 800 personnes ont signé. » Nous joignons la liste de signatures."
+                  },
+                  "note": {
+                    "en": "A concrete number is more convincing than viele Menschen.",
+                    "fr": "Un nombre concret convainc plus que viele Menschen.",
+                    "de": "Eine konkrete Zahl überzeugt mehr als viele Menschen."
+                  },
+                  "expressionIds": ["unterschriften"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "sprecherin",
+                  "text": "Unbedingt. Danach das stärkste Argument: „Wir geben zu bedenken, dass ein hundertjähriger Baumbestand nicht zu ersetzen ist.“",
+                  "translation": {
+                    "en": "Definitely. Then the strongest argument: “We ask you to bear in mind that hundred-year-old trees cannot be replaced.”",
+                    "fr": "Absolument. Ensuite, l’argument le plus fort : « Nous tenons à faire observer que des arbres centenaires ne peuvent pas être remplacés. »"
+                  },
+                  "note": {
+                    "en": "Zu bedenken geben presents an objection as something to consider.",
+                    "fr": "Zu bedenken geben présente une objection comme un point à considérer.",
+                    "de": "Zu bedenken geben stellt einen Einwand als Denkanstoß dar."
+                  },
+                  "expressionIds": ["bedenken"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "schriftfuehrer",
+                  "text": "Die Gegenseite wird aber auf die fehlenden Parkplätze verweisen.",
+                  "translation": {
+                    "en": "But the other side will point to the lack of parking spaces.",
+                    "fr": "Mais la partie adverse évoquera le manque de places de stationnement."
+                  },
+                  "note": {
+                    "en": "He anticipates the most likely objection.",
+                    "fr": "Il anticipe l’objection la plus probable.",
+                    "de": "Er nimmt den wahrscheinlichsten Einwand vorweg."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "sprecherin",
+                  "text": "Dann kommen wir ihr zuvor: „Wir verkennen nicht, dass in der Innenstadt Parkplätze fehlen.“",
+                  "translation": {
+                    "en": "Then we’ll get in first: “We are well aware that the town centre lacks parking spaces.”",
+                    "fr": "Alors prenons-la de vitesse : « Nous n’ignorons pas que les places de stationnement manquent au centre-ville. »"
+                  },
+                  "note": {
+                    "en": "Verkennen means to misjudge; with nicht it becomes a concession.",
+                    "fr": "Verkennen signifie méconnaître ; avec nicht, cela devient une concession.",
+                    "de": "Verkennen heißt falsch einschätzen; mit nicht wird daraus ein Zugeständnis."
+                  },
+                  "expressionIds": ["verkennen"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "schriftfuehrer",
+                  "text": "Klug. Und was soll der Rat nun konkret tun?",
+                  "translation": {
+                    "en": "Clever. And what exactly should the council do now?",
+                    "fr": "Habile. Et que doit faire concrètement le conseil maintenant ?"
+                  },
+                  "note": {
+                    "en": "A good letter ends in a request that can be acted on.",
+                    "fr": "Une bonne lettre aboutit à une demande réalisable.",
+                    "de": "Ein guter Brief mündet in eine umsetzbare Bitte."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "sprecherin",
+                  "text": "„Wir ersuchen Sie daher, den Beschluss zu vertagen und Alternativen zu prüfen.“",
+                  "translation": {
+                    "en": "“We therefore request you to postpone the decision and examine alternatives.”",
+                    "fr": "« Nous vous prions donc de reporter la décision et d’examiner d’autres solutions. »"
+                  },
+                  "note": {
+                    "en": "Ersuchen is more formal than bitten; daher links the request to the arguments.",
+                    "fr": "Ersuchen est plus formel que bitten ; daher relie la demande aux arguments.",
+                    "de": "Ersuchen ist förmlicher als bitten; daher verknüpft die Bitte mit den Argumenten."
+                  },
+                  "expressionIds": ["ersuchen"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "schriftfuehrer",
+                  "text": "Fehlt nur noch ein versöhnlicher Schluss. Vielleicht: „Gern wirken wir an einer Lösung mit.“",
+                  "translation": {
+                    "en": "All that’s missing is a conciliatory ending. Perhaps: “We are glad to contribute to a solution.”",
+                    "fr": "Il ne manque plus qu’une fin conciliante. Peut-être : « Nous contribuons volontiers à une solution. »"
+                  },
+                  "note": {
+                    "en": "The offer shows that the group wants more than to protest.",
+                    "fr": "L’offre montre que le groupe ne veut pas seulement protester.",
+                    "de": "Das Angebot zeigt, dass die Gruppe mehr will als protestieren."
+                  },
+                  "expressionIds": ["loesung"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "sprecherin",
+                  "text": "Perfekt. So klingen wir entschlossen, aber nicht verbohrt.",
+                  "translation": {
+                    "en": "Perfect. That way we sound determined but not stubborn.",
+                    "fr": "Parfait. Ainsi, nous paraissons déterminés, mais pas bornés."
+                  },
+                  "note": {
+                    "en": "Verbohrt is a critical word for someone who stubbornly clings to an opinion.",
+                    "fr": "Verbohrt est un mot critique pour une personne qui s’entête dans son opinion.",
+                    "de": "Verbohrt nennt man abwertend jemanden, der stur an seiner Meinung festhält."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "sorge",
+                  "answerExplanation": {
+                    "en": "Sorge is concern; the phrase opens the letter.",
+                    "fr": "Sorge signifie inquiétude ; la formule ouvre la lettre.",
+                    "de": "Sorge drückt Beunruhigung aus; die Wendung eröffnet den Brief."
+                  }
+                },
+                {
+                  "id": "appell",
+                  "answerExplanation": {
+                    "en": "Appellieren an + accusative: to appeal to someone.",
+                    "fr": "Appellieren an + accusatif : lancer un appel à quelqu’un.",
+                    "de": "Appellieren an + Akkusativ: jemanden eindringlich zu etwas auffordern."
+                  }
+                },
+                {
+                  "id": "unterschriften",
+                  "answerExplanation": {
+                    "en": "Unterschreiben means to sign; the number proves support.",
+                    "fr": "Unterschreiben signifie signer ; le nombre prouve le soutien.",
+                    "de": "Unterschreiben heißt, seinen Namen unter etwas zu setzen; die Zahl belegt den Rückhalt."
+                  }
+                },
+                {
+                  "id": "bedenken",
+                  "answerExplanation": {
+                    "en": "Zu bedenken geben: to raise a point for consideration.",
+                    "fr": "Zu bedenken geben : soumettre un point à la réflexion.",
+                    "de": "Zu bedenken geben: auf etwas hinweisen, das man berücksichtigen sollte."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "verkennen",
+                  "answerExplanation": {
+                    "en": "Not misjudging something means being well aware of it.",
+                    "fr": "Ne pas méconnaître une chose, c’est en être bien conscient.",
+                    "de": "Wer etwas nicht verkennt, ist sich dessen bewusst."
+                  }
+                },
+                {
+                  "id": "ersuchen",
+                  "answerExplanation": {
+                    "en": "Ersuchen is a very formal verb for requesting; daher means therefore.",
+                    "fr": "Ersuchen est un verbe très formel pour demander ; daher signifie donc.",
+                    "de": "Ersuchen ist ein sehr förmliches Verb für bitten; daher zeigt die Folgerung."
+                  }
+                },
+                {
+                  "id": "loesung",
+                  "answerExplanation": {
+                    "en": "Mitwirken an + dative: to contribute to something.",
+                    "fr": "Mitwirken an + datif : contribuer à quelque chose.",
+                    "de": "Mitwirken an + Dativ: sich an etwas beteiligen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "buergerinitiative",
+                  "answerExplanation": {
+                    "en": "Bürger (citizens) + Initiative.",
+                    "fr": "Bürger (citoyens) + Initiative.",
+                    "de": "Bürger + Initiative: Bürger werden selbst aktiv."
+                  }
+                },
+                {
+                  "id": "bauvorhaben",
+                  "answerExplanation": {
+                    "en": "Bau (construction) + Vorhaben (plan, project).",
+                    "fr": "Bau (construction) + Vorhaben (projet).",
+                    "de": "Bau + Vorhaben: Etwas soll gebaut werden."
+                  }
+                },
+                {
+                  "id": "baumbestand",
+                  "answerExplanation": {
+                    "en": "Baum (tree) + Bestand (stock, what exists).",
+                    "fr": "Baum (arbre) + Bestand (ce qui existe).",
+                    "de": "Baum + Bestand: die vorhandenen Bäume."
+                  }
+                },
+                {
+                  "id": "unterschriftenliste",
+                  "answerExplanation": {
+                    "en": "Unterschriften (signatures) + Liste (list).",
+                    "fr": "Unterschriften (signatures) + Liste (liste).",
+                    "de": "Unterschriften + Liste: eine Liste zum Unterschreiben."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["buergerinitiative", "bauvorhaben", "baumbestand", "unterschriftenliste"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "sorge",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Wie lautet der erste Satz? Er sollte den Anlass nennen."
+              },
+              "roleId": "sprecherin",
+              "before": "",
+              "after": ", dass die Grundschule geschlossen werden soll.",
+              "choiceExpressionIds": ["appell", "sorge", "ersuchen", "loesung"],
+              "answerExplanation": {
+                "en": "The sentence reports bad news in a dass clause. Appellieren and ersuchen need an infinitive with zu here, and the offer to help is already complete.",
+                "fr": "La phrase annonce une mauvaise nouvelle avec dass. Ici, appellieren et ersuchen demandent un infinitif avec zu, et l’offre d’aide est déjà complète.",
+                "de": "Der Satz nennt eine schlechte Nachricht im dass-Satz. Appellieren und ersuchen verlangen hier einen Infinitiv mit zu, und das Hilfsangebot ist schon vollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "appell",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Und was fordern wir für den Wochenmarkt?"
+              },
+              "roleId": "sprecherin",
+              "before": "",
+              "after": ", den Markt im Ortskern zu belassen.",
+              "choiceExpressionIds": ["bedenken", "verkennen", "appell", "sorge"],
+              "answerExplanation": {
+                "en": "Zu belassen is an infinitive clause and states a demand: that fits appellieren. The other three would need dass.",
+                "fr": "Zu belassen forme une infinitive qui exprime une demande : cela convient à appellieren. Les trois autres demanderaient dass.",
+                "de": "Zu belassen bildet einen Infinitivsatz und nennt eine Forderung: Das passt zu appellieren. Die anderen drei bräuchten dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "unterschriften",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Womit belegen wir den Rückhalt in der Bevölkerung?"
+              },
+              "roleId": "schriftfuehrer",
+              "before": "Mit einer Zahl:",
+              "after": "",
+              "choiceExpressionIds": ["loesung", "verkennen", "appell", "unterschriften"],
+              "answerExplanation": {
+                "en": "Only this sentence contains a number that proves support.",
+                "fr": "Seule cette phrase contient un nombre qui prouve le soutien.",
+                "de": "Nur dieser Satz enthält eine Zahl, die den Rückhalt belegt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "bedenken",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Welches Argument führen wir gegen die Fällungen an?"
+              },
+              "roleId": "schriftfuehrer",
+              "before": "",
+              "after": ", dass junge Bäume weit weniger Schatten spenden.",
+              "choiceExpressionIds": ["bedenken", "ersuchen", "loesung", "appell"],
+              "answerExplanation": {
+                "en": "The dass clause contains an argument. Ersuchen and appellieren need an infinitive with zu here, and the offer to help is already complete.",
+                "fr": "La subordonnée avec dass contient un argument. Ici, ersuchen et appellieren demandent un infinitif avec zu, et l’offre d’aide est déjà complète.",
+                "de": "Der dass-Satz enthält ein Argument. Ersuchen und appellieren verlangen hier einen Infinitiv mit zu, und das Hilfsangebot ist schon vollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "verkennen",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Sollten wir nicht zugeben, dass Wohnungen gebraucht werden?"
+              },
+              "roleId": "sprecherin",
+              "before": "Doch, so:",
+              "after": ", dass der Ort neue Wohnungen braucht.",
+              "choiceExpressionIds": ["ersuchen", "appell", "verkennen", "unterschriften"],
+              "answerExplanation": {
+                "en": "She concedes a point in a dass clause: Wir verkennen nicht. The other expressions do not go with this clause.",
+                "fr": "Elle concède un point avec dass : Wir verkennen nicht. Les autres expressions ne vont pas avec cette subordonnée.",
+                "de": "Sie räumt mit einem dass-Satz etwas ein: Wir verkennen nicht. Die anderen Ausdrücke passen nicht zu diesem Nebensatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "ersuchen",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Welche Bitte folgt aus unseren Argumenten?"
+              },
+              "roleId": "schriftfuehrer",
+              "before": "",
+              "after": ", uns Einsicht in die Unterlagen zu gewähren.",
+              "choiceExpressionIds": ["sorge", "ersuchen", "bedenken", "verkennen"],
+              "answerExplanation": {
+                "en": "Ersuchen introduces a request with zu + infinitive. The other three would need dass.",
+                "fr": "Ersuchen introduit une demande avec zu + infinitif. Les trois autres demanderaient dass.",
+                "de": "Ersuchen leitet eine Bitte mit zu + Infinitiv ein. Die anderen drei bräuchten dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "loesung",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Und wie zeigen wir zum Schluss, dass wir selbst mit anpacken wollen?"
+              },
+              "roleId": "sprecherin",
+              "before": "Mit diesem Satz:",
+              "after": "",
+              "choiceExpressionIds": ["bedenken", "unterschriften", "sorge", "loesung"],
+              "answerExplanation": {
+                "en": "Mitwirken offers active help; none of the other expressions makes an offer.",
+                "fr": "Mitwirken propose une aide active ; aucune des autres expressions ne formule une offre.",
+                "de": "Mitwirken bietet tätige Hilfe an; keiner der anderen Ausdrücke enthält ein Angebot."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "sorge",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mit großer Sorge" },
+                { "tokenId": "t2", "text": "haben wir" },
+                { "tokenId": "t3", "text": "erfahren," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "das Freibad" },
+                { "tokenId": "t6", "text": "schließen soll." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Mit großer Sorge fills the first position, so haben comes before wir.",
+                "fr": "Mit großer Sorge occupe la première position, donc haben précède wir.",
+                "de": "Mit großer Sorge besetzt das Vorfeld, deshalb steht haben vor wir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "appell",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "appellieren" },
+                { "tokenId": "t3", "text": "an den Gemeinderat," },
+                { "tokenId": "t4", "text": "die alte Schule" },
+                { "tokenId": "t5", "text": "nicht abzureißen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First who you appeal to, then the demand, with the infinitive at the end.",
+                "fr": "D’abord le destinataire de l’appel, puis la demande, avec l’infinitif à la fin.",
+                "de": "Zuerst der Adressat, dann die Forderung mit dem Infinitiv am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "unterschriften",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das Ergebnis" },
+                { "tokenId": "t2", "text": "ist eindeutig:" },
+                { "tokenId": "t3", "text": "Über 800" },
+                { "tokenId": "t4", "text": "Menschen" },
+                { "tokenId": "t5", "text": "haben" },
+                { "tokenId": "t6", "text": "unterschrieben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The announcement comes before the colon, the number after it; the participle closes the sentence.",
+                "fr": "L’annonce précède les deux-points, le nombre les suit ; le participe termine la phrase.",
+                "de": "Vor dem Doppelpunkt steht die Ankündigung, danach die Zahl; das Partizip schließt den Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "bedenken",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "geben" },
+                { "tokenId": "t3", "text": "zu bedenken," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Schulweg" },
+                { "tokenId": "t6", "text": "dadurch gefährlicher" },
+                { "tokenId": "t7", "text": "wird." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Zu bedenken follows geben; in the dass clause the verb wird stands at the end.",
+                "fr": "Zu bedenken suit geben ; dans la subordonnée avec dass, le verbe wird est à la fin.",
+                "de": "Zu bedenken folgt auf geben; im dass-Satz steht das Verb wird am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "verkennen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "verkennen" },
+                { "tokenId": "t3", "text": "nicht," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "die Sanierung" },
+                { "tokenId": "t6", "text": "viel Geld" },
+                { "tokenId": "t7", "text": "kostet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Nicht belongs to verkennen and stands before the comma.",
+                "fr": "Nicht se rapporte à verkennen et se place avant la virgule.",
+                "de": "Nicht gehört zu verkennen und steht vor dem Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "ersuchen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "ersuchen" },
+                { "tokenId": "t3", "text": "Sie daher," },
+                { "tokenId": "t4", "text": "die Pläne" },
+                { "tokenId": "t5", "text": "öffentlich auszulegen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The person asked follows ersuchen; the infinitive clause states the request.",
+                "fr": "La personne sollicitée suit ersuchen ; l’infinitive exprime la demande.",
+                "de": "Nach ersuchen steht, wer gebeten wird; der Infinitivsatz nennt die Bitte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "loesung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Unser Angebot" },
+                { "tokenId": "t2", "text": "steht:" },
+                { "tokenId": "t3", "text": "Gern" },
+                { "tokenId": "t4", "text": "wirken" },
+                { "tokenId": "t5", "text": "wir" },
+                { "tokenId": "t6", "text": "an einer Lösung" },
+                { "tokenId": "t7", "text": "mit." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Mitwirken is separable: mit goes to the end of the sentence.",
+                "fr": "Mitwirken est séparable : mit se place à la fin de la phrase.",
+                "de": "Mitwirken ist trennbar: mit steht am Satzende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "sorge",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Wie steigen wir ein? Der Rat soll gleich erfahren, was uns beunruhigt."
+              },
+              "roleId": "sprecherin",
+              "options": [
+                { "optionId": "o1", "text": "„Gern wirken wir an einer Lösung mit.“" },
+                {
+                  "optionId": "o2",
+                  "text": "„Mit großer Sorge haben wir erfahren, dass die Buslinie 7 eingestellt werden soll.“"
+                },
+                { "optionId": "o3", "text": "„Wir verkennen nicht, dass die Kassen leer sind.“" },
+                { "optionId": "o4", "text": "„Für Ihre Antwort danken wir im Voraus.“" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "This sentence names what worries the group. The others make an offer, concede a point or say thank you.",
+                "fr": "Cette phrase dit ce qui inquiète le groupe. Les autres font une offre, concèdent un point ou remercient.",
+                "de": "Dieser Satz nennt, was die Gruppe beunruhigt. Die anderen bieten etwas an, räumen etwas ein oder danken."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "appell",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Jetzt der zentrale Satz: Wozu fordern wir den Rat auf?"
+              },
+              "roleId": "sprecherin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "„Wir verkennen nicht, dass die Mühle saniert werden muss.“"
+                },
+                { "optionId": "o2", "text": "„Über 800 Menschen haben unterschrieben.“" },
+                {
+                  "optionId": "o3",
+                  "text": "„Mit großer Sorge haben wir vom Verkauf der Mühle erfahren.“"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "„Wir appellieren an den Gemeinderat, die alte Mühle nicht zu verkaufen.“"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Only the appeal says what the council should do.",
+                "fr": "Seul l’appel dit ce que le conseil doit faire.",
+                "de": "Nur der Appell sagt, was der Rat tun soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "unterschriften",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Der Rat glaubt, nur eine Handvoll Leute sei gegen den Plan. Was schreiben wir dagegen?"
+              },
+              "roleId": "schriftfuehrer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "„Das ist keine Einzelmeinung: Über 800 Menschen haben unterschrieben.“"
+                },
+                { "optionId": "o2", "text": "„Wir verkennen nicht, dass Sie viel zu tun haben.“" },
+                { "optionId": "o3", "text": "„Wir ersuchen Sie daher, uns den Termin zu nennen.“" },
+                { "optionId": "o4", "text": "„Wir bitten um eine kurze Eingangsbestätigung.“" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The number of signatures refutes the idea that few people object.",
+                "fr": "Le nombre de signatures réfute l’idée que peu de gens s’opposent au projet.",
+                "de": "Die Zahl der Unterschriften widerlegt, dass nur wenige dagegen sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "bedenken",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Jetzt brauchen wir ein Argument gegen das Parkhaus."
+              },
+              "roleId": "schriftfuehrer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "„Wir verkennen nicht, dass viele Geschäfte das Parkhaus begrüßen.“"
+                },
+                { "optionId": "o2", "text": "„Gern wirken wir an einer Lösung mit.“" },
+                {
+                  "optionId": "o3",
+                  "text": "„Wir geben zu bedenken, dass ein Parkhaus noch mehr Autos in den Ort zieht.“"
+                },
+                { "optionId": "o4", "text": "„Wir ersuchen Sie daher, uns zeitnah zu antworten.“" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "More traffic speaks against the car park. That shops welcome it is a point in its favour.",
+                "fr": "L’augmentation du trafic est un argument contre le parking. Que les commerces l’approuvent est un argument pour.",
+                "de": "Mehr Verkehr spricht gegen das Parkhaus. Dass Geschäfte es begrüßen, spricht dafür."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "verkennen",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Der Rat wird sagen, die Kasse sei leer. Wie gehen wir darauf ein?"
+              },
+              "roleId": "schriftfuehrer",
+              "options": [
+                { "optionId": "o1", "text": "„Über 800 Menschen haben unterschrieben.“" },
+                {
+                  "optionId": "o2",
+                  "text": "„Wir verkennen nicht, dass der Haushalt kaum Spielraum lässt.“"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "„Mit großer Sorge haben wir vom Baubeginn erfahren.“"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "„Wir geben zu bedenken, dass im Park auch seltene Vögel brüten.“"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Only this reply takes up the money problem: the budget leaves little room.",
+                "fr": "Seule cette réponse aborde le problème d’argent : le budget laisse peu de marge.",
+                "de": "Nur diese Antwort greift das Geldproblem auf: Der Haushalt lässt kaum Spielraum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "ersuchen",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Die Argumente stehen. Welche konkrete Bitte leiten wir daraus ab?"
+              },
+              "roleId": "sprecherin",
+              "options": [
+                { "optionId": "o1", "text": "„Wir verkennen nicht, dass Gutachten teuer sind.“" },
+                {
+                  "optionId": "o2",
+                  "text": "„Mit großer Sorge haben wir von dem Gutachten erfahren.“"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "„Wir ersuchen Sie daher, ein unabhängiges Gutachten einzuholen.“"
+                },
+                { "optionId": "o4", "text": "„Über 800 Menschen haben unterschrieben.“" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ersuchen expresses the request and daher draws the conclusion.",
+                "fr": "Ersuchen exprime la demande et daher tire la conclusion.",
+                "de": "Ersuchen drückt die Bitte aus, daher zieht die Folgerung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "loesung",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Zum Schluss sollten wir unsere Mitarbeit anbieten."
+              },
+              "roleId": "schriftfuehrer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "„Wir suchen das Gespräch: Gern wirken wir an einer Lösung mit.“"
+                },
+                { "optionId": "o2", "text": "„Wir geben zu bedenken, dass die Zeit drängt.“" },
+                {
+                  "optionId": "o3",
+                  "text": "„Wir appellieren an den Gemeinderat, den Plan zu verwerfen.“"
+                },
+                { "optionId": "o4", "text": "„Mit großer Sorge haben wir von dem Plan erfahren.“" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Mitwirken an einer Lösung is the offer to cooperate.",
+                "fr": "Mitwirken an einer Lösung est l’offre de coopération.",
+                "de": "Mitwirken an einer Lösung ist das Angebot zur Mitarbeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-buergerinitiative",
+              "wordId": "buergerinitiative",
+              "prompt": {
+                "en": "citizens’ initiative (local campaign group)",
+                "fr": "initiative citoyenne (collectif local)"
+              },
+              "accepted": { "answers": ["die Bürgerinitiative"] },
+              "answerExplanation": {
+                "en": "Feminine, like die Initiative: die Bürgerinitiative.",
+                "fr": "Féminin, comme die Initiative : die Bürgerinitiative.",
+                "de": "Feminin wie die Initiative: die Bürgerinitiative."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bauvorhaben",
+              "wordId": "bauvorhaben",
+              "prompt": {
+                "en": "building project (one word: Bau…)",
+                "fr": "projet de construction (un seul mot : Bau…)"
+              },
+              "accepted": { "answers": ["das Bauvorhaben", "das Bauprojekt"] },
+              "answerExplanation": {
+                "en": "Neuter, like das Vorhaben: das Bauvorhaben. Das Bauprojekt is also correct.",
+                "fr": "Neutre, comme das Vorhaben : das Bauvorhaben. Das Bauprojekt est aussi correct.",
+                "de": "Neutral wie das Vorhaben: das Bauvorhaben. Auch das Bauprojekt ist richtig."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-baumbestand",
+              "wordId": "baumbestand",
+              "prompt": {
+                "en": "tree stock, all the trees on a site (one word: Baumb…)",
+                "fr": "patrimoine arboré, tous les arbres d’un terrain (un seul mot : Baumb…)"
+              },
+              "accepted": { "answers": ["der Baumbestand"] },
+              "answerExplanation": {
+                "en": "Masculine, like der Bestand: der Baumbestand.",
+                "fr": "Masculin, comme der Bestand : der Baumbestand.",
+                "de": "Maskulin wie der Bestand: der Baumbestand."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-unterschriftenliste",
+              "wordId": "unterschriftenliste",
+              "prompt": {
+                "en": "list of signatures (one word)",
+                "fr": "liste de signatures (un seul mot)"
+              },
+              "accepted": { "answers": ["die Unterschriftenliste", "die Unterschriftsliste"] },
+              "answerExplanation": {
+                "en": "Feminine, like die Liste: die Unterschriftenliste.",
+                "fr": "Féminin, comme die Liste : die Unterschriftenliste.",
+                "de": "Feminin wie die Liste: die Unterschriftenliste."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "sorge",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Womit eröffnen wir den Brief zur Festwiese?"
+              },
+              "roleId": "sprecherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Mit großer Sorge" },
+                { "tokenId": "t2", "text": "haben wir" },
+                { "tokenId": "t3", "text": "erfahren," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "die Festwiese" },
+                { "tokenId": "t6", "text": "verkauft" },
+                { "tokenId": "t7", "text": "werden soll." },
+                { "tokenId": "t8", "text": "das" },
+                { "tokenId": "t9", "text": "verkaufen" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The conjunction is dass, and the passive needs the participle verkauft.",
+                "fr": "La conjonction est dass, et le passif demande le participe verkauft.",
+                "de": "Die Konjunktion heißt dass, und das Passiv verlangt das Partizip verkauft."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "appell",
+              "context": {
+                "roleId": "schriftfuehrer",
+                "text": "Und unsere Kernforderung zum Jugendzentrum?"
+              },
+              "roleId": "sprecherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "appellieren" },
+                { "tokenId": "t3", "text": "an den Gemeinderat," },
+                { "tokenId": "t4", "text": "das Jugendzentrum" },
+                { "tokenId": "t5", "text": "weiter zu fördern." },
+                { "tokenId": "t6", "text": "dem Gemeinderat," },
+                { "tokenId": "t7", "text": "weiter fördern." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Appellieren takes an + accusative, and the infinitive needs zu.",
+                "fr": "Appellieren se construit avec an + accusatif, et l’infinitif demande zu.",
+                "de": "Appellieren steht mit an + Akkusativ, und der Infinitiv braucht zu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "bedenken",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Welches Argument bringen wir gegen die neue Umgehungsstraße?"
+              },
+              "roleId": "schriftfuehrer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "geben" },
+                { "tokenId": "t3", "text": "zu bedenken," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Lärm" },
+                { "tokenId": "t6", "text": "krank macht." },
+                { "tokenId": "t7", "text": "zum Bedenken," },
+                { "tokenId": "t8", "text": "krank gemacht." }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is zu bedenken geben; the dass clause needs the finite verb macht.",
+                "fr": "La locution figée est zu bedenken geben ; la subordonnée demande le verbe conjugué macht.",
+                "de": "Die feste Wendung lautet zu bedenken geben; der dass-Satz braucht das finite Verb macht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "verkennen",
+              "context": {
+                "roleId": "sprecherin",
+                "text": "Der Rat wird auf die Kosten hinweisen. Was räumen wir ein?"
+              },
+              "roleId": "schriftfuehrer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "verkennen" },
+                { "tokenId": "t3", "text": "nicht," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Erhalt" },
+                { "tokenId": "t6", "text": "viel kostet." },
+                { "tokenId": "t7", "text": "verkannt" },
+                { "tokenId": "t8", "text": "kein," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The verb is negated with nicht, and wir needs the form verkennen.",
+                "fr": "Le verbe est nié par nicht, et wir demande la forme verkennen.",
+                "de": "Das Verb wird mit nicht verneint, und zu wir gehört die Form verkennen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use all the words in brackets in the right form, in the present tense unless another tense is given.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise tous les mots entre parenthèses à la bonne forme, au présent sauf indication contraire.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende alle Wörter in Klammern in der richtigen Form, im Präsens, wenn nichts anderes angegeben ist."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "schriftfuehrer",
+                  "before": "Beginnen wir mit der Forderung. Was soll mit dem Freibad geschehen?",
+                  "translation": {
+                    "en": "Let’s start with the demand. What should happen to the open-air pool?",
+                    "fr": "Commençons par la demande. Que doit devenir la piscine en plein air ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "sprecherin",
+                  "before": "",
+                  "translation": {
+                    "en": "We appeal to the local council to save the open-air pool.",
+                    "fr": "Nous appelons le conseil municipal à sauver la piscine en plein air."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "appell",
+                    "accepted": {
+                      "answers": [
+                        "Wir appellieren an den Gemeinderat",
+                        "An den Gemeinderat appellieren wir"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Appellieren an + accusative: an den Gemeinderat.",
+                      "fr": "Appellieren an + accusatif : an den Gemeinderat.",
+                      "de": "Appellieren an + Akkusativ: an den Gemeinderat."
+                    }
+                  },
+                  "after": ", das Freibad zu retten. (wir, appellieren, an, der Gemeinderat)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "schriftfuehrer",
+                  "before": "Dazu passt unsere Zahl.",
+                  "translation": {
+                    "en": "Our number goes well with that. Over 800 people have signed.",
+                    "fr": "Notre chiffre va bien avec cela. Plus de 800 personnes ont signé."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "unterschriften",
+                    "accepted": {
+                      "answers": [
+                        "Über 800 Menschen haben unterschrieben",
+                        "Über achthundert Menschen haben unterschrieben",
+                        "Es haben über 800 Menschen unterschrieben",
+                        "Es haben über achthundert Menschen unterschrieben",
+                        "Unterschrieben haben über 800 Menschen",
+                        "Unterschrieben haben über achthundert Menschen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Perfect tense with haben: haben … unterschrieben.",
+                      "fr": "Parfait avec haben : haben … unterschrieben.",
+                      "de": "Perfekt mit haben: haben … unterschrieben."
+                    }
+                  },
+                  "after": ". (über 800, Menschen, unterschreiben, Perfekt)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "sprecherin",
+                  "before": "Stark. Aber der Rat wird die hohen Kosten anführen.",
+                  "translation": {
+                    "en": "Powerful. But the council will cite the high costs.",
+                    "fr": "Percutant. Mais le conseil invoquera les coûts élevés."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "schriftfuehrer",
+                  "before": "Dann räumen wir das ein.",
+                  "translation": {
+                    "en": "Then we’ll concede that. We are well aware that running it is expensive.",
+                    "fr": "Alors concédons-le. Nous n’ignorons pas que l’exploitation coûte cher."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "verkennen",
+                    "accepted": { "answers": ["Wir verkennen nicht"] },
+                    "answerExplanation": {
+                      "en": "Nicht verkennen acknowledges a fact before you argue on.",
+                      "fr": "Nicht verkennen reconnaît un fait avant de poursuivre l’argumentation.",
+                      "de": "Nicht verkennen erkennt eine Tatsache an, bevor man weiter argumentiert."
+                    }
+                  },
+                  "after": ", dass der Betrieb teuer ist. (wir, verkennen, nicht)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "sprecherin",
+                  "before": "Gut. Und welche Bitte leiten wir aus alldem ab?",
+                  "translation": {
+                    "en": "Good. And what request do we derive from all that?",
+                    "fr": "Bien. Et quelle demande tirons-nous de tout cela ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "schriftfuehrer",
+                  "before": "",
+                  "translation": {
+                    "en": "We therefore request you to postpone the closure by a year.",
+                    "fr": "Nous vous prions donc de repousser la fermeture d’un an."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "ersuchen",
+                    "accepted": { "answers": ["Wir ersuchen Sie daher", "Daher ersuchen wir Sie"] },
+                    "answerExplanation": {
+                      "en": "Ersuchen takes the accusative: Sie. Daher can also open the sentence.",
+                      "fr": "Ersuchen demande l’accusatif : Sie. Daher peut aussi ouvrir la phrase.",
+                      "de": "Ersuchen steht mit Akkusativ: Sie. Daher kann auch am Satzanfang stehen."
+                    }
+                  },
+                  "after": ", die Schließung um ein Jahr zu verschieben. (wir, Sie, daher, ersuchen)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "sprecherin",
+                  "before": "Und wie bieten wir am Ende unsere Hilfe an?",
+                  "translation": {
+                    "en": "And how do we offer our help at the end?",
+                    "fr": "Et comment proposons-nous notre aide à la fin ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "schriftfuehrer",
+                  "before": "Ganz schlicht.",
+                  "translation": {
+                    "en": "Quite simply. We are glad to contribute to a solution.",
+                    "fr": "Tout simplement. Nous contribuons volontiers à une solution."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "loesung",
+                    "accepted": {
+                      "answers": [
+                        "Gern wirken wir an einer Lösung mit",
+                        "Gerne wirken wir an einer Lösung mit",
+                        "Wir wirken gern an einer Lösung mit",
+                        "Wir wirken gerne an einer Lösung mit",
+                        "An einer Lösung wirken wir gern mit",
+                        "An einer Lösung wirken wir gerne mit",
+                        "Wir wirken an einer Lösung gern mit",
+                        "Wir wirken an einer Lösung gerne mit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Mitwirken an + dative: an einer Lösung; the prefix mit goes to the end.",
+                      "fr": "Mitwirken an + datif : an einer Lösung ; la particule mit se place à la fin.",
+                      "de": "Mitwirken an + Dativ: an einer Lösung; die Vorsilbe mit steht am Ende."
+                    }
+                  },
+                  "after": ". (gern, wir, mitwirken, an, eine Lösung)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "sprecherin",
+                  "before": "Sehr gut. Das schicken wir heute noch ab.",
+                  "translation": {
+                    "en": "Very good. We’ll send that off today.",
+                    "fr": "Très bien. Nous l’envoyons aujourd’hui même."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

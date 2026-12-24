@@ -1,0 +1,1485 @@
+{
+  "schemaVersion": 2,
+  "id": "de-briefing-the-public-on-severe-weather",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Bei einem Unwetter die Bevölkerung informieren",
+  "objective": {
+    "en": "Inform the public calmly, clearly and reliably during severe weather: give instructions, state what is known and promise updates.",
+    "fr": "Informer la population avec calme, clarté et fiabilité lors d’intempéries : donner des consignes, dire ce que l’on sait et promettre des nouvelles.",
+    "de": "Bei einem Unwetter die Bevölkerung ruhig, klar und verbindlich informieren: Anweisungen geben, Gesichertes mitteilen und weitere Informationen zusagen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T13:11:10.136Z",
+    "inputHashes": {
+      "outline": "c1b8e718cb44dce89479af3776697af07555b8c661970aa8226d22d841e58ee2",
+      "brief": "0b4ae2166b39fd0e32ccb19afe2ed9825ede867ee07561287366dc0116b14042"
+    }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["entwarnung", "buergertelefon", "notunterkunft", "deichbruch"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["bleiben", "informieren", "notruf", "kenntnisstand", "spekulieren", "panik"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "moderator",
+                  "text": "Frau Albrecht, Sie sprechen für den Krisenstab der Stadt. Wie ist die Lage?",
+                  "translation": {
+                    "en": "Ms Albrecht, you speak for the city’s crisis team. What is the situation?",
+                    "fr": "Madame Albrecht, vous parlez au nom de la cellule de crise de la ville. Quelle est la situation ?"
+                  },
+                  "note": {
+                    "en": "Die Lage is the usual word for the overall situation in a crisis.",
+                    "fr": "Die Lage est le mot habituel pour la situation générale lors d’une crise.",
+                    "de": "Die Lage ist das übliche Wort für die Gesamtsituation in einer Krise."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "sprecherin",
+                  "text": "Der Sturm hat uns voll erfasst. Nach derzeitigem Kenntnisstand gibt es zum Glück keine Verletzten.",
+                  "translation": {
+                    "en": "The storm has hit us with full force. According to current information, there are fortunately no casualties.",
+                    "fr": "La tempête nous a frappés de plein fouet. D’après les informations actuelles, il n’y a heureusement pas de blessés."
+                  },
+                  "note": {
+                    "en": "She states what is known without ruling out later corrections.",
+                    "fr": "Elle dit ce que l’on sait sans exclure une correction ultérieure.",
+                    "de": "Sie nennt, was bekannt ist, ohne spätere Korrekturen auszuschließen."
+                  },
+                  "expressionIds": ["kenntnisstand"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "moderator",
+                  "text": "Was raten Sie den Menschen, die uns gerade zuhören?",
+                  "translation": {
+                    "en": "What is your advice to the people listening to us right now?",
+                    "fr": "Que conseillez-vous aux personnes qui nous écoutent en ce moment ?"
+                  },
+                  "note": {
+                    "en": "Raten takes the dative: den Menschen.",
+                    "fr": "Raten se construit avec le datif : den Menschen.",
+                    "de": "Raten steht mit dem Dativ: den Menschen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "sprecherin",
+                  "text": "Bitte bleiben Sie in Ihren Häusern. Es besteht kein Anlass zur Panik, aber der Aufenthalt im Freien ist lebensgefährlich.",
+                  "translation": {
+                    "en": "Please stay in your homes. There is no cause for panic, but being outdoors is life-threatening.",
+                    "fr": "Restez chez vous, s’il vous plaît. Il n’y a pas lieu de paniquer, mais rester dehors met votre vie en danger."
+                  },
+                  "note": {
+                    "en": "Instruction first, then reassurance, then the reason: calm without playing down the danger.",
+                    "fr": "D’abord la consigne, puis l’apaisement, puis la raison : du calme sans minimiser le danger.",
+                    "de": "Erst die Anweisung, dann die Beruhigung, dann der Grund: ruhig, ohne die Gefahr herunterzuspielen."
+                  },
+                  "expressionIds": ["bleiben", "panik"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "moderator",
+                  "text": "Bei der Leitstelle ist derzeit kaum ein Durchkommen.",
+                  "translation": {
+                    "en": "It is almost impossible to get through to the control centre at the moment.",
+                    "fr": "Il est presque impossible de joindre le centre d’appels d’urgence en ce moment."
+                  },
+                  "note": {
+                    "en": "Es ist kein Durchkommen: you cannot get through, on the phone or in a crowd.",
+                    "fr": "Es ist kein Durchkommen : on n’arrive pas à passer, au téléphone ou dans une foule.",
+                    "de": "Es ist kein Durchkommen: Man kommt nicht durch, am Telefon oder in einer Menge."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "sprecherin",
+                  "text": "Deshalb meine dringende Bitte: Rufen Sie die 112 nur im Notfall an. Für alle anderen Fragen ist das Bürgertelefon besetzt.",
+                  "translation": {
+                    "en": "Hence my urgent request: only call 112 in an emergency. For all other questions, the public helpline is staffed.",
+                    "fr": "D’où ma demande pressante : n’appelez le 112 qu’en cas d’urgence. Pour toute autre question, la ligne d’information du public est assurée."
+                  },
+                  "note": {
+                    "en": "She does not just forbid something, she offers an alternative. Besetzt means staffed here, not engaged.",
+                    "fr": "Elle ne fait pas qu’interdire, elle propose une autre solution. Besetzt signifie ici assuré par du personnel, pas occupé.",
+                    "de": "Sie verbietet nicht nur, sie bietet eine Alternative. Besetzt heißt hier: Es ist Personal da."
+                  },
+                  "expressionIds": ["notruf"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "moderator",
+                  "text": "Droht in der Nacht ein Deichbruch?",
+                  "translation": {
+                    "en": "Is there a risk of a dyke breach during the night?",
+                    "fr": "Une rupture de digue menace-t-elle cette nuit ?"
+                  },
+                  "note": {
+                    "en": "Drohen with a thing as its subject: something bad may be about to happen.",
+                    "fr": "Drohen avec une chose pour sujet : un malheur risque de se produire.",
+                    "de": "Drohen mit einer Sache als Subjekt: Etwas Schlimmes steht möglicherweise bevor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "sprecherin",
+                  "text": "Ich möchte nicht darüber spekulieren, was in der Nacht geschieht. Fest steht: Im Moment hält der Deich.",
+                  "translation": {
+                    "en": "I do not want to speculate about what will happen during the night. What is certain is that the dyke is holding at the moment.",
+                    "fr": "Je ne souhaite pas spéculer sur ce qui se passera cette nuit. Une chose est sûre : pour l’instant, la digue tient."
+                  },
+                  "note": {
+                    "en": "She refuses to guess, then gives a certain fact with Fest steht.",
+                    "fr": "Elle refuse de faire des suppositions, puis donne un fait certain avec Fest steht.",
+                    "de": "Sie lehnt Mutmaßungen ab und nennt dann mit Fest steht eine gesicherte Tatsache."
+                  },
+                  "expressionIds": ["spekulieren"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "moderator",
+                  "text": "Und wenn jemand sein Haus trotzdem verlassen muss?",
+                  "translation": {
+                    "en": "And what if someone has to leave their house all the same?",
+                    "fr": "Et si quelqu’un doit malgré tout quitter sa maison ?"
+                  },
+                  "note": {
+                    "en": "A question with wenn alone asks what happens in that case.",
+                    "fr": "Une question avec wenn seul demande ce qui se passe dans ce cas.",
+                    "de": "Eine Frage nur mit wenn fragt, was in diesem Fall geschieht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "sprecherin",
+                  "text": "Für alle Betroffenen steht in der Stadthalle eine Notunterkunft bereit.",
+                  "translation": {
+                    "en": "An emergency shelter is available in the civic hall for everyone affected.",
+                    "fr": "Un hébergement d’urgence est à la disposition de toutes les personnes touchées dans la salle municipale."
+                  },
+                  "note": {
+                    "en": "Bereitstehen: to be ready for use. Bereit goes to the end.",
+                    "fr": "Bereitstehen : être prêt à servir. Bereit se place à la fin.",
+                    "de": "Bereitstehen: zur Verfügung stehen. Bereit steht am Ende."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "moderator",
+                  "text": "Wann rechnen Sie mit einer Entwarnung?",
+                  "translation": {
+                    "en": "When do you expect an all-clear?",
+                    "fr": "Quand vous attendez-vous à une fin d’alerte ?"
+                  },
+                  "note": {
+                    "en": "Rechnen mit + dative: to expect something.",
+                    "fr": "Rechnen mit + datif : s’attendre à quelque chose.",
+                    "de": "Rechnen mit + Dativ: etwas erwarten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "sprecherin",
+                  "text": "Frühestens morgen früh. Wir informieren Sie, sobald sich die Lage ändert.",
+                  "translation": {
+                    "en": "Tomorrow morning at the earliest. We will inform you as soon as the situation changes.",
+                    "fr": "Demain matin au plus tôt. Nous vous informerons dès que la situation évoluera."
+                  },
+                  "note": {
+                    "en": "She closes with a clear promise instead of an exact time she cannot guarantee.",
+                    "fr": "Elle conclut par une promesse claire au lieu d’une heure précise qu’elle ne peut pas garantir.",
+                    "de": "Sie schließt mit einer klaren Zusage statt mit einer Uhrzeit, die sie nicht garantieren kann."
+                  },
+                  "expressionIds": ["informieren"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "bleiben",
+                  "answerExplanation": {
+                    "en": "A polite but firm instruction to stay indoors.",
+                    "fr": "Une consigne polie mais ferme de rester chez soi.",
+                    "de": "Eine höfliche, aber bestimmte Anweisung, im Haus zu bleiben."
+                  }
+                },
+                {
+                  "id": "informieren",
+                  "answerExplanation": {
+                    "en": "Sobald means as soon as: news will follow when something changes.",
+                    "fr": "Sobald signifie dès que : des nouvelles suivront quand quelque chose changera.",
+                    "de": "Sobald nennt den Zeitpunkt: Bei einer Änderung folgt eine Information."
+                  }
+                },
+                {
+                  "id": "notruf",
+                  "answerExplanation": {
+                    "en": "Nur im Notfall limits calls to real emergencies.",
+                    "fr": "Nur im Notfall limite les appels aux vraies urgences.",
+                    "de": "Nur im Notfall beschränkt die Anrufe auf echte Notfälle."
+                  }
+                },
+                {
+                  "id": "kenntnisstand",
+                  "answerExplanation": {
+                    "en": "Der Kenntnisstand is what is known at a given time.",
+                    "fr": "Der Kenntnisstand désigne ce que l’on sait à un moment donné.",
+                    "de": "Der Kenntnisstand ist das, was zu einem Zeitpunkt bekannt ist."
+                  }
+                },
+                {
+                  "id": "spekulieren",
+                  "answerExplanation": {
+                    "en": "Über etwas spekulieren: to make guesses about something.",
+                    "fr": "Über etwas spekulieren : faire des suppositions sur quelque chose.",
+                    "de": "Über etwas spekulieren: Mutmaßungen über etwas anstellen."
+                  }
+                },
+                {
+                  "id": "panik",
+                  "answerExplanation": {
+                    "en": "Der Anlass zu etwas is the reason or cause for it.",
+                    "fr": "Der Anlass zu etwas est la raison de faire ou de ressentir quelque chose.",
+                    "de": "Der Anlass zu etwas ist der Grund dafür."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "entwarnung",
+                  "answerExplanation": {
+                    "en": "Ent- cancels the warning: the danger is over.",
+                    "fr": "Ent- annule l’alerte : le danger est passé.",
+                    "de": "Ent- hebt die Warnung auf: Die Gefahr ist vorbei."
+                  }
+                },
+                {
+                  "id": "buergertelefon",
+                  "answerExplanation": {
+                    "en": "Bürger + Telefon: a telephone line for the public.",
+                    "fr": "Bürger + Telefon : une ligne téléphonique pour les citoyens.",
+                    "de": "Bürger + Telefon: eine Telefonnummer für die Bevölkerung."
+                  }
+                },
+                {
+                  "id": "notunterkunft",
+                  "answerExplanation": {
+                    "en": "Not + Unterkunft: accommodation in an emergency.",
+                    "fr": "Not + Unterkunft : un hébergement en cas d’urgence.",
+                    "de": "Not + Unterkunft: eine Bleibe in der Not."
+                  }
+                },
+                {
+                  "id": "deichbruch",
+                  "answerExplanation": {
+                    "en": "Deich + Bruch: the dyke breaks.",
+                    "fr": "Deich + Bruch : la digue se rompt.",
+                    "de": "Deich + Bruch: Der Deich bricht."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["entwarnung", "buergertelefon", "notunterkunft", "deichbruch"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "kenntnisstand",
+              "context": {
+                "roleId": "moderator",
+                "text": "Frau Albrecht, wurde bei dem Sturm jemand verletzt?"
+              },
+              "roleId": "sprecherin",
+              "before": "",
+              "after": "gibt es keine Verletzten.",
+              "choiceExpressionIds": ["spekulieren", "kenntnisstand", "panik", "bleiben"],
+              "answerExplanation": {
+                "en": "The verb gibt follows directly, so the gap needs an opening phrase and not a whole clause.",
+                "fr": "Le verbe gibt suit directement : il faut donc un groupe introductif et non une proposition entière.",
+                "de": "Das Verb gibt folgt direkt, also braucht die Lücke eine einleitende Angabe und keinen ganzen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "spekulieren",
+              "context": { "roleId": "moderator", "text": "Wird der Deich die Nacht überstehen?" },
+              "roleId": "sprecherin",
+              "before": "",
+              "after": ", ob er hält. Wir beobachten ihn rund um die Uhr.",
+              "choiceExpressionIds": ["kenntnisstand", "bleiben", "spekulieren", "panik"],
+              "answerExplanation": {
+                "en": "Darüber points forward to the clause with ob: she will not guess.",
+                "fr": "Darüber annonce la subordonnée avec ob : elle refuse de faire des suppositions.",
+                "de": "Darüber verweist auf den Nebensatz mit ob: Sie will nicht mutmaßen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "bleiben",
+              "context": {
+                "roleId": "moderator",
+                "text": "Was sollen die Menschen in der Altstadt jetzt tun?"
+              },
+              "roleId": "sprecherin",
+              "before": "",
+              "after": "Draußen besteht Lebensgefahr durch herabfallende Äste.",
+              "choiceExpressionIds": ["bleiben", "panik", "kenntnisstand", "spekulieren"],
+              "answerExplanation": {
+                "en": "The question asks for an instruction, and the danger outside explains it.",
+                "fr": "La question demande une consigne, et le danger dehors l’explique.",
+                "de": "Gefragt ist eine Anweisung, und die Gefahr draußen begründet sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "informieren",
+              "context": {
+                "roleId": "moderator",
+                "text": "Wann erfahren wir, ob die Schulen morgen öffnen?"
+              },
+              "roleId": "sprecherin",
+              "before": "Das entscheidet sich erst heute Nacht.",
+              "after": "",
+              "choiceExpressionIds": ["notruf", "kenntnisstand", "bleiben", "informieren"],
+              "answerExplanation": {
+                "en": "He asks when there will be news; she promises to pass it on as soon as there is a change.",
+                "fr": "Il demande quand il y aura des nouvelles ; elle promet d’en donner dès qu’il y aura du changement.",
+                "de": "Er fragt, wann es Neuigkeiten gibt; sie sagt sie für den Fall einer Änderung zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "notruf",
+              "context": {
+                "roleId": "moderator",
+                "text": "Beim Notruf gehen Hunderte Anrufe mit allgemeinen Fragen ein."
+              },
+              "roleId": "sprecherin",
+              "before": "",
+              "after": "Für allgemeine Fragen ist das Bürgertelefon da.",
+              "choiceExpressionIds": ["panik", "notruf", "spekulieren", "bleiben"],
+              "answerExplanation": {
+                "en": "The emergency number is for emergencies; general questions go to the helpline.",
+                "fr": "Le numéro d’urgence sert aux urgences ; les questions générales vont à la ligne d’information.",
+                "de": "Der Notruf ist für Notfälle da, allgemeine Fragen gehören zum Bürgertelefon."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "panik",
+              "context": {
+                "roleId": "moderator",
+                "text": "Im Netz heißt es, das Trinkwasser sei verseucht. Müssen wir uns Sorgen machen?"
+              },
+              "roleId": "sprecherin",
+              "before": "Nein, das ist falsch.",
+              "after": "Das Wasser wurde heute früh geprüft.",
+              "choiceExpressionIds": ["bleiben", "kenntnisstand", "spekulieren", "panik"],
+              "answerExplanation": {
+                "en": "She corrects the rumour, calms people and gives a fact as proof.",
+                "fr": "Elle corrige la rumeur, rassure et donne un fait comme preuve.",
+                "de": "Sie stellt das Gerücht richtig, beruhigt und nennt eine Tatsache als Beleg."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "bleiben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bitte" },
+                { "tokenId": "t2", "text": "bleiben" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "in Ihren Häusern," },
+                { "tokenId": "t5", "text": "bis der Sturm" },
+                { "tokenId": "t6", "text": "nachlässt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After Bitte comes the imperative with Sie; in the clause with bis the verb is last.",
+                "fr": "Après Bitte vient l’impératif avec Sie ; dans la subordonnée avec bis, le verbe est à la fin.",
+                "de": "Nach Bitte folgt der Imperativ mit Sie; im Nebensatz mit bis steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "informieren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Lassen Sie das Radio an:" },
+                { "tokenId": "t2", "text": "Wir" },
+                { "tokenId": "t3", "text": "informieren" },
+                { "tokenId": "t4", "text": "Sie," },
+                { "tokenId": "t5", "text": "sobald" },
+                { "tokenId": "t6", "text": "sich" },
+                { "tokenId": "t7", "text": "die Lage" },
+                { "tokenId": "t8", "text": "ändert." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"],
+                ["t1", "t2", "t3", "t4", "t5", "t7", "t6", "t8"]
+              ],
+              "answerExplanation": {
+                "en": "After sobald the verb goes to the end; sich usually stands before the noun subject, but it can also follow it.",
+                "fr": "Après sobald, le verbe va à la fin ; sich se place en général avant le sujet nominal, mais il peut aussi le suivre.",
+                "de": "Nach sobald steht das Verb am Ende; sich steht meist vor dem nominalen Subjekt, kann ihm aber auch folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "notruf",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Rufen" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "die 112" },
+                { "tokenId": "t4", "text": "nur im Notfall" },
+                { "tokenId": "t5", "text": "an," },
+                { "tokenId": "t6", "text": "nicht für Auskünfte." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t4", "t3", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "The imperative opens the sentence and the prefix an closes the clause.",
+                "fr": "L’impératif ouvre la phrase et la particule an ferme la proposition.",
+                "de": "Der Imperativ eröffnet den Satz, die Vorsilbe an schließt die Satzklammer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "kenntnisstand",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nach" },
+                { "tokenId": "t2", "text": "derzeitigem" },
+                { "tokenId": "t3", "text": "Kenntnisstand" },
+                { "tokenId": "t4", "text": "sind" },
+                { "tokenId": "t5", "text": "alle Brücken" },
+                { "tokenId": "t6", "text": "befahrbar." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The opening phrase fills the first position, so the verb comes next and then the subject.",
+                "fr": "Le groupe introductif occupe la première place : le verbe vient ensuite, puis le sujet.",
+                "de": "Die Angabe besetzt das Vorfeld, danach folgen das Verb und dann das Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "spekulieren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "nicht" },
+                { "tokenId": "t4", "text": "darüber" },
+                { "tokenId": "t5", "text": "spekulieren," },
+                { "tokenId": "t6", "text": "wann" },
+                { "tokenId": "t7", "text": "der Regen" },
+                { "tokenId": "t8", "text": "nachlässt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"],
+                ["t1", "t2", "t4", "t3", "t5", "t6", "t7", "t8"]
+              ],
+              "answerExplanation": {
+                "en": "The infinitive closes the main clause; nicht can stand before or after darüber.",
+                "fr": "L’infinitif ferme la principale ; nicht peut se placer avant ou après darüber.",
+                "de": "Der Infinitiv schließt den Hauptsatz; nicht kann vor oder nach darüber stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "panik",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Es" },
+                { "tokenId": "t2", "text": "besteht" },
+                { "tokenId": "t3", "text": "kein" },
+                { "tokenId": "t4", "text": "Anlass" },
+                { "tokenId": "t5", "text": "zur Panik," },
+                { "tokenId": "t6", "text": "wohl aber" },
+                { "tokenId": "t7", "text": "zur Vorsicht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Wohl aber sets what does apply (caution) against what does not (panic).",
+                "fr": "Wohl aber oppose ce qui est justifié (la prudence) à ce qui ne l’est pas (la panique).",
+                "de": "Wohl aber stellt dem Verneinten (Panik) das Zutreffende (Vorsicht) gegenüber."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "bleiben",
+              "context": {
+                "roleId": "moderator",
+                "text": "Viele Hörer fragen, ob sie jetzt noch einkaufen gehen können."
+              },
+              "roleId": "sprecherin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, das Bürgertelefon ist auch nachts besetzt." },
+                {
+                  "optionId": "o2",
+                  "text": "Nein. Bitte bleiben Sie in Ihren Häusern, auch wenn es gerade ruhig wirkt."
+                },
+                { "optionId": "o3", "text": "Nein, die Schulen haben den Sturm gut überstanden." },
+                { "optionId": "o4", "text": "Für die Küste wurde gestern Entwarnung gegeben." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The question is whether people may go out: she says no and tells them to stay in.",
+                "fr": "La question est de savoir si l’on peut sortir : elle dit non et demande de rester chez soi.",
+                "de": "Gefragt ist, ob man hinausgehen darf: Sie verneint und bittet, im Haus zu bleiben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "informieren",
+              "context": {
+                "roleId": "moderator",
+                "text": "Woher wissen unsere Hörer, wann sie wieder hinauskönnen?"
+              },
+              "roleId": "sprecherin",
+              "options": [
+                { "optionId": "o1", "text": "Weil der Wind am Nachmittag stark aufgefrischt hat." },
+                { "optionId": "o2", "text": "In der Notunterkunft sind noch zwanzig Betten frei." },
+                { "optionId": "o3", "text": "Der letzte Deichbruch liegt schon Jahre zurück." },
+                {
+                  "optionId": "o4",
+                  "text": "Wir informieren Sie, sobald sich die Lage ändert, im Radio und per Warn-App."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks how people will find out; she names the moment and the channels.",
+                "fr": "Il demande comment les gens seront prévenus ; elle indique le moment et les canaux.",
+                "de": "Er fragt, wie man es erfährt; sie nennt den Zeitpunkt und die Kanäle."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "notruf",
+              "context": {
+                "roleId": "moderator",
+                "text": "Eine Hörerin möchte wissen, ob sie den Notruf wählen darf, um nach dem Busverkehr zu fragen."
+              },
+              "roleId": "sprecherin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nein. Rufen Sie die 112 nur im Notfall an, also wenn Menschen in Gefahr sind."
+                },
+                { "optionId": "o2", "text": "Nein, die Busfahrerin ist zum Glück wohlauf." },
+                { "optionId": "o3", "text": "Ja, die Busse sind für den Winter ausgerüstet." },
+                { "optionId": "o4", "text": "Der erste Notruf ging um kurz nach sechs ein." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "A question about buses is not an emergency, so 112 is the wrong number.",
+                "fr": "Une question sur les bus n’est pas une urgence : le 112 n’est donc pas le bon numéro.",
+                "de": "Eine Frage zum Busverkehr ist kein Notfall, also ist die 112 die falsche Nummer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "kenntnisstand",
+              "context": {
+                "roleId": "moderator",
+                "text": "Wie viele Haushalte sind zurzeit ohne Strom?"
+              },
+              "roleId": "sprecherin",
+              "options": [
+                { "optionId": "o1", "text": "Hoffentlich nur bis morgen früh." },
+                { "optionId": "o2", "text": "Bitte lassen Sie Kerzen nicht unbeaufsichtigt." },
+                {
+                  "optionId": "o3",
+                  "text": "Nach derzeitigem Kenntnisstand sind es etwa dreihundert."
+                },
+                { "optionId": "o4", "text": "Der Strom ist im letzten Jahr teurer geworden." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for a number; she gives one and marks it as provisional.",
+                "fr": "Il demande un chiffre ; elle en donne un et le présente comme provisoire.",
+                "de": "Gefragt ist eine Zahl; sie nennt eine und kennzeichnet sie als vorläufig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "spekulieren",
+              "context": {
+                "roleId": "moderator",
+                "text": "Warum sind die Sirenen ausgefallen? War es menschliches Versagen?"
+              },
+              "roleId": "sprecherin",
+              "options": [
+                { "optionId": "o1", "text": "Die Sirenen stehen auf den Dächern der Schulen." },
+                {
+                  "optionId": "o2",
+                  "text": "Ich möchte nicht darüber spekulieren, bevor die Ursache geklärt ist."
+                },
+                { "optionId": "o3", "text": "Ja, der Warntag findet einmal im Jahr statt." },
+                { "optionId": "o4", "text": "Nein, in der Notunterkunft ist noch Platz." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The cause is not known yet, so she refuses to guess.",
+                "fr": "La cause n’est pas encore connue : elle refuse donc de faire des suppositions.",
+                "de": "Die Ursache steht noch nicht fest, deshalb will sie nicht mutmaßen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "panik",
+              "context": {
+                "roleId": "moderator",
+                "text": "Viele Menschen haben Angst, dass der Fluss die Innenstadt überflutet."
+              },
+              "roleId": "sprecherin",
+              "options": [
+                { "optionId": "o1", "text": "Die Innenstadt ist mit dem Bus gut zu erreichen." },
+                { "optionId": "o2", "text": "Ja, der Fluss entspringt im Nachbarland." },
+                { "optionId": "o3", "text": "Das Bürgertelefon hat eine neue Nummer." },
+                {
+                  "optionId": "o4",
+                  "text": "Das verstehe ich, aber es besteht kein Anlass zur Panik: Der Pegel sinkt bereits."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She takes the fear seriously, calms people and gives the reason: the water level is falling.",
+                "fr": "Elle prend la peur au sérieux, rassure et donne la raison : le niveau de l’eau baisse.",
+                "de": "Sie nimmt die Angst ernst, beruhigt und nennt den Grund: Der Pegel sinkt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-entwarnung",
+              "wordId": "entwarnung",
+              "prompt": { "en": "all-clear (Entw…)", "fr": "fin d’alerte (Entw…)" },
+              "accepted": { "answers": ["die Entwarnung"] },
+              "answerExplanation": {
+                "en": "Feminine, like die Warnung: die Entwarnung.",
+                "fr": "Féminin, comme die Warnung : die Entwarnung.",
+                "de": "Feminin wie die Warnung: die Entwarnung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-buergertelefon",
+              "wordId": "buergertelefon",
+              "prompt": {
+                "en": "public helpline (Bürgert…)",
+                "fr": "ligne d’information du public (Bürgert…)"
+              },
+              "accepted": { "answers": ["das Bürgertelefon"] },
+              "answerExplanation": {
+                "en": "Neuter, like das Telefon: das Bürgertelefon.",
+                "fr": "Neutre, comme das Telefon : das Bürgertelefon.",
+                "de": "Neutral wie das Telefon: das Bürgertelefon."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-notunterkunft",
+              "wordId": "notunterkunft",
+              "prompt": {
+                "en": "emergency shelter (Notu…)",
+                "fr": "hébergement d’urgence (Notu…)"
+              },
+              "accepted": { "answers": ["die Notunterkunft"] },
+              "answerExplanation": {
+                "en": "Feminine, like die Unterkunft: die Notunterkunft.",
+                "fr": "Féminin, comme die Unterkunft : die Notunterkunft.",
+                "de": "Feminin wie die Unterkunft: die Notunterkunft."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-deichbruch",
+              "wordId": "deichbruch",
+              "prompt": { "en": "dyke breach (Dei…)", "fr": "rupture de digue (Dei…)" },
+              "accepted": { "answers": ["der Deichbruch"] },
+              "answerExplanation": {
+                "en": "Masculine, like der Bruch: der Deichbruch.",
+                "fr": "Masculin, comme der Bruch : der Deichbruch.",
+                "de": "Maskulin wie der Bruch: der Deichbruch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "kenntnisstand",
+              "context": {
+                "roleId": "moderator",
+                "text": "Ist auch der Bahnverkehr vom Unwetter betroffen?"
+              },
+              "roleId": "sprecherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nach" },
+                { "tokenId": "t2", "text": "derzeitigem" },
+                { "tokenId": "t3", "text": "Kenntnisstand" },
+                { "tokenId": "t4", "text": "fahren" },
+                { "tokenId": "t5", "text": "keine Züge." },
+                { "tokenId": "t6", "text": "derzeitigen" },
+                { "tokenId": "t7", "text": "fährt" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Nach takes the dative, and without an article the adjective ends in -em. The plural Züge needs fahren.",
+                "fr": "Nach régit le datif et, sans article, l’adjectif se termine par -em. Le pluriel Züge demande fahren.",
+                "de": "Nach verlangt den Dativ, und ohne Artikel endet das Adjektiv auf -em. Der Plural Züge braucht fahren."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "spekulieren",
+              "context": {
+                "roleId": "moderator",
+                "text": "Wie viele Häuser wird das Wasser noch beschädigen?"
+              },
+              "roleId": "sprecherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "nicht darüber" },
+                { "tokenId": "t4", "text": "spekulieren," },
+                { "tokenId": "t5", "text": "wie viele es werden." },
+                { "tokenId": "t6", "text": "nicht davon" },
+                { "tokenId": "t7", "text": "nicht daran" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "One speculates über something, hence darüber; davon and daran do not go with this verb.",
+                "fr": "On dit über etwas spekulieren, d’où darüber ; davon et daran ne vont pas avec ce verbe.",
+                "de": "Man spekuliert über etwas, daher darüber; davon und daran passen nicht zu diesem Verb."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "panik",
+              "context": {
+                "roleId": "moderator",
+                "text": "Im Netz ist von Chaos die Rede. Ist die Lage außer Kontrolle?"
+              },
+              "roleId": "sprecherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein, es" },
+                { "tokenId": "t2", "text": "besteht" },
+                { "tokenId": "t3", "text": "kein" },
+                { "tokenId": "t4", "text": "Anlass" },
+                { "tokenId": "t5", "text": "zur Panik." },
+                { "tokenId": "t6", "text": "keinen" },
+                { "tokenId": "t7", "text": "an Panik." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Anlass is the subject, so it is nominative: kein Anlass. It goes with zu, not with an.",
+                "fr": "Anlass est le sujet, donc au nominatif : kein Anlass. Il se construit avec zu, pas avec an.",
+                "de": "Anlass ist das Subjekt und steht im Nominativ: kein Anlass. Es steht mit zu, nicht mit an."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "informieren",
+              "context": {
+                "roleId": "moderator",
+                "text": "Wann dürfen die Menschen in die Altstadt zurück?"
+              },
+              "roleId": "sprecherin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das ist offen: Wir informieren" },
+                { "tokenId": "t2", "text": "Sie," },
+                { "tokenId": "t3", "text": "sobald" },
+                { "tokenId": "t4", "text": "sich" },
+                { "tokenId": "t5", "text": "die Lage" },
+                { "tokenId": "t6", "text": "ändert." },
+                { "tokenId": "t7", "text": "Ihnen," },
+                { "tokenId": "t8", "text": "uns" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t3", "t5", "t4", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "Informieren takes the accusative Sie, not the dative Ihnen. With die Lage the reflexive pronoun is sich.",
+                "fr": "Informieren demande l’accusatif Sie, pas le datif Ihnen. Avec die Lage, le pronom réfléchi est sich.",
+                "de": "Informieren verlangt den Akkusativ Sie, nicht den Dativ Ihnen. Zu die Lage gehört das Reflexivpronomen sich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses à la bonne forme.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern in der richtigen Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "moderator",
+                  "before": "Frau Albrecht, seit heute Mittag fällt Eisregen. Wie sieht es auf den Straßen aus?",
+                  "translation": {
+                    "en": "Ms Albrecht, freezing rain has been falling since midday. What is it like on the roads?",
+                    "fr": "Madame Albrecht, il tombe de la pluie verglaçante depuis midi. Quelle est la situation sur les routes ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "sprecherin",
+                  "before": "",
+                  "translation": {
+                    "en": "According to current information, all the main roads are covered in ice.",
+                    "fr": "D’après les informations actuelles, toutes les routes principales sont verglacées."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "kenntnisstand",
+                    "accepted": {
+                      "answers": [
+                        "Nach derzeitigem Kenntnisstand",
+                        "Nach dem derzeitigen Kenntnisstand",
+                        "Nach unserem derzeitigen Kenntnisstand",
+                        "Dem derzeitigen Kenntnisstand nach",
+                        "Unserem derzeitigen Kenntnisstand nach"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Nach takes the dative: Nach derzeitigem Kenntnisstand, then the verb.",
+                      "fr": "Nach régit le datif : Nach derzeitigem Kenntnisstand, puis le verbe.",
+                      "de": "Nach verlangt den Dativ: Nach derzeitigem Kenntnisstand, dann folgt das Verb."
+                    }
+                  },
+                  "after": "sind alle Hauptstraßen vereist. (nach, derzeitig, Kenntnisstand)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "moderator",
+                  "before": "Viele Hörer überlegen, heute Abend noch auszugehen.",
+                  "translation": {
+                    "en": "Many listeners are thinking of still going out this evening.",
+                    "fr": "Beaucoup d’auditeurs envisagent encore de sortir ce soir."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "sprecherin",
+                  "before": "Davon rate ich dringend ab.",
+                  "translation": {
+                    "en": "I strongly advise against that. Please stay in your homes.",
+                    "fr": "Je le déconseille vivement. Restez chez vous, s’il vous plaît."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "bleiben",
+                    "accepted": {
+                      "answers": [
+                        "Bitte bleiben Sie in Ihren Häusern",
+                        "Bleiben Sie bitte in Ihren Häusern"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Imperative with Sie, then in with the dative plural: in Ihren Häusern.",
+                      "fr": "Impératif avec Sie, puis in avec le datif pluriel : in Ihren Häusern.",
+                      "de": "Imperativ mit Sie, dann in mit dem Dativ Plural: in Ihren Häusern."
+                    }
+                  },
+                  "after": ". (bitte, bleiben, in, Ihre Häuser)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "moderator",
+                  "before": "Manche wählen den Notruf, nur um nach dem Wetter zu fragen.",
+                  "translation": {
+                    "en": "Some people are dialling the emergency number just to ask about the weather.",
+                    "fr": "Certains composent le numéro d’urgence juste pour se renseigner sur la météo."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "sprecherin",
+                  "before": "Das blockiert die Leitungen.",
+                  "translation": {
+                    "en": "That blocks the lines. Only call 112 in an emergency.",
+                    "fr": "Cela bloque les lignes. N’appelez le 112 qu’en cas d’urgence."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "notruf",
+                    "accepted": {
+                      "answers": [
+                        "Rufen Sie die 112 nur im Notfall an",
+                        "Rufen Sie nur im Notfall die 112 an",
+                        "Bitte rufen Sie die 112 nur im Notfall an",
+                        "Bitte rufen Sie nur im Notfall die 112 an",
+                        "Rufen Sie bitte die 112 nur im Notfall an",
+                        "Rufen Sie die 112 bitte nur im Notfall an",
+                        "Rufen Sie bitte nur im Notfall die 112 an",
+                        "Die 112 rufen Sie bitte nur im Notfall an"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Anrufen is separable: Rufen Sie … an.",
+                      "fr": "Anrufen est séparable : Rufen Sie … an.",
+                      "de": "Anrufen ist trennbar: Rufen Sie … an."
+                    }
+                  },
+                  "after": ". (anrufen, die 112, nur im Notfall)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "moderator",
+                  "before": "Und was ist mit den Menschen, deren Heizung ausgefallen ist?",
+                  "translation": {
+                    "en": "And what about the people whose heating has failed?",
+                    "fr": "Et qu’en est-il des personnes dont le chauffage est en panne ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "sprecherin",
+                  "before": "Die Feuerwehr bringt sie auf Anfrage in eine beheizte Notunterkunft.",
+                  "translation": {
+                    "en": "On request, the fire brigade will take them to a heated emergency shelter.",
+                    "fr": "Sur demande, les pompiers les conduisent dans un hébergement d’urgence chauffé."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "moderator",
+                  "before": "Ist schon absehbar, wann Sie Entwarnung geben können?",
+                  "translation": {
+                    "en": "Can you already tell when you will be able to give the all-clear?",
+                    "fr": "Peut-on déjà prévoir quand vous pourrez annoncer la fin d’alerte ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "sprecherin",
+                  "before": "Leider noch nicht.",
+                  "translation": {
+                    "en": "Unfortunately not yet. We will inform you as soon as the situation changes.",
+                    "fr": "Malheureusement pas encore. Nous vous informerons dès que la situation évoluera."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "informieren",
+                    "accepted": {
+                      "answers": [
+                        "Wir informieren Sie, sobald sich die Lage ändert",
+                        "Wir informieren Sie, sobald die Lage sich ändert",
+                        "Wir werden Sie informieren, sobald sich die Lage ändert",
+                        "Wir werden Sie informieren, sobald die Lage sich ändert",
+                        "Sobald sich die Lage ändert, informieren wir Sie",
+                        "Sobald die Lage sich ändert, informieren wir Sie",
+                        "Sobald sich die Lage ändert, werden wir Sie informieren",
+                        "Sobald die Lage sich ändert, werden wir Sie informieren"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Informieren takes the accusative Sie; after sobald the verb goes to the end.",
+                      "fr": "Informieren demande l’accusatif Sie ; après sobald, le verbe va à la fin.",
+                      "de": "Informieren verlangt den Akkusativ Sie; nach sobald steht das Verb am Ende."
+                    }
+                  },
+                  "after": ". (wir, informieren, sobald, die Lage, sich ändern)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "moderator",
+                  "before": "Frau Albrecht, vielen Dank für das Gespräch.",
+                  "translation": {
+                    "en": "Ms Albrecht, thank you very much for talking to us.",
+                    "fr": "Madame Albrecht, merci beaucoup pour cet entretien."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "sprecherin",
+                  "before": "Ich danke Ihnen. Kommen Sie alle gut durch die Nacht.",
+                  "translation": {
+                    "en": "Thank you. I hope you all get through the night safely.",
+                    "fr": "C’est moi qui vous remercie. Passez tous une nuit sans encombre."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

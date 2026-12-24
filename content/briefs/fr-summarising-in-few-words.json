@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-summarising-in-few-words",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Résumer un texte au quart de sa longueur",
+  "objective": {
+    "en": "Condense an argumentative text to a quarter of its length, without quoting or commenting, keeping the order of the ideas and the author’s voice.",
+    "fr": "Contracter un texte argumentatif au quart de sa longueur, sans citer ni commenter, en gardant l’ordre des idées et l’énonciation.",
+    "de": "Einen argumentativen Text auf ein Viertel kürzen, ohne zu zitieren oder zu kommentieren, und dabei Gedankenfolge und Sprecherperspektive beibehalten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:57:22.240Z",
+    "inputHashes": { "outline": "81790915673a4e71f9c6a70e949685ef879762e76d393c913638e53775970083" }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "situation": {
+    "en": "A student goes over her summary of an argumentative text with her teacher.",
+    "fr": "Une étudiante revoit avec son professeur sa contraction d’un texte argumentatif.",
+    "de": "Eine Studentin bespricht mit ihrem Lehrer ihre Kurzfassung eines argumentativen Textes."
+  },
+  "coverageNotes": {
+    "en": "Four expressions state the rules of the exercise: length (au quart de sa longueur), neutrality (sans citer ni commenter, s’effacer derrière l’auteur) and order (respecter l’ordre des idées). Three carry the author’s voice in the summary: thesis (Je soutiens que), objection (On m’objectera que), conclusion (J’en conclus que). The change from L’auteur soutient que to Je soutiens que is practised in the dialogue, the gaps, the listening and the exam.",
+    "fr": "Quatre expressions énoncent les règles de l’exercice : la longueur (au quart de sa longueur), la neutralité (sans citer ni commenter, s’effacer derrière l’auteur) et l’ordre (respecter l’ordre des idées). Trois portent la voix de l’auteur dans la contraction : la thèse (Je soutiens que), l’objection (On m’objectera que), la conclusion (J’en conclus que). Le passage de L’auteur soutient que à Je soutiens que est travaillé dans le dialogue, les trous, l’écoute et l’examen.",
+    "de": "Vier Ausdrücke nennen die Regeln der Übung: Länge (au quart de sa longueur), Neutralität (sans citer ni commenter, s’effacer derrière l’auteur) und Reihenfolge (respecter l’ordre des idées). Drei tragen die Stimme des Autors in der Kurzfassung: These (Je soutiens que), Einwand (On m’objectera que), Schluss (J’en conclus que). Der Wechsel von L’auteur soutient que zu Je soutiens que wird im Dialog, in den Lücken, beim Hören und in der Prüfung geübt."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "professeur",
+      "label": "le professeur",
+      "translation": { "en": "the teacher", "de": "der Lehrer" }
+    },
+    {
+      "id": "etudiante",
+      "label": "l’étudiante",
+      "translation": { "en": "the student", "de": "die Studentin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "au-quart",
+      "text": "au quart de sa longueur",
+      "openEnd": false,
+      "translations": {
+        "en": ["to a quarter of its length"],
+        "de": ["auf ein Viertel seiner Länge"]
+      },
+      "explanation": {
+        "en": "Gives the target length, after ramener or réduire: 800 words become about 200.",
+        "fr": "Donne la longueur visée, après ramener ou réduire : 800 mots deviennent environ 200 mots.",
+        "de": "Nennt die Ziellänge, nach ramener oder réduire: Aus 800 Wörtern werden etwa 200."
+      },
+      "example": {
+        "text": "Il faut ramener cet essai au quart de sa longueur.",
+        "translation": {
+          "en": "This essay has to be cut down to a quarter of its length.",
+          "de": "Dieser Essay muss auf ein Viertel seiner Länge gekürzt werden."
+        }
+      }
+    },
+    {
+      "id": "sans-citer",
+      "text": "sans citer ni commenter",
+      "openEnd": false,
+      "translations": {
+        "en": ["without quoting or commenting"],
+        "de": ["ohne zu zitieren oder zu kommentieren"]
+      },
+      "explanation": {
+        "en": "The rule of neutrality: you reword the text and leave out your opinion. After sans, ni links the two infinitives.",
+        "fr": "La règle de neutralité : tu reformules le texte et tu tais ton avis. Après sans, ni relie les deux infinitifs.",
+        "de": "Die Regel der Neutralität: Du formulierst um und lässt deine Meinung weg. Nach sans verbindet ni die beiden Infinitive."
+      },
+      "example": {
+        "text": "Elle a condensé l’article sans citer ni commenter.",
+        "translation": {
+          "en": "She condensed the article without quoting or commenting.",
+          "de": "Sie hat den Artikel zusammengefasst, ohne zu zitieren oder zu kommentieren."
+        }
+      }
+    },
+    {
+      "id": "ordre-idees",
+      "text": "respecter l’ordre des idées",
+      "openEnd": false,
+      "translations": {
+        "en": ["to keep to the order of the ideas"],
+        "de": ["die Reihenfolge der Gedanken einhalten"]
+      },
+      "explanation": {
+        "en": "The summary follows the path of the text: you do not rearrange the arguments.",
+        "fr": "La contraction suit le parcours du texte : tu ne réorganises pas les arguments.",
+        "de": "Die Kurzfassung folgt dem Gang des Textes: Du ordnest die Argumente nicht neu."
+      },
+      "example": {
+        "text": "Pour ne pas trahir le texte, on doit respecter l’ordre des idées.",
+        "translation": {
+          "en": "To avoid betraying the text, you must keep to the order of the ideas.",
+          "de": "Um den Text nicht zu verfälschen, muss man die Reihenfolge der Gedanken einhalten."
+        }
+      }
+    },
+    {
+      "id": "seffacer",
+      "text": "s’effacer derrière l’auteur",
+      "openEnd": false,
+      "translations": {
+        "en": ["to step back behind the author"],
+        "de": ["hinter den Autor zurücktreten"]
+      },
+      "explanation": {
+        "en": "To let the author speak: no l’auteur dit que, no judgement of your own.",
+        "fr": "Laisser parler l’auteur : pas de l’auteur dit que, pas de jugement personnel.",
+        "de": "Den Autor sprechen lassen: kein l’auteur dit que, kein eigenes Urteil."
+      },
+      "example": {
+        "text": "Résumer, c’est s’effacer derrière l’auteur.",
+        "translation": {
+          "en": "To summarise is to step back behind the author.",
+          "de": "Zusammenfassen heißt, hinter den Autor zurückzutreten."
+        }
+      }
+    },
+    {
+      "id": "je-soutiens",
+      "text": "Je soutiens que",
+      "openEnd": true,
+      "translations": { "en": ["I maintain that"], "de": ["Ich vertrete die Ansicht, dass"] },
+      "explanation": {
+        "en": "States the thesis in the author’s voice. It replaces L’auteur soutient que; je is the author, not you.",
+        "fr": "Énonce la thèse avec la voix de l’auteur. Remplace L’auteur soutient que ; je désigne l’auteur, pas toi.",
+        "de": "Nennt die These mit der Stimme des Autors. Ersetzt L’auteur soutient que; je ist der Autor, nicht du."
+      },
+      "example": {
+        "text": "Je soutiens que l’échec instruit.",
+        "translation": {
+          "en": "I maintain that failure teaches us something.",
+          "de": "Ich vertrete die Ansicht, dass Scheitern lehrreich ist."
+        }
+      }
+    },
+    {
+      "id": "on-mobjectera",
+      "text": "On m’objectera que",
+      "openEnd": true,
+      "translations": {
+        "en": ["People will object that"],
+        "de": ["Man wird mir entgegenhalten, dass"]
+      },
+      "explanation": {
+        "en": "Condenses an objection the author foresees. M’ stands for the author. Formal style.",
+        "fr": "Condense une objection que l’auteur prévoit. M’ désigne l’auteur. Style soutenu.",
+        "de": "Verdichtet einen Einwand, den der Autor voraussieht. M’ steht für den Autor. Gehobener Stil."
+      },
+      "example": {
+        "text": "On m’objectera que l’échec décourage.",
+        "translation": {
+          "en": "People will object that failure is discouraging.",
+          "de": "Man wird mir entgegenhalten, dass Scheitern entmutigt."
+        }
+      }
+    },
+    {
+      "id": "jen-conclus",
+      "text": "J’en conclus que",
+      "openEnd": true,
+      "translations": { "en": ["I conclude from this that"], "de": ["Daraus schließe ich, dass"] },
+      "explanation": {
+        "en": "Gives the author’s conclusion. En refers back to the reasoning that comes before.",
+        "fr": "Donne la conclusion de l’auteur. En renvoie au raisonnement qui précède.",
+        "de": "Nennt die Schlussfolgerung des Autors. En verweist auf die vorangehende Argumentation."
+      },
+      "example": {
+        "text": "J’en conclus que l’échec doit être accepté.",
+        "translation": {
+          "en": "I conclude from this that failure must be accepted.",
+          "de": "Daraus schließe ich, dass man Scheitern akzeptieren muss."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "enonciation",
+      "term": "énonciation",
+      "teachingForm": "une énonciation",
+      "translations": {
+        "en": ["enunciation (who speaks in a text)"],
+        "de": ["Sprecherperspektive", "Enunziation"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the way a text shows who is speaking, for instance through je.",
+        "fr": "Nom féminin : la manière dont un texte montre qui parle, par exemple avec je.",
+        "de": "Feminines Nomen: die Art, wie ein Text zeigt, wer spricht, zum Beispiel durch je."
+      },
+      "example": {
+        "text": "L’énonciation du résumé reste celle du texte.",
+        "translation": {
+          "en": "The summary keeps the same speaking voice as the text.",
+          "de": "Die Sprecherperspektive der Zusammenfassung bleibt die des Textes."
+        }
+      }
+    },
+    {
+      "id": "redondance",
+      "term": "redondance",
+      "teachingForm": "une redondance",
+      "translations": { "en": ["redundancy"], "de": ["Redundanz"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: an idea said again without adding anything.",
+        "fr": "Nom féminin : une idée répétée sans rien apporter de nouveau.",
+        "de": "Feminines Nomen: ein Gedanke, der ohne neuen Inhalt wiederholt wird."
+      },
+      "example": {
+        "text": "Cette redondance alourdit le paragraphe.",
+        "translation": {
+          "en": "This redundancy weighs the paragraph down.",
+          "de": "Diese Redundanz macht den Absatz schwerfällig."
+        }
+      }
+    },
+    {
+      "id": "contresens",
+      "term": "contresens",
+      "teachingForm": "un contresens",
+      "translations": { "en": ["misinterpretation", "misreading"], "de": ["Fehldeutung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, with -s in the singular too: an interpretation contrary to the real meaning.",
+        "fr": "Nom masculin, avec un -s même au singulier : une interprétation contraire au sens réel.",
+        "de": "Maskulines Nomen, auch im Singular mit -s: eine Deutung, die dem wirklichen Sinn widerspricht."
+      },
+      "example": {
+        "text": "Un contresens sur la thèse fausse toute la contraction.",
+        "translation": {
+          "en": "A misinterpretation of the thesis distorts the whole summary.",
+          "de": "Eine Fehldeutung der These verfälscht die ganze Kurzfassung."
+        }
+      }
+    },
+    {
+      "id": "decompte",
+      "term": "décompte",
+      "teachingForm": "un décompte",
+      "translations": { "en": ["count", "tally"], "de": ["Zählung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: le décompte des mots is the word count.",
+        "fr": "Nom masculin : le décompte des mots indique combien de mots tu as écrits.",
+        "de": "Maskulines Nomen: le décompte des mots gibt an, wie viele Wörter du geschrieben hast."
+      },
+      "example": {
+        "text": "Indique le décompte des mots au bas de la copie.",
+        "translation": {
+          "en": "Give the word count at the bottom of your paper.",
+          "de": "Gib die Wortzahl unten auf dem Blatt an."
+        }
+      }
+    },
+    {
+      "id": "elaguer",
+      "term": "élaguer",
+      "teachingForm": "élaguer",
+      "translations": { "en": ["to prune (a text)"], "de": ["straffen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb: first said of trees, then of a text from which you cut what is superfluous.",
+        "fr": "Verbe : se dit d’abord d’un arbre, puis d’un texte dont on retire le superflu.",
+        "de": "Verb: zuerst von Bäumen gesagt, dann von einem Text, aus dem man Überflüssiges streicht."
+      },
+      "example": {
+        "text": "Il faut élaguer les exemples secondaires.",
+        "translation": {
+          "en": "The minor examples have to be pruned.",
+          "de": "Die nebensächlichen Beispiele müssen gestrafft werden."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

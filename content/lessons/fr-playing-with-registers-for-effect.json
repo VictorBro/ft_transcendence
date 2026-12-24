@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-playing-with-registers-for-effect",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Jouer sur les registres pour faire rire",
+  "objective": {
+    "en": "Make people laugh by mixing registers: talk about a trivial matter in a noble style, or a grave one in colloquial language.",
+    "fr": "Faire rire en mêlant les registres : parler d’un sujet trivial en style noble ou d’un sujet grave en langue familière.",
+    "de": "Andere zum Lachen bringen, indem du die Stilebenen mischst: Banales in erhabenem Stil oder Ernstes in Umgangssprache erzählen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:12:22.406Z",
+    "inputHashes": {
+      "outline": "534ac3f172a2a30ccca38d512ba1cf2a62156b7ccd4e10460d4118a840e3ca73",
+      "brief": "9ebeb723d865a21707f1b381da73d7daa81a7beb6790c4aafb1d43dd4e30d4d8"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["decalage", "broutille", "epopee", "oraison-funebre"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "lheure-est-grave",
+                "a-rendu-lame",
+                "et-avec-elle",
+                "insigne-honneur",
+                "ca-sent-le-roussi",
+                "cest-ballot",
+                "a-pris-une-raclee"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "collegue-f",
+                  "text": "Mon cher, l’heure est grave.",
+                  "translation": {
+                    "en": "My dear fellow, the hour is grave.",
+                    "de": "Mein Lieber, die Lage ist ernst."
+                  },
+                  "note": {
+                    "en": "She opens like a head of state, with a straight face: the listener expects a real disaster.",
+                    "fr": "Elle commence comme un chef d’État, sans sourire : on s’attend à un vrai désastre.",
+                    "de": "Sie beginnt wie ein Staatsoberhaupt, ohne zu lächeln: Man erwartet eine echte Katastrophe."
+                  },
+                  "expressionIds": ["lheure-est-grave"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "collegue-h",
+                  "text": "Que se passe-t-il ? Tu me fais peur.",
+                  "translation": {
+                    "en": "What’s going on? You’re scaring me.",
+                    "de": "Was ist los? Du machst mir Angst."
+                  },
+                  "note": {
+                    "en": "The worried reply raises the tension before the punchline.",
+                    "fr": "La réplique inquiète fait monter la tension avant la chute.",
+                    "de": "Die besorgte Antwort steigert die Spannung vor der Pointe."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "collegue-f",
+                  "text": "La machine à café a rendu l’âme, et avec elle nos dernières espérances.",
+                  "translation": {
+                    "en": "The coffee machine has given up the ghost, and with it our last hopes.",
+                    "de": "Die Kaffeemaschine hat den Geist aufgegeben und mit ihr unsere letzten Hoffnungen."
+                  },
+                  "note": {
+                    "en": "Noble style for a broken machine. Espérances sounds loftier than espoirs.",
+                    "fr": "Du style noble pour une machine en panne. Espérances est plus élevé qu’espoirs.",
+                    "de": "Erhabener Stil für ein kaputtes Gerät. Espérances klingt gehobener als espoirs."
+                  },
+                  "expressionIds": ["a-rendu-lame", "et-avec-elle"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "collegue-h",
+                  "text": "Quelle oraison funèbre ! Et qui va nous sauver ?",
+                  "translation": {
+                    "en": "What a funeral oration! And who is going to save us?",
+                    "de": "Was für eine Grabrede! Und wer wird uns retten?"
+                  },
+                  "note": {
+                    "en": "He names the parodied genre and plays along.",
+                    "fr": "Il nomme le genre parodié et entre dans le jeu.",
+                    "de": "Er benennt die parodierte Gattung und spielt mit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "collegue-f",
+                  "text": "Moi. J’ai l’insigne honneur de te présenter ma vieille bouilloire.",
+                  "translation": {
+                    "en": "I am. I have the distinguished honour of introducing my old kettle to you.",
+                    "de": "Ich. Ich habe die außerordentliche Ehre, dir meinen alten Wasserkocher vorzustellen."
+                  },
+                  "note": {
+                    "en": "The trivial object comes last: that is where the laugh falls.",
+                    "fr": "L’objet trivial arrive en dernier : c’est là que le rire se déclenche.",
+                    "de": "Der banale Gegenstand kommt zuletzt: Genau dort wird gelacht."
+                  },
+                  "expressionIds": ["insigne-honneur"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "collegue-h",
+                  "text": "Quelle épopée ! Au fait, ton exposé sur Napoléon, ça avance ?",
+                  "translation": {
+                    "en": "What an epic! By the way, how’s your talk on Napoleon coming along?",
+                    "de": "Was für ein Epos! Übrigens, kommst du mit deinem Vortrag über Napoleon voran?"
+                  },
+                  "note": {
+                    "en": "Au fait changes the subject. Now the topic is serious.",
+                    "fr": "Au fait change de sujet. Cette fois, le thème est sérieux.",
+                    "de": "Au fait leitet zu einem anderen Thema über. Diesmal ist es ernst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "collegue-f",
+                  "text": "J’en suis à Waterloo. Disons que, pour l’Empereur, ça sent le roussi.",
+                  "translation": {
+                    "en": "I’ve got to Waterloo. Let’s say that, for the Emperor, things are looking dicey.",
+                    "de": "Ich bin bei Waterloo. Sagen wir, für den Kaiser wird es brenzlig."
+                  },
+                  "note": {
+                    "en": "The reverse device: a grave subject in colloquial language.",
+                    "fr": "Le procédé inverse : un sujet grave en langue familière.",
+                    "de": "Das umgekehrte Verfahren: ein ernstes Thema in Umgangssprache."
+                  },
+                  "expressionIds": ["ca-sent-le-roussi"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "collegue-h",
+                  "text": "Et la suite, pour ceux qui n’ont pas lu le livre ?",
+                  "translation": {
+                    "en": "And what happens next, for those who haven’t read the book?",
+                    "de": "Und wie geht es weiter, für alle, die das Buch nicht gelesen haben?"
+                  },
+                  "note": {
+                    "en": "He feeds her the next line, as in a comic double act.",
+                    "fr": "Il lui tend la perche, comme dans un duo comique.",
+                    "de": "Er liefert ihr das Stichwort, wie in einem Komikerduo."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "collegue-f",
+                  "text": "Il a pris une raclée et il a fini à Sainte-Hélène.",
+                  "translation": {
+                    "en": "He got a thrashing and ended up on Saint Helena.",
+                    "de": "Er hat eine Abreibung bekommen und ist auf St. Helena gelandet."
+                  },
+                  "note": {
+                    "en": "The fall of an empire told like a playground fight.",
+                    "fr": "La chute d’un empire racontée comme une bagarre de cour de récréation.",
+                    "de": "Der Untergang eines Kaiserreichs, erzählt wie eine Schulhofprügelei."
+                  },
+                  "expressionIds": ["a-pris-une-raclee"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "collegue-h",
+                  "text": "Une île perdue dans l’Atlantique, sans machine à café : c’est ballot.",
+                  "translation": {
+                    "en": "A remote island in the Atlantic, with no coffee machine: that’s a bit of a shame.",
+                    "de": "Eine abgelegene Insel im Atlantik, ohne Kaffeemaschine: dumm gelaufen."
+                  },
+                  "note": {
+                    "en": "He links the two stories: returning to an earlier joke strengthens the punchline.",
+                    "fr": "Il relie les deux histoires : revenir sur une plaisanterie précédente renforce la chute.",
+                    "de": "Er verbindet beide Geschichten: Der Rückgriff auf einen früheren Scherz verstärkt die Pointe."
+                  },
+                  "expressionIds": ["cest-ballot"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "lheure-est-grave",
+                  "answerExplanation": {
+                    "en": "A solemn opening: grave means serious here.",
+                    "fr": "Une ouverture solennelle : grave signifie ici sérieux, lourd de conséquences.",
+                    "de": "Ein feierlicher Auftakt: grave bedeutet hier ernst."
+                  }
+                },
+                {
+                  "id": "a-rendu-lame",
+                  "answerExplanation": {
+                    "en": "Rendre l’âme: to die, in elevated style; comic for an object.",
+                    "fr": "Rendre l’âme : mourir, en style élevé ; comique pour un objet.",
+                    "de": "Rendre l’âme: sterben, in gehobenem Stil; bei einem Gegenstand komisch."
+                  }
+                },
+                {
+                  "id": "et-avec-elle",
+                  "answerExplanation": {
+                    "en": "Elle refers back to a feminine noun, such as la machine.",
+                    "fr": "Elle reprend un nom féminin, comme la machine.",
+                    "de": "Elle bezieht sich auf ein feminines Nomen, etwa la machine."
+                  }
+                },
+                {
+                  "id": "insigne-honneur",
+                  "answerExplanation": {
+                    "en": "Insigne means remarkable: a ceremonial formula.",
+                    "fr": "Insigne signifie remarquable : c’est une formule de cérémonie.",
+                    "de": "Insigne bedeutet herausragend: eine zeremonielle Formel."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ca-sent-le-roussi",
+                  "answerExplanation": {
+                    "en": "Roussi is the smell of something scorched: danger is near.",
+                    "fr": "Le roussi est l’odeur de ce qui commence à brûler : le danger approche.",
+                    "de": "Roussi ist der Geruch von Angesengtem: Gefahr ist im Anzug."
+                  }
+                },
+                {
+                  "id": "cest-ballot",
+                  "answerExplanation": {
+                    "en": "Ballot is a colloquial word for silly.",
+                    "fr": "Ballot est un mot familier pour bête, idiot.",
+                    "de": "Ballot ist ein umgangssprachliches Wort für dumm."
+                  }
+                },
+                {
+                  "id": "a-pris-une-raclee",
+                  "answerExplanation": {
+                    "en": "Une raclée is a beating or a crushing defeat, in colloquial French.",
+                    "fr": "Une raclée est une correction ou une défaite écrasante, en langue familière.",
+                    "de": "Une raclée ist umgangssprachlich eine Tracht Prügel oder eine haushohe Niederlage."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "decalage",
+                  "answerExplanation": {
+                    "en": "The gap between subject and tone: un décalage.",
+                    "fr": "L’écart entre le sujet et le ton : un décalage.",
+                    "de": "Der Abstand zwischen Thema und Ton: un décalage."
+                  }
+                },
+                {
+                  "id": "broutille",
+                  "answerExplanation": {
+                    "en": "Something of no importance: une broutille.",
+                    "fr": "Une chose sans importance : une broutille.",
+                    "de": "Etwas Belangloses: une broutille."
+                  }
+                },
+                {
+                  "id": "epopee",
+                  "answerExplanation": {
+                    "en": "A tale of heroic deeds: une épopée.",
+                    "fr": "Un récit d’exploits héroïques : une épopée.",
+                    "de": "Eine Erzählung von Heldentaten: une épopée."
+                  }
+                },
+                {
+                  "id": "oraison-funebre",
+                  "answerExplanation": {
+                    "en": "A solemn speech for a dead person: une oraison funèbre.",
+                    "fr": "Un discours solennel pour un mort : une oraison funèbre.",
+                    "de": "Eine feierliche Rede für einen Toten: une oraison funèbre."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["decalage", "broutille", "epopee", "oraison-funebre"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "lheure-est-grave",
+              "context": {
+                "roleId": "collegue-f",
+                "text": "Mon yaourt a disparu. Comment l’annoncer noblement ?"
+              },
+              "roleId": "collegue-h",
+              "before": "En style noble, tu dirais : «",
+              "after": "! »",
+              "choiceExpressionIds": [
+                "ca-sent-le-roussi",
+                "lheure-est-grave",
+                "cest-ballot",
+                "a-pris-une-raclee"
+              ],
+              "answerExplanation": {
+                "en": "She wants a noble style: L’heure est grave is solemn, the three others are colloquial.",
+                "fr": "Elle veut du style noble : L’heure est grave est solennel, les trois autres expressions sont familières.",
+                "de": "Sie möchte erhabenen Stil: L’heure est grave ist feierlich, die drei anderen Ausdrücke sind umgangssprachlich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "a-rendu-lame",
+              "context": { "roleId": "collegue-h", "text": "Où est passé ton stylo préféré ?" },
+              "roleId": "collegue-f",
+              "before": "En style noble : il",
+              "after": "hier soir, entre mes bras.",
+              "choiceExpressionIds": [
+                "a-rendu-lame",
+                "a-pris-une-raclee",
+                "cest-ballot",
+                "ca-sent-le-roussi"
+              ],
+              "answerExplanation": {
+                "en": "The noble way to say the pen has “died” is a rendu l’âme; the others are colloquial.",
+                "fr": "Pour dire noblement que le stylo est « mort » : a rendu l’âme. Les autres expressions sont familières.",
+                "de": "Erhaben für den „Tod“ des Stifts: a rendu l’âme. Die anderen Ausdrücke sind umgangssprachlich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "et-avec-elle",
+              "context": { "roleId": "collegue-f", "text": "Pourquoi cet air tragique ?" },
+              "roleId": "collegue-h",
+              "before": "Ma clé USB a disparu,",
+              "after": "trois ans de photos de mon chat.",
+              "choiceExpressionIds": [
+                "insigne-honneur",
+                "cest-ballot",
+                "et-avec-elle",
+                "a-rendu-lame"
+              ],
+              "answerExplanation": {
+                "en": "Et avec elle adds a second loss; elle stands for ma clé USB. The other expressions cannot introduce the noun that follows.",
+                "fr": "Et avec elle ajoute une seconde perte ; elle reprend ma clé USB. Les autres expressions ne peuvent pas introduire le nom qui suit.",
+                "de": "Et avec elle fügt einen zweiten Verlust hinzu; elle steht für ma clé USB. Die anderen Ausdrücke können das folgende Nomen nicht einleiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "insigne-honneur",
+              "context": { "roleId": "collegue-h", "text": "Qui s’occupe de l’imprimante ?" },
+              "roleId": "collegue-f",
+              "before": "",
+              "after": "changer la cartouche d’encre.",
+              "choiceExpressionIds": [
+                "lheure-est-grave",
+                "a-rendu-lame",
+                "et-avec-elle",
+                "insigne-honneur"
+              ],
+              "answerExplanation": {
+                "en": "Only J’ai l’insigne honneur de, among these four, can be followed by the infinitive changer.",
+                "fr": "Parmi ces quatre expressions, seule J’ai l’insigne honneur de peut être suivie de l’infinitif changer.",
+                "de": "Von diesen vier Ausdrücken kann nur J’ai l’insigne honneur de vor dem Infinitiv changer stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ca-sent-le-roussi",
+              "context": {
+                "roleId": "collegue-f",
+                "text": "Raconte-moi la fuite de Louis XVI en langue familière."
+              },
+              "roleId": "collegue-h",
+              "before": "En 1791, on l’arrête à Varennes :",
+              "after": "pour lui.",
+              "choiceExpressionIds": [
+                "lheure-est-grave",
+                "ca-sent-le-roussi",
+                "a-pris-une-raclee",
+                "et-avec-elle"
+              ],
+              "answerExplanation": {
+                "en": "She asks for colloquial language. L’heure est grave is solemn, and the other two do not form a sentence here.",
+                "fr": "Elle demande de la langue familière. L’heure est grave est solennel, et les deux autres ne forment pas une phrase ici.",
+                "de": "Sie möchte Umgangssprache. L’heure est grave ist feierlich, und die beiden anderen bilden hier keinen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "cest-ballot",
+              "context": {
+                "roleId": "collegue-f",
+                "text": "Et la fin de Pompéi, en langue familière ?"
+              },
+              "roleId": "collegue-h",
+              "before": "Ils habitaient au pied d’un volcan,",
+              "after": ".",
+              "choiceExpressionIds": [
+                "et-avec-elle",
+                "a-pris-une-raclee",
+                "lheure-est-grave",
+                "cest-ballot"
+              ],
+              "answerExplanation": {
+                "en": "C’est ballot is colloquial and absurdly mild. L’heure est grave is solemn, and the other two leave the sentence incomplete.",
+                "fr": "C’est ballot est familier et ridiculement faible. L’heure est grave est solennel, et les deux autres laissent la phrase bancale.",
+                "de": "C’est ballot ist umgangssprachlich und absurd harmlos. L’heure est grave ist feierlich, und mit den beiden anderen bleibt der Satz unvollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "a-pris-une-raclee",
+              "context": {
+                "roleId": "collegue-h",
+                "text": "Résume-moi Trafalgar en langue familière."
+              },
+              "roleId": "collegue-f",
+              "before": "En 1805, la flotte de Napoléon",
+              "after": "face à Nelson.",
+              "choiceExpressionIds": [
+                "a-pris-une-raclee",
+                "a-rendu-lame",
+                "cest-ballot",
+                "ca-sent-le-roussi"
+              ],
+              "answerExplanation": {
+                "en": "A pris une raclée is colloquial and fits the subject la flotte. A rendu l’âme belongs to noble style; the other two already have their own subject.",
+                "fr": "A pris une raclée est familier et convient au sujet la flotte. A rendu l’âme relève du style noble ; les deux autres ont déjà leur sujet.",
+                "de": "A pris une raclée ist umgangssprachlich und passt zum Subjekt la flotte. A rendu l’âme gehört zum erhabenen Stil; die beiden anderen haben schon ein eigenes Subjekt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "lheure-est-grave",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "L’heure est" },
+                { "tokenId": "t2", "text": "grave :" },
+                { "tokenId": "t3", "text": "il ne reste" },
+                { "tokenId": "t4", "text": "plus de" },
+                { "tokenId": "t5", "text": "chocolat." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The solemn announcement first, the trivial cause after the colon.",
+                "fr": "D’abord l’annonce solennelle, puis la cause triviale après les deux-points.",
+                "de": "Erst die feierliche Ankündigung, dann nach dem Doppelpunkt der banale Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "a-rendu-lame",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mon vieux" },
+                { "tokenId": "t2", "text": "grille-pain" },
+                { "tokenId": "t3", "text": "a rendu" },
+                { "tokenId": "t4", "text": "l’âme" },
+                { "tokenId": "t5", "text": "ce matin." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Subject, then the fixed expression a rendu l’âme, then the time.",
+                "fr": "Le sujet, puis l’expression figée a rendu l’âme, puis le moment.",
+                "de": "Erst das Subjekt, dann die feste Wendung a rendu l’âme, dann der Zeitpunkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "et-avec-elle",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La connexion" },
+                { "tokenId": "t2", "text": "a sombré," },
+                { "tokenId": "t3", "text": "et avec elle" },
+                { "tokenId": "t4", "text": "tout espoir" },
+                { "tokenId": "t5", "text": "de travailler." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Et avec elle follows the first loss and introduces the second; the verb is not repeated.",
+                "fr": "Et avec elle suit la première perte et introduit la seconde ; le verbe n’est pas répété.",
+                "de": "Et avec elle folgt auf den ersten Verlust und leitet den zweiten ein; das Verb wird nicht wiederholt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "insigne-honneur",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "l’insigne" },
+                { "tokenId": "t3", "text": "honneur" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "laver" },
+                { "tokenId": "t6", "text": "les tasses." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Insigne stands before honneur; de introduces the infinitive.",
+                "fr": "Insigne se place devant honneur ; de introduit l’infinitif.",
+                "de": "Insigne steht vor honneur; de leitet den Infinitiv ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ca-sent-le-roussi",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La foule" },
+                { "tokenId": "t2", "text": "marche sur" },
+                { "tokenId": "t3", "text": "la Bastille :" },
+                { "tokenId": "t4", "text": "ça sent" },
+                { "tokenId": "t5", "text": "le roussi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The historic event first, then the colloquial comment.",
+                "fr": "D’abord l’événement historique, puis le commentaire familier.",
+                "de": "Erst das historische Ereignis, dann der umgangssprachliche Kommentar."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "cest-ballot",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Icare" },
+                { "tokenId": "t2", "text": "a volé" },
+                { "tokenId": "t3", "text": "trop près" },
+                { "tokenId": "t4", "text": "du soleil :" },
+                { "tokenId": "t5", "text": "c’est" },
+                { "tokenId": "t6", "text": "ballot." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The tragedy first; the feeble comment c’est ballot is the punchline.",
+                "fr": "D’abord la tragédie ; le commentaire dérisoire c’est ballot sert de chute.",
+                "de": "Erst die Tragödie; der dürftige Kommentar c’est ballot bildet die Pointe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "a-pris-une-raclee",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À Alésia," },
+                { "tokenId": "t2", "text": "Vercingétorix" },
+                { "tokenId": "t3", "text": "a pris" },
+                { "tokenId": "t4", "text": "une raclée" },
+                { "tokenId": "t5", "text": "mémorable." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The place opens the sentence; the adjective mémorable follows raclée.",
+                "fr": "Le lieu ouvre la phrase ; l’adjectif mémorable suit raclée.",
+                "de": "Der Ort eröffnet den Satz; das Adjektiv mémorable folgt auf raclée."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "lheure-est-grave",
+              "context": {
+                "roleId": "collegue-h",
+                "text": "Annonce-moi en style noble qu’il n’y a plus de sucre."
+              },
+              "roleId": "collegue-f",
+              "options": [
+                { "optionId": "o1", "text": "Y a plus de sucre, c’est ballot." },
+                { "optionId": "o2", "text": "L’heure est grave : le sucre nous abandonne." },
+                { "optionId": "o3", "text": "Plus de sucre ? Ça craint." },
+                { "optionId": "o4", "text": "Zut, on est à sec, côté sucre." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for noble style: only this reply is solemn; the others are colloquial.",
+                "fr": "Il demande du style noble : seule cette réponse est solennelle, les autres sont familières.",
+                "de": "Er möchte erhabenen Stil: Nur diese Antwort ist feierlich, die anderen sind umgangssprachlich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "a-rendu-lame",
+              "context": {
+                "roleId": "collegue-f",
+                "text": "Et ta vieille imprimante ? Réponds en style noble."
+              },
+              "roleId": "collegue-h",
+              "options": [
+                { "optionId": "o1", "text": "Elle est complètement naze." },
+                { "optionId": "o2", "text": "Elle a pris une raclée, la pauvre." },
+                { "optionId": "o3", "text": "Elle a rendu l’âme après une longue agonie." },
+                { "optionId": "o4", "text": "Elle débloque depuis lundi." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Rendre l’âme and agonie treat the printer like a dying hero; the other replies are colloquial.",
+                "fr": "Rendre l’âme et agonie traitent l’imprimante en héroïne mourante ; les autres réponses sont familières.",
+                "de": "Rendre l’âme und agonie behandeln den Drucker wie einen sterbenden Helden; die anderen Antworten sind umgangssprachlich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "et-avec-elle",
+              "context": {
+                "roleId": "collegue-h",
+                "text": "Ta plante verte est morte ? Fais-moi son oraison funèbre."
+              },
+              "roleId": "collegue-f",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Elle s’est éteinte, et avec elle la beauté de ce bureau."
+                },
+                { "optionId": "o2", "text": "Elle a crevé, c’est ballot." },
+                { "optionId": "o3", "text": "Bof, j’en rachèterai une." },
+                { "optionId": "o4", "text": "Elle crevait de soif, c’est tout." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "A funeral oration calls for elevated words and a grand loss; the other replies are colloquial or casual.",
+                "fr": "Une oraison funèbre appelle des mots élevés et une perte immense ; les autres réponses sont familières ou désinvoltes.",
+                "de": "Eine Grabrede verlangt gehobene Worte und einen gewaltigen Verlust; die anderen Antworten sind umgangssprachlich oder salopp."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "insigne-honneur",
+              "context": {
+                "roleId": "collegue-f",
+                "text": "Qui va chercher les sandwichs ? Réponds en grand seigneur."
+              },
+              "roleId": "collegue-h",
+              "options": [
+                { "optionId": "o1", "text": "C’est bon, j’y vais." },
+                { "optionId": "o2", "text": "Vas-y, toi, j’ai la flemme." },
+                { "optionId": "o3", "text": "Les sandwichs, je m’en fiche." },
+                { "optionId": "o4", "text": "J’ai l’insigne honneur de me dévouer." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "A “great lord” uses a ceremonial formula; the other replies are casual.",
+                "fr": "Un « grand seigneur » emploie une formule de cérémonie ; les autres réponses sont relâchées.",
+                "de": "Ein „großer Herr“ benutzt eine zeremonielle Formel; die anderen Antworten sind salopp."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ca-sent-le-roussi",
+              "context": {
+                "roleId": "collegue-h",
+                "text": "Raconte le naufrage du Titanic en langue familière."
+              },
+              "roleId": "collegue-f",
+              "options": [
+                { "optionId": "o1", "text": "Le navire affronte son funeste destin." },
+                {
+                  "optionId": "o2",
+                  "text": "Le bateau prend l’eau de partout, ça sent le roussi."
+                },
+                { "optionId": "o3", "text": "L’océan réclame son tribut." },
+                { "optionId": "o4", "text": "Les flots engloutissent le géant des mers." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He wants colloquial language; the three other replies are in noble style.",
+                "fr": "Il veut de la langue familière ; les trois autres réponses sont en style noble.",
+                "de": "Er möchte Umgangssprache; die drei anderen Antworten sind in erhabenem Stil."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "cest-ballot",
+              "context": {
+                "roleId": "collegue-f",
+                "text": "Et le cheval de Troie, en langue familière ?"
+              },
+              "roleId": "collegue-h",
+              "options": [
+                { "optionId": "o1", "text": "Ainsi périt la noble cité de Priam." },
+                { "optionId": "o2", "text": "Ô Troyens, quelle funeste méprise !" },
+                { "optionId": "o3", "text": "Ils l’ont fait entrer eux-mêmes, c’est ballot." },
+                { "optionId": "o4", "text": "La ruse triompha de la vaillance." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "C’est ballot is the colloquial comment; the other replies sound like an epic.",
+                "fr": "C’est ballot est le commentaire familier ; les autres réponses ont le ton d’une épopée.",
+                "de": "C’est ballot ist der umgangssprachliche Kommentar; die anderen Antworten klingen nach einem Epos."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "a-pris-une-raclee",
+              "context": {
+                "roleId": "collegue-h",
+                "text": "Dis-moi en langue familière comment Goliath a fini."
+              },
+              "roleId": "collegue-f",
+              "options": [
+                { "optionId": "o1", "text": "Il a pris une raclée contre un gamin." },
+                { "optionId": "o2", "text": "Le géant succomba sous la pierre du berger." },
+                { "optionId": "o3", "text": "David terrassa le colosse." },
+                { "optionId": "o4", "text": "Ainsi s’acheva le règne du colosse." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Raclée and gamin are colloquial; the other replies use the passé simple and an elevated tone.",
+                "fr": "Raclée et gamin sont familiers ; les autres réponses emploient le passé simple et un ton élevé.",
+                "de": "Raclée und gamin sind umgangssprachlich; die anderen Antworten verwenden das Passé simple und einen gehobenen Ton."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-decalage",
+              "wordId": "decalage",
+              "prompt": {
+                "en": "mismatch, between subject and tone (déc…)",
+                "de": "Diskrepanz, zwischen Thema und Ton (déc…)"
+              },
+              "accepted": { "answers": ["un décalage", "le décalage"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un décalage.",
+                "fr": "Nom masculin : un décalage.",
+                "de": "Maskulines Nomen: un décalage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-broutille",
+              "wordId": "broutille",
+              "prompt": { "en": "trifle, trivial matter (br…)", "de": "Lappalie (br…)" },
+              "accepted": { "answers": ["une broutille", "la broutille"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une broutille.",
+                "fr": "Nom féminin : une broutille.",
+                "de": "Feminines Nomen: une broutille."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-epopee",
+              "wordId": "epopee",
+              "prompt": {
+                "en": "epic, tale of heroic deeds (ép…)",
+                "de": "Epos, Erzählung von Heldentaten (ép…)"
+              },
+              "accepted": { "answers": ["une épopée", "l’épopée"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une épopée.",
+                "fr": "Nom féminin : une épopée.",
+                "de": "Feminines Nomen: une épopée."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-oraison-funebre",
+              "wordId": "oraison-funebre",
+              "prompt": { "en": "funeral oration (or… f…)", "de": "Grabrede (or… f…)" },
+              "accepted": { "answers": ["une oraison funèbre", "l’oraison funèbre"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une oraison funèbre.",
+                "fr": "Nom féminin : une oraison funèbre.",
+                "de": "Feminines Nomen: une oraison funèbre."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "lheure-est-grave",
+              "context": { "roleId": "collegue-h", "text": "Pourquoi réunis-tu tout le service ?" },
+              "roleId": "collegue-f",
+              "tokens": [
+                { "tokenId": "t1", "text": "L’heure" },
+                { "tokenId": "t2", "text": "est" },
+                { "tokenId": "t3", "text": "grave :" },
+                { "tokenId": "t4", "text": "nos biscuits" },
+                { "tokenId": "t5", "text": "ont disparu." },
+                { "tokenId": "t6", "text": "sont" },
+                { "tokenId": "t7", "text": "grièvement :" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "L’heure is singular, so est; after est comes the adjective grave, not the adverb grièvement.",
+                "fr": "L’heure est au singulier, donc est ; après est, il faut l’adjectif grave, pas l’adverbe grièvement.",
+                "de": "L’heure steht im Singular, also est; danach folgt das Adjektiv grave, nicht das Adverb grièvement."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "insigne-honneur",
+              "context": { "roleId": "collegue-f", "text": "Qui va nettoyer le micro-ondes ?" },
+              "roleId": "collegue-h",
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "l’insigne" },
+                { "tokenId": "t3", "text": "honneur" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "m’en charger." },
+                { "tokenId": "t6", "text": "à" },
+                { "tokenId": "t7", "text": "m’y charger." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Avoir l’honneur de + infinitive; se charger de quelque chose gives s’en charger.",
+                "fr": "Avoir l’honneur de + infinitif ; se charger de quelque chose donne s’en charger.",
+                "de": "Avoir l’honneur de + Infinitiv; aus se charger de quelque chose wird s’en charger."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "et-avec-elle",
+              "context": { "roleId": "collegue-h", "text": "Alors, ta vieille lampe de bureau ?" },
+              "roleId": "collegue-f",
+              "tokens": [
+                { "tokenId": "t1", "text": "Elle s’est" },
+                { "tokenId": "t2", "text": "éteinte," },
+                { "tokenId": "t3", "text": "et avec" },
+                { "tokenId": "t4", "text": "elle" },
+                { "tokenId": "t5", "text": "mes dernières" },
+                { "tokenId": "t6", "text": "espérances." },
+                { "tokenId": "t7", "text": "éteint," },
+                { "tokenId": "t8", "text": "lui" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "La lampe is feminine: éteinte and elle. S’éteindre also means to die, which makes the joke work twice.",
+                "fr": "La lampe est un nom féminin : éteinte et elle. S’éteindre veut aussi dire mourir : la plaisanterie joue sur les deux sens.",
+                "de": "La lampe ist feminin: éteinte und elle. S’éteindre heißt auch sterben: Der Scherz spielt mit beiden Bedeutungen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "ca-sent-le-roussi",
+              "context": {
+                "roleId": "collegue-f",
+                "text": "Et la retraite de Russie, en langue familière ?"
+              },
+              "roleId": "collegue-h",
+              "tokens": [
+                { "tokenId": "t1", "text": "L’armée" },
+                { "tokenId": "t2", "text": "gèle :" },
+                { "tokenId": "t3", "text": "ça" },
+                { "tokenId": "t4", "text": "sent" },
+                { "tokenId": "t5", "text": "le" },
+                { "tokenId": "t6", "text": "roussi." },
+                { "tokenId": "t7", "text": "sens" },
+                { "tokenId": "t8", "text": "les" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "With ça the verb is sent, and roussi takes le. A burning smell in the freezing cold: the clash adds to the comedy.",
+                "fr": "Avec ça, le verbe est sent, et roussi prend le. Une odeur de brûlé en plein gel : le contraste ajoute au comique.",
+                "de": "Nach ça steht sent, und roussi hat den Artikel le. Brandgeruch bei eisiger Kälte: Der Kontrast verstärkt die Komik."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "collegue-f",
+                  "before": "Approche, mon ami.",
+                  "translation": {
+                    "en": "Come closer, my friend. The hour is grave.",
+                    "de": "Komm näher, mein Freund. Die Lage ist ernst."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "lheure-est-grave",
+                    "accepted": { "answers": ["L’heure est grave"] },
+                    "answerExplanation": {
+                      "en": "The solemn opening: L’heure est grave.",
+                      "fr": "L’ouverture solennelle : L’heure est grave.",
+                      "de": "Der feierliche Auftakt: L’heure est grave."
+                    }
+                  },
+                  "after": ". (heure, grave)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "collegue-h",
+                  "before": "Encore une catastrophe au bureau ?",
+                  "translation": {
+                    "en": "Another disaster at the office?",
+                    "de": "Schon wieder eine Katastrophe im Büro?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "collegue-f",
+                  "before": "Notre vieille photocopieuse",
+                  "translation": {
+                    "en": "Our old photocopier gave up the ghost this morning.",
+                    "de": "Unser alter Kopierer hat heute Morgen den Geist aufgegeben."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "a-rendu-lame",
+                    "accepted": { "answers": ["a rendu l’âme"] },
+                    "answerExplanation": {
+                      "en": "Noble style for a machine that has died: a rendu l’âme.",
+                      "fr": "Le style noble pour une machine qui meurt : a rendu l’âme.",
+                      "de": "Erhabener Stil für ein Gerät, das „stirbt“: a rendu l’âme."
+                    }
+                  },
+                  "after": "ce matin. (rendre, âme)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "collegue-h",
+                  "before": "Quelle tragédie ! Elle nous quitte,",
+                  "translation": {
+                    "en": "What a tragedy! She is leaving us, and with her our colour reports.",
+                    "de": "Welch eine Tragödie! Sie verlässt uns und mit ihr unsere farbigen Berichte."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "et-avec-elle",
+                    "accepted": { "answers": ["et avec elle", "et, avec elle,"] },
+                    "answerExplanation": {
+                      "en": "Elle stands for la photocopieuse: et avec elle + the second loss.",
+                      "fr": "Elle reprend la photocopieuse : et avec elle + la seconde perte.",
+                      "de": "Elle steht für la photocopieuse: et avec elle + der zweite Verlust."
+                    }
+                  },
+                  "after": "nos rapports en couleur. (et, avec)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "collegue-f",
+                  "before": "Passons à un vrai drame. L’Invincible Armada, en langue familière ?",
+                  "translation": {
+                    "en": "Let’s move on to a real drama. The Spanish Armada, in colloquial language?",
+                    "de": "Kommen wir zu einem echten Drama. Die Spanische Armada, in Umgangssprache?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "collegue-h",
+                  "before": "La flotte espagnole",
+                  "translation": {
+                    "en": "The Spanish fleet got a thrashing in 1588.",
+                    "de": "Die spanische Flotte hat 1588 eine Abreibung bekommen."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "a-pris-une-raclee",
+                    "accepted": { "answers": ["a pris une raclée", "s’est pris une raclée"] },
+                    "answerExplanation": {
+                      "en": "Colloquial for a crushing defeat: a pris une raclée. S’est pris une raclée is also said.",
+                      "fr": "Une défaite écrasante, en langue familière : a pris une raclée. On dit aussi s’est pris une raclée.",
+                      "de": "Umgangssprachlich für eine haushohe Niederlage: a pris une raclée. Man sagt auch s’est pris une raclée."
+                    }
+                  },
+                  "after": "en 1588. (prendre au passé composé, raclée)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "collegue-f",
+                  "before": "Et le voyage de retour ?",
+                  "translation": { "en": "And the journey home?", "de": "Und die Heimreise?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "collegue-h",
+                  "before": "Les tempêtes ont coulé une partie des navires :",
+                  "translation": {
+                    "en": "Storms sank some of the ships: that’s a bit of a shame.",
+                    "de": "Stürme haben einen Teil der Schiffe versenkt: dumm gelaufen."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "cest-ballot",
+                    "accepted": { "answers": ["c’est ballot"] },
+                    "answerExplanation": {
+                      "en": "A feeble colloquial comment on a disaster: c’est ballot.",
+                      "fr": "Un commentaire familier et dérisoire sur un désastre : c’est ballot.",
+                      "de": "Ein dürftiger umgangssprachlicher Kommentar zu einer Katastrophe: c’est ballot."
+                    }
+                  },
+                  "after": ". (être au présent, ballot)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "collegue-f",
+                  "before": "Tu devrais écrire des manuels d’histoire.",
+                  "translation": {
+                    "en": "You should write history textbooks.",
+                    "de": "Du solltest Geschichtsbücher schreiben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "collegue-h",
+                  "before": "Volontiers, mais qui me les photocopiera ?",
+                  "translation": {
+                    "en": "Gladly, but who will photocopy them for me?",
+                    "de": "Gern, aber wer kopiert sie mir dann?"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

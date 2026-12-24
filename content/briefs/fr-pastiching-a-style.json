@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-pastiching-a-style",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "À la manière de… : pasticher un style",
+  "objective": {
+    "en": "Write a short text in the style of an author or a genre (maxim, news report, speech) and explain the features you imitated.",
+    "fr": "Écrire un court texte à la manière d’un auteur ou d’un genre (maxime, article de presse, discours) et expliquer les traits imités.",
+    "de": "Einen kurzen Text im Stil eines Autors oder einer Gattung (Maxime, Pressebericht, Rede) schreiben und die nachgeahmten Merkmale erklären."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:18:14.827Z",
+    "inputHashes": { "outline": "0ad8ec12dd83749dbb4096637153b62c48dd9aa37f6073ad596febf39e23c68d" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "In a writing workshop, a participant reads out his pastiches; the workshop leader asks him how he wrote them.",
+    "fr": "Dans un atelier d’écriture, un participant lit ses pastiches ; l’animatrice lui demande comment il les a écrits.",
+    "de": "In einer Schreibwerkstatt liest ein Teilnehmer seine Pastiches vor; die Leiterin fragt ihn, wie er sie geschrieben hat."
+  },
+  "coverageNotes": {
+    "en": "Three expressions are moulds to imitate: the classical maxim (Il est plus aisé de), the news report (Selon une source proche du dossier) and the speech (L’heure est venue de). Three serve to explain the imitation: naming the model (à la manière de), the main device (Tout repose sur) and the exaggeration (J’ai forcé le trait). The maxim of the outline is read and analysed in the model dialogue.",
+    "fr": "Trois expressions sont des moules à imiter : la maxime classique (Il est plus aisé de), l’article de presse (Selon une source proche du dossier) et le discours (L’heure est venue de). Trois servent à expliquer l’imitation : nommer le modèle (à la manière de), le procédé central (Tout repose sur) et l’exagération (J’ai forcé le trait). La maxime du programme est lue et analysée dans le dialogue modèle.",
+    "de": "Drei Ausdrücke sind Muster zum Nachahmen: die klassische Maxime (Il est plus aisé de), der Pressebericht (Selon une source proche du dossier) und die Rede (L’heure est venue de). Drei dienen dazu, die Nachahmung zu erklären: das Vorbild nennen (à la manière de), das zentrale Mittel (Tout repose sur) und die Übertreibung (J’ai forcé le trait). Die Maxime aus dem Lehrplan wird im Modelldialog gelesen und analysiert."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "animatrice",
+      "label": "l’animatrice",
+      "translation": { "en": "the workshop leader", "de": "die Werkstattleiterin" }
+    },
+    {
+      "id": "participant",
+      "label": "le participant",
+      "translation": { "en": "the participant", "de": "der Teilnehmer" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "a-la-maniere-de",
+      "text": "à la manière de",
+      "openEnd": true,
+      "translations": {
+        "en": ["in the style of", "in the manner of"],
+        "de": ["im Stil von", "nach Art von"]
+      },
+      "explanation": {
+        "en": "Names the author you are imitating. It is the standard phrase for announcing a pastiche.",
+        "fr": "Nomme l’auteur que tu imites. C’est la formule consacrée pour annoncer un pastiche.",
+        "de": "Nennt den Autor, den du nachahmst. Mit dieser festen Wendung kündigt man ein Pastiche an."
+      },
+      "example": {
+        "text": "Elle a raconté sa panne de voiture à la manière de Proust.",
+        "translation": {
+          "en": "She described her car breaking down in the style of Proust.",
+          "de": "Sie hat ihre Autopanne im Stil von Proust erzählt."
+        }
+      }
+    },
+    {
+      "id": "tout-repose-sur",
+      "text": "Tout repose sur",
+      "openEnd": true,
+      "translations": {
+        "en": ["It all rests on", "Everything rests on"],
+        "de": ["Alles beruht auf"]
+      },
+      "explanation": {
+        "en": "Points to the device that makes the imitation work: Tout repose sur + noun.",
+        "fr": "Désigne le procédé qui fait fonctionner l’imitation : Tout repose sur + nom.",
+        "de": "Benennt das Mittel, das die Nachahmung trägt: Tout repose sur + Nomen."
+      },
+      "example": {
+        "text": "Tout repose sur le rythme : une phrase longue, puis trois mots.",
+        "translation": {
+          "en": "It all rests on the rhythm: one long sentence, then three words.",
+          "de": "Alles beruht auf dem Rhythmus: ein langer Satz, dann drei Wörter."
+        }
+      }
+    },
+    {
+      "id": "il-est-plus-aise-de",
+      "text": "Il est plus aisé de",
+      "openEnd": true,
+      "translations": { "en": ["It is easier to"], "de": ["Es ist leichter, zu"] },
+      "explanation": {
+        "en": "A mould for classical maxims: Il est plus aisé de + infinitive + que de + infinitive. Aisé sounds more literary than facile.",
+        "fr": "Un moule de maxime classique : Il est plus aisé de + infinitif + que de + infinitif. Aisé est plus littéraire que facile.",
+        "de": "Ein Muster der klassischen Maxime: Il est plus aisé de + Infinitiv + que de + Infinitiv. Aisé klingt literarischer als facile."
+      },
+      "example": {
+        "text": "Il est plus aisé de promettre que de tenir parole.",
+        "translation": {
+          "en": "It is easier to make promises than to keep one’s word.",
+          "de": "Es ist leichter, etwas zu versprechen, als Wort zu halten."
+        }
+      }
+    },
+    {
+      "id": "selon-une-source",
+      "text": "Selon une source proche du dossier",
+      "openEnd": false,
+      "translations": {
+        "en": ["According to a source close to the matter"],
+        "de": ["Laut einer mit der Sache vertrauten Quelle"]
+      },
+      "explanation": {
+        "en": "A press formula that protects an anonymous source. It goes well with the conditional of unconfirmed news: aurait disparu.",
+        "fr": "Une formule de presse qui protège une source anonyme. Elle va bien avec le conditionnel de l’information non confirmée : aurait disparu.",
+        "de": "Eine Presseformel, die eine anonyme Quelle schützt. Dazu passt das Konditional der unbestätigten Nachricht: aurait disparu."
+      },
+      "example": {
+        "text": "Selon une source proche du dossier, le chat aurait regagné le canapé vers midi.",
+        "translation": {
+          "en": "According to a source close to the matter, the cat is said to have returned to the sofa around noon.",
+          "de": "Laut einer mit der Sache vertrauten Quelle soll die Katze gegen Mittag auf das Sofa zurückgekehrt sein."
+        }
+      }
+    },
+    {
+      "id": "lheure-est-venue-de",
+      "text": "L’heure est venue de",
+      "openEnd": true,
+      "translations": { "en": ["The time has come to"], "de": ["Die Stunde ist gekommen, zu"] },
+      "explanation": {
+        "en": "A solemn formula from speeches: L’heure est venue de + infinitive. Applied to a trivial subject, it becomes comic.",
+        "fr": "Une formule solennelle de discours : L’heure est venue de + infinitif. Appliquée à un sujet dérisoire, elle devient comique.",
+        "de": "Eine feierliche Redeformel: L’heure est venue de + Infinitiv. Bei einem banalen Thema wirkt sie komisch."
+      },
+      "example": {
+        "text": "Chers voisins, l’heure est venue de réparer l’ascenseur.",
+        "translation": {
+          "en": "Dear neighbours, the time has come to repair the lift.",
+          "de": "Liebe Nachbarn, die Stunde ist gekommen, den Aufzug zu reparieren."
+        }
+      }
+    },
+    {
+      "id": "jai-force-le-trait",
+      "text": "J’ai forcé le trait",
+      "openEnd": false,
+      "translations": {
+        "en": ["I laid it on thick", "I exaggerated"],
+        "de": ["Ich habe dick aufgetragen", "Ich habe übertrieben"]
+      },
+      "explanation": {
+        "en": "Says that you deliberately exaggerated the features of the model.",
+        "fr": "Dit que tu as exagéré exprès les traits du modèle.",
+        "de": "Sagt, dass du die Merkmale des Vorbilds absichtlich übertrieben hast."
+      },
+      "example": {
+        "text": "J’ai forcé le trait : trois questions rhétoriques en deux lignes.",
+        "translation": {
+          "en": "I laid it on thick: three rhetorical questions in two lines.",
+          "de": "Ich habe dick aufgetragen: drei rhetorische Fragen in zwei Zeilen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "poncif",
+      "term": "poncif",
+      "teachingForm": "un poncif",
+      "translations": {
+        "en": ["hackneyed idea", "cliché"],
+        "de": ["abgedroschene Floskel", "Klischee"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un poncif is an idea or a phrase worn out by use. A pastiche may collect them on purpose.",
+        "fr": "Nom masculin : un poncif est une idée ou une formule usée à force de servir. Un pastiche peut les accumuler exprès.",
+        "de": "Maskulines Nomen: un poncif ist ein Gedanke oder eine Formel, die durch häufigen Gebrauch verbraucht ist. Ein Pastiche kann sie absichtlich häufen."
+      },
+      "example": {
+        "text": "« Tourner la page » est devenu un poncif du discours politique.",
+        "translation": {
+          "en": "“Turning the page” has become a hackneyed idea in political speeches.",
+          "de": "„Ein neues Kapitel aufschlagen“ ist in politischen Reden zu einer abgedroschenen Floskel geworden."
+        }
+      }
+    },
+    {
+      "id": "tournure",
+      "term": "tournure",
+      "teachingForm": "une tournure",
+      "translations": { "en": ["turn of phrase"], "de": ["Wendung", "Formulierung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une tournure is a way of building a phrase or sentence.",
+        "fr": "Nom féminin : une tournure est une façon de construire une expression ou une phrase.",
+        "de": "Feminines Nomen: une tournure ist eine Art, einen Ausdruck oder Satz zu bauen."
+      },
+      "example": {
+        "text": "Cette tournure sent son XVIIe siècle.",
+        "translation": {
+          "en": "This turn of phrase smacks of the 17th century.",
+          "de": "Diese Wendung klingt ganz nach dem 17. Jahrhundert."
+        }
+      }
+    },
+    {
+      "id": "chute",
+      "term": "chute",
+      "teachingForm": "une chute",
+      "translations": { "en": ["punchline", "closing twist"], "de": ["Schlusspointe", "Pointe"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: here, une chute is the striking or surprising end of a text.",
+        "fr": "Nom féminin : ici, une chute est la fin frappante ou inattendue d’un texte.",
+        "de": "Feminines Nomen: Hier ist une chute das wirkungsvolle oder überraschende Ende eines Textes."
+      },
+      "example": {
+        "text": "Un bon portrait satirique se termine souvent par une chute cruelle.",
+        "translation": {
+          "en": "A good satirical portrait often ends with a cruel punchline.",
+          "de": "Ein gutes satirisches Porträt endet oft mit einer grausamen Schlusspointe."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
