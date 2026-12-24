@@ -1474,17 +1474,15 @@
               "context": { "roleId": "caller", "text": "That’s all. Have you got everything?" },
               "roleId": "receptionist",
               "tokens": [
-                { "tokenId": "t1", "text": "I think so, but" },
-                { "tokenId": "t2", "text": "let" },
-                { "tokenId": "t3", "text": "me" },
-                { "tokenId": "t4", "text": "read" },
-                { "tokenId": "t5", "text": "that back" },
-                { "tokenId": "t6", "text": "to you." },
-                { "tokenId": "t7", "text": "reading" },
-                { "tokenId": "t8", "text": "lets" }
+                { "tokenId": "t1", "text": "I think so, but let" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "read" },
+                { "tokenId": "t4", "text": "that back to you." },
+                { "tokenId": "t5", "text": "reading" },
+                { "tokenId": "t6", "text": "to read" }
               ],
-              "distractorTokenIds": ["t7", "t8"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
               "answerExplanation": {
                 "en": "Let me is followed by the base form: let me read.",
                 "fr": "Let me est suivi de la base verbale : let me read.",
@@ -1498,17 +1496,15 @@
               "context": { "roleId": "caller", "text": "Is Ms Ferrara there, please?" },
               "roleId": "receptionist",
               "tokens": [
-                { "tokenId": "t1", "text": "No," },
-                { "tokenId": "t2", "text": "she’s at lunch." },
-                { "tokenId": "t3", "text": "Can" },
-                { "tokenId": "t4", "text": "I" },
-                { "tokenId": "t5", "text": "take" },
-                { "tokenId": "t6", "text": "a message?" },
-                { "tokenId": "t7", "text": "leave" },
-                { "tokenId": "t8", "text": "bring" }
+                { "tokenId": "t1", "text": "No, she’s at lunch. Can" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "take" },
+                { "tokenId": "t4", "text": "a message?" },
+                { "tokenId": "t5", "text": "leave" },
+                { "tokenId": "t6", "text": "bring" }
               ],
-              "distractorTokenIds": ["t7", "t8"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
               "answerExplanation": {
                 "en": "The receptionist takes a message; the caller leaves one.",
                 "fr": "La réceptionniste prend un message (take) ; l’appelant en laisse un (leave).",
@@ -1566,14 +1562,14 @@
                     "expressionId": "whos-calling",
                     "accepted": {
                       "answers": [
-                        "Who’s calling, please",
-                        "Who is calling, please",
-                        "Who’s calling please",
-                        "May I ask who’s calling, please",
                         "Who’s calling",
+                        "Who is calling",
                         "May I ask who’s calling",
-                        "Who’s speaking, please",
-                        "Who is speaking, please"
+                        "May I ask who is calling",
+                        "Can I ask who’s calling",
+                        "Who’s speaking",
+                        "Who is speaking",
+                        "Who’s calling, please"
                       ]
                     },
                     "answerExplanation": {
@@ -1582,7 +1578,7 @@
                       "de": "Sie fragt nach seinem Namen: Who’s calling, please?"
                     }
                   },
-                  "after": "?"
+                  "after": ", please?"
                 },
                 {
                   "lineId": "exam-line-4",
@@ -1604,7 +1600,7 @@
                         "I’m ringing about",
                         "I am ringing about",
                         "I’m calling regarding",
-                        "I am calling regarding"
+                        "I’m calling because of"
                       ]
                     },
                     "answerExplanation": {

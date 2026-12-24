@@ -1061,7 +1061,7 @@
                 "fr": "remboursement (d’un achat)",
                 "de": "Rückerstattung (nach einem Kauf)"
               },
-              "accepted": { "answers": ["refund", "a refund", "reimbursement"] },
+              "accepted": { "answers": ["refund", "a refund", "reimbursement", "a reimbursement"] },
               "answerExplanation": {
                 "en": "A refund is the money a business gives you back.",
                 "fr": "Un refund est l’argent qu’un commerce te rend.",
@@ -1088,15 +1088,14 @@
               "roleId": "customer",
               "tokens": [
                 { "tokenId": "t1", "text": "I’m" },
-                { "tokenId": "t2", "text": "afraid" },
-                { "tokenId": "t3", "text": "the rice" },
+                { "tokenId": "t2", "text": "afraid the rice" },
                 { "tokenId": "t4", "text": "is" },
                 { "tokenId": "t5", "text": "undercooked." },
-                { "tokenId": "t6", "text": "of" },
+                { "tokenId": "t6", "text": "afraid of the rice" },
                 { "tokenId": "t7", "text": "are" }
               ],
               "distractorTokenIds": ["t6", "t7"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "acceptedOrders": [["t1", "t2", "t4", "t5"]],
               "answerExplanation": {
                 "en": "A complaint needs I’m afraid + sentence, without of. Rice is singular: is.",
                 "fr": "Pour une plainte : I’m afraid + phrase, sans of. Rice est singulier : is.",
@@ -1110,8 +1109,7 @@
               "context": { "roleId": "waiter", "text": "Is something wrong, madam?" },
               "roleId": "customer",
               "tokens": [
-                { "tokenId": "t1", "text": "Yes," },
-                { "tokenId": "t2", "text": "we" },
+                { "tokenId": "t1", "text": "Yes, we" },
                 { "tokenId": "t3", "text": "ordered" },
                 { "tokenId": "t4", "text": "over half an hour" },
                 { "tokenId": "t5", "text": "ago." },
@@ -1119,7 +1117,7 @@
                 { "tokenId": "t7", "text": "since" }
               ],
               "distractorTokenIds": ["t6", "t7"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "acceptedOrders": [["t1", "t3", "t4", "t5"]],
               "answerExplanation": {
                 "en": "With ago, use the past simple: we ordered, not we have ordered.",
                 "fr": "Avec ago, on emploie le past simple : we ordered, pas we have ordered.",
@@ -1136,8 +1134,7 @@
               },
               "roleId": "customer",
               "tokens": [
-                { "tokenId": "t1", "text": "Sorry," },
-                { "tokenId": "t2", "text": "this" },
+                { "tokenId": "t1", "text": "Sorry, this" },
                 { "tokenId": "t3", "text": "isn’t" },
                 { "tokenId": "t4", "text": "what" },
                 { "tokenId": "t5", "text": "I" },
@@ -1146,7 +1143,7 @@
                 { "tokenId": "t8", "text": "don’t" }
               ],
               "distractorTokenIds": ["t7", "t8"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "acceptedOrders": [["t1", "t3", "t4", "t5", "t6"]],
               "answerExplanation": {
                 "en": "What means the thing that here; which cannot replace it.",
                 "fr": "What veut dire ici « ce que » ; which ne peut pas le remplacer.",
@@ -1175,8 +1172,7 @@
               },
               "roleId": "customer",
               "tokens": [
-                { "tokenId": "t1", "text": "Yes, it’s burnt, so" },
-                { "tokenId": "t2", "text": "could" },
+                { "tokenId": "t1", "text": "Yes, it’s burnt, so could" },
                 { "tokenId": "t3", "text": "you" },
                 { "tokenId": "t4", "text": "take" },
                 { "tokenId": "t5", "text": "it" },
@@ -1185,7 +1181,7 @@
                 { "tokenId": "t8", "text": "them" }
               ],
               "distractorTokenIds": ["t7", "t8"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "acceptedOrders": [["t1", "t3", "t4", "t5", "t6"]],
               "answerExplanation": {
                 "en": "Could is followed by the base form take, and the chicken is it.",
                 "fr": "Could est suivi de la base verbale take, et the chicken se remplace par it.",
@@ -1202,8 +1198,7 @@
               },
               "roleId": "customer",
               "tokens": [
-                { "tokenId": "t1", "text": "In that case," },
-                { "tokenId": "t2", "text": "could" },
+                { "tokenId": "t1", "text": "In that case, could" },
                 { "tokenId": "t3", "text": "you" },
                 { "tokenId": "t4", "text": "take" },
                 { "tokenId": "t5", "text": "it" },
@@ -1213,7 +1208,7 @@
                 { "tokenId": "t9", "text": "taking" }
               ],
               "distractorTokenIds": ["t8", "t9"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "acceptedOrders": [["t1", "t3", "t4", "t5", "t6", "t7"]],
               "answerExplanation": {
                 "en": "Off, with two f’s, means away from; of does not fit here.",
                 "fr": "Off, avec deux f, exprime l’idée de retirer ; of ne convient pas ici.",
@@ -1295,7 +1290,9 @@
                         "We ordered over thirty minutes ago",
                         "We ordered more than thirty minutes ago",
                         "We ordered over 30 minutes ago",
-                        "We ordered more than 30 minutes ago"
+                        "We ordered more than 30 minutes ago",
+                        "We ordered over a half hour ago",
+                        "We ordered more than a half hour ago"
                       ]
                     },
                     "answerExplanation": {
@@ -1375,11 +1372,11 @@
                         "Could you take it back",
                         "Can you take it back",
                         "Would you take it back",
-                        "Could you send it back",
-                        "Can you send it back",
-                        "Would you send it back",
-                        "Could you return it",
-                        "Can you return it"
+                        "Will you take it back",
+                        "Would you mind taking it back",
+                        "Could you possibly take it back",
+                        "Could you just take it back",
+                        "Would you be able to take it back"
                       ]
                     },
                     "answerExplanation": {
@@ -1388,7 +1385,7 @@
                       "de": "Eine höfliche Bitte, das Gericht zurückzubringen: Could you take it back"
                     }
                   },
-                  "after": "to the kitchen, please?"
+                  "after": "to the kitchen, please? (take)"
                 },
                 {
                   "lineId": "exam-line-7",
@@ -1417,9 +1414,11 @@
                         "Could you take it off the bill",
                         "Can you take it off the bill",
                         "Would you take it off the bill",
-                        "Could you remove it from the bill",
-                        "Can you remove it from the bill",
-                        "Would you remove it from the bill"
+                        "Will you take it off the bill",
+                        "Would you mind taking it off the bill",
+                        "Could you take it off our bill",
+                        "Could you take it off my bill",
+                        "Can you take it off my bill"
                       ]
                     },
                     "answerExplanation": {
@@ -1428,7 +1427,7 @@
                       "de": "Sie möchte den Lachs nicht bezahlen: Could you take it off the bill"
                     }
                   },
-                  "after": "instead?"
+                  "after": "instead? (take)"
                 },
                 {
                   "lineId": "exam-line-9",
