@@ -358,7 +358,7 @@ sequenceDiagram
 
 ### 5.3 [prompt.ts](../../apps/api/scripts/lessons/prompt.ts) : ce que lit le modèle
 
-**Exports** : `PROMPT_VERSION` (`'author-4'`, noté dans la provenance de chaque fichier),
+**Exports** : `PROMPT_VERSION` (`'author-6'`, noté dans la provenance de chaque fichier),
 `systemPrompt(kind)`, `lessonPrompt(request)`, `issuesPrompt(issues, editProblems)`.
 
 Le **system prompt** est le même pour toutes les leçons d'un même kind, donc le provider peut le
