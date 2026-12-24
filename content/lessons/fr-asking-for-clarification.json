@@ -1,0 +1,1556 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-for-clarification",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander des précisions",
+  "objective": {
+    "en": "Ask a teacher to explain a word, give an example or clarify an instruction, and check that you have understood.",
+    "fr": "Demander à un professeur d’expliquer un mot, de donner un exemple ou de préciser une consigne, et vérifier que tu as bien compris.",
+    "de": "Eine Lehrkraft bitten, ein Wort zu erklären, ein Beispiel zu geben oder eine Anweisung zu präzisieren, und prüfen, ob du alles richtig verstanden hast."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:20:08.559Z",
+    "inputHashes": {
+      "outline": "06a5d867ee0c9df7aa1464722640e84ea2967ba1e7c16916f204cdbf04b3e691",
+      "brief": "cedb76ee1896833fd5aa2bd51c1fdca37a1b9d803196280a565515bb394c2402"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["expose", "plan", "consigne", "notion"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "entendez-par",
+                "donner-exemple",
+                "si-je-comprends",
+                "cest-a-dire",
+                "pas-clair",
+                "concretement"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "professeure",
+                  "text": "Pour le 15 mars, vous préparerez un exposé avec un angle original.",
+                  "translation": {
+                    "en": "For 15 March, you will prepare a presentation with an original angle.",
+                    "de": "Zum 15. März bereiten Sie ein Referat mit einem originellen Blickwinkel vor."
+                  },
+                  "note": {
+                    "en": "The future tense (vous préparerez) can give an instruction.",
+                    "fr": "Le futur (vous préparerez) peut servir à donner une consigne.",
+                    "de": "Das Futur (vous préparerez) kann eine Anweisung ausdrücken."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "etudiant",
+                  "text": "Excusez-moi, madame. Qu’est-ce que vous entendez par « angle original » ?",
+                  "translation": {
+                    "en": "Excuse me. What do you mean by “original angle”?",
+                    "de": "Entschuldigung. Was verstehen Sie unter einem „originellen Blickwinkel“?"
+                  },
+                  "note": {
+                    "en": "He repeats the exact words that he wants her to explain.",
+                    "fr": "Il répète exactement les mots qu’il veut faire expliquer.",
+                    "de": "Er wiederholt genau die Wörter, die sie erklären soll."
+                  },
+                  "expressionIds": ["entendez-par"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "professeure",
+                  "text": "Une façon personnelle de traiter le sujet.",
+                  "translation": {
+                    "en": "A personal way of dealing with the topic.",
+                    "de": "Eine persönliche Art, das Thema zu behandeln."
+                  },
+                  "note": {
+                    "en": "Traiter un sujet means to deal with a topic.",
+                    "fr": "Traiter un sujet, c’est en parler de façon organisée.",
+                    "de": "Traiter un sujet bedeutet, ein Thema zu behandeln."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "etudiant",
+                  "text": "Vous pourriez donner un exemple ?",
+                  "translation": {
+                    "en": "Could you give an example?",
+                    "de": "Könnten Sie ein Beispiel geben?"
+                  },
+                  "note": {
+                    "en": "The definition is still abstract, so he politely asks for an example.",
+                    "fr": "La définition reste abstraite : il demande poliment un exemple.",
+                    "de": "Die Definition ist noch abstrakt, also bittet er höflich um ein Beispiel."
+                  },
+                  "expressionIds": ["donner-exemple"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "professeure",
+                  "text": "Bien sûr. Pour parler de l’école, vous pouvez partir d’un objet : le cartable.",
+                  "translation": {
+                    "en": "Of course. To talk about school, you can start from an object: the school bag.",
+                    "de": "Natürlich. Um über die Schule zu sprechen, können Sie von einem Gegenstand ausgehen: der Schultasche."
+                  },
+                  "note": {
+                    "en": "Partir de means “to start from” here.",
+                    "fr": "Ici, partir de signifie « commencer par ».",
+                    "de": "Partir de bedeutet hier „ausgehen von“."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "etudiant",
+                  "text": "D’accord. Et le dossier écrit ? Ce n’est pas clair pour moi.",
+                  "translation": {
+                    "en": "All right. And the written project? It’s not clear to me.",
+                    "de": "In Ordnung. Und die schriftliche Arbeit? Das ist mir nicht klar."
+                  },
+                  "note": {
+                    "en": "He first names the topic, then says that it is unclear.",
+                    "fr": "Il nomme d’abord le sujet, puis il dit que ce n’est pas clair.",
+                    "de": "Er nennt zuerst das Thema und sagt dann, dass es unklar ist."
+                  },
+                  "expressionIds": ["pas-clair"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "professeure",
+                  "text": "Il doit compléter l’exposé, pas le répéter.",
+                  "translation": {
+                    "en": "It should add to the presentation, not repeat it.",
+                    "de": "Sie soll das Referat ergänzen, nicht wiederholen."
+                  },
+                  "note": {
+                    "en": "Il stands for le dossier, le for l’exposé.",
+                    "fr": "Il remplace le dossier, le remplace l’exposé.",
+                    "de": "Il steht für le dossier, le für l’exposé."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "etudiant",
+                  "text": "C’est-à-dire ?",
+                  "translation": { "en": "Meaning?", "de": "Das heißt?" },
+                  "note": {
+                    "en": "Two or three words are enough to ask for more detail.",
+                    "fr": "Quelques mots suffisent pour demander plus de détails.",
+                    "de": "Wenige Wörter genügen, um nach Einzelheiten zu fragen."
+                  },
+                  "expressionIds": ["cest-a-dire"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "professeure",
+                  "text": "À l’oral, vous présentez vos idées. Dans le dossier, vous citez vos sources.",
+                  "translation": {
+                    "en": "In the talk, you present your ideas. In the written project, you cite your sources.",
+                    "de": "Mündlich stellen Sie Ihre Ideen vor. In der schriftlichen Arbeit nennen Sie Ihre Quellen."
+                  },
+                  "note": {
+                    "en": "She explains by contrasting the two pieces of work.",
+                    "fr": "Elle explique en opposant les deux travaux.",
+                    "de": "Sie erklärt es, indem sie die beiden Arbeiten gegenüberstellt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "etudiant",
+                  "text": "Et pour lundi ? Concrètement, qu’est-ce qu’on doit faire ?",
+                  "translation": {
+                    "en": "And for Monday? In practical terms, what do we have to do?",
+                    "de": "Und für Montag? Was müssen wir konkret tun?"
+                  },
+                  "note": {
+                    "en": "He now wants to know the practical steps.",
+                    "fr": "Il veut maintenant connaître les actions précises.",
+                    "de": "Jetzt möchte er die praktischen Schritte wissen."
+                  },
+                  "expressionIds": ["concretement"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "professeure",
+                  "text": "Choisir un sujet et m’envoyer un plan d’une page.",
+                  "translation": {
+                    "en": "Choose a topic and send me a one-page outline.",
+                    "de": "Ein Thema wählen und mir eine einseitige Gliederung schicken."
+                  },
+                  "note": {
+                    "en": "The infinitives answer the question qu’est-ce qu’on doit faire ?",
+                    "fr": "Les infinitifs répondent à la question qu’est-ce qu’on doit faire ?",
+                    "de": "Die Infinitive antworten auf die Frage qu’est-ce qu’on doit faire ?"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "etudiant",
+                  "text": "Si je comprends bien, le dossier, c’est pour plus tard.",
+                  "translation": {
+                    "en": "If I understand correctly, the written project is for later.",
+                    "de": "Wenn ich das richtig verstehe, ist die schriftliche Arbeit erst für später."
+                  },
+                  "note": {
+                    "en": "He rephrases what he has understood to check it.",
+                    "fr": "Il reformule ce qu’il a compris pour vérifier.",
+                    "de": "Er formuliert um, was er verstanden hat, um es zu prüfen."
+                  },
+                  "expressionIds": ["si-je-comprends"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "professeure",
+                  "text": "Exactement. Vous le rendrez le jour de l’exposé.",
+                  "translation": {
+                    "en": "Exactly. You will hand it in on the day of the presentation.",
+                    "de": "Genau. Sie geben sie am Tag des Referats ab."
+                  },
+                  "note": {
+                    "en": "Exactement confirms that he has understood. Rendre means “to hand in” here.",
+                    "fr": "Exactement confirme qu’il a compris. Ici, rendre signifie « remettre au professeur ».",
+                    "de": "Exactement bestätigt, dass er richtig verstanden hat. Rendre bedeutet hier „abgeben“."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "etudiant",
+                  "text": "Très bien, merci. C’est beaucoup plus clair.",
+                  "translation": {
+                    "en": "Very good, thank you. It’s much clearer.",
+                    "de": "Sehr gut, danke. Das ist viel klarer."
+                  },
+                  "note": {
+                    "en": "A good way to end: say that the explanation helped.",
+                    "fr": "Une bonne façon de finir : dire que l’explication t’a aidé.",
+                    "de": "Ein guter Abschluss: sagen, dass die Erklärung geholfen hat."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "entendez-par",
+                  "answerExplanation": {
+                    "en": "Entendre par means “to mean by”: you ask about a word.",
+                    "fr": "Entendre par signifie « vouloir dire par » : tu demandes le sens d’un mot.",
+                    "de": "Entendre par bedeutet „verstehen unter“: Du fragst nach einem Wort."
+                  }
+                },
+                {
+                  "id": "donner-exemple",
+                  "answerExplanation": {
+                    "en": "Vous pourriez is the polite “could you”.",
+                    "fr": "Vous pourriez est la forme polie de vous pouvez.",
+                    "de": "Vous pourriez ist das höfliche „könnten Sie“."
+                  }
+                },
+                {
+                  "id": "si-je-comprends",
+                  "answerExplanation": {
+                    "en": "This opening introduces your own version, to check it.",
+                    "fr": "Ce début de phrase introduit ta reformulation, pour vérifier.",
+                    "de": "Dieser Satzanfang leitet deine eigene Formulierung ein, um sie zu prüfen."
+                  }
+                },
+                {
+                  "id": "cest-a-dire",
+                  "answerExplanation": {
+                    "en": "A short question that asks for more explanation.",
+                    "fr": "Une question courte pour demander plus d’explications.",
+                    "de": "Eine kurze Frage nach einer genaueren Erklärung."
+                  }
+                },
+                {
+                  "id": "pas-clair",
+                  "answerExplanation": {
+                    "en": "You say that you have not understood: pas clair, “not clear”.",
+                    "fr": "Tu dis que tu n’as pas compris : pas clair.",
+                    "de": "Du sagst, dass du nicht verstanden hast: pas clair, „nicht klar“."
+                  }
+                },
+                {
+                  "id": "concretement",
+                  "answerExplanation": {
+                    "en": "Concrètement asks for practical steps.",
+                    "fr": "Concrètement demande des actions précises.",
+                    "de": "Concrètement fragt nach praktischen Schritten."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "expose",
+                  "answerExplanation": {
+                    "en": "Un exposé is a talk given in class.",
+                    "fr": "Un exposé est une présentation orale en classe.",
+                    "de": "Un exposé ist ein Vortrag im Unterricht."
+                  }
+                },
+                {
+                  "id": "plan",
+                  "answerExplanation": {
+                    "en": "Un plan shows the parts of a text in order.",
+                    "fr": "Un plan montre les parties d’un texte dans l’ordre.",
+                    "de": "Un plan zeigt die Teile eines Textes der Reihe nach."
+                  }
+                },
+                {
+                  "id": "consigne",
+                  "answerExplanation": {
+                    "en": "Une consigne says what to do in an exercise.",
+                    "fr": "Une consigne dit ce qu’il faut faire dans un exercice.",
+                    "de": "Une consigne sagt, was in einer Übung zu tun ist."
+                  }
+                },
+                {
+                  "id": "notion",
+                  "answerExplanation": {
+                    "en": "Une notion is a general idea, such as freedom.",
+                    "fr": "Une notion est une idée générale, comme la liberté.",
+                    "de": "Une notion ist eine allgemeine Idee, zum Beispiel Freiheit."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["expose", "plan", "consigne", "notion"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "entendez-par",
+              "context": {
+                "roleId": "professeure",
+                "text": "Dans la conclusion, je veux une analyse personnelle."
+              },
+              "roleId": "etudiant",
+              "before": "",
+              "after": "« analyse personnelle » ?",
+              "choiceExpressionIds": [
+                "si-je-comprends",
+                "entendez-par",
+                "donner-exemple",
+                "pas-clair"
+              ],
+              "answerExplanation": {
+                "en": "The words to explain come straight after par.",
+                "fr": "Les mots à expliquer viennent juste après par.",
+                "de": "Die Wörter, die erklärt werden sollen, stehen direkt nach par."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "donner-exemple",
+              "context": {
+                "roleId": "professeure",
+                "text": "La notion d’identité est assez abstraite."
+              },
+              "roleId": "etudiant",
+              "before": "Oui, c’est difficile à imaginer.",
+              "after": "Un seul, ça me suffira.",
+              "choiceExpressionIds": [
+                "concretement",
+                "si-je-comprends",
+                "donner-exemple",
+                "entendez-par"
+              ],
+              "answerExplanation": {
+                "en": "Un seul refers to un exemple: one example will be enough.",
+                "fr": "Un seul renvoie à un exemple : un seul exemple suffira.",
+                "de": "Un seul bezieht sich auf un exemple: Ein einziges Beispiel genügt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "si-je-comprends",
+              "context": {
+                "roleId": "professeure",
+                "text": "Lundi, je regarderai vos plans. Vous écrirez le texte plus tard."
+              },
+              "roleId": "etudiant",
+              "before": "",
+              "after": ", on rend seulement le plan lundi.",
+              "choiceExpressionIds": [
+                "si-je-comprends",
+                "entendez-par",
+                "concretement",
+                "donner-exemple"
+              ],
+              "answerExplanation": {
+                "en": "The student rephrases the instruction: a sentence start followed by a comma.",
+                "fr": "L’étudiant reformule la consigne : un début de phrase suivi d’une virgule.",
+                "de": "Der Student formuliert die Anweisung um: ein Satzanfang, dann ein Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "cest-a-dire",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Madame, j’ai un petit problème avec mon exposé."
+              },
+              "roleId": "professeure",
+              "before": "Un petit problème ?",
+              "after": "Racontez-moi.",
+              "choiceExpressionIds": [
+                "entendez-par",
+                "concretement",
+                "si-je-comprends",
+                "cest-a-dire"
+              ],
+              "answerExplanation": {
+                "en": "The teacher wants to know more about the problem.",
+                "fr": "La professeure veut en savoir plus sur le problème.",
+                "de": "Die Dozentin möchte mehr über das Problem wissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "pas-clair",
+              "context": {
+                "roleId": "professeure",
+                "text": "Est-ce que vous comprenez la consigne ?"
+              },
+              "roleId": "etudiant",
+              "before": "Non, pas du tout.",
+              "after": "Je l’ai pourtant lue trois fois.",
+              "choiceExpressionIds": [
+                "cest-a-dire",
+                "pas-clair",
+                "entendez-par",
+                "si-je-comprends"
+              ],
+              "answerExplanation": {
+                "en": "He answers no and says that he does not understand, although he has read it three times.",
+                "fr": "Il répond non et dit qu’il ne comprend pas, même après trois lectures.",
+                "de": "Er antwortet mit Nein und sagt, dass er es auch nach dreimaligem Lesen nicht versteht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "concretement",
+              "context": {
+                "roleId": "professeure",
+                "text": "Pour jeudi, vous réfléchirez à la notion de liberté."
+              },
+              "roleId": "etudiant",
+              "before": "D’accord.",
+              "after": "Écrire un texte ou préparer un exposé ?",
+              "choiceExpressionIds": [
+                "donner-exemple",
+                "entendez-par",
+                "concretement",
+                "si-je-comprends"
+              ],
+              "answerExplanation": {
+                "en": "Écrire and préparer are possible answers to qu’est-ce qu’on doit faire ?",
+                "fr": "Écrire et préparer sont des réponses possibles à qu’est-ce qu’on doit faire ?",
+                "de": "Écrire und préparer sind mögliche Antworten auf qu’est-ce qu’on doit faire ?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "entendez-par",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce que" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "entendez" },
+                { "tokenId": "t4", "text": "par" },
+                { "tokenId": "t5", "text": "« plan détaillé »" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After qu’est-ce que, the subject comes before the verb; the word to explain follows par.",
+                "fr": "Après qu’est-ce que, le sujet est avant le verbe ; le mot à expliquer suit par.",
+                "de": "Nach qu’est-ce que steht das Subjekt vor dem Verb; das zu erklärende Wort folgt auf par."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "donner-exemple",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "pourriez" },
+                { "tokenId": "t3", "text": "donner" },
+                { "tokenId": "t4", "text": "un exemple" },
+                { "tokenId": "t5", "text": "précis" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Pourriez is followed by the infinitive donner; précis comes after the noun.",
+                "fr": "Pourriez est suivi de l’infinitif donner ; précis se place après le nom.",
+                "de": "Auf pourriez folgt der Infinitiv donner; précis steht nach dem Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "si-je-comprends",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si" },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "comprends" },
+                { "tokenId": "t4", "text": "bien," },
+                { "tokenId": "t5", "text": "on travaille" },
+                { "tokenId": "t6", "text": "à deux." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First Si je comprends bien, then what you have understood.",
+                "fr": "D’abord Si je comprends bien, puis ce que tu as compris.",
+                "de": "Zuerst Si je comprends bien, dann das, was du verstanden hast."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "cest-a-dire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Un exposé" },
+                { "tokenId": "t2", "text": "plus" },
+                { "tokenId": "t3", "text": "vivant," },
+                { "tokenId": "t4", "text": "c’est-à-dire" },
+                { "tokenId": "t5", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Repeat the unclear words first, then ask c’est-à-dire ?",
+                "fr": "Répète d’abord les mots peu clairs, puis demande c’est-à-dire ?",
+                "de": "Wiederhole zuerst die unklaren Wörter und frag dann c’est-à-dire ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "pas-clair",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Désolé," },
+                { "tokenId": "t2", "text": "ce" },
+                { "tokenId": "t3", "text": "n’est" },
+                { "tokenId": "t4", "text": "pas" },
+                { "tokenId": "t5", "text": "clair" },
+                { "tokenId": "t6", "text": "pour moi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "N’ and pas go around the verb est.",
+                "fr": "N’ et pas entourent le verbe est.",
+                "de": "N’ und pas umschließen das Verb est."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "concretement",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Concrètement," },
+                { "tokenId": "t2", "text": "qu’est-ce" },
+                { "tokenId": "t3", "text": "qu’on" },
+                { "tokenId": "t4", "text": "doit" },
+                { "tokenId": "t5", "text": "faire" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Concrètement opens the question; doit comes before the infinitive faire.",
+                "fr": "Concrètement ouvre la question ; doit se place avant l’infinitif faire.",
+                "de": "Concrètement leitet die Frage ein; doit steht vor dem Infinitiv faire."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "entendez-par",
+              "context": {
+                "roleId": "professeure",
+                "text": "Attention, votre plan doit être équilibré."
+              },
+              "roleId": "etudiant",
+              "options": [
+                { "optionId": "o1", "text": "Si je comprends bien, il ne faut pas de plan." },
+                { "optionId": "o2", "text": "Qu’est-ce que vous entendez par « équilibré » ?" },
+                { "optionId": "o3", "text": "Qu’est-ce que vous entendez par « original » ?" },
+                { "optionId": "o4", "text": "Si je comprends bien, l’exposé est annulé." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She said équilibré (balanced), so he asks about that word.",
+                "fr": "Elle a dit équilibré : il demande le sens de ce mot.",
+                "de": "Sie hat équilibré (ausgewogen) gesagt, also fragt er nach diesem Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "donner-exemple",
+              "context": {
+                "roleId": "professeure",
+                "text": "Cette notion est assez abstraite, je le sais."
+              },
+              "roleId": "etudiant",
+              "options": [
+                { "optionId": "o1", "text": "Oui, elle dure dix minutes." },
+                {
+                  "optionId": "o2",
+                  "text": "Si je comprends bien, c’est une notion très concrète."
+                },
+                { "optionId": "o3", "text": "Qu’est-ce que vous entendez par « consigne » ?" },
+                { "optionId": "o4", "text": "Oui, un peu. Vous pourriez donner un exemple ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "An example helps to understand an abstract concept.",
+                "fr": "Un exemple aide à comprendre une notion abstraite.",
+                "de": "Ein Beispiel hilft, einen abstrakten Begriff zu verstehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "si-je-comprends",
+              "context": {
+                "roleId": "professeure",
+                "text": "Vous rendrez le dossier vendredi, et l’exposé aura lieu le lundi suivant."
+              },
+              "roleId": "etudiant",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Si je comprends bien, on rend le dossier avant l’exposé."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Si je comprends bien, on rend le dossier après l’exposé."
+                },
+                { "optionId": "o3", "text": "Si je comprends bien, il n’y a pas de dossier." },
+                { "optionId": "o4", "text": "Si je comprends bien, l’exposé a lieu vendredi." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The written project is due on Friday, the talk is on the following Monday.",
+                "fr": "Le dossier est pour vendredi, l’exposé pour le lundi suivant.",
+                "de": "Die schriftliche Arbeit ist am Freitag fällig, das Referat ist am Montag danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "cest-a-dire",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Madame, il y a un petit souci dans mon groupe."
+              },
+              "roleId": "professeure",
+              "options": [
+                { "optionId": "o1", "text": "Si je comprends bien, tout se passe bien." },
+                { "optionId": "o2", "text": "Très bien, vous travaillez seul, alors." },
+                { "optionId": "o3", "text": "Un souci ? C’est-à-dire ?" },
+                { "optionId": "o4", "text": "Parfait, continuez comme ça." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She repeats souci (a problem) and asks him to say more.",
+                "fr": "Elle répète souci et lui demande d’en dire plus.",
+                "de": "Sie wiederholt souci (Problem) und bittet ihn, mehr zu sagen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "pas-clair",
+              "context": { "roleId": "professeure", "text": "Vous avez compris la consigne ?" },
+              "roleId": "etudiant",
+              "options": [
+                { "optionId": "o1", "text": "Oui, je n’ai rien compris." },
+                { "optionId": "o2", "text": "Non, désolé. Ce n’est pas clair pour moi." },
+                { "optionId": "o3", "text": "Non, tout est très clair." },
+                { "optionId": "o4", "text": "Oui, elle dure dix minutes." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Non goes with pas clair: he has not understood.",
+                "fr": "Non va avec pas clair : il n’a pas compris.",
+                "de": "Non passt zu pas clair: Er hat es nicht verstanden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "concretement",
+              "context": {
+                "roleId": "professeure",
+                "text": "Pour jeudi, vous travaillerez sur le chapitre deux."
+              },
+              "roleId": "etudiant",
+              "options": [
+                { "optionId": "o1", "text": "Si je comprends bien, on n’a rien à faire." },
+                { "optionId": "o2", "text": "Si je comprends bien, c’est pour mardi." },
+                {
+                  "optionId": "o3",
+                  "text": "Qu’est-ce que vous entendez par « chapitre trois » ?"
+                },
+                { "optionId": "o4", "text": "D’accord. Concrètement, qu’est-ce qu’on doit faire ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "“Work on chapter two” is vague, so he asks for the practical steps.",
+                "fr": "« Travailler sur le chapitre deux » reste vague : il demande quoi faire exactement.",
+                "de": "„An Kapitel zwei arbeiten“ ist vage, also fragt er nach den praktischen Schritten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns. The first letter of the noun is given.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms. La première lettre du nom est donnée.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel. Der erste Buchstabe des Nomens ist angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-expose",
+              "wordId": "expose",
+              "prompt": { "en": "oral presentation in class (e…)", "de": "Referat (e…)" },
+              "accepted": { "answers": ["un exposé", "un exposé oral"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un exposé, with an accent aigu on the last e.",
+                "fr": "Nom masculin : un exposé, avec un accent aigu sur le dernier e.",
+                "de": "Maskulines Nomen: un exposé, mit Accent aigu auf dem letzten e."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-plan",
+              "wordId": "plan",
+              "prompt": { "en": "outline of an essay (p…)", "de": "Gliederung eines Textes (p…)" },
+              "accepted": { "answers": ["un plan"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un plan.",
+                "fr": "Nom masculin : un plan.",
+                "de": "Maskulines Nomen: un plan."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-consigne",
+              "wordId": "consigne",
+              "prompt": {
+                "en": "instruction for an exercise (c…)",
+                "de": "Arbeitsanweisung für eine Übung (c…)"
+              },
+              "accepted": { "answers": ["une consigne"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une consigne.",
+                "fr": "Nom féminin : une consigne.",
+                "de": "Feminines Nomen: une consigne."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-notion",
+              "wordId": "notion",
+              "prompt": { "en": "concept (n…)", "de": "Begriff, allgemeine Idee (n…)" },
+              "accepted": { "answers": ["une notion"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une notion.",
+                "fr": "Nom féminin : une notion.",
+                "de": "Feminines Nomen: une notion."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "entendez-par",
+              "context": {
+                "roleId": "professeure",
+                "text": "Dans vos réponses, soyez synthétiques."
+              },
+              "roleId": "etudiant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce que" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "entendez" },
+                { "tokenId": "t4", "text": "par" },
+                { "tokenId": "t5", "text": "« synthétiques » ?" },
+                { "tokenId": "t6", "text": "attendez" },
+                { "tokenId": "t7", "text": "pour" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The expression is entendre par; attendre means “to wait” or “to expect”.",
+                "fr": "L’expression est entendre par ; attendre a un autre sens.",
+                "de": "Der Ausdruck ist entendre par; attendre bedeutet „warten“ oder „erwarten“."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "donner-exemple",
+              "context": {
+                "roleId": "professeure",
+                "text": "La notion de culture est très large."
+              },
+              "roleId": "etudiant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "pourriez" },
+                { "tokenId": "t3", "text": "donner" },
+                { "tokenId": "t4", "text": "un exemple" },
+                { "tokenId": "t5", "text": "simple, s’il vous plaît ?" },
+                { "tokenId": "t6", "text": "pourrait" },
+                { "tokenId": "t7", "text": "donné" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With vous the ending is -iez: pourriez. The infinitive donner follows it.",
+                "fr": "Avec vous, la terminaison est -iez : pourriez. L’infinitif donner le suit.",
+                "de": "Mit vous ist die Endung -iez: pourriez. Danach steht der Infinitiv donner."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "si-je-comprends",
+              "context": {
+                "roleId": "professeure",
+                "text": "La première partie est obligatoire, la deuxième est facultative."
+              },
+              "roleId": "etudiant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Si je" },
+                { "tokenId": "t2", "text": "comprends" },
+                { "tokenId": "t3", "text": "bien," },
+                { "tokenId": "t4", "text": "on peut" },
+                { "tokenId": "t5", "text": "rendre" },
+                { "tokenId": "t6", "text": "seulement la première." },
+                { "tokenId": "t7", "text": "comprend" },
+                { "tokenId": "t8", "text": "rend" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Je comprends ends in -s, and on peut is followed by the infinitive rendre.",
+                "fr": "Je comprends se termine par -s, et on peut est suivi de l’infinitif rendre.",
+                "de": "Je comprends endet auf -s, und auf on peut folgt der Infinitiv rendre."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "cest-a-dire",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Madame, je me sens un peu perdu dans ce cours."
+              },
+              "roleId": "professeure",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "êtes" },
+                { "tokenId": "t3", "text": "perdu ? C’est-à-dire ?" },
+                { "tokenId": "t4", "text": "perdue ? C’est-à-dire ?" },
+                { "tokenId": "t5", "text": "perdu ? C’est dire ?" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "The student is a man: perdu. The fixed expression is C’est-à-dire ?",
+                "fr": "L’étudiant est un homme : perdu. L’expression figée est C’est-à-dire ?",
+                "de": "Der Student ist ein Mann: perdu. Die feste Wendung ist C’est-à-dire ?"
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "pas-clair",
+              "context": { "roleId": "professeure", "text": "Vous avez lu la consigne ?" },
+              "roleId": "etudiant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, mais ce" },
+                { "tokenId": "t2", "text": "n’est" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "clair pour moi." },
+                { "tokenId": "t6", "text": "claire pour moi." },
+                { "tokenId": "t7", "text": "clair à moi." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After ce, clair stays masculine, and French says clair pour moi.",
+                "fr": "Après ce, clair reste au masculin, et on dit clair pour moi.",
+                "de": "Nach ce bleibt clair maskulin, und man sagt clair pour moi."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "concretement",
+              "context": {
+                "roleId": "professeure",
+                "text": "Cette semaine, vous préparerez l’examen oral."
+              },
+              "roleId": "etudiant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Concrètement, qu’est-ce" },
+                { "tokenId": "t2", "text": "qu’on" },
+                { "tokenId": "t3", "text": "doit" },
+                { "tokenId": "t4", "text": "faire à la maison ?" },
+                { "tokenId": "t6", "text": "doivent" },
+                { "tokenId": "t7", "text": "faut" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "On takes a singular verb: on doit. Faut goes with il, not with on.",
+                "fr": "On est suivi d’un verbe au singulier : on doit. Faut s’emploie avec il, pas avec on.",
+                "de": "Nach on steht das Verb im Singular: on doit. Faut steht mit il, nicht mit on."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "professeure",
+                  "before": "Pour vendredi, lisez un article avec un esprit critique.",
+                  "translation": {
+                    "en": "For Friday, read an article with a critical mind.",
+                    "de": "Lesen Sie bis Freitag einen Artikel mit kritischem Blick."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "etudiant",
+                  "before": "Excusez-moi, madame,",
+                  "translation": {
+                    "en": "Excuse me, what do you mean by “critical mind”?",
+                    "de": "Entschuldigung, was verstehen Sie unter „kritischem Blick“?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "entendez-par",
+                    "accepted": {
+                      "answers": [
+                        "qu’est-ce que vous entendez par",
+                        "qu’entendez-vous par",
+                        "vous entendez quoi par",
+                        "Qu’est-ce que vous entendez par"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "To ask what someone means by a word: qu’est-ce que vous entendez par… ?",
+                      "fr": "Pour demander le sens d’un mot : qu’est-ce que vous entendez par… ?",
+                      "de": "Um nach der gemeinten Bedeutung zu fragen: qu’est-ce que vous entendez par… ?"
+                    }
+                  },
+                  "after": "« esprit critique » ? (entendre)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "professeure",
+                  "before": "C’est poser des questions sur le texte et ne pas tout accepter.",
+                  "translation": {
+                    "en": "It means asking questions about the text and not accepting everything.",
+                    "de": "Das heißt, Fragen an den Text zu stellen und nicht alles zu akzeptieren."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "etudiant",
+                  "before": "C’est encore un peu abstrait.",
+                  "translation": {
+                    "en": "It’s still a bit abstract. Could you give an example?",
+                    "de": "Das ist noch etwas abstrakt. Könnten Sie ein Beispiel geben?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "donner-exemple",
+                    "accepted": {
+                      "answers": [
+                        "Vous pourriez donner un exemple",
+                        "Vous pourriez me donner un exemple",
+                        "Vous pourriez nous donner un exemple",
+                        "Pourriez-vous donner un exemple",
+                        "Pourriez-vous me donner un exemple",
+                        "Pourriez-vous nous donner un exemple",
+                        "Est-ce que vous pourriez donner un exemple",
+                        "Est-ce que vous pourriez me donner un exemple"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The conditional makes the request polite: Vous pourriez donner un exemple ?",
+                      "fr": "Le conditionnel rend la demande polie : Vous pourriez donner un exemple ?",
+                      "de": "Der Konditional macht die Bitte höflich: Vous pourriez donner un exemple ?"
+                    }
+                  },
+                  "after": "? (Vous…, pouvoir au conditionnel, donner)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "professeure",
+                  "before": "Oui. Demandez-vous qui a écrit l’article, et pourquoi.",
+                  "translation": {
+                    "en": "Yes. Ask yourself who wrote the article, and why.",
+                    "de": "Ja. Fragen Sie sich, wer den Artikel geschrieben hat und warum."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "etudiant",
+                  "before": "D’accord. Mais quel article choisir ? Désolé,",
+                  "translation": {
+                    "en": "All right. But which article should I choose? Sorry, it’s not clear to me.",
+                    "de": "In Ordnung. Aber welchen Artikel soll ich wählen? Tut mir leid, das ist mir nicht klar."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "pas-clair",
+                    "accepted": {
+                      "answers": [
+                        "ce n’est pas clair pour moi",
+                        "c’est pas clair pour moi",
+                        "ça n’est pas clair pour moi",
+                        "cela n’est pas clair pour moi",
+                        "Ce n’est pas clair pour moi"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He says that he has not understood: ce n’est pas clair pour moi.",
+                      "fr": "Il dit qu’il n’a pas compris : ce n’est pas clair pour moi.",
+                      "de": "Er sagt, dass er es nicht verstanden hat: ce n’est pas clair pour moi."
+                    }
+                  },
+                  "after": ". (ce, clair, pour moi)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "professeure",
+                  "before": "Prenez un article récent, en français ou en anglais.",
+                  "translation": {
+                    "en": "Take a recent article, in French or in English.",
+                    "de": "Nehmen Sie einen aktuellen Artikel, auf Französisch oder auf Englisch."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "etudiant",
+                  "before": "",
+                  "translation": {
+                    "en": "If I understand correctly, the article can be in English.",
+                    "de": "Wenn ich das richtig verstehe, darf der Artikel auf Englisch sein."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "si-je-comprends",
+                    "accepted": {
+                      "answers": [
+                        "Si je comprends bien",
+                        "Si je vous comprends bien",
+                        "Si j’ai bien compris",
+                        "Si je vous ai bien comprise",
+                        "Si je comprends correctement"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He rephrases to check: Si je comprends bien + what he has understood.",
+                      "fr": "Il reformule pour vérifier : Si je comprends bien + ce qu’il a compris.",
+                      "de": "Er formuliert um, um nachzuprüfen: Si je comprends bien + das Verstandene."
+                    }
+                  },
+                  "after": ", l’article peut être en anglais. (si, comprendre)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "professeure",
+                  "before": "Oui, tout à fait. Mais votre résumé sera en français.",
+                  "translation": {
+                    "en": "Yes, absolutely. But your summary will be in French.",
+                    "de": "Ja, genau. Aber Ihre Zusammenfassung wird auf Französisch sein."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "etudiant",
+                  "before": "Très bien. Merci pour ces précisions, madame.",
+                  "translation": {
+                    "en": "Very good. Thank you for clarifying.",
+                    "de": "Sehr gut. Danke für die genaueren Erklärungen."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

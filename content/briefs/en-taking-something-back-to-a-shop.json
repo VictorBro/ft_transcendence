@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 2,
+  "id": "en-taking-something-back-to-a-shop",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Taking something back to a shop",
+  "objective": {
+    "en": "Return a faulty item to a shop, explain what went wrong, and ask for a refund, an exchange or a repair.",
+    "fr": "Rapporter un article défectueux au magasin, expliquer le problème et demander un remboursement, un échange ou une réparation.",
+    "de": "Einen fehlerhaften Artikel ins Geschäft zurückbringen, das Problem erklären und um Rückerstattung, Umtausch oder Reparatur bitten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:01:30.205Z",
+    "inputHashes": { "outline": "7156d183553f979349e74f72b049bf1176361a36c1fe2607d69ea1328a6b4d03" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer takes a faulty kettle back to a shop; the shop assistant helps him find a solution.",
+    "fr": "Un client rapporte une bouilloire défectueuse au magasin ; la vendeuse l’aide à trouver une solution.",
+    "de": "Ein Kunde bringt einen defekten Wasserkocher ins Geschäft zurück; die Verkäuferin hilft ihm, eine Lösung zu finden."
+  },
+  "coverageNotes": {
+    "en": "Starting the return (I’d like to return), explaining the fault (It stopped working), proving the purchase (I’ve got the receipt), asking for a refund, an exchange or a repair (I’d like my money back, Could I exchange it?, Could you repair it?), and understanding the shop assistant (What seems to be the problem?, We can offer you).",
+    "fr": "Commencer le retour (I’d like to return), expliquer la panne (It stopped working), prouver l’achat (I’ve got the receipt), demander un remboursement, un échange ou une réparation (I’d like my money back, Could I exchange it?, Could you repair it?) et comprendre la vendeuse (What seems to be the problem?, We can offer you).",
+    "de": "Die Rückgabe einleiten (I’d like to return), den Defekt erklären (It stopped working), den Kauf belegen (I’ve got the receipt), um Rückerstattung, Umtausch oder Reparatur bitten (I’d like my money back, Could I exchange it?, Could you repair it?) und die Verkäuferin verstehen (What seems to be the problem?, We can offer you)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "assistant",
+      "label": "the shop assistant",
+      "translation": { "fr": "la vendeuse", "de": "die Verkäuferin" }
+    },
+    {
+      "id": "customer",
+      "label": "the customer",
+      "translation": { "fr": "le client", "de": "der Kunde" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "like-to-return",
+      "text": "I’d like to return",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je voudrais rendre", "Je voudrais rapporter"],
+        "de": ["Ich möchte … zurückgeben", "Ich würde gern … zurückgeben"]
+      },
+      "explanation": {
+        "en": "A polite way to start: I’d like to return + the thing you are taking back.",
+        "fr": "Une façon polie de commencer : I’d like to return + l’article que tu rapportes.",
+        "de": "Ein höflicher Einstieg: I’d like to return + der Artikel, den du zurückbringst."
+      },
+      "example": {
+        "text": "I’d like to return these headphones, please.",
+        "translation": {
+          "fr": "Je voudrais rendre ce casque, s’il vous plaît.",
+          "de": "Ich möchte bitte diese Kopfhörer zurückgeben."
+        }
+      }
+    },
+    {
+      "id": "what-problem",
+      "text": "What seems to be the problem?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Quel est le problème ?"],
+        "de": ["Was ist denn das Problem?", "Wo liegt das Problem?"]
+      },
+      "explanation": {
+        "en": "The shop assistant’s polite question about the fault. Seems to be sounds softer than is.",
+        "fr": "La question polie de la vendeuse sur le défaut. Seems to be est plus doux que is.",
+        "de": "Die höfliche Frage der Verkäuferin nach dem Fehler. Seems to be klingt sanfter als is."
+      },
+      "example": {
+        "text": "Let me have a look. What seems to be the problem?",
+        "translation": {
+          "fr": "Laissez-moi regarder. Quel est le problème ?",
+          "de": "Lassen Sie mich mal sehen. Was ist denn das Problem?"
+        }
+      }
+    },
+    {
+      "id": "stopped-working",
+      "text": "It stopped working",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Il a cessé de fonctionner", "Il est tombé en panne"],
+        "de": ["Es hat aufgehört zu funktionieren", "Es ist kaputtgegangen"]
+      },
+      "explanation": {
+        "en": "Says that a machine or device broke down. Add when: after a week, yesterday. Use stop + -ing.",
+        "fr": "Dit qu’un appareil est tombé en panne. Ajoute quand : after a week, yesterday. On emploie stop + -ing.",
+        "de": "Sagt, dass ein Gerät kaputtgegangen ist. Ergänze, wann: after a week, yesterday. Hier steht stop + -ing."
+      },
+      "example": {
+        "text": "It stopped working after a week.",
+        "translation": {
+          "fr": "Il a cessé de fonctionner au bout d’une semaine.",
+          "de": "Es hat nach einer Woche aufgehört zu funktionieren."
+        }
+      }
+    },
+    {
+      "id": "got-receipt",
+      "text": "I’ve got the receipt.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["J’ai le ticket de caisse.", "J’ai le reçu."],
+        "de": ["Ich habe den Kassenbon.", "Ich habe die Quittung."]
+      },
+      "explanation": {
+        "en": "Tells the shop you can prove when and where you bought the item. The p in receipt is silent.",
+        "fr": "Dit au magasin que tu peux prouver quand et où tu as acheté l’article. Le p de receipt ne se prononce pas.",
+        "de": "Sagt dem Geschäft, dass du beweisen kannst, wann und wo du den Artikel gekauft hast. Das p in receipt ist stumm."
+      },
+      "example": {
+        "text": "I bought it here on Monday and I’ve got the receipt.",
+        "translation": {
+          "fr": "Je l’ai acheté ici lundi et j’ai le ticket de caisse.",
+          "de": "Ich habe es am Montag hier gekauft und ich habe den Kassenbon."
+        }
+      }
+    },
+    {
+      "id": "can-offer",
+      "text": "We can offer you",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Nous pouvons vous proposer"],
+        "de": ["Wir können Ihnen … anbieten"]
+      },
+      "explanation": {
+        "en": "The shop assistant uses it to present a solution: a refund, an exchange, a repair.",
+        "fr": "La vendeuse l’emploie pour présenter une solution : a refund, an exchange, a repair.",
+        "de": "Damit nennt die Verkäuferin eine Lösung: a refund, an exchange, a repair."
+      },
+      "example": {
+        "text": "We can offer you a new one or a refund.",
+        "translation": {
+          "fr": "Nous pouvons vous proposer un nouvel article ou un remboursement.",
+          "de": "Wir können Ihnen ein neues Gerät oder eine Rückerstattung anbieten."
+        }
+      }
+    },
+    {
+      "id": "repair-it",
+      "text": "Could you repair it?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Pourriez-vous le réparer ?"],
+        "de": ["Könnten Sie es reparieren?"]
+      },
+      "explanation": {
+        "en": "A polite request when you want to keep the item. For more than one thing, say them.",
+        "fr": "Une demande polie quand tu veux garder l’article. Pour plusieurs choses, dis them.",
+        "de": "Eine höfliche Bitte, wenn du den Artikel behalten willst. Bei mehreren Dingen sagst du them."
+      },
+      "example": {
+        "text": "The zip is broken. Could you repair it?",
+        "translation": {
+          "fr": "La fermeture éclair est cassée. Pourriez-vous la réparer ?",
+          "de": "Der Reißverschluss ist kaputt. Könnten Sie ihn reparieren?"
+        }
+      }
+    },
+    {
+      "id": "exchange-it",
+      "text": "Could I exchange it?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Est-ce que je pourrais l’échanger ?", "Pourrais-je l’échanger ?"],
+        "de": ["Könnte ich es umtauschen?"]
+      },
+      "explanation": {
+        "en": "Asks politely for another item instead of the faulty one. Use for to say what you want: exchange it for a new one.",
+        "fr": "Demande poliment un autre article à la place de l’article défectueux. Avec for, tu précises ce que tu veux : exchange it for a new one.",
+        "de": "Bittet höflich um einen anderen Artikel statt des fehlerhaften. Mit for sagst du, was du möchtest: exchange it for a new one."
+      },
+      "example": {
+        "text": "There’s a hole in this jumper. Could I exchange it?",
+        "translation": {
+          "fr": "Il y a un trou dans ce pull. Est-ce que je pourrais l’échanger ?",
+          "de": "In diesem Pullover ist ein Loch. Könnte ich ihn umtauschen?"
+        }
+      }
+    },
+    {
+      "id": "money-back",
+      "text": "I’d like my money back.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je voudrais être remboursé.", "Je voudrais récupérer mon argent."],
+        "de": ["Ich hätte gern mein Geld zurück.", "Ich möchte mein Geld zurück."]
+      },
+      "explanation": {
+        "en": "Asks for a refund clearly but politely. Add please to sound friendlier.",
+        "fr": "Demande un remboursement de façon claire mais polie. Ajoute please pour être plus aimable.",
+        "de": "Bittet klar, aber höflich um eine Rückerstattung. Mit please klingt es freundlicher."
+      },
+      "example": {
+        "text": "I don’t want another one. I’d like my money back.",
+        "translation": {
+          "fr": "Je n’en veux pas un autre. Je voudrais être remboursé.",
+          "de": "Ich möchte kein anderes. Ich hätte gern mein Geld zurück."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

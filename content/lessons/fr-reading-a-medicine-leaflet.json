@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-medicine-leaflet",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire une notice de médicament",
+  "objective": {
+    "en": "Read a complete medicine leaflet, find the dosage, the contraindications and the side effects, and say whether a given person can take the medicine.",
+    "fr": "Lire une notice complète, trouver la posologie, les contre-indications et les effets indésirables, et dire si une personne peut prendre le médicament.",
+    "de": "Einen vollständigen Beipackzettel lesen, Dosierung, Gegenanzeigen und Nebenwirkungen finden und sagen, ob eine Person das Medikament nehmen darf."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:51:41.029Z",
+    "inputHashes": {
+      "outline": "76d3cad3eef366bef9f1091473cb75b7059ebc9b16836a713c117dd113ee682a",
+      "brief": "5ce071b5b27e73dd7f269b07e65e5f7767000bb820818fd30db3e7464321f0c9"
+    }
+  },
+  "kind": "reading",
+  "theme": "health",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "TOUSSÉDAL, sirop",
+      "meta": ["Notice : information du patient", "Flacon de 150 ml"],
+      "paragraphs": [
+        "1. Qu’est-ce que Toussédal ?\nCe sirop calme les toux sèches, surtout la nuit. Il est réservé aux adultes et aux adolescents de plus de 12 ans.",
+        "2. Contre-indications\nNe prenez jamais ce médicament :\n- si vous êtes allergique à l’un de ses composants ;\n- si vous souffrez d’asthme ou d’une maladie grave des poumons ;\n- si vous allaitez.",
+        "3. Précautions\nSi vous êtes enceinte ou si vous prenez un autre traitement, demandez l’avis de votre médecin ou de votre pharmacien. Ne buvez pas d’alcool pendant le traitement. Ce sirop contient du sucre : attention en cas de diabète.",
+        "4. Posologie\nPrenez une cuillère-mesure (15 ml), trois fois par jour au maximum, après les repas. Attendez au moins six heures entre deux prises. Ne dépassez pas la dose indiquée. Si la toux continue après cinq jours, consultez un médecin.",
+        "5. Effets indésirables\nComme tous les médicaments, ce sirop peut avoir des effets indésirables, mais ils ne touchent pas tout le monde.\nFréquents : somnolence, nausées.\nRares : vertiges, boutons sur la peau.\nEn cas de somnolence, ne conduisez pas. Si des boutons apparaissent, arrêtez le traitement et appelez votre médecin.",
+        "6. Conservation\nGardez le flacon à moins de 25 °C, hors de la portée des enfants. Après ouverture, utilisez le sirop dans les quatre semaines."
+      ],
+      "highlights": [
+        { "keywordId": "contre-indication", "text": "Contre-indications" },
+        { "keywordId": "posologie", "text": "Posologie" },
+        { "keywordId": "depasser", "text": "dépassez" },
+        { "keywordId": "effet-indesirable", "text": "effets indésirables" },
+        { "keywordId": "somnolence", "text": "somnolence" },
+        { "keywordId": "nausees", "text": "nausées" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "TRAJÉVIA, comprimés",
+      "meta": ["Notice : information du patient", "Boîte de 10 comprimés"],
+      "paragraphs": [
+        "Pourquoi prendre Trajévia ?\nCe médicament évite le mal des transports en voiture, en bateau ou en avion.",
+        "Contre-indications\nNe donnez pas ce médicament à un enfant de moins de 6 ans. Ne le prenez pas si vous avez une maladie du foie.",
+        "Posologie\nAdultes et enfants de plus de 12 ans : un ou deux comprimés, une demi-heure avant le départ.\nEnfants de 6 à 12 ans : un seul comprimé.\nNe dépassez pas quatre comprimés par jour (deux pour les 6-12 ans).",
+        "Effets indésirables\nFréquents : somnolence, bouche sèche.\nRares : nausées, troubles de la vue.\nNe conduisez pas après la prise. Si vous voyez mal, arrêtez le traitement et consultez un médecin."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "posologie",
+                "contre-indication",
+                "effet-indesirable",
+                "somnolence",
+                "nausees",
+                "depasser"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "posologie",
+                "contre-indication",
+                "effet-indesirable",
+                "somnolence",
+                "nausees",
+                "depasser"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 120
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "À quoi sert ce document ?",
+              "options": [
+                { "optionId": "o1", "text": "À faire de la publicité pour un nouveau sirop" },
+                {
+                  "optionId": "o2",
+                  "text": "À expliquer comment prendre un médicament et quels sont ses risques"
+                },
+                { "optionId": "o3", "text": "À présenter les résultats d’une étude sur la toux" },
+                { "optionId": "o4", "text": "À donner à un patient les résultats de ses examens" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The headings show it: Contre-indications, Posologie, Effets indésirables. A leaflet tells patients how to use the medicine safely.",
+                "fr": "Les titres le montrent : Contre-indications, Posologie, Effets indésirables. Une notice explique au patient comment utiliser le médicament sans danger.",
+                "de": "Die Überschriften zeigen es: Contre-indications, Posologie, Effets indésirables. Ein Beipackzettel erklärt, wie man das Medikament sicher anwendet."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-dose",
+              "question": "Quelle quantité de sirop peut-on prendre au maximum en une journée ?",
+              "options": [
+                { "optionId": "o1", "text": "Une cuillère-mesure" },
+                { "optionId": "o2", "text": "Deux cuillères-mesures" },
+                { "optionId": "o3", "text": "Trois cuillères-mesures" },
+                { "optionId": "o4", "text": "Six cuillères-mesures" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Une cuillère-mesure, trois fois par jour au maximum: that makes three spoons. Six is the number of hours between two doses.",
+                "fr": "Une cuillère-mesure, trois fois par jour au maximum : cela fait trois cuillères. Six, c’est le nombre d’heures entre deux prises.",
+                "de": "Une cuillère-mesure, trois fois par jour au maximum: Das sind drei Löffel. Sechs ist die Zahl der Stunden zwischen zwei Einnahmen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-effect",
+              "question": "Quel effet indésirable est fréquent avec ce sirop ?",
+              "options": [
+                { "optionId": "o1", "text": "L’envie de dormir" },
+                { "optionId": "o2", "text": "Les vertiges" },
+                { "optionId": "o3", "text": "Les boutons sur la peau" },
+                { "optionId": "o4", "text": "La fièvre" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Fréquents : somnolence, nausées. Somnolence is the need to sleep. Dizziness and spots are listed as rare, and fever is not mentioned.",
+                "fr": "Fréquents : somnolence, nausées. La somnolence, c’est l’envie de dormir. Les vertiges et les boutons sont rares, et la notice ne parle pas de fièvre.",
+                "de": "Fréquents : somnolence, nausées. Somnolence ist das Bedürfnis zu schlafen. Schwindel und Hautausschlag sind selten, Fieber wird nicht erwähnt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-who",
+              "question": "Toutes ces personnes ont une toux sèche. Qui ne doit pas prendre ce sirop ?",
+              "options": [
+                { "optionId": "o1", "text": "Hugo, 16 ans, qui tousse surtout la nuit" },
+                { "optionId": "o2", "text": "Marc, 70 ans, qui a parfois mal au dos" },
+                { "optionId": "o3", "text": "Julie, 25 ans, qui tousse depuis deux jours" },
+                { "optionId": "o4", "text": "Nadia, 40 ans, qui fait de l’asthme" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Asthma is a contraindication: Ne prenez jamais ce médicament si vous souffrez d’asthme. The other three are over 12 and have no contraindication.",
+                "fr": "L’asthme est une contre-indication : Ne prenez jamais ce médicament si vous souffrez d’asthme. Les trois autres ont plus de 12 ans et aucune contre-indication.",
+                "de": "Asthma ist eine Gegenanzeige: Ne prenez jamais ce médicament si vous souffrez d’asthme. Die anderen drei sind über 12 und haben keine Gegenanzeige."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-pregnant",
+              "statement": "D’après la notice, une femme enceinte peut prendre ce sirop sans demander d’avis médical.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Si vous êtes enceinte, demandez l’avis de votre médecin ou de votre pharmacien. She must ask first.",
+                "fr": "Faux : Si vous êtes enceinte, demandez l’avis de votre médecin ou de votre pharmacien. Elle doit d’abord poser la question.",
+                "de": "Falsch: Si vous êtes enceinte, demandez l’avis de votre médecin ou de votre pharmacien. Sie muss zuerst nachfragen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Les problèmes que le sirop peut provoquer" },
+                { "pieceId": "p2", "text": "Les cas où le sirop est interdit" },
+                { "pieceId": "p5", "text": "La façon de garder le flacon" },
+                { "pieceId": "p1", "text": "Le type de toux que le sirop calme" },
+                { "pieceId": "p3", "text": "La dose à prendre et le nombre de prises" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The leaflet goes from the use of the syrup (1) to Contre-indications (2), Posologie (4), Effets indésirables (5) and Conservation (6).",
+                "fr": "La notice va de l’usage du sirop (1) aux Contre-indications (2), puis à la Posologie (4), aux Effets indésirables (5) et à la Conservation (6).",
+                "de": "Der Beipackzettel beginnt mit dem Zweck des Safts (1), dann folgen Contre-indications (2), Posologie (4), Effets indésirables (5) und Conservation (6)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 165,
+          "timeLimitS": 250,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "D’après la notice, quand un adulte doit-il prendre ce médicament ?",
+              "options": [
+                { "optionId": "o1", "text": "La veille du voyage" },
+                { "optionId": "o2", "text": "Trente minutes avant de partir" },
+                { "optionId": "o3", "text": "Dès qu’il se sent mal en route" },
+                { "optionId": "o4", "text": "Juste après l’arrivée" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Une demi-heure avant le départ: half an hour is thirty minutes.",
+                "fr": "Une demi-heure avant le départ : une demi-heure, c’est trente minutes.",
+                "de": "Une demi-heure avant le départ: Eine halbe Stunde sind dreißig Minuten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-child",
+              "question": "Léo a 8 ans et il est en bonne santé. Combien de comprimés peut-il prendre avant le départ ?",
+              "options": [
+                { "optionId": "o1", "text": "Aucun" },
+                { "optionId": "o2", "text": "Quatre" },
+                { "optionId": "o3", "text": "Deux" },
+                { "optionId": "o4", "text": "Un" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Enfants de 6 à 12 ans : un seul comprimé. Two is his maximum for the whole day, and only children under 6 may not take any.",
+                "fr": "Enfants de 6 à 12 ans : un seul comprimé. Deux, c’est son maximum pour toute la journée ; ce sont les moins de 6 ans qui ne doivent pas en prendre.",
+                "de": "Enfants de 6 à 12 ans : un seul comprimé. Zwei ist seine Höchstmenge für den ganzen Tag; Kinder unter 6 Jahren dürfen keine nehmen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-liver",
+              "statement": "Un adulte qui a une maladie du foie peut prendre ce médicament s’il se limite à un comprimé.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Ne le prenez pas si vous avez une maladie du foie. It is a contraindication, whatever the dose.",
+                "fr": "Faux : Ne le prenez pas si vous avez une maladie du foie. C’est une contre-indication, quelle que soit la dose.",
+                "de": "Falsch: Ne le prenez pas si vous avez une maladie du foie. Das ist eine Gegenanzeige, egal bei welcher Dosis."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-drive",
+              "question": "Karim vient de prendre un comprimé. Que doit-il faire, d’après la notice ?",
+              "options": [
+                { "optionId": "o1", "text": "Laisser quelqu’un d’autre conduire" },
+                { "optionId": "o2", "text": "Boire un café avant de conduire" },
+                { "optionId": "o3", "text": "Conduire seulement sur de courtes distances" },
+                { "optionId": "o4", "text": "Attendre une demi-heure, puis conduire" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Ne conduisez pas après la prise. The leaflet gives no exception, because drowsiness is common.",
+                "fr": "Ne conduisez pas après la prise. La notice ne donne pas d’exception, car la somnolence est fréquente.",
+                "de": "Ne conduisez pas après la prise. Der Beipackzettel nennt keine Ausnahme, denn Schläfrigkeit ist häufig."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-rare",
+              "statement": "Avec ce médicament, les nausées sont plus rares que la somnolence.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: somnolence is listed under Fréquents and nausées under Rares.",
+                "fr": "Vrai : la somnolence est dans la liste Fréquents et les nausées dans la liste Rares.",
+                "de": "Richtig: Somnolence steht unter Fréquents, nausées unter Rares."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

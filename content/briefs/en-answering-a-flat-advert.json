@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 2,
+  "id": "en-answering-a-flat-advert",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Answering a flat advert",
+  "objective": {
+    "en": "Phone or email about a flat advert, ask about the rent, bills, deposit and area, and arrange to see the flat.",
+    "fr": "Téléphoner ou écrire au sujet d’une annonce d’appartement, demander des précisions sur le loyer, les charges, la caution et le quartier, et convenir d’une visite.",
+    "de": "Wegen einer Wohnungsanzeige anrufen oder schreiben, nach Miete, Nebenkosten, Kaution und Gegend fragen und eine Besichtigung vereinbaren."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:44:59.248Z",
+    "inputHashes": { "outline": "7572e19884662ecddc3c4602916448bc85f72ab8c9c19c7f745470e66d43818d" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "A woman looking for a flat phones the landlord about his advert.",
+    "fr": "Une femme qui cherche un appartement téléphone au propriétaire au sujet de son annonce.",
+    "de": "Eine Frau auf Wohnungssuche ruft den Vermieter wegen seiner Anzeige an."
+  },
+  "coverageNotes": {
+    "en": "Opening the call or email (I’m calling about, I saw your advert), checking the flat is free (Is it still available?), asking for details (Are bills included?, How much is the deposit?, What’s the area like?, Could you tell me …) and arranging a visit (When could I see it?). The dialogues are phone calls; the explanations give the email opening I’m writing about.",
+    "fr": "Commencer l’appel ou l’e-mail (I’m calling about, I saw your advert), vérifier que l’appartement est libre (Is it still available?), demander des précisions (Are bills included?, How much is the deposit?, What’s the area like?, Could you tell me …) et convenir d’une visite (When could I see it?). Les dialogues sont des appels ; les explications donnent la formule d’e-mail I’m writing about.",
+    "de": "Anruf oder E-Mail beginnen (I’m calling about, I saw your advert), prüfen, ob die Wohnung frei ist (Is it still available?), nach Einzelheiten fragen (Are bills included?, How much is the deposit?, What’s the area like?, Could you tell me …) und eine Besichtigung vereinbaren (When could I see it?). Die Dialoge sind Telefongespräche; die Erklärungen nennen den E-Mail-Anfang I’m writing about."
+  },
+  "prerequisites": [
+    {
+      "en": "Words for renting a home: rent, landlord, deposit.",
+      "fr": "Les mots de la location : rent, landlord, deposit.",
+      "de": "Wörter rund ums Mieten: rent, landlord, deposit."
+    },
+    {
+      "en": "Indirect questions: Could you tell me where it is?",
+      "fr": "Les questions indirectes : Could you tell me where it is?",
+      "de": "Indirekte Fragen: Could you tell me where it is?"
+    }
+  ],
+  "roles": [
+    {
+      "id": "landlord",
+      "label": "the landlord",
+      "translation": { "fr": "le propriétaire", "de": "der Vermieter" }
+    },
+    {
+      "id": "caller",
+      "label": "the caller",
+      "translation": { "fr": "la femme qui appelle", "de": "die Anruferin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "calling-about",
+      "text": "I’m calling about",
+      "openEnd": true,
+      "translations": { "fr": ["J’appelle au sujet de"], "de": ["Ich rufe an wegen"] },
+      "explanation": {
+        "en": "Says why you are phoning: I’m calling about + the flat. In an email, write I’m writing about.",
+        "fr": "Pour dire pourquoi tu téléphones : I’m calling about + l’appartement. Dans un e-mail, écris I’m writing about.",
+        "de": "Damit sagst du, warum du anrufst: I’m calling about + die Wohnung. In einer E-Mail schreibst du I’m writing about."
+      },
+      "example": {
+        "text": "Hello, I’m calling about the flat on King Street.",
+        "translation": {
+          "fr": "Bonjour, j’appelle au sujet de l’appartement de King Street.",
+          "de": "Guten Tag, ich rufe wegen der Wohnung in der King Street an."
+        }
+      }
+    },
+    {
+      "id": "saw-advert",
+      "text": "I saw your advert",
+      "openEnd": true,
+      "translations": { "fr": ["J’ai vu votre annonce"], "de": ["Ich habe Ihre Anzeige gesehen"] },
+      "explanation": {
+        "en": "Says how you know about the flat. It works on the phone and in an email. Advert is short for advertisement.",
+        "fr": "Pour dire comment tu connais l’appartement, au téléphone ou dans un e-mail. Advert est l’abréviation d’advertisement.",
+        "de": "Damit sagst du, woher du die Wohnung kennst, am Telefon oder in einer E-Mail. Advert ist die Kurzform von advertisement."
+      },
+      "example": {
+        "text": "I saw your advert for the two-bedroom flat.",
+        "translation": {
+          "fr": "J’ai vu votre annonce pour l’appartement avec deux chambres.",
+          "de": "Ich habe Ihre Anzeige für die Wohnung mit zwei Schlafzimmern gesehen."
+        }
+      }
+    },
+    {
+      "id": "still-available",
+      "text": "Is it still available?",
+      "openEnd": false,
+      "translations": { "fr": ["Est-il toujours disponible ?"], "de": ["Ist sie noch frei?"] },
+      "explanation": {
+        "en": "Checks that nobody has taken the flat yet. Still goes before available.",
+        "fr": "Pour vérifier que personne n’a encore pris l’appartement. Still se place avant available.",
+        "de": "Damit prüfst du, ob die Wohnung noch nicht vergeben ist. Still steht vor available."
+      },
+      "example": {
+        "text": "I’m interested in the flat. Is it still available?",
+        "translation": {
+          "fr": "L’appartement m’intéresse. Est-il toujours disponible ?",
+          "de": "Ich interessiere mich für die Wohnung. Ist sie noch frei?"
+        }
+      }
+    },
+    {
+      "id": "how-much-deposit",
+      "text": "How much is the deposit?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["À combien s’élève la caution ?"],
+        "de": ["Wie hoch ist die Kaution?"]
+      },
+      "explanation": {
+        "en": "Asks about the money you pay at the start and normally get back when you leave.",
+        "fr": "Pour demander le montant de la somme que tu paies au début et que tu récupères normalement en partant.",
+        "de": "Fragt nach dem Geld, das du am Anfang zahlst und beim Auszug normalerweise zurückbekommst."
+      },
+      "example": {
+        "text": "How much is the deposit, please?",
+        "translation": {
+          "fr": "À combien s’élève la caution, s’il vous plaît ?",
+          "de": "Wie hoch ist die Kaution, bitte?"
+        }
+      }
+    },
+    {
+      "id": "bills-included",
+      "text": "Are bills included?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Les charges sont-elles comprises ?"],
+        "de": ["Sind die Nebenkosten inbegriffen?"]
+      },
+      "explanation": {
+        "en": "Asks if the rent also covers costs such as gas, water and electricity.",
+        "fr": "Pour demander si le loyer couvre aussi des frais comme le gaz, l’eau et l’électricité.",
+        "de": "Fragt, ob die Miete auch Kosten wie Gas, Wasser und Strom abdeckt."
+      },
+      "example": {
+        "text": "The rent is £650 a month. Are bills included?",
+        "translation": {
+          "fr": "Le loyer est de 650 livres par mois. Les charges sont-elles comprises ?",
+          "de": "Die Miete beträgt 650 Pfund im Monat. Sind die Nebenkosten inbegriffen?"
+        }
+      }
+    },
+    {
+      "id": "area-like",
+      "text": "What’s the area like?",
+      "openEnd": false,
+      "translations": { "fr": ["Comment est le quartier ?"], "de": ["Wie ist die Gegend?"] },
+      "explanation": {
+        "en": "Asks for a description of the streets around the flat. What … like? does not ask about tastes here.",
+        "fr": "Pour demander une description du quartier. Ici, What … like? ne porte pas sur les goûts.",
+        "de": "Bittet um eine Beschreibung der Umgebung. What … like? fragt hier nicht nach Vorlieben."
+      },
+      "example": {
+        "text": "What’s the area like? Is it quiet?",
+        "translation": {
+          "fr": "Comment est le quartier ? Est-il calme ?",
+          "de": "Wie ist die Gegend? Ist sie ruhig?"
+        }
+      }
+    },
+    {
+      "id": "could-you-tell-me",
+      "text": "Could you tell me",
+      "openEnd": true,
+      "translations": { "fr": ["Pourriez-vous me dire"], "de": ["Könnten Sie mir sagen"] },
+      "explanation": {
+        "en": "A polite start for a question. The subject then comes before the verb: how big it is.",
+        "fr": "Un début de question poli. Le sujet vient ensuite avant le verbe : how big it is.",
+        "de": "Ein höflicher Anfang für eine Frage. Danach steht das Subjekt vor dem Verb: how big it is."
+      },
+      "example": {
+        "text": "Could you tell me how big the kitchen is?",
+        "translation": {
+          "fr": "Pourriez-vous me dire quelle taille fait la cuisine ?",
+          "de": "Könnten Sie mir sagen, wie groß die Küche ist?"
+        }
+      }
+    },
+    {
+      "id": "when-see",
+      "text": "When could I see it?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Quand pourrais-je le visiter ?"],
+        "de": ["Wann könnte ich sie besichtigen?"]
+      },
+      "explanation": {
+        "en": "Asks for a time to visit the flat. Could is a little more polite than can.",
+        "fr": "Pour demander un rendez-vous de visite. Could est un peu plus poli que can.",
+        "de": "Fragt nach einem Besichtigungstermin. Could ist etwas höflicher als can."
+      },
+      "example": {
+        "text": "The flat sounds lovely. When could I see it?",
+        "translation": {
+          "fr": "L’appartement a l’air très agréable. Quand pourrais-je le visiter ?",
+          "de": "Die Wohnung klingt sehr schön. Wann könnte ich sie besichtigen?"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

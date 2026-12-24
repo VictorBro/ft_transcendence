@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 2,
+  "id": "de-booking-a-room-by-phone",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Zimmer telefonisch reservieren",
+  "objective": {
+    "en": "Book a hotel room by phone, give your dates and ask about the price, breakfast and cancellation.",
+    "fr": "Réserver une chambre d’hôtel par téléphone, donner tes dates et te renseigner sur le prix, le petit-déjeuner et l’annulation.",
+    "de": "Telefonisch ein Hotelzimmer reservieren, den Zeitraum nennen und nach Preis, Frühstück und Stornierung fragen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:46:19.752Z",
+    "inputHashes": { "outline": "5637bb6ac412c6f9d2396ec33d0532f453c515d63770b39e7b81ff3fd386d579" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A woman calls a hotel to book a room; the receptionist answers her questions.",
+    "fr": "Une femme appelle un hôtel pour réserver une chambre ; le réceptionniste répond à ses questions.",
+    "de": "Eine Frau ruft in einem Hotel an und reserviert ein Zimmer; der Rezeptionist beantwortet ihre Fragen."
+  },
+  "coverageNotes": {
+    "en": "Booking with dates (Ich möchte ein Doppelzimmer … reservieren), asking about services and conditions (price, breakfast, cancellation), asking for a confirmation, and understanding the receptionist’s two key questions (dates, name).",
+    "fr": "Réserver avec des dates (Ich möchte ein Doppelzimmer … reservieren), se renseigner sur les services et les conditions (prix, petit-déjeuner, annulation), demander une confirmation et comprendre les deux questions clés du réceptionniste (dates, nom).",
+    "de": "Mit Datum reservieren (Ich möchte ein Doppelzimmer … reservieren), nach Leistungen und Bedingungen fragen (Preis, Frühstück, Stornierung), um eine Bestätigung bitten und die zwei wichtigsten Fragen des Rezeptionisten verstehen (Zeitraum, Name)."
+  },
+  "prerequisites": [
+    {
+      "en": "Dates with vom … bis …",
+      "fr": "Les dates avec vom … bis …",
+      "de": "Datumsangaben mit vom … bis …"
+    },
+    {
+      "en": "Travel booking words: stornieren, die Bestätigung, inklusive",
+      "fr": "Les mots de la réservation : stornieren, die Bestätigung, inklusive",
+      "de": "Wörter zur Buchung: stornieren, die Bestätigung, inklusive"
+    }
+  ],
+  "roles": [
+    {
+      "id": "rezeptionist",
+      "label": "der Rezeptionist",
+      "translation": { "en": "the receptionist", "fr": "le réceptionniste" }
+    },
+    {
+      "id": "anruferin",
+      "label": "die Anruferin",
+      "translation": { "en": "the caller", "fr": "l’appelante" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "doppelzimmer",
+      "text": "Ich möchte ein Doppelzimmer",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like a double room", "I’d like a double room"],
+        "fr": ["Je voudrais une chambre double", "J’aimerais une chambre double"]
+      },
+      "explanation": {
+        "en": "Opens your request politely. Add the dates; the infinitive reservieren goes at the end.",
+        "fr": "Pour commencer poliment ta demande. Ajoute les dates ; l’infinitif reservieren va à la fin.",
+        "de": "So beginnst du höflich deine Reservierung. Nenne dann das Datum; der Infinitiv reservieren steht am Ende."
+      },
+      "example": {
+        "text": "Ich möchte ein Doppelzimmer vom 3. bis 5. Juni reservieren.",
+        "translation": {
+          "en": "I would like to book a double room from 3 to 5 June.",
+          "fr": "Je voudrais réserver une chambre double du 3 au 5 juin."
+        }
+      }
+    },
+    {
+      "id": "zeitraum",
+      "text": "Für welchen Zeitraum?",
+      "openEnd": false,
+      "translations": {
+        "en": ["For what dates?", "For what period?"],
+        "fr": ["Pour quelles dates ?", "Pour quelle période ?"]
+      },
+      "explanation": {
+        "en": "The receptionist asks for your dates. Answer with vom … bis …",
+        "fr": "Le réceptionniste demande tes dates. Réponds avec vom … bis …",
+        "de": "Der Rezeptionist fragt nach deinen Reisedaten. Antworte mit vom … bis …"
+      },
+      "example": {
+        "text": "Für welchen Zeitraum brauchen Sie das Zimmer?",
+        "translation": {
+          "en": "For what dates do you need the room?",
+          "fr": "Pour quelles dates avez-vous besoin de la chambre ?"
+        }
+      }
+    },
+    {
+      "id": "preis",
+      "text": "Was kostet das Zimmer pro Nacht?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How much is the room per night?", "What does the room cost per night?"],
+        "fr": ["Combien coûte la chambre par nuit ?", "Quel est le prix de la chambre par nuit ?"]
+      },
+      "explanation": {
+        "en": "Asks for the price of one night. Pro is used without an article: pro Nacht, pro Person.",
+        "fr": "Pour demander le prix d’une nuit. Pro s’emploie sans article : pro Nacht, pro Person.",
+        "de": "Fragt nach dem Preis für eine Nacht. Nach pro steht kein Artikel: pro Nacht, pro Person."
+      },
+      "example": {
+        "text": "Was kostet das Zimmer pro Nacht für zwei Personen?",
+        "translation": {
+          "en": "How much is the room per night for two people?",
+          "fr": "Combien coûte la chambre par nuit pour deux personnes ?"
+        }
+      }
+    },
+    {
+      "id": "fruehstueck",
+      "text": "Ist das Frühstück inklusive?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Is breakfast included?"],
+        "fr": ["Le petit-déjeuner est-il compris ?", "Est-ce que le petit-déjeuner est compris ?"]
+      },
+      "explanation": {
+        "en": "Asks whether breakfast is part of the price. You can ask about other services the same way.",
+        "fr": "Pour demander si le petit-déjeuner est compris dans le prix. Tu peux poser la même question pour d’autres services.",
+        "de": "Fragt, ob das Frühstück zum Preis gehört. So kannst du auch nach anderen Leistungen fragen."
+      },
+      "example": {
+        "text": "Ist das Frühstück inklusive? – Nein, es kostet 12 Euro.",
+        "translation": {
+          "en": "Is breakfast included? – No, it costs 12 euros.",
+          "fr": "Le petit-déjeuner est-il compris ? – Non, il coûte 12 euros."
+        }
+      }
+    },
+    {
+      "id": "stornieren",
+      "text": "Kann ich kostenlos stornieren?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can I cancel free of charge?", "Can I cancel for free?"],
+        "fr": ["Est-ce que je peux annuler gratuitement ?", "Puis-je annuler gratuitement ?"]
+      },
+      "explanation": {
+        "en": "Asks about the cancellation conditions. Stornieren is used for bookings and orders.",
+        "fr": "Pour connaître les conditions d’annulation. Stornieren s’emploie pour les réservations et les commandes.",
+        "de": "Fragt nach den Bedingungen für eine Stornierung. Stornieren sagt man bei Buchungen und Bestellungen."
+      },
+      "example": {
+        "text": "Kann ich kostenlos stornieren? – Ja, bis zum 1. Juni.",
+        "translation": {
+          "en": "Can I cancel free of charge? – Yes, until 1 June.",
+          "fr": "Est-ce que je peux annuler gratuitement ? – Oui, jusqu’au 1er juin."
+        }
+      }
+    },
+    {
+      "id": "name",
+      "text": "Auf welchen Namen darf ich reservieren?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What name shall I put the booking under?", "What name is the booking under?"],
+        "fr": ["À quel nom dois-je faire la réservation ?", "Je réserve à quel nom ?"]
+      },
+      "explanation": {
+        "en": "The receptionist politely asks for your name. Answer: Auf den Namen + surname.",
+        "fr": "Le réceptionniste demande poliment ton nom. Réponds : Auf den Namen + nom de famille.",
+        "de": "Der Rezeptionist fragt höflich nach deinem Namen. Antworte: Auf den Namen + Nachname."
+      },
+      "example": {
+        "text": "Auf welchen Namen darf ich reservieren? – Auf den Namen Vogt.",
+        "translation": {
+          "en": "What name shall I put the booking under? – Under the name Vogt.",
+          "fr": "À quel nom dois-je faire la réservation ? – Au nom de Vogt."
+        }
+      }
+    },
+    {
+      "id": "bestaetigung",
+      "text": "Könnten Sie mir eine Bestätigung schicken?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could you send me a confirmation?"],
+        "fr": ["Pourriez-vous m’envoyer une confirmation ?"]
+      },
+      "explanation": {
+        "en": "A polite, formal request (Sie) at the end of the call. Könnten sounds more polite than können.",
+        "fr": "Une demande polie et formelle (Sie) à la fin de l’appel. Könnten est plus poli que können.",
+        "de": "Eine höfliche, formelle Bitte (Sie) am Ende des Gesprächs. Könnten klingt höflicher als können."
+      },
+      "example": {
+        "text": "Könnten Sie mir eine Bestätigung schicken? Dann habe ich alles schriftlich.",
+        "translation": {
+          "en": "Could you send me a confirmation? Then I’ll have everything in writing.",
+          "fr": "Pourriez-vous m’envoyer une confirmation ? Comme ça, j’aurai tout par écrit."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "anreise",
+      "term": "Anreise",
+      "teachingForm": "die Anreise",
+      "translations": { "en": ["arrival"], "fr": ["arrivée"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the journey to the hotel, or the day you arrive there.",
+        "fr": "Nom féminin : le trajet jusqu’à l’hôtel ou le jour où tu y arrives.",
+        "de": "Feminines Nomen: die Fahrt zum Hotel oder der Tag, an dem du dort ankommst."
+      },
+      "example": {
+        "text": "Die Anreise ist ab 15 Uhr möglich.",
+        "translation": {
+          "en": "Arrival is possible from 3 p.m.",
+          "fr": "L’arrivée est possible à partir de 15 heures."
+        }
+      }
+    },
+    {
+      "id": "abreise",
+      "term": "Abreise",
+      "teachingForm": "die Abreise",
+      "translations": { "en": ["departure"], "fr": ["départ"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the opposite of die Anreise.",
+        "fr": "Nom féminin : le contraire de die Anreise.",
+        "de": "Feminines Nomen: das Gegenteil der Anreise."
+      },
+      "example": {
+        "text": "Am Tag der Abreise müssen Sie das Zimmer bis 11 Uhr verlassen.",
+        "translation": {
+          "en": "On the day of departure you must leave the room by 11 a.m.",
+          "fr": "Le jour du départ, vous devez quitter la chambre avant 11 heures."
+        }
+      }
+    },
+    {
+      "id": "aufpreis",
+      "term": "Aufpreis",
+      "teachingForm": "der Aufpreis",
+      "translations": { "en": ["extra charge", "surcharge"], "fr": ["supplément"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Preis: what you pay on top of the normal price.",
+        "fr": "Nom masculin, comme der Preis : ce que tu paies en plus du prix normal.",
+        "de": "Maskulines Nomen wie der Preis: was du zusätzlich zum normalen Preis bezahlst."
+      },
+      "example": {
+        "text": "Der Aufpreis für ein Zimmer mit Balkon beträgt 10 Euro.",
+        "translation": {
+          "en": "The extra charge for a room with a balcony is 10 euros.",
+          "fr": "Le supplément pour une chambre avec balcon est de 10 euros."
+        }
+      }
+    },
+    {
+      "id": "zustellbett",
+      "term": "Zustellbett",
+      "teachingForm": "das Zustellbett",
+      "translations": { "en": ["extra bed"], "fr": ["lit d’appoint"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Bett: a bed the hotel adds to the room, for example for a child.",
+        "fr": "Nom neutre, comme das Bett : un lit que l’hôtel ajoute dans la chambre, par exemple pour un enfant.",
+        "de": "Neutrales Nomen wie das Bett: ein Bett, das das Hotel zusätzlich ins Zimmer stellt, zum Beispiel für ein Kind."
+      },
+      "example": {
+        "text": "Für unsere Tochter brauchen wir ein Zustellbett.",
+        "translation": {
+          "en": "We need an extra bed for our daughter.",
+          "fr": "Nous avons besoin d’un lit d’appoint pour notre fille."
+        }
+      }
+    },
+    {
+      "id": "tiefgarage",
+      "term": "Tiefgarage",
+      "teachingForm": "die Tiefgarage",
+      "translations": { "en": ["underground car park"], "fr": ["parking souterrain"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Garage: a car park under a building.",
+        "fr": "Nom féminin, comme die Garage : un parking sous un bâtiment.",
+        "de": "Feminines Nomen wie die Garage: ein Parkplatz unter einem Gebäude."
+      },
+      "example": {
+        "text": "Das Hotel hat eine Tiefgarage für die Gäste.",
+        "translation": {
+          "en": "The hotel has an underground car park for guests.",
+          "fr": "L’hôtel a un parking souterrain pour les clients."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

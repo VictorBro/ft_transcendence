@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 2,
+  "id": "de-starting-and-ending-a-conversation",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Gespräch beginnen, in Gang halten und beenden",
+  "objective": {
+    "en": "Start a conversation with someone you know slightly, keep it going with questions, and end it politely.",
+    "fr": "Engager la conversation avec une connaissance, la faire durer avec des questions et y mettre fin poliment.",
+    "de": "Mit Bekannten ins Gespräch kommen, es mit Fragen in Gang halten und es höflich beenden."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:38:32.648Z",
+    "inputHashes": { "outline": "d7d6ccd2ea236f22df48aae946d33d6e5501cc57694a96f81b5f2168d9c5e43b" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Jonas and Miriam know each other from a Spanish course and meet by chance in town.",
+    "fr": "Jonas et Miriam se connaissent d’un cours d’espagnol et se rencontrent par hasard en ville.",
+    "de": "Jonas und Miriam kennen sich aus einem Spanischkurs und treffen sich zufällig in der Stadt."
+  },
+  "coverageNotes": {
+    "en": "Starting (Kennen wir uns nicht …, Wir haben uns ja lange nicht gesehen!), keeping the conversation going (Was machst du so?, Übrigens, wie war …, Erzähl doch mal!) and ending it politely (Ich muss leider los., Ich habe gleich einen Termin., Es war schön, dich zu sehen.).",
+    "fr": "Commencer (Kennen wir uns nicht …, Wir haben uns ja lange nicht gesehen!), faire durer la conversation (Was machst du so?, Übrigens, wie war …, Erzähl doch mal!) et y mettre fin poliment (Ich muss leider los., Ich habe gleich einen Termin., Es war schön, dich zu sehen.).",
+    "de": "Beginnen (Kennen wir uns nicht …, Wir haben uns ja lange nicht gesehen!), das Gespräch in Gang halten (Was machst du so?, Übrigens, wie war …, Erzähl doch mal!) und es höflich beenden (Ich muss leider los., Ich habe gleich einen Termin., Es war schön, dich zu sehen.)."
+  },
+  "prerequisites": [
+    {
+      "en": "Conversation words such as übrigens and stimmt",
+      "fr": "Les mots de la conversation comme übrigens et stimmt",
+      "de": "Gesprächswörter wie übrigens und stimmt"
+    },
+    {
+      "en": "The particles ja, doch and mal",
+      "fr": "Les particules ja, doch et mal",
+      "de": "Die Modalpartikeln ja, doch und mal"
+    }
+  ],
+  "roles": [
+    { "id": "jonas", "label": "Jonas", "translation": { "en": "Jonas", "fr": "Jonas" } },
+    { "id": "miriam", "label": "Miriam", "translation": { "en": "Miriam", "fr": "Miriam" } }
+  ],
+  "expressions": [
+    {
+      "id": "kennen-wir-uns",
+      "text": "Kennen wir uns nicht",
+      "openEnd": true,
+      "translations": { "en": ["Don’t we know each other"], "fr": ["On ne se connaît pas"] },
+      "explanation": {
+        "en": "Starts a conversation with someone who looks familiar. Add the place: vom Kurs, aus der Schule.",
+        "fr": "Pour aborder quelqu’un dont le visage t’est familier. Ajoute le lieu : vom Kurs, aus der Schule.",
+        "de": "Damit sprichst du jemanden an, der dir bekannt vorkommt. Ergänze den Ort: vom Kurs, aus der Schule."
+      },
+      "example": {
+        "text": "Kennen wir uns nicht vom Kurs?",
+        "translation": {
+          "en": "Don’t we know each other from the course?",
+          "fr": "On ne se connaît pas du cours ?"
+        }
+      }
+    },
+    {
+      "id": "lange-nicht-gesehen",
+      "text": "Wir haben uns ja lange nicht gesehen!",
+      "openEnd": false,
+      "translations": {
+        "en": ["We haven’t seen each other for ages!", "Long time no see!"],
+        "fr": ["Ça fait longtemps qu’on ne s’est pas vus !", "Ça fait longtemps !"]
+      },
+      "explanation": {
+        "en": "A warm opening when you meet someone again after a long time. Ja shows that you both know it.",
+        "fr": "Une entrée en matière chaleureuse quand tu revois quelqu’un après longtemps. Ja montre que vous le savez tous les deux.",
+        "de": "Ein herzlicher Einstieg, wenn du jemanden nach langer Zeit wiedertriffst. Ja zeigt, dass ihr es beide wisst."
+      },
+      "example": {
+        "text": "Mensch, Paul! Wir haben uns ja lange nicht gesehen!",
+        "translation": {
+          "en": "Wow, Paul! We haven’t seen each other for ages!",
+          "fr": "Ça alors, Paul ! Ça fait longtemps qu’on ne s’est pas vus !"
+        }
+      }
+    },
+    {
+      "id": "was-machst-du-so",
+      "text": "Was machst du so?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What are you up to these days?"],
+        "fr": ["Qu’est-ce que tu deviens ?"]
+      },
+      "explanation": {
+        "en": "A casual, open question about someone’s life at the moment (du). So makes it general.",
+        "fr": "Une question ouverte et décontractée sur la vie de quelqu’un en ce moment (du). So la rend générale.",
+        "de": "Eine lockere, offene Frage nach dem Leben im Moment (du). So macht sie allgemein."
+      },
+      "example": {
+        "text": "Schön, dich zu treffen! Was machst du so?",
+        "translation": {
+          "en": "Nice to run into you! What are you up to these days?",
+          "fr": "Ça me fait plaisir de te croiser ! Qu’est-ce que tu deviens ?"
+        }
+      }
+    },
+    {
+      "id": "uebrigens-wie-war",
+      "text": "Übrigens, wie war",
+      "openEnd": true,
+      "translations": { "en": ["By the way, how was"], "fr": ["Au fait, comment s’est passé"] },
+      "explanation": {
+        "en": "Moves on to a new topic and shows interest. Then name the event: dein Urlaub, deine Prüfung.",
+        "fr": "Pour passer à un nouveau sujet et montrer ton intérêt. Nomme ensuite l’événement : dein Urlaub, deine Prüfung.",
+        "de": "Damit wechselst du zu einem neuen Thema und zeigst Interesse. Nenne dann das Ereignis: dein Urlaub, deine Prüfung."
+      },
+      "example": {
+        "text": "Übrigens, wie war dein Urlaub?",
+        "translation": {
+          "en": "By the way, how was your holiday?",
+          "fr": "Au fait, comment se sont passées tes vacances ?"
+        }
+      }
+    },
+    {
+      "id": "erzaehl-doch-mal",
+      "text": "Erzähl doch mal!",
+      "openEnd": false,
+      "translations": { "en": ["Tell me about it!"], "fr": ["Raconte un peu !"] },
+      "explanation": {
+        "en": "Encourages the other person to say more (du). Doch and mal make the request friendly.",
+        "fr": "Pour encourager l’autre à en dire plus (du). Doch et mal rendent la demande amicale.",
+        "de": "Damit ermunterst du den anderen, mehr zu sagen (du). Doch und mal machen die Bitte freundlich."
+      },
+      "example": {
+        "text": "Du hast geheiratet? Erzähl doch mal!",
+        "translation": {
+          "en": "You got married? Tell me about it!",
+          "fr": "Tu t’es marié ? Raconte un peu !"
+        }
+      }
+    },
+    {
+      "id": "ich-muss-leider-los",
+      "text": "Ich muss leider los.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m afraid I have to go."],
+        "fr": ["Malheureusement, je dois y aller."]
+      },
+      "explanation": {
+        "en": "Announces politely that you are leaving. Leider shows regret; los means “off, away” here.",
+        "fr": "Pour annoncer poliment que tu pars. Leider exprime le regret ; los indique ici le départ.",
+        "de": "Damit sagst du höflich, dass du gehst. Leider zeigt Bedauern; los bedeutet hier „weg“."
+      },
+      "example": {
+        "text": "Ich muss leider los, mein Bus kommt.",
+        "translation": {
+          "en": "I’m afraid I have to go, my bus is coming.",
+          "fr": "Malheureusement, je dois y aller, mon bus arrive."
+        }
+      }
+    },
+    {
+      "id": "gleich-einen-termin",
+      "text": "Ich habe gleich einen Termin.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I have an appointment in a minute."],
+        "fr": ["J’ai un rendez-vous dans un instant."]
+      },
+      "explanation": {
+        "en": "Gives a polite reason for leaving. Gleich means “very soon” here.",
+        "fr": "Pour donner une raison polie de partir. Gleich veut dire ici « dans très peu de temps ».",
+        "de": "Damit nennst du einen höflichen Grund für den Abschied. Gleich bedeutet hier „sehr bald“."
+      },
+      "example": {
+        "text": "Entschuldige, ich habe gleich einen Termin.",
+        "translation": {
+          "en": "Sorry, I have an appointment in a minute.",
+          "fr": "Excuse-moi, j’ai un rendez-vous dans un instant."
+        }
+      }
+    },
+    {
+      "id": "schoen-dich-zu-sehen",
+      "text": "Es war schön, dich zu sehen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["It was nice to see you."],
+        "fr": ["Ça m’a fait plaisir de te voir."]
+      },
+      "explanation": {
+        "en": "A friendly closing sentence before you say goodbye (du). With Sie: Es war schön, Sie zu sehen.",
+        "fr": "Une phrase de conclusion aimable avant de dire au revoir (du). Avec Sie : Es war schön, Sie zu sehen.",
+        "de": "Ein freundlicher Schlusssatz vor dem Abschied (du). Mit Sie: Es war schön, Sie zu sehen."
+      },
+      "example": {
+        "text": "Es war schön, dich zu sehen. Bis bald!",
+        "translation": {
+          "en": "It was nice to see you. See you soon!",
+          "fr": "Ça m’a fait plaisir de te voir. À bientôt !"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "zufall",
+      "term": "Zufall",
+      "teachingForm": "der Zufall",
+      "translations": { "en": ["coincidence"], "fr": ["hasard"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Zufall. So ein Zufall! is a common reaction to an unexpected meeting.",
+        "fr": "Nom masculin : der Zufall. So ein Zufall! est une réaction courante à une rencontre inattendue.",
+        "de": "Maskulines Nomen: der Zufall. So ein Zufall! sagt man oft bei einem unerwarteten Treffen."
+      },
+      "example": {
+        "text": "So ein Zufall, dass wir uns hier treffen!",
+        "translation": {
+          "en": "What a coincidence that we’re meeting here!",
+          "fr": "Quel hasard de se rencontrer ici !"
+        }
+      }
+    },
+    {
+      "id": "eile",
+      "term": "Eile",
+      "teachingForm": "die Eile",
+      "translations": { "en": ["hurry"], "fr": ["hâte"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Eile. Often used in in Eile sein, “to be in a hurry”.",
+        "fr": "Nom féminin : die Eile. Souvent dans in Eile sein, « être pressé ».",
+        "de": "Feminines Nomen: die Eile. Oft in der Verbindung in Eile sein."
+      },
+      "example": {
+        "text": "Ich bin heute leider in Eile.",
+        "translation": {
+          "en": "I’m in a hurry today, unfortunately.",
+          "fr": "Je suis malheureusement pressé aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "thema",
+      "term": "Thema",
+      "teachingForm": "das Thema",
+      "translations": { "en": ["topic"], "fr": ["sujet"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Thema, plural die Themen.",
+        "fr": "Nom neutre : das Thema, pluriel die Themen.",
+        "de": "Neutrales Nomen: das Thema, Plural die Themen."
+      },
+      "example": {
+        "text": "Das Wetter ist ein einfaches Thema.",
+        "translation": {
+          "en": "The weather is an easy topic.",
+          "fr": "La météo est un sujet facile."
+        }
+      }
+    },
+    {
+      "id": "plaudern",
+      "term": "plaudern",
+      "teachingForm": "plaudern",
+      "translations": { "en": ["to chat"], "fr": ["bavarder"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb: to talk in a relaxed way about everyday things.",
+        "fr": "Verbe : parler de façon détendue de choses quotidiennes.",
+        "de": "Verb: sich locker über alltägliche Dinge unterhalten."
+      },
+      "example": {
+        "text": "Nach dem Kurs plaudern wir oft noch ein bisschen.",
+        "translation": {
+          "en": "After the course we often chat for a bit.",
+          "fr": "Après le cours, nous bavardons souvent encore un peu."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

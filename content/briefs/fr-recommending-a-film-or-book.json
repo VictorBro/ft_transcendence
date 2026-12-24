@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-recommending-a-film-or-book",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Recommander un film ou un livre",
+  "objective": {
+    "en": "Tell the story of a film or book without giving away the ending, say what you thought of it and recommend it to a friend.",
+    "fr": "Raconter l’histoire d’un film ou d’un livre sans dévoiler la fin, dire ce qu’on en a pensé et le conseiller à un ami.",
+    "de": "Die Geschichte eines Films oder Buchs erzählen, ohne das Ende zu verraten, die eigene Meinung sagen und es weiterempfehlen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:02:55.102Z",
+    "inputHashes": { "outline": "38bf8b59221850e9f7235e1c7a354fba42bce58036b34afae4a73e0cece6c06c" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Two friends, Inès and Thomas, talk about films and books and recommend them to each other.",
+    "fr": "Deux amis, Inès et Thomas, parlent de films et de livres et se les conseillent.",
+    "de": "Zwei Freunde, Inès und Thomas, sprechen über Filme und Bücher und empfehlen sie einander."
+  },
+  "coverageNotes": {
+    "en": "Telling the story (C’est l’histoire de) without the ending (Je ne te raconte pas la fin), asking for and giving an opinion (Qu’est-ce que tu en as pensé ?, Ce qui m’a plu, On ne s’ennuie pas une seconde), recommending (Ça vaut le coup, Ça devrait te plaire, Je te le conseille).",
+    "fr": "Raconter l’histoire (C’est l’histoire de) sans la fin (Je ne te raconte pas la fin), demander et donner un avis (Qu’est-ce que tu en as pensé ?, Ce qui m’a plu, On ne s’ennuie pas une seconde), recommander (Ça vaut le coup, Ça devrait te plaire, Je te le conseille).",
+    "de": "Die Geschichte erzählen (C’est l’histoire de), ohne das Ende zu verraten (Je ne te raconte pas la fin), nach der Meinung fragen und sie sagen (Qu’est-ce que tu en as pensé ?, Ce qui m’a plu, On ne s’ennuie pas une seconde), empfehlen (Ça vaut le coup, Ça devrait te plaire, Je te le conseille)."
+  },
+  "prerequisites": [
+    {
+      "en": "Words for talking about a film (plot, main character, ending).",
+      "fr": "Les mots pour parler d’un film (l’intrigue, le personnage principal, la fin).",
+      "de": "Wörter, um über einen Film zu sprechen (Handlung, Hauptfigur, Ende)."
+    },
+    {
+      "en": "Two pronouns together: je te le donne.",
+      "fr": "Deux pronoms ensemble : je te le donne.",
+      "de": "Zwei Pronomen zusammen: je te le donne."
+    }
+  ],
+  "roles": [
+    { "id": "ines", "label": "Inès", "translation": { "en": "Inès", "de": "Inès" } },
+    { "id": "thomas", "label": "Thomas", "translation": { "en": "Thomas", "de": "Thomas" } }
+  ],
+  "expressions": [
+    {
+      "id": "histoire",
+      "text": "C’est l’histoire de",
+      "openEnd": true,
+      "translations": { "en": ["It’s the story of"], "de": ["Es ist die Geschichte von"] },
+      "explanation": {
+        "en": "Starts a summary: C’est l’histoire de + the characters, often followed by qui. De becomes d’ before a vowel: d’un homme.",
+        "fr": "Pour commencer un résumé : C’est l’histoire de + les personnages, souvent suivi de qui. De devient d’ devant une voyelle : d’un homme.",
+        "de": "Leitet eine Zusammenfassung ein: C’est l’histoire de + die Figuren, oft gefolgt von qui. De wird vor Vokal zu d’: d’un homme."
+      },
+      "example": {
+        "text": "C’est l’histoire de deux amis qui ouvrent une librairie.",
+        "translation": {
+          "en": "It’s the story of two friends who open a bookshop.",
+          "de": "Es ist die Geschichte von zwei Freunden, die eine Buchhandlung eröffnen."
+        }
+      }
+    },
+    {
+      "id": "la-fin",
+      "text": "Je ne te raconte pas la fin",
+      "openEnd": false,
+      "translations": {
+        "en": ["I won’t tell you the ending"],
+        "de": ["Das Ende erzähle ich dir nicht"]
+      },
+      "explanation": {
+        "en": "Said to a friend (tu) to stop your summary before the ending.",
+        "fr": "Se dit à un ami (tu) pour arrêter ton résumé avant la fin.",
+        "de": "Sagt man zu einem Freund (tu), um die Zusammenfassung vor dem Ende abzubrechen."
+      },
+      "example": {
+        "text": "Je ne te raconte pas la fin, tu vas être surpris !",
+        "translation": {
+          "en": "I won’t tell you the ending, you’re going to be surprised!",
+          "de": "Das Ende erzähle ich dir nicht, du wirst überrascht sein!"
+        }
+      }
+    },
+    {
+      "id": "en-penser",
+      "text": "Qu’est-ce que tu en as pensé ?",
+      "openEnd": false,
+      "translations": { "en": ["What did you think of it?"], "de": ["Wie fandest du es?"] },
+      "explanation": {
+        "en": "Asks a friend (tu) for an opinion. En stands for the film or the book: penser quelque chose de ce film.",
+        "fr": "Pour demander son avis à un ami (tu). En remplace le film ou le livre : penser quelque chose de ce film.",
+        "de": "Fragt einen Freund (tu) nach seiner Meinung. En steht für den Film oder das Buch: penser quelque chose de ce film."
+      },
+      "example": {
+        "text": "Tu as lu son dernier livre ? Qu’est-ce que tu en as pensé ?",
+        "translation": {
+          "en": "Have you read her latest book? What did you think of it?",
+          "de": "Hast du ihr neuestes Buch gelesen? Wie fandest du es?"
+        }
+      }
+    },
+    {
+      "id": "m-a-plu",
+      "text": "Ce qui m’a plu",
+      "openEnd": true,
+      "translations": { "en": ["What I liked"], "de": ["Was mir gefallen hat"] },
+      "explanation": {
+        "en": "Highlights a strong point: Ce qui m’a plu, c’est + noun. Plu is the past participle of plaire.",
+        "fr": "Pour mettre en valeur un point fort : Ce qui m’a plu, c’est + nom. Plu est le participe passé de plaire.",
+        "de": "Hebt eine Stärke hervor: Ce qui m’a plu, c’est + Nomen. Plu ist das Partizip Perfekt von plaire."
+      },
+      "example": {
+        "text": "Ce qui m’a plu, c’est le rythme du film.",
+        "translation": {
+          "en": "What I liked was the pace of the film.",
+          "de": "Was mir gefallen hat, ist das Tempo des Films."
+        }
+      }
+    },
+    {
+      "id": "ennui",
+      "text": "On ne s’ennuie pas une seconde",
+      "openEnd": false,
+      "translations": {
+        "en": ["There’s never a dull moment"],
+        "de": ["Man langweilt sich keine Sekunde"]
+      },
+      "explanation": {
+        "en": "Praises the pace of a film or book: it holds your attention all the way through.",
+        "fr": "Pour dire du bien du rythme d’un film ou d’un livre : il retient ton attention jusqu’au bout.",
+        "de": "Lobt das Tempo eines Films oder Buchs: Es hält deine Aufmerksamkeit bis zum Schluss."
+      },
+      "example": {
+        "text": "L’intrigue avance vite, on ne s’ennuie pas une seconde.",
+        "translation": {
+          "en": "The plot moves fast, there’s never a dull moment.",
+          "de": "Die Handlung geht schnell voran, man langweilt sich keine Sekunde."
+        }
+      }
+    },
+    {
+      "id": "vaut-le-coup",
+      "text": "Ça vaut le coup",
+      "openEnd": false,
+      "translations": { "en": ["It’s worth it"], "de": ["Es lohnt sich"] },
+      "explanation": {
+        "en": "Informal: the time or money is well spent. Before a verb, add de: Ça vaut le coup de le lire.",
+        "fr": "Familier : on ne perd ni son temps ni son argent. Devant un verbe, ajoute de : Ça vaut le coup de le lire.",
+        "de": "Umgangssprachlich: Zeit oder Geld sind gut investiert. Vor einem Verb steht de: Ça vaut le coup de le lire."
+      },
+      "example": {
+        "text": "Le billet est un peu cher, mais ça vaut le coup.",
+        "translation": {
+          "en": "The ticket is a bit expensive, but it’s worth it.",
+          "de": "Die Karte ist etwas teuer, aber es lohnt sich."
+        }
+      }
+    },
+    {
+      "id": "te-plaire",
+      "text": "Ça devrait te plaire",
+      "openEnd": false,
+      "translations": { "en": ["You should like it"], "de": ["Das dürfte dir gefallen"] },
+      "explanation": {
+        "en": "Links the recommendation to a friend’s tastes (tu). The conditional devrait means “probably”.",
+        "fr": "Pour relier ton conseil aux goûts d’un ami (tu). Le conditionnel devrait veut dire « probablement ».",
+        "de": "Verbindet die Empfehlung mit dem Geschmack eines Freundes (tu). Das Konditional devrait bedeutet „wahrscheinlich“."
+      },
+      "example": {
+        "text": "Tu aimes les biographies ? Ça devrait te plaire.",
+        "translation": {
+          "en": "Do you like biographies? You should like it.",
+          "de": "Magst du Biografien? Das dürfte dir gefallen."
+        }
+      }
+    },
+    {
+      "id": "conseille",
+      "text": "Je te le conseille",
+      "openEnd": false,
+      "translations": { "en": ["I recommend it"], "de": ["Ich empfehle es dir"] },
+      "explanation": {
+        "en": "Recommends a film or book to a friend (tu). Le is the film or book; use la for a feminine noun: cette série, je te la conseille.",
+        "fr": "Pour recommander un film ou un livre à un ami (tu). Le remplace le film ou le livre ; avec un nom féminin, dis la : cette série, je te la conseille.",
+        "de": "Empfiehlt einem Freund (tu) einen Film oder ein Buch. Le steht für den Film oder das Buch; bei einem femininen Nomen sagst du la: cette série, je te la conseille."
+      },
+      "example": {
+        "text": "C’est un très bon film, je te le conseille.",
+        "translation": {
+          "en": "It’s a very good film, I recommend it.",
+          "de": "Das ist ein sehr guter Film, ich empfehle ihn dir."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "rebondissement",
+      "term": "rebondissement",
+      "teachingForm": "un rebondissement",
+      "translations": { "en": ["plot twist"], "de": ["überraschende Wendung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: an unexpected event that changes the story.",
+        "fr": "Nom masculin : un événement inattendu qui change l’histoire.",
+        "de": "Maskulines Nomen: ein unerwartetes Ereignis, das die Geschichte verändert."
+      },
+      "example": {
+        "text": "Il y a un rebondissement à chaque chapitre.",
+        "translation": {
+          "en": "There’s a plot twist in every chapter.",
+          "de": "In jedem Kapitel gibt es eine überraschende Wendung."
+        }
+      }
+    },
+    {
+      "id": "coup-de-coeur",
+      "term": "coup de cœur",
+      "teachingForm": "un coup de cœur",
+      "translations": { "en": ["personal favourite"], "de": ["persönlicher Favorit"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a film, a book or something else you fell in love with.",
+        "fr": "Nom masculin : un film, un livre ou autre chose que tu as tout de suite adoré.",
+        "de": "Maskulines Nomen: ein Film, ein Buch oder etwas anderes, in das du dich sofort verliebt hast."
+      },
+      "example": {
+        "text": "Ce roman est mon coup de cœur de l’année.",
+        "translation": {
+          "en": "This novel is my personal favourite of the year.",
+          "de": "Dieser Roman ist mein persönlicher Favorit des Jahres."
+        }
+      }
+    },
+    {
+      "id": "bande-annonce",
+      "term": "bande-annonce",
+      "teachingForm": "une bande-annonce",
+      "translations": { "en": ["trailer"], "de": ["Trailer"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the short video that advertises a film.",
+        "fr": "Nom féminin : la courte vidéo qui fait la publicité d’un film.",
+        "de": "Feminines Nomen: das kurze Video, das für einen Film wirbt."
+      },
+      "example": {
+        "text": "La bande-annonce donne envie de voir le film.",
+        "translation": {
+          "en": "The trailer makes you want to see the film.",
+          "de": "Der Trailer macht Lust auf den Film."
+        }
+      }
+    },
+    {
+      "id": "captivant",
+      "term": "captivant",
+      "teachingForm": "captivant",
+      "translations": { "en": ["gripping"], "de": ["fesselnd"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: it holds your attention. Feminine: captivante.",
+        "fr": "Adjectif : qui retient toute ton attention. Au féminin : captivante.",
+        "de": "Adjektiv: Es hält deine Aufmerksamkeit gefangen. Feminin: captivante."
+      },
+      "example": {
+        "text": "Ce polar est captivant du début à la fin.",
+        "translation": {
+          "en": "This crime novel is gripping from start to finish.",
+          "de": "Dieser Krimi ist von Anfang bis Ende fesselnd."
+        }
+      }
+    },
+    {
+      "id": "devoiler",
+      "term": "dévoiler",
+      "teachingForm": "dévoiler",
+      "translations": { "en": ["to reveal"], "de": ["verraten"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb: to make known something that was secret, such as an ending.",
+        "fr": "Verbe : faire connaître ce qui était secret, par exemple une fin.",
+        "de": "Verb: etwas Geheimes bekannt machen, zum Beispiel ein Ende."
+      },
+      "example": {
+        "text": "Elle résume le livre sans dévoiler la fin.",
+        "translation": {
+          "en": "She sums up the book without revealing the ending.",
+          "de": "Sie fasst das Buch zusammen, ohne das Ende zu verraten."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

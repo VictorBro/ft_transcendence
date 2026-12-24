@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 2,
+  "id": "en-asking-a-pharmacist-for-advice",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Asking a pharmacist for advice",
+  "objective": {
+    "en": "Describe your symptoms to a pharmacist in detail, answer her questions and ask what to take and when to see a doctor.",
+    "fr": "Décrire tes symptômes en détail à une pharmacienne, répondre à ses questions et demander quoi prendre et quand voir un médecin.",
+    "de": "Einer Apothekerin deine Symptome genau beschreiben, ihre Fragen beantworten und fragen, was du nehmen kannst und wann du zum Arzt gehen sollst."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:20:52.736Z",
+    "inputHashes": { "outline": "f944214c709ce4f16ad1b929e0b73e607be3a3193110f8a92019e3173d0420a0" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A customer describes his symptoms to the pharmacist and asks what he can take.",
+    "fr": "Un client décrit ses symptômes à la pharmacienne et demande ce qu’il peut prendre.",
+    "de": "Ein Kunde beschreibt der Apothekerin seine Symptome und fragt, was er nehmen kann."
+  },
+  "coverageNotes": {
+    "en": "Describing symptoms in detail (I’ve been getting, It’s worse), asking what to do (Is there anything I can take for, How often should I take, Should I see a doctor) and understanding the pharmacist’s questions (How long have you had, Are you taking any other medicine?).",
+    "fr": "Décrire ses symptômes en détail (I’ve been getting, It’s worse), demander quoi faire (Is there anything I can take for, How often should I take, Should I see a doctor) et comprendre les questions de la pharmacienne (How long have you had, Are you taking any other medicine?).",
+    "de": "Symptome genau beschreiben (I’ve been getting, It’s worse), fragen, was man tun soll (Is there anything I can take for, How often should I take, Should I see a doctor), und die Fragen der Apothekerin verstehen (How long have you had, Are you taking any other medicine?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Present perfect continuous: I’ve been waiting",
+      "fr": "Le present perfect continuous : I’ve been waiting",
+      "de": "Present perfect continuous: I’ve been waiting"
+    },
+    { "en": "Should for advice", "fr": "Should pour les conseils", "de": "Should für Ratschläge" }
+  ],
+  "roles": [
+    {
+      "id": "pharmacist",
+      "label": "the pharmacist",
+      "translation": { "fr": "la pharmacienne", "de": "die Apothekerin" }
+    },
+    {
+      "id": "customer",
+      "label": "the customer",
+      "translation": { "fr": "le client", "de": "der Kunde" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ive-been-getting",
+      "text": "I’ve been getting",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Depuis quelque temps, j’ai"],
+        "de": ["Seit einiger Zeit habe ich immer wieder"]
+      },
+      "explanation": {
+        "en": "For a symptom that started recently and keeps coming back: I’ve been getting + headaches, stomach aches…",
+        "fr": "Pour un symptôme récent qui revient sans cesse : I’ve been getting + headaches, stomach aches…",
+        "de": "Für ein Symptom, das vor Kurzem begonnen hat und immer wiederkommt: I’ve been getting + headaches, stomach aches…"
+      },
+      "example": {
+        "text": "I’ve been getting headaches all week.",
+        "translation": {
+          "fr": "J’ai des maux de tête depuis le début de la semaine.",
+          "de": "Ich habe schon die ganze Woche immer wieder Kopfschmerzen."
+        }
+      }
+    },
+    {
+      "id": "its-worse",
+      "text": "It’s worse",
+      "openEnd": true,
+      "translations": { "fr": ["C’est pire"], "de": ["Es ist schlimmer"] },
+      "explanation": {
+        "en": "Says when a symptom is stronger: It’s worse + in the morning, at night, when I…",
+        "fr": "Pour dire quand un symptôme est plus fort : It’s worse + in the morning, at night, when I…",
+        "de": "Sagt, wann ein Symptom stärker ist: It’s worse + in the morning, at night, when I…"
+      },
+      "example": {
+        "text": "It’s worse in the morning.",
+        "translation": { "fr": "C’est pire le matin.", "de": "Morgens ist es schlimmer." }
+      }
+    },
+    {
+      "id": "is-there-anything",
+      "text": "Is there anything I can take for",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Est-ce que je peux prendre quelque chose contre"],
+        "de": ["Gibt es etwas, das ich nehmen kann gegen"]
+      },
+      "explanation": {
+        "en": "A polite way to ask for a medicine. After for, name the problem or say it.",
+        "fr": "Une façon polie de demander un médicament. Après for, nomme le problème ou dis it.",
+        "de": "Eine höfliche Art, nach einem Medikament zu fragen. Nach for nennst du das Problem oder sagst it."
+      },
+      "example": {
+        "text": "Is there anything I can take for it?",
+        "translation": {
+          "fr": "Est-ce que je peux prendre quelque chose contre ça ?",
+          "de": "Gibt es etwas, das ich dagegen nehmen kann?"
+        }
+      }
+    },
+    {
+      "id": "how-long",
+      "text": "How long have you had",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Depuis combien de temps avez-vous"],
+        "de": ["Wie lange haben Sie schon"]
+      },
+      "explanation": {
+        "en": "The pharmacist asks when the problem started. Answer with for or since: For two days.",
+        "fr": "La pharmacienne demande quand le problème a commencé. Réponds avec for ou since : For two days.",
+        "de": "Die Apothekerin fragt, seit wann du das Problem hast. Antworte mit for oder since: For two days."
+      },
+      "example": {
+        "text": "How long have you had this pain?",
+        "translation": {
+          "fr": "Depuis combien de temps avez-vous cette douleur ?",
+          "de": "Wie lange haben Sie diese Schmerzen schon?"
+        }
+      }
+    },
+    {
+      "id": "other-medicine",
+      "text": "Are you taking any other medicine?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Prenez-vous d’autres médicaments ?"],
+        "de": ["Nehmen Sie noch andere Medikamente?"]
+      },
+      "explanation": {
+        "en": "A safety question from the pharmacist: some medicines do not go well together.",
+        "fr": "Une question de sécurité de la pharmacienne : certains médicaments ne vont pas bien ensemble.",
+        "de": "Eine Sicherheitsfrage der Apothekerin: Manche Medikamente vertragen sich nicht miteinander."
+      },
+      "example": {
+        "text": "Before I give you these, are you taking any other medicine?",
+        "translation": {
+          "fr": "Avant que je vous donne ceux-ci, prenez-vous d’autres médicaments ?",
+          "de": "Bevor ich Ihnen diese gebe: Nehmen Sie noch andere Medikamente?"
+        }
+      }
+    },
+    {
+      "id": "how-often",
+      "text": "How often should I take",
+      "openEnd": true,
+      "translations": {
+        "fr": ["À quelle fréquence dois-je prendre"],
+        "de": ["Wie oft soll ich nehmen"]
+      },
+      "explanation": {
+        "en": "Asks how many times to take a medicine. The answer can be twice a day or every six hours.",
+        "fr": "Pour demander combien de fois prendre un médicament. La réponse peut être twice a day ou every six hours.",
+        "de": "Fragt, wie oft man ein Medikament nehmen soll. Die Antwort kann twice a day oder every six hours sein."
+      },
+      "example": {
+        "text": "How often should I take this medicine?",
+        "translation": {
+          "fr": "À quelle fréquence dois-je prendre ce médicament ?",
+          "de": "Wie oft soll ich dieses Medikament nehmen?"
+        }
+      }
+    },
+    {
+      "id": "see-a-doctor",
+      "text": "Should I see a doctor",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Est-ce que je dois voir un médecin"],
+        "de": ["Soll ich zum Arzt gehen"]
+      },
+      "explanation": {
+        "en": "Asks for advice about the next step. You can add if + present simple: if it gets worse.",
+        "fr": "Pour demander conseil sur la suite. Tu peux ajouter if + présent simple : if it gets worse.",
+        "de": "Fragt um Rat für den nächsten Schritt. Du kannst if + Present simple ergänzen: if it gets worse."
+      },
+      "example": {
+        "text": "Should I see a doctor if I don’t feel better?",
+        "translation": {
+          "fr": "Est-ce que je dois voir un médecin si je ne me sens pas mieux ?",
+          "de": "Soll ich zum Arzt gehen, wenn es mir nicht besser geht?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "painkiller",
+      "term": "painkiller",
+      "teachingForm": "painkiller",
+      "translations": { "fr": ["antidouleur", "analgésique"], "de": ["Schmerzmittel"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A medicine that stops or reduces pain.",
+        "fr": "Un médicament qui supprime ou réduit la douleur.",
+        "de": "Ein Medikament, das Schmerzen stoppt oder lindert."
+      },
+      "example": {
+        "text": "This painkiller works quickly.",
+        "translation": {
+          "fr": "Cet antidouleur agit vite.",
+          "de": "Dieses Schmerzmittel wirkt schnell."
+        }
+      }
+    },
+    {
+      "id": "side-effect",
+      "term": "side effect",
+      "teachingForm": "side effect",
+      "translations": { "fr": ["effet secondaire", "effet indésirable"], "de": ["Nebenwirkung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "An unwanted effect of a medicine, such as feeling sick.",
+        "fr": "Un effet non voulu d’un médicament, comme la nausée.",
+        "de": "Eine unerwünschte Wirkung eines Medikaments, zum Beispiel Übelkeit."
+      },
+      "example": {
+        "text": "Does this medicine have any side effects?",
+        "translation": {
+          "fr": "Est-ce que ce médicament a des effets secondaires ?",
+          "de": "Hat dieses Medikament Nebenwirkungen?"
+        }
+      }
+    },
+    {
+      "id": "prescription",
+      "term": "prescription",
+      "teachingForm": "prescription",
+      "translations": { "fr": ["ordonnance"], "de": ["Rezept (vom Arzt)"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A doctor’s written order for a medicine. A recipe is for cooking.",
+        "fr": "Le document du médecin pour obtenir un médicament.",
+        "de": "Die Verordnung des Arztes für ein Medikament. Ein Kochrezept heißt recipe."
+      },
+      "example": {
+        "text": "You need a prescription for these tablets.",
+        "translation": {
+          "fr": "Il vous faut une ordonnance pour ces comprimés.",
+          "de": "Für diese Tabletten brauchen Sie ein Rezept."
+        }
+      }
+    },
+    {
+      "id": "drowsy",
+      "term": "drowsy",
+      "teachingForm": "drowsy",
+      "translations": { "fr": ["somnolent"], "de": ["schläfrig"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Sleepy, often because of a medicine.",
+        "fr": "Qui a envie de dormir, souvent à cause d’un médicament.",
+        "de": "Müde und dem Schlaf nahe, oft wegen eines Medikaments."
+      },
+      "example": {
+        "text": "These tablets can make you drowsy.",
+        "translation": {
+          "fr": "Ces comprimés peuvent vous rendre somnolent.",
+          "de": "Diese Tabletten können Sie schläfrig machen."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

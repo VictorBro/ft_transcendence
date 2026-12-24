@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-for-clarification",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander des précisions",
+  "objective": {
+    "en": "Ask a teacher to explain a word, give an example or clarify an instruction, and check that you have understood.",
+    "fr": "Demander à un professeur d’expliquer un mot, de donner un exemple ou de préciser une consigne, et vérifier que tu as bien compris.",
+    "de": "Eine Lehrkraft bitten, ein Wort zu erklären, ein Beispiel zu geben oder eine Anweisung zu präzisieren, und prüfen, ob du alles richtig verstanden hast."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:20:08.559Z",
+    "inputHashes": { "outline": "06a5d867ee0c9df7aa1464722640e84ea2967ba1e7c16916f204cdbf04b3e691" }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "situation": {
+    "en": "In class, a student asks his teacher to clarify the work she has set.",
+    "fr": "En cours, un étudiant demande à sa professeure de préciser le travail à faire.",
+    "de": "Im Unterricht bittet ein Student seine Dozentin, die Aufgabe genauer zu erklären."
+  },
+  "coverageNotes": {
+    "en": "Asking what a word means in context (Qu’est-ce que vous entendez par… ?), asking for an example (Vous pourriez donner un exemple ?), checking by rephrasing (Si je comprends bien…), asking for more detail (C’est-à-dire ?), saying that something is unclear, and asking what an instruction means in practice.",
+    "fr": "Faire préciser le sens d’un mot (Qu’est-ce que vous entendez par… ?), demander un exemple (Vous pourriez donner un exemple ?), vérifier en reformulant (Si je comprends bien…), demander plus de détails (C’est-à-dire ?), dire que quelque chose n’est pas clair et demander ce qu’une consigne veut dire en pratique.",
+    "de": "Nach der gemeinten Bedeutung fragen (Qu’est-ce que vous entendez par… ?), um ein Beispiel bitten (Vous pourriez donner un exemple ?), durch Umformulieren nachprüfen (Si je comprends bien…), nach Einzelheiten fragen (C’est-à-dire ?), sagen, dass etwas unklar ist, und fragen, was eine Anweisung praktisch bedeutet."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "professeure",
+      "label": "la professeure",
+      "translation": { "en": "the teacher", "de": "die Dozentin" }
+    },
+    {
+      "id": "etudiant",
+      "label": "l’étudiant",
+      "translation": { "en": "the student", "de": "der Student" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "entendez-par",
+      "text": "Qu’est-ce que vous entendez par",
+      "openEnd": true,
+      "translations": {
+        "en": ["What do you mean by"],
+        "de": ["Was verstehen Sie unter", "Was meinen Sie mit"]
+      },
+      "explanation": {
+        "en": "Asks what the other person means by a word they have just used. Here entendre means “to mean”, not “to hear”. Polite (vous).",
+        "fr": "Pour demander le sens que l’autre donne à un mot. Ici, entendre signifie « vouloir dire ». Forme polie (vous).",
+        "de": "Fragt, was die andere Person mit einem Wort meint. Hier bedeutet entendre „meinen“, nicht „hören“. Höflich (vous)."
+      },
+      "example": {
+        "text": "Qu’est-ce que vous entendez par « source fiable » ?",
+        "translation": {
+          "en": "What do you mean by “reliable source”?",
+          "de": "Was verstehen Sie unter einer „zuverlässigen Quelle“?"
+        }
+      }
+    },
+    {
+      "id": "donner-exemple",
+      "text": "Vous pourriez donner un exemple ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could you give an example?"],
+        "de": ["Könnten Sie ein Beispiel geben?"]
+      },
+      "explanation": {
+        "en": "A polite request when an explanation is too abstract. The conditional pourriez softens it (vous).",
+        "fr": "Une demande polie quand une explication est trop abstraite. Le conditionnel pourriez l’adoucit (vous).",
+        "de": "Eine höfliche Bitte, wenn eine Erklärung zu abstrakt ist. Der Konditional pourriez macht sie freundlicher (vous)."
+      },
+      "example": {
+        "text": "Je ne suis pas sûr de comprendre. Vous pourriez donner un exemple ?",
+        "translation": {
+          "en": "I’m not sure I understand. Could you give an example?",
+          "de": "Ich bin nicht sicher, ob ich das verstehe. Könnten Sie ein Beispiel geben?"
+        }
+      }
+    },
+    {
+      "id": "si-je-comprends",
+      "text": "Si je comprends bien",
+      "openEnd": true,
+      "translations": {
+        "en": ["If I understand correctly", "If I’ve understood correctly"],
+        "de": ["Wenn ich das richtig verstehe", "Wenn ich richtig verstehe"]
+      },
+      "explanation": {
+        "en": "Introduces your own version of what you heard, so that the other person can confirm or correct it.",
+        "fr": "Introduit ta reformulation : l’autre personne peut alors confirmer ou corriger.",
+        "de": "Leitet deine eigene Formulierung ein: Die andere Person kann sie dann bestätigen oder korrigieren."
+      },
+      "example": {
+        "text": "Si je comprends bien, l’exposé dure dix minutes.",
+        "translation": {
+          "en": "If I understand correctly, the presentation lasts ten minutes.",
+          "de": "Wenn ich das richtig verstehe, dauert das Referat zehn Minuten."
+        }
+      }
+    },
+    {
+      "id": "cest-a-dire",
+      "text": "C’est-à-dire ?",
+      "openEnd": false,
+      "translations": { "en": ["Meaning?", "Which means?"], "de": ["Das heißt?"] },
+      "explanation": {
+        "en": "A short question that asks the other person to say more about what they have just said.",
+        "fr": "Une question courte pour demander à l’autre d’expliquer ce qu’il vient de dire.",
+        "de": "Eine kurze Frage, mit der du um eine genauere Erklärung des eben Gesagten bittest."
+      },
+      "example": {
+        "text": "Un travail plus personnel ? C’est-à-dire ?",
+        "translation": {
+          "en": "A more personal piece of work? Meaning?",
+          "de": "Eine persönlichere Arbeit? Das heißt?"
+        }
+      }
+    },
+    {
+      "id": "pas-clair",
+      "text": "Ce n’est pas clair pour moi.",
+      "openEnd": false,
+      "translations": { "en": ["It’s not clear to me."], "de": ["Das ist mir nicht klar."] },
+      "explanation": {
+        "en": "Says that you have not understood, without blaming the other person. After ce, clair stays masculine.",
+        "fr": "Pour dire que tu n’as pas compris, sans critiquer l’autre. Après ce, clair reste au masculin.",
+        "de": "Sagt, dass du etwas nicht verstanden hast, ohne die andere Person zu kritisieren. Nach ce bleibt clair maskulin."
+      },
+      "example": {
+        "text": "Excusez-moi, ce n’est pas clair pour moi.",
+        "translation": {
+          "en": "Excuse me, it’s not clear to me.",
+          "de": "Entschuldigung, das ist mir nicht klar."
+        }
+      }
+    },
+    {
+      "id": "concretement",
+      "text": "Concrètement, qu’est-ce qu’on doit faire ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["In practical terms, what do we have to do?"],
+        "de": ["Was müssen wir konkret tun?"]
+      },
+      "explanation": {
+        "en": "Asks which practical steps an instruction involves. On means “we” here.",
+        "fr": "Pour demander les actions précises qu’une consigne demande. Ici, on signifie « nous ».",
+        "de": "Fragt, welche praktischen Schritte eine Anweisung verlangt. On bedeutet hier „wir“."
+      },
+      "example": {
+        "text": "Le projet commence lundi. Concrètement, qu’est-ce qu’on doit faire ?",
+        "translation": {
+          "en": "The project starts on Monday. In practical terms, what do we have to do?",
+          "de": "Das Projekt beginnt am Montag. Was müssen wir konkret tun?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "expose",
+      "term": "exposé",
+      "teachingForm": "un exposé",
+      "translations": { "en": ["oral presentation", "presentation"], "de": ["Referat"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a talk that a student gives in class.",
+        "fr": "Nom masculin : une présentation orale faite en classe.",
+        "de": "Maskulines Nomen: ein Vortrag, den man im Unterricht hält."
+      },
+      "example": {
+        "text": "Mon exposé dure dix minutes.",
+        "translation": {
+          "en": "My presentation lasts ten minutes.",
+          "de": "Mein Referat dauert zehn Minuten."
+        }
+      }
+    },
+    {
+      "id": "plan",
+      "term": "plan",
+      "teachingForm": "un plan",
+      "translations": { "en": ["outline"], "de": ["Gliederung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: here, the ordered list of the parts of a text or talk.",
+        "fr": "Nom masculin : ici, la liste ordonnée des parties d’un texte ou d’un exposé.",
+        "de": "Maskulines Nomen: hier die geordnete Liste der Teile eines Textes oder Referats."
+      },
+      "example": {
+        "text": "Le plan a trois parties.",
+        "translation": {
+          "en": "The outline has three parts.",
+          "de": "Die Gliederung hat drei Teile."
+        }
+      }
+    },
+    {
+      "id": "consigne",
+      "term": "consigne",
+      "teachingForm": "une consigne",
+      "translations": { "en": ["instruction"], "de": ["Arbeitsanweisung", "Anweisung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the text that says what to do in an exercise.",
+        "fr": "Nom féminin : le texte qui dit ce qu’il faut faire dans un exercice.",
+        "de": "Feminines Nomen: der Text, der sagt, was in einer Übung zu tun ist."
+      },
+      "example": {
+        "text": "Lis bien la consigne avant de commencer.",
+        "translation": {
+          "en": "Read the instruction carefully before you start.",
+          "de": "Lies die Arbeitsanweisung genau, bevor du anfängst."
+        }
+      }
+    },
+    {
+      "id": "notion",
+      "term": "notion",
+      "teachingForm": "une notion",
+      "translations": { "en": ["concept"], "de": ["Begriff"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a general idea studied in a subject.",
+        "fr": "Nom féminin : une idée générale qu’on étudie dans une matière.",
+        "de": "Feminines Nomen: eine allgemeine Idee, mit der man sich in einem Fach beschäftigt."
+      },
+      "example": {
+        "text": "La liberté est une notion difficile à définir.",
+        "translation": {
+          "en": "Freedom is a difficult concept to define.",
+          "de": "Freiheit ist ein schwer zu definierender Begriff."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

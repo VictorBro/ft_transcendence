@@ -1,0 +1,1662 @@
+{
+  "schemaVersion": 2,
+  "id": "en-telling-someone-about-a-film",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Telling someone about a film",
+  "objective": {
+    "en": "Sum up the story of a film or a book, say where it is set and what you thought of it, and recommend it.",
+    "fr": "Résumer l’histoire d’un film ou d’un livre, dire où elle se passe et ce que tu en as pensé, et le recommander.",
+    "de": "Die Geschichte eines Films oder Buchs zusammenfassen, sagen, wo sie spielt und wie du sie fandest, und eine Empfehlung geben."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:26:48.193Z",
+    "inputHashes": {
+      "outline": "dcd80f6950c8f7719ce29399a1d40e3df622399e2f5f1e80688ace8463652ff4",
+      "brief": "0f597614342e7a5b6bba9a7e95d44941c0cbf07060c132c17ffff49b01690fc6"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["acting", "ending", "main-character", "soundtrack", "twist"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "whats-it-about",
+                "its-about",
+                "its-set-in",
+                "its-based-on",
+                "what-did-you-think",
+                "acting-superb",
+                "i-found-it",
+                "id-recommend"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "leo",
+                  "text": "Did you do anything nice last night, Hannah?",
+                  "translation": {
+                    "fr": "Tu as fait quelque chose de sympa hier soir, Hannah ?",
+                    "de": "Hast du gestern Abend etwas Schönes gemacht, Hannah?"
+                  },
+                  "note": {
+                    "en": "A friendly way to start a conversation.",
+                    "fr": "Une façon sympathique de commencer une conversation.",
+                    "de": "Ein freundlicher Einstieg in ein Gespräch."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "hannah",
+                  "text": "Yes, I went to the cinema. I saw a film called The Last Ferry.",
+                  "translation": {
+                    "fr": "Oui, je suis allée au cinéma. J’ai vu un film qui s’appelle The Last Ferry.",
+                    "de": "Ja, ich war im Kino. Ich habe einen Film namens The Last Ferry gesehen."
+                  },
+                  "note": {
+                    "en": "A film called + title introduces a film the other person may not know.",
+                    "fr": "A film called + le titre présente un film que l’autre ne connaît peut-être pas.",
+                    "de": "Mit a film called + Titel stellst du einen Film vor, den der andere vielleicht nicht kennt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "leo",
+                  "text": "I don’t know that one. What’s it about?",
+                  "translation": {
+                    "fr": "Je ne le connais pas. Ça parle de quoi ?",
+                    "de": "Den kenne ich nicht. Worum geht es?"
+                  },
+                  "note": {
+                    "en": "Leo asks for the story. That one means that film.",
+                    "fr": "Leo demande l’histoire. That one veut dire ce film-là.",
+                    "de": "Leo fragt nach der Geschichte. That one bedeutet dieser Film."
+                  },
+                  "expressionIds": ["whats-it-about"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "hannah",
+                  "text": "It’s about a woman who goes back to her home town to look for her brother.",
+                  "translation": {
+                    "fr": "Ça parle d’une femme qui retourne dans sa ville natale pour chercher son frère.",
+                    "de": "Es geht um eine Frau, die in ihre Heimatstadt zurückkehrt, um ihren Bruder zu suchen."
+                  },
+                  "note": {
+                    "en": "The story of a film is usually told in the present: goes back.",
+                    "fr": "On raconte en général l’histoire d’un film au présent : goes back.",
+                    "de": "Die Handlung eines Films erzählt man meist im Präsens: goes back."
+                  },
+                  "expressionIds": ["its-about"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "leo",
+                  "text": "That sounds interesting. Where does it take place?",
+                  "translation": {
+                    "fr": "Ça a l’air intéressant. Où est-ce que ça se passe ?",
+                    "de": "Das klingt interessant. Wo spielt er?"
+                  },
+                  "note": {
+                    "en": "Take place means happen.",
+                    "fr": "Take place veut dire se passer.",
+                    "de": "Take place bedeutet stattfinden oder spielen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "hannah",
+                  "text": "It’s set in Glasgow in the 1980s. It’s based on a true story.",
+                  "translation": {
+                    "fr": "Ça se passe à Glasgow dans les années 1980. C’est tiré d’une histoire vraie.",
+                    "de": "Er spielt in Glasgow in den 1980er-Jahren. Er basiert auf einer wahren Geschichte."
+                  },
+                  "note": {
+                    "en": "Set in gives the place and the time; based on says where the story comes from.",
+                    "fr": "Set in donne le lieu et l’époque ; based on dit d’où vient l’histoire.",
+                    "de": "Set in nennt Ort und Zeit; based on sagt, woher die Geschichte kommt."
+                  },
+                  "expressionIds": ["its-set-in", "its-based-on"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "leo",
+                  "text": "And what did you think of it?",
+                  "translation": {
+                    "fr": "Et qu’est-ce que tu en as pensé ?",
+                    "de": "Und wie fandest du ihn?"
+                  },
+                  "note": {
+                    "en": "After the story, Leo asks for her opinion.",
+                    "fr": "Après l’histoire, Leo demande son avis.",
+                    "de": "Nach der Geschichte fragt Leo nach ihrer Meinung."
+                  },
+                  "expressionIds": ["what-did-you-think"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "hannah",
+                  "text": "I loved it. The acting was superb, and the soundtrack was great too.",
+                  "translation": {
+                    "fr": "J’ai adoré. Le jeu des acteurs était superbe, et la bande originale était géniale aussi.",
+                    "de": "Ich fand ihn toll. Die schauspielerische Leistung war hervorragend, und die Filmmusik war auch großartig."
+                  },
+                  "note": {
+                    "en": "Give a general opinion first, then details.",
+                    "fr": "Donne d’abord ton avis général, puis des détails.",
+                    "de": "Sag erst deine allgemeine Meinung, dann Einzelheiten."
+                  },
+                  "expressionIds": ["acting-superb"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "leo",
+                  "text": "Was there anything you didn’t like?",
+                  "translation": {
+                    "fr": "Il y a quelque chose que tu n’as pas aimé ?",
+                    "de": "Gab es etwas, das dir nicht gefallen hat?"
+                  },
+                  "note": {
+                    "en": "A good question to keep the conversation going.",
+                    "fr": "Une bonne question pour continuer la conversation.",
+                    "de": "Eine gute Frage, um das Gespräch fortzusetzen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "hannah",
+                  "text": "I found it a bit slow at the beginning, but there’s a clever twist.",
+                  "translation": {
+                    "fr": "Je l’ai trouvé un peu lent au début, mais il y a un rebondissement astucieux.",
+                    "de": "Ich fand ihn am Anfang etwas langsam, aber es gibt eine clevere überraschende Wendung."
+                  },
+                  "note": {
+                    "en": "A bit makes a criticism softer.",
+                    "fr": "A bit adoucit une critique.",
+                    "de": "A bit macht eine Kritik milder."
+                  },
+                  "expressionIds": ["i-found-it"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "leo",
+                  "text": "Don’t tell me the ending! Should I go and see it?",
+                  "translation": {
+                    "fr": "Ne me raconte pas la fin ! Est-ce que je devrais aller le voir ?",
+                    "de": "Verrate mir nicht das Ende! Soll ich ihn mir ansehen?"
+                  },
+                  "note": {
+                    "en": "Leo does not want to know how the film finishes.",
+                    "fr": "Leo ne veut pas savoir comment le film se termine.",
+                    "de": "Leo möchte nicht wissen, wie der Film ausgeht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "hannah",
+                  "text": "Yes, I’d definitely recommend it. It’s on until Sunday.",
+                  "translation": {
+                    "fr": "Oui, je le recommanderais sans hésiter. Il passe jusqu’à dimanche.",
+                    "de": "Ja, ich würde ihn auf jeden Fall empfehlen. Er läuft noch bis Sonntag."
+                  },
+                  "note": {
+                    "en": "It’s on means the cinema is showing it.",
+                    "fr": "It’s on veut dire que le film passe au cinéma.",
+                    "de": "It’s on bedeutet, dass der Film im Kino läuft."
+                  },
+                  "expressionIds": ["id-recommend"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "whats-it-about",
+                  "answerExplanation": {
+                    "en": "A question about the story, with about at the end.",
+                    "fr": "Une question sur l’histoire, avec about à la fin.",
+                    "de": "Eine Frage nach der Geschichte, mit about am Ende."
+                  }
+                },
+                {
+                  "id": "its-about",
+                  "answerExplanation": {
+                    "en": "Introduces the person or the subject of the story.",
+                    "fr": "Introduit la personne ou le sujet de l’histoire.",
+                    "de": "Führt die Person oder das Thema der Geschichte ein."
+                  }
+                },
+                {
+                  "id": "its-set-in",
+                  "answerExplanation": {
+                    "en": "Gives the place or the period of the story.",
+                    "fr": "Donne le lieu ou l’époque de l’histoire.",
+                    "de": "Nennt den Ort oder die Zeit der Geschichte."
+                  }
+                },
+                {
+                  "id": "its-based-on",
+                  "answerExplanation": {
+                    "en": "Says where the story comes from, such as a novel.",
+                    "fr": "Dit d’où vient l’histoire, par exemple d’un roman.",
+                    "de": "Sagt, woher die Geschichte kommt, zum Beispiel aus einem Roman."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "what-did-you-think",
+                  "answerExplanation": {
+                    "en": "Asks for an opinion, in the past: did you think.",
+                    "fr": "Demande un avis, au passé : did you think.",
+                    "de": "Fragt nach einer Meinung, in der Vergangenheit: did you think."
+                  }
+                },
+                {
+                  "id": "acting-superb",
+                  "answerExplanation": {
+                    "en": "Praises the way the actors played.",
+                    "fr": "Un compliment sur la façon de jouer des acteurs.",
+                    "de": "Lobt die Leistung der Schauspieler."
+                  }
+                },
+                {
+                  "id": "i-found-it",
+                  "answerExplanation": {
+                    "en": "Found is the past of find; an adjective follows.",
+                    "fr": "Found est le passé de find ; un adjectif suit.",
+                    "de": "Found ist die Vergangenheit von find; danach folgt ein Adjektiv."
+                  }
+                },
+                {
+                  "id": "id-recommend",
+                  "answerExplanation": {
+                    "en": "Tells someone that the film or book is a good choice.",
+                    "fr": "Dit à quelqu’un que le film ou le livre est un bon choix.",
+                    "de": "Sagt jemandem, dass der Film oder das Buch eine gute Wahl ist."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "acting",
+                  "answerExplanation": {
+                    "en": "The way the actors play their roles.",
+                    "fr": "La façon dont les acteurs jouent leur rôle.",
+                    "de": "Die Art, wie die Schauspieler ihre Rollen spielen."
+                  }
+                },
+                {
+                  "id": "ending",
+                  "answerExplanation": {
+                    "en": "The way a story finishes.",
+                    "fr": "La façon dont une histoire se termine.",
+                    "de": "Die Art, wie eine Geschichte endet."
+                  }
+                },
+                {
+                  "id": "main-character",
+                  "answerExplanation": {
+                    "en": "The most important person in the story.",
+                    "fr": "La personne la plus importante de l’histoire.",
+                    "de": "Die wichtigste Person der Geschichte."
+                  }
+                },
+                {
+                  "id": "soundtrack",
+                  "answerExplanation": {
+                    "en": "The music of a film.",
+                    "fr": "La musique d’un film.",
+                    "de": "Die Musik eines Films."
+                  }
+                },
+                {
+                  "id": "twist",
+                  "answerExplanation": {
+                    "en": "A sudden change you did not expect.",
+                    "fr": "Un changement soudain que tu n’attendais pas.",
+                    "de": "Eine plötzliche Änderung, die du nicht erwartet hast."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "whats-it-about",
+              "context": { "roleId": "hannah", "text": "I’m reading a book called Cold Harbour." },
+              "roleId": "leo",
+              "before": "I’ve never heard of it.",
+              "after": "Is it a love story?",
+              "choiceExpressionIds": [
+                "whats-it-about",
+                "its-based-on",
+                "acting-superb",
+                "id-recommend"
+              ],
+              "answerExplanation": {
+                "en": "Leo does not know the book, so he asks about the story.",
+                "fr": "Leo ne connaît pas le livre, donc il demande l’histoire.",
+                "de": "Leo kennt das Buch nicht, also fragt er nach der Geschichte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "its-set-in",
+              "context": { "roleId": "leo", "text": "When and where does the story take place?" },
+              "roleId": "hannah",
+              "before": "",
+              "after": "the 1920s, on a small island.",
+              "choiceExpressionIds": ["its-set-in", "its-about", "its-based-on", "i-found-it"],
+              "answerExplanation": {
+                "en": "The question is when and where, so the answer is It’s set in.",
+                "fr": "La question porte sur l’époque et le lieu, donc la réponse est It’s set in.",
+                "de": "Die Frage ist wann und wo, also passt It’s set in."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "its-about",
+              "context": { "roleId": "leo", "text": "What’s the story?" },
+              "roleId": "hannah",
+              "before": "",
+              "after": "two sisters who open a café together.",
+              "choiceExpressionIds": ["its-about", "its-set-in", "i-found-it", "whats-it-about"],
+              "answerExplanation": {
+                "en": "It’s about introduces the people in the story.",
+                "fr": "It’s about introduit les personnages de l’histoire.",
+                "de": "It’s about führt die Personen der Geschichte ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "its-based-on",
+              "context": { "roleId": "leo", "text": "Is it a true story?" },
+              "roleId": "hannah",
+              "before": "No.",
+              "after": "a novel by a Scottish writer.",
+              "choiceExpressionIds": ["its-based-on", "its-set-in", "i-found-it", "acting-superb"],
+              "answerExplanation": {
+                "en": "The story comes from a novel: It’s based on.",
+                "fr": "L’histoire vient d’un roman : It’s based on.",
+                "de": "Die Geschichte stammt aus einem Roman: It’s based on."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "what-did-you-think",
+              "context": {
+                "roleId": "hannah",
+                "text": "I finally saw that film about the two sisters."
+              },
+              "roleId": "leo",
+              "before": "I know the story, but I haven’t seen it yet.",
+              "after": "",
+              "choiceExpressionIds": [
+                "what-did-you-think",
+                "whats-it-about",
+                "acting-superb",
+                "id-recommend"
+              ],
+              "answerExplanation": {
+                "en": "Leo knows the story but has not seen the film, so he asks for her opinion.",
+                "fr": "Leo connaît l’histoire mais n’a pas vu le film, donc il demande son avis à Hannah.",
+                "de": "Leo kennt die Geschichte, hat den Film aber nicht gesehen. Also fragt er Hannah nach ihrer Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "acting-superb",
+              "context": { "roleId": "leo", "text": "Were the actors any good?" },
+              "roleId": "hannah",
+              "before": "Yes!",
+              "after": "I believed every word they said.",
+              "choiceExpressionIds": [
+                "acting-superb",
+                "its-about",
+                "i-found-it",
+                "what-did-you-think"
+              ],
+              "answerExplanation": {
+                "en": "The question is about the actors, so she praises the acting.",
+                "fr": "La question porte sur les acteurs, donc elle parle de leur jeu.",
+                "de": "Die Frage betrifft die Schauspieler, also lobt sie ihre Leistung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "i-found-it",
+              "context": { "roleId": "leo", "text": "Did you enjoy the film?" },
+              "roleId": "hannah",
+              "before": "",
+              "after": "a bit slow, but the ending was great.",
+              "choiceExpressionIds": ["i-found-it", "its-about", "its-set-in", "its-based-on"],
+              "answerExplanation": {
+                "en": "An adjective follows (slow), so she gives her opinion with I found it.",
+                "fr": "Un adjectif suit (slow), donc elle donne son avis avec I found it.",
+                "de": "Es folgt ein Adjektiv (slow), also sagt sie ihre Meinung mit I found it."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "id-recommend",
+              "context": { "roleId": "leo", "text": "Is it a good film for my parents?" },
+              "roleId": "hannah",
+              "before": "Yes,",
+              "after": "They’ll love it.",
+              "choiceExpressionIds": [
+                "id-recommend",
+                "its-set-in",
+                "what-did-you-think",
+                "whats-it-about"
+              ],
+              "answerExplanation": {
+                "en": "She says yes and recommends the film.",
+                "fr": "Elle dit oui et recommande le film.",
+                "de": "Sie sagt Ja und empfiehlt den Film."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "whats-it-about",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "So" },
+                { "tokenId": "t2", "text": "what’s" },
+                { "tokenId": "t3", "text": "it" },
+                { "tokenId": "t4", "text": "about" },
+                { "tokenId": "t5", "text": "exactly?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "About comes after it, not before what.",
+                "fr": "About vient après it, et non avant what.",
+                "de": "About steht nach it, nicht vor what."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "its-about",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "about" },
+                { "tokenId": "t3", "text": "a man" },
+                { "tokenId": "t4", "text": "who" },
+                { "tokenId": "t5", "text": "loses" },
+                { "tokenId": "t6", "text": "his memory." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the person, then who + what happens.",
+                "fr": "D’abord la personne, puis who + ce qui se passe.",
+                "de": "Erst die Person, dann who + was passiert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "its-set-in",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "set" },
+                { "tokenId": "t3", "text": "in" },
+                { "tokenId": "t4", "text": "a small town" },
+                { "tokenId": "t5", "text": "near the sea." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "It’s set in comes first, then the place.",
+                "fr": "It’s set in vient d’abord, puis le lieu.",
+                "de": "Zuerst It’s set in, dann der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "its-based-on",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "based" },
+                { "tokenId": "t3", "text": "on" },
+                { "tokenId": "t4", "text": "a book" },
+                { "tokenId": "t5", "text": "by" },
+                { "tokenId": "t6", "text": "a French writer." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Based on + the book, then by + the writer.",
+                "fr": "Based on + le livre, puis by + l’écrivain.",
+                "de": "Based on + das Buch, dann by + der Autor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "what-did-you-think",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "did" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "think" },
+                { "tokenId": "t5", "text": "of" },
+                { "tokenId": "t6", "text": "it" },
+                { "tokenId": "t7", "text": "in the end?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Question word + did + subject + verb: What did you think.",
+                "fr": "Mot interrogatif + did + sujet + verbe : What did you think.",
+                "de": "Fragewort + did + Subjekt + Verb: What did you think."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "acting-superb",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The" },
+                { "tokenId": "t2", "text": "acting" },
+                { "tokenId": "t3", "text": "was" },
+                { "tokenId": "t4", "text": "superb" },
+                { "tokenId": "t5", "text": "from start" },
+                { "tokenId": "t6", "text": "to finish." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "From start to finish means during the whole film and comes at the end.",
+                "fr": "From start to finish veut dire du début à la fin et se place à la fin.",
+                "de": "From start to finish bedeutet von Anfang bis Ende und steht am Schluss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "i-found-it",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "found" },
+                { "tokenId": "t3", "text": "it" },
+                { "tokenId": "t4", "text": "hard" },
+                { "tokenId": "t5", "text": "to" },
+                { "tokenId": "t6", "text": "follow" },
+                { "tokenId": "t7", "text": "at times." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "I found it + adjective: hard to follow means difficult to understand.",
+                "fr": "I found it + adjectif : hard to follow veut dire difficile à suivre.",
+                "de": "I found it + Adjektiv: hard to follow bedeutet schwer zu verstehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "id-recommend",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d" },
+                { "tokenId": "t2", "text": "definitely" },
+                { "tokenId": "t3", "text": "recommend" },
+                { "tokenId": "t4", "text": "it" },
+                { "tokenId": "t5", "text": "to" },
+                { "tokenId": "t6", "text": "anyone who likes" },
+                { "tokenId": "t7", "text": "thrillers." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Recommend something to someone: recommend it to anyone.",
+                "fr": "Recommander quelque chose à quelqu’un : recommend it to anyone.",
+                "de": "Jemandem etwas empfehlen: recommend it to anyone."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "whats-it-about",
+              "context": { "roleId": "hannah", "text": "I saw a brilliant film at the weekend." },
+              "roleId": "leo",
+              "options": [
+                { "optionId": "o1", "text": "Really? What’s it about?" },
+                { "optionId": "o2", "text": "It’s about a famous singer." },
+                { "optionId": "o3", "text": "Yes, at half past eight." },
+                { "optionId": "o4", "text": "No, it’s set in Paris." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Leo shows interest and asks for the story.",
+                "fr": "Leo montre son intérêt et demande l’histoire.",
+                "de": "Leo zeigt Interesse und fragt nach der Geschichte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "its-set-in",
+              "context": { "roleId": "leo", "text": "Where does the story take place?" },
+              "roleId": "hannah",
+              "options": [
+                { "optionId": "o1", "text": "It’s set in Dublin." },
+                { "optionId": "o2", "text": "It’s about a young doctor." },
+                { "optionId": "o3", "text": "It’s based on a novel." },
+                { "optionId": "o4", "text": "I saw it on Friday." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Where asks for a place: It’s set in Dublin.",
+                "fr": "Where demande un lieu : It’s set in Dublin.",
+                "de": "Where fragt nach einem Ort: It’s set in Dublin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "its-about",
+              "context": { "roleId": "leo", "text": "What’s the film about?" },
+              "roleId": "hannah",
+              "options": [
+                { "optionId": "o1", "text": "It’s about a boy who finds an old map." },
+                { "optionId": "o2", "text": "It lasts about two hours." },
+                { "optionId": "o3", "text": "I found it very funny." },
+                { "optionId": "o4", "text": "It’s on at about eight." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She sums up the story. In the replies with a time, about means roughly.",
+                "fr": "Elle résume l’histoire. Dans les réponses avec une durée ou une heure, about veut dire environ.",
+                "de": "Sie fasst die Geschichte zusammen. In den Antworten mit Dauer oder Uhrzeit bedeutet about ungefähr."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "its-based-on",
+              "context": { "roleId": "leo", "text": "Is it a true story?" },
+              "roleId": "hannah",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it’s based on the life of a nurse." },
+                { "optionId": "o2", "text": "Yes, it’s on at seven." },
+                { "optionId": "o3", "text": "No, I went on my own." },
+                { "optionId": "o4", "text": "Yes, the soundtrack is great." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The story comes from a real life: It’s based on.",
+                "fr": "L’histoire vient d’une vie réelle : It’s based on.",
+                "de": "Die Geschichte stammt aus einem echten Leben: It’s based on."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "what-did-you-think",
+              "context": {
+                "roleId": "hannah",
+                "text": "I’ve just seen the film you told me about."
+              },
+              "roleId": "leo",
+              "options": [
+                { "optionId": "o1", "text": "Great! What did you think of it?" },
+                { "optionId": "o2", "text": "Great! When are you going to see it?" },
+                { "optionId": "o3", "text": "Oh, who told you about it?" },
+                { "optionId": "o4", "text": "Oh, I’ve never heard of it." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She has seen the film he told her about, so he asks for her opinion.",
+                "fr": "Elle a vu le film dont il lui a parlé, donc il demande son avis.",
+                "de": "Sie hat den Film gesehen, von dem er erzählt hat, also fragt er nach ihrer Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "acting-superb",
+              "context": { "roleId": "leo", "text": "What did you think of the actors?" },
+              "roleId": "hannah",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "The acting was superb, especially in the last scene."
+                },
+                { "optionId": "o2", "text": "It’s about two young actors." },
+                { "optionId": "o3", "text": "I think it starts at nine." },
+                { "optionId": "o4", "text": "It’s set in a theatre." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Leo wants her opinion of the actors, and she praises the acting.",
+                "fr": "Leo veut son avis sur les acteurs, et elle fait l’éloge de leur jeu.",
+                "de": "Leo möchte ihre Meinung zu den Schauspielern, und sie lobt ihre Leistung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "i-found-it",
+              "context": { "roleId": "leo", "text": "Did you enjoy the book?" },
+              "roleId": "hannah",
+              "options": [
+                { "optionId": "o1", "text": "Not really. I found it too long." },
+                { "optionId": "o2", "text": "Not really. It’s set in Rome." },
+                { "optionId": "o3", "text": "Yes, I’m going to start it tomorrow." },
+                { "optionId": "o4", "text": "No, it’s on the table." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She did not enjoy it and gives her opinion: too long.",
+                "fr": "Elle ne l’a pas aimé et donne son avis : trop long.",
+                "de": "Es hat ihr nicht gefallen, und sie sagt ihre Meinung: zu lang."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "id-recommend",
+              "context": { "roleId": "leo", "text": "Do you think I should see it?" },
+              "roleId": "hannah",
+              "options": [
+                { "optionId": "o1", "text": "Absolutely. I’d definitely recommend it." },
+                { "optionId": "o2", "text": "Yes, you saw it last week." },
+                { "optionId": "o3", "text": "Yes, it’s about two hours long." },
+                { "optionId": "o4", "text": "No, I’d love to see it." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Leo asks for advice, and she recommends the film.",
+                "fr": "Leo demande un conseil, et elle recommande le film.",
+                "de": "Leo bittet um Rat, und sie empfiehlt den Film."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-acting",
+              "wordId": "acting",
+              "prompt": {
+                "fr": "le jeu des acteurs (a…)",
+                "de": "die schauspielerische Leistung (a…)"
+              },
+              "accepted": { "answers": ["acting", "the acting"] },
+              "answerExplanation": {
+                "en": "Acting is the way the actors play their roles.",
+                "fr": "Acting désigne la façon dont les acteurs jouent leur rôle.",
+                "de": "Acting ist die Art, wie die Schauspieler ihre Rollen spielen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ending",
+              "wordId": "ending",
+              "prompt": {
+                "fr": "la fin d’une histoire (en…)",
+                "de": "das Ende einer Geschichte (en…)"
+              },
+              "accepted": { "answers": ["ending", "the ending", "an ending", "end", "the end"] },
+              "answerExplanation": {
+                "en": "The ending is the way a story finishes.",
+                "fr": "The ending est la façon dont une histoire se termine.",
+                "de": "The ending ist die Art, wie eine Geschichte endet."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-main-character",
+              "wordId": "main-character",
+              "prompt": { "fr": "le personnage principal (m… c…)", "de": "die Hauptfigur (m… c…)" },
+              "accepted": {
+                "answers": ["main character", "the main character", "a main character"]
+              },
+              "answerExplanation": {
+                "en": "A person in a story is a character; main means most important.",
+                "fr": "Un personnage se dit character ; main veut dire principal.",
+                "de": "Eine Figur in einer Geschichte heißt character; main bedeutet Haupt-."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-soundtrack",
+              "wordId": "soundtrack",
+              "prompt": { "fr": "la bande originale d’un film (so…)", "de": "die Filmmusik (so…)" },
+              "accepted": { "answers": ["soundtrack", "the soundtrack", "a soundtrack"] },
+              "answerExplanation": {
+                "en": "Soundtrack is one word: sound + track.",
+                "fr": "Soundtrack s’écrit en un mot : sound + track.",
+                "de": "Soundtrack schreibt man zusammen: sound + track."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-twist",
+              "wordId": "twist",
+              "prompt": {
+                "fr": "le rebondissement (tw…)",
+                "de": "die überraschende Wendung (tw…)"
+              },
+              "accepted": { "answers": ["twist", "a twist", "the twist"] },
+              "answerExplanation": {
+                "en": "A twist is a sudden change in the story.",
+                "fr": "A twist est un changement soudain dans l’histoire.",
+                "de": "A twist ist eine plötzliche Änderung in der Geschichte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "whats-it-about",
+              "context": { "roleId": "hannah", "text": "I’ve just started a new book." },
+              "roleId": "leo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh, what’s" },
+                { "tokenId": "t2", "text": "it" },
+                { "tokenId": "t3", "text": "about?" },
+                { "tokenId": "t4", "text": "of?" },
+                { "tokenId": "t5", "text": "he" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "The question needs about, not of, and a book is it, not he.",
+                "fr": "La question demande about, pas of, et un livre se dit it, pas he.",
+                "de": "Die Frage braucht about, nicht of, und ein Buch ist it, nicht he."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "its-based-on",
+              "context": { "roleId": "leo", "text": "Did the writer invent the story?" },
+              "roleId": "hannah",
+              "tokens": [
+                { "tokenId": "t1", "text": "No, it’s" },
+                { "tokenId": "t2", "text": "based" },
+                { "tokenId": "t3", "text": "on" },
+                { "tokenId": "t4", "text": "real events." },
+                { "tokenId": "t5", "text": "at" },
+                { "tokenId": "t6", "text": "basing" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The fixed form is based on, with -ed and the preposition on.",
+                "fr": "La forme fixe est based on, avec -ed et la préposition on.",
+                "de": "Die feste Form ist based on, mit -ed und der Präposition on."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "acting-superb",
+              "context": { "roleId": "leo", "text": "What were the actors like?" },
+              "roleId": "hannah",
+              "tokens": [
+                { "tokenId": "t1", "text": "The" },
+                { "tokenId": "t2", "text": "acting" },
+                { "tokenId": "t3", "text": "was" },
+                { "tokenId": "t4", "text": "superb in every scene." },
+                { "tokenId": "t5", "text": "were" },
+                { "tokenId": "t6", "text": "act" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Acting is singular, so the verb is was. Act does not name the way actors play.",
+                "fr": "Acting est singulier, donc le verbe est was. Act ne désigne pas le jeu des acteurs.",
+                "de": "Acting ist Singular, also heißt das Verb was. Act bezeichnet nicht die schauspielerische Leistung."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "i-found-it",
+              "context": { "roleId": "leo", "text": "Did you like the ending?" },
+              "roleId": "hannah",
+              "tokens": [
+                { "tokenId": "t1", "text": "No, I" },
+                { "tokenId": "t2", "text": "found" },
+                { "tokenId": "t3", "text": "it" },
+                { "tokenId": "t4", "text": "a bit disappointing." },
+                { "tokenId": "t5", "text": "founded" },
+                { "tokenId": "t6", "text": "them" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The past of find is found, and the ending is it, not them.",
+                "fr": "Le passé de find est found, et the ending se remplace par it, pas them.",
+                "de": "Die Vergangenheit von find ist found, und the ending wird zu it, nicht them."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "leo",
+                  "before": "Hi, Hannah. Did you finish your book?",
+                  "translation": {
+                    "fr": "Salut, Hannah. Tu as fini ton livre ?",
+                    "de": "Hallo, Hannah. Hast du dein Buch fertig gelesen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "hannah",
+                  "before": "Yes, last night. I couldn’t stop reading!",
+                  "translation": {
+                    "fr": "Oui, hier soir. Je ne pouvais pas m’arrêter de lire !",
+                    "de": "Ja, gestern Abend. Ich konnte nicht aufhören zu lesen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "leo",
+                  "before": "Is it a crime story?",
+                  "translation": {
+                    "fr": "C’est une histoire policière ?",
+                    "de": "Ist es eine Kriminalgeschichte?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "hannah",
+                  "before": "No, it isn’t.",
+                  "translation": {
+                    "fr": "Non. Ça parle d’une enseignante qui trouve une boîte de vieilles lettres.",
+                    "de": "Nein. Es geht um eine Lehrerin, die eine Schachtel mit alten Briefen findet."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "its-about",
+                    "accepted": {
+                      "answers": [
+                        "It’s about",
+                        "It is about",
+                        "It’s the story of",
+                        "It tells the story of",
+                        "The story is about",
+                        "The book is about",
+                        "It’s a story about",
+                        "It’s a book about"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "It’s about introduces the person in the story: a teacher who…",
+                      "fr": "It’s about introduit le personnage de l’histoire : a teacher who…",
+                      "de": "It’s about führt die Person der Geschichte ein: a teacher who…"
+                    }
+                  },
+                  "after": "a teacher who finds a box of old letters."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "leo",
+                  "before": "And where does it take place?",
+                  "translation": {
+                    "fr": "Et où est-ce que ça se passe ?",
+                    "de": "Und wo spielt es?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "hannah",
+                  "before": "",
+                  "translation": {
+                    "fr": "Ça se passe à Liverpool, dans les années 1960.",
+                    "de": "Es spielt in Liverpool, in den 1960er-Jahren."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "its-set-in",
+                    "accepted": {
+                      "answers": [
+                        "It’s set in",
+                        "It is set in",
+                        "It takes place in",
+                        "The story is set in",
+                        "The book is set in",
+                        "The story takes place in",
+                        "It happens in"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "It’s set in gives the place and the period.",
+                      "fr": "It’s set in donne le lieu et l’époque.",
+                      "de": "It’s set in nennt den Ort und die Zeit."
+                    }
+                  },
+                  "after": "Liverpool, in the 1960s."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "leo",
+                  "before": "I see.",
+                  "translation": {
+                    "fr": "Je vois. Qu’est-ce que tu en as pensé ?",
+                    "de": "Verstehe. Wie fandest du es?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "what-did-you-think",
+                    "accepted": {
+                      "answers": [
+                        "What did you think of it",
+                        "What did you think about it",
+                        "What did you think of the book",
+                        "What did you think",
+                        "How did you find it",
+                        "What did you make of it",
+                        "How did you like it"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Leo asks for her opinion: What did you think of it?",
+                      "fr": "Leo demande son avis : What did you think of it?",
+                      "de": "Leo fragt nach ihrer Meinung: What did you think of it?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "hannah",
+                  "before": "I loved it. The main character is so funny.",
+                  "translation": {
+                    "fr": "J’ai adoré. Le personnage principal est tellement drôle.",
+                    "de": "Ich fand es toll. Die Hauptfigur ist so lustig."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "leo",
+                  "before": "Do you think I should read it too?",
+                  "translation": {
+                    "fr": "Tu penses que je devrais le lire aussi ?",
+                    "de": "Meinst du, ich sollte es auch lesen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "hannah",
+                  "before": "Yes,",
+                  "translation": {
+                    "fr": "Oui, je le recommanderais sans hésiter.",
+                    "de": "Ja, ich würde es auf jeden Fall empfehlen."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "id-recommend",
+                    "accepted": {
+                      "answers": [
+                        "I’d definitely recommend it",
+                        "I would definitely recommend it",
+                        "I’d definitely recommend it to you",
+                        "I would definitely recommend it to you",
+                        "I’d definitely recommend the book",
+                        "I would definitely recommend the book"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She recommends the book: I’d (I would) definitely recommend it.",
+                      "fr": "Elle recommande le livre : I’d (I would) definitely recommend it.",
+                      "de": "Sie empfiehlt das Buch: I’d (I would) definitely recommend it."
+                    }
+                  },
+                  "after": ". (would, definitely)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "leo",
+                  "before": "Great! Can I borrow your copy?",
+                  "translation": {
+                    "fr": "Super ! Je peux t’emprunter ton exemplaire ?",
+                    "de": "Super! Kann ich mir dein Exemplar ausleihen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "hannah",
+                  "before": "Of course. I’ll bring it tomorrow.",
+                  "translation": {
+                    "fr": "Bien sûr. Je l’apporterai demain.",
+                    "de": "Natürlich. Ich bringe es morgen mit."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

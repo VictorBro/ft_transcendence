@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 2,
+  "id": "de-describing-symptoms-in-detail",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Beim Arzt Beschwerden genau beschreiben",
+  "objective": {
+    "en": "Describe symptoms to a doctor in detail, say how long you have had them and how they have changed, and ask what happens next.",
+    "fr": "Décrire précisément tes symptômes chez le médecin, leur durée et leur évolution, et demander quelle est la suite.",
+    "de": "Beim Arzt Beschwerden, Dauer und Verlauf genau beschreiben und nach dem weiteren Vorgehen fragen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:29:34.718Z",
+    "inputHashes": { "outline": "6489fca9333fdaa26bb7090e859a7b11063ed5dac2d02e0054021005cf3c3307" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A patient describes his symptoms at the surgery; the doctor asks questions and explains the next steps.",
+    "fr": "Un patient décrit ses symptômes au cabinet ; la médecin pose des questions et explique la suite.",
+    "de": "Ein Patient beschreibt in der Praxis seine Beschwerden; die Ärztin fragt nach und erklärt die nächsten Schritte."
+  },
+  "coverageNotes": {
+    "en": "The doctor’s questions (Was fehlt Ihnen?, Seit wann haben Sie …), duration (Seit einer Woche habe ich …), development (Am Anfang war es nur …, Es wird schlimmer, wenn …) and what happens next (Wie geht es jetzt weiter?, Wann soll ich wiederkommen?). The words name typical next steps.",
+    "fr": "Les questions de la médecin (Was fehlt Ihnen?, Seit wann haben Sie …), la durée (Seit einer Woche habe ich …), l’évolution (Am Anfang war es nur …, Es wird schlimmer, wenn …) et la suite (Wie geht es jetzt weiter?, Wann soll ich wiederkommen?). Les mots nomment des étapes typiques de la suite.",
+    "de": "Die Fragen der Ärztin (Was fehlt Ihnen?, Seit wann haben Sie …), die Dauer (Seit einer Woche habe ich …), der Verlauf (Am Anfang war es nur …, Es wird schlimmer, wenn …) und das weitere Vorgehen (Wie geht es jetzt weiter?, Wann soll ich wiederkommen?). Die Wörter nennen typische nächste Schritte."
+  },
+  "prerequisites": [
+    {
+      "en": "Parts of the body and kinds of pain",
+      "fr": "Les parties du corps et les types de douleur",
+      "de": "Körperteile und Arten von Schmerzen"
+    },
+    {
+      "en": "Clauses with wenn and time phrases with seit",
+      "fr": "Les subordonnées avec wenn et les indications de temps avec seit",
+      "de": "Nebensätze mit wenn und Zeitangaben mit seit"
+    }
+  ],
+  "roles": [
+    {
+      "id": "aerztin",
+      "label": "die Ärztin",
+      "translation": { "en": "the doctor", "fr": "la médecin" }
+    },
+    {
+      "id": "patient",
+      "label": "der Patient",
+      "translation": { "en": "the patient", "fr": "le patient" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "was-fehlt",
+      "text": "Was fehlt Ihnen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What seems to be the problem?", "What’s the matter?"],
+        "fr": ["Qu’est-ce qui ne va pas ?", "Qu’est-ce que vous avez ?"]
+      },
+      "explanation": {
+        "en": "The doctor’s polite opening question (formal, Ihnen). It asks about your symptoms, not about something missing.",
+        "fr": "La question polie de la médecin au début (forme de politesse, Ihnen). Elle porte sur tes symptômes, pas sur un objet qui manque.",
+        "de": "Die höfliche Frage der Ärztin am Anfang (formell, Ihnen). Sie fragt nach deinen Beschwerden, nicht nach einer Sache, die fehlt."
+      },
+      "example": {
+        "text": "Nehmen Sie bitte Platz. Was fehlt Ihnen?",
+        "translation": {
+          "en": "Please take a seat. What seems to be the problem?",
+          "fr": "Asseyez-vous, je vous en prie. Qu’est-ce qui ne va pas ?"
+        }
+      }
+    },
+    {
+      "id": "seit-wann",
+      "text": "Seit wann haben Sie",
+      "openEnd": true,
+      "translations": {
+        "en": ["How long have you had", "Since when have you had"],
+        "fr": ["Depuis quand avez-vous"]
+      },
+      "explanation": {
+        "en": "Asks when the symptoms began (formal, Sie). German uses the present tense because they are still there.",
+        "fr": "Demande quand les symptômes ont commencé (forme de politesse, Sie). Le verbe est au présent, car ils durent encore.",
+        "de": "Fragt, wann die Beschwerden begonnen haben (formell, Sie). Das Verb steht im Präsens, weil sie noch da sind."
+      },
+      "example": {
+        "text": "Seit wann haben Sie diese Kopfschmerzen?",
+        "translation": {
+          "en": "How long have you had these headaches?",
+          "fr": "Depuis quand avez-vous ces maux de tête ?"
+        }
+      }
+    },
+    {
+      "id": "seit-einer-woche",
+      "text": "Seit einer Woche habe ich",
+      "openEnd": true,
+      "translations": {
+        "en": ["For a week I have had", "I have had for a week"],
+        "fr": ["Depuis une semaine, j’ai"]
+      },
+      "explanation": {
+        "en": "Says how long you have had a symptom: seit + dative, with the verb in the present tense.",
+        "fr": "Dit depuis combien de temps tu as un symptôme : seit + datif, avec le verbe au présent.",
+        "de": "Sagt, wie lange du eine Beschwerde schon hast: seit + Dativ, das Verb steht im Präsens."
+      },
+      "example": {
+        "text": "Seit einer Woche habe ich starken Husten.",
+        "translation": {
+          "en": "For a week I have had a bad cough.",
+          "fr": "Depuis une semaine, j’ai une forte toux."
+        }
+      }
+    },
+    {
+      "id": "am-anfang",
+      "text": "Am Anfang war es nur",
+      "openEnd": true,
+      "translations": {
+        "en": ["At first it was only", "In the beginning it was only"],
+        "fr": ["Au début, c’était seulement"]
+      },
+      "explanation": {
+        "en": "Describes how the problem started, before it changed. A noun in the nominative can follow: ein leichter Druck.",
+        "fr": "Décrit comment le problème a commencé, avant de changer. Un nom au nominatif peut suivre : ein leichter Druck.",
+        "de": "Beschreibt, wie das Problem begonnen hat, bevor es sich verändert hat. Danach kann ein Nomen im Nominativ stehen: ein leichter Druck."
+      },
+      "example": {
+        "text": "Am Anfang war es nur ein leichtes Kratzen im Hals.",
+        "translation": {
+          "en": "At first it was only a slight tickle in my throat.",
+          "fr": "Au début, c’était seulement un léger picotement dans la gorge."
+        }
+      }
+    },
+    {
+      "id": "schlimmer",
+      "text": "Es wird schlimmer, wenn",
+      "openEnd": true,
+      "translations": {
+        "en": ["It gets worse when"],
+        "fr": ["Ça s’aggrave quand", "Ça empire quand"]
+      },
+      "explanation": {
+        "en": "Says what makes the symptom stronger. After wenn, the conjugated verb goes to the end.",
+        "fr": "Dit ce qui renforce le symptôme. Après wenn, le verbe conjugué va à la fin.",
+        "de": "Sagt, was die Beschwerden stärker macht. Nach wenn steht das konjugierte Verb am Ende."
+      },
+      "example": {
+        "text": "Es wird schlimmer, wenn ich mich bücke.",
+        "translation": {
+          "en": "It gets worse when I bend down.",
+          "fr": "Ça s’aggrave quand je me penche."
+        }
+      }
+    },
+    {
+      "id": "weiter",
+      "text": "Wie geht es jetzt weiter?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What happens next?", "What happens now?"],
+        "fr": ["Quelle est la suite ?", "Comment ça se passe maintenant ?"]
+      },
+      "explanation": {
+        "en": "Asks about the next steps, for example after an examination. It works in formal and informal situations.",
+        "fr": "Demande quelles sont les prochaines étapes, par exemple après un examen. Convient dans une situation formelle ou informelle.",
+        "de": "Fragt nach den nächsten Schritten, zum Beispiel nach einer Untersuchung. Passt in formellen und informellen Situationen."
+      },
+      "example": {
+        "text": "Vielen Dank für die Untersuchung. Wie geht es jetzt weiter?",
+        "translation": {
+          "en": "Thank you for the examination. What happens next?",
+          "fr": "Merci beaucoup pour l’examen. Quelle est la suite ?"
+        }
+      }
+    },
+    {
+      "id": "wiederkommen",
+      "text": "Wann soll ich wiederkommen?",
+      "openEnd": false,
+      "translations": { "en": ["When should I come back?"], "fr": ["Quand dois-je revenir ?"] },
+      "explanation": {
+        "en": "Asks when the doctor wants to see you again. Soll ich asks for an instruction or advice.",
+        "fr": "Demande quand la médecin veut te revoir. Soll ich sert à demander une consigne ou un conseil.",
+        "de": "Fragt, wann die Ärztin dich wieder sehen möchte. Mit soll ich bittest du um eine Anweisung oder einen Rat."
+      },
+      "example": {
+        "text": "Wann soll ich wiederkommen, Frau Doktor?",
+        "translation": {
+          "en": "When should I come back, Doctor?",
+          "fr": "Quand dois-je revenir, docteur ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "ueberweisung",
+      "term": "Überweisung",
+      "teachingForm": "die Überweisung",
+      "translations": {
+        "en": ["referral"],
+        "fr": ["lettre d’adressage", "lettre pour un spécialiste"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun. With it, your doctor sends you to a specialist. At the bank, the same word means a transfer.",
+        "fr": "Nom féminin. Avec ce document, ton médecin t’envoie chez un spécialiste. À la banque, le même mot signifie un virement.",
+        "de": "Feminines Nomen. Damit schickt dich dein Arzt zu einem Facharzt. Bei der Bank bedeutet das Wort, dass man Geld überweist."
+      },
+      "example": {
+        "text": "Für diesen Termin brauche ich eine Überweisung.",
+        "translation": {
+          "en": "I need a referral for this appointment.",
+          "fr": "Pour ce rendez-vous, j’ai besoin d’une lettre d’adressage."
+        }
+      }
+    },
+    {
+      "id": "facharzt",
+      "term": "Facharzt",
+      "teachingForm": "der Facharzt",
+      "translations": { "en": ["specialist"], "fr": ["spécialiste", "médecin spécialiste"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a doctor for one field, such as the skin. A woman is die Fachärztin.",
+        "fr": "Nom masculin : un médecin d’un domaine précis, par exemple la peau. Pour une femme : die Fachärztin.",
+        "de": "Maskulines Nomen: ein Arzt für ein bestimmtes Gebiet, zum Beispiel die Haut. Eine Frau ist die Fachärztin."
+      },
+      "example": {
+        "text": "Der Facharzt hat erst im März einen Termin frei.",
+        "translation": {
+          "en": "The specialist has no free appointment until March.",
+          "fr": "Le spécialiste n’a pas de rendez-vous libre avant mars."
+        }
+      }
+    },
+    {
+      "id": "roentgenbild",
+      "term": "Röntgenbild",
+      "teachingForm": "das Röntgenbild",
+      "translations": { "en": ["X-ray"], "fr": ["radio", "radiographie"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Bild: a picture of the inside of the body, for example of the bones.",
+        "fr": "Nom neutre, comme das Bild : une image de l’intérieur du corps, par exemple des os.",
+        "de": "Neutrales Nomen, wie das Bild: ein Bild vom Inneren des Körpers, zum Beispiel von den Knochen."
+      },
+      "example": {
+        "text": "Auf dem Röntgenbild sieht man den Knochen gut.",
+        "translation": {
+          "en": "You can see the bone clearly on the X-ray.",
+          "fr": "On voit bien l’os sur la radio."
+        }
+      }
+    },
+    {
+      "id": "krankengymnastik",
+      "term": "Krankengymnastik",
+      "teachingForm": "die Krankengymnastik",
+      "translations": { "en": ["physiotherapy"], "fr": ["kinésithérapie"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: exercises with a professional against pain or after an injury. Die Physiotherapie is also used.",
+        "fr": "Nom féminin : des exercices avec un professionnel contre la douleur ou après une blessure. On dit aussi die Physiotherapie.",
+        "de": "Feminines Nomen: Übungen mit einer Fachkraft gegen Schmerzen oder nach einer Verletzung. Man sagt auch die Physiotherapie."
+      },
+      "example": {
+        "text": "Die Krankengymnastik hilft meinem Rücken.",
+        "translation": {
+          "en": "The physiotherapy is helping my back.",
+          "fr": "La kinésithérapie fait du bien à mon dos."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

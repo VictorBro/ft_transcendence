@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-describing-symptoms-to-a-doctor",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Décrire ses symptômes au médecin",
+  "objective": {
+    "en": "Tell the doctor what you feel, since when and what you have already taken, then ask your questions.",
+    "fr": "Expliquer au médecin ce que tu ressens, depuis quand et ce que tu as déjà pris, puis poser tes questions.",
+    "de": "Dem Arzt erklären, was du spürst, seit wann und was du schon genommen hast, und dann deine Fragen stellen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:53:06.861Z",
+    "inputHashes": { "outline": "b2ac6b730f328862c6f35326a45e0b75db52ba77e3dfb4a495db64d1e91aa09c" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A patient describes her symptoms to her doctor in the consulting room.",
+    "fr": "Une patiente décrit ses symptômes à son médecin, dans le cabinet.",
+    "de": "Eine Patientin beschreibt ihrem Arzt im Sprechzimmer ihre Symptome."
+  },
+  "coverageNotes": {
+    "en": "The doctor’s opening question (Qu’est-ce qui vous amène ?), what the patient feels (Ça me lance, J’ai du mal à), since when (Ça a commencé), what she has taken and the result (J’ai pris, Ça ne passe pas), her questions (C’est grave ?, Est-ce que je dois).",
+    "fr": "La question d’ouverture du médecin (Qu’est-ce qui vous amène ?), ce que la patiente ressent (Ça me lance, J’ai du mal à), depuis quand (Ça a commencé), ce qu’elle a pris et le résultat (J’ai pris, Ça ne passe pas), ses questions (C’est grave ?, Est-ce que je dois).",
+    "de": "Die Eröffnungsfrage des Arztes (Qu’est-ce qui vous amène ?), was die Patientin spürt (Ça me lance, J’ai du mal à), seit wann (Ça a commencé), was sie genommen hat und das Ergebnis (J’ai pris, Ça ne passe pas), ihre Fragen (C’est grave ?, Est-ce que je dois)."
+  },
+  "prerequisites": [
+    {
+      "en": "The passé composé with avoir.",
+      "fr": "Le passé composé avec avoir.",
+      "de": "Das Passé composé mit avoir."
+    },
+    {
+      "en": "Parts of the body and common illnesses.",
+      "fr": "Les parties du corps et les maladies courantes.",
+      "de": "Körperteile und häufige Krankheiten."
+    }
+  ],
+  "roles": [
+    {
+      "id": "medecin",
+      "label": "le médecin",
+      "translation": { "en": "the doctor", "de": "der Arzt" }
+    },
+    {
+      "id": "patiente",
+      "label": "la patiente",
+      "translation": { "en": "the patient", "de": "die Patientin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "vous-amene",
+      "text": "Qu’est-ce qui vous amène ?",
+      "openEnd": false,
+      "translations": { "en": ["What brings you here?"], "de": ["Was führt Sie zu mir?"] },
+      "explanation": {
+        "en": "The doctor’s polite question (vous) to open the consultation: you answer with your problem.",
+        "fr": "La question polie du médecin (vous) pour ouvrir la consultation : tu réponds en expliquant ton problème.",
+        "de": "Die höfliche Frage des Arztes (vous) zu Beginn der Sprechstunde: Du antwortest mit deinem Problem."
+      },
+      "example": {
+        "text": "Bonjour, madame. Qu’est-ce qui vous amène ?",
+        "translation": {
+          "en": "Good morning. What brings you here?",
+          "de": "Guten Tag. Was führt Sie zu mir?"
+        }
+      }
+    },
+    {
+      "id": "ca-me-lance",
+      "text": "Ça me lance",
+      "openEnd": true,
+      "translations": { "en": ["I get shooting pains"], "de": ["Ich habe stechende Schmerzen"] },
+      "explanation": {
+        "en": "Describes a pain that comes in sharp bursts. Add where or when: dans le dos, la nuit.",
+        "fr": "Décrit une douleur qui vient par coups vifs. Ajoute où ou quand : dans le dos, la nuit.",
+        "de": "Beschreibt einen Schmerz, der stoßweise kommt. Ergänze, wo oder wann: dans le dos, la nuit."
+      },
+      "example": {
+        "text": "Ça me lance dans l’épaule quand je lève le bras.",
+        "translation": {
+          "en": "I get shooting pains in my shoulder when I raise my arm.",
+          "de": "Ich habe stechende Schmerzen in der Schulter, wenn ich den Arm hebe."
+        }
+      }
+    },
+    {
+      "id": "ca-a-commence",
+      "text": "Ça a commencé",
+      "openEnd": true,
+      "translations": { "en": ["It started"], "de": ["Es hat angefangen"] },
+      "explanation": {
+        "en": "Says when the problem began: add a moment, such as lundi or il y a trois jours.",
+        "fr": "Dit quand le problème est apparu : ajoute un moment, comme lundi ou il y a trois jours.",
+        "de": "Sagt, wann das Problem begonnen hat: Ergänze einen Zeitpunkt wie lundi oder il y a trois jours."
+      },
+      "example": {
+        "text": "Ça a commencé lundi matin.",
+        "translation": {
+          "en": "It started on Monday morning.",
+          "de": "Es hat am Montagmorgen angefangen."
+        }
+      }
+    },
+    {
+      "id": "jai-du-mal-a",
+      "text": "J’ai du mal à",
+      "openEnd": true,
+      "translations": { "en": ["I have trouble"], "de": ["Es fällt mir schwer"] },
+      "explanation": {
+        "en": "Followed by an infinitive: something is difficult for you. Do not confuse it with j’ai mal à + a part of the body.",
+        "fr": "Suivi d’un infinitif : quelque chose est difficile pour toi. Ne confonds pas avec j’ai mal à + une partie du corps.",
+        "de": "Mit Infinitiv: Etwas fällt dir schwer. Verwechsle es nicht mit j’ai mal à + Körperteil."
+      },
+      "example": {
+        "text": "J’ai du mal à marcher.",
+        "translation": { "en": "I have trouble walking.", "de": "Es fällt mir schwer zu gehen." }
+      }
+    },
+    {
+      "id": "jai-pris",
+      "text": "J’ai pris",
+      "openEnd": true,
+      "translations": { "en": ["I took", "I have taken"], "de": ["Ich habe … genommen"] },
+      "explanation": {
+        "en": "Tells the doctor which medicine you have already had: J’ai pris + the medicine.",
+        "fr": "Dit au médecin quel médicament tu as déjà utilisé : J’ai pris + le médicament.",
+        "de": "Sagt dem Arzt, welches Medikament du schon genommen hast: J’ai pris + das Medikament."
+      },
+      "example": {
+        "text": "J’ai pris un comprimé ce matin.",
+        "translation": {
+          "en": "I took a tablet this morning.",
+          "de": "Ich habe heute Morgen eine Tablette genommen."
+        }
+      }
+    },
+    {
+      "id": "ca-ne-passe-pas",
+      "text": "Ça ne passe pas.",
+      "openEnd": false,
+      "translations": { "en": ["It won’t go away."], "de": ["Es geht nicht weg."] },
+      "explanation": {
+        "en": "Says that the pain or the problem continues, for example in spite of a medicine.",
+        "fr": "Dit que la douleur ou le problème continue, par exemple malgré un médicament.",
+        "de": "Sagt, dass der Schmerz oder das Problem anhält, zum Beispiel trotz eines Medikaments."
+      },
+      "example": {
+        "text": "J’ai mis de la glace, mais ça ne passe pas.",
+        "translation": {
+          "en": "I put ice on it, but it won’t go away.",
+          "de": "Ich habe Eis daraufgelegt, aber es geht nicht weg."
+        }
+      }
+    },
+    {
+      "id": "cest-grave",
+      "text": "C’est grave ?",
+      "openEnd": false,
+      "translations": { "en": ["Is it serious?"], "de": ["Ist es schlimm?"] },
+      "explanation": {
+        "en": "A simple, direct question about your state of health. It is fine with a doctor you call vous.",
+        "fr": "Une question simple et directe sur ton état de santé. Elle convient avec un médecin que tu vouvoies.",
+        "de": "Eine einfache, direkte Frage nach deinem Gesundheitszustand. Sie passt auch bei einem Arzt, den du siezt."
+      },
+      "example": {
+        "text": "Docteur, c’est grave ?",
+        "translation": { "en": "Doctor, is it serious?", "de": "Herr Doktor, ist es schlimm?" }
+      }
+    },
+    {
+      "id": "est-ce-que-je-dois",
+      "text": "Est-ce que je dois",
+      "openEnd": true,
+      "translations": { "en": ["Do I have to"], "de": ["Muss ich"] },
+      "explanation": {
+        "en": "Followed by an infinitive: asks the doctor what you need to do.",
+        "fr": "Suivi d’un infinitif : demande au médecin ce que tu as à faire.",
+        "de": "Mit Infinitiv: fragt den Arzt, was du tun musst."
+      },
+      "example": {
+        "text": "Est-ce que je dois arrêter le sport ?",
+        "translation": {
+          "en": "Do I have to stop doing sport?",
+          "de": "Muss ich mit dem Sport aufhören?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "douleur",
+      "term": "douleur",
+      "teachingForm": "une douleur",
+      "translations": { "en": ["pain"], "de": ["Schmerz"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une douleur au genou, a pain in the knee.",
+        "fr": "Nom féminin : une douleur au genou.",
+        "de": "Feminines Nomen: une douleur au genou, ein Schmerz im Knie."
+      },
+      "example": {
+        "text": "Cette douleur me réveille la nuit.",
+        "translation": {
+          "en": "This pain wakes me up at night.",
+          "de": "Dieser Schmerz weckt mich nachts."
+        }
+      }
+    },
+    {
+      "id": "vertige",
+      "term": "vertige",
+      "teachingForm": "un vertige",
+      "translations": { "en": ["dizzy spell"], "de": ["Schwindelanfall"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun. Avoir des vertiges is to have dizzy spells; avoir le vertige is to be afraid of heights.",
+        "fr": "Nom masculin. Avoir des vertiges, c’est avoir la tête qui tourne ; avoir le vertige, c’est avoir peur du vide.",
+        "de": "Maskulines Nomen. Avoir des vertiges heißt Schwindelanfälle haben, avoir le vertige heißt Höhenangst haben."
+      },
+      "example": {
+        "text": "J’ai eu un vertige en me levant.",
+        "translation": {
+          "en": "I had a dizzy spell when I got up.",
+          "de": "Ich hatte beim Aufstehen einen Schwindelanfall."
+        }
+      }
+    },
+    {
+      "id": "anti-inflammatoire",
+      "term": "anti-inflammatoire",
+      "teachingForm": "un anti-inflammatoire",
+      "translations": { "en": ["anti-inflammatory"], "de": ["Entzündungshemmer"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a medicine that reduces inflammation.",
+        "fr": "Nom masculin : un médicament qui réduit l’inflammation.",
+        "de": "Maskulines Nomen: ein Medikament, das Entzündungen hemmt."
+      },
+      "example": {
+        "text": "Le médecin m’a prescrit un anti-inflammatoire.",
+        "translation": {
+          "en": "The doctor prescribed me an anti-inflammatory.",
+          "de": "Der Arzt hat mir einen Entzündungshemmer verschrieben."
+        }
+      }
+    },
+    {
+      "id": "enfle",
+      "term": "enflé",
+      "teachingForm": "enflé",
+      "translations": { "en": ["swollen"], "de": ["geschwollen"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: bigger than normal, after a knock for example. Feminine: enflée.",
+        "fr": "Adjectif : plus gros que d’habitude, après un choc par exemple. Féminin : enflée.",
+        "de": "Adjektiv: dicker als normal, zum Beispiel nach einem Stoß. Feminin: enflée."
+      },
+      "example": {
+        "text": "Mon genou est enflé.",
+        "translation": { "en": "My knee is swollen.", "de": "Mein Knie ist geschwollen." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

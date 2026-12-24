@@ -1,0 +1,1742 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-recommending-a-film-or-book",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Recommander un film ou un livre",
+  "objective": {
+    "en": "Tell the story of a film or book without giving away the ending, say what you thought of it and recommend it to a friend.",
+    "fr": "Raconter l’histoire d’un film ou d’un livre sans dévoiler la fin, dire ce qu’on en a pensé et le conseiller à un ami.",
+    "de": "Die Geschichte eines Films oder Buchs erzählen, ohne das Ende zu verraten, die eigene Meinung sagen und es weiterempfehlen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:02:55.102Z",
+    "inputHashes": {
+      "outline": "38bf8b59221850e9f7235e1c7a354fba42bce58036b34afae4a73e0cece6c06c",
+      "brief": "99b39fb0831f752ef4e50bbd42863f8d331fed5818abb6569e00cf4b246db6cb"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["rebondissement", "coup-de-coeur", "bande-annonce", "captivant", "devoiler"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "histoire",
+                "la-fin",
+                "en-penser",
+                "m-a-plu",
+                "ennui",
+                "vaut-le-coup",
+                "te-plaire",
+                "conseille"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "thomas",
+                  "text": "Alors, ce film, hier soir ? Qu’est-ce que tu en as pensé ?",
+                  "translation": {
+                    "en": "So, that film last night? What did you think of it?",
+                    "de": "Na, der Film gestern Abend? Wie fandest du ihn?"
+                  },
+                  "note": {
+                    "en": "En stands for the film: penser quelque chose du film.",
+                    "fr": "En remplace le film : penser quelque chose du film.",
+                    "de": "En steht für den Film: penser quelque chose du film."
+                  },
+                  "expressionIds": ["en-penser"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "ines",
+                  "text": "J’ai adoré ! C’est l’histoire de deux sœurs qui héritent d’un vieil hôtel au bord de la mer.",
+                  "translation": {
+                    "en": "I loved it! It’s the story of two sisters who inherit an old hotel by the sea.",
+                    "de": "Ich fand ihn toll! Es ist die Geschichte von zwei Schwestern, die ein altes Hotel am Meer erben."
+                  },
+                  "note": {
+                    "en": "The story is told in the present: qui héritent.",
+                    "fr": "On raconte l’histoire au présent : qui héritent.",
+                    "de": "Die Geschichte wird im Präsens erzählt: qui héritent."
+                  },
+                  "expressionIds": ["histoire"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "thomas",
+                  "text": "Et il se passe quoi, dans cet hôtel ?",
+                  "translation": {
+                    "en": "And what happens in this hotel?",
+                    "de": "Und was passiert in diesem Hotel?"
+                  },
+                  "note": {
+                    "en": "Il se passe quoi ? is the informal way to ask what happens.",
+                    "fr": "Il se passe quoi ? est la façon familière de demander la suite.",
+                    "de": "Il se passe quoi ? ist die umgangssprachliche Frage danach, was passiert."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "ines",
+                  "text": "Un soir, un client disparaît. Les sœurs mènent l’enquête et là, gros rebondissement…",
+                  "translation": {
+                    "en": "One evening, a guest disappears. The sisters investigate and then, big plot twist…",
+                    "de": "Eines Abends verschwindet ein Gast. Die Schwestern ermitteln, und dann kommt eine große Wendung …"
+                  },
+                  "note": {
+                    "en": "Et là announces a surprise in a story.",
+                    "fr": "Et là annonce une surprise dans un récit.",
+                    "de": "Et là kündigt in einer Erzählung eine Überraschung an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "thomas",
+                  "text": "Ah bon ? Et le client, on le retrouve ?",
+                  "translation": {
+                    "en": "Really? And the guest, is he found?",
+                    "de": "Ach ja? Und der Gast, wird er gefunden?"
+                  },
+                  "note": {
+                    "en": "Ah bon ? shows interest or surprise.",
+                    "fr": "Ah bon ? montre ton intérêt ou ta surprise.",
+                    "de": "Ah bon ? zeigt Interesse oder Überraschung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "ines",
+                  "text": "Ah non, je ne te raconte pas la fin !",
+                  "translation": {
+                    "en": "Oh no, I won’t tell you the ending!",
+                    "de": "Oh nein, das Ende erzähle ich dir nicht!"
+                  },
+                  "note": {
+                    "en": "Inès stops here to keep the surprise.",
+                    "fr": "Inès s’arrête ici pour garder la surprise.",
+                    "de": "Inès hört hier auf, damit es eine Überraschung bleibt."
+                  },
+                  "expressionIds": ["la-fin"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "thomas",
+                  "text": "D’accord, ne me dévoile rien. Mais deux heures et demie, ce n’est pas trop long ?",
+                  "translation": {
+                    "en": "All right, don’t reveal anything. But two and a half hours, isn’t that too long?",
+                    "de": "Gut, verrate mir nichts. Aber zweieinhalb Stunden, ist das nicht zu lang?"
+                  },
+                  "note": {
+                    "en": "Ne me dévoile rien: don’t give anything away.",
+                    "fr": "Ne me dévoile rien : garde le secret.",
+                    "de": "Ne me dévoile rien: Behalte das Geheimnis für dich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "ines",
+                  "text": "Pas du tout, on ne s’ennuie pas une seconde. Ce qui m’a plu, c’est l’humour des deux actrices.",
+                  "translation": {
+                    "en": "Not at all, there’s never a dull moment. What I liked was the humour of the two actresses.",
+                    "de": "Überhaupt nicht, man langweilt sich keine Sekunde. Was mir gefallen hat, ist der Humor der beiden Schauspielerinnen."
+                  },
+                  "note": {
+                    "en": "After Ce qui m’a plu, c’est introduces the strong point.",
+                    "fr": "Après Ce qui m’a plu, c’est présente le point fort.",
+                    "de": "Nach Ce qui m’a plu nennt c’est die Stärke."
+                  },
+                  "expressionIds": ["ennui", "m-a-plu"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "thomas",
+                  "text": "Et tu crois que c’est un film pour moi ?",
+                  "translation": {
+                    "en": "And do you think it’s a film for me?",
+                    "de": "Und glaubst du, das ist ein Film für mich?"
+                  },
+                  "note": {
+                    "en": "Thomas asks for a personal recommendation.",
+                    "fr": "Thomas demande un conseil personnel.",
+                    "de": "Thomas bittet um eine persönliche Empfehlung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "ines",
+                  "text": "Oui, tu adores les polars : ça devrait te plaire !",
+                  "translation": {
+                    "en": "Yes, you love crime stories: you should like it!",
+                    "de": "Ja, du liebst Krimis: Das dürfte dir gefallen!"
+                  },
+                  "note": {
+                    "en": "She gives a reason linked to his tastes, then recommends.",
+                    "fr": "Elle donne une raison liée à ses goûts, puis elle conseille.",
+                    "de": "Sie nennt einen Grund, der zu seinem Geschmack passt, und empfiehlt dann."
+                  },
+                  "expressionIds": ["te-plaire"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "thomas",
+                  "text": "Je peux attendre qu’il passe à la télé, non ?",
+                  "translation": {
+                    "en": "I can wait until it’s on TV, can’t I?",
+                    "de": "Ich kann warten, bis er im Fernsehen läuft, oder?"
+                  },
+                  "note": {
+                    "en": "For a film, passer à la télé means to be shown on TV.",
+                    "fr": "Pour un film, passer à la télé veut dire être diffusé.",
+                    "de": "Bei einem Film heißt passer à la télé, dass er im Fernsehen läuft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "ines",
+                  "text": "Non, ça vaut le coup de le voir sur grand écran. Vraiment, je te le conseille.",
+                  "translation": {
+                    "en": "No, it’s worth seeing on the big screen. Really, I recommend it.",
+                    "de": "Nein, es lohnt sich, ihn auf der großen Leinwand zu sehen. Wirklich, ich empfehle ihn dir."
+                  },
+                  "note": {
+                    "en": "Ça vaut le coup de + infinitive.",
+                    "fr": "Ça vaut le coup de + infinitif.",
+                    "de": "Ça vaut le coup de + Infinitiv."
+                  },
+                  "expressionIds": ["vaut-le-coup", "conseille"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "thomas",
+                  "text": "Bon, tu m’as convaincu. J’y vais samedi !",
+                  "translation": {
+                    "en": "OK, you’ve convinced me. I’m going on Saturday!",
+                    "de": "Gut, du hast mich überzeugt. Ich gehe am Samstag hin!"
+                  },
+                  "note": {
+                    "en": "Convaincu agrees with m’, here Thomas. A woman writes convaincue.",
+                    "fr": "Convaincu s’accorde avec m’, ici Thomas. Une femme écrit convaincue.",
+                    "de": "Convaincu richtet sich nach m’, hier Thomas. Eine Frau schreibt convaincue."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "ines",
+                  "text": "Super ! Et ne regarde pas la bande-annonce, elle en montre trop.",
+                  "translation": {
+                    "en": "Great! And don’t watch the trailer, it shows too much.",
+                    "de": "Super! Und schau dir den Trailer nicht an, er zeigt zu viel."
+                  },
+                  "note": {
+                    "en": "En montrer trop: to show too much of it.",
+                    "fr": "En montrer trop : montrer trop de choses.",
+                    "de": "En montrer trop: zu viel davon zeigen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "histoire",
+                  "answerExplanation": {
+                    "en": "Starts the summary of a film or book.",
+                    "fr": "Pour commencer le résumé d’un film ou d’un livre.",
+                    "de": "Leitet die Zusammenfassung eines Films oder Buchs ein."
+                  }
+                },
+                {
+                  "id": "la-fin",
+                  "answerExplanation": {
+                    "en": "La fin is the ending: you keep it secret.",
+                    "fr": "La fin reste secrète : tu ne la racontes pas.",
+                    "de": "La fin ist das Ende: Du behältst es für dich."
+                  }
+                },
+                {
+                  "id": "en-penser",
+                  "answerExplanation": {
+                    "en": "Asks for an opinion; en stands for the film or book.",
+                    "fr": "Pour demander un avis ; en remplace le film ou le livre.",
+                    "de": "Fragt nach der Meinung; en steht für den Film oder das Buch."
+                  }
+                },
+                {
+                  "id": "m-a-plu",
+                  "answerExplanation": {
+                    "en": "Plu comes from plaire: it introduces what you liked.",
+                    "fr": "Plu vient de plaire : tu annonces ce que tu as aimé.",
+                    "de": "Plu kommt von plaire: Du nennst, was dir gefallen hat."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ennui",
+                  "answerExplanation": {
+                    "en": "S’ennuyer means to be bored; here, not for one second.",
+                    "fr": "S’ennuyer, c’est trouver le temps long ; ici, pas une seconde.",
+                    "de": "S’ennuyer heißt sich langweilen; hier keine einzige Sekunde."
+                  }
+                },
+                {
+                  "id": "vaut-le-coup",
+                  "answerExplanation": {
+                    "en": "Vaut comes from valoir, to be worth.",
+                    "fr": "Vaut vient du verbe valoir.",
+                    "de": "Vaut kommt von valoir, wert sein."
+                  }
+                },
+                {
+                  "id": "te-plaire",
+                  "answerExplanation": {
+                    "en": "Plaire à quelqu’un: to be to someone’s liking.",
+                    "fr": "Plaire à quelqu’un : correspondre à ses goûts.",
+                    "de": "Plaire à quelqu’un: jemandem gefallen."
+                  }
+                },
+                {
+                  "id": "conseille",
+                  "answerExplanation": {
+                    "en": "Conseiller quelque chose à quelqu’un: te is the person, le the film or book.",
+                    "fr": "Conseiller quelque chose à quelqu’un : te est la personne, le est le film ou le livre.",
+                    "de": "Conseiller quelque chose à quelqu’un: te ist die Person, le der Film oder das Buch."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "rebondissement",
+                  "answerExplanation": {
+                    "en": "An unexpected event that changes the story.",
+                    "fr": "Un événement inattendu qui change l’histoire.",
+                    "de": "Ein unerwartetes Ereignis, das die Geschichte verändert."
+                  }
+                },
+                {
+                  "id": "coup-de-coeur",
+                  "answerExplanation": {
+                    "en": "Something you fell in love with straight away.",
+                    "fr": "Quelque chose que tu as tout de suite adoré.",
+                    "de": "Etwas, in das du dich sofort verliebt hast."
+                  }
+                },
+                {
+                  "id": "bande-annonce",
+                  "answerExplanation": {
+                    "en": "The short video that advertises a film.",
+                    "fr": "La courte vidéo qui fait la publicité d’un film.",
+                    "de": "Das kurze Video, das für einen Film wirbt."
+                  }
+                },
+                {
+                  "id": "captivant",
+                  "answerExplanation": {
+                    "en": "It holds your attention.",
+                    "fr": "Qui retient toute ton attention.",
+                    "de": "Es hält deine Aufmerksamkeit gefangen."
+                  }
+                },
+                {
+                  "id": "devoiler",
+                  "answerExplanation": {
+                    "en": "To make known something that was secret.",
+                    "fr": "Faire connaître ce qui était secret.",
+                    "de": "Etwas Geheimes bekannt machen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["rebondissement", "coup-de-coeur", "bande-annonce"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "histoire",
+              "context": { "roleId": "thomas", "text": "Ça parle de quoi, ton roman ?" },
+              "roleId": "ines",
+              "before": "",
+              "after": "trois amis qui traversent l’Europe à vélo.",
+              "choiceExpressionIds": ["vaut-le-coup", "histoire", "en-penser", "conseille"],
+              "answerExplanation": {
+                "en": "Thomas asks about the story: C’est l’histoire de + the characters.",
+                "fr": "Thomas demande le sujet : C’est l’histoire de + les personnages.",
+                "de": "Thomas fragt nach dem Inhalt: C’est l’histoire de + die Figuren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "la-fin",
+              "context": {
+                "roleId": "thomas",
+                "text": "Et au dernier chapitre, ils se retrouvent ?"
+              },
+              "roleId": "ines",
+              "before": "Ah, ça, tu verras !",
+              "after": ".",
+              "choiceExpressionIds": ["la-fin", "histoire", "m-a-plu", "en-penser"],
+              "answerExplanation": {
+                "en": "Thomas wants to know how it ends; Inès refuses to say.",
+                "fr": "Thomas veut connaître la fin ; Inès refuse de la dire.",
+                "de": "Thomas will wissen, wie es ausgeht; Inès verrät es nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "en-penser",
+              "context": {
+                "roleId": "ines",
+                "text": "Ça y est, j’ai fini le roman que tu m’as prêté."
+              },
+              "roleId": "thomas",
+              "before": "Ah, super !",
+              "after": "",
+              "choiceExpressionIds": ["te-plaire", "la-fin", "en-penser", "histoire"],
+              "answerExplanation": {
+                "en": "She has finished the novel, so Thomas asks for her opinion.",
+                "fr": "Elle a fini le roman, donc Thomas lui demande son avis.",
+                "de": "Sie hat den Roman zu Ende gelesen, also fragt Thomas nach ihrer Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "m-a-plu",
+              "context": { "roleId": "thomas", "text": "Pourquoi tu as aimé ce film ?" },
+              "roleId": "ines",
+              "before": "",
+              "after": ", c’est surtout la musique.",
+              "choiceExpressionIds": ["histoire", "en-penser", "la-fin", "m-a-plu"],
+              "answerExplanation": {
+                "en": "To give a strong point: Ce qui m’a plu, c’est + noun.",
+                "fr": "Pour donner un point fort : Ce qui m’a plu, c’est + nom.",
+                "de": "Um eine Stärke zu nennen: Ce qui m’a plu, c’est + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ennui",
+              "context": {
+                "roleId": "thomas",
+                "text": "Six cents pages ? Ce n’est pas trop long ?"
+              },
+              "roleId": "ines",
+              "before": "Non, au contraire !",
+              "after": ".",
+              "choiceExpressionIds": ["en-penser", "ennui", "histoire", "la-fin"],
+              "answerExplanation": {
+                "en": "Thomas fears the book is too long; Inès says it is never boring.",
+                "fr": "Thomas a peur que le livre soit trop long ; Inès dit qu’il n’est jamais ennuyeux.",
+                "de": "Thomas fürchtet, das Buch sei zu lang; Inès sagt, dass es nie langweilig ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "vaut-le-coup",
+              "context": {
+                "roleId": "thomas",
+                "text": "Je le regarde chez moi ou je vais au cinéma ?"
+              },
+              "roleId": "ines",
+              "before": "",
+              "after": "d’aller au cinéma : les images sont magnifiques.",
+              "choiceExpressionIds": ["vaut-le-coup", "conseille", "ennui", "histoire"],
+              "answerExplanation": {
+                "en": "Ça vaut le coup is followed by de + infinitive: d’aller. Je te le conseille already has its object, le.",
+                "fr": "Ça vaut le coup est suivi de de + infinitif : d’aller. Je te le conseille a déjà son complément, le.",
+                "de": "Auf Ça vaut le coup folgt de + Infinitiv: d’aller. Je te le conseille hat mit le schon sein Objekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "te-plaire",
+              "context": {
+                "roleId": "thomas",
+                "text": "Moi, j’aime surtout les histoires vraies."
+              },
+              "roleId": "ines",
+              "before": "Alors, lis cette biographie !",
+              "after": ".",
+              "choiceExpressionIds": ["m-a-plu", "en-penser", "te-plaire", "histoire"],
+              "answerExplanation": {
+                "en": "Inès links the book to Thomas’s tastes: he will probably like it.",
+                "fr": "Inès relie le livre aux goûts de Thomas : il va probablement l’aimer.",
+                "de": "Inès verbindet das Buch mit Thomas’ Geschmack: Es wird ihm wahrscheinlich gefallen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "conseille",
+              "context": { "roleId": "thomas", "text": "Ce polar, je l’achète ou pas ?" },
+              "roleId": "ines",
+              "before": "Oui, achète-le !",
+              "after": "les yeux fermés.",
+              "choiceExpressionIds": ["te-plaire", "vaut-le-coup", "ennui", "conseille"],
+              "answerExplanation": {
+                "en": "Conseiller les yeux fermés (literally “with closed eyes”): to recommend without hesitation.",
+                "fr": "Conseiller les yeux fermés : conseiller sans hésiter.",
+                "de": "Conseiller les yeux fermés (wörtlich „mit geschlossenen Augen“): ohne Zögern empfehlen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "histoire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "l’histoire" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "quatre étudiants" },
+                { "tokenId": "t5", "text": "qui" },
+                { "tokenId": "t6", "text": "partagent" },
+                { "tokenId": "t7", "text": "un appartement." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "C’est l’histoire de + characters + qui + verb.",
+                "fr": "C’est l’histoire de + personnages + qui + verbe.",
+                "de": "C’est l’histoire de + Figuren + qui + Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "la-fin",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le début est drôle," },
+                { "tokenId": "t2", "text": "mais" },
+                { "tokenId": "t3", "text": "je" },
+                { "tokenId": "t4", "text": "ne" },
+                { "tokenId": "t5", "text": "te" },
+                { "tokenId": "t6", "text": "raconte" },
+                { "tokenId": "t7", "text": "pas" },
+                { "tokenId": "t8", "text": "la fin." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Ne and pas go around the pronoun te and the verb.",
+                "fr": "Ne et pas entourent le pronom te et le verbe.",
+                "de": "Ne und pas umschließen das Pronomen te und das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "en-penser",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et le roman," },
+                { "tokenId": "t2", "text": "qu’est-ce que" },
+                { "tokenId": "t3", "text": "tu" },
+                { "tokenId": "t4", "text": "en" },
+                { "tokenId": "t5", "text": "as" },
+                { "tokenId": "t6", "text": "pensé ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In the passé composé, en stands before the auxiliary: tu en as pensé.",
+                "fr": "Au passé composé, en se place devant l’auxiliaire : tu en as pensé.",
+                "de": "Im Passé composé steht en vor dem Hilfsverb: tu en as pensé."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "m-a-plu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce" },
+                { "tokenId": "t2", "text": "qui" },
+                { "tokenId": "t3", "text": "m’a" },
+                { "tokenId": "t4", "text": "plu," },
+                { "tokenId": "t5", "text": "c’est" },
+                { "tokenId": "t6", "text": "le personnage" },
+                { "tokenId": "t7", "text": "du grand-père." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ce qui m’a plu comes first, then c’est + the strong point.",
+                "fr": "Ce qui m’a plu vient d’abord, puis c’est + le point fort.",
+                "de": "Zuerst Ce qui m’a plu, dann c’est + die Stärke."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ennui",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le film est long," },
+                { "tokenId": "t2", "text": "mais" },
+                { "tokenId": "t3", "text": "on" },
+                { "tokenId": "t4", "text": "ne" },
+                { "tokenId": "t5", "text": "s’ennuie" },
+                { "tokenId": "t6", "text": "pas" },
+                { "tokenId": "t7", "text": "une seconde." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ne and pas go around s’ennuie; une seconde ends the sentence.",
+                "fr": "Ne et pas entourent s’ennuie ; une seconde termine la phrase.",
+                "de": "Ne und pas umschließen s’ennuie; une seconde steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "vaut-le-coup",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ça" },
+                { "tokenId": "t2", "text": "vaut" },
+                { "tokenId": "t3", "text": "le coup" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "lire" },
+                { "tokenId": "t6", "text": "les trois tomes." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ça vaut le coup de + infinitive.",
+                "fr": "Ça vaut le coup de + infinitif.",
+                "de": "Ça vaut le coup de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "te-plaire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si tu aimes" },
+                { "tokenId": "t2", "text": "la science-fiction," },
+                { "tokenId": "t3", "text": "ça" },
+                { "tokenId": "t4", "text": "devrait" },
+                { "tokenId": "t5", "text": "te" },
+                { "tokenId": "t6", "text": "plaire." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The pronoun te stands before the infinitive plaire.",
+                "fr": "Le pronom te se place devant l’infinitif plaire.",
+                "de": "Das Pronomen te steht vor dem Infinitiv plaire."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "conseille",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce roman graphique," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "te" },
+                { "tokenId": "t4", "text": "le" },
+                { "tokenId": "t5", "text": "conseille" },
+                { "tokenId": "t6", "text": "vraiment." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Te comes before le, and both stand before the verb.",
+                "fr": "Te vient avant le, et les deux se placent devant le verbe.",
+                "de": "Te steht vor le, und beide stehen vor dem Verb."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "histoire",
+              "context": { "roleId": "thomas", "text": "Il parle de quoi, ton livre ?" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Je l’ai acheté à la gare." },
+                {
+                  "optionId": "o2",
+                  "text": "C’est l’histoire de trois frères qui ouvrent un restaurant."
+                },
+                { "optionId": "o3", "text": "Il fait trois cents pages." },
+                { "optionId": "o4", "text": "Non, je n’ai pas vu ce film." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Thomas asks what the book is about: Inès sums up the story.",
+                "fr": "Thomas demande le sujet du livre : Inès résume l’histoire.",
+                "de": "Thomas fragt, worum es im Buch geht: Inès fasst die Geschichte zusammen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "la-fin",
+              "context": {
+                "roleId": "thomas",
+                "text": "Alors, dans ce polar, qui est le coupable ?"
+              },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Oui, je l’ai fini hier soir." },
+                { "optionId": "o2", "text": "Il y a deux tomes." },
+                { "optionId": "o3", "text": "Lis-le ! Moi, je ne te raconte pas la fin." },
+                { "optionId": "o4", "text": "Ce qui m’a plu, c’est le rythme." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Naming the culprit would give away the ending, so Inès refuses.",
+                "fr": "Donner le nom du coupable dévoilerait la fin, donc Inès refuse.",
+                "de": "Den Täter zu nennen, würde das Ende verraten, also weigert sich Inès."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "en-penser",
+              "context": {
+                "roleId": "ines",
+                "text": "Hier, j’ai enfin vu le film dont tu m’as parlé."
+              },
+              "roleId": "thomas",
+              "options": [
+                { "optionId": "o1", "text": "Ah ! Et qu’est-ce que tu en as pensé ?" },
+                { "optionId": "o2", "text": "Tu iras le voir quand ?" },
+                { "optionId": "o3", "text": "Vas-y, ça devrait te plaire." },
+                { "optionId": "o4", "text": "Je ne te raconte pas la fin." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She has already seen the film, so Thomas asks for her opinion.",
+                "fr": "Elle a déjà vu le film, donc Thomas lui demande son avis.",
+                "de": "Sie hat den Film schon gesehen, also fragt Thomas nach ihrer Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "m-a-plu",
+              "context": { "roleId": "thomas", "text": "Qu’est-ce que tu as aimé dans ce film ?" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Je l’ai vu avec ma sœur." },
+                { "optionId": "o2", "text": "Il passe encore ce soir." },
+                { "optionId": "o3", "text": "Non, pas encore." },
+                { "optionId": "o4", "text": "Ce qui m’a plu, c’est le jeu des acteurs." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Thomas asks for a strong point: the acting.",
+                "fr": "Thomas demande un point fort : le jeu des acteurs.",
+                "de": "Thomas fragt nach einer Stärke: der Leistung der Schauspieler."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ennui",
+              "context": {
+                "roleId": "thomas",
+                "text": "Trois heures de film ? Tu n’as pas dormi ?"
+              },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Non, la séance est à vingt heures." },
+                { "optionId": "o2", "text": "Non, on ne s’ennuie pas une seconde." },
+                { "optionId": "o3", "text": "Oui, j’ai pris deux billets." },
+                { "optionId": "o4", "text": "Oui, je vais le voir demain." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Thomas thinks a long film must be boring; Inès says it is not.",
+                "fr": "Thomas pense qu’un film si long est ennuyeux ; Inès dit que non.",
+                "de": "Thomas denkt, ein so langer Film sei langweilig; Inès widerspricht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "vaut-le-coup",
+              "context": {
+                "roleId": "thomas",
+                "text": "Il faut vraiment lire le livre avant de voir le film ?"
+              },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Oui, j’ai perdu mon billet." },
+                { "optionId": "o2", "text": "Non, la salle est au premier étage." },
+                {
+                  "optionId": "o3",
+                  "text": "Oui, ça vaut le coup : le roman est bien plus riche."
+                },
+                { "optionId": "o4", "text": "Non, cette actrice joue très bien." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Inès says that reading the book first is time well spent, and why.",
+                "fr": "Inès dit que lire le livre d’abord en vaut la peine, et pourquoi.",
+                "de": "Inès sagt, dass es sich lohnt, zuerst das Buch zu lesen, und warum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "te-plaire",
+              "context": {
+                "roleId": "thomas",
+                "text": "Je cherche un roman drôle pour les vacances."
+              },
+              "roleId": "ines",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Prends celui-ci, ça devrait te plaire : j’ai ri à chaque page."
+                },
+                { "optionId": "o2", "text": "Prends celui-ci, j’ai pleuré du début à la fin." },
+                { "optionId": "o3", "text": "Et qu’est-ce que tu en as pensé ?" },
+                { "optionId": "o4", "text": "Désolée, je n’ai pas vu ce film." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He wants a funny novel: Inès laughed on every page.",
+                "fr": "Il veut un roman drôle : Inès a ri à chaque page.",
+                "de": "Er möchte einen lustigen Roman: Inès hat auf jeder Seite gelacht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "conseille",
+              "context": {
+                "roleId": "thomas",
+                "text": "Tu as lu ce polar ? J’hésite à l’acheter."
+              },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Oui, je l’ai trouvé nul : achète-le vite !" },
+                { "optionId": "o2", "text": "Non, je l’ai lu deux fois." },
+                { "optionId": "o3", "text": "Oui, le film commence à vingt heures." },
+                { "optionId": "o4", "text": "Oui, et je te le conseille : il est captivant." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Inès has read it, recommends it and gives a reason.",
+                "fr": "Inès l’a lu, elle le conseille et donne une raison.",
+                "de": "Inès hat ihn gelesen, empfiehlt ihn und nennt einen Grund."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rebondissement",
+              "wordId": "rebondissement",
+              "prompt": { "en": "plot twist (reb…)", "de": "überraschende Wendung (reb…)" },
+              "accepted": { "answers": ["un rebondissement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un rebondissement.",
+                "fr": "Nom masculin : un rebondissement.",
+                "de": "Maskulines Nomen: un rebondissement."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-coup-de-coeur",
+              "wordId": "coup-de-coeur",
+              "prompt": {
+                "en": "personal favourite (c… de c…)",
+                "de": "persönlicher Favorit (c… de c…)"
+              },
+              "accepted": { "answers": ["un coup de cœur", "un coup de coeur"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un coup de cœur.",
+                "fr": "Nom masculin : un coup de cœur.",
+                "de": "Maskulines Nomen: un coup de cœur."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bande-annonce",
+              "wordId": "bande-annonce",
+              "prompt": {
+                "en": "trailer (for a film) (b…-a…)",
+                "de": "Trailer (zu einem Film) (b…-a…)"
+              },
+              "accepted": { "answers": ["une bande-annonce", "une bande annonce"] },
+              "answerExplanation": {
+                "en": "Feminine noun, with a hyphen: une bande-annonce.",
+                "fr": "Nom féminin, avec un trait d’union : une bande-annonce.",
+                "de": "Feminines Nomen mit Bindestrich: une bande-annonce."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-captivant",
+              "wordId": "captivant",
+              "prompt": { "en": "gripping (cap…)", "de": "fesselnd (cap…)" },
+              "accepted": { "answers": ["captivant", "captivante"] },
+              "answerExplanation": {
+                "en": "Adjective: captivant, feminine captivante.",
+                "fr": "Adjectif : captivant, au féminin captivante.",
+                "de": "Adjektiv: captivant, feminin captivante."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-devoiler",
+              "wordId": "devoiler",
+              "prompt": { "en": "to reveal (dév…)", "de": "verraten, enthüllen (dév…)" },
+              "accepted": { "answers": ["dévoiler"] },
+              "answerExplanation": {
+                "en": "Regular -er verb: dévoiler la fin.",
+                "fr": "Verbe régulier en -er : dévoiler la fin.",
+                "de": "Regelmäßiges Verb auf -er: dévoiler la fin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "ennui",
+              "context": {
+                "roleId": "thomas",
+                "text": "Cinq cents pages, ce n’est pas un peu long ?"
+              },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est drôle et on" },
+                { "tokenId": "t2", "text": "ne s’ennuie" },
+                { "tokenId": "t3", "text": "pas une" },
+                { "tokenId": "t4", "text": "seconde." },
+                { "tokenId": "t5", "text": "ne s’ennuient" },
+                { "tokenId": "t6", "text": "pas un" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "On takes a singular verb (s’ennuie), and seconde is feminine: une seconde.",
+                "fr": "Après on, le verbe est au singulier (s’ennuie), et seconde est féminin : une seconde.",
+                "de": "Nach on steht das Verb im Singular (s’ennuie), und seconde ist feminin: une seconde."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "la-fin",
+              "context": { "roleId": "thomas", "text": "Est-ce que le héros meurt ?" },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Surprise ! Je" },
+                { "tokenId": "t2", "text": "ne te raconte" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "la fin." },
+                { "tokenId": "t5", "text": "ne te racontes" },
+                { "tokenId": "t6", "text": "le fin." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With je, raconte has no -s; fin is feminine: la fin.",
+                "fr": "Avec je, raconte ne prend pas de -s ; fin est féminin : la fin.",
+                "de": "Mit je hat raconte kein -s; fin ist feminin: la fin."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "te-plaire",
+              "context": { "roleId": "thomas", "text": "J’adore les films qui finissent bien." },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Regarde celui-ci, ça" },
+                { "tokenId": "t3", "text": "devrait" },
+                { "tokenId": "t4", "text": "te plaire." },
+                { "tokenId": "t5", "text": "devrais" },
+                { "tokenId": "t6", "text": "te plu." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With ça, devrait ends in -t, and devoir is followed by the infinitive plaire.",
+                "fr": "Avec ça, devrait finit par -t, et devoir est suivi de l’infinitif plaire.",
+                "de": "Mit ça endet devrait auf -t, und auf devoir folgt der Infinitiv plaire."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "vaut-le-coup",
+              "context": { "roleId": "thomas", "text": "On attend la sortie du film en DVD ?" },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non, ça" },
+                { "tokenId": "t2", "text": "vaut" },
+                { "tokenId": "t3", "text": "le coup" },
+                { "tokenId": "t4", "text": "de le voir au" },
+                { "tokenId": "t5", "text": "cinéma." },
+                { "tokenId": "t6", "text": "veut" },
+                { "tokenId": "t7", "text": "à le voir au" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Vaut comes from valoir (veut from vouloir), and the expression takes de before a verb.",
+                "fr": "Vaut vient de valoir (veut vient de vouloir), et l’expression prend de devant un verbe.",
+                "de": "Vaut kommt von valoir (veut von vouloir), und vor einem Verb steht de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "ines",
+                  "before": "Alors, ton roman de vacances,",
+                  "translation": {
+                    "en": "So, your holiday novel, what did you think of it?",
+                    "de": "Na, dein Urlaubsroman, wie fandest du ihn?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "en-penser",
+                    "accepted": {
+                      "answers": [
+                        "qu’est-ce que tu en as pensé",
+                        "qu’est-ce que t’en as pensé",
+                        "tu en as pensé quoi",
+                        "t’en as pensé quoi",
+                        "qu’en as-tu pensé"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Inès asks for an opinion: qu’est-ce que tu en as pensé ?",
+                      "fr": "Inès demande un avis : qu’est-ce que tu en as pensé ?",
+                      "de": "Inès fragt nach der Meinung: qu’est-ce que tu en as pensé ?"
+                    }
+                  },
+                  "after": "? (penser)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "thomas",
+                  "before": "J’ai beaucoup aimé !",
+                  "translation": {
+                    "en": "I liked it a lot! It’s the story of two neighbours who haven’t spoken to each other for ten years.",
+                    "de": "Er hat mir sehr gefallen! Es ist die Geschichte von zwei Nachbarn, die seit zehn Jahren nicht mehr miteinander sprechen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "histoire",
+                    "accepted": {
+                      "answers": [
+                        "C’est l’histoire de",
+                        "Ça raconte l’histoire de",
+                        "Il raconte l’histoire de",
+                        "Cela raconte l’histoire de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Thomas starts his summary: C’est l’histoire de + the characters.",
+                      "fr": "Thomas commence son résumé : C’est l’histoire de + les personnages.",
+                      "de": "Thomas beginnt seine Zusammenfassung: C’est l’histoire de + die Figuren."
+                    }
+                  },
+                  "after": "deux voisins qui ne se parlent plus depuis dix ans."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "ines",
+                  "before": "Et ils redeviennent amis ?",
+                  "translation": {
+                    "en": "And do they become friends again?",
+                    "de": "Und werden sie wieder Freunde?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "thomas",
+                  "before": "Ah, ça, je ne veux pas le dévoiler !",
+                  "translation": {
+                    "en": "Ah, that I don’t want to reveal!",
+                    "de": "Ah, das will ich nicht verraten!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "ines",
+                  "before": "D’accord. Et pourquoi tu l’as aimé ?",
+                  "translation": {
+                    "en": "All right. And why did you like it?",
+                    "de": "Gut. Und warum hat er dir gefallen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "thomas",
+                  "before": "",
+                  "translation": {
+                    "en": "What I liked was the author’s humour.",
+                    "de": "Was mir gefallen hat, ist der Humor des Autors."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "m-a-plu",
+                    "accepted": {
+                      "answers": [
+                        "Ce qui m’a plu",
+                        "Ce que j’ai aimé",
+                        "Ce qui m’a bien plu",
+                        "Ce que j’ai bien aimé",
+                        "Ce que j’ai apprécié"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives a strong point: Ce qui m’a plu, c’est + noun.",
+                      "fr": "Il donne un point fort : Ce qui m’a plu, c’est + nom.",
+                      "de": "Er nennt eine Stärke: Ce qui m’a plu, c’est + Nomen."
+                    }
+                  },
+                  "after": ", c’est l’humour de l’auteur."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "ines",
+                  "before": "J’ai peu de temps pour lire. Il est long ?",
+                  "translation": {
+                    "en": "I don’t have much time to read. Is it long?",
+                    "de": "Ich habe wenig Zeit zum Lesen. Ist er lang?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "thomas",
+                  "before": "Non, il fait cent cinquante pages.",
+                  "translation": {
+                    "en": "No, it’s a hundred and fifty pages long.",
+                    "de": "Nein, er hat hundertfünfzig Seiten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "ines",
+                  "before": "Donc, je l’achète ?",
+                  "translation": {
+                    "en": "So, shall I buy it?",
+                    "de": "Also, soll ich ihn kaufen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "thomas",
+                  "before": "Oui,",
+                  "translation": {
+                    "en": "Yes, I recommend it! It’s my personal favourite of the summer.",
+                    "de": "Ja, ich empfehle ihn dir! Er ist mein persönlicher Favorit des Sommers."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "conseille",
+                    "accepted": {
+                      "answers": [
+                        "je te le conseille",
+                        "je te le recommande",
+                        "je le conseille",
+                        "je le recommande"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He recommends the novel to Inès: je te le conseille.",
+                      "fr": "Il recommande le roman à Inès : je te le conseille.",
+                      "de": "Er empfiehlt Inès den Roman: je te le conseille."
+                    }
+                  },
+                  "after": "! C’est mon coup de cœur de l’été."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "ines",
+                  "before": "Parfait, je passerai à la librairie demain.",
+                  "translation": {
+                    "en": "Perfect, I’ll drop by the bookshop tomorrow.",
+                    "de": "Perfekt, ich gehe morgen in der Buchhandlung vorbei."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "thomas",
+                  "before": "Vas-y plutôt ce soir :",
+                  "translation": {
+                    "en": "Go this evening instead: it’s worth it, the author will be there!",
+                    "de": "Geh lieber heute Abend hin: Es lohnt sich, der Autor wird da sein!"
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "vaut-le-coup",
+                    "accepted": {
+                      "answers": [
+                        "ça vaut le coup",
+                        "ça vaut la peine",
+                        "ça en vaut la peine",
+                        "cela vaut le coup",
+                        "cela vaut la peine",
+                        "cela en vaut la peine",
+                        "ça vaut vraiment le coup"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Going this evening is time well spent: ça vaut le coup.",
+                      "fr": "Y aller ce soir est une bonne idée, elle ne le regrettera pas : ça vaut le coup.",
+                      "de": "Heute Abend hinzugehen ist gut investierte Zeit: ça vaut le coup."
+                    }
+                  },
+                  "after": ", l’auteur sera là !"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

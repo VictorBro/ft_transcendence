@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-explaining-step-by-step",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Expliquer une démarche étape par étape",
+  "objective": {
+    "en": "Explain to someone how to do something step by step, check that they are following, and show that you have understood.",
+    "fr": "Expliquer à quelqu’un comment faire quelque chose étape par étape, vérifier qu’il suit et montrer qu’on a compris.",
+    "de": "Jemandem Schritt für Schritt erklären, wie etwas geht, prüfen, ob er mitkommt, und zeigen, dass man verstanden hat."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:26:01.358Z",
+    "inputHashes": {
+      "outline": "347ca48ebd01f67b3c41dbe0f0a503b9f9ee3d5a4a6ac63ad48fd54c86b3568a",
+      "brief": "35f0dcc716565a55b0b89105c2be353791d4ad863ab505c188a5e8c744a41169"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["etape", "identifiant", "fichier", "onglet", "cocher"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "dabord-il-faut",
+                "une-fois-fait",
+                "jusque-la-ca-va",
+                "noublie-pas",
+                "il-ne-te-reste",
+                "si-jai-compris"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "etudiant",
+                  "text": "Salut ! Tu peux m’expliquer comment rendre mon devoir en ligne ?",
+                  "translation": {
+                    "en": "Hi! Can you explain to me how to hand in my assignment online?",
+                    "de": "Hallo! Kannst du mir erklären, wie ich meine Arbeit online abgebe?"
+                  },
+                  "note": {
+                    "en": "Expliquer comment + infinitive: a simple way to ask for an explanation.",
+                    "fr": "Expliquer comment + infinitif : une façon simple de demander une explication.",
+                    "de": "Expliquer comment + Infinitiv: So bittest du einfach um eine Erklärung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "tutrice",
+                  "text": "Bien sûr. D’abord, il faut que tu ailles sur le site de la fac.",
+                  "translation": {
+                    "en": "Of course. First, you have to go to the university website.",
+                    "de": "Klar. Zuerst musst du auf die Website der Uni gehen."
+                  },
+                  "note": {
+                    "en": "The first step: il faut que tu + subjunctive (ailles, from aller).",
+                    "fr": "La première étape : il faut que tu + subjonctif (ailles, du verbe aller).",
+                    "de": "Der erste Schritt: il faut que tu + Subjonctif (ailles, von aller)."
+                  },
+                  "expressionIds": ["dabord-il-faut"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "etudiant",
+                  "text": "Et là, j’entre mon identifiant et mon mot de passe ?",
+                  "translation": {
+                    "en": "And there I enter my username and password?",
+                    "de": "Und da gebe ich meinen Benutzernamen und mein Passwort ein?"
+                  },
+                  "note": {
+                    "en": "He guesses the next step and checks it with a question.",
+                    "fr": "Il devine la suite et la vérifie avec une question.",
+                    "de": "Er errät den nächsten Schritt und überprüft ihn mit einer Frage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "tutrice",
+                  "text": "Oui. Une fois que c’est fait, tu ouvres l’onglet « Devoirs ». Jusque-là, ça va ?",
+                  "translation": {
+                    "en": "Yes. Once that’s done, you open the “Devoirs” tab. Is everything clear so far?",
+                    "de": "Ja. Wenn das erledigt ist, öffnest du den Tab „Devoirs“. Ist bis hierhin alles klar?"
+                  },
+                  "note": {
+                    "en": "She moves on to the next step, then checks that he is following. The steps are in the present: tu ouvres.",
+                    "fr": "Elle passe à l’étape suivante, puis vérifie qu’il suit. Les étapes sont au présent : tu ouvres.",
+                    "de": "Sie geht zum nächsten Schritt über und prüft dann, ob er mitkommt. Die Schritte stehen im Präsens: tu ouvres."
+                  },
+                  "expressionIds": ["une-fois-fait", "jusque-la-ca-va"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "etudiant",
+                  "text": "Oui, je te suis. Et après ?",
+                  "translation": {
+                    "en": "Yes, I’m with you. And then?",
+                    "de": "Ja, ich komme mit. Und dann?"
+                  },
+                  "note": {
+                    "en": "Je te suis comes from suivre here: I am following you.",
+                    "fr": "Ici, je te suis vient du verbe suivre : je comprends ce que tu dis.",
+                    "de": "Je te suis kommt hier von suivre: Ich kann dir folgen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "tutrice",
+                  "text": "Tu choisis ton fichier et tu coches la case « Version finale ». N’oublie pas de vérifier le nom du fichier.",
+                  "translation": {
+                    "en": "You choose your file and tick the “Version finale” box. Don’t forget to check the file name.",
+                    "de": "Du wählst deine Datei aus und kreuzt das Kästchen „Version finale“ an. Vergiss nicht, den Dateinamen zu überprüfen."
+                  },
+                  "note": {
+                    "en": "N’oublie pas de + infinitive points out a detail that matters.",
+                    "fr": "N’oublie pas de + infinitif signale un détail important.",
+                    "de": "N’oublie pas de + Infinitiv weist auf ein wichtiges Detail hin."
+                  },
+                  "expressionIds": ["noublie-pas"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "etudiant",
+                  "text": "Attends, je note… Voilà, c’est bon.",
+                  "translation": {
+                    "en": "Wait, I’m writing it down… There, done.",
+                    "de": "Warte, ich schreibe es auf… So, fertig."
+                  },
+                  "note": {
+                    "en": "Attends gives you time when the explanation goes too fast.",
+                    "fr": "Attends te donne du temps quand l’explication va trop vite.",
+                    "de": "Mit attends gewinnst du Zeit, wenn die Erklärung zu schnell geht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "tutrice",
+                  "text": "Il ne te reste plus qu’à cliquer sur « Envoyer ».",
+                  "translation": {
+                    "en": "Now all you have to do is click on “Envoyer”.",
+                    "de": "Jetzt musst du nur noch auf „Envoyer“ klicken."
+                  },
+                  "note": {
+                    "en": "The last step: il ne te reste plus qu’à + infinitive.",
+                    "fr": "La dernière étape : il ne te reste plus qu’à + infinitif.",
+                    "de": "Der letzte Schritt: il ne te reste plus qu’à + Infinitiv."
+                  },
+                  "expressionIds": ["il-ne-te-reste"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "etudiant",
+                  "text": "Si j’ai bien compris, je me connecte, je choisis mon fichier, je coche la case et j’envoie.",
+                  "translation": {
+                    "en": "If I’ve understood correctly, I log in, choose my file, tick the box and send it.",
+                    "de": "Wenn ich das richtig verstanden habe, melde ich mich an, wähle meine Datei aus, kreuze das Kästchen an und schicke alles ab."
+                  },
+                  "note": {
+                    "en": "He sums up the steps so that she can correct him if necessary.",
+                    "fr": "Il résume les étapes pour qu’elle puisse le corriger si nécessaire.",
+                    "de": "Er fasst die Schritte zusammen, damit sie ihn bei Bedarf korrigieren kann."
+                  },
+                  "expressionIds": ["si-jai-compris"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "tutrice",
+                  "text": "C’est ça ! Tu as bien retenu les étapes.",
+                  "translation": {
+                    "en": "That’s it! You’ve remembered the steps well.",
+                    "de": "Genau! Du hast dir die Schritte gut gemerkt."
+                  },
+                  "note": {
+                    "en": "C’est ça confirms that the other person has understood.",
+                    "fr": "C’est ça confirme que l’autre a bien compris.",
+                    "de": "C’est ça bestätigt, dass der andere richtig verstanden hat."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "dabord-il-faut",
+                  "answerExplanation": {
+                    "en": "D’abord announces the first step; il faut que tu is followed by the subjunctive.",
+                    "fr": "D’abord annonce la première étape ; il faut que tu est suivi du subjonctif.",
+                    "de": "D’abord kündigt den ersten Schritt an; nach il faut que tu steht der Subjonctif."
+                  }
+                },
+                {
+                  "id": "une-fois-fait",
+                  "answerExplanation": {
+                    "en": "Une fois que means once: one step is finished, the next one begins.",
+                    "fr": "Une fois que veut dire quand, après que : une étape est finie, la suivante commence.",
+                    "de": "Une fois que heißt sobald: Ein Schritt ist fertig, der nächste beginnt."
+                  }
+                },
+                {
+                  "id": "jusque-la-ca-va",
+                  "answerExplanation": {
+                    "en": "Jusque-là means up to this point; ça va ? checks that the other person is following.",
+                    "fr": "Jusque-là veut dire jusqu’à ce point ; ça va ? vérifie que l’autre suit.",
+                    "de": "Jusque-là heißt bis zu diesem Punkt; ça va ? prüft, ob der andere mitkommt."
+                  }
+                },
+                {
+                  "id": "noublie-pas",
+                  "answerExplanation": {
+                    "en": "Oublier de + infinitive: to forget to do something.",
+                    "fr": "Oublier de + infinitif : ne pas penser à faire quelque chose.",
+                    "de": "Oublier de + Infinitiv: vergessen, etwas zu tun."
+                  }
+                },
+                {
+                  "id": "il-ne-te-reste",
+                  "answerExplanation": {
+                    "en": "Ne… plus que: only this is left. It announces the last step.",
+                    "fr": "Ne… plus que : il y a seulement ça à faire. On annonce la dernière étape.",
+                    "de": "Ne… plus que: Nur das bleibt noch zu tun. Es kündigt den letzten Schritt an."
+                  }
+                },
+                {
+                  "id": "si-jai-compris",
+                  "answerExplanation": {
+                    "en": "The listener says this before repeating the steps.",
+                    "fr": "La personne qui écoute le dit avant de répéter les étapes.",
+                    "de": "Das sagt, wer zuhört, bevor er die Schritte wiederholt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "etape",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une étape, one part of a procedure.",
+                    "fr": "Nom féminin : une étape, une partie d’une démarche.",
+                    "de": "Feminines Nomen: une étape, ein Teil eines Ablaufs."
+                  }
+                },
+                {
+                  "id": "identifiant",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un identifiant, entered with the password.",
+                    "fr": "Nom masculin : un identifiant, qu’on entre avec le mot de passe.",
+                    "de": "Maskulines Nomen: un identifiant, den man mit dem Passwort eingibt."
+                  }
+                },
+                {
+                  "id": "fichier",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un fichier, a document on a computer.",
+                    "fr": "Nom masculin : un fichier, un document sur un ordinateur.",
+                    "de": "Maskulines Nomen: un fichier, ein Dokument auf dem Computer."
+                  }
+                },
+                {
+                  "id": "onglet",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un onglet, which you click on to open a page.",
+                    "fr": "Nom masculin : un onglet, sur lequel tu cliques pour ouvrir une page.",
+                    "de": "Maskulines Nomen: un onglet, auf den du klickst, um eine Seite zu öffnen."
+                  }
+                },
+                {
+                  "id": "cocher",
+                  "answerExplanation": {
+                    "en": "Verb: cocher une case, to tick a box.",
+                    "fr": "Verbe : cocher une case, y mettre une petite marque.",
+                    "de": "Verb: cocher une case, ein Kästchen ankreuzen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["etape", "identifiant", "fichier", "onglet"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "dabord-il-faut",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Comment on s’inscrit à la bibliothèque ?"
+              },
+              "roleId": "tutrice",
+              "before": "",
+              "after": "remplisses ce formulaire.",
+              "choiceExpressionIds": [
+                "dabord-il-faut",
+                "noublie-pas",
+                "il-ne-te-reste",
+                "une-fois-fait"
+              ],
+              "answerExplanation": {
+                "en": "Remplisses is a subjunctive with tu: it needs il faut que tu.",
+                "fr": "Remplisses est un subjonctif avec tu : il faut donc il faut que tu.",
+                "de": "Remplisses ist ein Subjonctif mit tu: Davor muss il faut que tu stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "une-fois-fait",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Je dois d’abord allumer l’imprimante, c’est ça ?"
+              },
+              "roleId": "tutrice",
+              "before": "Oui.",
+              "after": ", tu choisis ton document.",
+              "choiceExpressionIds": [
+                "noublie-pas",
+                "une-fois-fait",
+                "dabord-il-faut",
+                "il-ne-te-reste"
+              ],
+              "answerExplanation": {
+                "en": "The printer is on: this step is done, and a complete sentence follows (tu choisis…).",
+                "fr": "L’imprimante est allumée : cette étape est finie, et une phrase complète suit (tu choisis…).",
+                "de": "Der Drucker ist an: Dieser Schritt ist fertig, und es folgt ein ganzer Satz (tu choisis…)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "jusque-la-ca-va",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Je clique sur « Inscription » et j’entre mon nom."
+              },
+              "roleId": "tutrice",
+              "before": "Exactement.",
+              "after": "",
+              "choiceExpressionIds": [
+                "une-fois-fait",
+                "dabord-il-faut",
+                "jusque-la-ca-va",
+                "il-ne-te-reste"
+              ],
+              "answerExplanation": {
+                "en": "She checks that he is following. The other three expressions need something after them.",
+                "fr": "Elle vérifie qu’il suit. Les trois autres expressions demandent une suite.",
+                "de": "Sie prüft, ob er mitkommt. Nach den drei anderen Ausdrücken muss noch etwas folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "noublie-pas",
+              "context": { "roleId": "etudiant", "text": "Demain, je passe mon examen à Lille." },
+              "roleId": "tutrice",
+              "before": "",
+              "after": "prendre ta carte d’étudiant.",
+              "choiceExpressionIds": [
+                "si-jai-compris",
+                "dabord-il-faut",
+                "une-fois-fait",
+                "noublie-pas"
+              ],
+              "answerExplanation": {
+                "en": "Prendre is an infinitive: N’oublie pas de + infinitive.",
+                "fr": "Prendre est un infinitif : N’oublie pas de + infinitif.",
+                "de": "Prendre ist ein Infinitiv: N’oublie pas de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "il-ne-te-reste",
+              "context": {
+                "roleId": "etudiant",
+                "text": "J’ai rempli le formulaire et je l’ai signé."
+              },
+              "roleId": "tutrice",
+              "before": "Parfait !",
+              "after": "le déposer au secrétariat.",
+              "choiceExpressionIds": [
+                "dabord-il-faut",
+                "il-ne-te-reste",
+                "si-jai-compris",
+                "une-fois-fait"
+              ],
+              "answerExplanation": {
+                "en": "Everything else is done: only the last step is left, in the infinitive (déposer).",
+                "fr": "Tout le reste est fait : il y a seulement la dernière étape, à l’infinitif (déposer).",
+                "de": "Alles andere ist erledigt: Es bleibt nur der letzte Schritt, im Infinitiv (déposer)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "si-jai-compris",
+              "context": {
+                "roleId": "tutrice",
+                "text": "Tu prends un ticket, puis tu attends ton tour."
+              },
+              "roleId": "etudiant",
+              "before": "",
+              "after": ", je dois d’abord prendre un ticket.",
+              "choiceExpressionIds": [
+                "si-jai-compris",
+                "noublie-pas",
+                "il-ne-te-reste",
+                "dabord-il-faut"
+              ],
+              "answerExplanation": {
+                "en": "The student repeats what the tutor has said to check it.",
+                "fr": "L’étudiant répète ce que la tutrice a dit pour le vérifier.",
+                "de": "Der Student wiederholt, was die Tutorin gesagt hat, um es zu überprüfen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "dabord-il-faut",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "D’abord," },
+                { "tokenId": "t2", "text": "il faut" },
+                { "tokenId": "t3", "text": "que tu" },
+                { "tokenId": "t4", "text": "lises" },
+                { "tokenId": "t5", "text": "la consigne." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "D’abord, then il faut que tu and the subjunctive lises (from lire).",
+                "fr": "D’abord, puis il faut que tu et le subjonctif lises (du verbe lire).",
+                "de": "D’abord, dann il faut que tu und der Subjonctif lises (von lire)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "une-fois-fait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Une fois" },
+                { "tokenId": "t2", "text": "que" },
+                { "tokenId": "t3", "text": "c’est fait," },
+                { "tokenId": "t4", "text": "tu fermes" },
+                { "tokenId": "t5", "text": "le fichier." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the finished step (Une fois que c’est fait), then the new one.",
+                "fr": "D’abord l’étape finie (Une fois que c’est fait), puis la nouvelle.",
+                "de": "Erst der fertige Schritt (Une fois que c’est fait), dann der neue."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "jusque-la-ca-va",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et" },
+                { "tokenId": "t2", "text": "jusque-là," },
+                { "tokenId": "t3", "text": "ça" },
+                { "tokenId": "t4", "text": "va" },
+                { "tokenId": "t5", "text": "pour toi ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Jusque-là comes first here, then the question ça va pour toi ?",
+                "fr": "Ici, jusque-là vient d’abord, puis la question ça va pour toi ?",
+                "de": "Hier steht jusque-là zuerst, dann die Frage ça va pour toi ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "noublie-pas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "N’oublie" },
+                { "tokenId": "t2", "text": "pas" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "cocher" },
+                { "tokenId": "t5", "text": "la dernière case." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "N’ and pas go around the verb; then de + infinitive.",
+                "fr": "N’ et pas entourent le verbe ; ensuite, de + infinitif.",
+                "de": "N’ und pas umschließen das Verb; danach de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "il-ne-te-reste",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il ne" },
+                { "tokenId": "t2", "text": "te reste" },
+                { "tokenId": "t3", "text": "plus" },
+                { "tokenId": "t4", "text": "qu’à" },
+                { "tokenId": "t5", "text": "imprimer" },
+                { "tokenId": "t6", "text": "la page." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ne stands before te reste, plus after it; then qu’à + infinitive.",
+                "fr": "Ne se place avant te reste, plus après ; ensuite, qu’à + infinitif.",
+                "de": "Ne steht vor te reste, plus danach; dann folgt qu’à + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "si-jai-compris",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si j’ai" },
+                { "tokenId": "t2", "text": "bien" },
+                { "tokenId": "t3", "text": "compris," },
+                { "tokenId": "t4", "text": "je commence" },
+                { "tokenId": "t5", "text": "par le premier onglet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Bien stands between ai and compris; then you repeat the step.",
+                "fr": "Bien se place entre ai et compris ; ensuite, tu répètes l’étape.",
+                "de": "Bien steht zwischen ai und compris; danach wiederholst du den Schritt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "dabord-il-faut",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Je voudrais emprunter un livre. Comment ça marche ?"
+              },
+              "roleId": "tutrice",
+              "options": [
+                { "optionId": "o1", "text": "Il ne te reste plus qu’à rendre le livre." },
+                {
+                  "optionId": "o2",
+                  "text": "D’abord, il faut que tu prennes une carte de lecteur."
+                },
+                { "optionId": "o3", "text": "Oui, j’ai beaucoup aimé ce livre." },
+                { "optionId": "o4", "text": "Si j’ai bien compris, tu as perdu le livre." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks how it works, so she starts with the first step.",
+                "fr": "Il demande comment ça marche : elle commence donc par la première étape.",
+                "de": "Er fragt, wie es geht, also beginnt sie mit dem ersten Schritt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "une-fois-fait",
+              "context": {
+                "roleId": "etudiant",
+                "text": "D’accord, je crée un compte. Et ensuite ?"
+              },
+              "roleId": "tutrice",
+              "options": [
+                { "optionId": "o1", "text": "D’abord, il faut que tu crées un compte." },
+                { "optionId": "o2", "text": "Oui, j’ai un compte dans cette banque." },
+                { "optionId": "o3", "text": "Une fois que c’est fait, tu choisis ton cours." },
+                { "optionId": "o4", "text": "Si j’ai bien compris, tu ne veux pas de compte." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Et ensuite ? asks for the next step, after creating the account.",
+                "fr": "Et ensuite ? demande l’étape qui vient après la création du compte.",
+                "de": "Et ensuite ? fragt nach dem Schritt, der auf das Erstellen des Kontos folgt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "jusque-la-ca-va",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Attends, tu vas un peu vite. Je note les deux premières étapes."
+              },
+              "roleId": "tutrice",
+              "options": [
+                { "optionId": "o1", "text": "Prends ton temps. Jusque-là, ça va ?" },
+                { "optionId": "o2", "text": "Bravo, tu as déjà tout fini !" },
+                { "optionId": "o3", "text": "Oui, je vais très bien, merci." },
+                { "optionId": "o4", "text": "Non, je conduis toujours lentement." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He needs time, so she waits and checks that the first steps are clear.",
+                "fr": "Il a besoin de temps : elle attend et vérifie que les premières étapes sont claires.",
+                "de": "Er braucht Zeit, also wartet sie und prüft, ob die ersten Schritte klar sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "noublie-pas",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Mon devoir est fini. Je vais l’envoyer par mail tout de suite."
+              },
+              "roleId": "tutrice",
+              "options": [
+                { "optionId": "o1", "text": "Merci, je l’ai bien reçu hier." },
+                { "optionId": "o2", "text": "Une fois que c’est fait, tu commences ton devoir." },
+                { "optionId": "o3", "text": "Non, je n’ai pas de devoir ce soir." },
+                { "optionId": "o4", "text": "Très bien. N’oublie pas de joindre le fichier." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He is about to send the email: she reminds him of an important detail.",
+                "fr": "Il va envoyer le mail : elle lui rappelle un détail important.",
+                "de": "Er will gleich die Mail abschicken: Sie erinnert ihn an ein wichtiges Detail."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "il-ne-te-reste",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Ça y est, j’ai rempli toutes les pages et j’ai tout vérifié."
+              },
+              "roleId": "tutrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "D’abord, il faut que tu remplisses la première page."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Super ! Il ne te reste plus qu’à envoyer le formulaire."
+                },
+                { "optionId": "o3", "text": "Alors, commence par lire les questions." },
+                { "optionId": "o4", "text": "Si j’ai bien compris, tu n’as rien rempli." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Everything is filled in and checked: only the last step is left.",
+                "fr": "Tout est rempli et vérifié : il y a seulement la dernière étape à faire.",
+                "de": "Alles ist ausgefüllt und überprüft: Es fehlt nur noch der letzte Schritt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "si-jai-compris",
+              "context": {
+                "roleId": "tutrice",
+                "text": "Tu scannes ta carte, puis tu choisis le nombre de copies."
+              },
+              "roleId": "etudiant",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Si j’ai bien compris, je choisis d’abord le nombre de copies."
+                },
+                { "optionId": "o2", "text": "Non, je ne joue jamais aux cartes." },
+                { "optionId": "o3", "text": "Si j’ai bien compris, je scanne d’abord ma carte." },
+                { "optionId": "o4", "text": "Il ne te reste plus qu’à acheter une carte postale." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He repeats the steps in the right order: the card first, then the copies.",
+                "fr": "Il répète les étapes dans le bon ordre : la carte d’abord, les copies ensuite.",
+                "de": "Er wiederholt die Schritte in der richtigen Reihenfolge: erst die Karte, dann die Kopien."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-etape",
+              "wordId": "etape",
+              "prompt": {
+                "en": "a step (in a procedure: é…)",
+                "de": "ein Schritt (in einem Ablauf: é…)"
+              },
+              "accepted": { "answers": ["une étape"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une étape.",
+                "fr": "Nom féminin : une étape.",
+                "de": "Feminines Nomen: une étape."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-identifiant",
+              "wordId": "identifiant",
+              "prompt": { "en": "a username (i…)", "de": "ein Benutzername (i…)" },
+              "accepted": { "answers": ["un identifiant"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un identifiant.",
+                "fr": "Nom masculin : un identifiant.",
+                "de": "Maskulines Nomen: un identifiant."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fichier",
+              "wordId": "fichier",
+              "prompt": { "en": "a file (on a computer)", "de": "eine Datei" },
+              "accepted": { "answers": ["un fichier"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un fichier.",
+                "fr": "Nom masculin : un fichier.",
+                "de": "Maskulines Nomen: un fichier."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-onglet",
+              "wordId": "onglet",
+              "prompt": { "en": "a tab (on a website)", "de": "ein Tab (auf einer Website)" },
+              "accepted": { "answers": ["un onglet"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un onglet.",
+                "fr": "Nom masculin : un onglet.",
+                "de": "Maskulines Nomen: un onglet."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-cocher",
+              "wordId": "cocher",
+              "prompt": { "en": "to tick (a box)", "de": "ankreuzen (ein Kästchen)" },
+              "accepted": { "answers": ["cocher"] },
+              "answerExplanation": {
+                "en": "Verb: cocher, as in cocher une case.",
+                "fr": "Verbe : cocher, comme dans cocher une case.",
+                "de": "Verb: cocher, wie in cocher une case."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "dabord-il-faut",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Comment est-ce que je m’inscris à l’examen ?"
+              },
+              "roleId": "tutrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "D’abord, il faut que" },
+                { "tokenId": "t2", "text": "tu" },
+                { "tokenId": "t3", "text": "choisisses" },
+                { "tokenId": "t4", "text": "une date." },
+                { "tokenId": "t5", "text": "choisis" },
+                { "tokenId": "t6", "text": "choisir" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After il faut que tu, the verb is in the subjunctive: choisisses.",
+                "fr": "Après il faut que tu, le verbe est au subjonctif : choisisses.",
+                "de": "Nach il faut que tu steht das Verb im Subjonctif: choisisses."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "une-fois-fait",
+              "context": {
+                "roleId": "etudiant",
+                "text": "J’entre mon identifiant, d’accord. Et ensuite ?"
+              },
+              "roleId": "tutrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "Une fois que" },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "fait," },
+                { "tokenId": "t4", "text": "tu ouvres" },
+                { "tokenId": "t5", "text": "le deuxième onglet." },
+                { "tokenId": "t6", "text": "soit" },
+                { "tokenId": "t7", "text": "faire," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Une fois que takes the indicative, c’est, and here the past participle fait.",
+                "fr": "Une fois que demande l’indicatif, c’est, et ici le participe passé fait.",
+                "de": "Nach une fois que steht der Indikativ, c’est, und hier das Partizip fait."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "noublie-pas",
+              "context": {
+                "roleId": "etudiant",
+                "text": "Mon formulaire est rempli. Je vais au secrétariat."
+              },
+              "roleId": "tutrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "N’oublie pas" },
+                { "tokenId": "t2", "text": "de" },
+                { "tokenId": "t3", "text": "le signer." },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "le signes." }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Oublier takes de, and the next verb is in the infinitive: de le signer.",
+                "fr": "Oublier se construit avec de, et le verbe suivant est à l’infinitif : de le signer.",
+                "de": "Oublier steht mit de, und das nächste Verb im Infinitiv: de le signer."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "si-jai-compris",
+              "context": {
+                "roleId": "tutrice",
+                "text": "Tu remplis la fiche, puis tu la donnes au professeur."
+              },
+              "roleId": "etudiant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Si j’ai" },
+                { "tokenId": "t2", "text": "bien compris," },
+                { "tokenId": "t3", "text": "je donne" },
+                { "tokenId": "t4", "text": "la fiche au professeur." },
+                { "tokenId": "t5", "text": "bien comprendre," },
+                { "tokenId": "t6", "text": "je donnes" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "J’ai is followed by the past participle compris, and je donne has no -s.",
+                "fr": "J’ai est suivi du participe passé compris, et je donne ne prend pas de -s.",
+                "de": "Nach j’ai steht das Partizip compris, und je donne hat kein -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "etudiant",
+                  "before": "Bonjour ! Comment est-ce que je réserve une salle de travail ?",
+                  "translation": {
+                    "en": "Hello! How do I book a study room?",
+                    "de": "Hallo! Wie reserviere ich einen Arbeitsraum?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "tutrice",
+                  "before": "C’est simple.",
+                  "translation": {
+                    "en": "It’s simple. First, you have to go to the library website.",
+                    "de": "Das ist einfach. Zuerst musst du auf die Website der Bibliothek gehen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "dabord-il-faut",
+                    "accepted": {
+                      "answers": [
+                        "D’abord, il faut que tu",
+                        "D’abord il faut que tu",
+                        "Il faut d’abord que tu",
+                        "Tout d’abord, il faut que tu",
+                        "Tout d’abord il faut que tu",
+                        "Il faut tout d’abord que tu"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The first step, with the subjunctive ailles after it: D’abord, il faut que tu.",
+                      "fr": "La première étape, suivie du subjonctif ailles : D’abord, il faut que tu.",
+                      "de": "Der erste Schritt, danach der Subjonctif ailles: D’abord, il faut que tu."
+                    }
+                  },
+                  "after": "ailles sur le site de la bibliothèque. (d’abord)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "etudiant",
+                  "before": "D’accord, je vais sur le site.",
+                  "translation": {
+                    "en": "OK, I go to the website.",
+                    "de": "Gut, ich gehe auf die Website."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "tutrice",
+                  "before": "",
+                  "translation": {
+                    "en": "Once that’s done, you choose a room and a time.",
+                    "de": "Wenn das erledigt ist, wählst du einen Raum und eine Uhrzeit."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "une-fois-fait",
+                    "accepted": {
+                      "answers": [
+                        "Une fois que c’est fait",
+                        "Une fois que cela est fait",
+                        "Une fois que tu as fait ça",
+                        "Une fois que tu l’as fait",
+                        "Une fois cela fait",
+                        "Une fois ça fait",
+                        "Une fois que c’est terminé",
+                        "Une fois que ce sera fait"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She moves on to the next step: Une fois que c’est fait.",
+                      "fr": "Elle passe à l’étape suivante : Une fois que c’est fait.",
+                      "de": "Sie geht zum nächsten Schritt über: Une fois que c’est fait."
+                    }
+                  },
+                  "after": ", tu choisis une salle et une heure. (une fois)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "etudiant",
+                  "before": "Une salle pour quatre personnes, par exemple ?",
+                  "translation": {
+                    "en": "A room for four people, for example?",
+                    "de": "Einen Raum für vier Personen, zum Beispiel?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "tutrice",
+                  "before": "Oui, par exemple.",
+                  "translation": {
+                    "en": "Yes, for example. Is everything clear so far?",
+                    "de": "Ja, zum Beispiel. Ist bis hierhin alles klar?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "jusque-la-ca-va",
+                    "accepted": {
+                      "answers": [
+                        "Jusque-là, ça va",
+                        "Jusque-là ça va",
+                        "Jusqu’ici, ça va",
+                        "Jusqu’ici ça va",
+                        "Ça va jusque-là",
+                        "Ça va jusqu’ici",
+                        "Est-ce que ça va jusque-là",
+                        "Est-ce que ça va jusqu’ici"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She checks that he is following: Jusque-là, ça va ?",
+                      "fr": "Elle vérifie qu’il suit : Jusque-là, ça va ?",
+                      "de": "Sie prüft, ob er mitkommt: Jusque-là, ça va ?"
+                    }
+                  },
+                  "after": "? (ça va)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "etudiant",
+                  "before": "Oui, très bien. Et ensuite ?",
+                  "translation": {
+                    "en": "Yes, very clear. And then?",
+                    "de": "Ja, sehr gut. Und dann?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "tutrice",
+                  "before": "",
+                  "translation": {
+                    "en": "Don’t forget to write down the room number.",
+                    "de": "Vergiss nicht, die Raumnummer aufzuschreiben."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "noublie-pas",
+                    "accepted": {
+                      "answers": [
+                        "N’oublie pas de",
+                        "N’oublie surtout pas de",
+                        "Il ne faut pas oublier de",
+                        "Tu ne dois pas oublier de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "An important detail, before an infinitive: N’oublie pas de.",
+                      "fr": "Un détail important, devant un infinitif : N’oublie pas de.",
+                      "de": "Ein wichtiges Detail, vor einem Infinitiv: N’oublie pas de."
+                    }
+                  },
+                  "after": "noter le numéro de la salle."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "etudiant",
+                  "before": "C’est noté : salle 12. J’ai fini ?",
+                  "translation": {
+                    "en": "I’ve written it down: room 12. Have I finished?",
+                    "de": "Ist notiert: Raum 12. Bin ich fertig?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "tutrice",
+                  "before": "Presque !",
+                  "translation": {
+                    "en": "Almost! Now all you have to do is confirm the booking.",
+                    "de": "Fast! Jetzt musst du nur noch die Reservierung bestätigen."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "il-ne-te-reste",
+                    "accepted": {
+                      "answers": [
+                        "Il ne te reste plus qu’à",
+                        "Maintenant, il ne te reste plus qu’à",
+                        "Maintenant il ne te reste plus qu’à",
+                        "Il ne te reste maintenant plus qu’à",
+                        "Il ne te reste qu’à",
+                        "Il ne reste plus qu’à",
+                        "Il te reste juste à",
+                        "Il te reste seulement à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Only the last step is left: Il ne te reste plus qu’à + infinitive.",
+                      "fr": "Il y a seulement la dernière étape à faire : Il ne te reste plus qu’à + infinitif.",
+                      "de": "Es bleibt nur der letzte Schritt: Il ne te reste plus qu’à + Infinitiv."
+                    }
+                  },
+                  "after": "confirmer la réservation. (reste)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "etudiant",
+                  "before": "",
+                  "translation": {
+                    "en": "If I’ve understood correctly, I choose the room, I write down the number and I confirm.",
+                    "de": "Wenn ich das richtig verstanden habe, wähle ich den Raum, schreibe die Nummer auf und bestätige."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "si-jai-compris",
+                    "accepted": {
+                      "answers": [
+                        "Si j’ai bien compris",
+                        "Si je comprends bien",
+                        "Si j’ai bien tout compris",
+                        "Si j’ai tout bien compris",
+                        "Si j’ai tout compris"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He repeats the steps to check them: Si j’ai bien compris.",
+                      "fr": "Il répète les étapes pour les vérifier : Si j’ai bien compris.",
+                      "de": "Er wiederholt die Schritte, um sie zu überprüfen: Si j’ai bien compris."
+                    }
+                  },
+                  "after": ", je choisis la salle, je note le numéro et je confirme."
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "tutrice",
+                  "before": "Voilà, c’est tout. Bon travail !",
+                  "translation": {
+                    "en": "There, that’s all. Enjoy your work!",
+                    "de": "Genau, das ist alles. Viel Erfolg beim Arbeiten!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

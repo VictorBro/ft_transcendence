@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-energy-bills",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Les factures d'énergie",
+  "objective": {
+    "en": "Understand a gas or electricity bill and talk about what you use and pay.",
+    "fr": "Comprendre une facture de gaz ou d'électricité et parler de ce qu'on consomme et de ce qu'on paie.",
+    "de": "Eine Gas- oder Stromrechnung verstehen und über Verbrauch und Kosten sprechen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:34:02.640Z",
+    "inputHashes": { "outline": "3b64d6286f44d7f96e70c3dbae3afd2cf4e2ad8e9467d41b27a6d93840aaff79" }
+  },
+  "kind": "vocabulary",
+  "theme": "house_and_home",
+  "coverageNotes": {
+    "en": "Covers every word of the outline: electricity, gas, standing charge, consumption, meter, meter reading, direct debit, price rise and saving energy. Three words needed to read a bill are added: bill, supplier and amount.",
+    "fr": "Couvre tous les mots du plan : l'électricité, le gaz, l'abonnement, la consommation, le compteur, le relevé, le prélèvement, la hausse des prix, économiser l'énergie. Trois mots utiles pour lire une facture s'y ajoutent : la facture, le fournisseur et le montant.",
+    "de": "Deckt alle Wörter der Gliederung ab: Strom, Gas, Grundgebühr, Verbrauch, Zähler, Zählerablesung, Lastschrift, Preiserhöhung und Energie sparen. Drei Wörter, die man zum Lesen einer Rechnung braucht, kommen hinzu: Rechnung, Versorger und Betrag."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve words, as the outline asks: enough to read the main parts of a bill.",
+    "fr": "Douze mots, comme le demande le plan : assez pour lire les parties principales d'une facture.",
+    "de": "Zwölf Wörter, wie in der Gliederung verlangt: genug, um die wichtigsten Teile einer Rechnung zu lesen."
+  },
+  "difficultyBalance": {
+    "en": "Seven core words and five more demanding ones, which are specific to bills and contracts.",
+    "fr": "Sept mots de base et cinq mots plus exigeants, propres aux factures et aux contrats.",
+    "de": "Sieben Grundwörter und fünf anspruchsvollere Wörter, die typisch für Rechnungen und Verträge sind."
+  },
+  "prerequisites": [
+    {
+      "en": "Know the rooms and appliances of a home.",
+      "fr": "Connaître les pièces et les appareils de la maison.",
+      "de": "Die Räume und Geräte im Haushalt kennen."
+    },
+    {
+      "en": "Be able to talk about prices and payments.",
+      "fr": "Savoir parler des prix et des paiements.",
+      "de": "Über Preise und Zahlungen sprechen können."
+    }
+  ],
+  "groups": [
+    {
+      "id": "contrat",
+      "label": {
+        "en": "Energy and the contract",
+        "fr": "L'énergie et le contrat",
+        "de": "Energie und Vertrag"
+      },
+      "targetIds": ["electricite", "gaz", "fournisseur", "abonnement"],
+      "introduction": {
+        "en": "When you move into a home, you often have to choose who sells you your energy.\n\n- `l'électricité` and `le gaz` are two **types of energy** used at home.\n- `un fournisseur` is the **company** that sells them to you.\n- `un abonnement` is the **fixed part** of the price: you pay it even if you use nothing.",
+        "fr": "Quand tu t'installes dans un logement, tu dois souvent choisir qui te vend ton énergie.\n\n- `l'électricité` et `le gaz` sont deux **types d'énergie** utilisés à la maison.\n- `un fournisseur` est l'**entreprise** qui te les vend.\n- `un abonnement` est la **partie fixe** du prix : tu la paies même si tu ne consommes rien.",
+        "de": "Wenn du in eine Wohnung einziehst, musst du oft wählen, wer dir deine Energie verkauft.\n\n- `l'électricité` und `le gaz` sind zwei **Energiearten**, die man zu Hause nutzt.\n- `un fournisseur` ist das **Unternehmen**, das sie dir verkauft.\n- `un abonnement` ist der **feste Teil** des Preises: Du zahlst ihn auch, wenn du nichts verbrauchst."
+      }
+    },
+    {
+      "id": "compteur-conso",
+      "label": {
+        "en": "Measuring and saving",
+        "fr": "Mesurer et économiser",
+        "de": "Messen und sparen"
+      },
+      "targetIds": ["compteur", "releve", "consommation", "economiser"],
+      "introduction": {
+        "en": "The second part of the bill depends on **what you use**.\n\n- `un compteur` is the device that measures the energy.\n- `un relevé` is the act of noting its figures, or the figures themselves.\n- `une consommation` is the quantity used, often given in kilowatt-hours.\n\nTo pay less, you can try to `économiser l'énergie`.",
+        "fr": "La deuxième partie de la facture dépend de **ce que tu consommes**.\n\n- `un compteur` est l'appareil qui mesure l'énergie.\n- `un relevé` est l'action de noter ses chiffres, ou les chiffres eux-mêmes.\n- `une consommation` est la quantité utilisée, souvent donnée en kilowattheures.\n\nPour payer moins, tu peux essayer d'`économiser l'énergie`.",
+        "de": "Der zweite Teil der Rechnung hängt davon ab, **was du verbrauchst**.\n\n- `un compteur` ist das Gerät, das die Energie misst.\n- `un relevé` ist das Notieren der Zahlen oder die Zahlen selbst.\n- `une consommation` ist die verbrauchte Menge, oft in Kilowattstunden angegeben.\n\nUm weniger zu zahlen, kannst du versuchen, Energie zu sparen: `économiser l'énergie`."
+      }
+    },
+    {
+      "id": "payer",
+      "label": { "en": "Paying the bill", "fr": "Payer la facture", "de": "Die Rechnung bezahlen" },
+      "targetIds": ["facture", "montant", "prelevement", "hausse"],
+      "introduction": {
+        "en": "Now look at **what you have to pay**.\n\n- `une facture` tells you what you owe and why.\n- `un montant` is the sum in euros.\n- `un prélèvement` is a payment taken directly from your bank account.\n- `une hausse des prix` means that energy costs more than before.",
+        "fr": "Regarde maintenant **ce que tu dois payer**.\n\n- `une facture` t'indique ce que tu dois et pourquoi.\n- `un montant` est la somme en euros.\n- `un prélèvement` est un paiement pris directement sur ton compte bancaire.\n- `une hausse des prix` signifie que l'énergie coûte plus cher qu'avant.",
+        "de": "Schau dir jetzt an, **was du bezahlen musst**.\n\n- `une facture` sagt dir, was du schuldest und warum.\n- `un montant` ist die Summe in Euro.\n- `un prélèvement` ist eine Zahlung, die direkt von deinem Bankkonto abgebucht wird.\n- `une hausse des prix` bedeutet, dass Energie mehr kostet als vorher."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "electricite",
+      "term": "électricité",
+      "translations": { "en": ["electricity", "power"], "de": ["Strom", "Elektrizität"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "l'électricité",
+      "examForms": ["l'électricité", "de l'électricité"],
+      "articleException": {
+        "en": "Electricity cannot be counted, so the word is taught with the definite article: l'électricité.",
+        "fr": "L'électricité ne se compte pas : on apprend donc le mot avec l'article défini.",
+        "de": "Strom ist nicht zählbar, deshalb lernst du das Wort mit dem bestimmten Artikel: l'électricité."
+      },
+      "genderVariants": [],
+      "pronunciation": "/lelɛktʁisite/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Chez nous, tout marche à l'électricité, même le chauffage.",
+        "translation": {
+          "en": "At our place, everything runs on electricity, even the heating.",
+          "de": "Bei uns läuft alles mit Strom, sogar die Heizung."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "L'électricité is the energy that powers lamps and appliances. Le becomes l' and la becomes l' before a vowel.",
+        "fr": "L'électricité est l'énergie qui fait marcher les lampes et les appareils. Devant une voyelle, le et la deviennent l'.",
+        "de": "L'électricité ist die Energie für Lampen und Geräte. Vor einem Vokal werden le und la zu l'."
+      },
+      "genderExplanation": {
+        "en": "Électricité is feminine, like most abstract nouns in -té. The article l' hides the gender.",
+        "fr": "Électricité est féminin, comme la plupart des noms abstraits en -té. L'article l' cache le genre.",
+        "de": "Électricité ist feminin, wie die meisten abstrakten Nomen auf -té. Der Artikel l' verdeckt das Genus."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "electricity (noun with its article, é…)",
+        "de": "Strom (Nomen mit Artikel, é…)"
+      },
+      "gap": {
+        "before": "Il y a une panne d'",
+        "after": " dans tout l'immeuble : plus de lumière, et l'ordinateur ne s'allume plus.",
+        "accepted": { "answers": ["électricité"] },
+        "referenceTargetIds": ["electricite", "abonnement", "gaz", "compteur"],
+        "explanation": {
+          "en": "No light and no computer: there is a power cut, une panne d'électricité.",
+          "fr": "Plus de lumière ni d'ordinateur : c'est une panne d'électricité.",
+          "de": "Kein Licht und kein Computer: Das ist ein Stromausfall, une panne d'électricité."
+        }
+      },
+      "listeningOptionTargetIds": ["electricite", "economiser", "abonnement", "releve"]
+    },
+    {
+      "id": "gaz",
+      "term": "gaz",
+      "translations": { "en": ["gas"], "de": ["Gas"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "le gaz",
+      "examForms": ["le gaz", "du gaz"],
+      "articleException": {
+        "en": "The gas used at home cannot be counted, so the word is taught with the definite article: le gaz.",
+        "fr": "Le gaz de la maison ne se compte pas : on apprend donc le mot avec l'article défini.",
+        "de": "Das Gas im Haushalt ist nicht zählbar, deshalb lernst du das Wort mit dem bestimmten Artikel: le gaz."
+      },
+      "genderVariants": [],
+      "pronunciation": "/lə ɡaz/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Dans cette maison, on utilise le gaz pour la cuisine et l'eau chaude.",
+        "translation": {
+          "en": "In this house, we use gas for cooking and hot water.",
+          "de": "In diesem Haus nutzen wir Gas zum Kochen und für warmes Wasser."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Le gaz is used for heating or cooking. The final z is pronounced.",
+        "fr": "Le gaz sert à se chauffer ou à faire la cuisine. On prononce le z final.",
+        "de": "Le gaz nutzt man zum Heizen oder Kochen. Das z am Ende wird gesprochen."
+      },
+      "genderExplanation": {
+        "en": "Gaz is masculine: le gaz, du gaz.",
+        "fr": "Gaz est masculin : le gaz, du gaz.",
+        "de": "Gaz ist maskulin: le gaz, du gaz."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Ça sent le ",
+        "after": " dans la cuisine : ouvre vite la fenêtre !",
+        "accepted": { "answers": ["gaz"] },
+        "referenceTargetIds": ["gaz", "compteur", "montant", "releve"],
+        "explanation": {
+          "en": "Of these words, gaz is the one you can smell: ça sent le gaz.",
+          "fr": "Parmi ces mots, c'est le gaz qui a une odeur : ça sent le gaz.",
+          "de": "Von diesen Wörtern kann man das Gas riechen: ça sent le gaz."
+        }
+      },
+      "listeningOptionTargetIds": ["gaz", "hausse", "facture", "montant"]
+    },
+    {
+      "id": "fournisseur",
+      "term": "fournisseur",
+      "translations": {
+        "en": ["supplier", "provider"],
+        "de": ["Versorger", "Anbieter", "Lieferant"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un fournisseur",
+      "examForms": ["un fournisseur"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ fuʁnisœʁ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "J'ai trouvé un fournisseur moins cher sur Internet.",
+        "translation": {
+          "en": "I found a cheaper supplier on the internet.",
+          "de": "Ich habe im Internet einen günstigeren Versorger gefunden."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un fournisseur is the company that sells you gas or electricity.",
+        "fr": "Un fournisseur est l'entreprise qui te vend le gaz ou l'électricité.",
+        "de": "Un fournisseur ist das Unternehmen, das dir Gas oder Strom verkauft."
+      },
+      "genderExplanation": {
+        "en": "Fournisseur is masculine here: un fournisseur.",
+        "fr": "Fournisseur est masculin ici : un fournisseur.",
+        "de": "Fournisseur ist hier maskulin: un fournisseur."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "an energy supplier (one word, f…)",
+        "de": "ein Energieversorger (ein Wort, f…)"
+      },
+      "gap": {
+        "before": "Nous avons changé de ",
+        "after": " parce qu'une autre entreprise vend l'électricité moins cher.",
+        "accepted": { "answers": ["fournisseur"] },
+        "referenceTargetIds": ["fournisseur", "abonnement", "montant", "prelevement"],
+        "explanation": {
+          "en": "Another company sells electricity, so you change supplier: changer de fournisseur.",
+          "fr": "Une autre entreprise vend l'électricité : on change donc de fournisseur.",
+          "de": "Ein anderes Unternehmen verkauft Strom, also wechselt man den Versorger: changer de fournisseur."
+        }
+      },
+      "listeningOptionTargetIds": ["fournisseur", "compteur", "facture", "consommation"]
+    },
+    {
+      "id": "abonnement",
+      "term": "abonnement",
+      "translations": {
+        "en": ["standing charge", "subscription"],
+        "de": ["Grundgebühr", "Grundpreis", "Abonnement"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un abonnement",
+      "examForms": ["un abonnement"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿abɔnmɑ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Avec ce contrat, on paie un abonnement de 12 euros par mois.",
+        "translation": {
+          "en": "With this contract, we pay a standing charge of 12 euros a month.",
+          "de": "Bei diesem Vertrag zahlen wir eine Grundgebühr von 12 Euro im Monat."
+        }
+      },
+      "ambiguityNote": {
+        "en": "On an energy bill, abonnement is the standing charge. For a magazine, a phone or a gym, it means a subscription or membership.",
+        "fr": "Sur une facture d'énergie, l'abonnement est la partie fixe du prix. Le mot s'emploie aussi pour un magazine, un téléphone ou une salle de sport.",
+        "de": "Auf einer Energierechnung ist abonnement die Grundgebühr. Bei einer Zeitschrift bedeutet es Abo, beim Handy oder Fitnessstudio eher Vertrag."
+      },
+      "explanation": {
+        "en": "Un abonnement is the fixed part of the bill, which does not depend on what you use.",
+        "fr": "Un abonnement est la partie fixe de la facture : elle ne dépend pas de ce que tu consommes.",
+        "de": "Un abonnement ist der feste Teil der Rechnung, der nicht vom Verbrauch abhängt."
+      },
+      "genderExplanation": {
+        "en": "Abonnement is masculine, like most nouns in -ment: un abonnement.",
+        "fr": "Abonnement est masculin, comme la plupart des noms en -ment : un abonnement.",
+        "de": "Abonnement ist maskulin, wie die meisten Nomen auf -ment: un abonnement."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a standing charge on a bill (a…)",
+        "de": "eine Grundgebühr auf einer Rechnung (a…)"
+      },
+      "gap": {
+        "before": "Même quand la maison est vide, on paie l'",
+        "after": " : c'est la partie fixe de la facture.",
+        "accepted": { "answers": ["abonnement"] },
+        "referenceTargetIds": ["abonnement", "electricite", "releve", "gaz"],
+        "explanation": {
+          "en": "The fixed part of the bill is l'abonnement. Electricity and gas are paid according to what you use.",
+          "fr": "La partie fixe de la facture, c'est l'abonnement. L'électricité et le gaz se paient selon la consommation.",
+          "de": "Der feste Teil der Rechnung ist l'abonnement. Strom und Gas bezahlt man nach Verbrauch."
+        }
+      },
+      "listeningOptionTargetIds": ["abonnement", "prelevement", "montant", "consommation"]
+    },
+    {
+      "id": "compteur",
+      "term": "compteur",
+      "translations": { "en": ["meter"], "de": ["Zähler"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un compteur",
+      "examForms": ["un compteur"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ kɔ̃tœʁ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Il y a un compteur derrière la porte de la cave.",
+        "translation": {
+          "en": "There is a meter behind the cellar door.",
+          "de": "Hinter der Kellertür ist ein Zähler."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un compteur measures the gas, electricity or water you use. The p is silent, as in compter.",
+        "fr": "Un compteur mesure le gaz, l'électricité ou l'eau que tu utilises. Le p ne se prononce pas, comme dans compter.",
+        "de": "Un compteur misst, wie viel Gas, Strom oder Wasser du verbrauchst. Das p ist stumm, wie in compter."
+      },
+      "genderExplanation": {
+        "en": "Compteur is masculine, like many names of devices in -eur: un compteur.",
+        "fr": "Compteur est masculin, comme beaucoup de noms d'appareils en -eur : un compteur.",
+        "de": "Compteur ist maskulin, wie viele Gerätenamen auf -eur: un compteur."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a meter (the device that measures gas or electricity)",
+        "de": "ein Zähler (das Gerät, das Gas oder Strom misst)"
+      },
+      "gap": {
+        "before": "Le ",
+        "after": " se trouve dans l'entrée : cet appareil affiche le nombre de kilowattheures.",
+        "accepted": { "answers": ["compteur"] },
+        "referenceTargetIds": ["compteur", "fournisseur", "prelevement", "montant"],
+        "explanation": {
+          "en": "The device that shows the kilowatt-hours is le compteur.",
+          "fr": "L'appareil qui affiche les kilowattheures, c'est le compteur.",
+          "de": "Das Gerät, das die Kilowattstunden anzeigt, ist le compteur."
+        }
+      },
+      "listeningOptionTargetIds": ["compteur", "fournisseur", "montant", "facture"]
+    },
+    {
+      "id": "releve",
+      "term": "relevé",
+      "translations": {
+        "en": ["meter reading", "reading"],
+        "de": ["Zählerablesung", "Ablesung", "Zählerstand"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un relevé",
+      "examForms": ["un relevé", "un relevé de compteur"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ ʁəlve/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le jour du déménagement, fais un relevé et prends une photo.",
+        "translation": {
+          "en": "On moving day, take a meter reading and a photo.",
+          "de": "Lies am Umzugstag den Zähler ab und mach ein Foto."
+        }
+      },
+      "ambiguityNote": {
+        "en": "At the bank, un relevé de compte is a bank statement.",
+        "fr": "À la banque, un relevé de compte est la liste des opérations de ton compte.",
+        "de": "Bei der Bank ist un relevé de compte ein Kontoauszug."
+      },
+      "explanation": {
+        "en": "Un relevé is the reading of the figures on the meter. The last letter has an accent aigu and is pronounced.",
+        "fr": "Un relevé est la lecture des chiffres du compteur. La dernière lettre porte un accent aigu et se prononce.",
+        "de": "Un relevé ist das Ablesen der Zahlen am Zähler. Der letzte Buchstabe hat einen Accent aigu und wird gesprochen."
+      },
+      "genderExplanation": {
+        "en": "Relevé is masculine: un relevé.",
+        "fr": "Relevé est masculin : un relevé.",
+        "de": "Relevé ist maskulin: un relevé."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a meter reading (masculine noun, r…)",
+        "de": "eine Zählerablesung (maskulines Nomen, r…)"
+      },
+      "gap": {
+        "before": "Un technicien passe demain pour faire le ",
+        "after": " du compteur : il va noter les chiffres.",
+        "accepted": { "answers": ["relevé"] },
+        "referenceTargetIds": ["releve", "montant", "prelevement", "gaz"],
+        "explanation": {
+          "en": "Noting the figures on the meter is faire le relevé du compteur.",
+          "fr": "Noter les chiffres du compteur, c'est faire le relevé du compteur.",
+          "de": "Die Zahlen am Zähler notieren heißt faire le relevé du compteur."
+        }
+      },
+      "listeningOptionTargetIds": ["releve", "prelevement", "abonnement", "electricite"]
+    },
+    {
+      "id": "consommation",
+      "term": "consommation",
+      "translations": { "en": ["consumption", "usage"], "de": ["Verbrauch", "Konsum"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une consommation",
+      "examForms": ["une consommation"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn kɔ̃sɔmasjɔ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Ce vieux frigo a une consommation très élevée.",
+        "translation": {
+          "en": "This old fridge has very high consumption.",
+          "de": "Dieser alte Kühlschrank hat einen sehr hohen Verbrauch."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In a café, une consommation is a drink that you order.",
+        "fr": "Dans un café, une consommation est une boisson que l'on commande.",
+        "de": "In einem Café ist une consommation ein Getränk, das man bestellt."
+      },
+      "explanation": {
+        "en": "Une consommation is the quantity of energy used. The verb is consommer.",
+        "fr": "Une consommation est la quantité d'énergie utilisée. Le verbe est consommer.",
+        "de": "Une consommation ist die verbrauchte Energiemenge. Das Verb ist consommer."
+      },
+      "genderExplanation": {
+        "en": "Consommation is feminine, like most nouns in -tion: une consommation.",
+        "fr": "Consommation est féminin, comme la plupart des noms en -tion : une consommation.",
+        "de": "Consommation ist feminin, wie die meisten Nomen auf -tion: une consommation."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "consumption (with un or une)", "de": "Verbrauch (mit un oder une)" },
+      "gap": {
+        "before": "On a baissé le chauffage : notre ",
+        "after": " de gaz est passée de 900 à 700 kilowattheures par mois.",
+        "accepted": { "answers": ["consommation"] },
+        "referenceTargetIds": ["consommation", "facture", "compteur", "fournisseur"],
+        "explanation": {
+          "en": "A quantity in kilowatt-hours is a consumption. A bill is given in euros.",
+          "fr": "Une quantité en kilowattheures est une consommation. Une facture est en euros.",
+          "de": "Eine Menge in Kilowattstunden ist ein Verbrauch. Eine Rechnung ist in Euro."
+        }
+      },
+      "listeningOptionTargetIds": ["consommation", "compteur", "abonnement", "montant"]
+    },
+    {
+      "id": "economiser",
+      "term": "économiser l'énergie",
+      "translations": { "en": ["to save energy", "save energy"], "de": ["Energie sparen"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "économiser l'énergie",
+      "examForms": ["économiser l'énergie", "économiser de l'énergie"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ekɔnɔmize lenɛʁʒi/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "On ferme les volets la nuit pour économiser l'énergie.",
+        "translation": {
+          "en": "We close the shutters at night to save energy.",
+          "de": "Wir schließen nachts die Fensterläden, um Energie zu sparen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Économiser l'énergie means using less energy. You can also say économiser de l'énergie.",
+        "fr": "Économiser l'énergie, c'est en utiliser moins. On dit aussi économiser de l'énergie.",
+        "de": "Économiser l'énergie heißt, weniger Energie zu verbrauchen. Man sagt auch économiser de l'énergie."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "en": "to save energy (verb: éco…)", "de": "Energie sparen (Verb: éco…)" },
+      "gap": {
+        "before": "Pour ",
+        "after": ", éteins la lumière quand tu sors d'une pièce.",
+        "accepted": { "answers": ["économiser l'énergie", "économiser de l'énergie"] },
+        "referenceTargetIds": ["economiser", "facture", "compteur", "consommation"],
+        "explanation": {
+          "en": "Turning off the light is a way to save energy. Here, pour is followed by an infinitive.",
+          "fr": "Éteindre la lumière permet d'économiser l'énergie. Ici, pour est suivi d'un infinitif.",
+          "de": "Wer das Licht ausmacht, spart Energie. Hier steht nach pour ein Infinitiv."
+        }
+      },
+      "listeningOptionTargetIds": ["economiser", "electricite", "consommation", "hausse"]
+    },
+    {
+      "id": "facture",
+      "term": "facture",
+      "translations": { "en": ["bill", "invoice"], "de": ["Rechnung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une facture",
+      "examForms": ["une facture"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn faktyʁ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Je reçois une facture tous les deux mois.",
+        "translation": {
+          "en": "I get a bill every two months.",
+          "de": "Ich bekomme alle zwei Monate eine Rechnung."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In a restaurant, the bill is l'addition, not la facture.",
+        "fr": "Au restaurant, on demande l'addition, pas la facture, pour payer son repas.",
+        "de": "Im Restaurant heißt die Rechnung l'addition, nicht la facture."
+      },
+      "explanation": {
+        "en": "Une facture is the document that says what you have to pay for a service or a purchase.",
+        "fr": "Une facture est le document qui indique ce que tu dois payer pour un service ou un achat.",
+        "de": "Une facture ist das Dokument, auf dem steht, was du für eine Leistung oder einen Kauf bezahlen musst."
+      },
+      "genderExplanation": {
+        "en": "Facture is feminine, like most nouns in -ture: une facture.",
+        "fr": "Facture est féminin, comme la plupart des noms en -ture : une facture.",
+        "de": "Facture ist feminin, wie die meisten Nomen auf -ture: une facture."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a bill (for gas, a phone…; one word, f…)",
+        "de": "eine Rechnung (für Gas, Telefon…; ein Wort, f…)"
+      },
+      "gap": {
+        "before": "J'ai reçu une ",
+        "after": " d'électricité de 120 euros, à payer avant le 15 mars.",
+        "accepted": { "answers": ["facture"] },
+        "referenceTargetIds": ["facture", "consommation", "compteur", "montant"],
+        "explanation": {
+          "en": "What you receive and have to pay before a date is a bill: une facture.",
+          "fr": "Ce que l'on reçoit et que l'on doit payer avant une date, c'est une facture.",
+          "de": "Was man bekommt und bis zu einem Datum bezahlen muss, ist eine Rechnung: une facture."
+        }
+      },
+      "listeningOptionTargetIds": ["facture", "fournisseur", "compteur", "hausse"]
+    },
+    {
+      "id": "montant",
+      "term": "montant",
+      "translations": { "en": ["amount", "sum"], "de": ["Betrag", "Summe"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un montant",
+      "examForms": ["un montant"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ mɔ̃tɑ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Chaque mois, je paie un montant de 60 euros.",
+        "translation": {
+          "en": "Every month, I pay an amount of 60 euros.",
+          "de": "Jeden Monat zahle ich einen Betrag von 60 Euro."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un montant is a sum of money, such as the total of a bill. The final t is silent.",
+        "fr": "Un montant est une somme d'argent, par exemple le total d'une facture. Le t final ne se prononce pas.",
+        "de": "Un montant ist ein Geldbetrag, zum Beispiel die Summe einer Rechnung. Das t am Ende ist stumm."
+      },
+      "genderExplanation": {
+        "en": "Montant is masculine: un montant.",
+        "fr": "Montant est masculin : un montant.",
+        "de": "Montant ist maskulin: un montant."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "an amount of money (one word, m…)",
+        "de": "ein Geldbetrag (ein Wort, m…)"
+      },
+      "gap": {
+        "before": "Le ",
+        "after": " à payer est écrit en bas de la facture : 85 euros.",
+        "accepted": { "answers": ["montant"] },
+        "referenceTargetIds": ["montant", "compteur", "releve", "fournisseur"],
+        "explanation": {
+          "en": "85 euros is a sum of money: le montant à payer.",
+          "fr": "85 euros, c'est une somme d'argent : le montant à payer.",
+          "de": "85 Euro sind ein Geldbetrag: le montant à payer."
+        }
+      },
+      "listeningOptionTargetIds": ["montant", "abonnement", "prelevement", "compteur"]
+    },
+    {
+      "id": "prelevement",
+      "term": "prélèvement",
+      "translations": { "en": ["direct debit"], "de": ["Lastschrift", "Abbuchung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un prélèvement",
+      "examForms": ["un prélèvement", "un prélèvement automatique"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ pʁelɛvmɑ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Il y a un prélèvement de 75 euros sur mon compte.",
+        "translation": {
+          "en": "There is a direct debit of 75 euros on my account.",
+          "de": "Auf meinem Konto gibt es eine Abbuchung von 75 Euro."
+        }
+      },
+      "ambiguityNote": {
+        "en": "With un prélèvement, the company takes the money from your account. With un virement, you send it yourself.",
+        "fr": "Avec un prélèvement, l'entreprise prend l'argent sur ton compte. Avec un virement, c'est toi qui l'envoies.",
+        "de": "Bei un prélèvement bucht das Unternehmen das Geld von deinem Konto ab. Bei un virement überweist du es selbst."
+      },
+      "explanation": {
+        "en": "With un prélèvement, the money is taken directly from your account. The word has an accent aigu, then an accent grave.",
+        "fr": "Avec un prélèvement, l'argent est pris directement sur ton compte. Le mot a un accent aigu, puis un accent grave.",
+        "de": "Bei un prélèvement wird das Geld direkt von deinem Konto abgebucht. Das Wort hat erst einen Accent aigu, dann einen Accent grave."
+      },
+      "genderExplanation": {
+        "en": "Prélèvement is masculine, like most nouns in -ment: un prélèvement.",
+        "fr": "Prélèvement est masculin, comme la plupart des noms en -ment : un prélèvement.",
+        "de": "Prélèvement ist maskulin, wie die meisten Nomen auf -ment: un prélèvement."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a direct debit (p…)", "de": "eine Lastschrift (p…)" },
+      "gap": {
+        "before": "Je n'ai rien à faire : le 5 de chaque mois, je paie par ",
+        "after": " sur mon compte bancaire.",
+        "accepted": { "answers": ["prélèvement", "prélèvement automatique"] },
+        "referenceTargetIds": ["prelevement", "releve", "compteur", "fournisseur"],
+        "explanation": {
+          "en": "The money leaves the account without you doing anything: payer par prélèvement.",
+          "fr": "L'argent part du compte sans que tu fasses rien : c'est payer par prélèvement.",
+          "de": "Das Geld geht vom Konto ab, ohne dass du etwas tust: payer par prélèvement."
+        }
+      },
+      "listeningOptionTargetIds": ["prelevement", "releve", "abonnement", "montant"]
+    },
+    {
+      "id": "hausse",
+      "term": "hausse des prix",
+      "translations": {
+        "en": ["price rise", "rise in prices", "price increase"],
+        "de": ["Preiserhöhung", "Preisanstieg"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une hausse des prix",
+      "examForms": ["une hausse des prix"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn os de pʁi/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Les journaux annoncent une hausse des prix cet hiver.",
+        "translation": {
+          "en": "The newspapers are announcing a rise in prices this winter.",
+          "de": "Die Zeitungen kündigen für diesen Winter eine Preiserhöhung an."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une hausse des prix means that prices go up. The opposite is une baisse. The h is silent, but you say la hausse, without l'.",
+        "fr": "Une hausse des prix signifie que les prix augmentent. Le contraire est une baisse. Le h est muet à l'oral, mais on dit la hausse, sans l'.",
+        "de": "Une hausse des prix bedeutet, dass die Preise steigen. Das Gegenteil ist une baisse. Das h ist stumm, aber man sagt la hausse, ohne l'."
+      },
+      "genderExplanation": {
+        "en": "Hausse is feminine: une hausse, la hausse.",
+        "fr": "Hausse est féminin : une hausse, la hausse.",
+        "de": "Hausse ist feminin: une hausse, la hausse."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a rise in prices (h… des p…)",
+        "de": "eine Preiserhöhung (h… des p…)"
+      },
+      "gap": {
+        "before": "Avec la ",
+        "after": ", la même quantité de gaz coûte 10 % de plus que l'an dernier.",
+        "accepted": { "answers": ["hausse des prix"] },
+        "referenceTargetIds": ["hausse", "consommation", "facture", "economiser"],
+        "explanation": {
+          "en": "The quantity is the same but it costs more: that is a price rise, une hausse des prix.",
+          "fr": "La quantité est la même, mais elle coûte plus cher : c'est une hausse des prix.",
+          "de": "Die Menge ist gleich, aber sie kostet mehr: Das ist eine Preiserhöhung, une hausse des prix."
+        }
+      },
+      "listeningOptionTargetIds": ["hausse", "facture", "consommation", "economiser"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

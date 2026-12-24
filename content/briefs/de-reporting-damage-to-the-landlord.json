@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reporting-damage-to-the-landlord",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Dem Vermieter einen Schaden melden",
+  "objective": {
+    "en": "Report damage in your flat to the landlord, say how long it has existed, and politely ask for a repair.",
+    "fr": "Signaler un dégât dans ton logement au propriétaire, dire depuis quand il existe et demander poliment une réparation.",
+    "de": "Dem Vermieter einen Schaden in der Wohnung melden, sagen, seit wann er besteht, und höflich um eine Reparatur bitten."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:19:52.204Z",
+    "inputHashes": { "outline": "e7648f022236e267627d4ece9ad257fe836235f02e8ac00fb23c50402407f642" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "A tenant phones her landlord because something in her flat is broken.",
+    "fr": "Une locataire téléphone à son propriétaire parce que quelque chose est en panne dans son appartement.",
+    "de": "Eine Mieterin ruft ihren Vermieter an, weil in ihrer Wohnung etwas kaputt ist."
+  },
+  "coverageNotes": {
+    "en": "Reporting the damage (Ich möchte einen Schaden melden), saying how long it has lasted (ist seit drei Tagen kaputt), asking for a repair (Könnten Sie sich bitte bald darum kümmern?, Wann kann ein Handwerker kommen?), and understanding the landlord (Seit wann besteht das Problem?, Ich kümmere mich darum).",
+    "fr": "Signaler le dégât (Ich möchte einen Schaden melden), dire depuis quand il dure (ist seit drei Tagen kaputt), demander une réparation (Könnten Sie sich bitte bald darum kümmern?, Wann kann ein Handwerker kommen?) et comprendre le propriétaire (Seit wann besteht das Problem?, Ich kümmere mich darum).",
+    "de": "Den Schaden melden (Ich möchte einen Schaden melden), die Dauer nennen (ist seit drei Tagen kaputt), um Reparatur bitten (Könnten Sie sich bitte bald darum kümmern?, Wann kann ein Handwerker kommen?) und den Vermieter verstehen (Seit wann besteht das Problem?, Ich kümmere mich darum)."
+  },
+  "prerequisites": [
+    {
+      "en": "Words for damage in the home: die Heizung, das Rohr, undicht.",
+      "fr": "Les mots des dégâts dans le logement : die Heizung, das Rohr, undicht.",
+      "de": "Wörter für Schäden in der Wohnung: die Heizung, das Rohr, undicht."
+    },
+    {
+      "en": "Time expressions with seit + dative.",
+      "fr": "Les indications de temps avec seit + datif.",
+      "de": "Zeitangaben mit seit + Dativ."
+    }
+  ],
+  "roles": [
+    {
+      "id": "vermieter",
+      "label": "der Vermieter",
+      "translation": { "en": "the landlord", "fr": "le propriétaire" }
+    },
+    {
+      "id": "mieterin",
+      "label": "die Mieterin",
+      "translation": { "en": "the tenant", "fr": "la locataire" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "schaden-melden",
+      "text": "Ich möchte einen Schaden melden.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d like to report some damage."],
+        "fr": ["Je voudrais signaler un dégât."]
+      },
+      "explanation": {
+        "en": "A clear, polite way to start the call: you say at once why you are phoning.",
+        "fr": "Une façon claire et polie de commencer l’appel : tu dis tout de suite pourquoi tu téléphones.",
+        "de": "Ein klarer, höflicher Anfang für den Anruf: Du sagst sofort, warum du anrufst."
+      },
+      "example": {
+        "text": "Guten Morgen, Herr Brandt. Ich möchte einen Schaden melden.",
+        "translation": {
+          "en": "Good morning, Mr Brandt. I’d like to report some damage.",
+          "fr": "Bonjour, Monsieur Brandt. Je voudrais signaler un dégât."
+        }
+      }
+    },
+    {
+      "id": "seit-kaputt",
+      "text": "ist seit drei Tagen kaputt",
+      "openEnd": false,
+      "translations": {
+        "en": ["has been broken for three days"],
+        "fr": ["est en panne depuis trois jours"]
+      },
+      "explanation": {
+        "en": "Put the broken thing first. German uses the present tense with seit + dative, because the problem is still there.",
+        "fr": "Nomme d’abord ce qui est en panne. L’allemand emploie le présent avec seit + datif, car le problème dure encore.",
+        "de": "Nenne zuerst die kaputte Sache. Mit seit + Dativ steht hier das Präsens, weil das Problem noch da ist."
+      },
+      "example": {
+        "text": "Das Licht im Keller ist seit drei Tagen kaputt.",
+        "translation": {
+          "en": "The light in the cellar has been broken for three days.",
+          "fr": "La lumière de la cave est en panne depuis trois jours."
+        }
+      }
+    },
+    {
+      "id": "seit-wann",
+      "text": "Seit wann besteht das Problem?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How long has this been a problem?"],
+        "fr": ["Depuis quand le problème existe-t-il ?"]
+      },
+      "explanation": {
+        "en": "The landlord asks when the problem began. You can answer with seit: Seit Montag.",
+        "fr": "Le propriétaire demande quand le problème a commencé. Tu peux répondre avec seit : Seit Montag.",
+        "de": "Der Vermieter fragt nach dem Beginn des Problems. Du kannst mit seit antworten: Seit Montag."
+      },
+      "example": {
+        "text": "Das Wasser bleibt kalt? Seit wann besteht das Problem?",
+        "translation": {
+          "en": "The water stays cold? How long has this been a problem?",
+          "fr": "L’eau reste froide ? Depuis quand le problème existe-t-il ?"
+        }
+      }
+    },
+    {
+      "id": "bald-kuemmern",
+      "text": "Könnten Sie sich bitte bald darum kümmern?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could you please take care of it soon?"],
+        "fr": ["Pourriez-vous vous en occuper rapidement, s’il vous plaît ?"]
+      },
+      "explanation": {
+        "en": "A polite but firm request (Sie). Könnten is more polite than können; darum refers to the problem.",
+        "fr": "Une demande polie mais ferme (Sie). Könnten est plus poli que können ; darum renvoie au problème.",
+        "de": "Eine höfliche, aber klare Bitte (Sie). Könnten ist höflicher als können; darum bezieht sich auf das Problem."
+      },
+      "example": {
+        "text": "Das Rohr ist undicht. Könnten Sie sich bitte bald darum kümmern?",
+        "translation": {
+          "en": "The pipe is leaking. Could you please take care of it soon?",
+          "fr": "Le tuyau fuit. Pourriez-vous vous en occuper rapidement, s’il vous plaît ?"
+        }
+      }
+    },
+    {
+      "id": "kuemmere-mich",
+      "text": "Ich kümmere mich darum.",
+      "openEnd": false,
+      "translations": { "en": ["I’ll take care of it."], "fr": ["Je m’en occupe."] },
+      "explanation": {
+        "en": "The landlord promises to deal with the problem. The verb is sich kümmern um + accusative.",
+        "fr": "Le propriétaire promet de s’occuper du problème. Le verbe est sich kümmern um + accusatif.",
+        "de": "Der Vermieter verspricht, das Problem zu lösen. Das Verb ist sich kümmern um + Akkusativ."
+      },
+      "example": {
+        "text": "Danke für Ihren Anruf. Ich kümmere mich darum.",
+        "translation": {
+          "en": "Thank you for your call. I’ll take care of it.",
+          "fr": "Merci pour votre appel. Je m’en occupe."
+        }
+      }
+    },
+    {
+      "id": "wann-handwerker",
+      "text": "Wann kann ein Handwerker kommen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["When can a tradesman come?"],
+        "fr": ["Quand un artisan peut-il venir ?"]
+      },
+      "explanation": {
+        "en": "Asks for a date for the repair. Kommen stands at the end because of the modal verb kann.",
+        "fr": "Pour demander une date de réparation. Kommen est à la fin à cause du verbe de modalité kann.",
+        "de": "Fragt nach einem Termin für die Reparatur. Kommen steht am Ende, weil kann ein Modalverb ist."
+      },
+      "example": {
+        "text": "Es ist wirklich kalt. Wann kann ein Handwerker kommen?",
+        "translation": {
+          "en": "It’s really cold. When can a tradesman come?",
+          "fr": "Il fait vraiment froid. Quand un artisan peut-il venir ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "hausverwaltung",
+      "term": "Hausverwaltung",
+      "teachingForm": "die Hausverwaltung",
+      "translations": {
+        "en": ["property management company"],
+        "fr": ["société de gestion immobilière"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like other nouns in -ung. It looks after a building for the owners.",
+        "fr": "Nom féminin, comme les autres noms en -ung. Elle gère un immeuble pour les propriétaires.",
+        "de": "Feminines Nomen, wie andere Nomen auf -ung. Sie verwaltet ein Haus für die Eigentümer."
+      },
+      "example": {
+        "text": "Ich habe der Hausverwaltung eine E-Mail geschrieben.",
+        "translation": {
+          "en": "I wrote an email to the property management company.",
+          "fr": "J’ai écrit un e-mail à la société de gestion immobilière."
+        }
+      }
+    },
+    {
+      "id": "handwerker",
+      "term": "Handwerker",
+      "teachingForm": "der Handwerker",
+      "translations": { "en": ["tradesman"], "fr": ["artisan"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun; the plural is die Handwerker. For example a plumber or an electrician.",
+        "fr": "Nom masculin ; le pluriel est die Handwerker. Par exemple un plombier ou un électricien.",
+        "de": "Maskulines Nomen; der Plural ist die Handwerker. Zum Beispiel ein Klempner oder ein Elektriker."
+      },
+      "example": {
+        "text": "Der Handwerker kommt am Freitag.",
+        "translation": {
+          "en": "The tradesman is coming on Friday.",
+          "fr": "L’artisan vient vendredi."
+        }
+      }
+    },
+    {
+      "id": "reparatur",
+      "term": "Reparatur",
+      "teachingForm": "die Reparatur",
+      "translations": { "en": ["repair"], "fr": ["réparation"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun; the plural is die Reparaturen. The verb is reparieren.",
+        "fr": "Nom féminin ; le pluriel est die Reparaturen. Le verbe est reparieren.",
+        "de": "Feminines Nomen; der Plural ist die Reparaturen. Das Verb ist reparieren."
+      },
+      "example": {
+        "text": "Die Reparatur dauert nur eine Stunde.",
+        "translation": {
+          "en": "The repair only takes an hour.",
+          "fr": "La réparation ne dure qu’une heure."
+        }
+      }
+    },
+    {
+      "id": "dringend",
+      "term": "dringend",
+      "teachingForm": "dringend",
+      "translations": { "en": ["urgent"], "fr": ["urgent"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: something dringend cannot wait.",
+        "fr": "Adjectif : ce qui est dringend ne peut pas attendre.",
+        "de": "Adjektiv: Was dringend ist, kann nicht warten."
+      },
+      "example": {
+        "text": "Rufen Sie bitte schnell an, es ist dringend.",
+        "translation": {
+          "en": "Please call quickly, it’s urgent.",
+          "fr": "Appelez vite, s’il vous plaît, c’est urgent."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

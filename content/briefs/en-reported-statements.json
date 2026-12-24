@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reported-statements",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reported statements: she said she was tired",
+  "objective": {
+    "en": "Report what someone said with said or told + person, moving the tense back and changing pronouns and words like here and today.",
+    "fr": "Rapporter les paroles de quelqu’un avec said ou told + personne, en reculant le temps du verbe et en changeant les pronoms et les mots comme here et today.",
+    "de": "Wiedergeben, was jemand gesagt hat, mit said oder told + Person, mit zurückverschobener Zeitform und angepassten Pronomen und Wörtern wie here und today."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:03:46.239Z",
+    "inputHashes": { "outline": "63d1942343569effc293e5c7400aa821b9f16f18e4bb1f55bfd54f55c0f3ef86" }
+  },
+  "kind": "grammar",
+  "topic": "subordinate_clauses",
+  "scopeBoundaries": {
+    "en": "Covers reported statements with said and told, the tense change, and changes of pronouns, time and place words. Excludes reported questions, reported orders and other reporting verbs.",
+    "fr": "Couvre les affirmations rapportées avec said et told, le changement de temps et celui des pronoms et des mots de temps et de lieu. Exclut les questions et les ordres rapportés et les autres verbes introducteurs.",
+    "de": "Behandelt Aussagen in der indirekten Rede mit said und told, die Zeitverschiebung und die Anpassung von Pronomen, Zeit- und Ortsangaben. Ohne indirekte Fragen, Aufforderungen und andere Einleitungsverben."
+  },
+  "prerequisites": [
+    {
+      "en": "Past simple and past continuous",
+      "fr": "Le past simple et le past continuous",
+      "de": "Past simple und past continuous"
+    },
+    {
+      "en": "Past perfect: the train had left",
+      "fr": "Le past perfect : the train had left",
+      "de": "Past perfect: the train had left"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-say-tell",
+      "summary": {
+        "en": "Use told + person, but said without a person or said to + person. That is optional.",
+        "fr": "On emploie told + personne, mais said sans personne ou said to + personne. That est facultatif.",
+        "de": "Man verwendet told + Person, aber said ohne Person oder said to + Person. That kann wegfallen."
+      }
+    },
+    {
+      "id": "rule-tense-back",
+      "summary": {
+        "en": "After said or told, the verb usually moves one tense back: am → was, have done → had done, will → would, can → could.",
+        "fr": "Après said ou told, le verbe recule en général d’un temps : am → was, have done → had done, will → would, can → could.",
+        "de": "Nach said oder told rückt das Verb meist eine Zeitstufe zurück: am → was, have done → had done, will → would, can → could."
+      }
+    },
+    {
+      "id": "rule-shift",
+      "summary": {
+        "en": "Pronouns, time words and place words change to fit the new speaker, day and place: I → she, here → there, today → that day.",
+        "fr": "Les pronoms et les mots de temps et de lieu s’adaptent à la nouvelle situation : I → she, here → there, today → that day.",
+        "de": "Pronomen, Zeit- und Ortsangaben passen sich der neuen Situation an: I → she, here → there, today → that day."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-say-tell",
+      "title": { "en": "Said or told?", "fr": "Said ou told ?", "de": "Said oder told?" },
+      "ruleIds": ["rule-say-tell"],
+      "explanationPlan": {
+        "en": "Contrast told + person with said and said to + person. Show that the word that can be left out.",
+        "fr": "Opposer told + personne à said et said to + personne. Montrer que le mot that peut être omis.",
+        "de": "Told + Person mit said und said to + Person vergleichen. Zeigen, dass das Wort that wegfallen kann."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "She said she was tired.",
+          "translation": {
+            "fr": "Elle a dit qu’elle était fatiguée.",
+            "de": "Sie hat gesagt, dass sie müde ist."
+          }
+        },
+        {
+          "text": "He told me he was ill.",
+          "translation": {
+            "fr": "Il m’a dit qu’il était malade.",
+            "de": "Er hat mir gesagt, dass er krank ist."
+          }
+        },
+        {
+          "text": "My brother said that the test was easy.",
+          "translation": {
+            "fr": "Mon frère a dit que le test était facile.",
+            "de": "Mein Bruder hat gesagt, dass der Test leicht war."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Not 'he said me': say 'he told me' or 'he said to me'.",
+          "fr": "Pas « he said me » : dis « he told me » ou « he said to me ».",
+          "de": "Nicht „he said me“, sondern „he told me“ oder „he said to me“."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-tell-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-say-tell"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-tell-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-say-tell"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-tense",
+      "title": {
+        "en": "Moving the tense back",
+        "fr": "Reculer d’un temps",
+        "de": "Die Zeitform zurückverschieben"
+      },
+      "ruleIds": ["rule-tense-back"],
+      "explanationPlan": {
+        "en": "Show how each tense moves back, with will → would and can → could. Mention that the present is often kept when something is still true.",
+        "fr": "Montrer comment chaque temps recule, avec will → would et can → could. Signaler qu’on garde souvent le présent si le fait est encore vrai.",
+        "de": "Zeigen, wie jede Zeitform zurückrückt, auch will → would und can → could. Erwähnen, dass das Präsens oft bleibt, wenn etwas noch gilt."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "He told me he had finished.",
+          "translation": {
+            "fr": "Il m’a dit qu’il avait fini.",
+            "de": "Er hat mir gesagt, dass er fertig ist."
+          }
+        },
+        {
+          "text": "Zoe said she would come.",
+          "translation": {
+            "fr": "Zoe a dit qu’elle viendrait.",
+            "de": "Zoe hat gesagt, dass sie kommen würde."
+          }
+        },
+        {
+          "text": "Max said he couldn't drive.",
+          "translation": {
+            "fr": "Max a dit qu’il ne savait pas conduire.",
+            "de": "Max hat gesagt, dass er nicht Auto fahren kann."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Will becomes would: 'she said she would come', when you move the tense back.",
+          "fr": "Quand on recule d’un temps, will devient would : « she said she would come ».",
+          "de": "Beim Zurückverschieben wird will zu would: „she said she would come“."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-tense-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-tense-back"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-tense-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 6,
+          "ruleIds": ["rule-tense-back"],
+          "estimatedDurationS": 108
+        }
+      ]
+    },
+    {
+      "id": "block-shift",
+      "title": {
+        "en": "Changing I, here and today",
+        "fr": "Changer I, here et today",
+        "de": "I, here und today anpassen"
+      },
+      "ruleIds": ["rule-shift"],
+      "explanationPlan": {
+        "en": "Show how pronouns follow the new speaker, and how here, today, tomorrow and yesterday change when the place or day is different.",
+        "fr": "Montrer comment les pronoms suivent la personne qui rapporte, et comment here, today, tomorrow et yesterday changent quand le lieu ou le jour est différent.",
+        "de": "Zeigen, wie sich Pronomen nach dem neuen Sprecher richten und wie sich here, today, tomorrow und yesterday ändern, wenn Ort oder Tag anders sind."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Eva said she liked her new flat.",
+          "translation": {
+            "fr": "Eva a dit qu’elle aimait son nouvel appartement.",
+            "de": "Eva hat gesagt, dass ihr ihre neue Wohnung gefällt."
+          }
+        },
+        {
+          "text": "He told me he had arrived the day before.",
+          "translation": {
+            "fr": "Il m’a dit qu’il était arrivé la veille.",
+            "de": "Er hat mir gesagt, dass er am Tag zuvor angekommen war."
+          }
+        },
+        {
+          "text": "They said they were happy there.",
+          "translation": {
+            "fr": "Ils ont dit qu’ils étaient heureux là-bas.",
+            "de": "Sie haben gesagt, dass sie dort glücklich sind."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Tomorrow is the day after today. If you report the words a week later, say 'the next day'.",
+          "fr": "Tomorrow désigne le lendemain d’aujourd’hui. Si tu rapportes les paroles une semaine plus tard, dis « the next day ».",
+          "de": "Tomorrow ist der Tag nach heute. Gibst du die Worte eine Woche später wieder, sag „the next day“."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-shift-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-shift"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-shift-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-shift"],
+          "estimatedDurationS": 54
+        },
+        {
+          "id": "ex-shift-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-shift"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-say-tell",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-say-tell"],
+        "estimatedDurationS": 48,
+        "timeLimitS": 80
+      },
+      {
+        "pageId": "exam-tense",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-tense-back"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-shift",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-shift"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-say-tell", "rule-tense-back", "rule-shift"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

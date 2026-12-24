@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-school-report",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a school report",
+  "objective": {
+    "en": "Read a school report and find the pupil’s strengths, the problems and the next steps the teachers recommend.",
+    "fr": "Lire un bulletin scolaire et y trouver les points forts de l’élève, ses difficultés et les conseils des professeurs pour la suite.",
+    "de": "Einen Schulbericht lesen und die Stärken, die Probleme und die nächsten Schritte finden, die die Lehrkräfte empfehlen."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:34:34.810Z",
+    "inputHashes": {
+      "outline": "8ce14464dadf6e61364321102a037f32e24da3d1f376985ef3c8a00fef0d563e",
+      "brief": "ec575404ca68a9da83759e8ad2c46fd4431c7af977aae0682f8e33c8c6dbb7b4"
+    }
+  },
+  "kind": "reading",
+  "theme": "education",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Spring Term Report",
+      "meta": [
+        "Hillside School",
+        "Pupil: Oliver Grant, Year 8",
+        "Form tutor: Mrs Karen Doyle",
+        "27 March"
+      ],
+      "paragraphs": [
+        "English\nOliver works hard and his effort this term has been excellent. He reads well and always has interesting ideas in class discussions. He needs to improve his spelling, so he should read more at home, for at least twenty minutes a day.",
+        "Maths\nOliver has made good progress since Christmas. He found fractions difficult at first, but he asked for help and passed the last test with 72%. He now needs to practise solving problems without a calculator.",
+        "Science\nOliver enjoys experiments and works well in a group. However, he finds it hard to concentrate when he has to write, and he often talks to his friends. From next term, he will sit at the front of the class. He must also hand in his homework on time: three pieces were late this term.",
+        "Form tutor’s comment\nOliver is a polite, cheerful boy and his behaviour around school is very good. He has had a successful term, although Science is a concern. His next steps are to read every day and to hand in all his homework on time. I would like to see his parents at the parents’ evening on 23 April to talk about how we can help him to concentrate."
+      ],
+      "highlights": [
+        { "keywordId": "effort", "text": "effort" },
+        { "keywordId": "improve", "text": "improve" },
+        { "keywordId": "progress", "text": "progress" },
+        { "keywordId": "concentrate", "text": "concentrate" },
+        { "keywordId": "hand-in", "text": "hand in" },
+        { "keywordId": "behaviour", "text": "behaviour" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Summer Term Report: French",
+      "meta": ["Pupil: Maya Collins, Year 9", "Teacher: Mr D. Harris"],
+      "paragraphs": [
+        "Maya has a good ear for languages and her pronunciation is excellent. She learns new words quickly and got the best mark in the class in the listening test.",
+        "Speaking is more difficult for her. Maya is shy and rarely answers questions in class, although she usually knows the answer. Her written work is good, but she makes mistakes because she does not check it.",
+        "Next year, Maya should speak more in lessons and read her work again before she hands it in. I also recommend our French club, which meets on Thursdays at lunchtime. It is a relaxed group and would help her to feel more confident."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["effort", "improve", "progress", "concentrate", "hand-in", "behaviour"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["effort", "improve", "progress", "concentrate", "hand-in", "behaviour"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 145,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 125
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why has the school written this document?",
+              "options": [
+                { "optionId": "o1", "text": "To explain the new homework rules to all parents" },
+                { "optionId": "o2", "text": "To tell Oliver’s parents how he is doing at school" },
+                { "optionId": "o3", "text": "To say that Oliver has to change schools" },
+                { "optionId": "o4", "text": "To give Oliver a prize for his work in Science" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Each part comments on Oliver’s work in one subject, and the form tutor sums up his term. That is what a school report is for.",
+                "fr": "Chaque partie commente le travail d’Oliver dans une matière, et la professeure principale fait le bilan du trimestre. C’est le but d’un bulletin scolaire.",
+                "de": "Jeder Teil kommentiert Olivers Arbeit in einem Fach, und die Klassenlehrerin fasst das Trimester zusammen. Genau dafür ist ein Schulbericht da."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-strength",
+              "question": "What does the English teacher like about Oliver’s work?",
+              "options": [
+                { "optionId": "o1", "text": "His ideas in class discussions" },
+                { "optionId": "o2", "text": "His spelling" },
+                { "optionId": "o3", "text": "His handwriting" },
+                { "optionId": "o4", "text": "His long stories" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He always has interesting ideas in class discussions. His spelling is what he needs to improve; handwriting and stories are not mentioned.",
+                "fr": "He always has interesting ideas in class discussions. L’orthographe est ce qu’il doit améliorer ; l’écriture et les histoires ne sont pas mentionnées.",
+                "de": "He always has interesting ideas in class discussions. Die Rechtschreibung muss er verbessern; Handschrift und Geschichten werden nicht erwähnt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-spelling",
+              "question": "What should Oliver do to improve his spelling?",
+              "options": [
+                { "optionId": "o1", "text": "Do a spelling test every week" },
+                { "optionId": "o2", "text": "Ask his friends for help" },
+                { "optionId": "o3", "text": "Read at home every day" },
+                { "optionId": "o4", "text": "Copy out lists of new words" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He should read more at home, for at least twenty minutes a day. Should introduces the teacher’s advice.",
+                "fr": "He should read more at home, for at least twenty minutes a day. Should introduit le conseil du professeur.",
+                "de": "He should read more at home, for at least twenty minutes a day. Should leitet den Rat der Lehrkraft ein."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-maths",
+              "statement": "Oliver understood fractions easily from the beginning.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: he found fractions difficult at first. Then he asked for help and passed the last test.",
+                "fr": "Faux : he found fractions difficult at first. Ensuite, il a demandé de l’aide et a réussi le dernier test.",
+                "de": "Falsch: he found fractions difficult at first. Dann bat er um Hilfe und bestand den letzten Test."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-science",
+              "question": "What problem does Oliver have in Science?",
+              "options": [
+                { "optionId": "o1", "text": "He doesn’t enjoy doing experiments." },
+                { "optionId": "o2", "text": "He works badly in a group." },
+                { "optionId": "o3", "text": "He failed the last test." },
+                { "optionId": "o4", "text": "He can’t concentrate well when he is writing." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "However introduces the problem: he finds it hard to concentrate when he has to write. He enjoys experiments and works well in a group; the test was in Maths, and he passed it.",
+                "fr": "However annonce le problème : he finds it hard to concentrate when he has to write. Il aime les expériences et travaille bien en groupe ; le test était en maths, et il l’a réussi.",
+                "de": "However kündigt das Problem an: he finds it hard to concentrate when he has to write. Er mag Experimente und arbeitet gut in der Gruppe; der Test war in Mathe, und er hat ihn bestanden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                {
+                  "pieceId": "p3",
+                  "text": "Oliver is going to sit in a different place in class."
+                },
+                { "pieceId": "p1", "text": "Oliver has interesting ideas in discussions." },
+                { "pieceId": "p4", "text": "The school wants to meet Oliver’s parents." },
+                { "pieceId": "p2", "text": "Oliver passed a test after he asked for help." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "The report goes subject by subject: English (ideas), Maths (the test), Science (a seat at the front). The form tutor’s comment comes last, with the invitation to the parents’ evening.",
+                "fr": "Le bulletin avance matière par matière : anglais (les idées), maths (le test), sciences (une place au premier rang). Le commentaire de la professeure principale vient en dernier, avec l’invitation à la réunion.",
+                "de": "Der Bericht geht Fach für Fach vor: Englisch (Ideen), Mathe (Test), Naturwissenschaften (Platz ganz vorne). Zuletzt kommt der Kommentar der Klassenlehrerin mit der Einladung zum Elternabend."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 166,
+          "timeLimitS": 250,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-strength",
+              "question": "In which test did Maya get the top mark in her class?",
+              "options": [
+                { "optionId": "o1", "text": "The speaking test" },
+                { "optionId": "o2", "text": "The listening test" },
+                { "optionId": "o3", "text": "The writing test" },
+                { "optionId": "o4", "text": "The reading test" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She got the best mark in the class in the listening test. The best mark and the top mark mean the same.",
+                "fr": "She got the best mark in the class in the listening test. The best mark et the top mark veulent dire la même chose.",
+                "de": "She got the best mark in the class in the listening test. The best mark und the top mark bedeuten dasselbe."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-problem",
+              "question": "Why does Maya rarely answer questions in class?",
+              "options": [
+                { "optionId": "o1", "text": "Because she doesn’t know the answers" },
+                { "optionId": "o2", "text": "Because she talks to her friends" },
+                { "optionId": "o3", "text": "Because she finds French boring" },
+                { "optionId": "o4", "text": "Because she is shy" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Maya is shy and rarely answers questions, although she usually knows the answer. The report does not say that she talks or is bored.",
+                "fr": "Maya is shy and rarely answers questions, although she usually knows the answer. Le bulletin ne dit pas qu’elle bavarde ou qu’elle s’ennuie.",
+                "de": "Maya is shy and rarely answers questions, although she usually knows the answer. Der Bericht sagt nicht, dass sie redet oder sich langweilt."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-check",
+              "statement": "Maya checks her written work carefully.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: she makes mistakes because she does not check it.",
+                "fr": "Faux : she makes mistakes because she does not check it. Elle ne relit pas son travail.",
+                "de": "Falsch: she makes mistakes because she does not check it. Sie prüft ihre Arbeit nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-next",
+              "question": "What does Mr Harris want Maya to do next year?",
+              "options": [
+                { "optionId": "o1", "text": "Speak more in lessons" },
+                { "optionId": "o2", "text": "Improve her pronunciation" },
+                { "optionId": "o3", "text": "Learn new words more quickly" },
+                { "optionId": "o4", "text": "Take the listening test again" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Next year, Maya should speak more in lessons. Pronunciation, new words and listening are already her strengths.",
+                "fr": "Next year, Maya should speak more in lessons. La prononciation, le vocabulaire et la compréhension orale sont déjà ses points forts.",
+                "de": "Next year, Maya should speak more in lessons. Aussprache, neue Wörter und Hören sind schon ihre Stärken."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-club",
+              "statement": "Mr Harris thinks the French club would be good for Maya’s confidence.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: he recommends the club because it would help her to feel more confident.",
+                "fr": "Vrai : il recommande le club, car it would help her to feel more confident (elle prendrait confiance en elle).",
+                "de": "Richtig: Er empfiehlt den Klub, denn it would help her to feel more confident (sie würde selbstsicherer)."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

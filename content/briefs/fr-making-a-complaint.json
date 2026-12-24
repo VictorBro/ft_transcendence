@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-making-a-complaint",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Faire une réclamation",
+  "objective": {
+    "en": "Make a complaint by phone or at a counter, go over the facts, and say what you expect.",
+    "fr": "Faire une réclamation au téléphone ou au guichet, rappeler les faits et dire ce qu’on attend.",
+    "de": "Am Telefon oder am Schalter reklamieren, den Sachverhalt schildern und sagen, was man erwartet."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:41:57.688Z",
+    "inputHashes": { "outline": "a90d6f9369691143e5e9b859e75765bcf58985424a104d2984bb5155c3ce56f9" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer who has not received his order complains to an adviser in customer services.",
+    "fr": "Un client qui n’a pas reçu sa commande fait une réclamation auprès d’une conseillère du service client.",
+    "de": "Ein Kunde, der seine Bestellung nicht erhalten hat, reklamiert bei einer Beraterin des Kundendienstes."
+  },
+  "coverageNotes": {
+    "en": "Opening the complaint (Je vous appelle au sujet de), going over the facts (J’ai commandé, La livraison était prévue, Je n’ai toujours rien reçu), saying what you expect (Je souhaiterais être remboursé, Pouvez-vous me le confirmer par e-mail ?), and understanding the adviser (order number, apology). The model dialogue is on the phone, the exam dialogue at a counter.",
+    "fr": "Ouvrir la réclamation (Je vous appelle au sujet de), rappeler les faits (J’ai commandé, La livraison était prévue, Je n’ai toujours rien reçu), dire ce qu’on attend (Je souhaiterais être remboursé, Pouvez-vous me le confirmer par e-mail ?) et comprendre la conseillère (numéro de commande, excuses). Le dialogue modèle a lieu au téléphone, celui de l’examen au guichet.",
+    "de": "Die Reklamation eröffnen (Je vous appelle au sujet de), den Sachverhalt schildern (J’ai commandé, La livraison était prévue, Je n’ai toujours rien reçu), sagen, was man erwartet (Je souhaiterais être remboursé, Pouvez-vous me le confirmer par e-mail ?), und die Beraterin verstehen (Bestellnummer, Entschuldigung). Der Modelldialog findet am Telefon statt, der Prüfungsdialog am Schalter."
+  },
+  "prerequisites": [
+    {
+      "en": "The passé composé with avoir and its negative form.",
+      "fr": "Le passé composé avec avoir et sa forme négative.",
+      "de": "Das Passé composé mit avoir und seine Verneinung."
+    },
+    {
+      "en": "The present conditional for polite requests.",
+      "fr": "Le conditionnel présent pour demander poliment.",
+      "de": "Das Conditionnel présent für höfliche Bitten."
+    }
+  ],
+  "roles": [
+    {
+      "id": "conseillere",
+      "label": "la conseillère",
+      "translation": { "en": "the adviser", "de": "die Beraterin" }
+    },
+    {
+      "id": "client",
+      "label": "le client",
+      "translation": { "en": "the customer", "de": "der Kunde" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "au-sujet-de",
+      "text": "Je vous appelle au sujet de",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’m calling about", "I am calling about"],
+        "de": ["Ich rufe an wegen"]
+      },
+      "explanation": {
+        "en": "Opens a formal phone call: say this, then name the subject (vous).",
+        "fr": "Pour ouvrir un appel formel : dis cette phrase, puis nomme le sujet (vous).",
+        "de": "Eröffnet ein formelles Telefonat: Sag diesen Satz und nenne dann das Thema (vous)."
+      },
+      "example": {
+        "text": "Bonjour, je vous appelle au sujet de mon abonnement.",
+        "translation": {
+          "en": "Hello, I’m calling about my subscription.",
+          "de": "Guten Tag, ich rufe wegen meines Abonnements an."
+        }
+      }
+    },
+    {
+      "id": "numero-commande",
+      "text": "Quel est votre numéro de commande ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What is your order number?", "What’s your order number?"],
+        "de": ["Wie ist Ihre Bestellnummer?", "Wie lautet Ihre Bestellnummer?"]
+      },
+      "explanation": {
+        "en": "The adviser asks this to find your file. Have the number ready (vous).",
+        "fr": "La conseillère pose cette question pour trouver ton dossier. Prépare le numéro (vous).",
+        "de": "Das fragt die Beraterin, um deinen Vorgang zu finden. Halte die Nummer bereit (vous)."
+      },
+      "example": {
+        "text": "Un instant, s’il vous plaît. Quel est votre numéro de commande ?",
+        "translation": {
+          "en": "One moment, please. What is your order number?",
+          "de": "Einen Moment, bitte. Wie ist Ihre Bestellnummer?"
+        }
+      }
+    },
+    {
+      "id": "jai-commande",
+      "text": "J’ai commandé",
+      "openEnd": true,
+      "translations": { "en": ["I ordered"], "de": ["Ich habe bestellt"] },
+      "explanation": {
+        "en": "States the first fact: what you ordered and on what date.",
+        "fr": "Pour rappeler le premier fait : ce que tu as commandé et à quelle date.",
+        "de": "Nennt die erste Tatsache: was du bestellt hast und an welchem Datum."
+      },
+      "example": {
+        "text": "J’ai commandé le 3 mai et je n’ai rien reçu.",
+        "translation": {
+          "en": "I ordered on 3 May and I haven’t received anything.",
+          "de": "Ich habe am 3. Mai bestellt und nichts erhalten."
+        }
+      }
+    },
+    {
+      "id": "livraison-prevue",
+      "text": "La livraison était prévue",
+      "openEnd": true,
+      "translations": { "en": ["Delivery was due"], "de": ["Die Lieferung war vorgesehen"] },
+      "explanation": {
+        "en": "Reminds the company of the promised date: add le 10 mai or pour lundi.",
+        "fr": "Pour rappeler la date promise : ajoute le 10 mai ou pour lundi.",
+        "de": "Erinnert an den versprochenen Termin: Ergänze le 10 mai oder pour lundi."
+      },
+      "example": {
+        "text": "La livraison était prévue pour samedi matin.",
+        "translation": {
+          "en": "Delivery was due on Saturday morning.",
+          "de": "Die Lieferung war für Samstagvormittag vorgesehen."
+        }
+      }
+    },
+    {
+      "id": "rien-recu",
+      "text": "Je n’ai toujours rien reçu.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I still haven’t received anything.", "I still have not received anything."],
+        "de": ["Ich habe immer noch nichts erhalten.", "Ich habe immer noch nichts bekommen."]
+      },
+      "explanation": {
+        "en": "States the problem. Toujours means “still” here and shows that you have been waiting.",
+        "fr": "Pour dire le problème. Toujours signifie ici « encore maintenant » et montre que tu attends.",
+        "de": "Nennt das Problem. Toujours heißt hier „immer noch“ und zeigt, dass du wartest."
+      },
+      "example": {
+        "text": "J’attends depuis deux semaines et je n’ai toujours rien reçu.",
+        "translation": {
+          "en": "I’ve been waiting for two weeks and I still haven’t received anything.",
+          "de": "Ich warte seit zwei Wochen und habe immer noch nichts erhalten."
+        }
+      }
+    },
+    {
+      "id": "toutes-nos-excuses",
+      "text": "Je vous présente toutes nos excuses.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Please accept our sincere apologies."],
+        "de": ["Ich möchte mich in unserem Namen vielmals entschuldigen."]
+      },
+      "explanation": {
+        "en": "A formal apology made on behalf of a company: nos stands for the whole firm (vous).",
+        "fr": "Des excuses formelles au nom d’une entreprise : nos représente toute la société (vous).",
+        "de": "Eine formelle Entschuldigung im Namen einer Firma: nos steht für das ganze Unternehmen (vous)."
+      },
+      "example": {
+        "text": "C’est notre erreur. Je vous présente toutes nos excuses.",
+        "translation": {
+          "en": "It’s our mistake. Please accept our sincere apologies.",
+          "de": "Das ist unser Fehler. Ich möchte mich in unserem Namen vielmals entschuldigen."
+        }
+      }
+    },
+    {
+      "id": "etre-rembourse",
+      "text": "Je souhaiterais être remboursé.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I would like to be refunded.", "I’d like to be refunded."],
+        "de": ["Ich möchte mein Geld zurückbekommen.", "Ich hätte gern mein Geld zurück."]
+      },
+      "explanation": {
+        "en": "Says what you expect, firmly but politely. A woman writes remboursée.",
+        "fr": "Pour dire ce que tu attends, avec fermeté et politesse. Une femme écrit remboursée.",
+        "de": "Sagt bestimmt, aber höflich, was du erwartest. Eine Frau schreibt remboursée."
+      },
+      "example": {
+        "text": "Le concert est annulé. Je souhaiterais être remboursé.",
+        "translation": {
+          "en": "The concert is cancelled. I would like to be refunded.",
+          "de": "Das Konzert ist abgesagt. Ich möchte mein Geld zurückbekommen."
+        }
+      }
+    },
+    {
+      "id": "confirmer-email",
+      "text": "Pouvez-vous me le confirmer par e-mail ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can you confirm that by email?", "Can you confirm it by email?"],
+        "de": ["Können Sie mir das per E-Mail bestätigen?"]
+      },
+      "explanation": {
+        "en": "Asks for written proof of what was promised. Le stands for the promise (vous).",
+        "fr": "Pour demander une preuve écrite de ce qu’on t’a promis. Le remplace la promesse (vous).",
+        "de": "Bittet um einen schriftlichen Beleg für das Versprochene. Le steht für die Zusage (vous)."
+      },
+      "example": {
+        "text": "Le technicien vient jeudi ? Pouvez-vous me le confirmer par e-mail ?",
+        "translation": {
+          "en": "The technician is coming on Thursday? Can you confirm that by email?",
+          "de": "Der Techniker kommt am Donnerstag? Können Sie mir das per E-Mail bestätigen?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "reclamation",
+      "term": "réclamation",
+      "teachingForm": "une réclamation",
+      "translations": { "en": ["complaint"], "de": ["Reklamation", "Beschwerde"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun. You make one to a company: faire une réclamation.",
+        "fr": "Nom féminin. On l’adresse à une entreprise : faire une réclamation.",
+        "de": "Feminines Nomen. Man richtet sie an eine Firma: faire une réclamation."
+      },
+      "example": {
+        "text": "Pour faire une réclamation, adressez-vous au guichet 2.",
+        "translation": {
+          "en": "To make a complaint, go to counter 2.",
+          "de": "Für eine Reklamation wenden Sie sich bitte an Schalter 2."
+        }
+      }
+    },
+    {
+      "id": "remboursement",
+      "term": "remboursement",
+      "teachingForm": "un remboursement",
+      "translations": { "en": ["refund"], "de": ["Rückerstattung", "Erstattung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the company gives you your money back.",
+        "fr": "Nom masculin : l’entreprise te rend ton argent.",
+        "de": "Maskulines Nomen: Die Firma gibt dir dein Geld zurück."
+      },
+      "example": {
+        "text": "Le remboursement arrive sur votre compte en cinq jours.",
+        "translation": {
+          "en": "The refund reaches your account in five days.",
+          "de": "Die Rückerstattung ist in fünf Tagen auf Ihrem Konto."
+        }
+      }
+    },
+    {
+      "id": "avoir",
+      "term": "avoir",
+      "teachingForm": "un avoir",
+      "translations": { "en": ["credit note"], "de": ["Gutschrift"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a sum to spend with the same company, instead of money back.",
+        "fr": "Nom masculin : une somme à dépenser dans la même entreprise, à la place de l’argent.",
+        "de": "Maskulines Nomen: ein Betrag, den du bei derselben Firma ausgeben kannst, statt Geld zurück."
+      },
+      "example": {
+        "text": "Le magasin m’a donné un avoir de vingt euros.",
+        "translation": {
+          "en": "The shop gave me a credit note for twenty euros.",
+          "de": "Das Geschäft hat mir eine Gutschrift über zwanzig Euro gegeben."
+        }
+      }
+    },
+    {
+      "id": "geste-commercial",
+      "term": "geste commercial",
+      "teachingForm": "un geste commercial",
+      "translations": { "en": ["goodwill gesture"], "de": ["Kulanzleistung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a discount or a gift that a company offers to keep an unhappy customer.",
+        "fr": "Nom masculin : une réduction ou un cadeau qu’une entreprise offre à un client mécontent.",
+        "de": "Maskulines Nomen: ein Rabatt oder Geschenk, das eine Firma einem unzufriedenen Kunden anbietet."
+      },
+      "example": {
+        "text": "Après la panne, l’opérateur a fait un geste commercial.",
+        "translation": {
+          "en": "After the outage, the operator made a goodwill gesture.",
+          "de": "Nach der Störung hat der Anbieter eine Kulanzleistung gewährt."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
