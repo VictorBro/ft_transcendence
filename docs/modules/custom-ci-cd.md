@@ -345,7 +345,7 @@ it.
 5. **A browser suite that fits in the time.** Three browsers, each against its own
    production stack. Playwright's own `--shard` cuts by test count, which put almost
    every slow test in one half, so only WebKit's `rest`, where it cuts evenly, uses it. We split by what the specs do instead (`E2E_PART`: the specs
-   that play lessons, the rest, and on Chromium every French A1 lesson; see
+   that play lessons, the rest, and on Chromium up to 12 French A1 lessons of each kind; see
    [`e2e/playwright.config.ts`](../../e2e/playwright.config.ts)). The jobs raise the API's rate
    limits, or the suite spends most of its time waiting for the next minute. On the default limits:
    `POST /auth/signup` and `POST /auth/login` are rate limited per address, and every

@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-cafe-menu",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Die Karte im Café lesen",
+  "objective": {
+    "en": "Read a café menu, find drinks, cakes, sizes and prices, choose something and work out roughly what the bill will be.",
+    "fr": "Lire la carte d’un café, trouver les boissons, les gâteaux, les tailles et les prix, choisir quelque chose et estimer l’addition.",
+    "de": "Die Karte eines Cafés lesen, Getränke, Kuchen, Größen und Preise finden, etwas auswählen und die Rechnung schätzen."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:42:33.552Z",
+    "inputHashes": {
+      "outline": "4da900bdfe9875364f1b54c81ff9dd9fefefaa84c3243abcd44d4bfa6de328b3",
+      "brief": "65ba8c0d98c878584057037381b9505dff6c5489c3d3034ba02e16ac29437093"
+    }
+  },
+  "kind": "reading",
+  "theme": "food_and_drink",
+  "genre": "menu",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Café Linde",
+      "meta": ["Gartenstraße 5, Bonn"],
+      "paragraphs": [
+        "Warme Getränke\nKaffee: klein 2,60 €, groß 3,40 €\nCappuccino: klein 3,20 €, groß 3,90 €\nTee (Glas): 2,80 €\nKakao mit Sahne: 3,50 €",
+        "Kalte Getränke\nMineralwasser: 2,50 €\nApfelsaft: klein 2,70 €, groß 3,80 €",
+        "Kuchen (Stück)\nApfelkuchen: 3,60 €\nKäsekuchen: 3,90 €\nSchokoladenkuchen: 4,10 €\nPortion Sahne: 0,80 €",
+        "Unser Angebot: ein kleiner Kaffee und ein Stück Apfelkuchen für 5,50 €"
+      ],
+      "highlights": [
+        { "keywordId": "das-getraenk", "text": "Getränke" },
+        { "keywordId": "klein", "text": "klein" },
+        { "keywordId": "gross", "text": "groß" },
+        { "keywordId": "das-stueck", "text": "Stück" },
+        { "keywordId": "die-sahne", "text": "Sahne" },
+        { "keywordId": "das-angebot", "text": "Angebot" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Café am Markt",
+      "meta": [],
+      "paragraphs": [
+        "Getränke\nTee: klein 2,40 €, groß 3,10 €\nKakao: 3,30 €\nOrangensaft: 3,50 €",
+        "Kuchen (Stück)\nKirschkuchen: 3,70 €\nZitronenkuchen: 3,20 €\nPortion Sahne: 0,60 €",
+        "Angebot: ein großer Tee und ein Stück Zitronenkuchen für 5,80 €"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "das-getraenk",
+                "klein",
+                "gross",
+                "das-stueck",
+                "die-sahne",
+                "das-angebot"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "das-getraenk",
+                "klein",
+                "gross",
+                "das-stueck",
+                "die-sahne",
+                "das-angebot"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 65,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 45
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Was für ein Text ist das?",
+              "options": [
+                { "optionId": "o1", "text": "Ein Rezept für Apfelkuchen" },
+                { "optionId": "o2", "text": "Die Karte von einem Café" },
+                { "optionId": "o3", "text": "Eine Einladung zum Kaffee" },
+                { "optionId": "o4", "text": "Eine E-Mail an ein Café" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The name of a café, then drinks and cakes with their prices: this is a menu, die Karte.",
+                "fr": "Le nom d’un café, puis des boissons et des gâteaux avec leurs prix : c’est une carte, die Karte.",
+                "de": "Der Name von einem Café, dann Getränke und Kuchen mit Preisen: Das ist eine Karte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-cappuccino",
+              "question": "Was kostet ein großer Cappuccino?",
+              "options": [
+                { "optionId": "o1", "text": "3,20 €" },
+                { "optionId": "o2", "text": "3,40 €" },
+                { "optionId": "o3", "text": "3,90 €" },
+                { "optionId": "o4", "text": "2,80 €" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Cappuccino: groß 3,90 €. The small one costs 3,20 €; 3,40 € is the large coffee and 2,80 € the tea.",
+                "fr": "Cappuccino: groß 3,90 €. Le petit coûte 3,20 € ; 3,40 €, c’est le grand café et 2,80 €, le thé.",
+                "de": "Cappuccino: groß 3,90 €. Der kleine kostet 3,20 €; 3,40 € kostet der große Kaffee und 2,80 € der Tee."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-tea",
+              "statement": "Den Tee gibt es klein und groß.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: there is one size and one price, Tee (Glas): 2,80 €. Coffee, cappuccino and apple juice come in two sizes.",
+                "fr": "Faux : il y a une seule taille et un seul prix, Tee (Glas): 2,80 €. Le café, le cappuccino et le jus de pomme existent en deux tailles.",
+                "de": "Falsch: Es gibt eine Größe und einen Preis, Tee (Glas): 2,80 €. Kaffee, Cappuccino und Apfelsaft gibt es in zwei Größen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-budget",
+              "question": "Mia möchte ein Stück Kuchen. Sie hat nur 3,80 €. Welcher Kuchen passt?",
+              "options": [
+                { "optionId": "o1", "text": "Der Apfelkuchen" },
+                { "optionId": "o2", "text": "Der Käsekuchen" },
+                { "optionId": "o3", "text": "Der Schokoladenkuchen" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The Apfelkuchen costs 3,60 €. The Käsekuchen (3,90 €) and the Schokoladenkuchen (4,10 €) cost more than 3,80 €.",
+                "fr": "L’Apfelkuchen coûte 3,60 €. Le Käsekuchen (3,90 €) et le Schokoladenkuchen (4,10 €) coûtent plus de 3,80 €.",
+                "de": "Der Apfelkuchen kostet 3,60 €. Der Käsekuchen (3,90 €) und der Schokoladenkuchen (4,10 €) kosten mehr als 3,80 €."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bill",
+              "question": "Tom möchte einen Tee und ein Stück Käsekuchen. Was kostet das zusammen?",
+              "options": [
+                { "optionId": "o1", "text": "5,50 €" },
+                { "optionId": "o2", "text": "6,40 €" },
+                { "optionId": "o3", "text": "7,10 €" },
+                { "optionId": "o4", "text": "6,70 €" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Tee 2,80 € + Käsekuchen 3,90 € = 6,70 €. 5,50 € is the offer with coffee and Apfelkuchen.",
+                "fr": "Tee 2,80 € + Käsekuchen 3,90 € = 6,70 €. 5,50 €, c’est l’offre avec un café et de l’Apfelkuchen.",
+                "de": "Tee 2,80 € + Käsekuchen 3,90 € = 6,70 €. 5,50 € kostet das Angebot mit Kaffee und Apfelkuchen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What is where on the menu? Put the parts in order, from top to bottom.",
+            "fr": "Qu’est-ce qui se trouve où sur la carte ? Remets les parties dans l’ordre, de haut en bas.",
+            "de": "Was steht wo auf der Karte? Bring die Teile in die richtige Reihenfolge, von oben nach unten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Drei Kuchen und eine Portion Sahne" },
+                { "pieceId": "p1", "text": "Kaffee, Cappuccino, Tee und Kakao" },
+                { "pieceId": "p4", "text": "Kaffee und Kuchen zusammen für 5,50 €" },
+                { "pieceId": "p2", "text": "Wasser und Saft" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First the hot drinks (Warme Getränke), then the cold ones (Kalte Getränke), then the cakes (Kuchen) and at the bottom the offer (Unser Angebot).",
+                "fr": "D’abord les boissons chaudes (Warme Getränke), puis les froides (Kalte Getränke), puis les gâteaux (Kuchen) et en bas l’offre (Unser Angebot).",
+                "de": "Zuerst kommen die warmen Getränke, dann die kalten Getränke, dann die Kuchen und unten das Angebot."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 126,
+          "timeLimitS": 190,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-tea",
+              "question": "Was kostet ein kleiner Tee?",
+              "options": [
+                { "optionId": "o1", "text": "2,40 €" },
+                { "optionId": "o2", "text": "3,10 €" },
+                { "optionId": "o3", "text": "3,30 €" },
+                { "optionId": "o4", "text": "3,50 €" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Tee: klein 2,40 €. The large tea costs 3,10 €.",
+                "fr": "Tee: klein 2,40 €. Le grand thé coûte 3,10 €.",
+                "de": "Tee: klein 2,40 €. Der große Tee kostet 3,10 €."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cake",
+              "question": "Was kostet 3,70 €?",
+              "options": [
+                { "optionId": "o1", "text": "Ein Orangensaft" },
+                { "optionId": "o2", "text": "Ein Stück Zitronenkuchen" },
+                { "optionId": "o3", "text": "Ein Stück Kirschkuchen" },
+                { "optionId": "o4", "text": "Ein Kakao" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Kirschkuchen: 3,70 €. The juice costs 3,50 €, the Zitronenkuchen 3,20 € and the cocoa 3,30 €.",
+                "fr": "Kirschkuchen: 3,70 €. Le jus coûte 3,50 €, le Zitronenkuchen 3,20 € et le chocolat chaud 3,30 €.",
+                "de": "Kirschkuchen: 3,70 €. Der Saft kostet 3,50 €, der Zitronenkuchen 3,20 € und der Kakao 3,30 €."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-bill",
+              "question": "Ben möchte einen Kakao und ein Stück Kirschkuchen. Was kostet das zusammen?",
+              "options": [
+                { "optionId": "o1", "text": "6,50 €" },
+                { "optionId": "o2", "text": "7,00 €" },
+                { "optionId": "o3", "text": "5,80 €" },
+                { "optionId": "o4", "text": "7,20 €" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Kakao 3,30 € + Kirschkuchen 3,70 € = 7,00 €.",
+                "fr": "Kakao 3,30 € + Kirschkuchen 3,70 € = 7,00 €.",
+                "de": "Kakao 3,30 € + Kirschkuchen 3,70 € = 7,00 €."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-cream",
+              "statement": "Ein Stück Kirschkuchen mit einer Portion Sahne kostet 4,30 €.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Kirschkuchen 3,70 € + Portion Sahne 0,60 € = 4,30 €.",
+                "fr": "Vrai : Kirschkuchen 3,70 € + Portion Sahne 0,60 € = 4,30 €.",
+                "de": "Richtig: Kirschkuchen 3,70 € + Portion Sahne 0,60 € = 4,30 €."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-offer",
+              "question": "Was ist das Angebot?",
+              "options": [
+                { "optionId": "o1", "text": "Ein kleiner Tee und ein Stück Zitronenkuchen" },
+                { "optionId": "o2", "text": "Ein großer Tee und ein Stück Kirschkuchen" },
+                { "optionId": "o3", "text": "Ein Kakao und ein Stück Kirschkuchen" },
+                { "optionId": "o4", "text": "Ein großer Tee und ein Stück Zitronenkuchen" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Angebot: ein großer Tee und ein Stück Zitronenkuchen für 5,80 €. The tea is large and the cake is lemon.",
+                "fr": "Angebot: ein großer Tee und ein Stück Zitronenkuchen für 5,80 €. Le thé est grand et le gâteau est au citron.",
+                "de": "Angebot: ein großer Tee und ein Stück Zitronenkuchen für 5,80 €. Der Tee ist groß und der Kuchen ist mit Zitrone."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

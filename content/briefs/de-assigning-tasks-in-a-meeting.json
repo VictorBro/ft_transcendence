@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 2,
+  "id": "de-assigning-tasks-in-a-meeting",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "In einer Besprechung Aufgaben verteilen",
+  "objective": {
+    "en": "Assign tasks at the end of a meeting, agree on deadlines and record the results.",
+    "fr": "Répartir les tâches à la fin d’une réunion, convenir de délais et consigner les résultats.",
+    "de": "Am Ende einer Besprechung Aufgaben verteilen, Fristen vereinbaren und Ergebnisse festhalten."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:24:45.308Z",
+    "inputHashes": { "outline": "5e66d22d7e878e6464a597685d3915ea511810686543d936d751cbaac39f07c8" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "At the end of a team meeting, the team leader and a colleague settle who does what and by when.",
+    "fr": "À la fin d’une réunion d’équipe, la cheffe d’équipe et un collègue décident qui fait quoi et pour quand.",
+    "de": "Am Ende einer Teambesprechung klären die Teamleiterin und ein Kollege, wer was bis wann erledigt."
+  },
+  "coverageNotes": {
+    "en": "Assigning tasks (Was ist noch offen?, Wer übernimmt das?, Wären Sie bereit, …), accepting them (Ich kümmere mich darum.), agreeing on deadlines (Bis wann können wir damit rechnen?, Das schaffe ich bis …) and recording results (Ich nehme das ins Protokoll auf., Halten wir fest: …).",
+    "fr": "Répartir les tâches (Was ist noch offen?, Wer übernimmt das?, Wären Sie bereit, …), les accepter (Ich kümmere mich darum.), convenir de délais (Bis wann können wir damit rechnen?, Das schaffe ich bis …) et consigner les résultats (Ich nehme das ins Protokoll auf., Halten wir fest: …).",
+    "de": "Aufgaben verteilen (Was ist noch offen?, Wer übernimmt das?, Wären Sie bereit, …), sie annehmen (Ich kümmere mich darum.), Fristen vereinbaren (Bis wann können wir damit rechnen?, Das schaffe ich bis …) und Ergebnisse festhalten (Ich nehme das ins Protokoll auf., Halten wir fest: …)."
+  },
+  "prerequisites": [
+    {
+      "en": "Verbs with fixed prepositions and da-words (darum, damit)",
+      "fr": "Verbes à préposition fixe et mots en da- (darum, damit)",
+      "de": "Verben mit fester Präposition und Wörter mit da- (darum, damit)"
+    },
+    { "en": "Infinitive with zu", "fr": "L’infinitif avec zu", "de": "Infinitiv mit zu" }
+  ],
+  "roles": [
+    {
+      "id": "leiterin",
+      "label": "die Teamleiterin",
+      "translation": { "en": "the team leader", "fr": "la cheffe d’équipe" }
+    },
+    {
+      "id": "kollege",
+      "label": "der Kollege",
+      "translation": { "en": "the colleague", "fr": "le collègue" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "was-offen",
+      "text": "Was ist noch offen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What is still open?", "What still needs to be settled?"],
+        "fr": ["Qu’est-ce qui reste à régler ?"]
+      },
+      "explanation": {
+        "en": "Asks which points or tasks have not been settled yet. Neutral, fits any meeting.",
+        "fr": "Pour demander quels points ou quelles tâches ne sont pas encore réglés. Neutre, convient à toute réunion.",
+        "de": "Fragt, welche Punkte oder Aufgaben noch nicht geklärt sind. Neutral, passt in jede Besprechung."
+      },
+      "example": {
+        "text": "Wir haben noch fünf Minuten. Was ist noch offen?",
+        "translation": {
+          "en": "We have five minutes left. What is still open?",
+          "fr": "Il nous reste cinq minutes. Qu’est-ce qui reste à régler ?"
+        }
+      }
+    },
+    {
+      "id": "wer-uebernimmt",
+      "text": "Wer übernimmt das?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Who will take this on?", "Who is taking this on?"],
+        "fr": ["Qui s’en charge ?"]
+      },
+      "explanation": {
+        "en": "Asks the whole group who will do a task. etwas übernehmen = to take on a task.",
+        "fr": "Pour demander à tout le groupe qui fera une tâche. etwas übernehmen = se charger d’une tâche.",
+        "de": "Fragt die ganze Runde, wer eine Aufgabe erledigt. etwas übernehmen = eine Aufgabe annehmen."
+      },
+      "example": {
+        "text": "Die Gäste müssen am Bahnhof abgeholt werden. Wer übernimmt das?",
+        "translation": {
+          "en": "The guests have to be picked up at the station. Who will take this on?",
+          "fr": "Il faut aller chercher les invités à la gare. Qui s’en charge ?"
+        }
+      }
+    },
+    {
+      "id": "waeren-sie-bereit",
+      "text": "Wären Sie bereit,",
+      "openEnd": true,
+      "translations": { "en": ["Would you be willing to"], "fr": ["Seriez-vous prêt à"] },
+      "explanation": {
+        "en": "A polite way to ask one person to do a task (Sie). An infinitive with zu follows.",
+        "fr": "Une façon polie de demander à une personne de faire une tâche (Sie). Un infinitif avec zu suit.",
+        "de": "Bittet eine Person höflich, eine Aufgabe zu erledigen (Sie). Danach steht ein Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Wären Sie bereit, die Schulung zu leiten?",
+        "translation": {
+          "en": "Would you be willing to run the training course?",
+          "fr": "Seriez-vous prêt à diriger la formation ?"
+        }
+      }
+    },
+    {
+      "id": "ich-kuemmere-mich",
+      "text": "Ich kümmere mich darum.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll take care of it.", "I’ll see to it."],
+        "fr": ["Je m’en occupe."]
+      },
+      "explanation": {
+        "en": "You accept a task. darum refers to the task just mentioned (sich kümmern um).",
+        "fr": "Tu acceptes une tâche. darum renvoie à la tâche dont on vient de parler (sich kümmern um).",
+        "de": "Damit nimmst du eine Aufgabe an. darum verweist auf die eben genannte Aufgabe (sich kümmern um)."
+      },
+      "example": {
+        "text": "Die Technik im Saal? Ich kümmere mich darum.",
+        "translation": {
+          "en": "The equipment in the hall? I’ll take care of it.",
+          "fr": "Le matériel technique dans la salle ? Je m’en occupe."
+        }
+      }
+    },
+    {
+      "id": "bis-wann",
+      "text": "Bis wann können wir damit rechnen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["By when can we expect it?"],
+        "fr": ["Pour quand pouvons-nous compter dessus ?"]
+      },
+      "explanation": {
+        "en": "Asks politely for a deadline. mit etwas rechnen = to expect something.",
+        "fr": "Pour demander poliment un délai. mit etwas rechnen = compter sur quelque chose, s’y attendre.",
+        "de": "Fragt höflich nach einer Frist. mit etwas rechnen = etwas erwarten."
+      },
+      "example": {
+        "text": "Sie schreiben die Analyse. Bis wann können wir damit rechnen?",
+        "translation": {
+          "en": "You are writing the analysis. By when can we expect it?",
+          "fr": "Vous rédigez l’analyse. Pour quand pouvons-nous compter dessus ?"
+        }
+      }
+    },
+    {
+      "id": "das-schaffe-ich",
+      "text": "Das schaffe ich bis",
+      "openEnd": true,
+      "translations": { "en": ["I can get that done by"], "fr": ["Je peux le faire d’ici"] },
+      "explanation": {
+        "en": "You commit to a deadline: Das schaffe ich bis + day, date or time.",
+        "fr": "Tu t’engages sur un délai : Das schaffe ich bis + jour, date ou heure.",
+        "de": "Damit sagst du eine Frist zu: Das schaffe ich bis + Tag, Datum oder Uhrzeit."
+      },
+      "example": {
+        "text": "Das schaffe ich bis Ende der Woche.",
+        "translation": {
+          "en": "I can get that done by the end of the week.",
+          "fr": "Je peux le faire d’ici la fin de la semaine."
+        }
+      }
+    },
+    {
+      "id": "ins-protokoll",
+      "text": "Ich nehme das ins Protokoll auf.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll put that in the minutes."],
+        "fr": ["Je le note dans le compte rendu."]
+      },
+      "explanation": {
+        "en": "Said by the person taking the minutes. aufnehmen is separable: auf goes to the end.",
+        "fr": "Se dit quand on rédige le compte rendu. aufnehmen est séparable : auf va à la fin.",
+        "de": "Sagt die Person, die das Protokoll führt. aufnehmen ist trennbar: auf steht am Ende."
+      },
+      "example": {
+        "text": "Der Vorschlag ist angenommen. Ich nehme das ins Protokoll auf.",
+        "translation": {
+          "en": "The proposal has been accepted. I’ll put that in the minutes.",
+          "fr": "La proposition est acceptée. Je le note dans le compte rendu."
+        }
+      }
+    },
+    {
+      "id": "halten-wir-fest",
+      "text": "Halten wir fest:",
+      "openEnd": true,
+      "translations": { "en": ["Let’s note what we’ve agreed:"], "fr": ["Récapitulons :"] },
+      "explanation": {
+        "en": "Introduces the summary of what has been decided. The results follow the colon.",
+        "fr": "Introduit le résumé de ce qui a été décidé. Les résultats suivent les deux-points.",
+        "de": "Leitet die Zusammenfassung der Beschlüsse ein. Nach dem Doppelpunkt folgen die Ergebnisse."
+      },
+      "example": {
+        "text": "Halten wir fest: Wir bestellen die Geräte noch in diesem Monat.",
+        "translation": {
+          "en": "Let’s note what we’ve agreed: we are ordering the equipment this month.",
+          "fr": "Récapitulons : nous commandons les appareils dès ce mois-ci."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "protokoll",
+      "term": "Protokoll",
+      "teachingForm": "das Protokoll",
+      "translations": {
+        "en": ["minutes", "minutes of a meeting"],
+        "fr": ["compte rendu", "procès-verbal"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Protokoll. The written record of a meeting; ein Protokoll führen = to take the minutes.",
+        "fr": "Nom neutre : das Protokoll. Le texte qui résume une réunion ; ein Protokoll führen = rédiger le compte rendu.",
+        "de": "Neutrales Nomen: das Protokoll. Der schriftliche Bericht über eine Besprechung; man führt ein Protokoll."
+      },
+      "example": {
+        "text": "Das Protokoll bekommen alle per E-Mail.",
+        "translation": {
+          "en": "Everyone will get the minutes by email.",
+          "fr": "Tout le monde recevra le compte rendu par e-mail."
+        }
+      }
+    },
+    {
+      "id": "tagesordnungspunkt",
+      "term": "Tagesordnungspunkt",
+      "teachingForm": "der Tagesordnungspunkt",
+      "translations": {
+        "en": ["agenda item", "item on the agenda"],
+        "fr": ["point à l’ordre du jour"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Punkt: der Tagesordnungspunkt. Often shortened to TOP in writing.",
+        "fr": "Nom masculin, comme der Punkt : der Tagesordnungspunkt. Souvent abrégé en TOP à l’écrit.",
+        "de": "Maskulines Nomen wie der Punkt: der Tagesordnungspunkt. Schriftlich oft als TOP abgekürzt."
+      },
+      "example": {
+        "text": "Der letzte Tagesordnungspunkt ist die Urlaubsplanung.",
+        "translation": {
+          "en": "The last agenda item is holiday planning.",
+          "fr": "Le dernier point à l’ordre du jour est la planification des congés."
+        }
+      }
+    },
+    {
+      "id": "zwischenstand",
+      "term": "Zwischenstand",
+      "teachingForm": "der Zwischenstand",
+      "translations": {
+        "en": ["progress so far", "interim status"],
+        "fr": ["état d’avancement", "point d’étape"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Stand: der Zwischenstand. How far a task has got before it is finished.",
+        "fr": "Nom masculin, comme der Stand : der Zwischenstand. Où en est une tâche avant d’être terminée.",
+        "de": "Maskulines Nomen wie der Stand: der Zwischenstand. Wie weit eine Aufgabe ist, bevor sie fertig ist."
+      },
+      "example": {
+        "text": "Wie ist der Zwischenstand bei dem Projekt?",
+        "translation": {
+          "en": "What is the progress so far on the project?",
+          "fr": "Quel est l’état d’avancement du projet ?"
+        }
+      }
+    },
+    {
+      "id": "zustaendigkeit",
+      "term": "Zuständigkeit",
+      "teachingForm": "die Zuständigkeit",
+      "translations": {
+        "en": ["area of responsibility", "responsibility"],
+        "fr": ["responsabilité", "compétence"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, as always with -keit: die Zuständigkeit. It says who is in charge of what.",
+        "fr": "Nom féminin, comme tous les noms en -keit : die Zuständigkeit. Il dit qui est chargé de quoi.",
+        "de": "Feminines Nomen wie alle Nomen auf -keit: die Zuständigkeit. Sie sagt, wer für was verantwortlich ist."
+      },
+      "example": {
+        "text": "Die Zuständigkeit für das Budget liegt bei Frau Brandt.",
+        "translation": {
+          "en": "Responsibility for the budget lies with Ms Brandt.",
+          "fr": "La responsabilité du budget revient à Mme Brandt."
+        }
+      }
+    },
+    {
+      "id": "vertagen",
+      "term": "vertagen",
+      "teachingForm": "vertagen",
+      "translations": {
+        "en": ["to postpone to a later meeting", "to adjourn"],
+        "fr": ["reporter à une autre réunion", "ajourner"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "To move a topic or a meeting to a later date: etwas auf nächste Woche vertagen.",
+        "fr": "Reporter un sujet ou une réunion à une date ultérieure : etwas auf nächste Woche vertagen.",
+        "de": "Ein Thema oder eine Sitzung auf einen späteren Termin legen: etwas auf nächste Woche vertagen."
+      },
+      "example": {
+        "text": "Wir müssen die Entscheidung auf nächste Woche vertagen.",
+        "translation": {
+          "en": "We have to postpone the decision to next week.",
+          "fr": "Nous devons reporter la décision à la semaine prochaine."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

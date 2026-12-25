@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 2,
+  "id": "de-where-from-aus-von",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Woher? Aus oder von",
+  "objective": {
+    "en": "Answer the question woher with aus where you say in, and with von where you say zu, an or auf: aus dem Kino, vom Arzt.",
+    "fr": "Répondre à la question woher avec aus là où l'on dit in, et avec von là où l'on dit zu, an ou auf : aus dem Kino, vom Arzt.",
+    "de": "Auf die Frage woher mit aus antworten, wo man in sagt, und mit von, wo man zu, an oder auf sagt: aus dem Kino, vom Arzt."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:40:00.925Z",
+    "inputHashes": { "outline": "41863534120cdba8c39387b33d95358cb8ccdfc310bc572f7f5674a760ccb170" }
+  },
+  "kind": "grammar",
+  "topic": "prepositions_and_case",
+  "scopeBoundaries": {
+    "en": "Covers aus and von with the dative for places and people, and the short form vom. Leaves out hin and her, von for possession and aus for materials or reasons.",
+    "fr": "Couvre aus et von avec le datif pour les lieux et les personnes, et la forme courte vom. Exclut hin et her, von pour la possession et aus pour la matière ou la cause.",
+    "de": "Behandelt aus und von mit Dativ bei Orten und Personen und die Kurzform vom. Nicht behandelt werden hin und her, von bei Besitz und aus bei Material oder Gründen."
+  },
+  "prerequisites": [
+    {
+      "en": "The dative articles dem, der, den",
+      "fr": "Les articles au datif dem, der, den",
+      "de": "Die Dativartikel dem, der, den"
+    },
+    {
+      "en": "Places with in, an, auf and zu",
+      "fr": "Les lieux avec in, an, auf et zu",
+      "de": "Orte mit in, an, auf und zu"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-aus",
+      "summary": {
+        "en": "Where you say in for the place, you answer woher with aus: im Kino, aus dem Kino.",
+        "fr": "Là où l'on dit in pour le lieu, on répond à woher avec aus : im Kino, aus dem Kino.",
+        "de": "Wo man beim Ort in sagt, antwortet man auf woher mit aus: im Kino, aus dem Kino."
+      }
+    },
+    {
+      "id": "rule-aus-article",
+      "summary": {
+        "en": "aus takes the dative: aus dem, aus der, aus den. Cities and most countries have no article: aus Wien, but aus der Schweiz.",
+        "fr": "aus est suivi du datif : aus dem, aus der, aus den. Les villes et la plupart des pays n'ont pas d'article : aus Wien, mais aus der Schweiz.",
+        "de": "Nach aus steht der Dativ: aus dem, aus der, aus den. Städte und die meisten Länder haben keinen Artikel: aus Wien, aber aus der Schweiz."
+      }
+    },
+    {
+      "id": "rule-von",
+      "summary": {
+        "en": "Where you say zu, an or auf, you answer woher with von: zum Arzt, vom Arzt; am Strand, vom Strand.",
+        "fr": "Là où l'on dit zu, an ou auf, on répond à woher avec von : zum Arzt, vom Arzt ; am Strand, vom Strand.",
+        "de": "Wo man zu, an oder auf sagt, antwortet man auf woher mit von: zum Arzt, vom Arzt; am Strand, vom Strand."
+      }
+    },
+    {
+      "id": "rule-vom",
+      "summary": {
+        "en": "von takes the dative, and von + dem becomes vom: vom Markt, von der Arbeit, von den Großeltern.",
+        "fr": "von est suivi du datif, et von + dem devient vom : vom Markt, von der Arbeit, von den Großeltern.",
+        "de": "Nach von steht der Dativ, und von + dem wird zu vom: vom Markt, von der Arbeit, von den Großeltern."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-aus",
+      "title": {
+        "en": "in → aus: aus dem Kino",
+        "fr": "in → aus : aus dem Kino",
+        "de": "in → aus: aus dem Kino"
+      },
+      "ruleIds": ["rule-aus", "rule-aus-article"],
+      "explanationPlan": {
+        "en": "Link in and aus: whoever was in a place comes aus that place. Show the dative articles, then cities and countries with and without an article.",
+        "fr": "Relier in et aus : si l'on était in un lieu, on en revient avec aus. Montrer les articles au datif, puis les villes et les pays avec et sans article.",
+        "de": "in und aus verbinden: Wer in einem Ort war, kommt aus diesem Ort. Die Dativartikel zeigen, dann Städte und Länder mit und ohne Artikel."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Wir kommen gerade aus dem Kino.",
+          "translation": {
+            "en": "We are just coming out of the cinema.",
+            "fr": "Nous sortons juste du cinéma."
+          }
+        },
+        {
+          "text": "Reto kommt aus der Schweiz.",
+          "translation": { "en": "Reto comes from Switzerland.", "fr": "Reto vient de Suisse." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use the accusative after aus: aus der Schweiz, not aus die Schweiz.",
+          "fr": "Pas d'accusatif après aus : aus der Schweiz, et non aus die Schweiz.",
+          "de": "Kein Akkusativ nach aus: aus der Schweiz, nicht aus die Schweiz."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-aus-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-aus", "rule-aus-article"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-aus-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-aus", "rule-aus-article"],
+          "estimatedDurationS": 64
+        }
+      ]
+    },
+    {
+      "id": "block-von",
+      "title": {
+        "en": "zu, an, auf → von: vom Arzt",
+        "fr": "zu, an, auf → von : vom Arzt",
+        "de": "zu, an, auf → von: vom Arzt"
+      },
+      "ruleIds": ["rule-von", "rule-vom"],
+      "explanationPlan": {
+        "en": "Link zu, an and auf with von, including people. Show von der and von den, and the short form vom.",
+        "fr": "Relier zu, an et auf à von, y compris pour les personnes. Montrer von der et von den, et la forme courte vom.",
+        "de": "zu, an und auf mit von verbinden, auch bei Personen. von der und von den zeigen und die Kurzform vom."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich komme gerade vom Arzt.",
+          "translation": {
+            "en": "I am just coming from the doctor's.",
+            "fr": "Je reviens juste de chez le médecin."
+          }
+        },
+        {
+          "text": "Die Kinder kommen vom Strand.",
+          "translation": {
+            "en": "The children are coming from the beach.",
+            "fr": "Les enfants reviennent de la plage."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "With people, use von, not aus: vom Arzt.",
+          "fr": "Avec les personnes, on emploie von et non aus : vom Arzt.",
+          "de": "Bei Personen steht von, nicht aus: vom Arzt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-von-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-von", "rule-vom"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-von-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-von", "rule-vom"],
+          "estimatedDurationS": 64
+        }
+      ]
+    },
+    {
+      "id": "block-mix",
+      "title": { "en": "aus or von?", "fr": "aus ou von ?", "de": "aus oder von?" },
+      "ruleIds": ["rule-aus", "rule-aus-article", "rule-von", "rule-vom"],
+      "explanationPlan": {
+        "en": "Give a method: first find the preposition for the place, then choose aus or von. Show places where both are possible, and von … nach for a route.",
+        "fr": "Donner une méthode : trouver d'abord la préposition du lieu, puis choisir aus ou von. Montrer les lieux où les deux sont possibles, et von … nach pour un trajet.",
+        "de": "Eine Methode geben: zuerst die Präposition für den Ort finden, dann aus oder von wählen. Orte zeigen, bei denen beides möglich ist, und von … nach für eine Strecke."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Mia war im Garten. Sie kommt aus dem Garten.",
+          "translation": {
+            "en": "Mia was in the garden. She is coming from the garden.",
+            "fr": "Mia était dans le jardin. Elle revient du jardin."
+          }
+        },
+        {
+          "text": "Mia war auf dem Spielplatz. Sie kommt vom Spielplatz.",
+          "translation": {
+            "en": "Mia was at the playground. She is coming from the playground.",
+            "fr": "Mia était à l'aire de jeux. Elle revient de l'aire de jeux."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English from and French de can be aus or von in German: think of the place first.",
+          "fr": "Le français de correspond à aus ou à von en allemand : pense d'abord au lieu.",
+          "de": "Englisch from und französisch de können aus oder von heißen: Denk zuerst an den Ort."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-mix-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-aus", "rule-aus-article", "rule-von", "rule-vom"],
+          "estimatedDurationS": 56
+        },
+        {
+          "id": "ex-mix-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-aus", "rule-aus-article", "rule-von", "rule-vom"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-mix-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-aus", "rule-aus-article", "rule-von", "rule-vom"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "fallen", "translations": { "en": "to fall", "fr": "tomber" } },
+    { "infinitive": "springen", "translations": { "en": "to jump", "fr": "sauter" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps-1",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-aus", "rule-aus-article", "rule-von", "rule-vom"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 135
+      },
+      {
+        "pageId": "exam-gaps-2",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-aus", "rule-aus-article", "rule-von", "rule-vom"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-aus", "rule-aus-article", "rule-von", "rule-vom"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 115
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

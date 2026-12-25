@@ -1,0 +1,1434 @@
+{
+  "schemaVersion": 2,
+  "id": "en-giving-constructive-feedback",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Giving constructive feedback",
+  "objective": {
+    "en": "Give a classmate or colleague honest but encouraging feedback: say what works, suggest changes gently and end on a positive note.",
+    "fr": "Donner à un camarade ou à un collègue un avis honnête mais encourageant : dire ce qui marche, suggérer des changements avec tact et finir sur une note positive.",
+    "de": "Mitstudierenden oder Kollegen ehrliches, aber ermutigendes Feedback geben: sagen, was gut ist, Änderungen behutsam vorschlagen und positiv enden."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:17:17.732Z",
+    "inputHashes": {
+      "outline": "59235731918f158033acfd70d35b64f9a0589c3a76c168cbf6a1877a2b0273fc",
+      "brief": "aa46cc6ff906e2eeed398f36846d4adc94e93f1a0d72fee513e3a90072dd220c"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["draft", "strength", "evidence", "wording"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "really-liked",
+                "works-well",
+                "look-at",
+                "better-if",
+                "not-sure",
+                "right-track"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "writer",
+                  "text": "Hi, Maya. Did you have time to read my draft?",
+                  "translation": {
+                    "fr": "Salut, Maya. Tu as eu le temps de lire mon brouillon ?",
+                    "de": "Hallo, Maya. Hattest du Zeit, meinen Entwurf zu lesen?"
+                  },
+                  "note": {
+                    "en": "A draft is not final, so it is a good moment to ask for feedback.",
+                    "fr": "Un draft n’est pas définitif : c’est le bon moment pour demander un avis.",
+                    "de": "Ein draft ist noch nicht endgültig, also ein guter Zeitpunkt, um Feedback zu bitten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "reader",
+                  "text": "Yes, I did. I really liked the opening, Tom. It made me want to read on.",
+                  "translation": {
+                    "fr": "Oui. J’ai vraiment aimé le début, Tom. Il m’a donné envie de lire la suite.",
+                    "de": "Ja. Mir hat der Anfang wirklich gut gefallen, Tom. Er hat mir Lust gemacht weiterzulesen."
+                  },
+                  "note": {
+                    "en": "Maya starts with praise and gives a reason for it.",
+                    "fr": "Maya commence par un compliment et le justifie.",
+                    "de": "Maya beginnt mit einem Lob und begründet es."
+                  },
+                  "expressionIds": ["really-liked"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "writer",
+                  "text": "Oh, that’s good to hear! And the rest?",
+                  "translation": {
+                    "fr": "Oh, ça fait plaisir ! Et le reste ?",
+                    "de": "Oh, das freut mich! Und der Rest?"
+                  },
+                  "note": {
+                    "en": "That’s good to hear is a natural reply to praise.",
+                    "fr": "That’s good to hear est une réponse naturelle à un compliment.",
+                    "de": "That’s good to hear ist eine natürliche Antwort auf ein Lob."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "reader",
+                  "text": "What works well is the structure. It’s very easy to follow.",
+                  "translation": {
+                    "fr": "Ce qui marche bien, c’est la structure. Elle est très facile à suivre.",
+                    "de": "Was gut funktioniert, ist der Aufbau. Man kann ihm sehr leicht folgen."
+                  },
+                  "note": {
+                    "en": "She names one strength, so Tom knows what to keep.",
+                    "fr": "Elle cite un point fort : Tom sait ainsi quoi garder.",
+                    "de": "Sie nennt eine Stärke, damit Tom weiß, was bleiben soll."
+                  },
+                  "expressionIds": ["works-well"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "writer",
+                  "text": "Great. And what could be better? You can be honest.",
+                  "translation": {
+                    "fr": "Super. Et qu’est-ce qui pourrait être mieux ? Tu peux être honnête.",
+                    "de": "Super. Und was könnte besser sein? Du kannst ehrlich sein."
+                  },
+                  "note": {
+                    "en": "Tom invites criticism, which makes it easier to give.",
+                    "fr": "Tom demande des critiques, ce qui les rend plus faciles à formuler.",
+                    "de": "Tom bittet um Kritik, das macht es leichter, sie zu äußern."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "reader",
+                  "text": "One thing you might want to look at is the third paragraph. It’s quite long.",
+                  "translation": {
+                    "fr": "Un point que tu pourrais revoir, c’est le troisième paragraphe. Il est assez long.",
+                    "de": "Eine Sache, die du dir noch mal ansehen könntest, ist der dritte Absatz. Er ist ziemlich lang."
+                  },
+                  "note": {
+                    "en": "Might want to softens the criticism; quite softens long.",
+                    "fr": "Might want to adoucit la critique ; quite adoucit long.",
+                    "de": "Might want to mildert die Kritik, quite mildert long."
+                  },
+                  "expressionIds": ["look-at"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "writer",
+                  "text": "True. How would you change it?",
+                  "translation": {
+                    "fr": "C’est vrai. Tu le changerais comment ?",
+                    "de": "Stimmt. Wie würdest du ihn ändern?"
+                  },
+                  "note": {
+                    "en": "Useful feedback leads to a concrete next step.",
+                    "fr": "Un avis utile mène à une étape concrète.",
+                    "de": "Nützliches Feedback führt zu einem konkreten nächsten Schritt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "reader",
+                  "text": "It might work better if you split it into two.",
+                  "translation": {
+                    "fr": "Ça marcherait peut-être mieux si tu le coupais en deux.",
+                    "de": "Es würde vielleicht besser funktionieren, wenn du ihn in zwei Teile teilen würdest."
+                  },
+                  "note": {
+                    "en": "Split is a past form here: split, split, split.",
+                    "fr": "Split est ici au prétérit : split, split, split.",
+                    "de": "Split steht hier in der Vergangenheitsform: split, split, split."
+                  },
+                  "expressionIds": ["better-if"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "writer",
+                  "text": "Good idea. Was everything else clear?",
+                  "translation": {
+                    "fr": "Bonne idée. Tout le reste était clair ?",
+                    "de": "Gute Idee. War alles andere klar?"
+                  },
+                  "note": {
+                    "en": "Tom checks whether the reader understood his text.",
+                    "fr": "Tom vérifie si la lectrice a compris son texte.",
+                    "de": "Tom fragt nach, ob die Leserin seinen Text verstanden hat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "reader",
+                  "text": "Almost. I wasn’t quite sure what you meant by “slow tourism”.",
+                  "translation": {
+                    "fr": "Presque. Je n’ai pas bien compris ce que tu voulais dire par « slow tourism ».",
+                    "de": "Fast. Mir war nicht ganz klar, was du mit „slow tourism“ gemeint hast."
+                  },
+                  "note": {
+                    "en": "After what, the word order is that of a statement: what you meant, not what did you mean.",
+                    "fr": "Après what, l’ordre est celui d’une affirmation : what you meant, et non what did you mean.",
+                    "de": "Nach what steht die Wortstellung eines Aussagesatzes: what you meant, nicht what did you mean."
+                  },
+                  "expressionIds": ["not-sure"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "writer",
+                  "text": "I’ll add a definition, then. Do you think it’s good enough overall?",
+                  "translation": {
+                    "fr": "Alors je vais ajouter une définition. Tu penses que c’est assez bon dans l’ensemble ?",
+                    "de": "Dann füge ich eine Definition hinzu. Findest du es insgesamt gut genug?"
+                  },
+                  "note": {
+                    "en": "Overall means when you consider everything together.",
+                    "fr": "Overall signifie « dans l’ensemble ».",
+                    "de": "Overall bedeutet „insgesamt“."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "reader",
+                  "text": "Definitely. You’re on the right track, and the wording is already excellent.",
+                  "translation": {
+                    "fr": "Tout à fait. Tu es sur la bonne voie, et la formulation est déjà excellente.",
+                    "de": "Auf jeden Fall. Du bist auf dem richtigen Weg, und die Formulierung ist schon ausgezeichnet."
+                  },
+                  "note": {
+                    "en": "Maya ends on a positive note.",
+                    "fr": "Maya finit sur une note positive.",
+                    "de": "Maya endet mit etwas Positivem."
+                  },
+                  "expressionIds": ["right-track"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "really-liked",
+                  "answerExplanation": {
+                    "en": "Sincere praise to start with.",
+                    "fr": "Un compliment sincère pour commencer.",
+                    "de": "Ein ehrliches Lob zum Einstieg."
+                  }
+                },
+                {
+                  "id": "works-well",
+                  "answerExplanation": {
+                    "en": "Points to a strength of the work.",
+                    "fr": "Met en avant un point fort du travail.",
+                    "de": "Hebt eine Stärke der Arbeit hervor."
+                  }
+                },
+                {
+                  "id": "look-at",
+                  "answerExplanation": {
+                    "en": "Names a problem tactfully, as a suggestion.",
+                    "fr": "Signale un problème avec tact, comme une suggestion.",
+                    "de": "Nennt ein Problem taktvoll, als Vorschlag."
+                  }
+                },
+                {
+                  "id": "better-if",
+                  "answerExplanation": {
+                    "en": "Suggests a specific change.",
+                    "fr": "Propose un changement précis.",
+                    "de": "Schlägt eine konkrete Änderung vor."
+                  }
+                },
+                {
+                  "id": "not-sure",
+                  "answerExplanation": {
+                    "en": "Says gently that something is unclear.",
+                    "fr": "Dit avec douceur qu’un passage n’est pas clair.",
+                    "de": "Sagt behutsam, dass etwas unklar ist."
+                  }
+                },
+                {
+                  "id": "right-track",
+                  "answerExplanation": {
+                    "en": "Encourages: the work is going in the right direction.",
+                    "fr": "Encourage : le travail va dans la bonne direction.",
+                    "de": "Ermutigt: Die Arbeit geht in die richtige Richtung."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "draft",
+                  "answerExplanation": {
+                    "en": "A version of a text that is not final yet.",
+                    "fr": "Une version d’un texte qui n’est pas encore définitive.",
+                    "de": "Eine Fassung eines Textes, die noch nicht endgültig ist."
+                  }
+                },
+                {
+                  "id": "strength",
+                  "answerExplanation": {
+                    "en": "Something done well; the opposite is weakness.",
+                    "fr": "Ce qui est réussi ; le contraire est weakness.",
+                    "de": "Etwas, das gut gelungen ist; das Gegenteil ist weakness."
+                  }
+                },
+                {
+                  "id": "evidence",
+                  "answerExplanation": {
+                    "en": "Facts that support an idea; the noun is uncountable.",
+                    "fr": "Des faits qui appuient une idée ; le nom est indénombrable en anglais.",
+                    "de": "Fakten, die eine Idee stützen; das englische Nomen ist nicht zählbar."
+                  }
+                },
+                {
+                  "id": "wording",
+                  "answerExplanation": {
+                    "en": "The words chosen to express something.",
+                    "fr": "Les mots choisis pour exprimer quelque chose.",
+                    "de": "Die Wörter, die man wählt, um etwas auszudrücken."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "really-liked",
+              "context": { "roleId": "writer", "text": "So, what did you think of my poster?" },
+              "roleId": "reader",
+              "before": "",
+              "after": "it! The colours are beautiful.",
+              "choiceExpressionIds": ["look-at", "really-liked", "better-if", "works-well"],
+              "answerExplanation": {
+                "en": "I really liked takes it as its object. The compliment about the colours confirms the praise.",
+                "fr": "I really liked se construit avec it comme complément. La remarque sur les couleurs confirme le compliment.",
+                "de": "I really liked steht mit it als Objekt. Die Bemerkung über die Farben bestätigt das Lob."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "works-well",
+              "context": { "roleId": "writer", "text": "Which part of my talk should I keep?" },
+              "roleId": "reader",
+              "before": "",
+              "after": "the story at the start, so don’t change it.",
+              "choiceExpressionIds": ["better-if", "right-track", "works-well", "look-at"],
+              "answerExplanation": {
+                "en": "“Don’t change it” shows that the story is a strength.",
+                "fr": "« Don’t change it » montre que l’histoire est un point fort.",
+                "de": "„Don’t change it“ zeigt, dass die Geschichte eine Stärke ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "look-at",
+              "context": { "roleId": "writer", "text": "Is there anything I should improve?" },
+              "roleId": "reader",
+              "before": "",
+              "after": "the conclusion, because it isn’t very clear yet.",
+              "choiceExpressionIds": ["look-at", "works-well", "right-track", "better-if"],
+              "answerExplanation": {
+                "en": "The conclusion is a problem, so the reader suggests looking at it again.",
+                "fr": "La conclusion pose problème : la lectrice suggère donc de la revoir.",
+                "de": "Der Schluss ist ein Problem, deshalb schlägt die Leserin vor, ihn noch mal anzusehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "better-if",
+              "context": { "roleId": "writer", "text": "My introduction is too long, isn’t it?" },
+              "roleId": "reader",
+              "before": "Maybe a little.",
+              "after": "you cut the second paragraph.",
+              "choiceExpressionIds": ["really-liked", "not-sure", "right-track", "better-if"],
+              "answerExplanation": {
+                "en": "If introduces a full clause with a subject and a verb: you cut.",
+                "fr": "If introduit une proposition complète, avec un sujet et un verbe : you cut.",
+                "de": "If leitet einen vollständigen Satz mit Subjekt und Verb ein: you cut."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "not-sure",
+              "context": {
+                "roleId": "writer",
+                "text": "Was there anything you didn’t understand?"
+              },
+              "roleId": "reader",
+              "before": "Yes.",
+              "after": "“digital silence”. Could you explain it?",
+              "choiceExpressionIds": ["works-well", "not-sure", "better-if", "right-track"],
+              "answerExplanation": {
+                "en": "The reader did not understand a phrase and asks for an explanation.",
+                "fr": "La lectrice n’a pas compris une expression et demande une explication.",
+                "de": "Die Leserin hat einen Ausdruck nicht verstanden und bittet um eine Erklärung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "right-track",
+              "context": { "roleId": "writer", "text": "I’m worried that my whole plan is wrong." },
+              "roleId": "reader",
+              "before": "Don’t worry!",
+              "after": "with it, so keep going.",
+              "choiceExpressionIds": ["really-liked", "look-at", "right-track", "works-well"],
+              "answerExplanation": {
+                "en": "The reader reassures the writer: the plan is going in the right direction.",
+                "fr": "La lectrice rassure l’auteur : le plan va dans la bonne direction.",
+                "de": "Die Leserin beruhigt den Verfasser: Der Plan geht in die richtige Richtung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "really-liked",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "really" },
+                { "tokenId": "t3", "text": "liked" },
+                { "tokenId": "t4", "text": "your choice" },
+                { "tokenId": "t5", "text": "of photos." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Really stands before the verb liked.",
+                "fr": "Really se place devant le verbe liked.",
+                "de": "Really steht vor dem Verb liked."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "works-well",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "works" },
+                { "tokenId": "t3", "text": "well" },
+                { "tokenId": "t4", "text": "is" },
+                { "tokenId": "t5", "text": "the order" },
+                { "tokenId": "t6", "text": "of your slides." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "What works well is the subject; is links it to the strength.",
+                "fr": "What works well est le sujet ; is le relie au point fort.",
+                "de": "What works well ist das Subjekt; is verbindet es mit der Stärke."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "look-at",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "One thing" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "might" },
+                { "tokenId": "t4", "text": "want" },
+                { "tokenId": "t5", "text": "to look at" },
+                { "tokenId": "t6", "text": "is" },
+                { "tokenId": "t7", "text": "your final paragraph." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "At stays with look, before is: One thing you might want to look at is …",
+                "fr": "At reste avec look, avant is : One thing you might want to look at is …",
+                "de": "At bleibt bei look, vor is: One thing you might want to look at is …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "better-if",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It" },
+                { "tokenId": "t2", "text": "might" },
+                { "tokenId": "t3", "text": "work better" },
+                { "tokenId": "t4", "text": "if" },
+                { "tokenId": "t5", "text": "you added" },
+                { "tokenId": "t6", "text": "an example." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The possible result comes first, then if + the change you suggest.",
+                "fr": "D’abord le résultat possible, puis if + le changement que tu proposes.",
+                "de": "Zuerst das mögliche Ergebnis, dann if + die Änderung, die du vorschlägst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "not-sure",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "wasn’t" },
+                { "tokenId": "t3", "text": "quite sure" },
+                { "tokenId": "t4", "text": "what" },
+                { "tokenId": "t5", "text": "you" },
+                { "tokenId": "t6", "text": "meant" },
+                { "tokenId": "t7", "text": "by this sentence." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After what, the subject comes before the verb: what you meant.",
+                "fr": "Après what, le sujet précède le verbe : what you meant.",
+                "de": "Nach what steht das Subjekt vor dem Verb: what you meant."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "right-track",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "You’re" },
+                { "tokenId": "t2", "text": "on" },
+                { "tokenId": "t3", "text": "the right" },
+                { "tokenId": "t4", "text": "track" },
+                { "tokenId": "t5", "text": "with this plan." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is on the right track; with adds what it is about.",
+                "fr": "L’expression figée est on the right track ; with précise de quoi on parle.",
+                "de": "Die feste Wendung ist on the right track; with ergänzt, worum es geht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "really-liked",
+              "context": { "roleId": "writer", "text": "Did you enjoy my short story?" },
+              "roleId": "reader",
+              "options": [
+                { "optionId": "o1", "text": "It might work better if we met on Friday." },
+                { "optionId": "o2", "text": "Yes, I really liked the main character." },
+                {
+                  "optionId": "o3",
+                  "text": "One thing you might want to look at is your pronunciation."
+                },
+                { "optionId": "o4", "text": "You’re welcome. Any time!" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks whether she enjoyed the story, and she praises one part of it.",
+                "fr": "Il demande si l’histoire lui a plu, et elle en complimente un aspect.",
+                "de": "Er fragt, ob ihr die Geschichte gefallen hat, und sie lobt einen Aspekt davon."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "works-well",
+              "context": { "roleId": "writer", "text": "Which slides should I definitely keep?" },
+              "roleId": "reader",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "I wasn’t quite sure what you meant by the last slide."
+                },
+                { "optionId": "o2", "text": "It might work better if you cut the photos." },
+                { "optionId": "o3", "text": "No, I kept them all in my bag." },
+                { "optionId": "o4", "text": "What works well is the first part, with the photos." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks what to keep, so she names a strength.",
+                "fr": "Il demande quoi garder : elle cite donc un point fort.",
+                "de": "Er fragt, was er behalten soll, also nennt sie eine Stärke."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "look-at",
+              "context": {
+                "roleId": "writer",
+                "text": "What should I work on before I hand it in?"
+              },
+              "roleId": "reader",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "One thing you might want to look at is the spelling."
+                },
+                { "optionId": "o2", "text": "I really liked the spelling." },
+                { "optionId": "o3", "text": "What works well is the title." },
+                { "optionId": "o4", "text": "I handed mine in yesterday." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks what to improve, and she suggests checking the spelling.",
+                "fr": "Il demande quoi améliorer, et elle suggère de revoir l’orthographe.",
+                "de": "Er fragt, was er verbessern soll, und sie schlägt vor, die Rechtschreibung zu prüfen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "better-if",
+              "context": { "roleId": "writer", "text": "How could I make the ending stronger?" },
+              "roleId": "reader",
+              "options": [
+                { "optionId": "o1", "text": "What works well is the strong beginning." },
+                { "optionId": "o2", "text": "I finished it at the weekend." },
+                {
+                  "optionId": "o3",
+                  "text": "It might work better if you finished with a question."
+                },
+                { "optionId": "o4", "text": "I really liked the ending of that film." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks how to change the ending, and she suggests a specific change.",
+                "fr": "Il demande comment changer la fin, et elle propose un changement précis.",
+                "de": "Er fragt, wie er das Ende ändern kann, und sie schlägt eine konkrete Änderung vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "not-sure",
+              "context": { "roleId": "writer", "text": "Which part of the text confused you?" },
+              "roleId": "reader",
+              "options": [
+                { "optionId": "o1", "text": "What works well is the clear structure." },
+                {
+                  "optionId": "o2",
+                  "text": "I wasn’t quite sure what you meant by the word “flat” here."
+                },
+                { "optionId": "o3", "text": "I really liked the last part." },
+                { "optionId": "o4", "text": "You’re on the right track with the text." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks what was confusing, and she names a word she did not understand.",
+                "fr": "Il demande ce qui n’était pas clair, et elle cite un mot qu’elle n’a pas compris.",
+                "de": "Er fragt, was verwirrend war, und sie nennt ein Wort, das sie nicht verstanden hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "right-track",
+              "context": {
+                "roleId": "writer",
+                "text": "I’ve only written the first half. Should I start again?"
+              },
+              "roleId": "reader",
+              "options": [
+                { "optionId": "o1", "text": "Yes, I really liked the second half." },
+                { "optionId": "o2", "text": "Yes, I started at nine o’clock." },
+                { "optionId": "o3", "text": "No, you’re on the right track. Just keep writing." },
+                { "optionId": "o4", "text": "No, I haven’t written to them yet." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He has doubts, and she encourages him to continue.",
+                "fr": "Il doute, et elle l’encourage à continuer.",
+                "de": "Er zweifelt, und sie ermutigt ihn weiterzumachen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-draft",
+              "wordId": "draft",
+              "prompt": {
+                "fr": "brouillon (d’un texte) (d…)",
+                "de": "Entwurf (eines Textes) (d…)"
+              },
+              "accepted": { "answers": ["draft", "a draft", "draft version"] },
+              "answerExplanation": {
+                "en": "A draft is a version that is not final yet.",
+                "fr": "Un draft est une version qui n’est pas encore définitive.",
+                "de": "Ein draft ist eine Fassung, die noch nicht endgültig ist."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-strength",
+              "wordId": "strength",
+              "prompt": {
+                "fr": "point fort (d’un travail) (str…)",
+                "de": "Stärke (einer Arbeit) (str…)"
+              },
+              "accepted": {
+                "answers": ["strength", "a strength", "strong point", "a strong point"]
+              },
+              "answerExplanation": {
+                "en": "Strength is the noun from strong; strong point is also possible.",
+                "fr": "Strength est le nom formé sur strong ; strong point est aussi possible.",
+                "de": "Strength ist das Nomen zu strong; strong point ist auch möglich."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-evidence",
+              "wordId": "evidence",
+              "prompt": {
+                "fr": "preuves (à l’appui d’une idée) (ev…)",
+                "de": "Belege (für eine Idee) (ev…)"
+              },
+              "accepted": { "answers": ["evidence"] },
+              "answerExplanation": {
+                "en": "Evidence is uncountable in this sense, so it has no -s.",
+                "fr": "Evidence est indénombrable dans ce sens, donc sans -s.",
+                "de": "Evidence ist in dieser Bedeutung nicht zählbar, also ohne -s."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-wording",
+              "wordId": "wording",
+              "prompt": {
+                "fr": "formulation (choix des mots) (wor…)",
+                "de": "Formulierung (Wortwahl) (wor…)"
+              },
+              "accepted": { "answers": ["wording", "the wording", "word choice"] },
+              "answerExplanation": {
+                "en": "Wording comes from word: the words chosen to express something.",
+                "fr": "Wording vient de word : les mots choisis pour exprimer quelque chose.",
+                "de": "Wording kommt von word: die Wörter, die man wählt, um etwas auszudrücken."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "really-liked",
+              "context": { "roleId": "writer", "text": "What did you think of my report?" },
+              "roleId": "reader",
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "really liked" },
+                { "tokenId": "t3", "text": "how" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "ended it." },
+                { "tokenId": "t6", "text": "really liking" },
+                { "tokenId": "t7", "text": "what" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "I really liked + how you ended it. What does not fit, because ended already has the object it.",
+                "fr": "I really liked + how you ended it. What ne convient pas, car ended a déjà le complément it.",
+                "de": "I really liked + how you ended it. What passt nicht, weil ended schon das Objekt it hat."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "look-at",
+              "context": { "roleId": "writer", "text": "Is there anything I should change?" },
+              "roleId": "reader",
+              "tokens": [
+                { "tokenId": "t1", "text": "One thing" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "might want" },
+                { "tokenId": "t4", "text": "to look at" },
+                { "tokenId": "t5", "text": "is" },
+                { "tokenId": "t6", "text": "the wording." },
+                { "tokenId": "t7", "text": "to looking at" },
+                { "tokenId": "t8", "text": "are" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Want is followed by to + base form (to look at), and one thing takes is.",
+                "fr": "Want est suivi de to + base verbale (to look at), et one thing demande is.",
+                "de": "Auf want folgt to + Grundform (to look at), und one thing verlangt is."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "better-if",
+              "context": {
+                "roleId": "writer",
+                "text": "The introduction feels a bit slow, doesn’t it?"
+              },
+              "roleId": "reader",
+              "tokens": [
+                { "tokenId": "t1", "text": "It" },
+                { "tokenId": "t2", "text": "might" },
+                { "tokenId": "t3", "text": "work better" },
+                { "tokenId": "t4", "text": "if" },
+                { "tokenId": "t5", "text": "you started" },
+                { "tokenId": "t6", "text": "with the quote." },
+                { "tokenId": "t7", "text": "to work better" },
+                { "tokenId": "t8", "text": "you starting" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Might takes the base form without to; the if-clause needs a full verb: you started.",
+                "fr": "Might est suivi de la base verbale sans to ; après if, il faut un verbe conjugué : you started.",
+                "de": "Auf might folgt die Grundform ohne to; der if-Satz braucht ein konjugiertes Verb: you started."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "not-sure",
+              "context": { "roleId": "writer", "text": "Was anything unclear in my essay?" },
+              "roleId": "reader",
+              "tokens": [
+                { "tokenId": "t1", "text": "I wasn’t" },
+                { "tokenId": "t2", "text": "quite sure" },
+                { "tokenId": "t3", "text": "what" },
+                { "tokenId": "t4", "text": "you meant" },
+                { "tokenId": "t5", "text": "by the last line." },
+                { "tokenId": "t6", "text": "did you mean" },
+                { "tokenId": "t7", "text": "that" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "This is an indirect question: what + subject + verb, without did. That cannot replace what here.",
+                "fr": "C’est une question indirecte : what + sujet + verbe, sans did. That ne peut pas remplacer what ici.",
+                "de": "Das ist eine indirekte Frage: what + Subjekt + Verb, ohne did. That kann what hier nicht ersetzen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "writer",
+                  "before": "Have you read my article for the college magazine?",
+                  "translation": {
+                    "fr": "Tu as lu mon article pour le magazine de l’université ?",
+                    "de": "Hast du meinen Artikel für die Collegezeitschrift gelesen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "reader",
+                  "before": "Yes, last night.",
+                  "translation": {
+                    "fr": "Oui, hier soir. J’ai vraiment aimé l’interview du cuisinier.",
+                    "de": "Ja, gestern Abend. Mir hat das Interview mit dem Koch wirklich gut gefallen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "really-liked",
+                    "accepted": { "answers": ["I really liked"] },
+                    "answerExplanation": {
+                      "en": "Praise for something she read last night: I really liked, in the past simple.",
+                      "fr": "Un compliment sur un texte lu hier soir : I really liked, au prétérit.",
+                      "de": "Lob für etwas, das sie gestern Abend gelesen hat: I really liked, im Past Simple."
+                    }
+                  },
+                  "after": "the interview with the cook. (really, like: past simple)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "writer",
+                  "before": "Thanks! I was nervous about that part.",
+                  "translation": {
+                    "fr": "Merci ! J’étais inquiet pour cette partie.",
+                    "de": "Danke! Bei dem Teil war ich nervös."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "reader",
+                  "before": "There was no need!",
+                  "translation": {
+                    "fr": "Il n’y avait pas de raison ! Ce qui marche bien, c’est l’humour.",
+                    "de": "Das war nicht nötig! Was gut funktioniert, ist der Humor."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "works-well",
+                    "accepted": {
+                      "answers": [
+                        "What works well is",
+                        "What works well here is",
+                        "What’s working well is",
+                        "What is working well is"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names a strength: What works well is + noun.",
+                      "fr": "Elle cite un point fort : What works well is + nom.",
+                      "de": "Sie nennt eine Stärke: What works well is + Nomen."
+                    }
+                  },
+                  "after": "the humour. (what, work, well)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "writer",
+                  "before": "Phew! And what should I improve?",
+                  "translation": {
+                    "fr": "Ouf ! Et qu’est-ce que je devrais améliorer ?",
+                    "de": "Puh! Und was sollte ich verbessern?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "reader",
+                  "before": "",
+                  "translation": {
+                    "fr": "Un point que tu pourrais revoir, c’est le titre.",
+                    "de": "Eine Sache, die du dir noch mal ansehen könntest, ist die Überschrift."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "look-at",
+                    "accepted": {
+                      "answers": [
+                        "One thing you might want to look at is",
+                        "One thing that you might want to look at is",
+                        "One thing which you might want to look at is",
+                        "One thing you might want to look at would be",
+                        "One thing that you might want to look at would be"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A tactful suggestion: One thing you might want to look at is + noun.",
+                      "fr": "Une suggestion délicate : One thing you might want to look at is + nom.",
+                      "de": "Ein taktvoller Vorschlag: One thing you might want to look at is + Nomen."
+                    }
+                  },
+                  "after": "the headline. (one thing, might want, look at)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "writer",
+                  "before": "I know. It’s a bit boring.",
+                  "translation": {
+                    "fr": "Je sais. Il est un peu ennuyeux.",
+                    "de": "Ich weiß. Sie ist ein bisschen langweilig."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "reader",
+                  "before": "",
+                  "translation": {
+                    "fr": "Ça marcherait peut-être mieux si tu utilisais une citation du cuisinier.",
+                    "de": "Es würde vielleicht besser funktionieren, wenn du ein Zitat des Kochs verwenden würdest."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "better-if",
+                    "accepted": { "answers": ["It might work better if"] },
+                    "answerExplanation": {
+                      "en": "She suggests a change: It might work better if + past simple.",
+                      "fr": "Elle propose un changement : It might work better if + prétérit.",
+                      "de": "Sie schlägt eine Änderung vor: It might work better if + Past Simple."
+                    }
+                  },
+                  "after": "you used a quote from the cook. (it, might, work, better)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "writer",
+                  "before": "I like that idea. Was anything unclear?",
+                  "translation": {
+                    "fr": "L’idée me plaît. Il y avait quelque chose de pas clair ?",
+                    "de": "Die Idee gefällt mir. War irgendetwas unklar?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "reader",
+                  "before": "Yes, one phrase.",
+                  "translation": {
+                    "fr": "Oui, une expression. Je n’ai pas bien compris ce que tu voulais dire par « food with a memory ».",
+                    "de": "Ja, ein Ausdruck. Mir war nicht ganz klar, was du mit „food with a memory“ gemeint hast."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "not-sure",
+                    "accepted": {
+                      "answers": [
+                        "I wasn’t quite sure what you meant by",
+                        "I was not quite sure what you meant by",
+                        "I’m not quite sure what you meant by",
+                        "I am not quite sure what you meant by",
+                        "I’m not quite sure what you mean by",
+                        "I am not quite sure what you mean by",
+                        "I wasn’t quite sure what you mean by",
+                        "I was not quite sure what you mean by"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She says gently that a phrase is unclear: what you meant by, without did.",
+                      "fr": "Elle dit avec douceur qu’une expression n’est pas claire : what you meant by, sans did.",
+                      "de": "Sie sagt behutsam, dass ein Ausdruck unklar ist: what you meant by, ohne did."
+                    }
+                  },
+                  "after": "“food with a memory”. (not quite sure, what, mean)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "writer",
+                  "before": "Oh dear. Do I need to rewrite everything?",
+                  "translation": {
+                    "fr": "Oh là là. Je dois tout réécrire ?",
+                    "de": "Oje. Muss ich alles neu schreiben?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "reader",
+                  "before": "Not at all!",
+                  "translation": {
+                    "fr": "Pas du tout ! Tu es sur la bonne voie.",
+                    "de": "Überhaupt nicht! Du bist auf dem richtigen Weg."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "right-track",
+                    "accepted": {
+                      "answers": ["You’re on the right track", "You are on the right track"]
+                    },
+                    "answerExplanation": {
+                      "en": "She ends with encouragement: You’re on the right track.",
+                      "fr": "Elle finit par un encouragement : You’re on the right track.",
+                      "de": "Sie endet mit einer Ermutigung: You’re on the right track."
+                    }
+                  },
+                  "after": ". (you, right track)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

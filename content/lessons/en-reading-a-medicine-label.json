@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-medicine-label",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a medicine label",
+  "objective": {
+    "en": "Read the label on a box of medicine and find the dose, how often to take it, whether to take it before or after food, and the warnings.",
+    "fr": "Lire l’étiquette d’une boîte de médicament et trouver la dose, la fréquence des prises, s’il faut le prendre avant ou après le repas, et les mises en garde.",
+    "de": "Die Aufschrift einer Medikamentenpackung lesen und die Dosis, die Häufigkeit der Einnahme, die Einnahme vor oder nach dem Essen und die Warnhinweise finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:14:26.756Z",
+    "inputHashes": {
+      "outline": "68f2a5a58767793a1435ac7f98eef481f3f8c17150d477e2c79bd62dae75322e",
+      "brief": "3a2697c3553e6d0723968137ff378857e16ce0d6a550ea2f634cd4d60bde4052"
+    }
+  },
+  "kind": "reading",
+  "theme": "health",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Paracetamol 500 mg Tablets",
+      "meta": ["16 tablets", "For headaches, toothache, colds and flu"],
+      "paragraphs": [
+        "How to take\nSwallow the tablets with a glass of water. You can take them before or after food.",
+        "Dose\nAdults and children aged 16 and over: take 1 or 2 tablets every 4 to 6 hours, up to 4 times a day.",
+        "Children aged 10 to 15: take 1 tablet every 4 to 6 hours, up to 4 times a day.\nDo not give to children under 10.",
+        "Warnings\nDo not take more than 8 tablets in 24 hours. Do not take with any other medicine that contains paracetamol. Talk to a doctor if you do not feel better after 3 days.",
+        "Keep this medicine out of the reach of children."
+      ],
+      "highlights": [
+        { "keywordId": "swallow", "text": "Swallow" },
+        { "keywordId": "dose", "text": "Dose" },
+        { "keywordId": "up-to", "text": "up to" },
+        { "keywordId": "warning", "text": "Warnings" },
+        { "keywordId": "contain", "text": "contains" },
+        { "keywordId": "out-of-reach", "text": "out of the reach of children" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Ibuprofen 200 mg Tablets",
+      "meta": ["24 tablets", "For back pain, headaches and fever"],
+      "paragraphs": [
+        "Adults and children aged 12 and over: take 1 or 2 tablets, up to 3 times a day, after food.",
+        "Wait at least 4 hours between doses. Do not take more than 6 tablets in 24 hours.",
+        "Not for children under 12. Talk to a doctor or pharmacist first if you have asthma or are pregnant."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["swallow", "dose", "up-to", "warning", "contain", "out-of-reach"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["swallow", "dose", "up-to", "warning", "contain", "out-of-reach"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 105,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 85
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "What kind of text is this?",
+              "options": [
+                { "optionId": "o1", "text": "A letter from a doctor to a patient" },
+                { "optionId": "o2", "text": "An advert for a chemist’s" },
+                { "optionId": "o3", "text": "The label on a box of medicine" },
+                { "optionId": "o4", "text": "A magazine article about headaches" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The name of the medicine, the number of tablets, the dose and the warnings are what you find on a medicine label.",
+                "fr": "Le nom du médicament, le nombre de comprimés, la dose et les mises en garde : c’est ce que l’on trouve sur l’étiquette d’un médicament.",
+                "de": "Der Name des Medikaments, die Zahl der Tabletten, die Dosis und die Warnhinweise: Das steht auf einer Medikamentenpackung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-dose",
+              "question": "Dan is 30. How many tablets should he take at one time?",
+              "options": [
+                { "optionId": "o1", "text": "1 or 2" },
+                { "optionId": "o2", "text": "4 to 6" },
+                { "optionId": "o3", "text": "8" },
+                { "optionId": "o4", "text": "16" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Dan is an adult: take 1 or 2 tablets. 4 to 6 is the number of hours between doses, 8 is the maximum in 24 hours, and there are 16 tablets in the box.",
+                "fr": "Dan est adulte : take 1 or 2 tablets. 4 to 6 est le nombre d’heures entre les doses, 8 le maximum en 24 heures, et il y a 16 comprimés dans la boîte.",
+                "de": "Dan ist erwachsen: take 1 or 2 tablets. 4 to 6 ist die Zahl der Stunden zwischen den Dosen, 8 die Höchstmenge in 24 Stunden, und in der Packung sind 16 Tabletten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-often",
+              "question": "How often does the label tell adults to take the tablets?",
+              "options": [
+                { "optionId": "o1", "text": "Every 2 hours, up to 8 times a day" },
+                { "optionId": "o2", "text": "Every 4 to 6 hours, up to 4 times a day" },
+                { "optionId": "o3", "text": "Every 10 to 15 hours, up to twice a day" },
+                { "optionId": "o4", "text": "Every 24 hours, once a day" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The label says every 4 to 6 hours, up to 4 times a day. 10 to 15 is the age of some children, not a time.",
+                "fr": "L’étiquette dit : every 4 to 6 hours, up to 4 times a day. 10 to 15 est l’âge de certains enfants, pas une durée.",
+                "de": "Auf der Packung steht: every 4 to 6 hours, up to 4 times a day. 10 to 15 ist das Alter mancher Kinder, keine Zeitangabe."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-food",
+              "statement": "You must eat something before you take these tablets.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: you can take them before or after food, so you do not have to eat first.",
+                "fr": "Faux : You can take them before or after food. Tu peux les prendre avant ou après le repas, tu n’es donc pas obligé de manger d’abord.",
+                "de": "Falsch: You can take them before or after food. Du kannst sie vor oder nach dem Essen nehmen, musst also nicht zuerst essen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-max",
+              "question": "What is the maximum for an adult in 24 hours?",
+              "options": [
+                { "optionId": "o1", "text": "2 tablets" },
+                { "optionId": "o2", "text": "4 tablets" },
+                { "optionId": "o3", "text": "16 tablets" },
+                { "optionId": "o4", "text": "8 tablets" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The warning says: Do not take more than 8 tablets in 24 hours. That is 2 tablets, 4 times a day.",
+                "fr": "La mise en garde dit : Do not take more than 8 tablets in 24 hours. Cela fait 2 comprimés, 4 fois par jour.",
+                "de": "Der Warnhinweis lautet: Do not take more than 8 tablets in 24 hours. Das sind 2 Tabletten, 4-mal am Tag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "The maximum number of tablets in 24 hours" },
+                { "pieceId": "p2", "text": "The dose for adults" },
+                { "pieceId": "p5", "text": "Where to keep the medicine" },
+                { "pieceId": "p1", "text": "How to swallow the tablets" },
+                { "pieceId": "p3", "text": "The dose for children aged 10 to 15" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First How to take, then Dose (adults, then children), then Warnings with the maximum, and at the end Keep this medicine out of the reach of children.",
+                "fr": "D’abord How to take, puis Dose (les adultes, puis les enfants), ensuite Warnings avec le maximum, et à la fin Keep this medicine out of the reach of children.",
+                "de": "Zuerst How to take, dann Dose (Erwachsene, dann Kinder), danach Warnings mit der Höchstmenge und am Ende Keep this medicine out of the reach of children."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 145,
+          "timeLimitS": 220,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-food",
+              "question": "Should you take these tablets before or after food?",
+              "options": [
+                { "optionId": "o1", "text": "Before food" },
+                { "optionId": "o2", "text": "After food" },
+                { "optionId": "o3", "text": "Before or after: both are fine" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The label says after food, so eat something first.",
+                "fr": "L’étiquette dit after food : mange d’abord quelque chose.",
+                "de": "Auf der Packung steht after food: Iss also zuerst etwas."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-max",
+              "question": "What is the maximum number of tablets in 24 hours?",
+              "options": [
+                { "optionId": "o1", "text": "3" },
+                { "optionId": "o2", "text": "12" },
+                { "optionId": "o3", "text": "24" },
+                { "optionId": "o4", "text": "6" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Do not take more than 6 tablets in 24 hours. 3 is how many times a day, 12 is an age, and 24 is the number of tablets in the box.",
+                "fr": "Do not take more than 6 tablets in 24 hours. 3 est le nombre de prises par jour, 12 un âge, et 24 le nombre de comprimés dans la boîte.",
+                "de": "Do not take more than 6 tablets in 24 hours. 3 ist die Zahl der Einnahmen am Tag, 12 ein Alter und 24 die Zahl der Tabletten in der Packung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-next",
+              "question": "Ella is 25. She takes 2 tablets at 10 am. When can she take the next dose?",
+              "options": [
+                { "optionId": "o1", "text": "At 2 pm" },
+                { "optionId": "o2", "text": "At 11 am" },
+                { "optionId": "o3", "text": "At 1 pm" },
+                { "optionId": "o4", "text": "At 12 noon" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Wait at least 4 hours between doses: 10 am plus 4 hours is 2 pm. The other times are too early.",
+                "fr": "Wait at least 4 hours between doses : 10 h plus 4 heures, cela fait 14 h (2 pm). Aux autres heures, c’est trop tôt.",
+                "de": "Wait at least 4 hours between doses: 10 Uhr plus 4 Stunden ist 14 Uhr (2 pm). Die anderen Uhrzeiten sind zu früh."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-child",
+              "statement": "A child aged 8 can take one of these tablets.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the label says Not for children under 12.",
+                "fr": "Faux : l’étiquette dit Not for children under 12, pas pour les enfants de moins de 12 ans.",
+                "de": "Falsch: Auf der Packung steht Not for children under 12, nicht für Kinder unter 12 Jahren."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-asthma",
+              "question": "Sam has asthma. What does the label tell him to do first?",
+              "options": [
+                { "optionId": "o1", "text": "Wait for 24 hours" },
+                { "optionId": "o2", "text": "Take only half a tablet" },
+                { "optionId": "o3", "text": "Talk to a doctor or pharmacist" },
+                { "optionId": "o4", "text": "Drink a glass of milk" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Talk to a doctor or pharmacist first if you have asthma. The label does not give the other advice.",
+                "fr": "Talk to a doctor or pharmacist first if you have asthma. L’étiquette ne donne pas les autres conseils.",
+                "de": "Talk to a doctor or pharmacist first if you have asthma. Die anderen Ratschläge stehen nicht auf der Packung."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

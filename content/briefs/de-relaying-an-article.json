@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 2,
+  "id": "de-relaying-an-article",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Den Inhalt eines Artikels wiedergeben",
+  "objective": {
+    "en": "Briefly relay a newspaper article to someone: its topic, the author’s opinion, her evidence and the conclusion.",
+    "fr": "Rendre compte brièvement d’un article de journal : le sujet, l’avis de l’auteure, ses preuves et la conclusion.",
+    "de": "Einen Zeitungsartikel für andere knapp wiedergeben: Thema, Meinung der Autorin, Belege und Fazit."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:54:21.783Z",
+    "inputHashes": { "outline": "1ebc59d44ff8b5edc3362d86c3ec0479954230a3a352c809e5d5db9aba332f40" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "In the break, a man tells his colleague about a newspaper article he has just read.",
+    "fr": "Pendant la pause, un homme parle à sa collègue d’un article de journal qu’il vient de lire.",
+    "de": "In der Pause erzählt ein Mann seiner Kollegin von einem Zeitungsartikel, den er gerade gelesen hat."
+  },
+  "coverageNotes": {
+    "en": "Topic (In dem Artikel geht es um), opinion (Die Autorin meint), evidence (Als Beleg nennt sie), further points (Sie weist darauf hin) and summing up (Zusammenfassend lässt sich sagen), plus the listener’s two questions. The words name the parts of an argument.",
+    "fr": "Le sujet (In dem Artikel geht es um), l’avis (Die Autorin meint), la preuve (Als Beleg nennt sie), d’autres points (Sie weist darauf hin) et le résumé (Zusammenfassend lässt sich sagen), plus les deux questions de l’interlocutrice. Les mots nomment les parties d’une argumentation.",
+    "de": "Thema (In dem Artikel geht es um), Meinung (Die Autorin meint), Beleg (Als Beleg nennt sie), weitere Punkte (Sie weist darauf hin) und Zusammenfassung (Zusammenfassend lässt sich sagen), dazu die zwei Fragen der Zuhörerin. Die Wörter benennen die Teile einer Argumentation."
+  },
+  "prerequisites": [
+    {
+      "en": "Reported speech with the Konjunktiv I and II",
+      "fr": "Le discours indirect au Konjunktiv I et II",
+      "de": "Indirekte Rede mit Konjunktiv I und II"
+    }
+  ],
+  "roles": [
+    {
+      "id": "kollegin",
+      "label": "die Kollegin",
+      "translation": { "en": "the (female) colleague", "fr": "la collègue" }
+    },
+    {
+      "id": "kollege",
+      "label": "der Kollege",
+      "translation": { "en": "the (male) colleague", "fr": "le collègue" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "worum-geht-es",
+      "text": "Worum geht es in dem Artikel?",
+      "openEnd": false,
+      "translations": { "en": ["What is the article about?"], "fr": ["De quoi parle l’article ?"] },
+      "explanation": {
+        "en": "Asks for the topic. Worum stands for um + was. It suits both formal and informal talk.",
+        "fr": "Pour demander le sujet. Worum remplace um + was. Convient à l’oral formel comme informel.",
+        "de": "Fragt nach dem Thema. Worum steht für um + was. Passt formell und informell."
+      },
+      "example": {
+        "text": "Du liest ja immer noch! Worum geht es in dem Artikel?",
+        "translation": {
+          "en": "You’re still reading! What is the article about?",
+          "fr": "Tu lis encore ! De quoi parle l’article ?"
+        }
+      }
+    },
+    {
+      "id": "es-geht-um",
+      "text": "In dem Artikel geht es um",
+      "openEnd": true,
+      "translations": { "en": ["The article is about"], "fr": ["L’article parle de"] },
+      "explanation": {
+        "en": "Names the topic in one sentence: es geht um + accusative. Neutral in style.",
+        "fr": "Annonce le sujet en une phrase : es geht um + accusatif. Style neutre.",
+        "de": "Nennt das Thema in einem Satz: es geht um + Akkusativ. Neutraler Stil."
+      },
+      "example": {
+        "text": "In dem Artikel geht es um steigende Mieten in den Großstädten.",
+        "translation": {
+          "en": "The article is about rising rents in the big cities.",
+          "fr": "L’article parle de la hausse des loyers dans les grandes villes."
+        }
+      }
+    },
+    {
+      "id": "autorin-meint",
+      "text": "Die Autorin meint",
+      "openEnd": true,
+      "translations": { "en": ["The author thinks"], "fr": ["L’auteure estime"] },
+      "explanation": {
+        "en": "Gives the author’s opinion. The Konjunktiv (müssten, sei) shows that it is her view, not yours. For a man: Der Autor meint.",
+        "fr": "Donne l’avis de l’auteure. Le Konjunktiv (müssten, sei) montre que c’est son avis et non le tien. Pour un homme : Der Autor meint.",
+        "de": "Gibt die Meinung der Autorin wieder. Der Konjunktiv (müssten, sei) zeigt, dass es ihre Ansicht ist, nicht deine. Bei einem Mann: Der Autor meint."
+      },
+      "example": {
+        "text": "Die Autorin meint, die Städte müssten mehr bauen.",
+        "translation": {
+          "en": "The author thinks the cities ought to build more.",
+          "fr": "L’auteure estime que les villes devraient construire davantage."
+        }
+      }
+    },
+    {
+      "id": "wie-begruendet",
+      "text": "Wie begründet sie das?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How does she justify that?"],
+        "fr": ["Comment justifie-t-elle cela ?"]
+      },
+      "explanation": {
+        "en": "Asks for the reasons behind an opinion that has just been mentioned.",
+        "fr": "Pour demander les raisons d’un avis qui vient d’être mentionné.",
+        "de": "Fragt nach den Gründen für eine Meinung, die gerade erwähnt wurde."
+      },
+      "example": {
+        "text": "Sie ist gegen das neue Gesetz? Wie begründet sie das?",
+        "translation": {
+          "en": "She is against the new law? How does she justify that?",
+          "fr": "Elle est contre la nouvelle loi ? Comment justifie-t-elle cela ?"
+        }
+      }
+    },
+    {
+      "id": "als-beleg",
+      "text": "Als Beleg nennt sie",
+      "openEnd": true,
+      "translations": { "en": ["As evidence, she cites"], "fr": ["Comme preuve, elle cite"] },
+      "explanation": {
+        "en": "Says what the author bases her claim on, such as a study or a survey: nennen + accusative. Rather factual in style.",
+        "fr": "Dit sur quoi l’auteure s’appuie, par exemple une étude ou un sondage : nennen + accusatif. Style plutôt factuel.",
+        "de": "Sagt, worauf sich die Autorin stützt, etwa auf eine Studie oder Umfrage: nennen + Akkusativ. Eher sachlicher Stil."
+      },
+      "example": {
+        "text": "Als Beleg nennt sie eine Studie aus dem letzten Jahr.",
+        "translation": {
+          "en": "As evidence, she cites a study from last year.",
+          "fr": "Comme preuve, elle cite une étude de l’année dernière."
+        }
+      }
+    },
+    {
+      "id": "weist-darauf-hin",
+      "text": "Sie weist darauf hin",
+      "openEnd": true,
+      "translations": { "en": ["She points out"], "fr": ["Elle fait remarquer"] },
+      "explanation": {
+        "en": "Introduces a fact the author stresses, usually with a dass clause. The verb is hinweisen auf.",
+        "fr": "Introduit un fait que l’auteure souligne, en général avec une proposition en dass. Le verbe est hinweisen auf.",
+        "de": "Leitet eine Tatsache ein, die die Autorin betont, meist mit einem dass-Satz. Das Verb heißt hinweisen auf."
+      },
+      "example": {
+        "text": "Sie weist darauf hin, dass viele Familien keine Wohnung finden.",
+        "translation": {
+          "en": "She points out that many families cannot find a flat.",
+          "fr": "Elle fait remarquer que beaucoup de familles ne trouvent pas de logement."
+        }
+      }
+    },
+    {
+      "id": "zusammenfassend",
+      "text": "Zusammenfassend lässt sich sagen",
+      "openEnd": true,
+      "translations": { "en": ["To sum up, it can be said"], "fr": ["En résumé, on peut dire"] },
+      "explanation": {
+        "en": "Introduces your summary at the end, usually with a dass clause. Rather formal, but fine in a conversation at work.",
+        "fr": "Introduit ton résumé à la fin, en général avec une proposition en dass. Plutôt soutenu, mais possible dans une conversation au travail.",
+        "de": "Leitet am Ende deine Zusammenfassung ein, meist mit einem dass-Satz. Eher formell, im Gespräch bei der Arbeit aber möglich."
+      },
+      "example": {
+        "text": "Zusammenfassend lässt sich sagen, dass bezahlbare Wohnungen fehlen.",
+        "translation": {
+          "en": "To sum up, it can be said that there is a lack of affordable flats.",
+          "fr": "En résumé, on peut dire que les logements abordables manquent."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "these",
+      "term": "These",
+      "teachingForm": "die These",
+      "translations": { "en": ["thesis"], "fr": ["thèse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die These, plural die Thesen. A claim that someone argues for.",
+        "fr": "Nom féminin : die These, pluriel die Thesen. Une affirmation que l’on défend.",
+        "de": "Feminines Nomen: die These, Plural die Thesen. Eine Behauptung, für die jemand argumentiert."
+      },
+      "example": {
+        "text": "Ihre These ist unter Fachleuten umstritten.",
+        "translation": {
+          "en": "Her thesis is controversial among experts.",
+          "fr": "Sa thèse est contestée parmi les spécialistes."
+        }
+      }
+    },
+    {
+      "id": "beleg",
+      "term": "Beleg",
+      "teachingForm": "der Beleg",
+      "translations": { "en": ["piece of evidence"], "fr": ["élément de preuve"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Beleg, plural die Belege. It supports a claim: ein Beleg für etwas.",
+        "fr": "Nom masculin : der Beleg, pluriel die Belege. Il appuie une affirmation : ein Beleg für etwas.",
+        "de": "Maskulines Nomen: der Beleg, Plural die Belege. Er stützt eine Behauptung: ein Beleg für etwas."
+      },
+      "example": {
+        "text": "Für diese Behauptung fehlt ein Beleg.",
+        "translation": {
+          "en": "There is no evidence for this claim.",
+          "fr": "Il manque une preuve pour cette affirmation."
+        }
+      }
+    },
+    {
+      "id": "kernaussage",
+      "term": "Kernaussage",
+      "teachingForm": "die Kernaussage",
+      "translations": { "en": ["key message"], "fr": ["message principal"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Aussage: der Kern (core) + die Aussage (statement).",
+        "fr": "Nom féminin, comme die Aussage : der Kern (noyau) + die Aussage (énoncé).",
+        "de": "Feminines Nomen wie die Aussage: der Kern + die Aussage."
+      },
+      "example": {
+        "text": "Die Kernaussage steht schon im ersten Absatz.",
+        "translation": {
+          "en": "The key message is already in the first paragraph.",
+          "fr": "Le message principal se trouve déjà dans le premier paragraphe."
+        }
+      }
+    },
+    {
+      "id": "fazit",
+      "term": "Fazit",
+      "teachingForm": "das Fazit",
+      "translations": { "en": ["conclusion"], "fr": ["conclusion"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Fazit. You use it with ziehen: ein Fazit ziehen (to draw a conclusion).",
+        "fr": "Nom neutre : das Fazit. Il s’emploie avec ziehen : ein Fazit ziehen (tirer une conclusion).",
+        "de": "Neutrales Nomen: das Fazit. Man verwendet es mit ziehen: ein Fazit ziehen."
+      },
+      "example": {
+        "text": "Das Fazit der Autorin ist eindeutig.",
+        "translation": {
+          "en": "The author’s conclusion is clear.",
+          "fr": "La conclusion de l’auteure est claire."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

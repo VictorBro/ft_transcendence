@@ -1,0 +1,1581 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-arranging-to-meet",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "On se retrouve où ? Fixer et déplacer un rendez-vous",
+  "objective": {
+    "en": "Agree with a friend on a day, a time and a place to meet, then move the meeting when something comes up.",
+    "fr": "Te mettre d’accord avec un ami sur un jour, une heure et un lieu, puis déplacer le rendez-vous en cas d’empêchement.",
+    "de": "Mit einem Freund Tag, Uhrzeit und Ort vereinbaren und die Verabredung verschieben, wenn etwas dazwischenkommt."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:34:53.435Z",
+    "inputHashes": {
+      "outline": "0157fd57402f27ac686e0a33aae7ce624fedde156458ccf6fdf758dc5cf7563f",
+      "brief": "b15fbb33a86ced8adb99850a580c8c74ad141b9b1c5b29dad2036228968fc2a5"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["rendez-vous", "entree", "fontaine", "banc"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "ca-tirait",
+                "plutot",
+                "on-se-retrouve-ou",
+                "vers-quelle-heure",
+                "ca-marche",
+                "jai-un-empechement",
+                "on-peut-decaler"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "ines",
+                  "text": "On va au parc ce week-end ? Ça t’irait samedi ?",
+                  "translation": {
+                    "en": "Shall we go to the park this weekend? Would Saturday suit you?",
+                    "de": "Gehen wir dieses Wochenende in den Park? Würde dir Samstag passen?"
+                  },
+                  "note": {
+                    "en": "Ça t’irait + a day: Inès suggests without insisting.",
+                    "fr": "Ça t’irait + un jour : Inès propose sans insister.",
+                    "de": "Ça t’irait + Tag: Inès macht einen Vorschlag, ohne zu drängen."
+                  },
+                  "expressionIds": ["ca-tirait"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "hugo",
+                  "text": "Samedi, je travaille. Plutôt dimanche, si tu es libre.",
+                  "translation": {
+                    "en": "I’m working on Saturday. Sunday instead, if you’re free.",
+                    "de": "Am Samstag arbeite ich. Lieber Sonntag, wenn du Zeit hast."
+                  },
+                  "note": {
+                    "en": "Hugo gives his reason, then suggests another day with plutôt.",
+                    "fr": "Hugo donne sa raison, puis propose un autre jour avec plutôt.",
+                    "de": "Hugo nennt den Grund und schlägt dann mit plutôt einen anderen Tag vor."
+                  },
+                  "expressionIds": ["plutot"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "ines",
+                  "text": "Oui, dimanche, c’est parfait. Vers quelle heure ?",
+                  "translation": {
+                    "en": "Yes, Sunday’s perfect. Around what time?",
+                    "de": "Ja, Sonntag ist perfekt. Gegen wie viel Uhr?"
+                  },
+                  "note": {
+                    "en": "The day is settled; now she asks for the time.",
+                    "fr": "Le jour est fixé ; maintenant, elle demande l’heure.",
+                    "de": "Der Tag steht fest; jetzt fragt sie nach der Uhrzeit."
+                  },
+                  "expressionIds": ["vers-quelle-heure"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "hugo",
+                  "text": "Vers quinze heures. On se retrouve où ?",
+                  "translation": {
+                    "en": "Around three o’clock. Where shall we meet?",
+                    "de": "Gegen fünfzehn Uhr. Wo treffen wir uns?"
+                  },
+                  "note": {
+                    "en": "Se retrouver means to meet at an arranged place.",
+                    "fr": "Se retrouver, c’est se rejoindre à un endroit fixé.",
+                    "de": "Se retrouver heißt, sich an einem vereinbarten Ort zu treffen."
+                  },
+                  "expressionIds": ["on-se-retrouve-ou"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "ines",
+                  "text": "Devant l’entrée du parc, à côté de la fontaine.",
+                  "translation": {
+                    "en": "In front of the park entrance, next to the fountain.",
+                    "de": "Vor dem Eingang des Parks, neben dem Springbrunnen."
+                  },
+                  "note": {
+                    "en": "Two landmarks make the place easy to find.",
+                    "fr": "Avec deux repères, le lieu est facile à trouver.",
+                    "de": "Mit zwei Orientierungspunkten ist der Ort leicht zu finden."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "hugo",
+                  "text": "Ça marche ! À dimanche !",
+                  "translation": {
+                    "en": "That works! See you on Sunday!",
+                    "de": "Geht klar! Bis Sonntag!"
+                  },
+                  "note": {
+                    "en": "À + a day says when you will see each other again.",
+                    "fr": "À + un jour dit quand vous allez vous revoir.",
+                    "de": "À + Tag sagt, wann man sich wiedersieht."
+                  },
+                  "expressionIds": ["ca-marche"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "ines",
+                  "text": "Allô, Hugo ? Désolée, j’ai un empêchement cet après-midi.",
+                  "translation": {
+                    "en": "Hello, Hugo? Sorry, something’s come up this afternoon.",
+                    "de": "Hallo, Hugo? Tut mir leid, mir ist heute Nachmittag etwas dazwischengekommen."
+                  },
+                  "note": {
+                    "en": "It is Sunday morning: Inès phones. A woman writes désolée, a man désolé.",
+                    "fr": "C’est dimanche matin : Inès téléphone. Une femme écrit désolée, un homme désolé.",
+                    "de": "Es ist Sonntagmorgen: Inès ruft an. Eine Frau schreibt désolée, ein Mann désolé."
+                  },
+                  "expressionIds": ["jai-un-empechement"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "hugo",
+                  "text": "Ce n’est pas grave. Tu veux changer de jour ?",
+                  "translation": {
+                    "en": "It doesn’t matter. Do you want to change the day?",
+                    "de": "Das ist nicht schlimm. Möchtest du den Tag ändern?"
+                  },
+                  "note": {
+                    "en": "Ce n’est pas grave reassures the other person.",
+                    "fr": "Ce n’est pas grave rassure l’autre personne.",
+                    "de": "Ce n’est pas grave beruhigt die andere Person."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "ines",
+                  "text": "Oui. On peut décaler à lundi soir ?",
+                  "translation": {
+                    "en": "Yes. Can we move it to Monday evening?",
+                    "de": "Ja. Können wir es auf Montagabend verschieben?"
+                  },
+                  "note": {
+                    "en": "Décaler à + the new day or time.",
+                    "fr": "Décaler à + le nouveau jour ou la nouvelle heure.",
+                    "de": "Décaler à + der neue Tag oder die neue Uhrzeit."
+                  },
+                  "expressionIds": ["on-peut-decaler"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "hugo",
+                  "text": "Lundi, oui. À dix-huit heures, au même endroit ?",
+                  "translation": {
+                    "en": "Monday, yes. At six o’clock, in the same place?",
+                    "de": "Montag, ja. Um achtzehn Uhr, am selben Ort?"
+                  },
+                  "note": {
+                    "en": "Au même endroit: the meeting place does not change.",
+                    "fr": "Au même endroit : le lieu du rendez-vous ne change pas.",
+                    "de": "Au même endroit: Der Treffpunkt bleibt gleich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "ines",
+                  "text": "Oui, devant l’entrée. Merci, Hugo !",
+                  "translation": {
+                    "en": "Yes, in front of the entrance. Thanks, Hugo!",
+                    "de": "Ja, vor dem Eingang. Danke, Hugo!"
+                  },
+                  "note": {
+                    "en": "She repeats the place to confirm it.",
+                    "fr": "Elle répète le lieu pour confirmer.",
+                    "de": "Sie wiederholt den Ort zur Bestätigung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "hugo",
+                  "text": "De rien. À lundi !",
+                  "translation": {
+                    "en": "You’re welcome. See you on Monday!",
+                    "de": "Gern geschehen. Bis Montag!"
+                  },
+                  "note": {
+                    "en": "He ends with the new day.",
+                    "fr": "Il termine avec le nouveau jour.",
+                    "de": "Er schließt mit dem neuen Tag."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ca-tirait",
+                  "answerExplanation": {
+                    "en": "Suggests a day or a time: Ça t’irait samedi ?",
+                    "fr": "Pour proposer un jour ou une heure : Ça t’irait samedi ?",
+                    "de": "Schlägt einen Tag oder eine Uhrzeit vor: Ça t’irait samedi ?"
+                  }
+                },
+                {
+                  "id": "plutot",
+                  "answerExplanation": {
+                    "en": "Suggests something different: Plutôt dimanche.",
+                    "fr": "Pour proposer autre chose : Plutôt dimanche.",
+                    "de": "Schlägt etwas anderes vor: Plutôt dimanche."
+                  }
+                },
+                {
+                  "id": "on-se-retrouve-ou",
+                  "answerExplanation": {
+                    "en": "Où asks for the place.",
+                    "fr": "Où demande le lieu.",
+                    "de": "Où fragt nach dem Ort."
+                  }
+                },
+                {
+                  "id": "vers-quelle-heure",
+                  "answerExplanation": {
+                    "en": "Vers + a time means “around”.",
+                    "fr": "Vers + une heure veut dire « à peu près à ».",
+                    "de": "Vers + Uhrzeit bedeutet „gegen“."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ca-marche",
+                  "answerExplanation": {
+                    "en": "Accepts the plan, informally.",
+                    "fr": "Pour accepter la proposition, de façon familière.",
+                    "de": "Nimmt den Vorschlag umgangssprachlich an."
+                  }
+                },
+                {
+                  "id": "jai-un-empechement",
+                  "answerExplanation": {
+                    "en": "Something prevents you from coming.",
+                    "fr": "Quelque chose t’empêche de venir.",
+                    "de": "Etwas hindert dich daran zu kommen."
+                  }
+                },
+                {
+                  "id": "on-peut-decaler",
+                  "answerExplanation": {
+                    "en": "Décaler means to move to another time.",
+                    "fr": "Décaler, c’est déplacer à un autre moment.",
+                    "de": "Décaler heißt, etwas auf einen anderen Zeitpunkt zu verschieben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "rendez-vous",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un rendez-vous.",
+                    "fr": "Nom masculin : un rendez-vous.",
+                    "de": "Maskulines Nomen: un rendez-vous."
+                  }
+                },
+                {
+                  "id": "entree",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une entrée.",
+                    "fr": "Nom féminin : une entrée.",
+                    "de": "Feminines Nomen: une entrée."
+                  }
+                },
+                {
+                  "id": "fontaine",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une fontaine.",
+                    "fr": "Nom féminin : une fontaine.",
+                    "de": "Feminines Nomen: une fontaine."
+                  }
+                },
+                {
+                  "id": "banc",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un banc.",
+                    "fr": "Nom masculin : un banc.",
+                    "de": "Maskulines Nomen: un banc."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["rendez-vous", "entree", "fontaine", "banc"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "ca-tirait",
+              "context": { "roleId": "hugo", "text": "On va à la piscine cette semaine ?" },
+              "roleId": "ines",
+              "before": "Bonne idée !",
+              "after": "mercredi ?",
+              "choiceExpressionIds": [
+                "ca-tirait",
+                "jai-un-empechement",
+                "on-se-retrouve-ou",
+                "vers-quelle-heure"
+              ],
+              "answerExplanation": {
+                "en": "Inès accepts and suggests a day: Ça t’irait mercredi ?",
+                "fr": "Inès accepte et propose un jour : Ça t’irait mercredi ?",
+                "de": "Inès sagt zu und schlägt einen Tag vor: Ça t’irait mercredi ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "plutot",
+              "context": { "roleId": "ines", "text": "Ça t’irait mardi soir ?" },
+              "roleId": "hugo",
+              "before": "Non, mardi, j’ai un cours.",
+              "after": "mercredi, si tu peux.",
+              "choiceExpressionIds": [
+                "vers-quelle-heure",
+                "plutot",
+                "jai-un-empechement",
+                "on-se-retrouve-ou"
+              ],
+              "answerExplanation": {
+                "en": "Tuesday is not possible, so Hugo suggests another day with plutôt.",
+                "fr": "Mardi n’est pas possible : Hugo propose un autre jour avec plutôt.",
+                "de": "Dienstag geht nicht, deshalb schlägt Hugo mit plutôt einen anderen Tag vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "on-se-retrouve-ou",
+              "context": { "roleId": "hugo", "text": "Rendez-vous à seize heures, alors !" },
+              "roleId": "ines",
+              "before": "D’accord.",
+              "after": "À la gare ou au café ?",
+              "choiceExpressionIds": [
+                "vers-quelle-heure",
+                "jai-un-empechement",
+                "on-se-retrouve-ou",
+                "on-peut-decaler"
+              ],
+              "answerExplanation": {
+                "en": "The time is known; the station and the café are places, so she asks where.",
+                "fr": "L’heure est connue ; la gare et le café sont des lieux, donc elle demande où.",
+                "de": "Die Uhrzeit ist bekannt; Bahnhof und Café sind Orte, also fragt sie nach dem Wo."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "vers-quelle-heure",
+              "context": { "roleId": "ines", "text": "On se retrouve samedi devant le musée." },
+              "roleId": "hugo",
+              "before": "D’accord.",
+              "after": "Onze heures ?",
+              "choiceExpressionIds": [
+                "on-se-retrouve-ou",
+                "on-peut-decaler",
+                "jai-un-empechement",
+                "vers-quelle-heure"
+              ],
+              "answerExplanation": {
+                "en": "The day and the place are known; the time is missing.",
+                "fr": "Le jour et le lieu sont connus ; il manque l’heure.",
+                "de": "Tag und Ort sind bekannt; es fehlt die Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ca-marche",
+              "context": {
+                "roleId": "hugo",
+                "text": "Dix-neuf heures devant le cinéma, d’accord ?"
+              },
+              "roleId": "ines",
+              "before": "Oui, parfait.",
+              "after": "À ce soir !",
+              "choiceExpressionIds": [
+                "ca-marche",
+                "on-se-retrouve-ou",
+                "jai-un-empechement",
+                "vers-quelle-heure"
+              ],
+              "answerExplanation": {
+                "en": "The time and the place are settled: Inès accepts.",
+                "fr": "L’heure et le lieu sont fixés : Inès accepte.",
+                "de": "Uhrzeit und Ort stehen fest: Inès sagt zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "jai-un-empechement",
+              "context": { "roleId": "ines", "text": "Tu viens toujours au parc cet après-midi ?" },
+              "roleId": "hugo",
+              "before": "Non, désolé.",
+              "after": ": je dois garder ma petite sœur.",
+              "choiceExpressionIds": [
+                "on-se-retrouve-ou",
+                "ca-marche",
+                "jai-un-empechement",
+                "ca-tirait"
+              ],
+              "answerExplanation": {
+                "en": "Hugo can’t come any more: he has to look after his sister.",
+                "fr": "Hugo ne peut plus venir : il doit garder sa sœur.",
+                "de": "Hugo kann nicht mehr kommen: Er muss auf seine Schwester aufpassen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "on-peut-decaler",
+              "context": { "roleId": "hugo", "text": "Notre rendez-vous, c’est bien demain ?" },
+              "roleId": "ines",
+              "before": "Oui, mais demain, je travaille.",
+              "after": "à jeudi ?",
+              "choiceExpressionIds": [
+                "ca-tirait",
+                "on-peut-decaler",
+                "on-se-retrouve-ou",
+                "jai-un-empechement"
+              ],
+              "answerExplanation": {
+                "en": "The meeting moves to another day: décaler à jeudi. After Ça t’irait there is no à before the day.",
+                "fr": "Le rendez-vous change de jour : décaler à jeudi. Après Ça t’irait, il n’y a pas de à devant le jour.",
+                "de": "Die Verabredung wird verschoben: décaler à jeudi. Nach Ça t’irait steht kein à vor dem Tag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "ca-tirait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ça" },
+                { "tokenId": "t2", "text": "t’irait" },
+                { "tokenId": "t3", "text": "dimanche" },
+                { "tokenId": "t4", "text": "après-midi ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ça t’irait comes first, then the day and the part of the day.",
+                "fr": "Ça t’irait vient d’abord, puis le jour et le moment de la journée.",
+                "de": "Zuerst Ça t’irait, dann der Tag und die Tageszeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "plutot",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Plutôt" },
+                { "tokenId": "t2", "text": "vendredi," },
+                { "tokenId": "t3", "text": "si tu" },
+                { "tokenId": "t4", "text": "es libre." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Plutôt stands before the new day; the condition follows.",
+                "fr": "Plutôt se place devant le nouveau jour ; la condition vient après.",
+                "de": "Plutôt steht vor dem neuen Tag; die Bedingung folgt danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "on-se-retrouve-ou",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On" },
+                { "tokenId": "t2", "text": "se" },
+                { "tokenId": "t3", "text": "retrouve" },
+                { "tokenId": "t4", "text": "où ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Se stands before the verb, and où ends this spoken question.",
+                "fr": "Se est devant le verbe, et où termine cette question orale.",
+                "de": "Se steht vor dem Verb, und où beendet diese gesprochene Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "vers-quelle-heure",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Demain, d’accord." },
+                { "tokenId": "t2", "text": "Vers" },
+                { "tokenId": "t3", "text": "quelle" },
+                { "tokenId": "t4", "text": "heure ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Agree on the day first, then ask: vers + quelle heure.",
+                "fr": "D’abord l’accord sur le jour, puis la question : vers + quelle heure.",
+                "de": "Erst die Zusage zum Tag, dann die Frage: vers + quelle heure."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ca-marche",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "D’accord," },
+                { "tokenId": "t2", "text": "ça" },
+                { "tokenId": "t3", "text": "marche" },
+                { "tokenId": "t4", "text": "pour samedi !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ça marche can be followed by pour + the day.",
+                "fr": "Après ça marche, tu peux ajouter pour + le jour.",
+                "de": "Nach ça marche kann pour + Tag stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "jai-un-empechement",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Désolée," },
+                { "tokenId": "t2", "text": "j’ai" },
+                { "tokenId": "t3", "text": "un" },
+                { "tokenId": "t4", "text": "empêchement" },
+                { "tokenId": "t5", "text": "ce soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Apologise first, then say j’ai un empêchement and when.",
+                "fr": "Excuse-toi d’abord, puis dis j’ai un empêchement et le moment.",
+                "de": "Entschuldige dich zuerst, dann sag j’ai un empêchement und den Zeitpunkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "on-peut-decaler",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On" },
+                { "tokenId": "t2", "text": "peut" },
+                { "tokenId": "t3", "text": "décaler" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "mercredi ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "On peut + infinitive, then à + the new day.",
+                "fr": "On peut + infinitif, puis à + le nouveau jour.",
+                "de": "On peut + Infinitiv, dann à + der neue Tag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "ca-tirait",
+              "context": { "roleId": "hugo", "text": "On va au musée la semaine prochaine ?" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Non, elle est devant l’entrée." },
+                { "optionId": "o2", "text": "Oui ! Ça t’irait mardi ?" },
+                { "optionId": "o3", "text": "Vers quinze heures, hier." },
+                { "optionId": "o4", "text": "À côté de la fontaine." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Hugo suggests an outing: Inès accepts and suggests a day.",
+                "fr": "Hugo propose une sortie : Inès accepte et propose un jour.",
+                "de": "Hugo schlägt einen Ausflug vor: Inès sagt zu und nennt einen Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "plutot",
+              "context": { "roleId": "ines", "text": "Ça t’irait lundi ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Devant la fontaine." },
+                { "optionId": "o2", "text": "Non, il est à la gare." },
+                { "optionId": "o3", "text": "Je l’ai vu hier." },
+                { "optionId": "o4", "text": "Plutôt mardi. Lundi, je travaille." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She suggests a day; he prefers another one.",
+                "fr": "Elle propose un jour ; il en préfère un autre.",
+                "de": "Sie schlägt einen Tag vor; er möchte lieber einen anderen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "on-se-retrouve-ou",
+              "context": { "roleId": "hugo", "text": "D’accord pour samedi à dix heures !" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Super ! On se retrouve où ?" },
+                { "optionId": "o2", "text": "Super ! Vers quelle heure ?" },
+                { "optionId": "o3", "text": "Super ! Ça t’irait samedi ?" },
+                { "optionId": "o4", "text": "Super ! C’est quel jour ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Hugo has given the day and the time; only the place is missing.",
+                "fr": "Hugo a donné le jour et l’heure ; il manque seulement le lieu.",
+                "de": "Hugo hat Tag und Uhrzeit genannt; es fehlt nur der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "vers-quelle-heure",
+              "context": { "roleId": "ines", "text": "On se retrouve demain devant le théâtre ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Oui. On se retrouve où ?" },
+                { "optionId": "o2", "text": "Oui. C’est quel jour ?" },
+                { "optionId": "o3", "text": "Oui. Vers quelle heure ?" },
+                { "optionId": "o4", "text": "Non. Plutôt demain." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Inès has given the day and the place; the time is missing.",
+                "fr": "Inès a donné le jour et le lieu ; il manque l’heure.",
+                "de": "Inès hat Tag und Ort genannt; es fehlt die Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ca-marche",
+              "context": {
+                "roleId": "hugo",
+                "text": "On se retrouve ce soir à vingt heures devant le restaurant ?"
+              },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Vers quelle heure ?" },
+                { "optionId": "o2", "text": "Ça marche ! À ce soir !" },
+                { "optionId": "o3", "text": "On se retrouve où ?" },
+                { "optionId": "o4", "text": "Non, plutôt à vingt heures." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Hugo has said everything: the day, the time and the place. She accepts.",
+                "fr": "Hugo a tout dit : le jour, l’heure et le lieu. Elle accepte.",
+                "de": "Hugo hat alles gesagt: Tag, Uhrzeit und Ort. Sie sagt zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "jai-un-empechement",
+              "context": { "roleId": "ines", "text": "Pourquoi tu ne peux pas venir ce soir ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Ça marche ! À ce soir !" },
+                { "optionId": "o2", "text": "Vers vingt heures." },
+                { "optionId": "o3", "text": "Devant l’entrée du cinéma." },
+                { "optionId": "o4", "text": "J’ai un empêchement, je suis désolé." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks why: he explains that something has come up.",
+                "fr": "Elle demande pourquoi : il explique qu’il a un empêchement.",
+                "de": "Sie fragt nach dem Grund: Er erklärt, dass ihm etwas dazwischengekommen ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "on-peut-decaler",
+              "context": { "roleId": "hugo", "text": "Tu ne peux pas venir aujourd’hui ?" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Non, désolée. On peut décaler à demain ?" },
+                { "optionId": "o2", "text": "Non. À tout à l’heure !" },
+                { "optionId": "o3", "text": "Si, j’ai un empêchement." },
+                { "optionId": "o4", "text": "Non. Ça marche, j’arrive !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She can’t come today, so she asks to move the meeting. The other replies contradict themselves.",
+                "fr": "Elle ne peut pas venir aujourd’hui, donc elle demande de déplacer le rendez-vous. Les autres réponses se contredisent.",
+                "de": "Sie kann heute nicht kommen und bittet deshalb, die Verabredung zu verschieben. Die anderen Antworten widersprechen sich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rendez-vous",
+              "wordId": "rendez-vous",
+              "prompt": {
+                "en": "appointment, arranged meeting (rend…)",
+                "de": "Verabredung, Termin (rend…)"
+              },
+              "accepted": { "answers": ["un rendez-vous"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un rendez-vous, with a hyphen.",
+                "fr": "Nom masculin : un rendez-vous, avec un trait d’union.",
+                "de": "Maskulines Nomen: un rendez-vous, mit Bindestrich."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-entree",
+              "wordId": "entree",
+              "prompt": { "en": "entrance", "de": "Eingang" },
+              "accepted": { "answers": ["une entrée"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une entrée, with an accent aigu on the first e of -ée.",
+                "fr": "Nom féminin : une entrée, avec un accent aigu sur le premier e de -ée.",
+                "de": "Feminines Nomen: une entrée, mit Accent aigu auf dem ersten e von -ée."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fontaine",
+              "wordId": "fontaine",
+              "prompt": { "en": "fountain (fon…)", "de": "Springbrunnen (fon…)" },
+              "accepted": { "answers": ["une fontaine"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une fontaine.",
+                "fr": "Nom féminin : une fontaine.",
+                "de": "Feminines Nomen: une fontaine."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-banc",
+              "wordId": "banc",
+              "prompt": { "en": "bench (in a park)", "de": "Sitzbank (im Park)" },
+              "accepted": { "answers": ["un banc"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un banc, with a silent c at the end.",
+                "fr": "Nom masculin : un banc, avec un c muet à la fin.",
+                "de": "Maskulines Nomen: un banc, mit stummem c am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "ca-tirait",
+              "context": { "roleId": "hugo", "text": "On fait du vélo la semaine prochaine ?" },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, ça" },
+                { "tokenId": "t2", "text": "t’irait" },
+                { "tokenId": "t3", "text": "jeudi matin ?" },
+                { "tokenId": "t5", "text": "t’irais" },
+                { "tokenId": "t6", "text": "t’iras" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "The subject is ça, so the verb ends in -ait: ça t’irait. The endings -ais and -as do not go with ça.",
+                "fr": "Le sujet est ça, donc le verbe finit en -ait : ça t’irait. Les terminaisons -ais et -as ne vont pas avec ça.",
+                "de": "Das Subjekt ist ça, also endet das Verb auf -ait: ça t’irait. Die Endungen -ais und -as passen nicht zu ça."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "plutot",
+              "context": { "roleId": "ines", "text": "On se retrouve jeudi ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non, plutôt" },
+                { "tokenId": "t2", "text": "vendredi," },
+                { "tokenId": "t3", "text": "parce que" },
+                { "tokenId": "t4", "text": "jeudi, je" },
+                { "tokenId": "t5", "text": "travaille." },
+                { "tokenId": "t6", "text": "pourquoi" },
+                { "tokenId": "t7", "text": "travailles." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Plutôt + the new day, then the reason with parce que. With je: travaille.",
+                "fr": "Plutôt + le nouveau jour, puis la raison avec parce que. Avec je : travaille.",
+                "de": "Plutôt + der neue Tag, dann der Grund mit parce que. Mit je: travaille."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "jai-un-empechement",
+              "context": { "roleId": "hugo", "text": "Tu viens au cinéma ce soir ?" },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non, j’ai" },
+                { "tokenId": "t2", "text": "un" },
+                { "tokenId": "t3", "text": "empêchement au travail." },
+                { "tokenId": "t5", "text": "une" },
+                { "tokenId": "t6", "text": "empêcher au travail." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Empêchement is a masculine noun: un empêchement. Empêcher is the verb.",
+                "fr": "Empêchement est un nom masculin : un empêchement. Empêcher est le verbe.",
+                "de": "Empêchement ist ein maskulines Nomen: un empêchement. Empêcher ist das Verb."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "on-peut-decaler",
+              "context": { "roleId": "ines", "text": "Tu n’es pas libre demain ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non. On" },
+                { "tokenId": "t2", "text": "peut" },
+                { "tokenId": "t3", "text": "décaler à samedi ?" },
+                { "tokenId": "t5", "text": "peux" },
+                { "tokenId": "t6", "text": "décalé à samedi ?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "On peut, with -t, followed by the infinitive décaler.",
+                "fr": "On peut, avec -t, suivi de l’infinitif décaler.",
+                "de": "On peut, mit -t, danach der Infinitiv décaler."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 228,
+          "timeLimitS": 342,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "hugo",
+                  "before": "On va voir l’exposition de photos ce week-end ?",
+                  "translation": {
+                    "en": "Shall we go and see the photo exhibition this weekend?",
+                    "de": "Gehen wir dieses Wochenende in die Fotoausstellung?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "ines",
+                  "before": "Avec plaisir !",
+                  "translation": {
+                    "en": "With pleasure! Would Saturday afternoon suit you?",
+                    "de": "Sehr gern! Würde dir Samstagnachmittag passen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "ca-tirait",
+                    "accepted": {
+                      "answers": [
+                        "Ça t’irait",
+                        "Cela t’irait",
+                        "Est-ce que ça t’irait",
+                        "Est-ce que cela t’irait"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Inès suggests a day: Ça t’irait samedi après-midi ?",
+                      "fr": "Inès propose un jour : Ça t’irait samedi après-midi ?",
+                      "de": "Inès schlägt einen Tag vor: Ça t’irait samedi après-midi ?"
+                    }
+                  },
+                  "after": "samedi après-midi ? (aller)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "hugo",
+                  "before": "Samedi, je vois mes parents.",
+                  "translation": {
+                    "en": "On Saturday, I’m seeing my parents. Sunday morning instead.",
+                    "de": "Am Samstag treffe ich meine Eltern. Lieber Sonntagvormittag."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "plutot",
+                    "accepted": { "answers": ["Plutôt", "Disons plutôt"] },
+                    "answerExplanation": {
+                      "en": "Hugo suggests another day: Plutôt dimanche matin.",
+                      "fr": "Hugo propose un autre jour : Plutôt dimanche matin.",
+                      "de": "Hugo schlägt einen anderen Tag vor: Plutôt dimanche matin."
+                    }
+                  },
+                  "after": "dimanche matin."
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "ines",
+                  "before": "D’accord pour dimanche.",
+                  "translation": {
+                    "en": "Sunday is fine. Around what time?",
+                    "de": "Sonntag ist in Ordnung. Gegen wie viel Uhr?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "vers-quelle-heure",
+                    "accepted": {
+                      "answers": [
+                        "Vers quelle heure",
+                        "Autour de quelle heure",
+                        "Aux environs de quelle heure",
+                        "À peu près à quelle heure",
+                        "À quelle heure à peu près",
+                        "À quelle heure environ",
+                        "Environ à quelle heure"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for an approximate time: Vers quelle heure ?",
+                      "fr": "Elle demande une heure approximative : Vers quelle heure ?",
+                      "de": "Sie fragt nach einer ungefähren Uhrzeit: Vers quelle heure ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "hugo",
+                  "before": "Vers onze heures.",
+                  "translation": {
+                    "en": "Around eleven. Where shall we meet?",
+                    "de": "Gegen elf Uhr. Wo treffen wir uns?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "on-se-retrouve-ou",
+                    "accepted": {
+                      "answers": [
+                        "On se retrouve où",
+                        "Où est-ce qu’on se retrouve",
+                        "Où se retrouve-t-on",
+                        "Où on se retrouve",
+                        "On se retrouve à quel endroit",
+                        "Nous nous retrouvons où",
+                        "Où nous retrouvons-nous",
+                        "Où est-ce que nous nous retrouvons"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for the place: On se retrouve où ?",
+                      "fr": "Il demande le lieu : On se retrouve où ?",
+                      "de": "Er fragt nach dem Ort: On se retrouve où ?"
+                    }
+                  },
+                  "after": "? (se retrouver)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "ines",
+                  "before": "Devant le musée, près du grand banc.",
+                  "translation": {
+                    "en": "In front of the museum, near the big bench.",
+                    "de": "Vor dem Museum, in der Nähe der großen Bank."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "hugo",
+                  "before": "",
+                  "translation": {
+                    "en": "That works! See you on Sunday morning!",
+                    "de": "Geht klar! Bis Sonntagvormittag!"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "ca-marche",
+                    "accepted": {
+                      "answers": [
+                        "Ça marche",
+                        "Cela marche",
+                        "Oui, ça marche",
+                        "D’accord, ça marche",
+                        "OK, ça marche"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Hugo accepts the plan: Ça marche !",
+                      "fr": "Hugo accepte la proposition : Ça marche !",
+                      "de": "Hugo nimmt den Vorschlag an: Ça marche !"
+                    }
+                  },
+                  "after": "! À dimanche matin ! (marcher)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "ines",
+                  "before": "Allô, Hugo ? Désolée,",
+                  "translation": {
+                    "en": "Hello, Hugo? Sorry, something’s come up for Sunday morning.",
+                    "de": "Hallo, Hugo? Tut mir leid, mir ist für Sonntagvormittag etwas dazwischengekommen."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "jai-un-empechement",
+                    "accepted": {
+                      "answers": ["j’ai un empêchement", "j’ai un imprévu", "j’ai un contretemps"]
+                    },
+                    "answerExplanation": {
+                      "en": "Later, Inès phones: she can’t come any more, j’ai un empêchement.",
+                      "fr": "Plus tard, Inès téléphone : elle ne peut plus venir, j’ai un empêchement.",
+                      "de": "Später ruft Inès an: Sie kann nicht mehr kommen, j’ai un empêchement."
+                    }
+                  },
+                  "after": "dimanche matin."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "hugo",
+                  "before": "Pas de problème.",
+                  "translation": {
+                    "en": "No problem. Can we move it to the afternoon?",
+                    "de": "Kein Problem. Können wir es auf den Nachmittag verschieben?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "on-peut-decaler",
+                    "accepted": {
+                      "answers": [
+                        "On peut décaler",
+                        "On peut le décaler",
+                        "Est-ce qu’on peut décaler",
+                        "Est-ce qu’on peut le décaler",
+                        "Peut-on décaler",
+                        "Peut-on le décaler",
+                        "On peut décaler le rendez-vous",
+                        "On peut décaler ça"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He suggests a later time: On peut décaler à l’après-midi ?",
+                      "fr": "Il propose un moment plus tard : On peut décaler à l’après-midi ?",
+                      "de": "Er schlägt einen späteren Zeitpunkt vor: On peut décaler à l’après-midi ?"
+                    }
+                  },
+                  "after": "à l’après-midi ? (décaler)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "ines",
+                  "before": "Oui, à quatorze heures, au même endroit. Merci !",
+                  "translation": {
+                    "en": "Yes, at two o’clock, in the same place. Thank you!",
+                    "de": "Ja, um vierzehn Uhr, am selben Ort. Danke!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "hugo",
+                  "before": "De rien. À dimanche après-midi !",
+                  "translation": {
+                    "en": "You’re welcome. See you on Sunday afternoon!",
+                    "de": "Gern geschehen. Bis Sonntagnachmittag!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

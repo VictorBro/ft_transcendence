@@ -1,0 +1,1484 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-the-way",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Nach dem Weg fragen",
+  "objective": {
+    "en": "Ask a passer-by the way, ask if it is far, and understand simple directions.",
+    "fr": "Demander ton chemin à un passant, demander si c’est loin et comprendre des indications simples.",
+    "de": "Passanten nach dem Weg fragen, fragen, ob es weit ist, und eine einfache Wegbeschreibung verstehen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:14:36.994Z",
+    "inputHashes": {
+      "outline": "3cd8c648e17fdf98dd490018b6ef523052e91df06c915ceac5590db60d5b71d4",
+      "brief": "ab8f520beba0e58df5758a1fce52a75550915f988dfe329f65cc1ef306e85877"
+    }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["weg", "stadtplan", "zentrum", "bruecke"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "wo-ist",
+                "ich-suche",
+                "ist-das-weit",
+                "gehen-sie-geradeaus",
+                "und-dann-links",
+                "in-der-naehe",
+                "nicht-von-hier"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "touristin",
+                  "text": "Entschuldigung, wo ist die Post?",
+                  "translation": {
+                    "en": "Excuse me, where is the post office?",
+                    "fr": "Excusez-moi, où est la poste ?"
+                  },
+                  "note": {
+                    "en": "Entschuldigung is a polite way to stop someone in the street.",
+                    "fr": "Entschuldigung est une façon polie d’aborder quelqu’un dans la rue.",
+                    "de": "Mit Entschuldigung sprichst du jemanden auf der Straße höflich an."
+                  },
+                  "expressionIds": ["wo-ist"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "passant",
+                  "text": "Die Post? Gehen Sie geradeaus und dann links.",
+                  "translation": {
+                    "en": "The post office? Go straight ahead and then left.",
+                    "fr": "La poste ? Allez tout droit et ensuite à gauche."
+                  },
+                  "note": {
+                    "en": "Two steps joined by und dann: first straight ahead, then left.",
+                    "fr": "Deux étapes reliées par und dann : d’abord tout droit, puis à gauche.",
+                    "de": "Zwei Schritte mit und dann: zuerst geradeaus, danach links."
+                  },
+                  "expressionIds": ["gehen-sie-geradeaus", "und-dann-links"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "touristin",
+                  "text": "Geradeaus und dann links. Ist das weit?",
+                  "translation": {
+                    "en": "Straight ahead and then left. Is it far?",
+                    "fr": "Tout droit et ensuite à gauche. C’est loin ?"
+                  },
+                  "note": {
+                    "en": "Repeating the directions is a good way to check that you understood.",
+                    "fr": "Répéter les indications est un bon moyen de vérifier que tu as compris.",
+                    "de": "Wiederhole den Weg: So prüfst du, ob du alles verstanden hast."
+                  },
+                  "expressionIds": ["und-dann-links", "ist-das-weit"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "passant",
+                  "text": "Nein, nur fünf Minuten. Das ist ganz in der Nähe.",
+                  "translation": {
+                    "en": "No, only five minutes. It’s very near here.",
+                    "fr": "Non, seulement cinq minutes. C’est tout près."
+                  },
+                  "note": {
+                    "en": "The distance is often given in minutes.",
+                    "fr": "On donne souvent la distance en minutes.",
+                    "de": "Die Entfernung nennt man oft in Minuten."
+                  },
+                  "expressionIds": ["in-der-naehe"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "touristin",
+                  "text": "Danke! Ich suche auch das Rathaus.",
+                  "translation": {
+                    "en": "Thank you! I’m also looking for the town hall.",
+                    "fr": "Merci ! Je cherche aussi la mairie."
+                  },
+                  "note": {
+                    "en": "Ich suche + the place is another way to ask for directions.",
+                    "fr": "Ich suche + le lieu est une autre façon de demander son chemin.",
+                    "de": "Mit Ich suche + Ort kannst du auch nach dem Weg fragen."
+                  },
+                  "expressionIds": ["ich-suche"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "passant",
+                  "text": "Das Rathaus ist im Zentrum. Haben Sie einen Stadtplan?",
+                  "translation": {
+                    "en": "The town hall is in the town centre. Do you have a town map?",
+                    "fr": "La mairie est au centre-ville. Vous avez un plan de la ville ?"
+                  },
+                  "note": {
+                    "en": "The two people do not know each other, so they use Sie.",
+                    "fr": "Les deux personnes ne se connaissent pas, alors elles utilisent Sie.",
+                    "de": "Die beiden kennen sich nicht, deshalb sagen sie Sie."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "touristin",
+                  "text": "Nein, leider nicht. Ich bin nicht von hier.",
+                  "translation": {
+                    "en": "No, unfortunately not. I’m not from here.",
+                    "fr": "Non, malheureusement. Je ne suis pas d’ici."
+                  },
+                  "note": {
+                    "en": "She explains why she needs help.",
+                    "fr": "Elle explique pourquoi elle a besoin d’aide.",
+                    "de": "Sie erklärt, warum sie Hilfe braucht."
+                  },
+                  "expressionIds": ["nicht-von-hier"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "passant",
+                  "text": "Kein Problem. Sehen Sie die Brücke? Das Rathaus ist dort rechts.",
+                  "translation": {
+                    "en": "No problem. Do you see the bridge? The town hall is there on the right.",
+                    "fr": "Pas de problème. Vous voyez le pont ? La mairie est là-bas à droite."
+                  },
+                  "note": {
+                    "en": "He uses something you can see, the bridge, to show the way.",
+                    "fr": "Il se sert d’un repère visible, le pont, pour indiquer le chemin.",
+                    "de": "Er zeigt den Weg mit etwas, das man sehen kann: der Brücke."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "touristin",
+                  "text": "Ah, ja. Vielen Dank!",
+                  "translation": {
+                    "en": "Oh, yes. Thank you very much!",
+                    "fr": "Ah, oui. Merci beaucoup !"
+                  },
+                  "note": {
+                    "en": "Vielen Dank is a little stronger than Danke.",
+                    "fr": "Vielen Dank est un peu plus fort que Danke.",
+                    "de": "Vielen Dank ist etwas stärker als Danke."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "passant",
+                  "text": "Gern geschehen. Auf Wiedersehen!",
+                  "translation": {
+                    "en": "You’re welcome. Goodbye!",
+                    "fr": "Je vous en prie. Au revoir !"
+                  },
+                  "note": {
+                    "en": "Gern geschehen answers a thank-you.",
+                    "fr": "Gern geschehen répond à un remerciement.",
+                    "de": "Mit Gern geschehen antwortest du auf einen Dank."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "wo-ist",
+                  "answerExplanation": {
+                    "en": "Wo asks where; Entschuldigung makes the question polite.",
+                    "fr": "Wo demande où ; Entschuldigung rend la question polie.",
+                    "de": "Wo fragt nach dem Ort; Entschuldigung macht die Frage höflich."
+                  }
+                },
+                {
+                  "id": "ich-suche",
+                  "answerExplanation": {
+                    "en": "Suchen means to look for: Ich suche + the place.",
+                    "fr": "Suchen veut dire chercher : Ich suche + le lieu.",
+                    "de": "Suchen heißt: etwas finden wollen. Ich suche + Ort."
+                  }
+                },
+                {
+                  "id": "ist-das-weit",
+                  "answerExplanation": {
+                    "en": "Weit means far; the verb comes first in this question.",
+                    "fr": "Weit veut dire loin ; le verbe est en tête de cette question.",
+                    "de": "Weit ist das Gegenteil von nah; das Verb steht in dieser Frage vorne."
+                  }
+                },
+                {
+                  "id": "gehen-sie-geradeaus",
+                  "answerExplanation": {
+                    "en": "Geradeaus means straight ahead, neither left nor right.",
+                    "fr": "Geradeaus veut dire tout droit, ni à gauche ni à droite.",
+                    "de": "Geradeaus heißt: nicht links und nicht rechts."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "und-dann-links",
+                  "answerExplanation": {
+                    "en": "Dann means then: it introduces the next step.",
+                    "fr": "Dann veut dire ensuite : il introduit l’étape suivante.",
+                    "de": "Dann nennt den nächsten Schritt."
+                  }
+                },
+                {
+                  "id": "in-der-naehe",
+                  "answerExplanation": {
+                    "en": "In der Nähe means nearby; ganz makes it stronger.",
+                    "fr": "In der Nähe veut dire à proximité ; ganz renforce l’expression.",
+                    "de": "In der Nähe heißt: nicht weit. Ganz verstärkt den Ausdruck."
+                  }
+                },
+                {
+                  "id": "nicht-von-hier",
+                  "answerExplanation": {
+                    "en": "Von hier means from here; nicht makes it negative.",
+                    "fr": "Von hier veut dire d’ici ; nicht met la phrase à la forme négative.",
+                    "de": "Von hier heißt: aus diesem Ort. Nicht verneint den Satz."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "weg",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Weg.",
+                    "fr": "Nom masculin : der Weg.",
+                    "de": "Maskulines Nomen: der Weg."
+                  }
+                },
+                {
+                  "id": "stadtplan",
+                  "answerExplanation": {
+                    "en": "Masculine noun, from die Stadt and der Plan: der Stadtplan.",
+                    "fr": "Nom masculin, formé de die Stadt et der Plan : der Stadtplan.",
+                    "de": "Maskulines Nomen, aus die Stadt und der Plan: der Stadtplan."
+                  }
+                },
+                {
+                  "id": "zentrum",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Zentrum.",
+                    "fr": "Nom neutre : das Zentrum.",
+                    "de": "Neutrales Nomen: das Zentrum."
+                  }
+                },
+                {
+                  "id": "bruecke",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Brücke.",
+                    "fr": "Nom féminin : die Brücke.",
+                    "de": "Feminines Nomen: die Brücke."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["weg", "stadtplan", "zentrum", "bruecke"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "wo-ist",
+              "context": { "roleId": "passant", "text": "Guten Tag!" },
+              "roleId": "touristin",
+              "before": "",
+              "after": "der Bahnhof?",
+              "choiceExpressionIds": [
+                "wo-ist",
+                "ich-suche",
+                "gehen-sie-geradeaus",
+                "nicht-von-hier"
+              ],
+              "answerExplanation": {
+                "en": "She asks where the station is. After Ich suche it would be den Bahnhof.",
+                "fr": "Elle demande où est la gare. Après Ich suche, on dirait den Bahnhof.",
+                "de": "Sie fragt, wo der Bahnhof ist. Nach Ich suche steht den Bahnhof."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "ich-suche",
+              "context": { "roleId": "passant", "text": "Suchen Sie etwas?" },
+              "roleId": "touristin",
+              "before": "Ja.",
+              "after": "den Park.",
+              "choiceExpressionIds": ["wo-ist", "ich-suche", "und-dann-links", "ist-das-weit"],
+              "answerExplanation": {
+                "en": "Den Park is accusative, so Ich suche fits. After wo ist it would be der Park.",
+                "fr": "Den Park est à l’accusatif : Ich suche convient. Après wo ist, on dirait der Park.",
+                "de": "Den Park ist Akkusativ, also passt Ich suche. Nach wo ist steht der Park."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "ist-das-weit",
+              "context": { "roleId": "passant", "text": "Das Museum ist im Zentrum." },
+              "roleId": "touristin",
+              "before": "Ah, danke.",
+              "after": "",
+              "choiceExpressionIds": ["gehen-sie-geradeaus", "wo-ist", "ist-das-weit", "ich-suche"],
+              "answerExplanation": {
+                "en": "She knows where the museum is and now asks about the distance.",
+                "fr": "Elle sait où est le musée et demande maintenant la distance.",
+                "de": "Sie weiß, wo das Museum ist, und fragt jetzt nach der Entfernung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "gehen-sie-geradeaus",
+              "context": { "roleId": "touristin", "text": "Wo ist bitte die Kirche?" },
+              "roleId": "passant",
+              "before": "",
+              "after": "und dann rechts.",
+              "choiceExpressionIds": [
+                "nicht-von-hier",
+                "ist-das-weit",
+                "ich-suche",
+                "gehen-sie-geradeaus"
+              ],
+              "answerExplanation": {
+                "en": "He gives directions: first straight ahead, then right.",
+                "fr": "Il indique le chemin : d’abord tout droit, puis à droite.",
+                "de": "Er beschreibt den Weg: zuerst geradeaus, dann rechts."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "und-dann-links",
+              "context": { "roleId": "touristin", "text": "Wo ist die Schule?" },
+              "roleId": "passant",
+              "before": "Gehen Sie hier rechts",
+              "after": ".",
+              "choiceExpressionIds": [
+                "und-dann-links",
+                "gehen-sie-geradeaus",
+                "nicht-von-hier",
+                "ist-das-weit"
+              ],
+              "answerExplanation": {
+                "en": "The sentence goes on with the next step: und dann links.",
+                "fr": "La phrase continue avec l’étape suivante : und dann links.",
+                "de": "Der Satz geht mit dem nächsten Schritt weiter: und dann links."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "in-der-naehe",
+              "context": { "roleId": "touristin", "text": "Ist die Bank weit?" },
+              "roleId": "passant",
+              "before": "Nein.",
+              "after": ".",
+              "choiceExpressionIds": ["ich-suche", "in-der-naehe", "wo-ist", "und-dann-links"],
+              "answerExplanation": {
+                "en": "Nein means the bank is not far: it is very near.",
+                "fr": "Nein veut dire que la banque n’est pas loin : elle est tout près.",
+                "de": "Nein heißt: Die Bank ist nicht weit, sie ist ganz in der Nähe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "nicht-von-hier",
+              "context": { "roleId": "touristin", "text": "Entschuldigung, wo ist die Brücke?" },
+              "roleId": "passant",
+              "before": "Tut mir leid, das weiß ich nicht.",
+              "after": ".",
+              "choiceExpressionIds": [
+                "gehen-sie-geradeaus",
+                "und-dann-links",
+                "nicht-von-hier",
+                "ich-suche"
+              ],
+              "answerExplanation": {
+                "en": "He does not know the way because he is not from here.",
+                "fr": "Il ne connaît pas le chemin, car il n’est pas d’ici.",
+                "de": "Er kennt den Weg nicht, denn er ist nicht von hier."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "wo-ist",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung," },
+                { "tokenId": "t2", "text": "wo" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "Krankenhaus?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After Entschuldigung come wo, the verb ist and then the place.",
+                "fr": "Après Entschuldigung viennent wo, le verbe ist, puis le lieu.",
+                "de": "Nach Entschuldigung kommen wo, das Verb ist und dann der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "ich-suche",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "suche" },
+                { "tokenId": "t3", "text": "die" },
+                { "tokenId": "t4", "text": "Bank." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ich suche comes first, then the place with its article.",
+                "fr": "Ich suche vient d’abord, puis le lieu avec son article.",
+                "de": "Zuerst kommt Ich suche, dann der Ort mit Artikel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "ist-das-weit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und" },
+                { "tokenId": "t2", "text": "der Park," },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "weit?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Name the place first, then ask ist das weit?",
+                "fr": "Nomme d’abord le lieu, puis demande ist das weit?",
+                "de": "Nenne zuerst den Ort und frag dann: ist das weit?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "gehen-sie-geradeaus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bitte" },
+                { "tokenId": "t2", "text": "gehen" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "geradeaus" },
+                { "tokenId": "t5", "text": "und" },
+                { "tokenId": "t6", "text": "dann rechts." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Sie comes right after the verb gehen; then come the two steps.",
+                "fr": "Sie vient juste après le verbe gehen ; ensuite viennent les deux étapes.",
+                "de": "Sie steht direkt nach dem Verb gehen; dann kommen die zwei Schritte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "und-dann-links",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Gehen" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "rechts," },
+                { "tokenId": "t4", "text": "geradeaus" },
+                { "tokenId": "t5", "text": "und" },
+                { "tokenId": "t6", "text": "dann links." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Three steps: a comma after the first, und dann before the last.",
+                "fr": "Trois étapes : une virgule après la première, und dann avant la dernière.",
+                "de": "Drei Schritte: ein Komma nach dem ersten, und dann vor dem letzten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "in-der-naehe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Kein" },
+                { "tokenId": "t2", "text": "Problem," },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "ganz" },
+                { "tokenId": "t6", "text": "in der" },
+                { "tokenId": "t7", "text": "Nähe." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ganz stands before the fixed phrase in der Nähe.",
+                "fr": "Ganz se place devant l’expression figée in der Nähe.",
+                "de": "Ganz steht vor dem festen Ausdruck in der Nähe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "nicht-von-hier",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tut mir leid," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "bin" },
+                { "tokenId": "t4", "text": "nicht" },
+                { "tokenId": "t5", "text": "von" },
+                { "tokenId": "t6", "text": "hier." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Nicht stands before von hier.",
+                "fr": "Nicht se place devant von hier.",
+                "de": "Nicht steht vor von hier."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "wo-ist",
+              "context": { "roleId": "passant", "text": "Guten Tag! Ja, bitte?" },
+              "roleId": "touristin",
+              "options": [
+                { "optionId": "o1", "text": "Gern geschehen." },
+                { "optionId": "o2", "text": "Entschuldigung, wo ist das Museum?" },
+                { "optionId": "o3", "text": "Nein, nur fünf Minuten." },
+                { "optionId": "o4", "text": "Gehen Sie geradeaus." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ja, bitte? invites her to speak: she asks for the museum.",
+                "fr": "Ja, bitte? l’invite à parler : elle demande où est le musée.",
+                "de": "Mit Ja, bitte? wartet er auf ihre Frage: Sie fragt nach dem Museum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "ich-suche",
+              "context": { "roleId": "passant", "text": "Was suchen Sie?" },
+              "roleId": "touristin",
+              "options": [
+                { "optionId": "o1", "text": "Ich suche das Rathaus." },
+                { "optionId": "o2", "text": "Ja, das ist weit." },
+                { "optionId": "o3", "text": "Gehen Sie links." },
+                { "optionId": "o4", "text": "Nur zehn Minuten." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks what she is looking for: she names the place.",
+                "fr": "Il demande ce qu’elle cherche : elle nomme le lieu.",
+                "de": "Er fragt, was sie sucht: Sie nennt den Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "ist-das-weit",
+              "context": { "roleId": "passant", "text": "Gehen Sie geradeaus und dann rechts." },
+              "roleId": "touristin",
+              "options": [
+                { "optionId": "o1", "text": "Gern geschehen." },
+                { "optionId": "o2", "text": "Nein, nur zwei Minuten." },
+                { "optionId": "o3", "text": "Guten Tag, ich bin der Passant." },
+                { "optionId": "o4", "text": "Danke. Ist das weit?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She thanks him for the directions and asks about the distance.",
+                "fr": "Elle le remercie pour les indications et demande la distance.",
+                "de": "Sie dankt für die Wegbeschreibung und fragt nach der Entfernung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "gehen-sie-geradeaus",
+              "context": { "roleId": "touristin", "text": "Wo ist die Bank, bitte?" },
+              "roleId": "passant",
+              "options": [
+                { "optionId": "o1", "text": "Nein, danke." },
+                { "optionId": "o2", "text": "Ich suche die Post." },
+                { "optionId": "o3", "text": "Gehen Sie geradeaus und dann rechts." },
+                { "optionId": "o4", "text": "Auf Wiedersehen!" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks where the bank is: he tells her the way.",
+                "fr": "Elle demande où est la banque : il lui indique le chemin.",
+                "de": "Sie fragt nach der Bank: Er beschreibt den Weg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "und-dann-links",
+              "context": { "roleId": "touristin", "text": "Muss ich hier links gehen?" },
+              "roleId": "passant",
+              "options": [
+                { "optionId": "o1", "text": "Nein, ich suche die Kirche." },
+                { "optionId": "o2", "text": "Nein, hier rechts und dann links." },
+                { "optionId": "o3", "text": "Nein, ich habe keinen Stadtplan." },
+                { "optionId": "o4", "text": "Vielen Dank!" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He corrects the way: first right, then left.",
+                "fr": "Il corrige le chemin : d’abord à droite, puis à gauche.",
+                "de": "Er korrigiert den Weg: zuerst rechts, dann links."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "in-der-naehe",
+              "context": { "roleId": "touristin", "text": "Ist das Museum weit?" },
+              "roleId": "passant",
+              "options": [
+                { "optionId": "o1", "text": "Nein, das ist ganz in der Nähe." },
+                { "optionId": "o2", "text": "Entschuldigung, wo ist das Museum?" },
+                { "optionId": "o3", "text": "Nein, ich suche den Bahnhof." },
+                { "optionId": "o4", "text": "Vielen Dank, auf Wiedersehen!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks if it is far: he says it is very near.",
+                "fr": "Elle demande si c’est loin : il dit que c’est tout près.",
+                "de": "Sie fragt, ob es weit ist: Er sagt, es ist ganz in der Nähe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "nicht-von-hier",
+              "context": { "roleId": "touristin", "text": "Entschuldigung, wo ist die Kirche?" },
+              "roleId": "passant",
+              "options": [
+                { "optionId": "o1", "text": "Ja, das ist eine Kirche." },
+                { "optionId": "o2", "text": "Ist das weit?" },
+                { "optionId": "o3", "text": "Das weiß ich nicht. Ich bin nicht von hier." },
+                { "optionId": "o4", "text": "Vielen Dank für die Hilfe!" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He cannot help because he does not know the area.",
+                "fr": "Il ne peut pas l’aider, car il ne connaît pas le quartier.",
+                "de": "Er kann nicht helfen, denn er kennt den Ort nicht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-weg",
+              "wordId": "weg",
+              "prompt": { "en": "way, path (W…)", "fr": "chemin (W…)" },
+              "accepted": { "answers": ["der Weg"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Weg.",
+                "fr": "Nom masculin : der Weg.",
+                "de": "Maskulines Nomen: der Weg."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-stadtplan",
+              "wordId": "stadtplan",
+              "prompt": { "en": "town map (Sta…)", "fr": "plan de la ville (Sta…)" },
+              "accepted": { "answers": ["der Stadtplan", "die Stadtkarte"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Plan: der Stadtplan.",
+                "fr": "Nom masculin, comme der Plan : der Stadtplan.",
+                "de": "Maskulines Nomen, wie der Plan: der Stadtplan."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zentrum",
+              "wordId": "zentrum",
+              "prompt": { "en": "town centre (Z…)", "fr": "centre-ville (Z…)" },
+              "accepted": { "answers": ["das Zentrum"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Zentrum.",
+                "fr": "Nom neutre : das Zentrum.",
+                "de": "Neutrales Nomen: das Zentrum."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bruecke",
+              "wordId": "bruecke",
+              "prompt": { "en": "bridge", "fr": "pont" },
+              "accepted": { "answers": ["die Brücke"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Brücke, with an umlaut on the u.",
+                "fr": "Nom féminin : die Brücke, avec un umlaut (tréma) sur le u.",
+                "de": "Feminines Nomen: die Brücke, mit Umlaut."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "wo-ist",
+              "context": { "roleId": "passant", "text": "Guten Morgen!" },
+              "roleId": "touristin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung, wo" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "Zentrum?" },
+                { "tokenId": "t6", "text": "woher" },
+                { "tokenId": "t7", "text": "die" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Wo asks where a place is; woher asks where someone comes from. Zentrum is neuter: das Zentrum.",
+                "fr": "Wo demande où se trouve un lieu ; woher demande d’où vient quelqu’un. Zentrum est neutre : das Zentrum.",
+                "de": "Wo fragt nach dem Ort, woher nach der Herkunft. Zentrum ist neutral: das Zentrum."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "ich-suche",
+              "context": { "roleId": "passant", "text": "Suchen Sie etwas?" },
+              "roleId": "touristin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "suche" },
+                { "tokenId": "t3", "text": "den" },
+                { "tokenId": "t4", "text": "Bahnhof." },
+                { "tokenId": "t5", "text": "sucht" },
+                { "tokenId": "t6", "text": "der" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With ich the verb ends in -e, and der Bahnhof becomes den Bahnhof in the accusative.",
+                "fr": "Avec ich, le verbe finit en -e, et der Bahnhof devient den Bahnhof à l’accusatif.",
+                "de": "Mit ich endet das Verb auf -e, und der Bahnhof wird im Akkusativ zu den Bahnhof."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "und-dann-links",
+              "context": { "roleId": "touristin", "text": "Wo ist die Schule, bitte?" },
+              "roleId": "passant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Gehen" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "über" },
+                { "tokenId": "t4", "text": "die Brücke und dann links." },
+                { "tokenId": "t6", "text": "Geht" },
+                { "tokenId": "t7", "text": "von" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With Sie the verb is Gehen, and you go über die Brücke.",
+                "fr": "Avec Sie, le verbe est Gehen, et on va über die Brücke.",
+                "de": "Mit Sie heißt das Verb Gehen, und man geht über die Brücke."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "nicht-von-hier",
+              "context": { "roleId": "passant", "text": "Wohnen Sie hier?" },
+              "roleId": "touristin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein, ich" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "nicht" },
+                { "tokenId": "t4", "text": "von" },
+                { "tokenId": "t5", "text": "hier." },
+                { "tokenId": "t6", "text": "habe" },
+                { "tokenId": "t7", "text": "kein" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The expression uses sein (ich bin) and nicht; kein goes with a noun.",
+                "fr": "L’expression utilise sein (ich bin) et nicht ; kein accompagne un nom.",
+                "de": "Der Ausdruck hat sein (ich bin) und nicht; kein steht bei einem Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "touristin",
+                  "before": "Guten Tag!",
+                  "translation": {
+                    "en": "Hello! I’m looking for the school.",
+                    "fr": "Bonjour ! Je cherche l’école."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "ich-suche",
+                    "accepted": { "answers": ["Ich suche"] },
+                    "answerExplanation": {
+                      "en": "She says which place she wants to find: Ich suche + the place.",
+                      "fr": "Elle dit quel lieu elle veut trouver : Ich suche + le lieu.",
+                      "de": "Sie sagt, welchen Ort sie finden will: Ich suche + Ort."
+                    }
+                  },
+                  "after": "die Schule."
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "passant",
+                  "before": "Die Schule?",
+                  "translation": {
+                    "en": "The school? Go straight ahead and then right.",
+                    "fr": "L’école ? Allez tout droit et ensuite à droite."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "gehen-sie-geradeaus",
+                    "accepted": {
+                      "answers": [
+                        "Gehen Sie geradeaus",
+                        "Gehen Sie immer geradeaus",
+                        "Gehen Sie einfach geradeaus",
+                        "Sie gehen geradeaus",
+                        "Sie gehen immer geradeaus",
+                        "Sie gehen einfach geradeaus"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Formal directions with Sie: Gehen Sie geradeaus.",
+                      "fr": "Une indication polie avec Sie : Gehen Sie geradeaus.",
+                      "de": "Eine formelle Wegbeschreibung mit Sie: Gehen Sie geradeaus."
+                    }
+                  },
+                  "after": "und dann rechts. (gehen, Sie)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "touristin",
+                  "before": "Vielen Dank.",
+                  "translation": {
+                    "en": "Thank you very much. Is it far?",
+                    "fr": "Merci beaucoup. C’est loin ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "ist-das-weit",
+                    "accepted": {
+                      "answers": [
+                        "Ist das weit",
+                        "Ist das weit weg",
+                        "Ist das weit von hier",
+                        "Ist das weit weg von hier"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about the distance: Ist das weit?",
+                      "fr": "Elle demande la distance : Ist das weit?",
+                      "de": "Sie fragt nach der Entfernung: Ist das weit?"
+                    }
+                  },
+                  "after": "? (das, weit)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "passant",
+                  "before": "Nein, nur drei Minuten.",
+                  "translation": {
+                    "en": "No, only three minutes. It’s very near here.",
+                    "fr": "Non, seulement trois minutes. C’est tout près."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "in-der-naehe",
+                    "accepted": {
+                      "answers": [
+                        "Das ist ganz in der Nähe",
+                        "Das ist hier ganz in der Nähe",
+                        "Das ist ganz hier in der Nähe",
+                        "Das ist ganz in der Nähe von hier"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The school is not far: Das ist ganz in der Nähe.",
+                      "fr": "L’école n’est pas loin : Das ist ganz in der Nähe.",
+                      "de": "Die Schule ist nicht weit: Das ist ganz in der Nähe."
+                    }
+                  },
+                  "after": ". (das, ganz, Nähe)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "touristin",
+                  "before": "Und wo ist das Rathaus?",
+                  "translation": {
+                    "en": "And where is the town hall?",
+                    "fr": "Et où est la mairie ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "passant",
+                  "before": "Im Zentrum. Haben Sie einen Stadtplan?",
+                  "translation": {
+                    "en": "In the town centre. Do you have a town map?",
+                    "fr": "Au centre-ville. Vous avez un plan de la ville ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "touristin",
+                  "before": "Nein, ich habe keinen Stadtplan.",
+                  "translation": {
+                    "en": "No, I don’t have a town map. I’m not from here.",
+                    "fr": "Non, je n’ai pas de plan de la ville. Je ne suis pas d’ici."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "nicht-von-hier",
+                    "accepted": { "answers": ["Ich bin nicht von hier"] },
+                    "answerExplanation": {
+                      "en": "She does not know the area: Ich bin nicht von hier.",
+                      "fr": "Elle ne connaît pas le quartier : Ich bin nicht von hier.",
+                      "de": "Sie kennt den Ort nicht: Ich bin nicht von hier."
+                    }
+                  },
+                  "after": ". (sein, von)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "passant",
+                  "before": "Kein Problem. Das Rathaus ist dort vorne links.",
+                  "translation": {
+                    "en": "No problem. The town hall is up ahead on the left.",
+                    "fr": "Pas de problème. La mairie est là-bas devant, à gauche."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "touristin",
+                  "before": "Ah, ja! Danke für die Hilfe.",
+                  "translation": {
+                    "en": "Oh, yes! Thank you for your help.",
+                    "fr": "Ah, oui ! Merci pour votre aide."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "passant",
+                  "before": "Gern geschehen. Schönen Tag!",
+                  "translation": {
+                    "en": "You’re welcome. Have a nice day!",
+                    "fr": "Je vous en prie. Bonne journée !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

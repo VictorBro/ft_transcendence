@@ -1,0 +1,1664 @@
+{
+  "schemaVersion": 2,
+  "id": "de-solving-a-problem-when-travelling",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Problem auf Reisen lösen",
+  "objective": {
+    "en": "Describe a travel problem at a counter or reception desk, ask what you can do, and ask about solutions and waiting times.",
+    "fr": "Décrire un problème de voyage au guichet ou à la réception, demander ce que tu peux faire et te renseigner sur les solutions et les délais.",
+    "de": "Am Schalter oder an der Rezeption ein Problem auf Reisen schildern und nach Lösungen und Wartezeiten fragen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:50:49.257Z",
+    "inputHashes": {
+      "outline": "be1cec03a5ba31bc888cbbc847ea925a0b3f49dddcf70baa65ae7db2cc1c1b93",
+      "brief": "f156f5b9c166af6ec9a664a7ca60f1a7df6be286dc2e25a29989a60de67a43cf"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["gepaeckschein", "fundbuero", "umbuchung", "entschaedigung"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "koffer-fehlt",
+                "anschluss-verpasst",
+                "was-tun",
+                "nachsehen-ob",
+                "andere-moeglichkeit",
+                "wie-lange-bis",
+                "kuemmere-mich"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mitarbeiter",
+                  "text": "Guten Tag. Wie kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Hello. How can I help you?",
+                    "fr": "Bonjour. Comment puis-je vous aider ?"
+                  },
+                  "note": {
+                    "en": "A typical opening question at a counter, with the formal Ihnen.",
+                    "fr": "Une question typique au guichet, avec la forme polie Ihnen.",
+                    "de": "Eine typische erste Frage am Schalter, mit dem formellen Ihnen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "reisende",
+                  "text": "Mein Flug hatte Verspätung. Ich habe meinen Anschluss verpasst. Was kann ich jetzt tun?",
+                  "translation": {
+                    "en": "My flight was delayed. I’ve missed my connection. What can I do now?",
+                    "fr": "Mon vol avait du retard. J’ai raté ma correspondance. Qu’est-ce que je peux faire maintenant ?"
+                  },
+                  "note": {
+                    "en": "First the cause, then the problem, then the question: a clear order at a counter.",
+                    "fr": "D’abord la cause, puis le problème, puis la question : un ordre clair au guichet.",
+                    "de": "Erst die Ursache, dann das Problem, dann die Frage: So bist du am Schalter gut zu verstehen."
+                  },
+                  "expressionIds": ["anschluss-verpasst", "was-tun"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mitarbeiter",
+                  "text": "Das tut mir leid. Der nächste Flug nach Wien geht erst morgen früh.",
+                  "translation": {
+                    "en": "I’m sorry about that. The next flight to Vienna isn’t until tomorrow morning.",
+                    "fr": "Je suis désolé. Le prochain vol pour Vienne ne part que demain matin."
+                  },
+                  "note": {
+                    "en": "Erst morgen früh means that it is later than you would like.",
+                    "fr": "Erst morgen früh indique que c’est plus tard que ce qu’on voudrait.",
+                    "de": "Erst morgen früh heißt: später, als man es sich wünscht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "reisende",
+                  "text": "Das ist zu spät für mich. Gibt es eine andere Möglichkeit?",
+                  "translation": {
+                    "en": "That’s too late for me. Is there another option?",
+                    "fr": "C’est trop tard pour moi. Est-ce qu’il y a une autre possibilité ?"
+                  },
+                  "note": {
+                    "en": "She says why the solution does not suit her and asks for an alternative.",
+                    "fr": "Elle dit pourquoi la solution ne lui convient pas et demande une alternative.",
+                    "de": "Sie sagt, warum die Lösung nicht passt, und fragt nach einer Alternative."
+                  },
+                  "expressionIds": ["andere-moeglichkeit"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mitarbeiter",
+                  "text": "Ja, über München ist heute noch ein Platz frei. Die Umbuchung kostet Sie nichts.",
+                  "translation": {
+                    "en": "Yes, there is still a seat today via Munich. The change of booking won’t cost you anything.",
+                    "fr": "Oui, il reste une place aujourd’hui en passant par Munich. Le changement de réservation ne vous coûte rien."
+                  },
+                  "note": {
+                    "en": "Über München means via Munich.",
+                    "fr": "Über München signifie en passant par Munich.",
+                    "de": "Über München heißt: Man steigt unterwegs in München um."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "reisende",
+                  "text": "Wunderbar, vielen Dank!",
+                  "translation": {
+                    "en": "Wonderful, thank you very much!",
+                    "fr": "Parfait, merci beaucoup !"
+                  },
+                  "note": {
+                    "en": "She accepts the solution and flies to Vienna via Munich.",
+                    "fr": "Elle accepte la solution et part pour Vienne en passant par Munich.",
+                    "de": "Sie nimmt die Lösung an und fliegt über München nach Wien."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mitarbeiter",
+                  "text": "Guten Abend. Was ist denn passiert?",
+                  "translation": {
+                    "en": "Good evening. What has happened?",
+                    "fr": "Bonsoir. Que s’est-il passé ?"
+                  },
+                  "note": {
+                    "en": "It is now evening, at the baggage counter in Vienna. Denn makes the question friendlier.",
+                    "fr": "C’est maintenant le soir, au guichet des bagages à Vienne. Denn rend la question plus aimable.",
+                    "de": "Jetzt ist es Abend, am Gepäckschalter in Wien. Denn macht die Frage freundlicher."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "reisende",
+                  "text": "Ich komme gerade aus München. Mein Koffer ist nicht angekommen.",
+                  "translation": {
+                    "en": "I’ve just come from Munich. My suitcase hasn’t arrived.",
+                    "fr": "J’arrive de Munich. Ma valise n’est pas arrivée."
+                  },
+                  "note": {
+                    "en": "She says where she has come from, then what is missing.",
+                    "fr": "Elle dit d’où elle vient, puis ce qui manque.",
+                    "de": "Sie sagt, woher sie kommt, und dann, was fehlt."
+                  },
+                  "expressionIds": ["koffer-fehlt"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "mitarbeiter",
+                  "text": "Haben Sie Ihren Gepäckschein noch?",
+                  "translation": {
+                    "en": "Do you still have your baggage receipt?",
+                    "fr": "Avez-vous encore votre reçu de bagage ?"
+                  },
+                  "note": {
+                    "en": "The number on the receipt helps staff to find the suitcase.",
+                    "fr": "Le numéro sur le reçu aide à retrouver la valise.",
+                    "de": "Die Nummer auf dem Gepäckschein hilft bei der Suche."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "reisende",
+                  "text": "Ja, hier. Könnten Sie bitte nachsehen, ob der Koffer noch in München ist?",
+                  "translation": {
+                    "en": "Yes, here. Could you please check whether the suitcase is still in Munich?",
+                    "fr": "Oui, le voici. Pourriez-vous vérifier si la valise est encore à Munich ?"
+                  },
+                  "note": {
+                    "en": "After ob the verb is at the end: ob der Koffer noch in München ist.",
+                    "fr": "Après ob, le verbe est à la fin : ob der Koffer noch in München ist.",
+                    "de": "Nach ob steht das Verb am Ende: ob der Koffer noch in München ist."
+                  },
+                  "expressionIds": ["nachsehen-ob"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "mitarbeiter",
+                  "text": "Einen Moment. Ja, er ist noch dort. Ich kümmere mich darum.",
+                  "translation": {
+                    "en": "One moment. Yes, it’s still there. I’ll take care of it.",
+                    "fr": "Un instant. Oui, elle est encore là-bas. Je m’en occupe."
+                  },
+                  "note": {
+                    "en": "Darum refers to the whole problem with the suitcase.",
+                    "fr": "Darum renvoie à tout le problème de la valise.",
+                    "de": "Darum bezieht sich auf das ganze Problem mit dem Koffer."
+                  },
+                  "expressionIds": ["kuemmere-mich"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "reisende",
+                  "text": "Wie lange dauert es, bis ich ihn bekomme?",
+                  "translation": {
+                    "en": "How long will it take until I get it?",
+                    "fr": "Combien de temps faut-il avant que je la reçoive ?"
+                  },
+                  "note": {
+                    "en": "Ihn stands for den Koffer.",
+                    "fr": "Ihn remplace den Koffer.",
+                    "de": "Ihn steht für den Koffer."
+                  },
+                  "expressionIds": ["wie-lange-bis"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "mitarbeiter",
+                  "text": "Meistens ein bis zwei Tage. Wir bringen ihn direkt in Ihr Hotel.",
+                  "translation": {
+                    "en": "Usually one to two days. We’ll bring it straight to your hotel.",
+                    "fr": "En général, un à deux jours. Nous l’apporterons directement à votre hôtel."
+                  },
+                  "note": {
+                    "en": "Ein bis zwei Tage gives an approximate time.",
+                    "fr": "Ein bis zwei Tage donne une durée approximative.",
+                    "de": "Ein bis zwei Tage ist eine ungefähre Zeitangabe."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "reisende",
+                  "text": "Gut. Vielen Dank für Ihre Hilfe!",
+                  "translation": {
+                    "en": "Good. Thank you very much for your help!",
+                    "fr": "Bien. Merci beaucoup pour votre aide !"
+                  },
+                  "note": {
+                    "en": "A polite way to end the conversation: Danke für + accusative.",
+                    "fr": "Une façon polie de terminer la conversation : Danke für + accusatif.",
+                    "de": "So beendest du das Gespräch höflich: Danke für + Akkusativ."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "koffer-fehlt",
+                  "answerExplanation": {
+                    "en": "Der Koffer is the suitcase; ankommen means to arrive.",
+                    "fr": "Der Koffer est la valise ; ankommen signifie arriver.",
+                    "de": "So meldest du, dass dein Koffer fehlt."
+                  }
+                },
+                {
+                  "id": "anschluss-verpasst",
+                  "answerExplanation": {
+                    "en": "Der Anschluss is the connection; verpassen means to miss.",
+                    "fr": "Der Anschluss est la correspondance ; verpassen signifie rater.",
+                    "de": "Der nächste Zug, Bus oder Flug ist schon weg."
+                  }
+                },
+                {
+                  "id": "was-tun",
+                  "answerExplanation": {
+                    "en": "Asks for advice; jetzt means now.",
+                    "fr": "Pour demander conseil ; jetzt signifie maintenant.",
+                    "de": "So bittest du um Rat."
+                  }
+                },
+                {
+                  "id": "nachsehen-ob",
+                  "answerExplanation": {
+                    "en": "Nachsehen means to check; ob means whether.",
+                    "fr": "Nachsehen signifie vérifier ; ob signifie si.",
+                    "de": "So bittest du höflich darum, etwas zu prüfen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "andere-moeglichkeit",
+                  "answerExplanation": {
+                    "en": "Die Möglichkeit is the option or possibility.",
+                    "fr": "Die Möglichkeit est la possibilité.",
+                    "de": "So fragst du nach einer Alternative."
+                  }
+                },
+                {
+                  "id": "wie-lange-bis",
+                  "answerExplanation": {
+                    "en": "Dauern means to take time; bis means until.",
+                    "fr": "Dauern signifie durer ; bis signifie jusqu’à ce que.",
+                    "de": "So fragst du nach der Wartezeit."
+                  }
+                },
+                {
+                  "id": "kuemmere-mich",
+                  "answerExplanation": {
+                    "en": "Sich kümmern um means to take care of something.",
+                    "fr": "Sich kümmern um signifie s’occuper de quelque chose.",
+                    "de": "So verspricht jemand, das Problem zu lösen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "gepaeckschein",
+                  "answerExplanation": {
+                    "en": "Das Gepäck (luggage) + der Schein (slip): der Gepäckschein.",
+                    "fr": "Das Gepäck (les bagages) + der Schein (le bulletin) : der Gepäckschein.",
+                    "de": "Das Gepäck + der Schein: der Gepäckschein."
+                  }
+                },
+                {
+                  "id": "fundbuero",
+                  "answerExplanation": {
+                    "en": "Der Fund (find) + das Büro (office): das Fundbüro.",
+                    "fr": "Der Fund (la trouvaille) + das Büro (le bureau) : das Fundbüro.",
+                    "de": "Der Fund + das Büro: das Fundbüro."
+                  }
+                },
+                {
+                  "id": "umbuchung",
+                  "answerExplanation": {
+                    "en": "From umbuchen, to change a booking: die Umbuchung.",
+                    "fr": "De umbuchen, changer une réservation : die Umbuchung.",
+                    "de": "Vom Verb umbuchen: die Umbuchung."
+                  }
+                },
+                {
+                  "id": "entschaedigung",
+                  "answerExplanation": {
+                    "en": "From entschädigen, to compensate: die Entschädigung.",
+                    "fr": "De entschädigen, indemniser : die Entschädigung.",
+                    "de": "Vom Verb entschädigen: die Entschädigung."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["gepaeckschein", "fundbuero", "umbuchung", "entschaedigung"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "anschluss-verpasst",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Warum sind Sie nicht nach Köln weitergefahren?"
+              },
+              "roleId": "reisende",
+              "before": "",
+              "after": "Der Zug nach Köln war schon weg.",
+              "choiceExpressionIds": [
+                "kuemmere-mich",
+                "anschluss-verpasst",
+                "andere-moeglichkeit",
+                "was-tun"
+              ],
+              "answerExplanation": {
+                "en": "She gives the reason: the connecting train had already left.",
+                "fr": "Elle donne la raison : le train de correspondance était déjà parti.",
+                "de": "Sie nennt den Grund: Der Anschlusszug war schon abgefahren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "koffer-fehlt",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Welches Problem gibt es mit Ihrem Gepäck?"
+              },
+              "roleId": "reisende",
+              "before": "Ich warte seit einer Stunde.",
+              "after": "",
+              "choiceExpressionIds": [
+                "koffer-fehlt",
+                "anschluss-verpasst",
+                "kuemmere-mich",
+                "andere-moeglichkeit"
+              ],
+              "answerExplanation": {
+                "en": "The question is about luggage, so she says that her suitcase is missing.",
+                "fr": "La question porte sur les bagages : elle dit donc que sa valise manque.",
+                "de": "Die Frage betrifft das Gepäck, also sagt sie, dass ihr Koffer fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "was-tun",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Es tut mir leid, Ihr Flug fällt heute aus."
+              },
+              "roleId": "reisende",
+              "before": "Oh nein!",
+              "after": "Ich muss heute noch nach Zürich.",
+              "choiceExpressionIds": ["koffer-fehlt", "wie-lange-bis", "was-tun", "kuemmere-mich"],
+              "answerExplanation": {
+                "en": "She has just heard about the problem and asks for advice.",
+                "fr": "Elle vient d’apprendre le problème et demande conseil.",
+                "de": "Sie hat gerade von dem Problem erfahren und bittet um Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "nachsehen-ob",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Guten Tag, hier ist das Fundbüro. Was suchen Sie?"
+              },
+              "roleId": "reisende",
+              "before": "Meine blaue Jacke.",
+              "after": "jemand sie gestern abgegeben hat?",
+              "choiceExpressionIds": [
+                "wie-lange-bis",
+                "was-tun",
+                "andere-moeglichkeit",
+                "nachsehen-ob"
+              ],
+              "answerExplanation": {
+                "en": "She wants him to check something about yesterday, so ob fits; bis would ask about a wait that is still to come.",
+                "fr": "Elle veut qu’il vérifie quelque chose qui concerne hier : ob convient ; bis porterait sur une attente à venir.",
+                "de": "Er soll etwas prüfen, das gestern war, also passt ob; mit bis fragt sie nach einer Wartezeit, die noch kommt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "andere-moeglichkeit",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Im Zug um neun Uhr sind leider alle Plätze besetzt."
+              },
+              "roleId": "reisende",
+              "before": "Schade.",
+              "after": "Vielleicht mit dem Bus?",
+              "choiceExpressionIds": [
+                "kuemmere-mich",
+                "koffer-fehlt",
+                "andere-moeglichkeit",
+                "wie-lange-bis"
+              ],
+              "answerExplanation": {
+                "en": "The train is full, so she asks for an alternative and suggests the bus.",
+                "fr": "Le train est complet : elle demande une alternative et propose le bus.",
+                "de": "Der Zug ist voll, also fragt sie nach einer Alternative und schlägt den Bus vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "wie-lange-bis",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Wir müssen Ihr Zimmer erst noch putzen."
+              },
+              "roleId": "reisende",
+              "before": "In Ordnung.",
+              "after": "ich den Schlüssel bekomme?",
+              "choiceExpressionIds": [
+                "was-tun",
+                "wie-lange-bis",
+                "andere-moeglichkeit",
+                "koffer-fehlt"
+              ],
+              "answerExplanation": {
+                "en": "She asks about the waiting time. Bis introduces the clause with bekomme at the end.",
+                "fr": "Elle demande le temps d’attente. Bis introduit la subordonnée, avec bekomme à la fin.",
+                "de": "Sie fragt nach der Wartezeit. Bis leitet den Nebensatz mit bekomme am Ende ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "kuemmere-mich",
+              "context": {
+                "roleId": "reisende",
+                "text": "Die Heizung in meinem Zimmer funktioniert nicht."
+              },
+              "roleId": "mitarbeiter",
+              "before": "Das tut mir leid.",
+              "after": "In zehn Minuten ist jemand bei Ihnen.",
+              "choiceExpressionIds": [
+                "anschluss-verpasst",
+                "andere-moeglichkeit",
+                "koffer-fehlt",
+                "kuemmere-mich"
+              ],
+              "answerExplanation": {
+                "en": "The receptionist promises to solve the problem.",
+                "fr": "Le réceptionniste promet de régler le problème.",
+                "de": "Der Mitarbeiter an der Rezeption verspricht, das Problem zu lösen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "koffer-fehlt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mein Koffer" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "nicht" },
+                { "tokenId": "t4", "text": "angekommen," },
+                { "tokenId": "t5", "text": "aber" },
+                { "tokenId": "t6", "text": "meine Tasche" },
+                { "tokenId": "t7", "text": "ist da." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ist is in second position and the participle angekommen ends the first clause.",
+                "fr": "Ist est en deuxième position et le participe angekommen termine la première proposition.",
+                "de": "Ist steht auf Position 2, das Partizip angekommen am Ende des ersten Satzes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "anschluss-verpasst",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "habe" },
+                { "tokenId": "t3", "text": "meinen Anschluss" },
+                { "tokenId": "t4", "text": "verpasst," },
+                { "tokenId": "t5", "text": "weil" },
+                { "tokenId": "t6", "text": "mein Zug" },
+                { "tokenId": "t7", "text": "zu spät" },
+                { "tokenId": "t8", "text": "war." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The participle verpasst closes the main clause; after weil the verb war is at the end.",
+                "fr": "Le participe verpasst termine la principale ; après weil, le verbe war est à la fin.",
+                "de": "Das Partizip verpasst beendet den Hauptsatz; nach weil steht das Verb war am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "was-tun",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mein Pass" },
+                { "tokenId": "t2", "text": "ist weg." },
+                { "tokenId": "t3", "text": "Was" },
+                { "tokenId": "t4", "text": "kann" },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "jetzt" },
+                { "tokenId": "t7", "text": "tun?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t3", "t4", "t5", "t6", "t7", "t1", "t2"]
+              ],
+              "answerExplanation": {
+                "en": "The problem and the question are two separate sentences. In the question, the infinitive tun is at the end.",
+                "fr": "Le problème et la question forment deux phrases séparées. Dans la question, l’infinitif tun est à la fin.",
+                "de": "Das Problem und die Frage sind zwei getrennte Sätze. In der Frage steht der Infinitiv tun am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "nachsehen-ob",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Könnten" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "bitte" },
+                { "tokenId": "t4", "text": "nachsehen," },
+                { "tokenId": "t5", "text": "ob" },
+                { "tokenId": "t6", "text": "noch ein Zimmer" },
+                { "tokenId": "t7", "text": "frei" },
+                { "tokenId": "t8", "text": "ist?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The request starts with Könnten Sie; after ob the verb ist is at the end.",
+                "fr": "La demande commence par Könnten Sie ; après ob, le verbe ist est à la fin.",
+                "de": "Die Bitte beginnt mit Könnten Sie; nach ob steht das Verb ist am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "andere-moeglichkeit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Der Zug" },
+                { "tokenId": "t2", "text": "fällt" },
+                { "tokenId": "t3", "text": "aus." },
+                { "tokenId": "t4", "text": "Gibt" },
+                { "tokenId": "t5", "text": "es" },
+                { "tokenId": "t6", "text": "eine andere" },
+                { "tokenId": "t7", "text": "Möglichkeit?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t4", "t5", "t6", "t7", "t1", "t2", "t3"]
+              ],
+              "answerExplanation": {
+                "en": "Ausfallen is separable: fällt … aus. The question starts with the verb Gibt.",
+                "fr": "Ausfallen est séparable : fällt … aus. La question commence par le verbe Gibt.",
+                "de": "Ausfallen ist trennbar: fällt … aus. Die Frage beginnt mit dem Verb Gibt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "wie-lange-bis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "lange" },
+                { "tokenId": "t3", "text": "dauert" },
+                { "tokenId": "t4", "text": "es," },
+                { "tokenId": "t5", "text": "bis" },
+                { "tokenId": "t6", "text": "der nächste Bus" },
+                { "tokenId": "t7", "text": "kommt?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The question comes first; after bis the verb kommt is at the end.",
+                "fr": "La question vient d’abord ; après bis, le verbe kommt est à la fin.",
+                "de": "Zuerst kommt die Frage; nach bis steht das Verb kommt am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "kuemmere-mich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bitte" },
+                { "tokenId": "t2", "text": "warten" },
+                { "tokenId": "t3", "text": "Sie hier." },
+                { "tokenId": "t4", "text": "Ich" },
+                { "tokenId": "t5", "text": "kümmere" },
+                { "tokenId": "t6", "text": "mich" },
+                { "tokenId": "t7", "text": "darum." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t4", "t5", "t6", "t7", "t1", "t2", "t3"]
+              ],
+              "answerExplanation": {
+                "en": "The reflexive pronoun mich follows the verb kümmere; darum comes last.",
+                "fr": "Le pronom réfléchi mich suit le verbe kümmere ; darum vient à la fin.",
+                "de": "Das Reflexivpronomen mich folgt auf das Verb kümmere; darum steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "koffer-fehlt",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Guten Tag, Sie sind hier beim Gepäckservice. Was ist passiert?"
+              },
+              "roleId": "reisende",
+              "options": [
+                { "optionId": "o1", "text": "Das Zimmer ist im zweiten Stock." },
+                {
+                  "optionId": "o2",
+                  "text": "Mein Koffer ist nicht angekommen. Er ist groß und rot."
+                },
+                { "optionId": "o3", "text": "Ja, heute ist noch ein Platz frei." },
+                { "optionId": "o4", "text": "Gern geschehen. Gute Reise!" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "At the baggage desk she reports the missing suitcase and describes it.",
+                "fr": "Au service des bagages, elle signale la valise manquante et la décrit.",
+                "de": "Beim Gepäckservice meldet sie den fehlenden Koffer und beschreibt ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "anschluss-verpasst",
+              "context": { "roleId": "mitarbeiter", "text": "Warum sind Sie noch in Frankfurt?" },
+              "roleId": "reisende",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ich habe meinen Anschluss verpasst. Der nächste Zug fährt erst morgen."
+                },
+                { "optionId": "o2", "text": "Gibt es hier ein Zimmer mit Bad?" },
+                { "optionId": "o3", "text": "Er ist blau und ziemlich groß." },
+                { "optionId": "o4", "text": "Die Fahrkarte kostet dreißig Euro." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The question is why: the missed connection is the reason.",
+                "fr": "On demande pourquoi : la correspondance ratée est la raison.",
+                "de": "Gefragt ist der Grund: der verpasste Anschluss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "was-tun",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Ihre Reservierung kann ich leider nicht finden."
+              },
+              "roleId": "reisende",
+              "options": [
+                { "optionId": "o1", "text": "Schön, dann gehe ich gleich auf mein Zimmer." },
+                { "optionId": "o2", "text": "Ich habe den Zug noch bekommen." },
+                { "optionId": "o3", "text": "Einen Moment, ich bringe Ihnen den Schlüssel." },
+                { "optionId": "o4", "text": "Das verstehe ich nicht. Was kann ich jetzt tun?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The booking cannot be found, so she asks for advice.",
+                "fr": "La réservation est introuvable : elle demande donc conseil.",
+                "de": "Die Reservierung ist nicht zu finden, also bittet sie um Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "nachsehen-ob",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Heute Morgen sind viele Koffer aus Rom gekommen."
+              },
+              "roleId": "reisende",
+              "options": [
+                { "optionId": "o1", "text": "Könnten Sie bitte etwas langsamer fahren?" },
+                { "optionId": "o2", "text": "Ja, ich nehme das Zimmer mit Balkon." },
+                { "optionId": "o3", "text": "Könnten Sie bitte nachsehen, ob meiner dabei ist?" },
+                { "optionId": "o4", "text": "Nein, der Bus fährt nicht am Sonntag." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks him to check whether her suitcase is among them; meiner stands for mein Koffer.",
+                "fr": "Elle lui demande de vérifier si sa valise est parmi elles ; meiner remplace mein Koffer.",
+                "de": "Er soll prüfen, ob ihr Koffer dabei ist; meiner steht für mein Koffer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "andere-moeglichkeit",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Der letzte Bus zum Flughafen ist schon weg."
+              },
+              "roleId": "reisende",
+              "options": [
+                { "optionId": "o1", "text": "Schön, dann steige ich gleich ein." },
+                {
+                  "optionId": "o2",
+                  "text": "Gibt es eine andere Möglichkeit? Mein Flug geht in zwei Stunden."
+                },
+                { "optionId": "o3", "text": "Ja, das Frühstück war sehr gut." },
+                { "optionId": "o4", "text": "Mein Zimmer ist leider zu laut." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The bus has gone, so she needs another way to reach the airport.",
+                "fr": "Le bus est parti : il lui faut un autre moyen d’aller à l’aéroport.",
+                "de": "Der Bus ist weg, also braucht sie einen anderen Weg zum Flughafen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "wie-lange-bis",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Der Aufzug ist kaputt. Wir reparieren ihn gerade."
+              },
+              "roleId": "reisende",
+              "options": [
+                { "optionId": "o1", "text": "Wie lange bleiben Sie in unserem Hotel?" },
+                { "optionId": "o2", "text": "Wie viel kostet die Fahrkarte nach Bonn?" },
+                { "optionId": "o3", "text": "Wann kommt mein Zug in Köln an?" },
+                { "optionId": "o4", "text": "Wie lange dauert es, bis er wieder funktioniert?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks how long the repair will take; er stands for der Aufzug.",
+                "fr": "Elle demande combien de temps durera la réparation ; er remplace der Aufzug.",
+                "de": "Sie fragt, wie lange die Reparatur dauert; er steht für der Aufzug."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "kuemmere-mich",
+              "context": {
+                "roleId": "reisende",
+                "text": "In meinem Zimmer gibt es kein warmes Wasser."
+              },
+              "roleId": "mitarbeiter",
+              "options": [
+                { "optionId": "o1", "text": "Oh, das tut mir leid. Ich kümmere mich darum." },
+                { "optionId": "o2", "text": "Dann nehmen Sie doch den nächsten Zug." },
+                { "optionId": "o3", "text": "Schön, dass es Ihnen so gut gefällt." },
+                { "optionId": "o4", "text": "Ihr Flug geht um halb neun." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The receptionist apologises and promises to solve the problem.",
+                "fr": "Le réceptionniste s’excuse et promet de régler le problème.",
+                "de": "Der Mitarbeiter entschuldigt sich und verspricht, das Problem zu lösen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gepaeckschein",
+              "wordId": "gepaeckschein",
+              "prompt": { "en": "baggage receipt", "fr": "reçu de bagage" },
+              "accepted": {
+                "answers": [
+                  "der Gepäckschein",
+                  "der Gepäckabschnitt",
+                  "der Gepäckbeleg",
+                  "die Gepäckquittung"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine, like der Schein: der Gepäckschein.",
+                "fr": "Masculin, comme der Schein : der Gepäckschein.",
+                "de": "Maskulin wie der Schein: der Gepäckschein."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fundbuero",
+              "wordId": "fundbuero",
+              "prompt": { "en": "lost property office", "fr": "bureau des objets trouvés" },
+              "accepted": { "answers": ["das Fundbüro", "das Fundamt"] },
+              "answerExplanation": {
+                "en": "Neuter, like das Büro: das Fundbüro.",
+                "fr": "Neutre, comme das Büro : das Fundbüro.",
+                "de": "Neutral wie das Büro: das Fundbüro."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-umbuchung",
+              "wordId": "umbuchung",
+              "prompt": {
+                "en": "change of booking (Um…)",
+                "fr": "changement de réservation (Um…)"
+              },
+              "accepted": { "answers": ["die Umbuchung"] },
+              "answerExplanation": {
+                "en": "Feminine because of -ung: die Umbuchung.",
+                "fr": "Féminin à cause de -ung : die Umbuchung.",
+                "de": "Feminin wegen der Endung -ung: die Umbuchung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-entschaedigung",
+              "wordId": "entschaedigung",
+              "prompt": { "en": "compensation (Ent…)", "fr": "indemnisation (Ent…)" },
+              "accepted": { "answers": ["die Entschädigung"] },
+              "answerExplanation": {
+                "en": "Feminine because of -ung: die Entschädigung.",
+                "fr": "Féminin à cause de -ung : die Entschädigung.",
+                "de": "Feminin wegen der Endung -ung: die Entschädigung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "koffer-fehlt",
+              "context": { "roleId": "mitarbeiter", "text": "Fehlt etwas von Ihrem Gepäck?" },
+              "roleId": "reisende",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja, mein" },
+                { "tokenId": "t2", "text": "Koffer" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "nicht angekommen." },
+                { "tokenId": "t5", "text": "hat" },
+                { "tokenId": "t6", "text": "Ja, meinen" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ankommen takes sein in the perfect, and the subject is in the nominative: mein Koffer.",
+                "fr": "Ankommen prend sein au parfait, et le sujet est au nominatif : mein Koffer.",
+                "de": "Ankommen bildet das Perfekt mit sein, und das Subjekt steht im Nominativ: mein Koffer."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "nachsehen-ob",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Ihr Zug nach Mannheim hat heute Verspätung."
+              },
+              "roleId": "reisende",
+              "tokens": [
+                { "tokenId": "t1", "text": "Könnten Sie" },
+                { "tokenId": "t2", "text": "bitte nachsehen," },
+                { "tokenId": "t3", "text": "ob ich" },
+                { "tokenId": "t4", "text": "meinen Anschluss" },
+                { "tokenId": "t5", "text": "noch bekomme?" },
+                { "tokenId": "t6", "text": "dass ich" },
+                { "tokenId": "t7", "text": "mein Anschluss" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "An open question needs ob, not dass; bekommen takes the accusative: meinen Anschluss.",
+                "fr": "Une question ouverte demande ob, pas dass ; bekommen prend l’accusatif : meinen Anschluss.",
+                "de": "Bei einer offenen Frage steht ob, nicht dass; bekommen braucht den Akkusativ: meinen Anschluss."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "wie-lange-bis",
+              "context": { "roleId": "mitarbeiter", "text": "Ihre Tasche ist noch in Hamburg." },
+              "roleId": "reisende",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie lange" },
+                { "tokenId": "t2", "text": "dauert" },
+                { "tokenId": "t3", "text": "es, bis" },
+                { "tokenId": "t4", "text": "sie" },
+                { "tokenId": "t5", "text": "hier ist?" },
+                { "tokenId": "t6", "text": "er" },
+                { "tokenId": "t7", "text": "ist hier?" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Die Tasche is feminine, so the pronoun is sie; after bis the verb ist is at the end.",
+                "fr": "Die Tasche est féminin, donc le pronom est sie ; après bis, le verbe ist est à la fin.",
+                "de": "Die Tasche ist feminin, also heißt das Pronomen sie; nach bis steht das Verb ist am Ende."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "kuemmere-mich",
+              "context": {
+                "roleId": "reisende",
+                "text": "Das Fenster in meinem Zimmer geht nicht zu."
+              },
+              "roleId": "mitarbeiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Kein Problem, ich" },
+                { "tokenId": "t2", "text": "kümmere" },
+                { "tokenId": "t3", "text": "mich" },
+                { "tokenId": "t4", "text": "darum." },
+                { "tokenId": "t5", "text": "mir" },
+                { "tokenId": "t6", "text": "dafür." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The verb is sich kümmern um: accusative mich, and um gives darum.",
+                "fr": "Le verbe est sich kümmern um : mich à l’accusatif, et um donne darum.",
+                "de": "Das Verb heißt sich kümmern um: mich im Akkusativ, und aus um wird darum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "mitarbeiter",
+                  "before": "Guten Abend. Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Good evening. What can I do for you?",
+                    "fr": "Bonsoir. Que puis-je faire pour vous ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "reisende",
+                  "before": "Mein Zug aus Berlin hatte Verspätung.",
+                  "translation": {
+                    "en": "My train from Berlin was delayed. I’ve missed my connection.",
+                    "fr": "Mon train de Berlin avait du retard. J’ai raté ma correspondance."
+                  },
+                  "gap": {
+                    "gapId": "gap-anschluss",
+                    "expressionId": "anschluss-verpasst",
+                    "accepted": {
+                      "answers": [
+                        "Ich habe meinen Anschluss verpasst",
+                        "Ich habe meinen Anschlusszug verpasst",
+                        "Ich habe den Anschluss verpasst",
+                        "Ich habe den Anschlusszug verpasst",
+                        "Ich habe meine Verbindung verpasst"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She describes the problem: Ich habe meinen Anschluss verpasst.",
+                      "fr": "Elle décrit le problème : Ich habe meinen Anschluss verpasst.",
+                      "de": "Sie schildert das Problem: Ich habe meinen Anschluss verpasst."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "mitarbeiter",
+                  "before": "Das tut mir leid. Der letzte Zug nach Basel ist schon weg.",
+                  "translation": {
+                    "en": "I’m sorry about that. The last train to Basel has already gone.",
+                    "fr": "Je suis désolé. Le dernier train pour Bâle est déjà parti."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "reisende",
+                  "before": "Oh nein!",
+                  "translation": {
+                    "en": "Oh no! What can I do now?",
+                    "fr": "Oh non ! Qu’est-ce que je peux faire maintenant ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-was-tun",
+                    "expressionId": "was-tun",
+                    "accepted": {
+                      "answers": [
+                        "Was kann ich jetzt tun",
+                        "Was kann ich jetzt machen",
+                        "Was kann ich nun tun",
+                        "Was kann ich nun machen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for advice: Was kann ich jetzt tun?",
+                      "fr": "Elle demande conseil : Was kann ich jetzt tun?",
+                      "de": "Sie bittet um Rat: Was kann ich jetzt tun?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "mitarbeiter",
+                  "before": "Sie können morgen um sechs Uhr fahren.",
+                  "translation": {
+                    "en": "You can travel at six o’clock tomorrow.",
+                    "fr": "Vous pouvez partir demain à six heures."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "reisende",
+                  "before": "Das ist zu spät, ich muss morgen früh arbeiten.",
+                  "translation": {
+                    "en": "That’s too late, I have to work tomorrow morning. Is there another option?",
+                    "fr": "C’est trop tard, je dois travailler demain matin. Est-ce qu’il y a une autre possibilité ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-moeglichkeit",
+                    "expressionId": "andere-moeglichkeit",
+                    "accepted": {
+                      "answers": [
+                        "Gibt es eine andere Möglichkeit",
+                        "Gibt es noch eine andere Möglichkeit",
+                        "Gibt es eine weitere Möglichkeit",
+                        "Gibt es noch eine Möglichkeit",
+                        "Gibt es eine andere Option",
+                        "Gibt es noch eine andere Option"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for an alternative: Gibt es eine andere Möglichkeit?",
+                      "fr": "Elle demande une alternative : Gibt es eine andere Möglichkeit?",
+                      "de": "Sie fragt nach einer Alternative: Gibt es eine andere Möglichkeit?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "mitarbeiter",
+                  "before": "Ja, um 23 Uhr fährt ein Nachtbus. Soll ich Ihnen einen Platz reservieren?",
+                  "translation": {
+                    "en": "Yes, there’s a night bus at 11 p.m. Shall I reserve a seat for you?",
+                    "fr": "Oui, il y a un bus de nuit à 23 heures. Voulez-vous que je vous réserve une place ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "reisende",
+                  "before": "Ja, bitte. Und noch ein Problem: Meine Tasche ist noch im Zug aus Berlin!",
+                  "translation": {
+                    "en": "Yes, please. And another problem: my bag is still on the train from Berlin!",
+                    "fr": "Oui, s’il vous plaît. Et encore un problème : mon sac est resté dans le train de Berlin !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "mitarbeiter",
+                  "before": "Keine Sorge.",
+                  "translation": {
+                    "en": "Don’t worry. I’ll take care of it.",
+                    "fr": "Ne vous inquiétez pas. Je m’en occupe."
+                  },
+                  "gap": {
+                    "gapId": "gap-kuemmern",
+                    "expressionId": "kuemmere-mich",
+                    "accepted": {
+                      "answers": [
+                        "Ich kümmere mich darum",
+                        "Ich kümmere mich drum",
+                        "Ich werde mich darum kümmern",
+                        "Ich werde mich drum kümmern",
+                        "Darum kümmere ich mich",
+                        "Ich kümmere mich um sie",
+                        "Ich kümmere mich um die Tasche"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He promises help: Ich kümmere mich darum.",
+                      "fr": "Il promet son aide : Ich kümmere mich darum.",
+                      "de": "Er verspricht Hilfe: Ich kümmere mich darum."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "reisende",
+                  "before": "Danke. Wann bekomme ich sie zurück?",
+                  "translation": {
+                    "en": "Thank you. When will I get it back?",
+                    "fr": "Merci. Quand est-ce que je le récupérerai ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "mitarbeiter",
+                  "before": "Das Fundbüro ruft Sie morgen an.",
+                  "translation": {
+                    "en": "The lost property office will call you tomorrow.",
+                    "fr": "Le bureau des objets trouvés vous appellera demain."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "reisende",
+                  "before": "Vielen Dank und einen schönen Abend!",
+                  "translation": {
+                    "en": "Thank you very much, and have a nice evening!",
+                    "fr": "Merci beaucoup et bonne soirée !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "id": "en-order-of-adjectives",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Order of adjectives: a lovely old wooden table",
+  "objective": {
+    "en": "Put two or three adjectives before a noun in the usual order: opinion, size, age, colour, origin, material.",
+    "fr": "Placer deux ou trois adjectifs devant un nom dans l’ordre habituel : opinion, taille, âge, couleur, origine, matière.",
+    "de": "Zwei oder drei Adjektive in der üblichen Reihenfolge vor ein Nomen stellen: Meinung, Größe, Alter, Farbe, Herkunft, Material."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:45:01.075Z",
+    "inputHashes": { "outline": "b4a3592c611e77bc0032799a5356a616c3242c55dbde16a478a8583975ecbdb8" }
+  },
+  "kind": "grammar",
+  "topic": "adjectives",
+  "scopeBoundaries": {
+    "en": "Covers two or three adjectives of different types before a noun. Leaves out shape and purpose, two adjectives of the same type, and adjectives after be.",
+    "fr": "Couvre deux ou trois adjectifs de types différents devant un nom. Exclut la forme et l’usage, deux adjectifs du même type et les adjectifs après be.",
+    "de": "Behandelt zwei oder drei Adjektive verschiedener Art vor einem Nomen. Nicht behandelt: Form und Zweck, zwei Adjektive derselben Art und Adjektive nach be."
+  },
+  "prerequisites": [
+    {
+      "en": "Adjectives before a noun: a red bag",
+      "fr": "L’adjectif devant le nom : a red bag",
+      "de": "Adjektive vor dem Nomen: a red bag"
+    },
+    {
+      "en": "Common words for opinions, sizes, colours, nationalities and materials",
+      "fr": "Les mots courants pour les opinions, les tailles, les couleurs, les nationalités et les matières",
+      "de": "Häufige Wörter für Meinungen, Größen, Farben, Nationalitäten und Materialien"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-opinion-first",
+      "summary": {
+        "en": "An opinion adjective goes before the facts: a beautiful old house.",
+        "fr": "L’adjectif d’opinion se place avant les faits : a beautiful old house.",
+        "de": "Ein Adjektiv der Meinung steht vor den Fakten: a beautiful old house."
+      }
+    },
+    {
+      "id": "rule-size-age-colour",
+      "summary": {
+        "en": "Size goes before age, and age before colour: a small old red car.",
+        "fr": "La taille précède l’âge, et l’âge précède la couleur : a small old red car.",
+        "de": "Größe steht vor Alter und Alter vor Farbe: a small old red car."
+      }
+    },
+    {
+      "id": "rule-origin-material",
+      "summary": {
+        "en": "Origin and then material come after colour, close to the noun: black Italian leather shoes.",
+        "fr": "L’origine, puis la matière viennent après la couleur, près du nom : black Italian leather shoes.",
+        "de": "Herkunft und dann Material stehen nach der Farbe, nahe am Nomen: black Italian leather shoes."
+      }
+    },
+    {
+      "id": "rule-full-order",
+      "summary": {
+        "en": "Leave out the types you don't need, but keep the order: opinion, size, age, colour, origin, material.",
+        "fr": "Laisse de côté les types inutiles, mais garde l’ordre : opinion, taille, âge, couleur, origine, matière.",
+        "de": "Lass weg, was du nicht brauchst, aber behalte die Reihenfolge: Meinung, Größe, Alter, Farbe, Herkunft, Material."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-opinion-facts",
+      "title": {
+        "en": "Opinion first, then size, age and colour",
+        "fr": "D’abord l’opinion, puis la taille, l’âge et la couleur",
+        "de": "Zuerst die Meinung, dann Größe, Alter und Farbe"
+      },
+      "ruleIds": ["rule-opinion-first", "rule-size-age-colour"],
+      "explanationPlan": {
+        "en": "Show that opinion goes before facts, then give the order size, age, colour. Mention that and is not normally used between different types and that a or an depends on the next word.",
+        "fr": "Montrer que l’opinion précède les faits, puis donner l’ordre taille, âge, couleur. Signaler qu’on ne met normalement pas and entre des types différents et que a ou an dépend du mot suivant.",
+        "de": "Zeigen, dass die Meinung vor den Fakten steht, dann die Reihenfolge Größe, Alter, Farbe nennen. Erwähnen, dass zwischen verschiedenen Arten normalerweise kein and steht und dass a oder an vom nächsten Wort abhängt."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "They bought a beautiful old house.",
+          "translation": {
+            "fr": "Ils ont acheté une belle maison ancienne.",
+            "de": "Sie haben ein schönes altes Haus gekauft."
+          }
+        },
+        {
+          "text": "I got a nice long red scarf.",
+          "translation": {
+            "fr": "J’ai reçu une jolie longue écharpe rouge.",
+            "de": "Ich habe einen schönen langen roten Schal bekommen."
+          }
+        },
+        {
+          "text": "She has a small white cat.",
+          "translation": {
+            "fr": "Elle a un petit chat blanc.",
+            "de": "Sie hat eine kleine weiße Katze."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the fact before the opinion: a beautiful old house, not an old beautiful house.",
+          "fr": "Ne mets pas le fait avant l’opinion : a beautiful old house, et non an old beautiful house.",
+          "de": "Stell die Tatsache nicht vor die Meinung: a beautiful old house, nicht an old beautiful house."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-facts-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-opinion-first", "rule-size-age-colour"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-facts-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-opinion-first", "rule-size-age-colour"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-facts-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-opinion-first", "rule-size-age-colour"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-origin-material",
+      "title": {
+        "en": "Origin, material and the whole order",
+        "fr": "L’origine, la matière et l’ordre complet",
+        "de": "Herkunft, Material und die ganze Reihenfolge"
+      },
+      "ruleIds": ["rule-origin-material", "rule-full-order"],
+      "explanationPlan": {
+        "en": "Add origin and material after colour, with material next to the noun. Then show the whole order and explain that types can be left out but the order stays.",
+        "fr": "Ajouter l’origine et la matière après la couleur, la matière juste devant le nom. Montrer ensuite l’ordre complet et expliquer qu’on peut omettre des types, mais que l’ordre reste.",
+        "de": "Herkunft und Material nach der Farbe ergänzen, das Material direkt vor dem Nomen. Dann die ganze Reihenfolge zeigen und erklären, dass man Arten weglassen kann, die Reihenfolge aber bleibt."
+      },
+      "explanationDurationS": 135,
+      "examples": [
+        {
+          "text": "I need a small black leather bag.",
+          "translation": {
+            "fr": "J’ai besoin d’un petit sac en cuir noir.",
+            "de": "Ich brauche eine kleine schwarze Ledertasche."
+          }
+        },
+        {
+          "text": "We have a lovely old wooden table.",
+          "translation": {
+            "fr": "Nous avons une jolie vieille table en bois.",
+            "de": "Wir haben einen schönen alten Holztisch."
+          }
+        },
+        {
+          "text": "He wears black Italian shoes.",
+          "translation": {
+            "fr": "Il porte des chaussures italiennes noires.",
+            "de": "Er trägt schwarze italienische Schuhe."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the material before the colour: a black leather bag, not a leather black bag.",
+          "fr": "Ne mets pas la matière avant la couleur : a black leather bag, et non a leather black bag.",
+          "de": "Stell das Material nicht vor die Farbe: a black leather bag, nicht a leather black bag."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-full-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-origin-material", "rule-full-order"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-full-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-origin-material", "rule-full-order"],
+          "estimatedDurationS": 120
+        },
+        {
+          "id": "ex-full-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-origin-material", "rule-full-order"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-full-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-origin-material", "rule-full-order"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-two",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-opinion-first", "rule-size-age-colour", "rule-origin-material"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": [
+          "rule-opinion-first",
+          "rule-size-age-colour",
+          "rule-origin-material",
+          "rule-full-order"
+        ],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-three",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": [
+          "rule-opinion-first",
+          "rule-size-age-colour",
+          "rule-origin-material",
+          "rule-full-order"
+        ],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

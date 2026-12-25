@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "id": "en-headers-and-tails",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "My sister, she's a nurse: headers and tails in speech",
+  "objective": {
+    "en": "Announce a topic with a header and round off a comment with a tail, as people do in informal speech.",
+    "fr": "Annoncer un thème avec un header et compléter un commentaire avec un tail, comme on le fait à l'oral familier.",
+    "de": "Ein Thema mit einem Header ankündigen und einen Kommentar mit einem Tail abrunden, wie man es in der Umgangssprache tut."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:57:43.239Z",
+    "inputHashes": { "outline": "2c2adac9872f2b75f9f850db6babc91d488f15f19c05717295d791180c5a3657" }
+  },
+  "kind": "grammar",
+  "topic": "information_structure_and_pragmatics",
+  "scopeBoundaries": {
+    "en": "Covers headers picked up by a pronoun or possessive, noun phrase tails, and tails with an auxiliary. Excludes fronting without a pronoun, cleft sentences and question tags, except as a contrast.",
+    "fr": "Couvre les headers repris par un pronom ou un possessif, les tails nominaux et les tails avec auxiliaire. Exclut l'antéposition sans pronom, les phrases clivées et les question tags, sauf comme contraste.",
+    "de": "Behandelt Header, die ein Pronomen oder Possessivum wieder aufnimmt, Tails aus einer Nominalgruppe und Tails mit Hilfsverb. Ausgeschlossen, außer als Kontrast: Voranstellung ohne Pronomen, Spaltsätze und Question Tags."
+  },
+  "prerequisites": [
+    {
+      "en": "Fronting for focus: That I can't accept",
+      "fr": "L'antéposition pour la mise en relief : That I can't accept",
+      "de": "Voranstellung zur Hervorhebung: That I can't accept"
+    },
+    {
+      "en": "Auxiliaries in question tags: isn't it? can't she?",
+      "fr": "Les auxiliaires dans les question tags : isn't it? can't she?",
+      "de": "Hilfsverben in Question Tags: isn't it? can't she?"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-header-subject",
+      "summary": {
+        "en": "A header names the topic first; a matching subject pronoun then starts the comment: My sister, she's a nurse.",
+        "fr": "Un header nomme d'abord le thème ; un pronom sujet qui s'accorde ouvre ensuite le commentaire : My sister, she's a nurse.",
+        "de": "Ein Header nennt zuerst das Thema; dann leitet ein passendes Subjektpronomen den Kommentar ein: My sister, she's a nurse."
+      }
+    },
+    {
+      "id": "rule-header-other",
+      "summary": {
+        "en": "The header can also be picked up by an object pronoun or a possessive, and a question can follow it: That new café, have you tried it?",
+        "fr": "Le header peut aussi être repris par un pronom objet ou un possessif, et une question peut le suivre : That new café, have you tried it?",
+        "de": "Auch ein Objektpronomen oder ein Possessivum kann den Header aufnehmen, und eine Frage kann folgen: That new café, have you tried it?"
+      }
+    },
+    {
+      "id": "rule-tail-noun",
+      "summary": {
+        "en": "A tail comes last and says who or what the pronoun meant: It's lovely, that place.",
+        "fr": "Un tail vient à la fin et précise de qui ou de quoi parlait le pronom : It's lovely, that place.",
+        "de": "Ein Tail steht am Ende und sagt, wen oder was das Pronomen meinte: It's lovely, that place."
+      }
+    },
+    {
+      "id": "rule-tail-auxiliary",
+      "summary": {
+        "en": "A tail can repeat the auxiliary, or use a form of do when there is none: She can talk, your aunt can.",
+        "fr": "Un tail peut répéter l'auxiliaire, ou employer une forme de do s'il n'y en a pas : She can talk, your aunt can.",
+        "de": "Ein Tail kann das Hilfsverb wiederholen oder, wenn keines da ist, eine Form von do verwenden: She can talk, your aunt can."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-headers",
+      "title": {
+        "en": "Headers: topic first",
+        "fr": "Les headers : le thème d'abord",
+        "de": "Header: zuerst das Thema"
+      },
+      "ruleIds": ["rule-header-subject", "rule-header-other"],
+      "explanationPlan": {
+        "en": "Show how a header sets the topic before the clause, how a pronoun or possessive picks it up, and how a question can follow. Contrast with fronting and with careful writing.",
+        "fr": "Montrer comment un header pose le thème avant la phrase, comment un pronom ou un possessif le reprend, et comment une question peut suivre. Contraster avec l'antéposition et avec l'écrit soigné.",
+        "de": "Zeigen, wie ein Header das Thema vor den Satz stellt, wie ein Pronomen oder Possessivum es aufnimmt und wie eine Frage folgen kann. Abgrenzung zur Voranstellung und zum sorgfältigen Schreiben."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "My sister, she's a nurse.",
+          "translation": {
+            "fr": "Ma sœur, elle est infirmière.",
+            "de": "Meine Schwester, die ist Krankenschwester."
+          }
+        },
+        {
+          "text": "That new café, have you tried it?",
+          "translation": {
+            "fr": "Ce nouveau café, tu l'as essayé ?",
+            "de": "Dieses neue Café, hast du das schon ausprobiert?"
+          }
+        },
+        {
+          "text": "My neighbour, his car's been stolen.",
+          "translation": {
+            "fr": "Mon voisin, sa voiture a été volée.",
+            "de": "Mein Nachbar, dem ist das Auto gestohlen worden."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not leave out the pronoun after a header: My sister, she's a nurse, not My sister, is a nurse.",
+          "fr": "N'oublie pas le pronom après un header : My sister, she's a nurse, et non My sister, is a nurse.",
+          "de": "Lass nach einem Header das Pronomen nicht weg: My sister, she's a nurse, nicht My sister, is a nurse."
+        },
+        {
+          "en": "Avoid headers in formal writing: write My sister is a nurse.",
+          "fr": "Évite les headers à l'écrit soutenu : écris My sister is a nurse.",
+          "de": "Vermeide Header in formellen Texten: Schreib My sister is a nurse."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-head-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-header-subject", "rule-header-other"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-head-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-header-subject", "rule-header-other"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-head-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-header-subject", "rule-header-other"],
+          "estimatedDurationS": 120
+        }
+      ]
+    },
+    {
+      "id": "block-tails",
+      "title": {
+        "en": "Tails: the comment first",
+        "fr": "Les tails : le commentaire d'abord",
+        "de": "Tails: zuerst der Kommentar"
+      },
+      "ruleIds": ["rule-tail-noun", "rule-tail-auxiliary"],
+      "explanationPlan": {
+        "en": "Show how a tail names the referent after the comment, how the pronoun and the tail agree, and how an auxiliary can be added. Contrast with question tags.",
+        "fr": "Montrer comment un tail nomme la personne ou la chose après le commentaire, comment le pronom et le tail s'accordent, et comment ajouter un auxiliaire. Contraster avec les question tags.",
+        "de": "Zeigen, wie ein Tail nach dem Kommentar die Person oder Sache nennt, wie Pronomen und Tail übereinstimmen und wie ein Hilfsverb dazukommen kann. Abgrenzung zu Question Tags."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "It's lovely, that place.",
+          "translation": {
+            "fr": "C'est charmant, cet endroit.",
+            "de": "Der ist richtig schön, dieser Ort."
+          }
+        },
+        {
+          "text": "They're hopeless, those trains.",
+          "translation": {
+            "fr": "Ils sont lamentables, ces trains.",
+            "de": "Die sind eine Katastrophe, diese Züge."
+          }
+        },
+        {
+          "text": "She can talk, your aunt can.",
+          "translation": {
+            "fr": "Qu'est-ce qu'elle peut parler, ta tante !",
+            "de": "Die kann vielleicht reden, deine Tante!"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The pronoun must match the tail: They're hopeless, those trains, not It's hopeless, those trains.",
+          "fr": "Le pronom doit s'accorder avec le tail : They're hopeless, those trains, et non It's hopeless, those trains.",
+          "de": "Das Pronomen muss zum Tail passen: They're hopeless, those trains, nicht It's hopeless, those trains."
+        },
+        {
+          "en": "A tail is not a question tag: after a positive comment its auxiliary stays positive.",
+          "fr": "Un tail n'est pas un question tag : après un commentaire affirmatif, son auxiliaire reste affirmatif.",
+          "de": "Ein Tail ist kein Question Tag: Nach einem bejahten Kommentar bleibt sein Hilfsverb bejaht."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-tail-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-tail-noun", "rule-tail-auxiliary"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-tail-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-tail-noun", "rule-tail-auxiliary"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-tail-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-tail-noun"],
+          "estimatedDurationS": 120
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-headers",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-header-subject", "rule-header-other"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-tails",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-tail-noun", "rule-tail-auxiliary"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-header-subject", "rule-header-other", "rule-tail-noun"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 2,
+  "id": "en-few-or-a-few-little-or-a-little",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Few or a few, little or a little",
+  "objective": {
+    "en": "Tell a few and a little (some, enough) from few and little (almost none, not enough), and use them after very, so, too and only.",
+    "fr": "Distinguer a few et a little (quelques, un peu de) de few et little (presque pas, pas assez), et les employer après very, so, too et only.",
+    "de": "A few und a little (einige, etwas) von few und little (fast keine, zu wenig) unterscheiden und nach very, so, too und only verwenden."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:24:37.528Z",
+    "inputHashes": { "outline": "77a85d0b7b64098397b7cbe78cac0ccd946b41b2f7a0ba02f58def223e10aa18" }
+  },
+  "kind": "grammar",
+  "topic": "comparison_and_quantity",
+  "scopeBoundaries": {
+    "en": "Covers few, a few, little and a little before nouns, and their use after very, so, too and only. Excludes quite a few, fewer and less, few of, and little as an adjective or adverb.",
+    "fr": "Couvre few, a few, little et a little devant un nom, et leur emploi après very, so, too et only. Exclut quite a few, fewer et less, few of, ainsi que little adjectif ou adverbe.",
+    "de": "Behandelt few, a few, little und a little vor Nomen sowie ihren Gebrauch nach very, so, too und only. Nicht behandelt werden quite a few, fewer und less, few of sowie little als Adjektiv oder Adverb."
+  },
+  "prerequisites": [
+    {
+      "en": "Countable and uncountable nouns",
+      "fr": "Les noms dénombrables et indénombrables",
+      "de": "Zählbare und nicht zählbare Nomen"
+    },
+    {
+      "en": "Much, many, too much, too many and enough",
+      "fr": "Much, many, too much, too many et enough",
+      "de": "Much, many, too much, too many und enough"
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-noun",
+      "summary": {
+        "en": "Few and a few go with plural nouns; little and a little go with uncountable nouns.",
+        "fr": "Few et a few s'emploient avec un nom pluriel ; little et a little avec un nom indénombrable.",
+        "de": "Few und a few stehen bei Nomen im Plural, little und a little bei nicht zählbaren Nomen."
+      }
+    },
+    {
+      "id": "r-some",
+      "summary": {
+        "en": "A few and a little are positive: some, often enough.",
+        "fr": "A few et a little ont un sens positif : quelques, un peu de, souvent assez.",
+        "de": "A few und a little sind positiv: einige, etwas, oft genug."
+      }
+    },
+    {
+      "id": "r-almost-none",
+      "summary": {
+        "en": "Few and little are negative: almost none, not enough.",
+        "fr": "Few et little ont un sens négatif : presque pas, pas assez.",
+        "de": "Few und little sind negativ: fast keine, fast nichts, nicht genug."
+      }
+    },
+    {
+      "id": "r-emphasis",
+      "summary": {
+        "en": "Very, so and too go before few and little; only goes before a few and a little.",
+        "fr": "Very, so et too se placent devant few et little ; only se place devant a few et a little.",
+        "de": "Very, so und too stehen vor few und little; only steht vor a few und a little."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-meaning",
+      "title": {
+        "en": "Some or almost none?",
+        "fr": "Un peu ou presque pas ?",
+        "de": "Etwas oder fast nichts?"
+      },
+      "ruleIds": ["r-noun", "r-some", "r-almost-none"],
+      "explanationPlan": {
+        "en": "Recall which form goes with plural and which with uncountable nouns. Then show how the word a changes the meaning from almost none to some, with sentences whose second half makes the meaning clear.",
+        "fr": "Rappeler quelle forme va avec un nom pluriel et laquelle va avec un nom indénombrable. Montrer ensuite comment le mot a fait passer le sens de presque pas à un peu, avec des phrases dont la suite éclaire le sens.",
+        "de": "Wiederholen, welche Form bei Nomen im Plural und welche bei nicht zählbaren Nomen steht. Dann zeigen, wie das Wort a die Bedeutung von fast nichts zu etwas ändert, mit Sätzen, deren zweiter Teil die Bedeutung klar macht."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "We've got a little time, so let's stop for coffee.",
+          "translation": {
+            "fr": "On a un peu de temps, alors arrêtons-nous prendre un café.",
+            "de": "Wir haben ein bisschen Zeit, also lass uns einen Kaffee trinken gehen."
+          }
+        },
+        {
+          "text": "Few people came, so the party was quiet.",
+          "translation": {
+            "fr": "Peu de gens sont venus, alors la fête a été calme.",
+            "de": "Es kamen nur wenige Leute, deshalb war die Party ruhig."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Leaving out a changes the message: I have few friends sounds sad, I have a few friends does not.",
+          "fr": "Oublier a change le message : I have few friends paraît triste, I have a few friends non.",
+          "de": "Ohne a ändert sich die Aussage: I have few friends klingt traurig, I have a few friends nicht."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-meaning-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["r-noun", "r-some", "r-almost-none"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-noun-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["r-noun"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-meaning-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["r-noun", "r-some", "r-almost-none"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-emphasis",
+      "title": {
+        "en": "Very few, only a few",
+        "fr": "Very few, only a few",
+        "de": "Very few, only a few"
+      },
+      "ruleIds": ["r-emphasis"],
+      "explanationPlan": {
+        "en": "Show that very, so and too combine with few and little, while only combines with a few and a little. Add that few and little alone can sound formal and give the everyday alternatives.",
+        "fr": "Montrer que very, so et too se combinent avec few et little, alors que only se combine avec a few et a little. Ajouter que few et little seuls peuvent paraître soutenus et donner les tournures courantes.",
+        "de": "Zeigen, dass very, so und too mit few und little stehen, only dagegen mit a few und a little. Ergänzen, dass few und little allein formell klingen können, und die Alternativen der Alltagssprache nennen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Very few people know the answer.",
+          "translation": {
+            "fr": "Très peu de gens connaissent la réponse.",
+            "de": "Sehr wenige Leute kennen die Antwort."
+          }
+        },
+        {
+          "text": "We've only got a few minutes.",
+          "translation": {
+            "fr": "Nous n'avons que quelques minutes.",
+            "de": "Wir haben nur ein paar Minuten."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not drop a after only: only a few seats, not only few seats.",
+          "fr": "N'oublie pas a après only : only a few seats, et non only few seats.",
+          "de": "Lass a nach only nicht weg: only a few seats, nicht only few seats."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-emphasis-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["r-emphasis"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-emphasis-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["r-emphasis"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-emphasis-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["r-emphasis"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-meaning",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["r-noun", "r-some", "r-almost-none"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-emphasis",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["r-emphasis"],
+        "estimatedDurationS": 70,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["r-emphasis"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

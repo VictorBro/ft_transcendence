@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "id": "en-taking-a-phone-message",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Taking a phone message",
+  "objective": {
+    "en": "Answer the phone for a colleague, say she is not there, take a simple message and pass it on.",
+    "fr": "Répondre au téléphone pour une collègue, dire qu’elle n’est pas là, prendre un message simple et le transmettre.",
+    "de": "Für eine Kollegin ans Telefon gehen, sagen, dass sie nicht da ist, eine einfache Nachricht aufnehmen und weitergeben."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:43:17.397Z",
+    "inputHashes": { "outline": "cc36a3e6cab32660b51c35e65d73ac0a49bcddd9a35f0e76ca1b487a37edfee5" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "Ben answers the phone at work for his colleague Anna. He takes a message and gives it to Anna when she calls.",
+    "fr": "Au travail, Ben répond au téléphone pour sa collègue Anna. Il prend un message et le transmet à Anna quand elle appelle.",
+    "de": "Ben geht bei der Arbeit für seine Kollegin Anna ans Telefon. Er nimmt eine Nachricht auf und gibt sie an Anna weiter, als sie anruft."
+  },
+  "coverageNotes": {
+    "en": "Saying a colleague is away (I’m afraid she’s not here.), taking the message (Can I take a message?, Who’s calling?), offering a call back (Can she call you back?), promising to pass the message on (I’ll give her the message.) and passing it on (Sam called about …). The caller is first Sam, then Anna, who phones the office for her messages.",
+    "fr": "Dire qu’une collègue est absente (I’m afraid she’s not here.), prendre le message (Can I take a message?, Who’s calling?), proposer de rappeler (Can she call you back?), promettre de transmettre (I’ll give her the message.) et transmettre (Sam called about …). La personne qui appelle est d’abord Sam, puis Anna, qui téléphone au bureau pour avoir ses messages.",
+    "de": "Sagen, dass eine Kollegin nicht da ist (I’m afraid she’s not here.), die Nachricht aufnehmen (Can I take a message?, Who’s calling?), einen Rückruf anbieten (Can she call you back?), die Weitergabe versprechen (I’ll give her the message.) und die Nachricht weitergeben (Sam called about …). Zuerst ruft Sam an, dann Anna, die im Büro nach ihren Nachrichten fragt."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "ben", "label": "Ben", "translation": { "fr": "Ben", "de": "Ben" } },
+    {
+      "id": "caller",
+      "label": "the caller",
+      "translation": { "fr": "l’appelante", "de": "die Anruferin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "im-afraid",
+      "text": "I’m afraid she’s not here.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je regrette, elle n’est pas là.", "Désolé, elle n’est pas là."],
+        "de": ["Sie ist leider nicht da.", "Leider ist sie nicht da."]
+      },
+      "explanation": {
+        "en": "A polite way to say that a colleague is away. Here, I’m afraid means “I’m sorry to say”. For a man: he’s not here.",
+        "fr": "Une façon polie de dire qu’une collègue est absente. Ici, I’m afraid veut dire « je regrette ». Pour un homme : he’s not here.",
+        "de": "So sagst du höflich, dass eine Kollegin nicht da ist. I’m afraid heißt hier „leider“. Bei einem Mann: he’s not here."
+      },
+      "example": {
+        "text": "I’m afraid she’s not here. She’s on holiday.",
+        "translation": {
+          "fr": "Je regrette, elle n’est pas là. Elle est en vacances.",
+          "de": "Sie ist leider nicht da. Sie ist im Urlaub."
+        }
+      }
+    },
+    {
+      "id": "take-message",
+      "text": "Can I take a message?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je peux prendre un message ?", "Puis-je prendre un message ?"],
+        "de": ["Kann ich eine Nachricht aufnehmen?", "Kann ich etwas ausrichten?"]
+      },
+      "explanation": {
+        "en": "You offer to write down a message for your colleague. You take a message; the caller leaves one.",
+        "fr": "Tu proposes de noter un message pour ta collègue. Toi, tu prends le message (take) ; la personne qui appelle le laisse (leave).",
+        "de": "Du bietest an, eine Nachricht für deine Kollegin zu notieren. Du nimmst sie auf (take), die Anruferin hinterlässt sie (leave)."
+      },
+      "example": {
+        "text": "Anna’s at lunch. Can I take a message?",
+        "translation": {
+          "fr": "Anna est partie déjeuner. Je peux prendre un message ?",
+          "de": "Anna ist beim Mittagessen. Kann ich eine Nachricht aufnehmen?"
+        }
+      }
+    },
+    {
+      "id": "whos-calling",
+      "text": "Who’s calling?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Qui est à l’appareil ?", "C’est de la part de qui ?"],
+        "de": ["Wer ist am Apparat?", "Wer ruft an?"]
+      },
+      "explanation": {
+        "en": "Asks for the caller’s name. Add please to be more polite: Who’s calling, please?",
+        "fr": "Pour demander le nom de la personne qui appelle. Ajoute please pour être plus poli : Who’s calling, please?",
+        "de": "Fragt nach dem Namen der Anruferin. Mit please klingt es höflicher: Who’s calling, please?"
+      },
+      "example": {
+        "text": "Yes, she’s here. Who’s calling, please?",
+        "translation": {
+          "fr": "Oui, elle est là. Qui est à l’appareil, s’il vous plaît ?",
+          "de": "Ja, sie ist da. Wer ist am Apparat, bitte?"
+        }
+      }
+    },
+    {
+      "id": "call-back",
+      "text": "Can she call you back?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Est-ce qu’elle peut vous rappeler ?", "Elle peut vous rappeler ?"],
+        "de": ["Kann sie Sie zurückrufen?", "Kann sie dich zurückrufen?"]
+      },
+      "explanation": {
+        "en": "You offer a call from your colleague later. The pronoun goes before back: call you back.",
+        "fr": "Tu proposes que ta collègue rappelle plus tard. Le pronom se place avant back : call you back.",
+        "de": "Du bietest einen Rückruf deiner Kollegin an. Das Pronomen steht vor back: call you back."
+      },
+      "example": {
+        "text": "She’s in a meeting. Can she call you back?",
+        "translation": {
+          "fr": "Elle est en réunion. Est-ce qu’elle peut vous rappeler ?",
+          "de": "Sie ist in einer Besprechung. Kann sie Sie zurückrufen?"
+        }
+      }
+    },
+    {
+      "id": "give-message",
+      "text": "I’ll give her the message.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je lui donnerai le message.", "Je lui transmettrai le message."],
+        "de": ["Ich gebe ihr die Nachricht.", "Ich richte es ihr aus."]
+      },
+      "explanation": {
+        "en": "You promise to pass the message on. For a man: I’ll give him the message.",
+        "fr": "Tu promets de transmettre le message. Pour un homme : I’ll give him the message.",
+        "de": "Du versprichst, die Nachricht weiterzugeben. Bei einem Mann: I’ll give him the message."
+      },
+      "example": {
+        "text": "Thanks, Sam. I’ll give her the message.",
+        "translation": {
+          "fr": "Merci, Sam. Je lui donnerai le message.",
+          "de": "Danke, Sam. Ich gebe ihr die Nachricht."
+        }
+      }
+    },
+    {
+      "id": "sam-called",
+      "text": "Sam called about",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Sam a appelé au sujet de"],
+        "de": ["Sam hat angerufen, es ging um"]
+      },
+      "explanation": {
+        "en": "You pass the message on: the caller’s name + called about + the subject.",
+        "fr": "Tu transmets le message : le nom de la personne + called about + le sujet.",
+        "de": "Du gibst die Nachricht weiter: Name der Person + called about + Thema."
+      },
+      "example": {
+        "text": "Sam called about the meeting. Please call her back.",
+        "translation": {
+          "fr": "Sam a appelé au sujet de la réunion. Rappelle-la, s’il te plaît.",
+          "de": "Sam hat angerufen, es ging um die Besprechung. Bitte ruf sie zurück."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "meeting",
+      "term": "meeting",
+      "teachingForm": "meeting",
+      "translations": { "fr": ["réunion"], "de": ["Besprechung", "Sitzung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "People at work meet to talk about something. You are in a meeting.",
+        "fr": "Au travail, des personnes se retrouvent pour parler d’un sujet. On dit in a meeting (en réunion).",
+        "de": "Bei der Arbeit treffen sich Leute, um etwas zu besprechen. Man sagt in a meeting (in einer Besprechung)."
+      },
+      "example": {
+        "text": "The meeting starts at ten.",
+        "translation": {
+          "fr": "La réunion commence à dix heures.",
+          "de": "Die Besprechung beginnt um zehn Uhr."
+        }
+      }
+    },
+    {
+      "id": "mobile-number",
+      "term": "mobile number",
+      "teachingForm": "mobile number",
+      "translations": { "fr": ["numéro de portable"], "de": ["Handynummer"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The number of a mobile phone. Americans say cell phone number.",
+        "fr": "Le numéro d’un téléphone portable. Les Américains disent cell phone number.",
+        "de": "Die Nummer eines Handys. In den USA sagt man cell phone number."
+      },
+      "example": {
+        "text": "What’s your mobile number?",
+        "translation": {
+          "fr": "Quel est ton numéro de portable ?",
+          "de": "Wie ist deine Handynummer?"
+        }
+      }
+    },
+    {
+      "id": "day-off",
+      "term": "day off",
+      "teachingForm": "day off",
+      "translations": { "fr": ["jour de congé"], "de": ["freier Tag"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A day when you do not have to work. The plural is days off.",
+        "fr": "Un jour où tu ne dois pas travailler. Au pluriel : days off.",
+        "de": "Ein Tag, an dem du nicht arbeiten musst. Der Plural ist days off."
+      },
+      "example": {
+        "text": "Monday is my day off.",
+        "translation": {
+          "fr": "Le lundi est mon jour de congé.",
+          "de": "Montag ist mein freier Tag."
+        }
+      }
+    },
+    {
+      "id": "write-down",
+      "term": "write down",
+      "teachingForm": "write down",
+      "translations": { "fr": ["noter"], "de": ["aufschreiben"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "To put something on paper so you do not forget it. With a pronoun: write it down.",
+        "fr": "Mettre quelque chose par écrit pour ne pas l’oublier. Avec un pronom : write it down.",
+        "de": "Etwas auf Papier festhalten, um es nicht zu vergessen. Mit Pronomen: write it down."
+      },
+      "example": {
+        "text": "Can you write down my address, please?",
+        "translation": {
+          "fr": "Tu peux noter mon adresse, s’il te plaît ?",
+          "de": "Kannst du bitte meine Adresse aufschreiben?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

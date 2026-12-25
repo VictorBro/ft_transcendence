@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "id": "de-nested-attributes",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Die von der Regierung beschlossene Reform: verschachtelte Attribute",
+  "objective": {
+    "en": "Take apart noun groups with several participles, genitives and relative clauses, and rephrase them clearly.",
+    "fr": "Décomposer des groupes nominaux contenant plusieurs participes, génitifs et relatives, et les reformuler clairement.",
+    "de": "Nominalgruppen mit mehreren Partizipialattributen, Genitiven und Relativsätzen zerlegen und verständlich umschreiben."
+  },
+  "estimatedMinutes": 27,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:15:43.011Z",
+    "inputHashes": { "outline": "23b8e94e371566ee3dcaaf08b8ba96b66b1319a3847f848c1c19bd7f9c5be115" }
+  },
+  "kind": "grammar",
+  "topic": "adjectives",
+  "scopeBoundaries": {
+    "en": "Covers nested attributes to the left and right of the noun and how to rephrase them. Leaves out the gerundive (die zu lösende Aufgabe) and participial clauses, which have their own lessons.",
+    "fr": "Couvre les compléments imbriqués à gauche et à droite du nom et leur reformulation. Laisse de côté le gérondif allemand (die zu lösende Aufgabe) et les propositions participiales, traités ailleurs.",
+    "de": "Behandelt verschachtelte Attribute links und rechts vom Nomen und ihre Umschreibung. Ausgeklammert sind das Gerundiv (die zu lösende Aufgabe) und Partizipialsätze, die eigene Lektionen haben."
+  },
+  "prerequisites": [
+    {
+      "en": "Simple extended participles: die 2020 gegründete Firma",
+      "fr": "Les participes épithètes simples avec complément : die 2020 gegründete Firma",
+      "de": "Einfache erweiterte Partizipien: die 2020 gegründete Firma"
+    },
+    {
+      "en": "Adjective endings and relative pronouns, including dessen and deren",
+      "fr": "Les terminaisons de l'adjectif et les pronoms relatifs, y compris dessen et deren",
+      "de": "Adjektivendungen und Relativpronomen, auch dessen und deren"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-frame",
+      "summary": {
+        "en": "The article and its head noun form a frame; the participle and its complements stand inside, and a frame can contain another one.",
+        "fr": "L'article et le nom noyau forment un cadre ; le participe et ses compléments sont à l'intérieur, et un cadre peut en contenir un autre.",
+        "de": "Artikel und Kernnomen bilden eine Klammer; darin stehen das Partizip und seine Ergänzungen, und eine Klammer kann eine zweite enthalten."
+      }
+    },
+    {
+      "id": "rule-ending",
+      "summary": {
+        "en": "The participle takes the adjective ending required by its article and its head noun, not by a noun that happens to stand nearby.",
+        "fr": "Le participe prend la terminaison d'adjectif exigée par son article et son nom noyau, et non par un autre nom voisin.",
+        "de": "Das Partizip trägt die Adjektivendung, die sein Artikel und sein Kernnomen verlangen, nicht die eines anderen Nomens in der Nähe."
+      }
+    },
+    {
+      "id": "rule-right",
+      "summary": {
+        "en": "Genitives and relative clauses stand to the right of the noun; the relative pronoun shows by gender and number which noun it refers to.",
+        "fr": "Génitifs et relatives se placent à droite du nom ; le genre et le nombre du pronom relatif montrent à quel nom il renvoie.",
+        "de": "Genitive und Relativsätze stehen rechts vom Nomen; Genus und Numerus des Relativpronomens zeigen, auf welches Nomen es sich bezieht."
+      }
+    },
+    {
+      "id": "rule-paraphrase",
+      "summary": {
+        "en": "In a relative clause, a transitive past participle becomes a passive, a past participle of a sein verb an active perfect, a present participle an active verb.",
+        "fr": "Dans une relative, le participe II transitif devient un passif, celui d'un verbe à auxiliaire sein un parfait actif, le participe I un verbe actif.",
+        "de": "Im Relativsatz wird ein transitives Partizip II zum Passiv, das Partizip II eines sein-Verbs zum Perfekt im Aktiv, ein Partizip I zum aktiven Verb."
+      }
+    },
+    {
+      "id": "rule-split",
+      "summary": {
+        "en": "Split an overloaded group into short sentences: name who does what, then give the remaining information.",
+        "fr": "Répartis un groupe surchargé en phrases courtes : dis qui fait quoi, puis donne le reste de l'information.",
+        "de": "Eine überladene Gruppe in kurze Sätze aufteilen: sagen, wer was tut, dann die übrigen Informationen geben."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-frame",
+      "title": {
+        "en": "The frame: from article to noun",
+        "fr": "Le cadre : de l'article au nom",
+        "de": "Die Klammer: vom Artikel zum Nomen"
+      },
+      "ruleIds": ["rule-frame", "rule-ending"],
+      "explanationPlan": {
+        "en": "Show how the article opens a frame that the head noun closes, how to find the participle and its complements, and how one frame can sit inside another.",
+        "fr": "Montrer comment l'article ouvre un cadre que ferme le nom noyau, comment repérer le participe et ses compléments, et comment un cadre s'insère dans un autre.",
+        "de": "Zeigen, wie der Artikel eine Klammer öffnet, die das Kernnomen schließt, wie man das Partizip und seine Ergänzungen findet und wie eine Klammer in einer anderen stecken kann."
+      },
+      "explanationDurationS": 200,
+      "examples": [
+        {
+          "text": "Die von der Regierung im letzten Jahr beschlossene Reform des Rentensystems ist umstritten.",
+          "translation": {
+            "en": "The reform of the pension system adopted by the government last year is controversial.",
+            "fr": "La réforme du système de retraite adoptée par le gouvernement l'année dernière est controversée."
+          }
+        },
+        {
+          "text": "Die in dem von Fachleuten erstellten Gutachten genannten Risiken sind real.",
+          "translation": {
+            "en": "The risks named in the report drawn up by experts are real.",
+            "fr": "Les risques cités dans l'expertise établie par des spécialistes sont réels."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not match the ending to the nearest noun on the left: in die von den Ländern beschlossene Reform, the ending depends on Reform.",
+          "fr": "N'accorde pas la terminaison avec le nom le plus proche à gauche : dans die von den Ländern beschlossene Reform, elle dépend de Reform.",
+          "de": "Richte die Endung nicht nach dem nächsten Nomen links: In die von den Ländern beschlossene Reform hängt sie von Reform ab."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-frame-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-frame", "rule-ending"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-frame-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-ending"],
+          "estimatedDurationS": 90
+        },
+        {
+          "id": "ex-frame-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-frame"],
+          "estimatedDurationS": 105
+        }
+      ]
+    },
+    {
+      "id": "block-right",
+      "title": {
+        "en": "To the right of the noun: genitive and relative clause",
+        "fr": "À droite du nom : génitif et relative",
+        "de": "Rechts vom Nomen: Genitiv und Relativsatz"
+      },
+      "ruleIds": ["rule-right"],
+      "explanationPlan": {
+        "en": "Show what follows the head noun and how gender, number and meaning reveal which noun a relative clause refers to. Point out real ambiguity.",
+        "fr": "Montrer ce qui suit le nom noyau et comment le genre, le nombre et le sens révèlent l'antécédent d'une relative. Signaler les vraies ambiguïtés.",
+        "de": "Zeigen, was auf das Kernnomen folgt und wie Genus, Numerus und Sinn das Bezugswort eines Relativsatzes verraten. Auf echte Mehrdeutigkeit hinweisen."
+      },
+      "explanationDurationS": 180,
+      "examples": [
+        {
+          "text": "Die geplante Reform des Rentensystems, die viele ablehnen, tritt im Januar in Kraft.",
+          "translation": {
+            "en": "The planned reform of the pension system, which many people reject, comes into force in January.",
+            "fr": "La réforme prévue du système de retraite, que beaucoup rejettent, entre en vigueur en janvier."
+          }
+        },
+        {
+          "text": "Die geplante Reform des Rentensystems, das aus dem 19. Jahrhundert stammt, ist überfällig.",
+          "translation": {
+            "en": "The planned reform of the pension system, which dates from the 19th century, is overdue.",
+            "fr": "La réforme prévue du système de retraite, qui date du XIXe siècle, se fait attendre depuis trop longtemps."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The relative clause does not always refer to the noun directly before it. Check gender and number first, then the meaning.",
+          "fr": "La relative ne renvoie pas toujours au nom placé juste avant. Vérifie d'abord le genre et le nombre, puis le sens.",
+          "de": "Der Relativsatz bezieht sich nicht immer auf das Nomen direkt davor. Prüfe erst Genus und Numerus, dann den Sinn."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-right-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-right"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-right-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-right"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-rephrase",
+      "title": {
+        "en": "Rephrasing clearly",
+        "fr": "Reformuler clairement",
+        "de": "Verständlich umschreiben"
+      },
+      "ruleIds": ["rule-paraphrase", "rule-split"],
+      "explanationPlan": {
+        "en": "Turn each type of participle into the right kind of relative clause, then split overloaded groups into short sentences without losing who did what and when.",
+        "fr": "Transformer chaque type de participe en la relative qui convient, puis répartir les groupes surchargés en phrases courtes sans perdre qui a fait quoi et quand.",
+        "de": "Jede Art von Partizip in den passenden Relativsatz verwandeln, dann überladene Gruppen in kurze Sätze aufteilen, ohne zu verlieren, wer was wann getan hat."
+      },
+      "explanationDurationS": 200,
+      "examples": [
+        {
+          "text": "Die Regierung hat im letzten Jahr eine Reform des Rentensystems beschlossen. Sie ist umstritten.",
+          "translation": {
+            "en": "The government adopted a reform of the pension system last year. It is controversial.",
+            "fr": "Le gouvernement a adopté l'année dernière une réforme du système de retraite. Elle est controversée."
+          }
+        },
+        {
+          "text": "Der Zug, der aus Prag gekommen ist, steht auf Gleis 4.",
+          "translation": {
+            "en": "The train that has come from Prague is at platform 4.",
+            "fr": "Le train qui est arrivé de Prague est à la voie 4."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Not every past participle is passive: der eingetroffene Zug is der Zug, der eingetroffen ist, not eingetroffen wurde.",
+          "fr": "Tout participe II n'est pas passif : der eingetroffene Zug, c'est der Zug, der eingetroffen ist, et non eingetroffen wurde.",
+          "de": "Nicht jedes Partizip II ist passivisch: der eingetroffene Zug ist der Zug, der eingetroffen ist, nicht eingetroffen wurde."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-rephrase-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-paraphrase", "rule-split"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-rephrase-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-paraphrase", "rule-split"],
+          "estimatedDurationS": 90
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-frame", "rule-ending", "rule-right"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-frame", "rule-right", "rule-paraphrase"],
+        "estimatedDurationS": 105,
+        "timeLimitS": 160
+      },
+      {
+        "pageId": "exam-rephrase",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-paraphrase", "rule-split"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

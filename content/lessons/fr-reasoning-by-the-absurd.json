@@ -1,0 +1,1656 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reasoning-by-the-absurd",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "À ce compte-là… : raisonner par l’absurde",
+  "objective": {
+    "en": "Refute a claim by drawing out its consequences until they become absurd, and spot and call out dishonest uses of the method.",
+    "fr": "Réfuter une thèse en tirant ses conséquences jusqu’à l’absurde, et repérer puis dénoncer les usages malhonnêtes du procédé.",
+    "de": "Eine These widerlegen, indem man ihre Folgen bis ins Absurde weiterdenkt, und unredliche Anwendungen des Verfahrens erkennen und benennen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T13:01:59.085Z",
+    "inputHashes": {
+      "outline": "9cfce0bd3f220f3e53ea2947688718e0194f0df1de36a8e1443b01ef0e7abb08",
+      "brief": "f302df02260c501acfa900be1907daa1b4d0ea0fa8f8248de08e40beae8abbe6"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["premisse", "corollaire", "homme-de-paille", "pente-glissante"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "si-lon-suit",
+                "a-ce-compte-la",
+                "poussons-la-logique",
+                "manifestement-absurde",
+                "vous-me-faites-dire",
+                "il-y-a-un-pas",
+                "rien-nimplique"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "chroniqueur",
+                  "text": "Soyons clairs : tout mot d’origine étrangère appauvrit le français et devrait disparaître.",
+                  "translation": {
+                    "en": "Let’s be clear: every word of foreign origin impoverishes French and ought to disappear.",
+                    "de": "Um es klar zu sagen: Jedes Wort fremder Herkunft macht das Französische ärmer und sollte verschwinden."
+                  },
+                  "note": {
+                    "en": "Tout makes the claim universal, so a single counterexample is enough to shake it.",
+                    "fr": "Tout rend la thèse universelle : un seul contre-exemple suffit à l’ébranler.",
+                    "de": "Tout macht die These allgemeingültig: Ein einziges Gegenbeispiel genügt, um sie zu erschüttern."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "linguiste",
+                  "text": "Si l’on suit ce raisonnement, il faudrait aussi supprimer « algèbre », qui nous vient de l’arabe.",
+                  "translation": {
+                    "en": "If we follow that reasoning, we would also have to do away with “algèbre”, which comes to us from Arabic.",
+                    "de": "Folgt man dieser Argumentation, müsste man auch „algèbre“ streichen, das aus dem Arabischen stammt."
+                  },
+                  "note": {
+                    "en": "She applies his own principle to a word he surely wants to keep.",
+                    "fr": "Elle applique son principe à un mot qu’il veut sûrement garder.",
+                    "de": "Sie wendet sein eigenes Prinzip auf ein Wort an, das er sicher behalten will."
+                  },
+                  "expressionIds": ["si-lon-suit"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "chroniqueur",
+                  "text": "« Algèbre » est là depuis des siècles : l’usage l’a consacré.",
+                  "translation": {
+                    "en": "“Algèbre” has been around for centuries: usage has established it.",
+                    "de": "„Algèbre“ gibt es seit Jahrhunderten: Der Sprachgebrauch hat es etabliert."
+                  },
+                  "note": {
+                    "en": "He adds a criterion, age, that his claim did not contain.",
+                    "fr": "Il ajoute un critère, l’ancienneté, que sa thèse ne contenait pas.",
+                    "de": "Er fügt ein Kriterium hinzu, das Alter, das seine These nicht enthielt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "linguiste",
+                  "text": "Votre prémisse visait pourtant tout mot étranger. Poussons la logique jusqu’au bout : adieu « piano », « sucre » et « opéra ».",
+                  "translation": {
+                    "en": "Yet your premise targeted every foreign word. Let’s take the logic to its conclusion: farewell “piano”, “sucre” and “opéra”.",
+                    "de": "Ihre Prämisse zielte aber auf jedes fremde Wort. Denken wir die Logik konsequent zu Ende: Leb wohl, „piano“, „sucre“ und „opéra“."
+                  },
+                  "note": {
+                    "en": "She quotes his exact premise: this is what keeps the method honest.",
+                    "fr": "Elle reprend sa prémisse exacte : c’est ce qui garde le procédé honnête.",
+                    "de": "Sie greift seine genaue Prämisse auf: Das hält das Verfahren redlich."
+                  },
+                  "expressionIds": ["poussons-la-logique"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "chroniqueur",
+                  "text": "J’entends bien : à ce compte-là, nous ne pourrions même plus commander un café.",
+                  "translation": {
+                    "en": "I take the point: at that rate, we couldn’t even order a coffee any more.",
+                    "de": "Ich verstehe schon: Wenn es danach geht, könnten wir nicht einmal mehr einen Kaffee bestellen."
+                  },
+                  "note": {
+                    "en": "He admits the consequence himself. The conditional marks it as imaginary.",
+                    "fr": "Il admet lui-même la conséquence. Le conditionnel la présente comme imaginaire.",
+                    "de": "Er räumt die Folge selbst ein. Der Konditional stellt sie als gedacht dar."
+                  },
+                  "expressionIds": ["a-ce-compte-la"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "linguiste",
+                  "text": "Il faudrait presque se taire, ce qui est manifestement absurde. Sous cette forme, votre thèse ne tient pas.",
+                  "translation": {
+                    "en": "We would almost have to stop talking, which is patently absurd. In that form, your claim does not hold.",
+                    "de": "Man müsste fast verstummen, was offenkundig absurd ist. In dieser Form ist Ihre These nicht haltbar."
+                  },
+                  "note": {
+                    "en": "Sous cette forme leaves him room to correct his claim.",
+                    "fr": "Sous cette forme lui laisse la possibilité de corriger sa thèse.",
+                    "de": "Sous cette forme lässt ihm Raum, seine These zu korrigieren."
+                  },
+                  "expressionIds": ["manifestement-absurde"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "chroniqueur",
+                  "text": "Je la corrige : je vise les anglicismes qui doublent un mot français bien vivant.",
+                  "translation": {
+                    "en": "Let me correct it: I am targeting anglicisms that duplicate a French word in everyday use.",
+                    "de": "Ich korrigiere sie: Ich meine Anglizismen, die ein lebendiges französisches Wort verdoppeln."
+                  },
+                  "note": {
+                    "en": "The claim is now narrower; the earlier refutation no longer applies as it stands.",
+                    "fr": "La thèse est désormais plus étroite ; la réfutation précédente ne s’applique plus telle quelle.",
+                    "de": "Die These ist nun enger; die vorige Widerlegung greift so nicht mehr."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "linguiste",
+                  "text": "Autrement dit, vous voulez une police de la langue et une amende pour chaque « week-end ».",
+                  "translation": {
+                    "en": "In other words, you want a language police and a fine for every “week-end”.",
+                    "de": "Mit anderen Worten: Sie wollen eine Sprachpolizei und ein Bußgeld für jedes „week-end“."
+                  },
+                  "note": {
+                    "en": "Here the method turns dishonest: he spoke of neither police nor fines.",
+                    "fr": "Ici, le procédé devient malhonnête : il n’a parlé ni de police ni d’amende.",
+                    "de": "Hier wird das Verfahren unredlich: Er hat weder von Polizei noch von Bußgeld gesprochen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "chroniqueur",
+                  "text": "Là, vous me faites dire ce que je n’ai pas dit. Rien dans ma thèse n’implique que l’on punisse qui que ce soit.",
+                  "translation": {
+                    "en": "Now you are putting words in my mouth. Nothing in my argument implies that anyone should be punished.",
+                    "de": "Jetzt legen Sie mir Worte in den Mund. Aus meiner These folgt keineswegs, dass irgendjemand bestraft werden soll."
+                  },
+                  "note": {
+                    "en": "He protests, then shows that the link is missing. Punisse is a subjunctive.",
+                    "fr": "Il proteste, puis montre que le lien manque. Punisse est un subjonctif.",
+                    "de": "Er protestiert und zeigt dann, dass die Verbindung fehlt. Punisse ist ein Subjonctif."
+                  },
+                  "expressionIds": ["vous-me-faites-dire", "rien-nimplique"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "linguiste",
+                  "text": "C’est juste : j’ai réfuté un homme de paille. Critiquer un mot n’est pas sanctionner ceux qui l’emploient.",
+                  "translation": {
+                    "en": "Fair enough: I refuted a straw man. Criticising a word is not punishing those who use it.",
+                    "de": "Das stimmt: Ich habe einen Strohmann widerlegt. Ein Wort zu kritisieren heißt nicht, die zu bestrafen, die es verwenden."
+                  },
+                  "note": {
+                    "en": "Naming her own fallacy makes her more credible.",
+                    "fr": "En nommant son propre sophisme, elle gagne en crédibilité.",
+                    "de": "Indem sie ihren eigenen Trugschluss benennt, gewinnt sie an Glaubwürdigkeit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "chroniqueur",
+                  "text": "Je déconseille certains mots ; de là à les interdire, il y a un pas que je ne franchirai pas.",
+                  "translation": {
+                    "en": "I advise against certain words; as for going so far as to ban them, that is a step I will not take.",
+                    "de": "Ich rate von manchen Wörtern ab; sie deshalb gleich zu verbieten: Diesen Schritt gehe ich nicht mit."
+                  },
+                  "note": {
+                    "en": "De là à + infinitive names the leap he refuses to make.",
+                    "fr": "De là à + infinitif nomme le saut qu’il refuse de faire.",
+                    "de": "De là à + Infinitiv benennt den Sprung, den er ablehnt."
+                  },
+                  "expressionIds": ["il-y-a-un-pas"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "linguiste",
+                  "text": "Voilà une thèse que je peux discuter loyalement.",
+                  "translation": {
+                    "en": "Now that is a claim I can discuss fairly.",
+                    "de": "Das ist eine These, über die ich fair diskutieren kann."
+                  },
+                  "note": {
+                    "en": "An honest refutation targets the claim actually defended.",
+                    "fr": "Une réfutation honnête vise la thèse réellement défendue.",
+                    "de": "Eine redliche Widerlegung zielt auf die tatsächlich vertretene These."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "si-lon-suit",
+                  "answerExplanation": {
+                    "en": "Applies the other person’s principle to a new case; an infinitive follows.",
+                    "fr": "Applique le principe de l’autre à un nouveau cas ; un infinitif suit.",
+                    "de": "Wendet das Prinzip des anderen auf einen neuen Fall an; es folgt ein Infinitiv."
+                  }
+                },
+                {
+                  "id": "a-ce-compte-la",
+                  "answerExplanation": {
+                    "en": "Introduces an absurd consequence in a lively way.",
+                    "fr": "Introduit vivement une conséquence absurde.",
+                    "de": "Leitet auf lebhafte Weise eine absurde Folge ein."
+                  }
+                },
+                {
+                  "id": "poussons-la-logique",
+                  "answerExplanation": {
+                    "en": "Invites people to follow the claim to its last consequences.",
+                    "fr": "Invite à suivre la thèse jusqu’à ses dernières conséquences.",
+                    "de": "Lädt ein, der These bis zu ihren letzten Folgen nachzugehen."
+                  }
+                },
+                {
+                  "id": "manifestement-absurde",
+                  "answerExplanation": {
+                    "en": "Closes the reasoning by judging the consequence untenable.",
+                    "fr": "Clôt le raisonnement en jugeant la conséquence intenable.",
+                    "de": "Schließt die Argumentation ab: Die Folge gilt als unhaltbar."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "vous-me-faites-dire",
+                  "answerExplanation": {
+                    "en": "Protests against a distorted version of your words.",
+                    "fr": "Proteste contre une version déformée de tes paroles.",
+                    "de": "Protestiert gegen eine verzerrte Fassung deiner Worte."
+                  }
+                },
+                {
+                  "id": "il-y-a-un-pas",
+                  "answerExplanation": {
+                    "en": "Refuses the leap from a moderate idea to an extreme one.",
+                    "fr": "Refuse le saut d’une idée modérée à une idée extrême.",
+                    "de": "Lehnt den Sprung von einer gemäßigten zu einer extremen Idee ab."
+                  }
+                },
+                {
+                  "id": "rien-nimplique",
+                  "answerExplanation": {
+                    "en": "Denies that the consequence follows from the claim; the subjunctive follows.",
+                    "fr": "Nie que la conséquence découle de la thèse ; le subjonctif suit.",
+                    "de": "Bestreitet, dass die Folge sich aus der These ergibt; es folgt der Subjonctif."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "premisse",
+                  "answerExplanation": {
+                    "en": "The statement on which the reasoning rests.",
+                    "fr": "L’affirmation sur laquelle repose le raisonnement.",
+                    "de": "Die Aussage, auf der die Argumentation beruht."
+                  }
+                },
+                {
+                  "id": "corollaire",
+                  "answerExplanation": {
+                    "en": "A direct consequence of a claim.",
+                    "fr": "Une conséquence directe d’une thèse.",
+                    "de": "Eine unmittelbare Folge einer These."
+                  }
+                },
+                {
+                  "id": "homme-de-paille",
+                  "answerExplanation": {
+                    "en": "A distorted claim attributed to the opponent.",
+                    "fr": "Une thèse déformée que l’on prête à l’adversaire.",
+                    "de": "Eine verzerrte These, die man dem Gegner unterstellt."
+                  }
+                },
+                {
+                  "id": "pente-glissante",
+                  "answerExplanation": {
+                    "en": "A chain of ever worse consequences.",
+                    "fr": "Un enchaînement de conséquences de plus en plus graves.",
+                    "de": "Eine Kette immer schlimmerer Folgen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["premisse", "corollaire", "homme-de-paille", "pente-glissante"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "si-lon-suit",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Ce mot n’existait pas au XVIIe siècle : il faut donc le proscrire."
+              },
+              "roleId": "linguiste",
+              "before": "",
+              "after": "proscrire « téléphone » et « ordinateur ».",
+              "choiceExpressionIds": [
+                "a-ce-compte-la",
+                "si-lon-suit",
+                "rien-nimplique",
+                "manifestement-absurde"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive proscrire needs il faudrait aussi before it.",
+                "fr": "L’infinitif proscrire demande il faudrait aussi devant lui.",
+                "de": "Der Infinitiv proscrire verlangt il faudrait aussi vor sich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "a-ce-compte-la",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Un mot qu’on entend dans une chanson n’est pas digne du dictionnaire."
+              },
+              "roleId": "linguiste",
+              "before": "",
+              "after": ", le dictionnaire serait bien mince.",
+              "choiceExpressionIds": [
+                "rien-nimplique",
+                "manifestement-absurde",
+                "si-lon-suit",
+                "a-ce-compte-la"
+              ],
+              "answerExplanation": {
+                "en": "A complete sentence in the conditional follows the comma: À ce compte-là fits.",
+                "fr": "Une phrase complète au conditionnel suit la virgule : À ce compte-là convient.",
+                "de": "Nach dem Komma folgt ein ganzer Satz im Konditional: À ce compte-là passt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "poussons-la-logique",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Un mot long est forcément plus élégant qu’un mot court."
+              },
+              "roleId": "linguiste",
+              "before": "",
+              "after": "et demandons-nous si « anticonstitutionnellement » est le plus beau mot du français.",
+              "choiceExpressionIds": [
+                "poussons-la-logique",
+                "si-lon-suit",
+                "manifestement-absurde",
+                "rien-nimplique"
+              ],
+              "answerExplanation": {
+                "en": "Et links two imperatives: Poussons… et demandons-nous…",
+                "fr": "Et relie deux impératifs : Poussons… et demandons-nous…",
+                "de": "Et verbindet zwei Imperative: Poussons… et demandons-nous…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "manifestement-absurde",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Seuls les mots venus du latin méritent leur place en français."
+              },
+              "roleId": "linguiste",
+              "before": "Il faudrait donc renoncer à « guerre » et à « jardin »,",
+              "after": "et ruine votre thèse.",
+              "choiceExpressionIds": [
+                "il-y-a-un-pas",
+                "rien-nimplique",
+                "manifestement-absurde",
+                "si-lon-suit"
+              ],
+              "answerExplanation": {
+                "en": "Ce qui sums up the consequence and is the subject of both est and ruine.",
+                "fr": "Ce qui reprend la conséquence et sert de sujet à est et à ruine.",
+                "de": "Ce qui greift die Folge auf und ist Subjekt von est und von ruine."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "vous-me-faites-dire",
+              "context": {
+                "roleId": "linguiste",
+                "text": "En somme, vous rêvez de mettre à l’amende quiconque dit « week-end »."
+              },
+              "roleId": "chroniqueur",
+              "before": "Pas du tout :",
+              "after": ".",
+              "choiceExpressionIds": [
+                "rien-nimplique",
+                "vous-me-faites-dire",
+                "a-ce-compte-la",
+                "si-lon-suit"
+              ],
+              "answerExplanation": {
+                "en": "He protests against words he did not say. The other choices would leave the sentence unfinished.",
+                "fr": "Il proteste contre des propos qu’il n’a pas tenus. Les autres choix laisseraient la phrase inachevée.",
+                "de": "Er protestiert gegen Worte, die er nicht gesagt hat. Mit den anderen Ausdrücken bliebe der Satz unvollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "il-y-a-un-pas",
+              "context": {
+                "roleId": "linguiste",
+                "text": "Si ce mot vous déplaît, vous souhaitez sans doute le voir interdit."
+              },
+              "roleId": "chroniqueur",
+              "before": "Je l’évite, mais de là à l’interdire,",
+              "after": ".",
+              "choiceExpressionIds": [
+                "manifestement-absurde",
+                "poussons-la-logique",
+                "a-ce-compte-la",
+                "il-y-a-un-pas"
+              ],
+              "answerExplanation": {
+                "en": "De là à + infinitive calls for il y a un pas.",
+                "fr": "De là à + infinitif appelle il y a un pas.",
+                "de": "Auf De là à + Infinitiv folgt il y a un pas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "rien-nimplique",
+              "context": {
+                "roleId": "linguiste",
+                "text": "Vous défendez l’imparfait du subjonctif : vous méprisez donc ceux qui l’ignorent."
+              },
+              "roleId": "chroniqueur",
+              "before": "",
+              "after": "l’on doive mépriser qui que ce soit.",
+              "choiceExpressionIds": [
+                "a-ce-compte-la",
+                "manifestement-absurde",
+                "rien-nimplique",
+                "si-lon-suit"
+              ],
+              "answerExplanation": {
+                "en": "The subjunctive doive depends on n’implique que.",
+                "fr": "Le subjonctif doive dépend de n’implique que.",
+                "de": "Der Subjonctif doive hängt von n’implique que ab."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "si-lon-suit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si l’on suit" },
+                { "tokenId": "t2", "text": "ce raisonnement," },
+                { "tokenId": "t3", "text": "il faudrait aussi" },
+                { "tokenId": "t4", "text": "renoncer" },
+                { "tokenId": "t5", "text": "au mot « pizza »." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the reasoning being followed, then the consequence with an infinitive.",
+                "fr": "D’abord le raisonnement suivi, puis la conséquence à l’infinitif.",
+                "de": "Zuerst die Argumentation, der man folgt, dann die Folge im Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "a-ce-compte-la",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À ce compte-là," },
+                { "tokenId": "t2", "text": "la moindre" },
+                { "tokenId": "t3", "text": "faute d’accord" },
+                { "tokenId": "t4", "text": "deviendrait" },
+                { "tokenId": "t5", "text": "un délit." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "À ce compte-là opens the sentence; the conditional gives the absurd consequence.",
+                "fr": "À ce compte-là ouvre la phrase ; le conditionnel donne la conséquence absurde.",
+                "de": "À ce compte-là eröffnet den Satz; der Konditional nennt die absurde Folge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "poussons-la-logique",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Poussons" },
+                { "tokenId": "t2", "text": "la logique jusqu’au bout" },
+                { "tokenId": "t3", "text": "et supprimons" },
+                { "tokenId": "t4", "text": "toutes" },
+                { "tokenId": "t5", "text": "les exceptions." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Two imperatives follow each other: Poussons, then supprimons.",
+                "fr": "Deux impératifs se suivent : Poussons, puis supprimons.",
+                "de": "Zwei Imperative folgen aufeinander: Poussons, dann supprimons."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "manifestement-absurde",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il faudrait alors" },
+                { "tokenId": "t2", "text": "tous" },
+                { "tokenId": "t3", "text": "parler latin," },
+                { "tokenId": "t4", "text": "ce qui est" },
+                { "tokenId": "t5", "text": "manifestement absurde." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The consequence comes first; ce qui then comments on all of it.",
+                "fr": "La conséquence vient d’abord ; ce qui la commente ensuite tout entière.",
+                "de": "Zuerst kommt die Folge; ce qui kommentiert sie dann als Ganzes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "vous-me-faites-dire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous me" },
+                { "tokenId": "t2", "text": "faites dire" },
+                { "tokenId": "t3", "text": "ce que" },
+                { "tokenId": "t4", "text": "je n’ai pas dit," },
+                { "tokenId": "t5", "text": "et vous le savez." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Me stands before faites, and dire follows directly.",
+                "fr": "Me se place devant faites, et dire suit directement.",
+                "de": "Me steht vor faites, und dire folgt unmittelbar."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "il-y-a-un-pas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "De là à" },
+                { "tokenId": "t2", "text": "réécrire" },
+                { "tokenId": "t3", "text": "Molière," },
+                { "tokenId": "t4", "text": "il y a un pas" },
+                { "tokenId": "t5", "text": "que je ne" },
+                { "tokenId": "t6", "text": "franchirai pas." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "De là à + infinitive names the leap; il y a un pas refuses it.",
+                "fr": "De là à + infinitif nomme le saut ; il y a un pas le refuse.",
+                "de": "De là à + Infinitiv benennt den Sprung; il y a un pas lehnt ihn ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "rien-nimplique",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Rien dans ma thèse" },
+                { "tokenId": "t2", "text": "n’implique" },
+                { "tokenId": "t3", "text": "que les puristes" },
+                { "tokenId": "t4", "text": "aient" },
+                { "tokenId": "t5", "text": "toujours raison." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Rien is the subject, with ne before the verb; the subjunctive aient follows que.",
+                "fr": "Rien est le sujet, avec ne devant le verbe ; le subjonctif aient suit que.",
+                "de": "Rien ist das Subjekt, mit ne vor dem Verb; nach que steht der Subjonctif aient."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "si-lon-suit",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Une langue qui change est une langue qui meurt : figeons donc le français."
+              },
+              "roleId": "linguiste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vous avez raison : une langue qui change est bien vivante."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Si l’on suit ce raisonnement, il faudrait aussi revenir au latin."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Vous me faites dire ce que je n’ai pas dit : je n’ai jamais voulu figer le français."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "À ce compte-là, le français devrait changer encore plus vite."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "If change is death, French itself, born of changes in Latin, is condemned. The other replies misread his claim.",
+                "fr": "Si changer, c’est mourir, le français, né des changements du latin, est lui-même condamné. Les autres répliques comprennent mal sa thèse.",
+                "de": "Wenn Wandel Tod bedeutet, ist das Französische, aus dem Wandel des Lateins entstanden, selbst verurteilt. Die anderen Antworten missverstehen seine These."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "a-ce-compte-la",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Tout mot que ma grand-mère ignorait est un mot inutile."
+              },
+              "roleId": "linguiste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "À ce compte-là, votre grand-mère n’aurait employé que des mots inutiles."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Si l’on suit ce raisonnement, il faudrait aussi garder tous les mots nouveaux."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Vous me faites dire ce que je n’ai pas dit : je n’ai pas parlé de votre grand-mère."
+                },
+                { "optionId": "o4", "text": "À ce compte-là, « internet » serait un mot inutile." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "His principle does condemn recent words like internet. The other replies reverse it or answer an accusation he did not make.",
+                "fr": "Son principe condamne bien des mots récents comme internet. Les autres répliques l’inversent ou répondent à une accusation qu’il n’a pas faite.",
+                "de": "Sein Prinzip verurteilt tatsächlich neuere Wörter wie internet. Die anderen Antworten kehren es um oder erwidern einen Vorwurf, den er nicht gemacht hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "poussons-la-logique",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Un mot difficile à écrire doit être simplifié, sans exception."
+              },
+              "roleId": "linguiste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Poussons la logique jusqu’au bout : il faudrait réécrire « monsieur »."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Si l’on suit ce raisonnement, il faudrait aussi compliquer les mots faciles."
+                },
+                { "optionId": "o3", "text": "À ce compte-là, aucune orthographe ne changerait." },
+                {
+                  "optionId": "o4",
+                  "text": "Vous admettez donc que certains mots échappent à la règle."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Sans exception includes monsieur, whose spelling is hard to guess. The other consequences do not follow from what he says.",
+                "fr": "Sans exception inclut monsieur, dont l’orthographe est difficile à deviner. Les autres conséquences ne découlent pas de ses paroles.",
+                "de": "Sans exception schließt monsieur ein, dessen Schreibung schwer zu erraten ist. Die anderen Folgen ergeben sich nicht aus seinen Worten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "manifestement-absurde",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Une faute commise par tous reste une faute ; l’usage ne compte pas."
+              },
+              "roleId": "linguiste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vous faites donc de l’usage le seul juge, ce qui est manifestement absurde."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Si l’on suit ce raisonnement, il faudrait aussi accepter toutes les fautes."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Nous parlerions donc tous un latin fautif, ce qui est manifestement absurde."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Nous sommes donc d’accord : l’usage finit toujours par l’emporter."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "If usage never counts, French is just faulty Latin. The other replies credit him with the opposite view.",
+                "fr": "Si l’usage ne compte jamais, le français n’est qu’un latin fautif. Les autres répliques lui prêtent l’idée contraire.",
+                "de": "Wenn der Sprachgebrauch nie zählt, ist Französisch bloß fehlerhaftes Latein. Die anderen Antworten unterstellen ihm die gegenteilige Ansicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "vous-me-faites-dire",
+              "context": {
+                "roleId": "linguiste",
+                "text": "Vous critiquez un anglicisme : vous détestez donc les Anglais."
+              },
+              "roleId": "chroniqueur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vous avez raison de rappeler que j’aime tous les anglicismes."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Vous me faites dire ce que je n’ai pas dit : je ne parle que d’un mot."
+                },
+                { "optionId": "o3", "text": "À ce compte-là, je n’aurais critiqué aucun mot." },
+                {
+                  "optionId": "o4",
+                  "text": "Je prends acte : vous reconnaissez que ma critique ne vise personne."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She attributes to him a hatred he did not express: he protests. The other replies contradict what she has just said.",
+                "fr": "Elle lui prête une haine qu’il n’a pas exprimée : il proteste. Les autres répliques contredisent ce qu’elle vient de dire.",
+                "de": "Sie unterstellt ihm einen Hass, den er nicht geäußert hat: Er protestiert. Die anderen Antworten widersprechen dem, was sie gerade gesagt hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "il-y-a-un-pas",
+              "context": {
+                "roleId": "linguiste",
+                "text": "Vous jugez cette tournure lourde ; il faudrait donc la bannir des journaux ?"
+              },
+              "roleId": "chroniqueur",
+              "options": [
+                { "optionId": "o1", "text": "Oui, puisque je la trouve légère et élégante." },
+                {
+                  "optionId": "o2",
+                  "text": "Vous me reprochez donc de la recommander aux journaux."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Non, car je n’ai émis aucune réserve sur cette tournure."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Je la déconseille ; de là à la bannir, il y a un pas que je ne franchirai pas."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He keeps his criticism but refuses the ban. The other replies forget that he finds the phrase heavy.",
+                "fr": "Il maintient sa critique mais refuse l’interdiction. Les autres répliques oublient qu’il juge la tournure lourde.",
+                "de": "Er bleibt bei seiner Kritik, lehnt aber das Verbot ab. Die anderen Antworten übergehen, dass er die Wendung schwerfällig findet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "rien-nimplique",
+              "context": {
+                "roleId": "linguiste",
+                "text": "Vous tenez à l’orthographe : ceux qui font des fautes sont donc des imbéciles ?"
+              },
+              "roleId": "chroniqueur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Rien dans ma thèse n’implique que l’orthographe mesure l’intelligence."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Vous avez bien compris : l’orthographe n’a aucune importance pour moi."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Rien dans ma thèse n’implique que l’orthographe soit utile."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Vous reconnaissez donc que je n’ai jamais défendu l’orthographe."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He denies the link between spelling and intelligence. The other replies clash with his attachment to spelling.",
+                "fr": "Il nie le lien entre orthographe et intelligence. Les autres répliques contredisent son attachement à l’orthographe.",
+                "de": "Er bestreitet den Zusammenhang zwischen Rechtschreibung und Intelligenz. Die anderen Antworten passen nicht dazu, dass ihm die Rechtschreibung wichtig ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-premisse",
+              "wordId": "premisse",
+              "prompt": { "en": "premise (of an argument)", "de": "Prämisse" },
+              "accepted": { "answers": ["une prémisse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une prémisse, with -ss-.",
+                "fr": "Nom féminin : une prémisse, avec -ss-.",
+                "de": "Feminines Nomen: une prémisse, mit -ss-."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-corollaire",
+              "wordId": "corollaire",
+              "prompt": { "en": "corollary", "de": "Korollar" },
+              "accepted": { "answers": ["un corollaire"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un corollaire, with one r and then two l’s.",
+                "fr": "Nom masculin : un corollaire, avec un seul r puis deux l.",
+                "de": "Maskulines Nomen: un corollaire, mit einem r und dann zwei l."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-homme-de-paille",
+              "wordId": "homme-de-paille",
+              "prompt": {
+                "en": "straw man (in a debate; h…)",
+                "de": "Strohmann (in einer Debatte; h…)"
+              },
+              "accepted": { "answers": ["un homme de paille"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un homme de paille.",
+                "fr": "Nom masculin : un homme de paille.",
+                "de": "Maskulines Nomen: un homme de paille."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-pente-glissante",
+              "wordId": "pente-glissante",
+              "prompt": {
+                "en": "slippery slope (p… g…)",
+                "de": "schiefe Ebene (als Argument; p… g…)"
+              },
+              "accepted": { "answers": ["une pente glissante"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une pente glissante; the adjective agrees.",
+                "fr": "Nom féminin : une pente glissante ; l’adjectif s’accorde.",
+                "de": "Feminines Nomen: une pente glissante; das Adjektiv wird angeglichen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "si-lon-suit",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Ce mot m’agace : qu’on le retire du dictionnaire !"
+              },
+              "roleId": "linguiste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Si l’on suit" },
+                { "tokenId": "t2", "text": "ce raisonnement," },
+                { "tokenId": "t3", "text": "il faudrait aussi" },
+                { "tokenId": "t4", "text": "retirer" },
+                { "tokenId": "t5", "text": "tous les mots qui agacent quelqu’un." },
+                { "tokenId": "t6", "text": "Si l’on suive" },
+                { "tokenId": "t7", "text": "retirions" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Si takes the indicative suit here, and il faudrait without que takes the infinitive retirer.",
+                "fr": "Si demande ici l’indicatif suit, et il faudrait sans que demande l’infinitif retirer.",
+                "de": "Si verlangt hier den Indikativ suit, und il faudrait ohne que den Infinitiv retirer."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "manifestement-absurde",
+              "context": {
+                "roleId": "chroniqueur",
+                "text": "Employer des mots simples, c’est être un mauvais écrivain."
+              },
+              "roleId": "linguiste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Victor Hugo" },
+                { "tokenId": "t2", "text": "serait donc" },
+                { "tokenId": "t3", "text": "un mauvais écrivain," },
+                { "tokenId": "t4", "text": "ce qui est" },
+                { "tokenId": "t5", "text": "manifestement absurde." },
+                { "tokenId": "t6", "text": "ce qu’il est" },
+                { "tokenId": "t7", "text": "manifeste absurde." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Ce qui is the subject of est, and the adverb manifestement modifies absurde.",
+                "fr": "Ce qui est le sujet de est, et l’adverbe manifestement modifie absurde.",
+                "de": "Ce qui ist das Subjekt von est, und das Adverb manifestement bestimmt absurde näher."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "il-y-a-un-pas",
+              "context": {
+                "roleId": "linguiste",
+                "text": "Vous regrettez ce néologisme ; voulez-vous donc une loi contre lui ?"
+              },
+              "roleId": "chroniqueur",
+              "tokens": [
+                { "tokenId": "t1", "text": "De là à" },
+                { "tokenId": "t2", "text": "légiférer," },
+                { "tokenId": "t3", "text": "il y a un pas" },
+                { "tokenId": "t4", "text": "que je ne" },
+                { "tokenId": "t5", "text": "franchirai pas." },
+                { "tokenId": "t6", "text": "De là que" },
+                { "tokenId": "t7", "text": "dont je ne" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "De là à comes before the infinitive; franchir takes a direct object, hence que.",
+                "fr": "De là à précède l’infinitif ; franchir a un complément direct, d’où que.",
+                "de": "De là à steht vor dem Infinitiv; franchir hat ein direktes Objekt, daher que."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "rien-nimplique",
+              "context": {
+                "roleId": "linguiste",
+                "text": "Vous admirez les classiques : les auteurs vivants n’auraient donc aucun talent ?"
+              },
+              "roleId": "chroniqueur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Rien dans ma thèse" },
+                { "tokenId": "t2", "text": "n’implique" },
+                { "tokenId": "t3", "text": "que les vivants" },
+                { "tokenId": "t4", "text": "en soient" },
+                { "tokenId": "t5", "text": "dépourvus." },
+                { "tokenId": "t6", "text": "n’impliquent" },
+                { "tokenId": "t7", "text": "en soit" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Rien takes a singular verb, n’implique; les vivants takes the plural subjunctive soient.",
+                "fr": "Rien demande un verbe au singulier, n’implique ; les vivants demande le subjonctif pluriel soient.",
+                "de": "Rien verlangt ein Verb im Singular, n’implique; les vivants verlangt den Subjonctif im Plural, soient."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets must appear in your answer, with the verbs in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Emploie les mots entre parenthèses, en mettant les verbes à la forme voulue.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern und setze die Verben in die richtige Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "chroniqueur",
+                  "before": "Toute abréviation trahit la paresse : il faut les proscrire toutes.",
+                  "translation": {
+                    "en": "Every abbreviation betrays laziness: they must all be banned.",
+                    "de": "Jede Abkürzung verrät Faulheit: Man muss sie alle verbieten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "linguiste",
+                  "before": "",
+                  "translation": {
+                    "en": "At that rate, “métro” and “vélo” would be lazy people’s words.",
+                    "de": "Wenn es danach geht, wären „métro“ und „vélo“ Wörter für Faule."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "a-ce-compte-la",
+                    "accepted": { "answers": ["À ce compte-là", "À ce compte là", "À ce compte"] },
+                    "answerExplanation": {
+                      "en": "À ce compte-là introduces the absurd consequence of his principle.",
+                      "fr": "À ce compte-là introduit la conséquence absurde de son principe.",
+                      "de": "À ce compte-là leitet die absurde Folge seines Prinzips ein."
+                    }
+                  },
+                  "after": ", « métro » et « vélo » seraient des mots de paresseux. (compte)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "chroniqueur",
+                  "before": "Ces deux-là sont entrés dans l’usage, c’est différent.",
+                  "translation": {
+                    "en": "Those two have entered common usage; that’s different.",
+                    "de": "Diese beiden sind in den Sprachgebrauch eingegangen, das ist etwas anderes."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "linguiste",
+                  "before": "Vous avez dit « toutes ».",
+                  "translation": {
+                    "en": "You said “all”. Let’s take the logic to its conclusion: no more “cinéma”, no more “photo”, no more “stylo”.",
+                    "de": "Sie haben „alle“ gesagt. Denken wir die Logik konsequent zu Ende: kein „cinéma“, kein „photo“, kein „stylo“ mehr."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "poussons-la-logique",
+                    "accepted": {
+                      "answers": [
+                        "Poussons la logique jusqu’au bout",
+                        "Poussons cette logique jusqu’au bout",
+                        "Poussons votre logique jusqu’au bout",
+                        "Poussons donc la logique jusqu’au bout",
+                        "Poussons donc cette logique jusqu’au bout",
+                        "Poussons donc votre logique jusqu’au bout",
+                        "Poussons jusqu’au bout la logique",
+                        "Poussons jusqu’au bout cette logique"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The imperative Poussons invites everyone to follow the claim to the end.",
+                      "fr": "L’impératif Poussons invite chacun à suivre la thèse jusqu’à la fin.",
+                      "de": "Der Imperativ Poussons lädt alle ein, der These bis zum Ende zu folgen."
+                    }
+                  },
+                  "after": ": plus de « cinéma », plus de « photo », plus de « stylo ». (pousser, logique, bout)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "chroniqueur",
+                  "before": "La moindre conversation deviendrait pénible, j’en conviens.",
+                  "translation": {
+                    "en": "The slightest conversation would become tedious, I admit.",
+                    "de": "Das kleinste Gespräch würde mühsam, das gebe ich zu."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "linguiste",
+                  "before": "Il nous faudrait dire « cinématographe » à chaque sortie,",
+                  "translation": {
+                    "en": "We would have to say “cinématographe” every time we went out, which is patently absurd.",
+                    "de": "Wir müssten bei jedem Ausgehen „cinématographe“ sagen, was offenkundig absurd ist."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "manifestement-absurde",
+                    "accepted": {
+                      "answers": [
+                        "ce qui est manifestement absurde",
+                        "ce qui serait manifestement absurde",
+                        "chose manifestement absurde"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Ce qui sums up the whole consequence and judges it untenable.",
+                      "fr": "Ce qui reprend toute la conséquence et la juge intenable.",
+                      "de": "Ce qui greift die ganze Folge auf und beurteilt sie als unhaltbar."
+                    }
+                  },
+                  "after": ". (manifestement, absurde)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "chroniqueur",
+                  "before": "Soit, je précise : je vise les abréviations obscures dans les lettres officielles.",
+                  "translation": {
+                    "en": "Very well, let me be specific: I am targeting obscure abbreviations in official letters.",
+                    "de": "Gut, ich präzisiere: Ich meine unverständliche Abkürzungen in offiziellen Schreiben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "linguiste",
+                  "before": "Vous voulez donc que l’administration surveille nos messages privés !",
+                  "translation": {
+                    "en": "So you want the authorities to monitor our private messages!",
+                    "de": "Sie wollen also, dass die Behörden unsere privaten Nachrichten überwachen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "chroniqueur",
+                  "before": "Pas du tout :",
+                  "translation": {
+                    "en": "Not at all: you are putting words in my mouth, and my point concerns official letters.",
+                    "de": "Keineswegs: Sie legen mir Worte in den Mund, und mir geht es um offizielle Schreiben."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "vous-me-faites-dire",
+                    "accepted": {
+                      "answers": [
+                        "vous me faites dire ce que je n’ai pas dit",
+                        "vous me faites dire ce que je n’ai jamais dit",
+                        "vous me faites dire ce que je ne dis pas",
+                        "vous me faites dire des choses que je n’ai pas dites",
+                        "vous me faites dire des choses que je n’ai jamais dites",
+                        "vous me faites dire quelque chose que je n’ai pas dit",
+                        "vous me faites dire une chose que je n’ai pas dite"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He did not mention private messages: she is refuting a straw man.",
+                      "fr": "Il n’a pas parlé de messages privés : elle réfute un homme de paille.",
+                      "de": "Er hat keine privaten Nachrichten erwähnt: Sie widerlegt einen Strohmann."
+                    }
+                  },
+                  "after": ", et mon propos concerne les lettres officielles. (faire, dire)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "linguiste",
+                  "before": "Vous avez raison : ma conséquence ne découlait plus de votre thèse.",
+                  "translation": {
+                    "en": "You are right: my consequence no longer followed from your claim.",
+                    "de": "Sie haben recht: Meine Folgerung ergab sich nicht mehr aus Ihrer These."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

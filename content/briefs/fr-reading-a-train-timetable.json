@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-train-timetable",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire un horaire de train",
+  "objective": {
+    "en": "Read a train departures board and find the departure time, the arrival time, the platform and the delays.",
+    "fr": "Lire un tableau des départs et trouver l’heure de départ, l’heure d’arrivée, la voie et les retards.",
+    "de": "Eine Abfahrtstafel lesen und Abfahrtszeit, Ankunftszeit, Gleis und Verspätungen finden."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:27:13.989Z",
+    "inputHashes": { "outline": "2603e7cab1d8d3b0652f3327d2b2a09c24c7285ac0663b48a8d625494fa370d1" }
+  },
+  "kind": "reading",
+  "theme": "travel",
+  "genre": "timetable",
+  "situation": {
+    "en": "It is Monday morning at Lyon Part-Dieu station. Travellers look at the departures board to find their train.",
+    "fr": "Lundi matin, à la gare de Lyon Part-Dieu, les voyageurs regardent le tableau des départs pour trouver leur train.",
+    "de": "Montagmorgen im Bahnhof Lyon Part-Dieu: Die Reisenden schauen auf die Abfahrtstafel, um ihren Zug zu finden."
+  },
+  "readerTask": {
+    "en": "Find when each train leaves and arrives, its platform and its delay, and work out which train really leaves first.",
+    "fr": "Trouver l’heure de départ et d’arrivée de chaque train, sa voie et son retard, et comprendre quel train part vraiment en premier.",
+    "de": "Abfahrt, Ankunft, Gleis und Verspätung jedes Zuges finden und herausfinden, welcher Zug wirklich zuerst abfährt."
+  },
+  "keywords": [
+    {
+      "id": "le-depart",
+      "term": "le départ",
+      "translations": { "en": ["the departure"], "de": ["die Abfahrt"] },
+      "explanation": {
+        "en": "The moment when the train leaves. Départ : 8 h 12 means that it leaves at 8.12.",
+        "fr": "Le moment où le train part. Départ : 8 h 12 veut dire qu’il part à 8 h 12.",
+        "de": "Der Moment, in dem der Zug abfährt. Départ : 8 h 12 heißt, dass er um 8.12 Uhr abfährt."
+      }
+    },
+    {
+      "id": "l-arrivee",
+      "term": "l’arrivée",
+      "translations": { "en": ["the arrival"], "de": ["die Ankunft"] },
+      "explanation": {
+        "en": "The moment when the train reaches its destination, the opposite of le départ.",
+        "fr": "Le moment où le train arrive à destination, le contraire du départ.",
+        "de": "Der Moment, in dem der Zug am Ziel ankommt, das Gegenteil von le départ."
+      }
+    },
+    {
+      "id": "la-voie",
+      "term": "la voie",
+      "translations": { "en": ["the platform", "the track"], "de": ["das Gleis"] },
+      "explanation": {
+        "en": "Where your train stands in the station. It has a letter or a number: voie B, voie 4.",
+        "fr": "L’endroit où se trouve ton train dans la gare. Elle a une lettre ou un numéro : voie B, voie 4.",
+        "de": "Dort steht dein Zug im Bahnhof. Es hat einen Buchstaben oder eine Nummer: voie B, voie 4."
+      }
+    },
+    {
+      "id": "le-retard",
+      "term": "le retard",
+      "translations": { "en": ["the delay"], "de": ["die Verspätung"] },
+      "explanation": {
+        "en": "The extra time you have to wait. Retard : 10 min means that the train leaves 10 minutes later.",
+        "fr": "Le temps d’attente en plus. Retard : 10 min veut dire que le train part 10 minutes plus tard.",
+        "de": "Die Zeit, die du länger wartest. Retard : 10 min heißt, dass der Zug 10 Minuten später abfährt."
+      }
+    },
+    {
+      "id": "a-l-heure",
+      "term": "à l’heure",
+      "translations": { "en": ["on time"], "de": ["pünktlich"] },
+      "explanation": {
+        "en": "With no delay: the train leaves at the time shown.",
+        "fr": "Sans retard : le train part à l’heure indiquée.",
+        "de": "Ohne Verspätung: Der Zug fährt zur angezeigten Zeit ab."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 74,
+      "contents": {
+        "en": "The departures board at Lyon Part-Dieu on Monday at 7.55: four trains (Annecy, Grenoble, Dijon, Marseille), each with its departure, arrival, platform and either a delay or on time. The Annecy train is 10 minutes late, so it leaves after the Grenoble train. A last line says when the doors close.",
+        "fr": "Le tableau des départs de Lyon Part-Dieu, lundi à 7 h 55 : quatre trains (Annecy, Grenoble, Dijon, Marseille), avec le départ, l’arrivée, la voie et un retard ou à l’heure. Le train pour Annecy a 10 minutes de retard : il part donc après le train pour Grenoble. Une dernière ligne dit quand les portes ferment.",
+        "de": "Die Abfahrtstafel in Lyon Part-Dieu am Montag um 7.55 Uhr: vier Züge (Annecy, Grenoble, Dijon, Marseille), jeweils mit Abfahrt, Ankunft, Gleis und Verspätung oder pünktlich. Der Zug nach Annecy hat 10 Minuten Verspätung und fährt daher nach dem Zug nach Grenoble ab. Eine letzte Zeile sagt, wann die Türen schließen."
+      }
+    },
+    "exam": {
+      "targetWords": 35,
+      "contents": {
+        "en": "A Saturday timetable from Nantes to Paris with two trains: the morning train is on time, the evening train is 15 minutes late. Each has its departure, arrival and platform.",
+        "fr": "Les horaires Nantes – Paris du samedi, avec deux trains : le train du matin est à l’heure, le train du soir a 15 minutes de retard. Chacun a son départ, son arrivée et sa voie.",
+        "de": "Ein Fahrplan Nantes – Paris für Samstag mit zwei Zügen: Der Zug am Morgen ist pünktlich, der Zug am Abend hat 15 Minuten Verspätung. Jeder hat Abfahrt, Ankunft und Gleis."
+      }
+    }
+  },
+  "skim": { "focus": "genre" },
+  "detailQuestions": [
+    {
+      "id": "q-departure",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The departure time of the Dijon train",
+        "fr": "L’heure de départ du train pour Dijon",
+        "de": "Die Abfahrtszeit des Zuges nach Dijon"
+      }
+    },
+    {
+      "id": "q-arrival",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The arrival time of the Grenoble train",
+        "fr": "L’heure d’arrivée du train pour Grenoble",
+        "de": "Die Ankunftszeit des Zuges nach Grenoble"
+      }
+    },
+    {
+      "id": "q-platform",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The platform of the Marseille train",
+        "fr": "La voie du train pour Marseille",
+        "de": "Das Gleis des Zuges nach Marseille"
+      }
+    },
+    {
+      "id": "q-delay",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "The delay of the Annecy train",
+        "fr": "Le retard du train pour Annecy",
+        "de": "Die Verspätung des Zuges nach Annecy"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

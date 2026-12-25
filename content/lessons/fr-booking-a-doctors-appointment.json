@@ -1,0 +1,1627 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-booking-a-doctors-appointment",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Prendre rendez-vous chez le médecin",
+  "objective": {
+    "en": "Book a doctor’s appointment by phone, say what is wrong, and accept the time offered or ask for an earlier or later one.",
+    "fr": "Prendre rendez-vous chez le médecin par téléphone, dire où on a mal, puis accepter, avancer ou reporter l’heure proposée.",
+    "de": "Telefonisch einen Arzttermin vereinbaren, sagen, was man hat, und die Uhrzeit annehmen oder nach einer früheren oder späteren fragen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:34:37.663Z",
+    "inputHashes": {
+      "outline": "3bbc594e2ad842d51d0e4abe1bd41b8ff454af100d478f3bea23647cae4f6bcf",
+      "brief": "d8b8654c3a80b53e90e57d52a458f4dc017db617bc4ff68abfe688ee8fd1d554"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["rendez-vous", "cabinet", "urgence", "rhume"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "je-voudrais-rdv",
+                "quest-ce-que-vous-avez",
+                "jai-mal",
+                "ca-vous-va",
+                "ca-me-va",
+                "plus-tot",
+                "plus-tard"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "secretaire",
+                  "text": "Cabinet médical, bonjour !",
+                  "translation": {
+                    "en": "Doctor’s surgery, hello!",
+                    "de": "Arztpraxis, guten Tag!"
+                  },
+                  "note": {
+                    "en": "On the phone, the secretary first says where you are calling.",
+                    "fr": "Au téléphone, la secrétaire dit d’abord où tu appelles.",
+                    "de": "Am Telefon sagt die Sekretärin zuerst, wo du anrufst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "patient",
+                  "text": "Bonjour, madame. Je voudrais prendre rendez-vous, s’il vous plaît.",
+                  "translation": {
+                    "en": "Hello. I would like to make an appointment, please.",
+                    "de": "Guten Tag. Ich möchte bitte einen Termin vereinbaren."
+                  },
+                  "note": {
+                    "en": "Say hello, then say why you are calling.",
+                    "fr": "Dis bonjour, puis dis pourquoi tu appelles.",
+                    "de": "Grüße zuerst und sag dann, warum du anrufst."
+                  },
+                  "expressionIds": ["je-voudrais-rdv"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "secretaire",
+                  "text": "Oui, monsieur. Qu’est-ce que vous avez ?",
+                  "translation": {
+                    "en": "Yes, sir. What’s the matter?",
+                    "de": "Ja, gern. Was haben Sie?"
+                  },
+                  "note": {
+                    "en": "She asks about his health.",
+                    "fr": "Elle pose une question sur sa santé.",
+                    "de": "Sie fragt nach seiner Gesundheit."
+                  },
+                  "expressionIds": ["quest-ce-que-vous-avez"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "patient",
+                  "text": "J’ai mal à la gorge et je suis fatigué.",
+                  "translation": {
+                    "en": "I have a sore throat and I’m tired.",
+                    "de": "Ich habe Halsschmerzen und bin müde."
+                  },
+                  "note": {
+                    "en": "J’ai mal à la + a feminine noun: la gorge.",
+                    "fr": "J’ai mal à la + un nom féminin : la gorge.",
+                    "de": "J’ai mal à la + feminines Nomen: la gorge."
+                  },
+                  "expressionIds": ["jai-mal"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "secretaire",
+                  "text": "D’accord. Jeudi à 10 h, ça vous va ?",
+                  "translation": {
+                    "en": "All right. Thursday at 10, does that suit you?",
+                    "de": "In Ordnung. Donnerstag um 10 Uhr, passt Ihnen das?"
+                  },
+                  "note": {
+                    "en": "She offers a day and a time. 10 h is read dix heures.",
+                    "fr": "Elle propose un jour et une heure. 10 h se lit dix heures.",
+                    "de": "Sie schlägt einen Tag und eine Uhrzeit vor. 10 h liest man dix heures."
+                  },
+                  "expressionIds": ["ca-vous-va"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "patient",
+                  "text": "Jeudi, c’est loin. C’est possible plus tôt ?",
+                  "translation": {
+                    "en": "Thursday is a long way off. Is it possible earlier?",
+                    "de": "Bis Donnerstag ist es noch lange. Geht es früher?"
+                  },
+                  "note": {
+                    "en": "He wants to see the doctor before Thursday.",
+                    "fr": "Il veut voir le médecin avant jeudi.",
+                    "de": "Er möchte vor Donnerstag zum Arzt."
+                  },
+                  "expressionIds": ["plus-tot"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "secretaire",
+                  "text": "Oui, demain à 8 h.",
+                  "translation": { "en": "Yes, tomorrow at 8.", "de": "Ja, morgen um 8 Uhr." },
+                  "note": {
+                    "en": "She offers an earlier day.",
+                    "fr": "Elle propose un jour avant jeudi.",
+                    "de": "Sie schlägt einen früheren Tag vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "patient",
+                  "text": "À 8 h, je travaille. C’est possible plus tard ?",
+                  "translation": {
+                    "en": "I work at 8. Is it possible later?",
+                    "de": "Um 8 Uhr arbeite ich. Geht es später?"
+                  },
+                  "note": {
+                    "en": "First he gives the reason, then he asks for another time.",
+                    "fr": "Il donne d’abord la raison, puis il demande une autre heure.",
+                    "de": "Er nennt zuerst den Grund und fragt dann nach einer anderen Uhrzeit."
+                  },
+                  "expressionIds": ["plus-tard"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "secretaire",
+                  "text": "Alors, demain à 17 h ?",
+                  "translation": {
+                    "en": "Then tomorrow at 5 p.m.?",
+                    "de": "Dann morgen um 17 Uhr?"
+                  },
+                  "note": {
+                    "en": "17 h is five o’clock in the afternoon.",
+                    "fr": "17 h, c’est cinq heures de l’après-midi.",
+                    "de": "17 h ist fünf Uhr nachmittags."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "patient",
+                  "text": "Oui, ça me va. Merci !",
+                  "translation": {
+                    "en": "Yes, that suits me. Thank you!",
+                    "de": "Ja, das passt mir. Danke!"
+                  },
+                  "note": {
+                    "en": "He accepts the time.",
+                    "fr": "Il accepte l’heure.",
+                    "de": "Er nimmt die Uhrzeit an."
+                  },
+                  "expressionIds": ["ca-me-va"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "secretaire",
+                  "text": "Très bien. C’est à quel nom ?",
+                  "translation": {
+                    "en": "Very good. What name is it?",
+                    "de": "Sehr gut. Auf welchen Namen?"
+                  },
+                  "note": {
+                    "en": "She asks for the name to write down the appointment.",
+                    "fr": "Elle demande le nom pour noter le rendez-vous.",
+                    "de": "Sie fragt nach dem Namen, um den Termin einzutragen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "patient",
+                  "text": "Paul Martin.",
+                  "translation": { "en": "Paul Martin.", "de": "Paul Martin." },
+                  "note": {
+                    "en": "You can simply give your first name and surname.",
+                    "fr": "Tu peux simplement donner ton prénom et ton nom.",
+                    "de": "Du kannst einfach deinen Vor- und Nachnamen nennen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "secretaire",
+                  "text": "C’est noté, monsieur Martin. À demain !",
+                  "translation": {
+                    "en": "I’ve made a note of it, Mr Martin. See you tomorrow!",
+                    "de": "Ist notiert, Herr Martin. Bis morgen!"
+                  },
+                  "note": {
+                    "en": "C’est noté: the appointment is written down.",
+                    "fr": "C’est noté : le rendez-vous est écrit.",
+                    "de": "C’est noté: Der Termin ist eingetragen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "patient",
+                  "text": "À demain, madame. Au revoir !",
+                  "translation": {
+                    "en": "See you tomorrow. Goodbye!",
+                    "de": "Bis morgen. Auf Wiederhören!"
+                  },
+                  "note": {
+                    "en": "À + a day says when you will meet again.",
+                    "fr": "À + un jour : tu dis quand vous allez vous revoir.",
+                    "de": "Mit à + Tag sagst du, wann ihr euch wiederseht."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-voudrais-rdv",
+                  "answerExplanation": {
+                    "en": "The polite way to ask for an appointment.",
+                    "fr": "La façon polie de demander un rendez-vous.",
+                    "de": "So bittest du höflich um einen Termin."
+                  }
+                },
+                {
+                  "id": "quest-ce-que-vous-avez",
+                  "answerExplanation": {
+                    "en": "The secretary asks about your health.",
+                    "fr": "La secrétaire pose une question sur ta santé.",
+                    "de": "Die Sekretärin fragt nach deiner Gesundheit."
+                  }
+                },
+                {
+                  "id": "jai-mal",
+                  "answerExplanation": {
+                    "en": "J’ai mal + à la, au or aux + the part of the body.",
+                    "fr": "J’ai mal + à la, au ou aux + la partie du corps.",
+                    "de": "J’ai mal + à la, au oder aux + Körperteil."
+                  }
+                },
+                {
+                  "id": "ca-vous-va",
+                  "answerExplanation": {
+                    "en": "With vous, it asks the other person if the time is all right.",
+                    "fr": "Avec vous, on demande à l’autre personne si l’heure convient.",
+                    "de": "Mit vous fragt man die andere Person, ob die Uhrzeit passt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ca-me-va",
+                  "answerExplanation": {
+                    "en": "With me, you say that the time is all right for you.",
+                    "fr": "Avec me, tu dis que l’heure te convient.",
+                    "de": "Mit me sagst du, dass die Uhrzeit dir passt."
+                  }
+                },
+                {
+                  "id": "plus-tot",
+                  "answerExplanation": {
+                    "en": "Plus tôt means earlier.",
+                    "fr": "Plus tôt veut dire avant.",
+                    "de": "Plus tôt bedeutet früher."
+                  }
+                },
+                {
+                  "id": "plus-tard",
+                  "answerExplanation": {
+                    "en": "Plus tard means later.",
+                    "fr": "Plus tard veut dire après.",
+                    "de": "Plus tard bedeutet später."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "rendez-vous",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un rendez-vous.",
+                    "fr": "Nom masculin : un rendez-vous.",
+                    "de": "Maskulines Nomen: un rendez-vous."
+                  }
+                },
+                {
+                  "id": "cabinet",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un cabinet médical.",
+                    "fr": "Nom masculin : un cabinet médical.",
+                    "de": "Maskulines Nomen: un cabinet médical."
+                  }
+                },
+                {
+                  "id": "urgence",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une urgence.",
+                    "fr": "Nom féminin : une urgence.",
+                    "de": "Feminines Nomen: une urgence."
+                  }
+                },
+                {
+                  "id": "rhume",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un rhume.",
+                    "fr": "Nom masculin : un rhume.",
+                    "de": "Maskulines Nomen: un rhume."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["rendez-vous", "cabinet", "urgence", "rhume"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "je-voudrais-rdv",
+              "context": { "roleId": "secretaire", "text": "Cabinet du docteur Morel, bonjour !" },
+              "roleId": "patient",
+              "before": "Bonjour, madame.",
+              "after": "avec le docteur Morel.",
+              "choiceExpressionIds": [
+                "jai-mal",
+                "je-voudrais-rdv",
+                "ca-me-va",
+                "quest-ce-que-vous-avez"
+              ],
+              "answerExplanation": {
+                "en": "He says why he is calling: he wants an appointment with the doctor.",
+                "fr": "Il dit pourquoi il appelle : il veut un rendez-vous avec le médecin.",
+                "de": "Er sagt, warum er anruft: Er möchte einen Termin beim Arzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "quest-ce-que-vous-avez",
+              "context": { "roleId": "patient", "text": "Bonjour, madame. Je suis malade." },
+              "roleId": "secretaire",
+              "before": "Je suis désolée, monsieur.",
+              "after": "",
+              "choiceExpressionIds": ["ca-me-va", "plus-tard", "quest-ce-que-vous-avez", "jai-mal"],
+              "answerExplanation": {
+                "en": "He is ill, so she asks what is wrong.",
+                "fr": "Il est malade, alors elle demande ce qu’il a.",
+                "de": "Er ist krank, also fragt sie, was er hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "jai-mal",
+              "context": { "roleId": "secretaire", "text": "Qu’est-ce que vous avez, monsieur ?" },
+              "roleId": "patient",
+              "before": "",
+              "after": "à la tête.",
+              "choiceExpressionIds": ["jai-mal", "je-voudrais-rdv", "ca-me-va", "ca-vous-va"],
+              "answerExplanation": {
+                "en": "He says where it hurts: J’ai mal à la tête.",
+                "fr": "Il dit où il a mal : J’ai mal à la tête.",
+                "de": "Er sagt, wo es wehtut: J’ai mal à la tête."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "ca-vous-va",
+              "context": {
+                "roleId": "patient",
+                "text": "Je voudrais un rendez-vous lundi, s’il vous plaît."
+              },
+              "roleId": "secretaire",
+              "before": "J’ai une place lundi à 9 h.",
+              "after": "",
+              "choiceExpressionIds": ["je-voudrais-rdv", "jai-mal", "ca-me-va", "ca-vous-va"],
+              "answerExplanation": {
+                "en": "She offers a time and asks if it suits him.",
+                "fr": "Elle propose une heure et demande si elle lui convient.",
+                "de": "Sie schlägt eine Uhrzeit vor und fragt, ob sie ihm passt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ca-me-va",
+              "context": { "roleId": "secretaire", "text": "Mardi à 14 h, ça vous va ?" },
+              "roleId": "patient",
+              "before": "Oui, c’est parfait.",
+              "after": "",
+              "choiceExpressionIds": [
+                "plus-tot",
+                "ca-me-va",
+                "plus-tard",
+                "quest-ce-que-vous-avez"
+              ],
+              "answerExplanation": {
+                "en": "Oui, c’est parfait: he accepts the time.",
+                "fr": "Oui, c’est parfait : il accepte l’heure.",
+                "de": "Oui, c’est parfait: Er nimmt die Uhrzeit an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "plus-tot",
+              "context": { "roleId": "secretaire", "text": "Vendredi à 16 h, ça vous va ?" },
+              "roleId": "patient",
+              "before": "À 16 h, je travaille, mais je suis libre à 14 h.",
+              "after": "",
+              "choiceExpressionIds": ["plus-tard", "ca-me-va", "plus-tot", "jai-mal"],
+              "answerExplanation": {
+                "en": "14 h is before 16 h, so he asks for an earlier time.",
+                "fr": "14 h, c’est avant 16 h : il demande plus tôt.",
+                "de": "14 Uhr ist vor 16 Uhr, also fragt er nach einer früheren Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "plus-tard",
+              "context": { "roleId": "secretaire", "text": "Mercredi à 9 h, ça vous va ?" },
+              "roleId": "patient",
+              "before": "À 9 h, je travaille, mais je suis libre à 11 h.",
+              "after": "",
+              "choiceExpressionIds": [
+                "plus-tard",
+                "plus-tot",
+                "quest-ce-que-vous-avez",
+                "ca-me-va"
+              ],
+              "answerExplanation": {
+                "en": "11 h is after 9 h, so he asks for a later time.",
+                "fr": "11 h, c’est après 9 h : il demande plus tard.",
+                "de": "11 Uhr ist nach 9 Uhr, also fragt er nach einer späteren Uhrzeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "je-voudrais-rdv",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bonjour," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "voudrais" },
+                { "tokenId": "t4", "text": "prendre" },
+                { "tokenId": "t5", "text": "rendez-vous" },
+                { "tokenId": "t6", "text": "demain." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Je voudrais, then the infinitive prendre, then rendez-vous.",
+                "fr": "Je voudrais, puis l’infinitif prendre, puis rendez-vous.",
+                "de": "Je voudrais, dann der Infinitiv prendre, dann rendez-vous."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "quest-ce-que-vous-avez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bonjour," },
+                { "tokenId": "t2", "text": "monsieur." },
+                { "tokenId": "t3", "text": "Qu’est-ce que" },
+                { "tokenId": "t4", "text": "vous" },
+                { "tokenId": "t5", "text": "avez" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After qu’est-ce que, the subject vous comes before the verb.",
+                "fr": "Après qu’est-ce que, le sujet vous est avant le verbe.",
+                "de": "Nach qu’est-ce que steht das Subjekt vous vor dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "jai-mal",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "mal" },
+                { "tokenId": "t3", "text": "au ventre" },
+                { "tokenId": "t4", "text": "et" },
+                { "tokenId": "t5", "text": "à la tête." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "J’ai mal comes first, then the parts of the body.",
+                "fr": "J’ai mal vient d’abord, puis les parties du corps.",
+                "de": "Zuerst J’ai mal, dann die Körperteile."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "ca-vous-va",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mardi" },
+                { "tokenId": "t2", "text": "à 15 h," },
+                { "tokenId": "t3", "text": "ça" },
+                { "tokenId": "t4", "text": "vous" },
+                { "tokenId": "t5", "text": "va" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The day and the time first, then the question. Vous stands before va.",
+                "fr": "D’abord le jour et l’heure, puis la question. Vous est avant va.",
+                "de": "Zuerst Tag und Uhrzeit, dann die Frage. Vous steht vor va."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ca-me-va",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui," },
+                { "tokenId": "t2", "text": "jeudi," },
+                { "tokenId": "t3", "text": "ça" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "va." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Me stands before the verb va.",
+                "fr": "Me est avant le verbe va.",
+                "de": "Me steht vor dem Verb va."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "plus-tot",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Lundi," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "possible" },
+                { "tokenId": "t4", "text": "plus" },
+                { "tokenId": "t5", "text": "tôt" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "C’est possible, then plus tôt.",
+                "fr": "C’est possible, puis plus tôt.",
+                "de": "C’est possible, dann plus tôt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "plus-tard",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je travaille" },
+                { "tokenId": "t2", "text": "le matin." },
+                { "tokenId": "t3", "text": "C’est" },
+                { "tokenId": "t4", "text": "possible" },
+                { "tokenId": "t5", "text": "plus" },
+                { "tokenId": "t6", "text": "tard" },
+                { "tokenId": "t7", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t3", "t4", "t5", "t6", "t7", "t1", "t2"]
+              ],
+              "answerExplanation": {
+                "en": "C’est possible, then plus tard. You can give the reason before or after the question.",
+                "fr": "C’est possible, puis plus tard. Tu peux donner la raison avant ou après la question.",
+                "de": "C’est possible, dann plus tard. Den Grund kannst du vor oder nach der Frage nennen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "je-voudrais-rdv",
+              "context": { "roleId": "secretaire", "text": "Cabinet médical, bonjour !" },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Oui, ça me va." },
+                {
+                  "optionId": "o2",
+                  "text": "Bonjour, je voudrais prendre rendez-vous, s’il vous plaît."
+                },
+                { "optionId": "o3", "text": "C’est possible plus tard ?" },
+                { "optionId": "o4", "text": "À demain, madame." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The call is just starting: he says hello and asks for an appointment.",
+                "fr": "L’appel commence : il dit bonjour et demande un rendez-vous.",
+                "de": "Das Gespräch beginnt gerade: Er grüßt und bittet um einen Termin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "quest-ce-que-vous-avez",
+              "context": { "roleId": "patient", "text": "Bonjour, madame. Je ne vais pas bien." },
+              "roleId": "secretaire",
+              "options": [
+                { "optionId": "o1", "text": "J’ai mal à la gorge." },
+                { "optionId": "o2", "text": "Oui, ça me va." },
+                { "optionId": "o3", "text": "Au revoir, monsieur." },
+                { "optionId": "o4", "text": "Qu’est-ce que vous avez, monsieur ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He is not well, so she asks what the matter is.",
+                "fr": "Il ne va pas bien, alors elle demande ce qu’il a.",
+                "de": "Es geht ihm nicht gut, also fragt sie, was er hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "jai-mal",
+              "context": { "roleId": "secretaire", "text": "Qu’est-ce que vous avez ?" },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "J’ai mal au dos et aux pieds." },
+                { "optionId": "o2", "text": "Jeudi à 10 h." },
+                { "optionId": "o3", "text": "C’est possible plus tôt ?" },
+                { "optionId": "o4", "text": "Oui, ça me va." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks what is wrong: he says where it hurts.",
+                "fr": "Elle demande ce qu’il a : il dit où il a mal.",
+                "de": "Sie fragt, was er hat: Er sagt, wo es wehtut."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ca-vous-va",
+              "context": { "roleId": "patient", "text": "C’est possible vendredi, madame ?" },
+              "roleId": "secretaire",
+              "options": [
+                { "optionId": "o1", "text": "Oui, j’ai mal à la tête." },
+                { "optionId": "o2", "text": "Je voudrais prendre rendez-vous." },
+                { "optionId": "o3", "text": "Oui, vendredi à 11 h, ça vous va ?" },
+                { "optionId": "o4", "text": "Oui, lundi, c’est vendredi." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for Friday: she offers a time on Friday.",
+                "fr": "Il demande vendredi : elle propose une heure vendredi.",
+                "de": "Er fragt nach Freitag: Sie schlägt eine Uhrzeit am Freitag vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ca-me-va",
+              "context": { "roleId": "secretaire", "text": "Lundi à 8 h 30, ça vous va ?" },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "J’ai mal au ventre." },
+                { "optionId": "o2", "text": "Oui, ça me va très bien." },
+                { "optionId": "o3", "text": "Qu’est-ce que vous avez ?" },
+                { "optionId": "o4", "text": "Bonjour, je voudrais prendre rendez-vous." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ça vous va ? is answered here with ça me va.",
+                "fr": "Ici, on répond à Ça vous va ? avec ça me va.",
+                "de": "Auf Ça vous va ? antwortet er hier mit ça me va."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "plus-tot",
+              "context": { "roleId": "secretaire", "text": "Samedi à 11 h, ça vous va ?" },
+              "roleId": "patient",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Non, je suis libre à 9 h. C’est possible plus tard ?"
+                },
+                { "optionId": "o2", "text": "Non, je suis libre à 9 h. Ça me va." },
+                { "optionId": "o3", "text": "Non, je suis libre à 9 h. Qu’est-ce que vous avez ?" },
+                { "optionId": "o4", "text": "Non, je suis libre à 9 h. C’est possible plus tôt ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "9 h is before 11 h: he needs plus tôt.",
+                "fr": "9 h, c’est avant 11 h : il faut plus tôt.",
+                "de": "9 Uhr ist vor 11 Uhr: Hier passt plus tôt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "plus-tard",
+              "context": { "roleId": "secretaire", "text": "Mardi à 9 h, ça vous va ?" },
+              "roleId": "patient",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Non, je suis libre à midi. C’est possible plus tard ?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Non, je suis libre à midi. C’est possible plus tôt ?"
+                },
+                { "optionId": "o3", "text": "Non, je suis libre à midi. Ça me va." },
+                { "optionId": "o4", "text": "Non, je suis libre à midi. Qu’est-ce que vous avez ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Noon is after 9 h: he needs plus tard.",
+                "fr": "Midi, c’est après 9 h : il faut plus tard.",
+                "de": "Zwölf Uhr mittags ist nach 9 Uhr: Hier passt plus tard."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rendez-vous",
+              "wordId": "rendez-vous",
+              "prompt": { "en": "appointment", "de": "Termin" },
+              "accepted": { "answers": ["un rendez-vous"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with a hyphen: un rendez-vous.",
+                "fr": "Nom masculin, avec un trait d’union : un rendez-vous.",
+                "de": "Maskulines Nomen, mit Bindestrich: un rendez-vous."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-cabinet",
+              "wordId": "cabinet",
+              "prompt": { "en": "doctor’s surgery", "de": "Arztpraxis" },
+              "accepted": {
+                "answers": ["un cabinet médical", "un cabinet", "un cabinet de médecin"]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: un cabinet médical.",
+                "fr": "Nom masculin : un cabinet médical.",
+                "de": "Maskulines Nomen: un cabinet médical."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-urgence",
+              "wordId": "urgence",
+              "prompt": { "en": "emergency", "de": "Notfall" },
+              "accepted": { "answers": ["une urgence"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une urgence.",
+                "fr": "Nom féminin : une urgence.",
+                "de": "Feminines Nomen: une urgence."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rhume",
+              "wordId": "rhume",
+              "prompt": { "en": "cold (illness)", "de": "Erkältung" },
+              "accepted": { "answers": ["un rhume", "un refroidissement", "un coup de froid"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with rh- at the start: un rhume.",
+                "fr": "Nom masculin, avec rh- au début : un rhume.",
+                "de": "Maskulines Nomen, mit rh- am Anfang: un rhume."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "je-voudrais-rdv",
+              "context": { "roleId": "secretaire", "text": "Cabinet du docteur Petit, bonjour !" },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Bonjour, je" },
+                { "tokenId": "t2", "text": "voudrais" },
+                { "tokenId": "t3", "text": "prendre" },
+                { "tokenId": "t4", "text": "rendez-vous avec le docteur." },
+                { "tokenId": "t6", "text": "voudrait" },
+                { "tokenId": "t7", "text": "faire" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Je voudrais ends in -s, and the verb with rendez-vous is prendre, not faire.",
+                "fr": "Je voudrais finit par -s, et avec rendez-vous on dit prendre, pas faire.",
+                "de": "Je voudrais endet auf -s, und zu rendez-vous gehört prendre, nicht faire."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "quest-ce-que-vous-avez",
+              "context": {
+                "roleId": "patient",
+                "text": "Je voudrais venir aujourd’hui, je suis malade."
+              },
+              "roleId": "secretaire",
+              "tokens": [
+                { "tokenId": "t1", "text": "D’accord. Qu’est-ce que" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "avez, monsieur ?" },
+                { "tokenId": "t4", "text": "êtes, monsieur ?" },
+                { "tokenId": "t5", "text": "votre" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "To ask about someone’s health, French uses avoir here: vous avez.",
+                "fr": "Pour demander ce qu’une personne a, on utilise ici avoir : vous avez.",
+                "de": "Um zu fragen, was jemand hat, steht hier avoir: vous avez."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "jai-mal",
+              "context": { "roleId": "secretaire", "text": "Qu’est-ce que vous avez, monsieur ?" },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "mal" },
+                { "tokenId": "t3", "text": "au" },
+                { "tokenId": "t4", "text": "dos, madame." },
+                { "tokenId": "t5", "text": "Je suis" },
+                { "tokenId": "t6", "text": "à la" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "You say avoir mal, and dos is masculine: au dos.",
+                "fr": "On dit avoir mal, et dos est masculin : au dos.",
+                "de": "Man sagt avoir mal, und dos ist maskulin: au dos."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "ca-vous-va",
+              "context": { "roleId": "patient", "text": "C’est possible mercredi ?" },
+              "roleId": "secretaire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, à 14 h," },
+                { "tokenId": "t2", "text": "ça vous" },
+                { "tokenId": "t4", "text": "va ?" },
+                { "tokenId": "t5", "text": "vont ?" },
+                { "tokenId": "t6", "text": "votre" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "The subject is ça, so the verb is va. Votre needs a noun after it.",
+                "fr": "Le sujet est ça, donc le verbe est va. Après votre, il faut un nom.",
+                "de": "Das Subjekt ist ça, also heißt das Verb va. Nach votre braucht man ein Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 236,
+          "timeLimitS": 354,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. If there is a word in brackets, use it.",
+            "fr": "Complète chaque trou avec une expression de la leçon. S’il y a un mot entre parenthèses, utilise-le.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Steht ein Wort in Klammern, benutze es."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "secretaire",
+                  "before": "Cabinet du docteur Petit, bonjour !",
+                  "translation": {
+                    "en": "Dr Petit’s surgery, hello!",
+                    "de": "Praxis Doktor Petit, guten Tag!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "patient",
+                  "before": "Bonjour, madame.",
+                  "translation": {
+                    "en": "Hello. I would like to make an appointment with Dr Petit.",
+                    "de": "Guten Tag. Ich möchte einen Termin bei Doktor Petit vereinbaren."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "je-voudrais-rdv",
+                    "accepted": {
+                      "answers": [
+                        "Je voudrais prendre rendez-vous",
+                        "Je voudrais prendre un rendez-vous",
+                        "J’aimerais prendre rendez-vous",
+                        "J’aimerais prendre un rendez-vous",
+                        "Je souhaite prendre rendez-vous",
+                        "Je souhaite prendre un rendez-vous",
+                        "Je souhaiterais prendre rendez-vous",
+                        "Je souhaiterais prendre un rendez-vous"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks politely: Je voudrais prendre rendez-vous.",
+                      "fr": "Il demande poliment : Je voudrais prendre rendez-vous.",
+                      "de": "Er bittet höflich: Je voudrais prendre rendez-vous."
+                    }
+                  },
+                  "after": "avec le docteur Petit. (prendre)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "secretaire",
+                  "before": "D’accord.",
+                  "translation": {
+                    "en": "All right. What’s the matter?",
+                    "de": "In Ordnung. Was haben Sie?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "quest-ce-que-vous-avez",
+                    "accepted": {
+                      "answers": ["Qu’est-ce que vous avez", "Qu’avez-vous", "Vous avez quoi"]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about his health: Qu’est-ce que vous avez ?",
+                      "fr": "Elle demande ce qu’il a : Qu’est-ce que vous avez ?",
+                      "de": "Sie fragt, was er hat: Qu’est-ce que vous avez ?"
+                    }
+                  },
+                  "after": "? (avez)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "patient",
+                  "before": "",
+                  "translation": {
+                    "en": "I have a sore throat and a headache.",
+                    "de": "Ich habe Hals- und Kopfschmerzen."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "jai-mal",
+                    "accepted": { "answers": ["J’ai mal"] },
+                    "answerExplanation": {
+                      "en": "J’ai mal + à la + the part of the body.",
+                      "fr": "J’ai mal + à la + la partie du corps.",
+                      "de": "J’ai mal + à la + Körperteil."
+                    }
+                  },
+                  "after": "à la gorge et à la tête."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "secretaire",
+                  "before": "Mardi à 11 h,",
+                  "translation": {
+                    "en": "Tuesday at 11, does that suit you?",
+                    "de": "Dienstag um 11 Uhr, passt Ihnen das?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "ca-vous-va",
+                    "accepted": {
+                      "answers": [
+                        "ça vous va",
+                        "Ça vous va",
+                        "cela vous va",
+                        "est-ce que ça vous va",
+                        "est-ce que cela vous va",
+                        "ça va pour vous",
+                        "cela vous va-t-il"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks if the time is all right: ça vous va ?",
+                      "fr": "Elle demande si l’heure convient : ça vous va ?",
+                      "de": "Sie fragt, ob die Uhrzeit passt: ça vous va ?"
+                    }
+                  },
+                  "after": "? (va)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "patient",
+                  "before": "À 11 h, je travaille, mais je suis libre à 9 h.",
+                  "translation": {
+                    "en": "I work at 11, but I’m free at 9. Is it possible earlier?",
+                    "de": "Um 11 Uhr arbeite ich, aber um 9 Uhr habe ich Zeit. Geht es früher?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "plus-tot",
+                    "accepted": {
+                      "answers": [
+                        "C’est possible plus tôt",
+                        "Est-ce que c’est possible plus tôt",
+                        "Est-ce possible plus tôt",
+                        "Plus tôt, c’est possible",
+                        "Plus tôt, est-ce que c’est possible",
+                        "C’est possible avant",
+                        "Est-ce que c’est possible avant",
+                        "Est-ce possible avant"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "9 h is before 11 h: C’est possible plus tôt ?",
+                      "fr": "9 h, c’est avant 11 h : C’est possible plus tôt ?",
+                      "de": "9 Uhr ist vor 11 Uhr: C’est possible plus tôt ?"
+                    }
+                  },
+                  "after": "? (possible)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "secretaire",
+                  "before": "Non, je suis désolée. Mercredi à 8 h ?",
+                  "translation": {
+                    "en": "No, I’m sorry. Wednesday at 8?",
+                    "de": "Nein, tut mir leid. Mittwoch um 8 Uhr?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "patient",
+                  "before": "À 8 h, je travaille, mais je suis libre à midi.",
+                  "translation": {
+                    "en": "I work at 8, but I’m free at noon. Is it possible later?",
+                    "de": "Um 8 Uhr arbeite ich, aber mittags um zwölf habe ich Zeit. Geht es später?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "plus-tard",
+                    "accepted": {
+                      "answers": [
+                        "C’est possible plus tard",
+                        "Est-ce que c’est possible plus tard",
+                        "Est-ce possible plus tard",
+                        "Plus tard, c’est possible",
+                        "Plus tard, est-ce que c’est possible",
+                        "C’est possible après",
+                        "Est-ce que c’est possible après",
+                        "Est-ce possible après"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Noon is after 8 h: C’est possible plus tard ?",
+                      "fr": "Midi, c’est après 8 h : C’est possible plus tard ?",
+                      "de": "Zwölf Uhr mittags ist nach 8 Uhr: C’est possible plus tard ?"
+                    }
+                  },
+                  "after": "? (possible)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "secretaire",
+                  "before": "Oui, mercredi à midi, c’est possible.",
+                  "translation": {
+                    "en": "Yes, Wednesday at noon is possible.",
+                    "de": "Ja, Mittwoch um zwölf Uhr mittags geht."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "patient",
+                  "before": "Très bien,",
+                  "translation": {
+                    "en": "Very good, that suits me, thank you.",
+                    "de": "Sehr gut, das passt mir, danke."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "ca-me-va",
+                    "accepted": {
+                      "answers": [
+                        "ça me va",
+                        "Ça me va",
+                        "ça me convient",
+                        "cela me va",
+                        "cela me convient",
+                        "c’est bon pour moi",
+                        "ça va pour moi"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He accepts the time: ça me va.",
+                      "fr": "Il accepte l’heure : ça me va.",
+                      "de": "Er nimmt die Uhrzeit an: ça me va."
+                    }
+                  },
+                  "after": ", merci."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "secretaire",
+                  "before": "C’est noté. À mercredi, monsieur !",
+                  "translation": {
+                    "en": "I’ve made a note of it. See you on Wednesday!",
+                    "de": "Ist notiert. Bis Mittwoch!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "patient",
+                  "before": "À mercredi, madame. Au revoir !",
+                  "translation": {
+                    "en": "See you on Wednesday. Goodbye!",
+                    "de": "Bis Mittwoch. Auf Wiederhören!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-missed-delivery-card",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a missed delivery card",
+  "objective": {
+    "en": "Read the card a delivery driver leaves when you are out and find when they came, where your parcel is now and when you can collect it.",
+    "fr": "Lire l’avis de passage d’un livreur et trouver quand il est venu, où est ton colis maintenant et quand tu peux aller le chercher.",
+    "de": "Die Benachrichtigungskarte eines Paketfahrers lesen und finden, wann er da war, wo dein Paket jetzt ist und wann du es abholen kannst."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:27:42.617Z",
+    "inputHashes": {
+      "outline": "6e077869be2a884174c63b3d7cfeefa1d6e6b18c7bcb92bbf1c5069538b2da67",
+      "brief": "053492cf371a7b88d42a1025c943217f23480a678347e94a17371c8aec6a9bec"
+    }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "notice",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Sorry we missed you!",
+      "meta": ["Swift Parcels", "To: Emma Clark, 14 Mill Road"],
+      "paragraphs": [
+        "We came today, Tuesday 6 May, at 10.20, but you were out.",
+        "Your parcel is now with your neighbour, Mr Hill, at number 12.",
+        "Mr Hill gets home at 5 pm. You can collect your parcel this evening, from 5.30 to 8 pm. Please bring this card.",
+        "Any questions? Call us on 01632 960518.\nYour driver, Dan"
+      ],
+      "highlights": [
+        { "keywordId": "out", "text": "out" },
+        { "keywordId": "parcel", "text": "parcel" },
+        { "keywordId": "neighbour", "text": "neighbour" },
+        { "keywordId": "collect", "text": "collect" },
+        { "keywordId": "driver", "text": "driver" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Sorry, you were out!",
+      "meta": ["To: Ben Shaw, Flat 3"],
+      "paragraphs": [
+        "We came today, Friday, at 2.15 pm.",
+        "Your parcel is now at the post office in Park Street.",
+        "You can collect it tomorrow from 9 am. Please bring your passport."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["parcel", "driver", "out", "neighbour", "collect"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["parcel", "driver", "out", "neighbour", "collect"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "What is this card for?",
+              "options": [
+                { "optionId": "o1", "text": "To ask Emma to pay for a parcel" },
+                { "optionId": "o2", "text": "To tell Emma where her parcel is" },
+                { "optionId": "o3", "text": "To invite Emma to a party" },
+                { "optionId": "o4", "text": "To tell Emma about a new shop" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Sorry we missed you! means that the driver came but Emma was not there. The card tells her where her parcel is now.",
+                "fr": "Sorry we missed you! veut dire que le livreur est venu, mais qu’Emma n’était pas là. L’avis lui dit où est son colis maintenant.",
+                "de": "Sorry we missed you! heißt: Der Fahrer war da, aber Emma nicht. Die Karte sagt ihr, wo ihr Paket jetzt ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "When was the driver at Emma’s door?",
+              "options": [
+                { "optionId": "o1", "text": "On Tuesday at 5.30 pm" },
+                { "optionId": "o2", "text": "On Monday at 10.20 am" },
+                { "optionId": "o3", "text": "On Tuesday at 10.20 am" },
+                { "optionId": "o4", "text": "On Tuesday at 5 pm" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The card says: We came today, Tuesday 6 May, at 10.20. At 5 pm Mr Hill gets home, and from 5.30 Emma can collect the parcel.",
+                "fr": "L’avis dit : We came today, Tuesday 6 May, at 10.20. À 17 h, M. Hill rentre chez lui, et à partir de 17 h 30, Emma peut aller chercher le colis.",
+                "de": "Auf der Karte steht: We came today, Tuesday 6 May, at 10.20. Um 17 Uhr kommt Mr Hill nach Hause, und ab 17.30 Uhr kann Emma das Paket abholen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-where",
+              "question": "Where is Emma’s parcel now?",
+              "options": [
+                { "optionId": "o1", "text": "With Mr Hill at number 12" },
+                { "optionId": "o2", "text": "With Dan, the driver" },
+                { "optionId": "o3", "text": "At the post office" },
+                { "optionId": "o4", "text": "At Emma’s home at number 14" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Your parcel is now with your neighbour, Mr Hill, at number 12. Number 14 is Emma’s address.",
+                "fr": "Your parcel is now with your neighbour, Mr Hill, at number 12. Le numéro 14 est l’adresse d’Emma.",
+                "de": "Your parcel is now with your neighbour, Mr Hill, at number 12. Nummer 14 ist Emmas Adresse."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-collect",
+              "question": "When can Emma collect her parcel?",
+              "options": [
+                { "optionId": "o1", "text": "At 11 in the morning" },
+                { "optionId": "o2", "text": "At 3 in the afternoon" },
+                { "optionId": "o3", "text": "At 9 in the evening" },
+                { "optionId": "o4", "text": "At 6 in the evening" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She can collect it this evening, from 5.30 to 8 pm. 6 pm is between these two times.",
+                "fr": "Elle peut aller le chercher this evening, from 5.30 to 8 pm. 18 h est entre ces deux heures.",
+                "de": "Sie kann es this evening, from 5.30 to 8 pm abholen. 18 Uhr liegt zwischen diesen beiden Zeiten."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-bring",
+              "statement": "Emma needs to bring the card to Mr Hill’s home.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the card says Please bring this card.",
+                "fr": "Vrai : l’avis dit Please bring this card (apportez cet avis).",
+                "de": "Richtig: Auf der Karte steht Please bring this card (bitte diese Karte mitbringen)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the card gives it.",
+            "fr": "Remets les informations dans l’ordre de l’avis.",
+            "de": "Bring die Informationen in die Reihenfolge der Karte."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "When Emma can collect the parcel" },
+                { "pieceId": "p5", "text": "The phone number for questions" },
+                { "pieceId": "p1", "text": "When the driver came" },
+                { "pieceId": "p4", "text": "What Emma needs to bring" },
+                { "pieceId": "p2", "text": "Where the parcel is now" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First the visit (We came today), then the place (with your neighbour), the time to collect it (this evening), what to bring (this card) and the phone number (Call us).",
+                "fr": "D’abord le passage (We came today), puis le lieu (with your neighbour), l’heure pour aller le chercher (this evening), ce qu’il faut apporter (this card) et le téléphone (Call us).",
+                "de": "Zuerst der Besuch (We came today), dann der Ort (with your neighbour), die Abholzeit (this evening), was man mitbringt (this card) und die Telefonnummer (Call us)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 131,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-time",
+              "question": "What time was the driver at Ben’s flat?",
+              "options": [
+                { "optionId": "o1", "text": "At 9 am" },
+                { "optionId": "o2", "text": "At 2.15 pm" },
+                { "optionId": "o3", "text": "At 3 pm" },
+                { "optionId": "o4", "text": "At 12.15 pm" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "We came today, Friday, at 2.15 pm. 9 am is the time for the post office.",
+                "fr": "We came today, Friday, at 2.15 pm. 9 h, c’est l’heure pour la poste.",
+                "de": "We came today, Friday, at 2.15 pm. 9 Uhr ist die Zeit für die Post."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-where",
+              "question": "Where is Ben’s parcel now?",
+              "options": [
+                { "optionId": "o1", "text": "With a neighbour" },
+                { "optionId": "o2", "text": "In Flat 3" },
+                { "optionId": "o3", "text": "With the driver" },
+                { "optionId": "o4", "text": "At the post office" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Your parcel is now at the post office in Park Street. Flat 3 is Ben’s home.",
+                "fr": "Your parcel is now at the post office in Park Street. Flat 3 est l’appartement de Ben.",
+                "de": "Your parcel is now at the post office in Park Street. Flat 3 ist Bens Wohnung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-day",
+              "question": "What day can Ben collect his parcel?",
+              "options": [
+                { "optionId": "o1", "text": "On Saturday" },
+                { "optionId": "o2", "text": "On Friday" },
+                { "optionId": "o3", "text": "On Thursday" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The card is from Friday and says: You can collect it tomorrow. The day after Friday is Saturday.",
+                "fr": "L’avis date de vendredi et dit : You can collect it tomorrow. Le lendemain de vendredi, c’est samedi.",
+                "de": "Die Karte ist von Freitag und sagt: You can collect it tomorrow. Der Tag nach Freitag ist Samstag."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-early",
+              "statement": "Ben can collect his parcel at 8 o’clock in the morning.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: he can collect it from 9 am, so 8 o’clock is too early.",
+                "fr": "Faux : il peut aller le chercher from 9 am (à partir de 9 h), donc 8 h, c’est trop tôt.",
+                "de": "Falsch: Er kann es from 9 am (ab 9 Uhr) abholen, also ist 8 Uhr zu früh."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-bring",
+              "question": "What does Ben need to bring?",
+              "options": [
+                { "optionId": "o1", "text": "Some stamps" },
+                { "optionId": "o2", "text": "Some money" },
+                { "optionId": "o3", "text": "His passport" },
+                { "optionId": "o4", "text": "An envelope" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The card says: Please bring your passport.",
+                "fr": "L’avis dit : Please bring your passport (apportez votre passeport).",
+                "de": "Auf der Karte steht: Please bring your passport (bitte den Reisepass mitbringen)."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

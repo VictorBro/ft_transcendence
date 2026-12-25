@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 2,
+  "id": "de-separable-verbs",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Trennbare Verben",
+  "objective": {
+    "en": "Use separable verbs such as aufstehen and anrufen: put the prefix at the end of the sentence, and keep the verb in one piece at the end after können.",
+    "fr": "Utiliser les verbes à particule séparable comme aufstehen et anrufen : mettre la particule à la fin de la phrase et garder le verbe en un seul mot à la fin après können.",
+    "de": "Trennbare Verben wie aufstehen und anrufen verwenden: mit der Vorsilbe am Satzende und nach können ungetrennt am Ende."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:59:25.789Z",
+    "inputHashes": { "outline": "bd09032dd480067d16726d72e891481824a9970fa3301f8493d7b4b0a45bb3fb" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers separable verbs in the present tense in statements and questions, and after können. Excludes the perfect tense, subordinate clauses, the imperative and inseparable verbs.",
+    "fr": "Couvre les verbes séparables au présent, dans les phrases affirmatives et les questions, et après können. Exclut le parfait, les subordonnées, l’impératif et les verbes inséparables.",
+    "de": "Behandelt trennbare Verben im Präsens in Aussagen und Fragen und nach können. Ausgeschlossen sind Perfekt, Nebensätze, Imperativ und untrennbare Verben."
+  },
+  "prerequisites": [
+    {
+      "en": "Present tense of regular verbs and of verbs with a vowel change",
+      "fr": "Le présent des verbes réguliers et des verbes à changement de voyelle",
+      "de": "Präsens der regelmäßigen Verben und der Verben mit Vokalwechsel"
+    },
+    {
+      "en": "The modal verb können with the infinitive at the end",
+      "fr": "Le verbe de modalité können avec l’infinitif à la fin",
+      "de": "Das Modalverb können mit dem Infinitiv am Satzende"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-forms",
+      "summary": {
+        "en": "The verb part takes the usual present endings: ich stehe auf, du stehst auf, er sieht fern.",
+        "fr": "La partie verbale prend les terminaisons habituelles du présent : ich stehe auf, du stehst auf, er sieht fern.",
+        "de": "Der Verbteil bekommt die normalen Präsensendungen: ich stehe auf, du stehst auf, er sieht fern."
+      }
+    },
+    {
+      "id": "rule-prefix-end",
+      "summary": {
+        "en": "In statements and questions in the present, the prefix goes to the end: Ich stehe um sieben auf.",
+        "fr": "Dans les phrases et les questions au présent, la particule va à la fin : Ich stehe um sieben auf.",
+        "de": "In Aussagen und Fragen im Präsens steht die Vorsilbe am Ende: Ich stehe um sieben auf."
+      }
+    },
+    {
+      "id": "rule-modal",
+      "summary": {
+        "en": "After können, the infinitive stays in one word at the end: Ich kann morgen nicht früh aufstehen.",
+        "fr": "Après können, l’infinitif reste en un seul mot à la fin : Ich kann morgen nicht früh aufstehen.",
+        "de": "Nach können steht der Infinitiv ungetrennt am Ende: Ich kann morgen nicht früh aufstehen."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-prefix",
+      "title": {
+        "en": "The prefix goes to the end",
+        "fr": "La particule va à la fin",
+        "de": "Die Vorsilbe steht am Ende"
+      },
+      "ruleIds": ["rule-forms", "rule-prefix-end"],
+      "explanationPlan": {
+        "en": "Show that a separable verb has two parts. Conjugate the verb part as usual and place the prefix at the end, in statements and in questions. Point out the vowel change in fernsehen.",
+        "fr": "Montrer qu’un verbe séparable a deux parties. Conjuguer la partie verbale normalement et placer la particule à la fin, dans les phrases et les questions. Signaler le changement de voyelle de fernsehen.",
+        "de": "Zeigen, dass ein trennbares Verb zwei Teile hat. Den Verbteil normal konjugieren und die Vorsilbe ans Ende stellen, in Aussagen und Fragen. Auf den Vokalwechsel bei fernsehen hinweisen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich stehe um sieben auf.",
+          "translation": { "en": "I get up at seven.", "fr": "Je me lève à sept heures." }
+        },
+        {
+          "text": "Stehst du früh auf?",
+          "translation": { "en": "Do you get up early?", "fr": "Tu te lèves tôt ?" }
+        },
+        {
+          "text": "Paul ruft Anna an.",
+          "translation": { "en": "Paul phones Anna.", "fr": "Paul appelle Anna." }
+        },
+        {
+          "text": "Am Samstag kaufe ich ein.",
+          "translation": {
+            "en": "On Saturday I go shopping.",
+            "fr": "Samedi, je fais les courses."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget the prefix: ich stehe means I am standing, ich stehe auf means I get up.",
+          "fr": "N’oublie pas la particule : ich stehe veut dire je suis debout, ich stehe auf veut dire je me lève.",
+          "de": "Vergiss die Vorsilbe nicht: ich stehe und ich stehe auf bedeuten nicht das Gleiche."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-forms"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-forms",
+          "type": "grammar_pronoun_form_typing",
+          "itemCount": 2,
+          "ruleIds": ["rule-forms"],
+          "estimatedDurationS": 90
+        },
+        {
+          "id": "ex-prefix-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-prefix-end"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-prefix-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-prefix-end"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-modal",
+      "title": {
+        "en": "After können: one word at the end",
+        "fr": "Après können : un seul mot à la fin",
+        "de": "Nach können: ein Wort am Ende"
+      },
+      "ruleIds": ["rule-modal", "rule-prefix-end"],
+      "explanationPlan": {
+        "en": "Show that after können the separable verb is an infinitive in one word at the end. Contrast it with the sentence without können, where the verb is split.",
+        "fr": "Montrer qu’après können le verbe séparable est un infinitif en un seul mot, à la fin. Comparer avec la phrase sans können, où le verbe est séparé.",
+        "de": "Zeigen, dass das trennbare Verb nach können als Infinitiv in einem Wort am Ende steht. Mit dem Satz ohne können vergleichen, in dem das Verb getrennt ist."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "Ich kann morgen nicht früh aufstehen.",
+          "translation": {
+            "en": "I can't get up early tomorrow.",
+            "fr": "Je ne peux pas me lever tôt demain."
+          }
+        },
+        {
+          "text": "Kannst du Anna anrufen?",
+          "translation": { "en": "Can you phone Anna?", "fr": "Tu peux appeler Anna ?" }
+        },
+        {
+          "text": "Er kann am Abend fernsehen.",
+          "translation": {
+            "en": "He can watch TV in the evening.",
+            "fr": "Il peut regarder la télé le soir."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "After können, do not split the verb and do not give it a personal ending: ich kann aufstehen.",
+          "fr": "Après können, ne sépare pas le verbe et ne le conjugue pas : ich kann aufstehen.",
+          "de": "Trenne das Verb nach können nicht und konjugiere es nicht: ich kann aufstehen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-modal-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-modal", "rule-prefix-end"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-modal-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-modal", "rule-prefix-end"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-modal-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-modal"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-modal-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-modal", "rule-prefix-end"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-forms"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-end",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-prefix-end", "rule-modal"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-prefix-end", "rule-modal"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

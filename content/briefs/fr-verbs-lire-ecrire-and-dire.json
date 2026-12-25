@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-verbs-lire-ecrire-and-dire",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire, écrire et dire au présent",
+  "objective": {
+    "en": "Conjugate lire, écrire and dire in the present tense, with a longer stem in the plural (nous lisons, ils écrivent, nous disons) and the irregular form vous dites.",
+    "fr": "Conjuguer lire, écrire et dire au présent, avec un radical plus long au pluriel (nous lisons, ils écrivent, nous disons) et la forme irrégulière vous dites.",
+    "de": "Lire, écrire und dire im Präsens konjugieren, mit längerem Stamm im Plural (nous lisons, ils écrivent, nous disons) und der unregelmäßigen Form vous dites."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:31:26.912Z",
+    "inputHashes": { "outline": "328a764643fab3c239bbc2262891f44b5707201eec4ce79e897cb8cb99c630f4" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers the present tense of lire, écrire and dire with all subject pronouns. Leaves out the past participles, the imperative and indirect speech.",
+    "fr": "Couvre le présent de lire, écrire et dire avec tous les pronoms sujets. Laisse de côté les participes passés, l'impératif et le discours indirect.",
+    "de": "Behandelt das Präsens von lire, écrire und dire mit allen Subjektpronomen. Partizipien, Imperativ und indirekte Rede bleiben ausgeklammert."
+  },
+  "prerequisites": [
+    {
+      "en": "Subject pronouns and the present tense of -er verbs",
+      "fr": "Les pronoms sujets et le présent des verbes en -er",
+      "de": "Subjektpronomen und das Präsens der Verben auf -er"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-singular",
+      "summary": {
+        "en": "Singular: short stem + -s, -s, -t: je lis, tu écris, il dit.",
+        "fr": "Singulier : radical court + -s, -s, -t : je lis, tu écris, il dit.",
+        "de": "Singular: kurzer Stamm + -s, -s, -t: je lis, tu écris, il dit."
+      }
+    },
+    {
+      "id": "rule-plural-stem",
+      "summary": {
+        "en": "Plural: longer stem lis-, écriv-, dis- + -ons, -ez, -ent: nous lisons, vous écrivez, ils disent.",
+        "fr": "Pluriel : radical plus long lis-, écriv-, dis- + -ons, -ez, -ent : nous lisons, vous écrivez, ils disent.",
+        "de": "Plural: längerer Stamm lis-, écriv-, dis- + -ons, -ez, -ent: nous lisons, vous écrivez, ils disent."
+      }
+    },
+    {
+      "id": "rule-vous-dites",
+      "summary": {
+        "en": "Dire has an irregular form with vous: vous dites.",
+        "fr": "Dire a une forme irrégulière avec vous : vous dites.",
+        "de": "Dire hat bei vous eine unregelmäßige Form: vous dites."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-singular",
+      "title": {
+        "en": "Singular: je lis, tu écris, il dit",
+        "fr": "Le singulier : je lis, tu écris, il dit",
+        "de": "Singular: je lis, tu écris, il dit"
+      },
+      "ruleIds": ["rule-singular"],
+      "explanationPlan": {
+        "en": "Show that the three verbs work alike in the singular: remove -re, add -s, -s, -t. Point out j'écris and the identical pronunciation of the three singular forms.",
+        "fr": "Montrer que les trois verbes suivent le même modèle au singulier : enlever -re, ajouter -s, -s, -t. Signaler j'écris et la prononciation identique des trois formes du singulier.",
+        "de": "Zeigen, dass die drei Verben im Singular gleich funktionieren: -re weglassen, -s, -s, -t anhängen. Auf j'écris und die gleiche Aussprache der drei Singularformen hinweisen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je lis un magazine.",
+          "translation": { "en": "I am reading a magazine.", "de": "Ich lese eine Zeitschrift." }
+        },
+        {
+          "text": "Tu écris à ta sœur ?",
+          "translation": {
+            "en": "Are you writing to your sister?",
+            "de": "Schreibst du deiner Schwester?"
+          }
+        },
+        {
+          "text": "Il dit bonjour.",
+          "translation": { "en": "He says hello.", "de": "Er sagt Guten Tag." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Je lis and il lit sound the same but are spelt differently.",
+          "fr": "Je lis et il lit se prononcent pareil mais s'écrivent différemment.",
+          "de": "Je lis und il lit klingen gleich, werden aber verschieden geschrieben."
+        },
+        {
+          "en": "Je becomes j' before écris: j'écris.",
+          "fr": "Je devient j' devant écris : j'écris.",
+          "de": "Je wird vor écris zu j': j'écris."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-sg-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-sg-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-sg-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-plural",
+      "title": {
+        "en": "Plural: nous lisons, ils écrivent, vous dites",
+        "fr": "Le pluriel : nous lisons, ils écrivent, vous dites",
+        "de": "Plural: nous lisons, ils écrivent, vous dites"
+      },
+      "ruleIds": ["rule-plural-stem", "rule-vous-dites"],
+      "explanationPlan": {
+        "en": "Show the longer plural stems lis-, écriv-, dis- with -ons, -ez, -ent. Then present the irregular form vous dites, and the consonant heard in ils lisent but not in il lit.",
+        "fr": "Montrer les radicaux longs du pluriel lis-, écriv-, dis- avec -ons, -ez, -ent. Présenter ensuite la forme irrégulière vous dites, et la consonne qu'on entend dans ils lisent mais pas dans il lit.",
+        "de": "Die längeren Pluralstämme lis-, écriv-, dis- mit -ons, -ez, -ent zeigen. Dann die unregelmäßige Form vous dites vorstellen und den Konsonanten, den man in ils lisent hört, aber nicht in il lit."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Nous lisons un roman.",
+          "translation": { "en": "We are reading a novel.", "de": "Wir lesen einen Roman." }
+        },
+        {
+          "text": "Ils écrivent une carte postale.",
+          "translation": {
+            "en": "They are writing a postcard.",
+            "de": "Sie schreiben eine Postkarte."
+          }
+        },
+        {
+          "text": "Nous disons oui.",
+          "translation": { "en": "We say yes.", "de": "Wir sagen Ja." }
+        },
+        {
+          "text": "Vous dites au revoir.",
+          "translation": { "en": "You say goodbye.", "de": "Ihr sagt Auf Wiedersehen." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Say vous dites, not « vous disez ».",
+          "fr": "On dit vous dites, et non « vous disez ».",
+          "de": "Es heißt vous dites, nicht « vous disez »."
+        },
+        {
+          "en": "Do not forget the v in the plural of écrire: nous écrivons.",
+          "fr": "N'oublie pas le v au pluriel d'écrire : nous écrivons.",
+          "de": "Vergiss das v im Plural von écrire nicht: nous écrivons."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-pl-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-singular", "rule-plural-stem"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-pl-forms",
+          "type": "grammar_pronoun_form_typing",
+          "itemCount": 2,
+          "ruleIds": ["rule-plural-stem", "rule-vous-dites"],
+          "estimatedDurationS": 90
+        },
+        {
+          "id": "ex-pl-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural-stem", "rule-vous-dites"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-pl-gap",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural-stem", "rule-vous-dites"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "lire", "translations": { "en": "to read", "de": "lesen" } },
+    { "infinitive": "écrire", "translations": { "en": "to write", "de": "schreiben" } },
+    { "infinitive": "dire", "translations": { "en": "to say", "de": "sagen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_pronoun_form_typing",
+        "itemCount": 1,
+        "ruleIds": ["rule-singular", "rule-plural-stem", "rule-vous-dites"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 140
+      },
+      {
+        "pageId": "exam-singular",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-singular"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      },
+      {
+        "pageId": "exam-plural",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-plural-stem", "rule-vous-dites"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

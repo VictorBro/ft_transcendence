@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "id": "de-explaining-the-way-by-public-transport",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Den Weg mit Bus und Bahn erklären",
+  "objective": {
+    "en": "Explain to a friend how to get somewhere by bus and train: which line to take, where to change and how far it is on foot.",
+    "fr": "Expliquer à un ami comment aller quelque part en bus et en train : quelle ligne prendre, où changer et combien de temps marcher.",
+    "de": "Einem Freund erklären, wie er mit Bus und Bahn an einen Ort kommt: welche Linie er nimmt, wo er umsteigt und wie weit es zu Fuß ist."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:26:30.395Z",
+    "inputHashes": { "outline": "9fe30a3a284302051cba6cf35304ed333cf815fd2936cd5a937c25558005ce00" }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "situation": {
+    "en": "Jonas is visiting his friend Mia in her city; she explains how to get around by bus and train.",
+    "fr": "Jonas rend visite à son amie Mia dans sa ville ; elle lui explique les trajets en bus et en train.",
+    "de": "Jonas besucht seine Freundin Mia in ihrer Stadt; sie erklärt ihm die Wege mit Bus und Bahn."
+  },
+  "coverageNotes": {
+    "en": "Giving the route (Nimm die Linie, in Richtung), the change (Dort steigst du in … um) and the last part on foot (Dann sind es noch), all with du. The visitor’s questions (Wie komme ich am besten, Muss ich umsteigen?, Wie lange dauert die Fahrt?) make the explanation a real conversation.",
+    "fr": "Indiquer le trajet (Nimm die Linie, in Richtung), le changement (Dort steigst du in … um) et la fin à pied (Dann sind es noch), toujours avec du. Les questions du visiteur (Wie komme ich am besten, Muss ich umsteigen?, Wie lange dauert die Fahrt?) en font une vraie conversation.",
+    "de": "Die Strecke nennen (Nimm die Linie, in Richtung), das Umsteigen (Dort steigst du in … um) und das letzte Stück zu Fuß (Dann sind es noch), alles mit du. Die Fragen des Besuchers (Wie komme ich am besten, Muss ich umsteigen?, Wie lange dauert die Fahrt?) machen daraus ein echtes Gespräch."
+  },
+  "prerequisites": [
+    {
+      "en": "Words for bus and train journeys: die Linie, die Haltestelle, aussteigen.",
+      "fr": "Les mots des trajets en bus et en train : die Linie, die Haltestelle, aussteigen.",
+      "de": "Wörter für Fahrten mit Bus und Bahn: die Linie, die Haltestelle, aussteigen."
+    },
+    {
+      "en": "The imperative with du and separable verbs.",
+      "fr": "L’impératif avec du et les verbes à particule séparable.",
+      "de": "Der Imperativ mit du und trennbare Verben."
+    }
+  ],
+  "roles": [
+    {
+      "id": "besucher",
+      "label": "der Besucher",
+      "translation": { "en": "the visitor", "fr": "le visiteur" }
+    },
+    {
+      "id": "freundin",
+      "label": "die Freundin",
+      "translation": { "en": "the friend", "fr": "l’amie" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "wie-komme-ich",
+      "text": "Wie komme ich am besten",
+      "openEnd": true,
+      "translations": {
+        "en": ["What’s the best way to get"],
+        "fr": ["Quel est le meilleur moyen d’aller"]
+      },
+      "explanation": {
+        "en": "Asks for the best route. The place follows: zum Stadion, dorthin.",
+        "fr": "Pour demander le meilleur trajet. Le lieu vient après : zum Stadion, dorthin.",
+        "de": "Fragt nach dem besten Weg. Danach kommt der Ort: zum Stadion, dorthin."
+      },
+      "example": {
+        "text": "Wie komme ich am besten zum Stadion?",
+        "translation": {
+          "en": "What’s the best way to get to the stadium?",
+          "fr": "Quel est le meilleur moyen d’aller au stade ?"
+        }
+      }
+    },
+    {
+      "id": "nimm-die-linie",
+      "text": "Nimm die Linie",
+      "openEnd": true,
+      "translations": { "en": ["Take line"], "fr": ["Prends la ligne"] },
+      "explanation": {
+        "en": "Says which line to take, to someone you call du. The number follows, then often bis zum or bis zur + the stop.",
+        "fr": "Pour dire quelle ligne prendre à une personne que tu tutoies (du). Le numéro suit, puis souvent bis zum ou bis zur + l’arrêt.",
+        "de": "Nennt die Linie, wenn du jemanden duzt. Danach kommt die Nummer, dann oft bis zum oder bis zur + Haltestelle."
+      },
+      "example": {
+        "text": "Nimm die Linie 3 bis zum Rathaus.",
+        "translation": {
+          "en": "Take line 3 to the town hall.",
+          "fr": "Prends la ligne 3 jusqu’à la mairie."
+        }
+      }
+    },
+    {
+      "id": "in-richtung",
+      "text": "in Richtung",
+      "openEnd": true,
+      "translations": {
+        "en": ["towards", "in the direction of"],
+        "fr": ["en direction de", "direction"]
+      },
+      "explanation": {
+        "en": "Says which way the train or bus is going. The name of the stop follows without an article.",
+        "fr": "Indique dans quel sens va le train ou le bus. Le nom de l’arrêt suit sans article.",
+        "de": "Sagt, wohin die Bahn oder der Bus fährt. Der Name der Haltestelle folgt ohne Artikel."
+      },
+      "example": {
+        "text": "Fahr mit der U4 in Richtung Flughafen.",
+        "translation": {
+          "en": "Take the U4 towards the airport.",
+          "fr": "Prends la ligne U4 en direction de l’aéroport."
+        }
+      }
+    },
+    {
+      "id": "dort-steigst-du",
+      "text": "Dort steigst du in",
+      "openEnd": true,
+      "translations": { "en": ["There you change to"], "fr": ["Là, tu changes pour prendre"] },
+      "explanation": {
+        "en": "Says where to change, with du. The verb is umsteigen: the next line follows in the accusative, and um goes to the end.",
+        "fr": "Pour dire où changer, avec du. Le verbe est umsteigen : la ligne suivante est à l’accusatif, et um va à la fin.",
+        "de": "Sagt mit du, wo man umsteigt. Das Verb ist umsteigen: Die nächste Linie steht im Akkusativ, um steht am Ende."
+      },
+      "example": {
+        "text": "Dort steigst du in die Linie 5 um.",
+        "translation": {
+          "en": "There you change to line 5.",
+          "fr": "Là, tu changes pour prendre la ligne 5."
+        }
+      }
+    },
+    {
+      "id": "dann-sind-es-noch",
+      "text": "Dann sind es noch",
+      "openEnd": true,
+      "translations": { "en": ["Then it’s another"], "fr": ["Ensuite, il reste"] },
+      "explanation": {
+        "en": "Says how much is left at the end of the route, for example fünf Minuten zu Fuß. The verb is plural: sind.",
+        "fr": "Dit ce qu’il reste à la fin du trajet, par exemple fünf Minuten zu Fuß. Le verbe est au pluriel : sind.",
+        "de": "Nennt den Rest des Weges, zum Beispiel fünf Minuten zu Fuß. Das Verb steht im Plural: sind."
+      },
+      "example": {
+        "text": "Dann sind es noch fünf Minuten zu Fuß.",
+        "translation": {
+          "en": "Then it’s another five minutes on foot.",
+          "fr": "Ensuite, il reste cinq minutes à pied."
+        }
+      }
+    },
+    {
+      "id": "muss-ich-umsteigen",
+      "text": "Muss ich umsteigen?",
+      "openEnd": false,
+      "translations": { "en": ["Do I have to change?"], "fr": ["Est-ce que je dois changer ?"] },
+      "explanation": {
+        "en": "Asks whether you need a second bus or train.",
+        "fr": "Pour demander s’il faut prendre un deuxième bus ou train.",
+        "de": "Fragt, ob man einen zweiten Bus oder eine zweite Bahn braucht."
+      },
+      "example": {
+        "text": "Muss ich umsteigen? Oder fährt der Bus direkt?",
+        "translation": {
+          "en": "Do I have to change? Or does the bus go direct?",
+          "fr": "Est-ce que je dois changer ? Ou est-ce que le bus est direct ?"
+        }
+      }
+    },
+    {
+      "id": "wie-lange-dauert",
+      "text": "Wie lange dauert die Fahrt?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How long does the journey take?"],
+        "fr": ["Combien de temps dure le trajet ?"]
+      },
+      "explanation": {
+        "en": "Asks for the travel time. A typical answer: Ungefähr zwanzig Minuten.",
+        "fr": "Pour demander la durée du trajet. Une réponse typique : Ungefähr zwanzig Minuten.",
+        "de": "Fragt nach der Fahrzeit. Eine typische Antwort: Ungefähr zwanzig Minuten."
+      },
+      "example": {
+        "text": "Wie lange dauert die Fahrt mit dem Bus?",
+        "translation": {
+          "en": "How long does the journey take by bus?",
+          "fr": "Combien de temps dure le trajet en bus ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "ausgang",
+      "term": "Ausgang",
+      "teachingForm": "der Ausgang",
+      "translations": { "en": ["exit"], "fr": ["sortie"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Ausgang. You leave a station or a building through it.",
+        "fr": "Nom masculin : der Ausgang. C’est par là que tu quittes une station ou un bâtiment.",
+        "de": "Maskulines Nomen: der Ausgang. Dort verlässt du eine Station oder ein Gebäude."
+      },
+      "example": {
+        "text": "Der Ausgang ist links.",
+        "translation": { "en": "The exit is on the left.", "fr": "La sortie est à gauche." }
+      }
+    },
+    {
+      "id": "rolltreppe",
+      "term": "Rolltreppe",
+      "teachingForm": "die Rolltreppe",
+      "translations": { "en": ["escalator"], "fr": ["escalator", "escalier roulant"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Rolltreppe, like die Treppe.",
+        "fr": "Nom féminin : die Rolltreppe, comme die Treppe.",
+        "de": "Feminines Nomen: die Rolltreppe, wie die Treppe."
+      },
+      "example": {
+        "text": "Die Rolltreppe ist heute kaputt.",
+        "translation": {
+          "en": "The escalator is broken today.",
+          "fr": "L’escalator est en panne aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "stadion",
+      "term": "Stadion",
+      "teachingForm": "das Stadion",
+      "translations": { "en": ["stadium"], "fr": ["stade"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Stadion.",
+        "fr": "Nom neutre : das Stadion.",
+        "de": "Neutrales Nomen: das Stadion."
+      },
+      "example": {
+        "text": "Das Stadion ist neben dem Park.",
+        "translation": {
+          "en": "The stadium is next to the park.",
+          "fr": "Le stade est à côté du parc."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

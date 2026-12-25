@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 2,
+  "id": "de-registering-your-address",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Sich beim Bürgeramt anmelden",
+  "objective": {
+    "en": "Register your new address at the citizens’ office, ask which documents you need and whether you need an appointment.",
+    "fr": "Déclarer ton nouveau domicile au bureau des citoyens, demander quels documents il faut et si un rendez-vous est nécessaire.",
+    "de": "Nach dem Umzug den Wohnsitz beim Bürgeramt anmelden, nach Unterlagen fragen und höflich fragen, ob man einen Termin braucht."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:55:33.311Z",
+    "inputHashes": { "outline": "10cf4f9c465adbda85864ec2e193a85d9613a7310934963357b18f81eecef9ac" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A man has just moved and asks a clerk at the citizens’ office how to register his address.",
+    "fr": "Un homme vient de déménager et demande à une employée du bureau des citoyens comment déclarer son domicile.",
+    "de": "Ein Mann ist gerade umgezogen und fragt eine Mitarbeiterin im Bürgeramt, wie er seinen Wohnsitz anmeldet."
+  },
+  "coverageNotes": {
+    "en": "Saying why you have come (Ich möchte meinen Wohnsitz anmelden.), asking about documents (Welche Unterlagen brauche ich?), asking politely with ob (Wissen Sie, ob …), asking where to get something (Wo bekomme ich …), and understanding the clerk (Was kann ich für Sie tun?, Bringen Sie bitte … mit).",
+    "fr": "Dire pourquoi on vient (Ich möchte meinen Wohnsitz anmelden.), demander les documents (Welche Unterlagen brauche ich?), demander poliment avec ob (Wissen Sie, ob …), demander où obtenir quelque chose (Wo bekomme ich …) et comprendre l’employée (Was kann ich für Sie tun?, Bringen Sie bitte … mit).",
+    "de": "Das Anliegen nennen (Ich möchte meinen Wohnsitz anmelden.), nach Unterlagen fragen (Welche Unterlagen brauche ich?), höflich mit ob fragen (Wissen Sie, ob …), fragen, wo man etwas bekommt (Wo bekomme ich …), und die Mitarbeiterin verstehen (Was kann ich für Sie tun?, Bringen Sie bitte … mit)."
+  },
+  "prerequisites": [
+    {
+      "en": "Indirect questions with ob",
+      "fr": "Les questions indirectes avec ob",
+      "de": "Indirekte Fragen mit ob"
+    },
+    {
+      "en": "The modal verb möchten and the imperative with Sie",
+      "fr": "Le verbe de modalité möchten et l’impératif avec Sie",
+      "de": "Das Modalverb möchten und der Imperativ mit Sie"
+    }
+  ],
+  "roles": [
+    {
+      "id": "mitarbeiterin",
+      "label": "die Mitarbeiterin",
+      "translation": { "en": "the clerk", "fr": "l’employée" }
+    },
+    {
+      "id": "besucher",
+      "label": "der Besucher",
+      "translation": { "en": "the visitor", "fr": "le visiteur" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "was-kann-ich",
+      "text": "Was kann ich für Sie tun?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What can I do for you?"],
+        "fr": ["Que puis-je faire pour vous ?", "Qu’est-ce que je peux faire pour vous ?"]
+      },
+      "explanation": {
+        "en": "The clerk’s polite question at the start (formal, with Sie).",
+        "fr": "La question polie de l’employée au début (formel, avec Sie).",
+        "de": "Die höfliche Frage der Mitarbeiterin am Anfang (formell, mit Sie)."
+      },
+      "example": {
+        "text": "Guten Tag, Frau Novak. Was kann ich für Sie tun?",
+        "translation": {
+          "en": "Hello, Ms Novak. What can I do for you?",
+          "fr": "Bonjour, madame Novak. Que puis-je faire pour vous ?"
+        }
+      }
+    },
+    {
+      "id": "wohnsitz-anmelden",
+      "text": "Ich möchte meinen Wohnsitz anmelden.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I would like to register my residence.", "I would like to register my address."],
+        "fr": ["Je voudrais déclarer mon domicile."]
+      },
+      "explanation": {
+        "en": "Says why you have come. Anmelden goes to the end of the sentence.",
+        "fr": "Dit pourquoi tu viens. Anmelden se place à la fin de la phrase.",
+        "de": "So nennst du dein Anliegen. Anmelden steht am Satzende."
+      },
+      "example": {
+        "text": "Ich bin neu in Leipzig. Ich möchte meinen Wohnsitz anmelden.",
+        "translation": {
+          "en": "I am new in Leipzig. I would like to register my residence.",
+          "fr": "Je suis nouveau à Leipzig. Je voudrais déclarer mon domicile."
+        }
+      }
+    },
+    {
+      "id": "welche-unterlagen",
+      "text": "Welche Unterlagen brauche ich?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Which documents do I need?", "What documents do I need?"],
+        "fr": ["De quels documents ai-je besoin ?", "Quels documents est-ce qu’il me faut ?"]
+      },
+      "explanation": {
+        "en": "Asks which papers you need. Unterlagen is plural here.",
+        "fr": "Demande quels papiers il te faut. Unterlagen est ici au pluriel.",
+        "de": "So fragst du nach den nötigen Papieren. Unterlagen steht hier im Plural."
+      },
+      "example": {
+        "text": "Und welche Unterlagen brauche ich?",
+        "translation": {
+          "en": "And which documents do I need?",
+          "fr": "Et de quels documents ai-je besoin ?"
+        }
+      }
+    },
+    {
+      "id": "wissen-sie-ob",
+      "text": "Wissen Sie, ob",
+      "openEnd": true,
+      "translations": {
+        "en": ["Do you know whether", "Do you know if"],
+        "fr": ["Savez-vous si", "Est-ce que vous savez si"]
+      },
+      "explanation": {
+        "en": "Makes a yes/no question more polite. After ob, the verb goes to the end.",
+        "fr": "Rend une question fermée plus polie. Après ob, le verbe va à la fin.",
+        "de": "Macht eine Ja-Nein-Frage höflicher. Nach ob steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Wissen Sie, ob ich einen Termin brauche?",
+        "translation": {
+          "en": "Do you know whether I need an appointment?",
+          "fr": "Savez-vous si j’ai besoin d’un rendez-vous ?"
+        }
+      }
+    },
+    {
+      "id": "bringen-sie-bitte",
+      "text": "Bringen Sie bitte",
+      "openEnd": true,
+      "translations": {
+        "en": ["Please bring"],
+        "fr": ["Apportez, s’il vous plaît,", "Veuillez apporter"]
+      },
+      "explanation": {
+        "en": "The clerk says what you must bring. The verb is mitbringen, so mit goes to the end.",
+        "fr": "L’employée dit ce que tu dois apporter. Le verbe est mitbringen : mit va à la fin.",
+        "de": "Die Mitarbeiterin sagt, was du mitbringen sollst. Das Verb ist mitbringen: mit steht am Ende."
+      },
+      "example": {
+        "text": "Bringen Sie bitte zwei Fotos mit.",
+        "translation": {
+          "en": "Please bring two photos.",
+          "fr": "Apportez deux photos, s’il vous plaît."
+        }
+      }
+    },
+    {
+      "id": "wo-bekomme-ich",
+      "text": "Wo bekomme ich",
+      "openEnd": true,
+      "translations": {
+        "en": ["Where do I get", "Where can I get"],
+        "fr": ["Où est-ce que j’obtiens", "Où puis-je obtenir"]
+      },
+      "explanation": {
+        "en": "Asks where you can get something, such as a form or a number.",
+        "fr": "Demande où tu peux obtenir quelque chose, par exemple un formulaire ou un numéro.",
+        "de": "So fragst du, wo es etwas gibt, zum Beispiel ein Formular oder eine Nummer."
+      },
+      "example": {
+        "text": "Wo bekomme ich einen Termin?",
+        "translation": {
+          "en": "Where do I get an appointment?",
+          "fr": "Où est-ce que j’obtiens un rendez-vous ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "buergeramt",
+      "term": "Bürgeramt",
+      "teachingForm": "das Bürgeramt",
+      "translations": { "en": ["citizens’ office"], "fr": ["bureau des citoyens"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Amt, so das Bürgeramt. You register your address there.",
+        "fr": "Nom neutre : das Amt, donc das Bürgeramt. On y déclare son domicile.",
+        "de": "Neutrales Nomen: das Amt, also das Bürgeramt. Dort meldet man den Wohnsitz an."
+      },
+      "example": {
+        "text": "Das Bürgeramt öffnet um acht Uhr.",
+        "translation": {
+          "en": "The citizens’ office opens at eight o’clock.",
+          "fr": "Le bureau des citoyens ouvre à huit heures."
+        }
+      }
+    },
+    {
+      "id": "wohnsitz",
+      "term": "Wohnsitz",
+      "teachingForm": "der Wohnsitz",
+      "translations": { "en": ["residence", "place of residence"], "fr": ["domicile"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Wohnsitz. The official word for the place where you live.",
+        "fr": "Nom masculin : der Wohnsitz. Le mot officiel pour l’endroit où tu habites.",
+        "de": "Maskulines Nomen: der Wohnsitz. Das offizielle Wort für den Ort, wo du wohnst."
+      },
+      "example": {
+        "text": "Mein Wohnsitz ist jetzt in Leipzig.",
+        "translation": {
+          "en": "My residence is now in Leipzig.",
+          "fr": "Mon domicile est maintenant à Leipzig."
+        }
+      }
+    },
+    {
+      "id": "reisepass",
+      "term": "Reisepass",
+      "teachingForm": "der Reisepass",
+      "translations": { "en": ["passport"], "fr": ["passeport"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Pass, so der Reisepass.",
+        "fr": "Nom masculin : der Pass, donc der Reisepass.",
+        "de": "Maskulines Nomen: der Pass, also der Reisepass."
+      },
+      "example": {
+        "text": "Mein Reisepass ist noch zwei Jahre gültig.",
+        "translation": {
+          "en": "My passport is valid for another two years.",
+          "fr": "Mon passeport est encore valable deux ans."
+        }
+      }
+    },
+    {
+      "id": "wohnungsgeberbestaetigung",
+      "term": "Wohnungsgeberbestätigung",
+      "teachingForm": "die Wohnungsgeberbestätigung",
+      "translations": { "en": ["landlord’s confirmation"], "fr": ["attestation du bailleur"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Bestätigung. In it the landlord confirms that you have moved in.",
+        "fr": "Nom féminin, comme die Bestätigung. Le bailleur y confirme que tu as emménagé.",
+        "de": "Feminines Nomen wie die Bestätigung. Darin bestätigt der Vermieter, dass du eingezogen bist."
+      },
+      "example": {
+        "text": "Der Vermieter unterschreibt die Wohnungsgeberbestätigung.",
+        "translation": {
+          "en": "The landlord signs the landlord’s confirmation.",
+          "fr": "Le bailleur signe l’attestation du bailleur."
+        }
+      }
+    },
+    {
+      "id": "wartenummer",
+      "term": "Wartenummer",
+      "teachingForm": "die Wartenummer",
+      "translations": { "en": ["queue number"], "fr": ["numéro d’attente"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Nummer, so die Wartenummer. It shows when it is your turn.",
+        "fr": "Nom féminin : die Nummer, donc die Wartenummer. Il indique quand c’est ton tour.",
+        "de": "Feminines Nomen: die Nummer, also die Wartenummer. Sie zeigt, wann du dran bist."
+      },
+      "example": {
+        "text": "Ich habe die Wartenummer 48.",
+        "translation": { "en": "I have queue number 48.", "fr": "J’ai le numéro d’attente 48." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

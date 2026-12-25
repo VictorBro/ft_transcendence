@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-text-message",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire un SMS",
+  "objective": {
+    "en": "Read a short text message from a friend who suggests meeting, and find the day, the time and the place.",
+    "fr": "Lire un court SMS d’une amie qui propose de se voir, et retrouver le jour, l’heure et le lieu du rendez-vous.",
+    "de": "Eine kurze SMS von einer Freundin lesen, die ein Treffen vorschlägt, und Tag, Uhrzeit und Ort finden."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:53:49.110Z",
+    "inputHashes": {
+      "outline": "df6ffbb00814c73909dedee1f8242eda4ca05dd3d5728644b2c92cc37f8f81df",
+      "brief": "7aeb064b9ed2d60216198091f6d5e7b3b0a8f0658552a66fd970977081a5ef24"
+    }
+  },
+  "kind": "reading",
+  "theme": "daily_life",
+  "genre": "text_message",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": null,
+      "meta": ["Inès", "Mercredi 19:05"],
+      "paragraphs": [
+        "Coucou Hugo ! Ça va ? On se voit samedi ? J’ai envie d’un bon chocolat chaud !",
+        "Rendez-vous à 15 h au café de la gare ? Le matin, je travaille, mais l’après-midi, je suis libre.",
+        "Ma sœur Jade arrive en train à 16 h. Après, on va à la piscine avec elle !",
+        "Réponds-moi ce soir, s’il te plaît. Bises, Inès"
+      ],
+      "highlights": [
+        { "keywordId": "on-se-voit", "text": "On se voit" },
+        { "keywordId": "le-rendez-vous", "text": "Rendez-vous" },
+        { "keywordId": "la-gare", "text": "la gare" },
+        { "keywordId": "libre", "text": "libre" },
+        { "keywordId": "apres", "text": "Après" },
+        { "keywordId": "ce-soir", "text": "ce soir" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["Malik", "Lundi 12:30"],
+      "paragraphs": [
+        "Salut Emma ! On fait du vélo jeudi ? Moi, je finis le travail à 17 h. Rendez-vous à 18 h devant la poste ?",
+        "Après, on mange une pizza chez moi. Prends de l’eau, il fait chaud ! Malik"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["on-se-voit", "le-rendez-vous", "la-gare", "libre", "apres", "ce-soir"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["on-se-voit", "le-rendez-vous", "la-gare", "libre", "apres", "ce-soir"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 70,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 50
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi Inès écrit-elle ce message ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour dire merci à Hugo" },
+                { "optionId": "o2", "text": "Pour proposer un rendez-vous à Hugo" },
+                { "optionId": "o3", "text": "Pour annuler un rendez-vous" },
+                { "optionId": "o4", "text": "Pour demander le prix de la piscine" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "On se voit samedi ? is a suggestion: Inès would like to meet Hugo.",
+                "fr": "On se voit samedi ? est une proposition : Inès veut voir Hugo.",
+                "de": "On se voit samedi ? ist ein Vorschlag: Inès möchte Hugo treffen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-day",
+              "question": "Quel jour Inès veut-elle voir Hugo ?",
+              "options": [
+                { "optionId": "o1", "text": "mercredi" },
+                { "optionId": "o2", "text": "vendredi" },
+                { "optionId": "o3", "text": "samedi" },
+                { "optionId": "o4", "text": "dimanche" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Inès asks: On se voit samedi ? Mercredi is the day she writes.",
+                "fr": "Inès demande : On se voit samedi ? Mercredi est le jour du message.",
+                "de": "Inès fragt: On se voit samedi ? Mercredi ist der Tag, an dem sie schreibt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-time",
+              "question": "À quelle heure Inès et Hugo ont-ils rendez-vous ?",
+              "options": [
+                { "optionId": "o1", "text": "À 15 h" },
+                { "optionId": "o2", "text": "À 16 h" },
+                { "optionId": "o3", "text": "À 18 h" },
+                { "optionId": "o4", "text": "À 19 h 05" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The message says: Rendez-vous à 15 h. At 16 h, Jade’s train arrives; 19:05 is the time of the message.",
+                "fr": "Le message dit : Rendez-vous à 15 h. À 16 h, c’est le train de Jade ; 19:05 est l’heure du message.",
+                "de": "In der SMS steht: Rendez-vous à 15 h. Um 16 Uhr kommt Jades Zug an; 19:05 ist die Uhrzeit der SMS."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-place",
+              "question": "Où est le rendez-vous de 15 h ?",
+              "options": [
+                { "optionId": "o1", "text": "À la piscine" },
+                { "optionId": "o2", "text": "Chez Inès" },
+                { "optionId": "o3", "text": "Chez Jade" },
+                { "optionId": "o4", "text": "Au café de la gare" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "They meet au café de la gare. They go to the swimming pool later, with Jade.",
+                "fr": "Ils se voient au café de la gare. Ils vont à la piscine plus tard, avec Jade.",
+                "de": "Sie treffen sich au café de la gare. Ins Schwimmbad gehen sie später, mit Jade."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-morning",
+              "statement": "Samedi matin, Inès est libre.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Le matin, je travaille. Inès is free in the afternoon.",
+                "fr": "Faux : Le matin, je travaille. Inès est libre l’après-midi.",
+                "de": "Falsch: Le matin, je travaille. Inès hat am Nachmittag Zeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens on Saturday? Put the events in order, from first to last.",
+            "fr": "Que se passe-t-il samedi ? Remets les événements dans l’ordre, du premier au dernier.",
+            "de": "Was passiert am Samstag? Ordne die Ereignisse, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Jade arrive en train." },
+                { "pieceId": "p2", "text": "Inès et Hugo se voient au café." },
+                { "pieceId": "p4", "text": "Ils vont à la piscine avec Jade." },
+                { "pieceId": "p1", "text": "Inès travaille." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "Inès works in the morning (le matin). Then come the café at 15 h, Jade’s train at 16 h and, last, the swimming pool (Après…). The message mentions the café before the work.",
+                "fr": "Inès travaille le matin. Il y a ensuite le café à 15 h, le train de Jade à 16 h et, en dernier, la piscine (Après…). Le message parle du café avant le travail.",
+                "de": "Inès arbeitet am Morgen (le matin). Dann kommen das Café um 15 Uhr, Jades Zug um 16 Uhr und zuletzt das Schwimmbad (Après…). Die SMS nennt das Café vor der Arbeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 131,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-day",
+              "question": "Quel jour Malik veut-il voir Emma ?",
+              "options": [
+                { "optionId": "o1", "text": "lundi" },
+                { "optionId": "o2", "text": "jeudi" },
+                { "optionId": "o3", "text": "mardi" },
+                { "optionId": "o4", "text": "samedi" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Malik asks: On fait du vélo jeudi ? Lundi is the day he writes.",
+                "fr": "Malik demande : On fait du vélo jeudi ? Lundi est le jour du message.",
+                "de": "Malik fragt: On fait du vélo jeudi ? Lundi ist der Tag, an dem er schreibt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-time",
+              "question": "À quelle heure est le rendez-vous ?",
+              "options": [
+                { "optionId": "o1", "text": "À 12 h 30" },
+                { "optionId": "o2", "text": "À 17 h" },
+                { "optionId": "o3", "text": "À 18 h" },
+                { "optionId": "o4", "text": "À 20 h" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The message says: Rendez-vous à 18 h. At 17 h, Malik finishes work.",
+                "fr": "Le message dit : Rendez-vous à 18 h. À 17 h, Malik finit le travail.",
+                "de": "In der SMS steht: Rendez-vous à 18 h. Um 17 Uhr hat Malik Feierabend."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-place",
+              "question": "Où est le rendez-vous ?",
+              "options": [
+                { "optionId": "o1", "text": "Devant la poste" },
+                { "optionId": "o2", "text": "Devant la gare" },
+                { "optionId": "o3", "text": "Chez Malik" },
+                { "optionId": "o4", "text": "Au stade" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "They meet devant la poste, in front of the post office. They go to Malik’s afterwards.",
+                "fr": "Ils se voient devant la poste. Ils vont chez Malik après.",
+                "de": "Sie treffen sich devant la poste, vor der Post. Zu Malik gehen sie danach."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-sport",
+              "statement": "Malik propose à Emma de faire du sport.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: On fait du vélo jeudi ? Cycling is a sport.",
+                "fr": "Vrai : On fait du vélo jeudi ? Le vélo est un sport.",
+                "de": "Richtig: On fait du vélo jeudi ? Radfahren ist ein Sport."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-after",
+              "question": "Que font Malik et Emma après le vélo ?",
+              "options": [
+                { "optionId": "o1", "text": "Ils vont à la piscine." },
+                { "optionId": "o2", "text": "Ils mangent au restaurant." },
+                { "optionId": "o3", "text": "Ils boivent un café à la gare." },
+                { "optionId": "o4", "text": "Ils mangent chez Malik." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Après, on mange une pizza chez moi: Malik is writing, so chez moi means at Malik’s home.",
+                "fr": "Après, on mange une pizza chez moi : c’est Malik qui écrit, donc chez moi veut dire chez Malik.",
+                "de": "Après, on mange une pizza chez moi: Malik schreibt, also bedeutet chez moi bei Malik zu Hause."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -178,7 +178,7 @@ flowchart TD
 
 Quelques différences avec le local :
 
-- **Chaque job e2e a sa propre pile.** Les 8 jobs tournent sur 8 machines, chacune avec son `compose up`. `E2E_PART` découpe la suite : les specs qui jouent des leçons, tout le reste, et sur Chromium seulement une partie `content` qui joue toutes les leçons de français A1. Sur WebKit, le plus lent, « tout le reste » est coupé en deux jobs.
+- **Chaque job e2e a sa propre pile.** Les 8 jobs tournent sur 8 machines, chacune avec son `compose up`. `E2E_PART` découpe la suite : les specs qui jouent des leçons, tout le reste, et sur Chromium seulement une partie `content` qui joue jusqu'à 12 leçons de français A1 de chaque type. Sur WebKit, le plus lent, « tout le reste » est coupé en deux jobs.
 - **Playwright tourne dans l'image Docker officielle de Playwright** ([scripts/playwright-in-image.sh](../scripts/playwright-in-image.sh)), avec `--network host`. Elle contient déjà les navigateurs et leurs dépendances système, ce qui évite les installations `apt` lentes. Dans ce cas, `E2E_BASE_URL` vaut `https://localhost`.
 - **Les secrets sont factices** (`SESSION_SECRET: ci-only-...`), parce que la CI n'a pas de `.env`.
 

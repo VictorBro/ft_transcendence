@@ -1,0 +1,1581 @@
+{
+  "schemaVersion": 2,
+  "id": "de-clarifying-a-letter-from-an-authority",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Fragen zu einem Brief vom Amt klären",
+  "objective": {
+    "en": "Find out at an advice centre what an official letter asks for: missing documents, the deadline and what happens if you miss it.",
+    "fr": "Clarifier dans un centre de conseil ce que demande une lettre officielle : documents manquants, délai et conséquences d’un retard.",
+    "de": "In einer Beratung klären, was ein Brief vom Amt verlangt: fehlende Unterlagen, die Frist und die Folgen, wenn man sie verpasst."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:34:31.511Z",
+    "inputHashes": {
+      "outline": "245b9d112d800408ab16453daf8f78c297ee0b1f63aa2df7b5634fce13a36dc0",
+      "brief": "ce4c305532ead6fe3e4ad1794837c9449eb03c410a9f333a82219dd27fc1a9dc"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["frist", "nachweis", "beratungsstelle", "nachreichen"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "brief-bekommen",
+                "im-brief-steht",
+                "unterlagen-fehlen",
+                "bis-wann",
+                "was-passiert",
+                "frist-verlaengern",
+                "das-heisst"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "beraterin",
+                  "text": "Guten Tag, Herr Demir. Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Hello, Mr Demir. What can I do for you?",
+                    "fr": "Bonjour, monsieur Demir. Que puis-je faire pour vous ?"
+                  },
+                  "note": {
+                    "en": "A polite way for an adviser to open the conversation, with Sie.",
+                    "fr": "Une façon polie d’ouvrir l’entretien, avec Sie.",
+                    "de": "So beginnt die Beraterin höflich das Gespräch, mit Sie."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "klient",
+                  "text": "Guten Tag. Ich habe diesen Brief bekommen und verstehe ihn nicht ganz.",
+                  "translation": {
+                    "en": "Hello. I have received this letter and I don’t quite understand it.",
+                    "fr": "Bonjour. J’ai reçu cette lettre et je ne la comprends pas tout à fait."
+                  },
+                  "note": {
+                    "en": "Nicht ganz means not completely: he understands a part of it.",
+                    "fr": "Nicht ganz veut dire pas complètement : il en comprend une partie.",
+                    "de": "Nicht ganz heißt nicht vollständig: Einen Teil versteht er."
+                  },
+                  "expressionIds": ["brief-bekommen"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "beraterin",
+                  "text": "Ah, von der Wohngeldstelle. In dem Brief steht, dass Ihr Antrag nicht vollständig ist.",
+                  "translation": {
+                    "en": "Ah, from the housing benefit office. The letter says that your application is not complete.",
+                    "fr": "Ah, du service des aides au logement. Dans la lettre, il est écrit que votre demande n’est pas complète."
+                  },
+                  "note": {
+                    "en": "Wohngeld is money from the state that helps with the rent.",
+                    "fr": "Le Wohngeld est une aide de l’État pour payer le loyer.",
+                    "de": "Wohngeld ist Geld vom Staat, das bei der Miete hilft."
+                  },
+                  "expressionIds": ["im-brief-steht"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "klient",
+                  "text": "Oh. Welche Unterlagen fehlen noch?",
+                  "translation": {
+                    "en": "Oh. Which documents are still missing?",
+                    "fr": "Oh. Quels documents manquent encore ?"
+                  },
+                  "note": {
+                    "en": "He asks exactly what the office still needs.",
+                    "fr": "Il demande précisément ce qu’il faut encore à l’administration.",
+                    "de": "Er fragt genau, was das Amt noch braucht."
+                  },
+                  "expressionIds": ["unterlagen-fehlen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "beraterin",
+                  "text": "Ein Nachweis über Ihre Miete und Ihre letzten drei Lohnabrechnungen.",
+                  "translation": {
+                    "en": "Proof of your rent and your last three payslips.",
+                    "fr": "Un justificatif de loyer et vos trois dernières fiches de paie."
+                  },
+                  "note": {
+                    "en": "Nachweis takes über + accusative: ein Nachweis über die Miete.",
+                    "fr": "Nachweis se construit avec über + accusatif : ein Nachweis über die Miete.",
+                    "de": "Nachweis steht mit über + Akkusativ: ein Nachweis über die Miete."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "klient",
+                  "text": "Das heißt, ich muss noch etwas nachreichen. Bis wann muss ich das abgeben?",
+                  "translation": {
+                    "en": "That means I have to submit something else. By when do I have to hand that in?",
+                    "fr": "Cela veut dire que je dois encore remettre quelque chose. Jusqu’à quand est-ce que je dois le remettre ?"
+                  },
+                  "note": {
+                    "en": "First he checks that he has understood, then he asks for the date.",
+                    "fr": "Il vérifie d’abord qu’il a bien compris, puis il demande la date.",
+                    "de": "Erst prüft er, ob er richtig verstanden hat, dann fragt er nach dem Datum."
+                  },
+                  "expressionIds": ["das-heisst", "bis-wann"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "beraterin",
+                  "text": "Bis zum 15. März. Das Datum steht hier unten.",
+                  "translation": {
+                    "en": "By 15 March. The date is down here.",
+                    "fr": "Jusqu’au 15 mars. La date est indiquée ici, en bas."
+                  },
+                  "note": {
+                    "en": "Bis zum + date answers the question Bis wann?",
+                    "fr": "Bis zum + date répond à la question Bis wann ?",
+                    "de": "Bis zum + Datum antwortet auf die Frage Bis wann?"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "klient",
+                  "text": "Und was passiert, wenn ich die Frist verpasse?",
+                  "translation": {
+                    "en": "And what happens if I miss the deadline?",
+                    "fr": "Et que se passe-t-il si je dépasse le délai ?"
+                  },
+                  "note": {
+                    "en": "Die Frist verpassen means being too late.",
+                    "fr": "Die Frist verpassen veut dire répondre trop tard.",
+                    "de": "Die Frist verpassen heißt: zu spät sein."
+                  },
+                  "expressionIds": ["was-passiert"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "beraterin",
+                  "text": "Dann kann die Behörde Ihren Antrag ablehnen.",
+                  "translation": {
+                    "en": "Then the authority can reject your application.",
+                    "fr": "Alors l’administration peut refuser votre demande."
+                  },
+                  "note": {
+                    "en": "Ablehnen means to say no to an application.",
+                    "fr": "Ablehnen veut dire répondre non à une demande.",
+                    "de": "Ablehnen heißt: Nein zu einem Antrag sagen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "klient",
+                  "text": "Den Nachweis über die Miete bekomme ich erst Ende März. Kann ich die Frist verlängern lassen?",
+                  "translation": {
+                    "en": "I won’t get the proof of rent until the end of March. Can I have the deadline extended?",
+                    "fr": "Je n’aurai le justificatif de loyer qu’à la fin du mois de mars. Est-ce que je peux faire prolonger le délai ?"
+                  },
+                  "note": {
+                    "en": "He gives his reason first, then asks for more time.",
+                    "fr": "Il donne d’abord sa raison, puis il demande plus de temps.",
+                    "de": "Er nennt zuerst den Grund und fragt dann nach mehr Zeit."
+                  },
+                  "expressionIds": ["frist-verlaengern"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "beraterin",
+                  "text": "Ja, das ist oft möglich. Schreiben Sie der Behörde vor dem 15. März und nennen Sie den Grund.",
+                  "translation": {
+                    "en": "Yes, that is often possible. Write to the authority before 15 March and give the reason.",
+                    "fr": "Oui, c’est souvent possible. Écrivez à l’administration avant le 15 mars et donnez la raison."
+                  },
+                  "note": {
+                    "en": "It is best to ask before the deadline ends.",
+                    "fr": "Il vaut mieux demander avant la fin du délai.",
+                    "de": "Am besten fragt man, bevor die Frist endet."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "klient",
+                  "text": "Gut, das mache ich heute noch. Vielen Dank für Ihre Hilfe!",
+                  "translation": {
+                    "en": "Good, I’ll do that today. Thank you very much for your help!",
+                    "fr": "Bien, je le fais aujourd’hui même. Merci beaucoup pour votre aide !"
+                  },
+                  "note": {
+                    "en": "Heute noch means before the day is over.",
+                    "fr": "Heute noch veut dire avant la fin de la journée.",
+                    "de": "Heute noch heißt: bevor der Tag zu Ende ist."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "brief-bekommen",
+                  "answerExplanation": {
+                    "en": "Bekommen means to receive: you show the letter you have received.",
+                    "fr": "Bekommen veut dire recevoir : tu montres la lettre que tu as reçue.",
+                    "de": "Bekommen heißt erhalten: Du zeigst den Brief, der bei dir angekommen ist."
+                  }
+                },
+                {
+                  "id": "im-brief-steht",
+                  "answerExplanation": {
+                    "en": "Steht is used here for what is written in a text.",
+                    "fr": "Steht s’emploie ici pour ce qui est écrit dans un texte.",
+                    "de": "Steht benutzt man hier für das, was in einem Text geschrieben ist."
+                  }
+                },
+                {
+                  "id": "unterlagen-fehlen",
+                  "answerExplanation": {
+                    "en": "Unterlagen are documents; fehlen means to be missing.",
+                    "fr": "Les Unterlagen sont des documents ; fehlen veut dire manquer.",
+                    "de": "Unterlagen sind Papiere; fehlen heißt: nicht da sein."
+                  }
+                },
+                {
+                  "id": "bis-wann",
+                  "answerExplanation": {
+                    "en": "Bis wann asks for the last possible date.",
+                    "fr": "Bis wann demande la dernière date possible.",
+                    "de": "Bis wann fragt nach dem letzten möglichen Datum."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "was-passiert",
+                  "answerExplanation": {
+                    "en": "Passieren means to happen; you ask about the consequences.",
+                    "fr": "Passieren veut dire se passer ; tu demandes les conséquences.",
+                    "de": "Passieren heißt geschehen; du fragst nach den Folgen."
+                  }
+                },
+                {
+                  "id": "frist-verlaengern",
+                  "answerExplanation": {
+                    "en": "Verlängern means to extend; with lassen, somebody else does it for you.",
+                    "fr": "Verlängern veut dire prolonger ; avec lassen, quelqu’un d’autre le fait pour toi.",
+                    "de": "Verlängern heißt: länger machen; mit lassen macht es jemand anders für dich."
+                  }
+                },
+                {
+                  "id": "das-heisst",
+                  "answerExplanation": {
+                    "en": "Das heißt introduces what the information means for you.",
+                    "fr": "Das heißt introduit ce que l’information veut dire pour toi.",
+                    "de": "Nach Das heißt sagst du, was die Information für dich bedeutet."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "frist",
+                  "answerExplanation": {
+                    "en": "Die Frist is the time you have to do something.",
+                    "fr": "Die Frist est le temps que tu as pour faire quelque chose.",
+                    "de": "Die Frist ist die Zeit, die du für etwas hast."
+                  }
+                },
+                {
+                  "id": "nachweis",
+                  "answerExplanation": {
+                    "en": "Der Nachweis is a paper that proves something.",
+                    "fr": "Der Nachweis est un papier qui prouve quelque chose.",
+                    "de": "Der Nachweis ist ein Papier, das etwas beweist."
+                  }
+                },
+                {
+                  "id": "beratungsstelle",
+                  "answerExplanation": {
+                    "en": "Beratung is advice; die Beratungsstelle is the place where you get it.",
+                    "fr": "Beratung veut dire conseil ; die Beratungsstelle est l’endroit où on le reçoit.",
+                    "de": "In der Beratungsstelle bekommst du Beratung, also Rat und Hilfe."
+                  }
+                },
+                {
+                  "id": "nachreichen",
+                  "answerExplanation": {
+                    "en": "Nach- means later here: you hand in a missing paper afterwards.",
+                    "fr": "Nach- veut dire ici plus tard : tu remets ensuite un papier manquant.",
+                    "de": "Nach- heißt hier später: Du gibst ein fehlendes Papier später ab."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["frist", "nachweis", "beratungsstelle"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "brief-bekommen",
+              "context": { "roleId": "beraterin", "text": "Guten Tag. Wie kann ich Ihnen helfen?" },
+              "roleId": "klient",
+              "before": "Guten Tag.",
+              "after": "und verstehe ein paar Wörter nicht.",
+              "choiceExpressionIds": [
+                "brief-bekommen",
+                "im-brief-steht",
+                "bis-wann",
+                "was-passiert"
+              ],
+              "answerExplanation": {
+                "en": "He presents his problem: first the letter, then und + what he does not understand.",
+                "fr": "Il présente son problème : d’abord la lettre, puis und + ce qu’il ne comprend pas.",
+                "de": "Er nennt sein Problem: erst den Brief, dann mit und, was er nicht versteht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "im-brief-steht",
+              "context": { "roleId": "klient", "text": "Was will das Amt von mir?" },
+              "roleId": "beraterin",
+              "before": "",
+              "after": "Sie eine Kopie von Ihrem Ausweis schicken müssen.",
+              "choiceExpressionIds": ["was-passiert", "im-brief-steht", "das-heisst", "bis-wann"],
+              "answerExplanation": {
+                "en": "The verb müssen is at the end, so a clause with dass fits.",
+                "fr": "Le verbe müssen est à la fin : il faut donc une subordonnée avec dass.",
+                "de": "Das Verb müssen steht am Ende, also passt ein Nebensatz mit dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "unterlagen-fehlen",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Eine feste Frist gibt es nicht, aber Ihr Antrag ist noch nicht vollständig."
+              },
+              "roleId": "klient",
+              "before": "Oh, das wusste ich nicht.",
+              "after": "",
+              "choiceExpressionIds": [
+                "frist-verlaengern",
+                "bis-wann",
+                "unterlagen-fehlen",
+                "das-heisst"
+              ],
+              "answerExplanation": {
+                "en": "The application is not complete, so he asks what is missing. There is no deadline to extend.",
+                "fr": "La demande n’est pas complète, donc il demande ce qui manque. Il n’y a pas de délai à prolonger.",
+                "de": "Der Antrag ist nicht vollständig, also fragt er, was fehlt. Eine Frist zum Verlängern gibt es nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "bis-wann",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Sie müssen das Formular unterschreiben und zurückschicken."
+              },
+              "roleId": "klient",
+              "before": "",
+              "after": "das Formular zurückschicken?",
+              "choiceExpressionIds": [
+                "was-passiert",
+                "im-brief-steht",
+                "brief-bekommen",
+                "bis-wann"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive zurückschicken at the end needs the modal verb muss.",
+                "fr": "L’infinitif zurückschicken à la fin a besoin du verbe de modalité muss.",
+                "de": "Der Infinitiv zurückschicken am Ende braucht das Modalverb muss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "was-passiert",
+              "context": { "roleId": "beraterin", "text": "Die Frist endet am Freitag." },
+              "roleId": "klient",
+              "before": "Oh, schon am Freitag!",
+              "after": "nicht alle Papiere finde?",
+              "choiceExpressionIds": ["was-passiert", "bis-wann", "das-heisst", "im-brief-steht"],
+              "answerExplanation": {
+                "en": "Finde is the ich form at the end of the clause, so wenn ich fits.",
+                "fr": "Finde est la forme de ich à la fin de la proposition : wenn ich convient donc.",
+                "de": "Finde ist die ich-Form am Satzende, also passt wenn ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "frist-verlaengern",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Es fehlt nur noch der Mietvertrag, aber Sie haben nur zwei Tage Zeit."
+              },
+              "roleId": "klient",
+              "before": "Das schaffe ich nicht.",
+              "after": "",
+              "choiceExpressionIds": [
+                "unterlagen-fehlen",
+                "frist-verlaengern",
+                "was-passiert",
+                "bis-wann"
+              ],
+              "answerExplanation": {
+                "en": "Two days are not enough, so he asks for more time. He already knows what is missing.",
+                "fr": "Deux jours ne suffisent pas, donc il demande plus de temps. Il sait déjà ce qui manque.",
+                "de": "Zwei Tage reichen nicht, also fragt er nach mehr Zeit. Was fehlt, weiß er schon."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "das-heisst",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Eine Kopie reicht leider nicht. Das Amt braucht das Original."
+              },
+              "roleId": "klient",
+              "before": "Ach so.",
+              "after": "das Original schicken.",
+              "choiceExpressionIds": [
+                "im-brief-steht",
+                "was-passiert",
+                "das-heisst",
+                "brief-bekommen"
+              ],
+              "answerExplanation": {
+                "en": "He says in his own words what he has to do: ich muss + infinitive at the end.",
+                "fr": "Il dit avec ses propres mots ce qu’il doit faire : ich muss + infinitif à la fin.",
+                "de": "Er sagt in eigenen Worten, was er tun muss: ich muss + Infinitiv am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "brief-bekommen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "habe" },
+                { "tokenId": "t3", "text": "diesen Brief" },
+                { "tokenId": "t4", "text": "bekommen" },
+                { "tokenId": "t5", "text": "und weiß nicht," },
+                { "tokenId": "t6", "text": "was ich" },
+                { "tokenId": "t7", "text": "tun soll." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The participle bekommen closes the first part; then und adds the problem.",
+                "fr": "Le participe bekommen ferme la première partie ; puis und ajoute le problème.",
+                "de": "Das Partizip bekommen schließt den ersten Teil, dann folgt mit und das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "im-brief-steht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "In dem Brief" },
+                { "tokenId": "t2", "text": "steht," },
+                { "tokenId": "t3", "text": "dass" },
+                { "tokenId": "t4", "text": "ein Nachweis" },
+                { "tokenId": "t5", "text": "fehlt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After dass, the verb fehlt goes to the end.",
+                "fr": "Après dass, le verbe fehlt va à la fin.",
+                "de": "Nach dass steht das Verb fehlt am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "unterlagen-fehlen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Frau Keller," },
+                { "tokenId": "t2", "text": "welche" },
+                { "tokenId": "t3", "text": "Unterlagen" },
+                { "tokenId": "t4", "text": "fehlen" },
+                { "tokenId": "t5", "text": "noch?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Welche stands directly before its noun; the verb fehlen follows.",
+                "fr": "Welche est juste devant son nom ; le verbe fehlen vient ensuite.",
+                "de": "Welche steht direkt vor dem Nomen, danach kommt das Verb fehlen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "bis-wann",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bis wann" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "die Kopien" },
+                { "tokenId": "t5", "text": "schicken?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Question words, then muss, then ich; the infinitive schicken is last.",
+                "fr": "Les mots interrogatifs, puis muss, puis ich ; l’infinitif schicken est à la fin.",
+                "de": "Erst die Fragewörter, dann muss, dann ich; der Infinitiv schicken steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "was-passiert",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "passiert," },
+                { "tokenId": "t3", "text": "wenn" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "zu spät" },
+                { "tokenId": "t6", "text": "antworte?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After wenn, the verb antworte goes to the end.",
+                "fr": "Après wenn, le verbe antworte va à la fin.",
+                "de": "Nach wenn steht das Verb antworte am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "frist-verlaengern",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Kann ich" },
+                { "tokenId": "t2", "text": "die Frist" },
+                { "tokenId": "t3", "text": "verlängern" },
+                { "tokenId": "t4", "text": "lassen," },
+                { "tokenId": "t5", "text": "wenn ich" },
+                { "tokenId": "t6", "text": "krank" },
+                { "tokenId": "t7", "text": "bin?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Lassen comes after the infinitive verlängern; then the wenn clause follows.",
+                "fr": "Lassen vient après l’infinitif verlängern ; la subordonnée avec wenn suit.",
+                "de": "Lassen steht nach dem Infinitiv verlängern, dann folgt der Nebensatz mit wenn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "das-heisst",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das heißt," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "muss" },
+                { "tokenId": "t4", "text": "den Nachweis" },
+                { "tokenId": "t5", "text": "nachreichen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After Das heißt and the comma comes a normal main clause: ich muss … nachreichen.",
+                "fr": "Après Das heißt et la virgule vient une principale normale : ich muss … nachreichen.",
+                "de": "Nach Das heißt und dem Komma kommt ein normaler Hauptsatz: ich muss … nachreichen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "brief-bekommen",
+              "context": { "roleId": "beraterin", "text": "Guten Tag. Worum geht es denn?" },
+              "roleId": "klient",
+              "options": [
+                { "optionId": "o1", "text": "Ja, bis Ende des Monats." },
+                {
+                  "optionId": "o2",
+                  "text": "Ich habe diesen Brief bekommen und brauche Ihre Hilfe."
+                },
+                { "optionId": "o3", "text": "Dann lehnt das Amt den Antrag ab." },
+                { "optionId": "o4", "text": "Nein, das Original ist nicht nötig." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Worum geht es? asks for the topic, so he shows the letter.",
+                "fr": "Worum geht es ? demande le sujet : il montre donc la lettre.",
+                "de": "Worum geht es? fragt nach dem Thema, also zeigt er den Brief."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "im-brief-steht",
+              "context": {
+                "roleId": "klient",
+                "text": "Können Sie mir sagen, was das Amt von mir will?"
+              },
+              "roleId": "beraterin",
+              "options": [
+                { "optionId": "o1", "text": "Nein, der Brief ist gestern gekommen." },
+                { "optionId": "o2", "text": "Ja, das Amt ist bis 16 Uhr geöffnet." },
+                {
+                  "optionId": "o3",
+                  "text": "Ja. In dem Brief steht, dass Sie eine Bescheinigung schicken sollen."
+                },
+                { "optionId": "o4", "text": "Nein, Sie haben die Frist nicht verpasst." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She explains what the office wants: a certificate.",
+                "fr": "Elle explique ce que veut l’administration : une attestation.",
+                "de": "Sie erklärt, was das Amt will: eine Bescheinigung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "unterlagen-fehlen",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Das Amt kann Ihren Antrag noch nicht bearbeiten, weil Papiere fehlen."
+              },
+              "roleId": "klient",
+              "options": [
+                { "optionId": "o1", "text": "Und welche Unterlagen fehlen noch?" },
+                { "optionId": "o2", "text": "Schön, dann ist ja alles fertig." },
+                { "optionId": "o3", "text": "Am Montag um neun Uhr." },
+                { "optionId": "o4", "text": "Gern geschehen. Auf Wiedersehen!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Papers are missing, so he asks which ones.",
+                "fr": "Des papiers manquent, donc il demande lesquels.",
+                "de": "Papiere fehlen, also fragt er, welche."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "bis-wann",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Sie müssen dieses Formular ausfüllen und abgeben."
+              },
+              "roleId": "klient",
+              "options": [
+                { "optionId": "o1", "text": "Dann haben Sie noch eine Woche Zeit." },
+                { "optionId": "o2", "text": "Weil der Brief gestern gekommen ist." },
+                { "optionId": "o3", "text": "Es kostet zwölf Euro im Monat." },
+                { "optionId": "o4", "text": "Gut. Bis wann muss ich es abgeben?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He knows what to do and now asks for the date.",
+                "fr": "Il sait ce qu’il doit faire et demande maintenant la date.",
+                "de": "Er weiß, was er tun muss, und fragt jetzt nach dem Datum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "was-passiert",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Passen Sie auf: Die Frist endet schon am Montag."
+              },
+              "roleId": "klient",
+              "options": [
+                { "optionId": "o1", "text": "Seit Montag, glaube ich." },
+                {
+                  "optionId": "o2",
+                  "text": "Und was passiert, wenn ich es bis Montag nicht schaffe?"
+                },
+                { "optionId": "o3", "text": "Stimmt, ich habe noch bis zum Sommer Zeit." },
+                { "optionId": "o4", "text": "Weil Montag ein Feiertag war." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "There is little time left, so he asks about the consequences.",
+                "fr": "Il reste peu de temps, donc il demande les conséquences.",
+                "de": "Es bleibt wenig Zeit, also fragt er nach den Folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "frist-verlaengern",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Das Amt braucht die Bescheinigung bis Freitag."
+              },
+              "roleId": "klient",
+              "options": [
+                { "optionId": "o1", "text": "Sehr gut, dann habe ich noch einen Monat Zeit." },
+                { "optionId": "o2", "text": "Nein, am Freitag hat sie nicht angerufen." },
+                {
+                  "optionId": "o3",
+                  "text": "Die bekomme ich erst nächste Woche. Kann ich die Frist verlängern lassen?"
+                },
+                { "optionId": "o4", "text": "Doch, der Brief war sehr lang." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He gets the certificate too late, so he asks for more time.",
+                "fr": "Il aura l’attestation trop tard, donc il demande plus de temps.",
+                "de": "Er bekommt die Bescheinigung zu spät, also fragt er nach mehr Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "das-heisst",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Das Amt akzeptiert keine E-Mails. Es muss ein Brief sein."
+              },
+              "roleId": "klient",
+              "options": [
+                { "optionId": "o1", "text": "Das heißt, ich muss alles mit der Post schicken." },
+                { "optionId": "o2", "text": "Gut, dann schicke ich gleich eine E-Mail." },
+                { "optionId": "o3", "text": "Das heißt, das Amt ist heute geschlossen." },
+                { "optionId": "o4", "text": "Schön, dann brauche ich keinen Brief zu schreiben." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "No emails, so the post is the way: he repeats this in his own words.",
+                "fr": "Pas d’e-mails, donc il faut passer par la poste : il le répète avec ses propres mots.",
+                "de": "Keine E-Mails, also mit der Post: Er wiederholt das in eigenen Worten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-frist",
+              "wordId": "frist",
+              "prompt": { "en": "deadline (Fr…)", "fr": "délai (Fr…)" },
+              "accepted": { "answers": ["die Frist"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Frist.",
+                "fr": "Nom féminin : die Frist.",
+                "de": "Feminines Nomen: die Frist."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nachweis",
+              "wordId": "nachweis",
+              "prompt": { "en": "proof, supporting document (Na…)", "fr": "justificatif (Na…)" },
+              "accepted": { "answers": ["der Nachweis"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Nachweis.",
+                "fr": "Nom masculin : der Nachweis.",
+                "de": "Maskulines Nomen: der Nachweis."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beratungsstelle",
+              "wordId": "beratungsstelle",
+              "prompt": { "en": "advice centre (…stelle)", "fr": "centre de conseil (…stelle)" },
+              "accepted": { "answers": ["die Beratungsstelle"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Stelle: die Beratungsstelle.",
+                "fr": "Nom féminin, comme die Stelle : die Beratungsstelle.",
+                "de": "Feminines Nomen, wie die Stelle: die Beratungsstelle."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nachreichen",
+              "wordId": "nachreichen",
+              "prompt": {
+                "en": "to submit (a missing document) later (nachr…)",
+                "fr": "remettre plus tard (un document manquant) (nachr…)"
+              },
+              "accepted": { "answers": ["nachreichen"] },
+              "answerExplanation": {
+                "en": "Separable verb: nachreichen, ich reiche … nach.",
+                "fr": "Verbe séparable : nachreichen, ich reiche … nach.",
+                "de": "Trennbares Verb: nachreichen, ich reiche … nach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "brief-bekommen",
+              "context": { "roleId": "beraterin", "text": "Guten Tag. Was führt Sie zu mir?" },
+              "roleId": "klient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "habe" },
+                { "tokenId": "t3", "text": "diesen Brief" },
+                { "tokenId": "t4", "text": "bekommen und" },
+                { "tokenId": "t5", "text": "verstehe" },
+                { "tokenId": "t6", "text": "den letzten Satz nicht." },
+                { "tokenId": "t7", "text": "bin" },
+                { "tokenId": "t8", "text": "dieser Brief" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Bekommen forms the perfect with haben, and the letter is in the accusative: diesen Brief.",
+                "fr": "Bekommen forme le parfait avec haben, et la lettre est à l’accusatif : diesen Brief.",
+                "de": "Bekommen bildet das Perfekt mit haben, und der Brief steht im Akkusativ: diesen Brief."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "im-brief-steht",
+              "context": { "roleId": "klient", "text": "Was schreibt das Amt denn?" },
+              "roleId": "beraterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "In dem Brief" },
+                { "tokenId": "t2", "text": "steht," },
+                { "tokenId": "t3", "text": "dass" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "einen Nachweis" },
+                { "tokenId": "t6", "text": "schicken müssen." },
+                { "tokenId": "t7", "text": "das" },
+                { "tokenId": "t8", "text": "ein Nachweis" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The conjunction is dass with double s, and schicken takes the accusative: einen Nachweis.",
+                "fr": "La conjonction est dass avec deux s, et schicken demande l’accusatif : einen Nachweis.",
+                "de": "Die Konjunktion ist dass mit Doppel-s, und schicken braucht den Akkusativ: einen Nachweis."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "das-heisst",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Der Mietvertrag allein reicht nicht. Das Amt braucht auch eine Kopie von Ihrem Ausweis."
+              },
+              "roleId": "klient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das heißt," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "muss" },
+                { "tokenId": "t4", "text": "auch meinen Ausweis" },
+                { "tokenId": "t5", "text": "kopieren." },
+                { "tokenId": "t6", "text": "zu kopieren." },
+                { "tokenId": "t7", "text": "auch mein Ausweis" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After muss the infinitive has no zu, and the object is in the accusative: meinen Ausweis.",
+                "fr": "Après muss, l’infinitif n’a pas de zu, et l’objet est à l’accusatif : meinen Ausweis.",
+                "de": "Nach muss steht der Infinitiv ohne zu, und das Objekt steht im Akkusativ: meinen Ausweis."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "was-passiert",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Das Amt braucht alle Nachweise bis Montag."
+              },
+              "roleId": "klient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "passiert," },
+                { "tokenId": "t3", "text": "wenn" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "einen Nachweis" },
+                { "tokenId": "t6", "text": "nicht finde?" },
+                { "tokenId": "t7", "text": "wann" },
+                { "tokenId": "t8", "text": "finde nicht?" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "A condition takes wenn, not wann, and the verb finde goes to the very end.",
+                "fr": "Une condition s’exprime avec wenn, pas avec wann, et le verbe finde va tout à la fin.",
+                "de": "Eine Bedingung steht mit wenn, nicht mit wann, und das Verb finde steht ganz am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Words in brackets must be part of your answer.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses doivent faire partie de ta réponse.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern gehören in deine Antwort."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "beraterin",
+                  "before": "Guten Tag, Herr Silva. Wie kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Hello, Mr Silva. How can I help you?",
+                    "fr": "Bonjour, monsieur Silva. Comment puis-je vous aider ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "klient",
+                  "before": "Guten Tag.",
+                  "translation": {
+                    "en": "Hello. I have received this letter and don’t understand it properly.",
+                    "fr": "Bonjour. J’ai reçu cette lettre et je ne la comprends pas bien."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "brief-bekommen",
+                    "accepted": {
+                      "answers": [
+                        "Ich habe diesen Brief bekommen",
+                        "Ich habe diesen Brief erhalten",
+                        "Ich habe den Brief hier bekommen",
+                        "Ich habe den Brief hier erhalten",
+                        "Diesen Brief habe ich bekommen",
+                        "Diesen Brief habe ich erhalten"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He shows the letter: Ich habe diesen Brief bekommen. Erhalten is also correct and more formal.",
+                      "fr": "Il montre la lettre : Ich habe diesen Brief bekommen. Erhalten est aussi correct et plus formel.",
+                      "de": "Er zeigt den Brief: Ich habe diesen Brief bekommen. Erhalten ist auch richtig und formeller."
+                    }
+                  },
+                  "after": "und verstehe ihn nicht richtig."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "beraterin",
+                  "before": "Der Brief ist von der Familienkasse. Ihr Antrag auf Kindergeld ist noch nicht vollständig.",
+                  "translation": {
+                    "en": "The letter is from the family benefits office. Your application for child benefit is not complete yet.",
+                    "fr": "La lettre vient de la caisse d’allocations familiales. Votre demande d’allocations n’est pas encore complète."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "klient",
+                  "before": "Ach so.",
+                  "translation": {
+                    "en": "I see. Which documents are still missing?",
+                    "fr": "Ah, d’accord. Quels documents manquent encore ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "unterlagen-fehlen",
+                    "accepted": {
+                      "answers": [
+                        "Welche Unterlagen fehlen noch",
+                        "Welche Unterlagen fehlen denn noch",
+                        "Welche Unterlagen fehlen mir noch",
+                        "Welche Unterlagen fehlen Ihnen noch",
+                        "Welche Unterlagen fehlen da noch",
+                        "Welche Unterlagen fehlen immer noch",
+                        "Was für Unterlagen fehlen noch"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks what is missing: Welche Unterlagen fehlen noch?",
+                      "fr": "Il demande ce qui manque : Welche Unterlagen fehlen noch ?",
+                      "de": "Er fragt, was fehlt: Welche Unterlagen fehlen noch?"
+                    }
+                  },
+                  "after": "? (Unterlagen, fehlen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "beraterin",
+                  "before": "Nur eine Schulbescheinigung, denn Ihre Tochter ist jetzt 18.",
+                  "translation": {
+                    "en": "Only a school certificate, because your daughter is 18 now.",
+                    "fr": "Seulement un certificat de scolarité, car votre fille a maintenant 18 ans."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "klient",
+                  "before": "Gut.",
+                  "translation": {
+                    "en": "Good. By when do I have to send the certificate?",
+                    "fr": "Bien. Jusqu’à quand est-ce que je dois envoyer le certificat ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "bis-wann",
+                    "accepted": {
+                      "answers": [
+                        "Bis wann muss ich",
+                        "Bis wann muss ich denn",
+                        "Bis wann soll ich",
+                        "Bis wann müsste ich",
+                        "Bis zu welchem Datum muss ich",
+                        "Bis zu welchem Tag muss ich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for the last possible date: Bis wann muss ich … schicken?",
+                      "fr": "Il demande la dernière date possible : Bis wann muss ich … schicken ?",
+                      "de": "Er fragt nach dem letzten möglichen Datum: Bis wann muss ich … schicken?"
+                    }
+                  },
+                  "after": "die Bescheinigung schicken?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "beraterin",
+                  "before": "Bis zum 10. Mai. Das ist schon nächste Woche.",
+                  "translation": {
+                    "en": "By 10 May. That’s next week already.",
+                    "fr": "Jusqu’au 10 mai. C’est déjà la semaine prochaine."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "klient",
+                  "before": "Das ist knapp, das Schulbüro ist gerade geschlossen.",
+                  "translation": {
+                    "en": "That’s tight, the school office is closed at the moment. Can I have the deadline extended?",
+                    "fr": "C’est juste, le secrétariat de l’école est fermé en ce moment. Est-ce que je peux faire prolonger le délai ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "frist-verlaengern",
+                    "accepted": {
+                      "answers": [
+                        "Kann ich die Frist verlängern lassen",
+                        "Kann ich die Frist denn verlängern lassen",
+                        "Kann ich die Frist noch verlängern lassen",
+                        "Kann ich die Frist auch verlängern lassen",
+                        "Kann ich die Frist vielleicht verlängern lassen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He needs more time: Kann ich die Frist verlängern lassen? The office extends it, so lassen is needed.",
+                      "fr": "Il a besoin de plus de temps : Kann ich die Frist verlängern lassen ? C’est l’administration qui prolonge, d’où lassen.",
+                      "de": "Er braucht mehr Zeit: Kann ich die Frist verlängern lassen? Das Amt verlängert sie, deshalb steht lassen."
+                    }
+                  },
+                  "after": "? (kann, die Frist, lassen)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "beraterin",
+                  "before": "Fragen Sie am besten noch heute schriftlich und nennen Sie den Grund.",
+                  "translation": {
+                    "en": "It’s best to ask in writing today and give the reason.",
+                    "fr": "Le mieux est de le demander par écrit dès aujourd’hui et de donner la raison."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "klient",
+                  "before": "Gut, dann schreibe ich gleich einen Brief. Vielen Dank!",
+                  "translation": {
+                    "en": "Good, then I’ll write a letter straight away. Thank you very much!",
+                    "fr": "Bien, alors j’écris tout de suite une lettre. Merci beaucoup !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "id": "en-seeing-a-doctor-about-a-cold",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Seeing a doctor about a cold",
+  "objective": {
+    "en": "Describe cold or flu symptoms to a doctor, say how long you have had them and understand the advice.",
+    "fr": "Décrire à un médecin les symptômes d’un rhume ou d’une grippe, dire depuis quand tu les as et comprendre ses conseils.",
+    "de": "Einem Arzt Erkältungs- oder Grippesymptome beschreiben, sagen, seit wann du sie hast, und seine Ratschläge verstehen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:16:46.009Z",
+    "inputHashes": { "outline": "a00b334492de69e5f7960a44306a149455bd9da52437fb84073a539743e7b375" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A patient with a bad cold talks to her doctor; he asks questions and gives advice.",
+    "fr": "Une patiente qui a un gros rhume parle à son médecin ; il pose des questions et donne des conseils.",
+    "de": "Eine Patientin mit einer starken Erkältung spricht mit ihrem Arzt; er stellt Fragen und gibt Ratschläge."
+  },
+  "coverageNotes": {
+    "en": "Symptoms (I’ve had a sore throat since, I can’t sleep), the doctor’s questions (What’s the matter?, How long have you had), a worried question (Is it serious?) and the advice (Take two tablets every four hours, Drink plenty of water, Come back if). The present perfect is taught as a fixed phrase only; the next grammar lesson explains it.",
+    "fr": "Les symptômes (I’ve had a sore throat since, I can’t sleep), les questions du médecin (What’s the matter?, How long have you had), une question inquiète (Is it serious?) et les conseils (Take two tablets every four hours, Drink plenty of water, Come back if). Le present perfect est enseigné seulement comme formule fixe ; la leçon de grammaire suivante l’explique.",
+    "de": "Symptome (I’ve had a sore throat since, I can’t sleep), die Fragen des Arztes (What’s the matter?, How long have you had), eine besorgte Frage (Is it serious?) und die Ratschläge (Take two tablets every four hours, Drink plenty of water, Come back if). Das Present Perfect wird nur als feste Wendung gelernt; die nächste Grammatiklektion erklärt es."
+  },
+  "prerequisites": [
+    {
+      "en": "Names of common illnesses and symptoms.",
+      "fr": "Les noms des maladies et symptômes courants.",
+      "de": "Namen häufiger Krankheiten und Symptome."
+    },
+    { "en": "Imperatives and can’t.", "fr": "L’impératif et can’t.", "de": "Imperativ und can’t." }
+  ],
+  "roles": [
+    {
+      "id": "doctor",
+      "label": "the doctor",
+      "translation": { "fr": "le médecin", "de": "der Arzt" }
+    },
+    {
+      "id": "patient",
+      "label": "the patient",
+      "translation": { "fr": "la patiente", "de": "die Patientin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "whats-the-matter",
+      "text": "What’s the matter?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Qu’est-ce qui ne va pas ?"],
+        "de": ["Was fehlt Ihnen?", "Was ist los?"]
+      },
+      "explanation": {
+        "en": "The doctor asks what is wrong. You can also say it to a friend who looks ill or sad.",
+        "fr": "Le médecin demande ce qui ne va pas. Tu peux aussi le dire à un ami qui a l’air malade ou triste.",
+        "de": "Der Arzt fragt, was nicht stimmt. Du kannst es auch zu einem Freund sagen, der krank oder traurig aussieht."
+      },
+      "example": {
+        "text": "Come in and sit down. What’s the matter?",
+        "translation": {
+          "fr": "Entrez et asseyez-vous. Qu’est-ce qui ne va pas ?",
+          "de": "Kommen Sie herein und setzen Sie sich. Was fehlt Ihnen?"
+        }
+      }
+    },
+    {
+      "id": "sore-throat-since",
+      "text": "I’ve had a sore throat since",
+      "openEnd": true,
+      "translations": {
+        "fr": ["J’ai mal à la gorge depuis"],
+        "de": ["Ich habe Halsschmerzen seit"]
+      },
+      "explanation": {
+        "en": "Says when the problem started: I’ve had + symptom + since + a day or a time. The problem is still there now.",
+        "fr": "Dit quand le problème a commencé : I’ve had + symptôme + since + un jour ou un moment. Le problème est encore là.",
+        "de": "Sagt, wann das Problem angefangen hat: I’ve had + Symptom + since + Tag oder Zeitpunkt. Das Problem ist noch da."
+      },
+      "example": {
+        "text": "I’ve had a sore throat since yesterday.",
+        "translation": {
+          "fr": "J’ai mal à la gorge depuis hier.",
+          "de": "Ich habe seit gestern Halsschmerzen."
+        }
+      }
+    },
+    {
+      "id": "how-long",
+      "text": "How long have you had",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Depuis combien de temps avez-vous"],
+        "de": ["Wie lange haben Sie schon"]
+      },
+      "explanation": {
+        "en": "The doctor asks when a symptom started: How long have you had + symptom? You can answer with Since Monday.",
+        "fr": "Le médecin demande depuis quand tu as un symptôme : How long have you had + symptôme ? Tu peux répondre Since Monday.",
+        "de": "Der Arzt fragt, seit wann du ein Symptom hast: How long have you had + Symptom? Du kannst mit Since Monday antworten."
+      },
+      "example": {
+        "text": "How long have you had this rash?",
+        "translation": {
+          "fr": "Depuis combien de temps avez-vous cette éruption ?",
+          "de": "Wie lange haben Sie schon diesen Ausschlag?"
+        }
+      }
+    },
+    {
+      "id": "cant-sleep",
+      "text": "I can’t sleep.",
+      "openEnd": false,
+      "translations": { "fr": ["Je n’arrive pas à dormir."], "de": ["Ich kann nicht schlafen."] },
+      "explanation": {
+        "en": "Says what the illness stops you doing: I can’t + verb.",
+        "fr": "Dit ce que la maladie t’empêche de faire : I can’t + verbe.",
+        "de": "Sagt, was du wegen der Krankheit nicht tun kannst: I can’t + Verb."
+      },
+      "example": {
+        "text": "My nose is blocked and I can’t sleep.",
+        "translation": {
+          "fr": "J’ai le nez bouché et je n’arrive pas à dormir.",
+          "de": "Meine Nase ist verstopft und ich kann nicht schlafen."
+        }
+      }
+    },
+    {
+      "id": "is-it-serious",
+      "text": "Is it serious?",
+      "openEnd": false,
+      "translations": { "fr": ["C’est grave ?"], "de": ["Ist es etwas Ernstes?", "Ist es ernst?"] },
+      "explanation": {
+        "en": "Asks the doctor if there is a reason to worry.",
+        "fr": "Pour demander au médecin s’il faut s’inquiéter.",
+        "de": "Damit fragst du den Arzt, ob es Grund zur Sorge gibt."
+      },
+      "example": {
+        "text": "I’ve got a high fever. Is it serious?",
+        "translation": {
+          "fr": "J’ai beaucoup de fièvre. C’est grave ?",
+          "de": "Ich habe hohes Fieber. Ist es etwas Ernstes?"
+        }
+      }
+    },
+    {
+      "id": "take-two-tablets",
+      "text": "Take two tablets every four hours.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Prenez deux comprimés toutes les quatre heures."],
+        "de": ["Nehmen Sie alle vier Stunden zwei Tabletten."]
+      },
+      "explanation": {
+        "en": "Tells you how to take a medicine: Take + how many + every + how often.",
+        "fr": "Explique comment prendre un médicament : Take + la quantité + every + la fréquence.",
+        "de": "Erklärt, wie du ein Medikament nimmst: Take + Menge + every + Abstand."
+      },
+      "example": {
+        "text": "Take two tablets every four hours, but not at night.",
+        "translation": {
+          "fr": "Prenez deux comprimés toutes les quatre heures, mais pas la nuit.",
+          "de": "Nehmen Sie alle vier Stunden zwei Tabletten, aber nicht nachts."
+        }
+      }
+    },
+    {
+      "id": "drink-plenty",
+      "text": "Drink plenty of water.",
+      "openEnd": false,
+      "translations": { "fr": ["Buvez beaucoup d’eau."], "de": ["Trinken Sie viel Wasser."] },
+      "explanation": {
+        "en": "Common advice for a cold or a fever. Plenty of means a lot of.",
+        "fr": "Un conseil courant en cas de rhume ou de fièvre. Plenty of veut dire beaucoup de.",
+        "de": "Ein häufiger Rat bei Erkältung oder Fieber. Plenty of bedeutet viel."
+      },
+      "example": {
+        "text": "It’s hot today. Drink plenty of water.",
+        "translation": {
+          "fr": "Il fait chaud aujourd’hui. Buvez beaucoup d’eau.",
+          "de": "Heute ist es heiß. Trinken Sie viel Wasser."
+        }
+      }
+    },
+    {
+      "id": "come-back-if",
+      "text": "Come back if",
+      "openEnd": true,
+      "translations": { "fr": ["Revenez si"], "de": ["Kommen Sie wieder, wenn"] },
+      "explanation": {
+        "en": "The doctor says when to visit again: Come back if + a problem in the present simple.",
+        "fr": "Le médecin dit quand revenir : Come back if + un problème au présent simple.",
+        "de": "Der Arzt sagt, wann du wiederkommen sollst: Come back if + Problem im Present Simple."
+      },
+      "example": {
+        "text": "Come back if the tablets don’t help.",
+        "translation": {
+          "fr": "Revenez si les comprimés ne font pas d’effet.",
+          "de": "Kommen Sie wieder, wenn die Tabletten nicht helfen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "tablet",
+      "term": "tablet",
+      "teachingForm": "tablet",
+      "translations": { "fr": ["comprimé"], "de": ["Tablette"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A small, hard piece of medicine that you swallow. Plural: tablets.",
+        "fr": "Un petit médicament dur que tu avales. Pluriel : tablets.",
+        "de": "Ein kleines, festes Medikament, das du schluckst. Plural: tablets."
+      },
+      "example": {
+        "text": "Take this tablet with a glass of water.",
+        "translation": {
+          "fr": "Prenez ce comprimé avec un verre d’eau.",
+          "de": "Nehmen Sie diese Tablette mit einem Glas Wasser."
+        }
+      }
+    },
+    {
+      "id": "chest",
+      "term": "chest",
+      "teachingForm": "chest",
+      "translations": { "fr": ["poitrine"], "de": ["Brust", "Brustkorb"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The front of your body between your neck and your stomach. A doctor listens to it when you cough.",
+        "fr": "L’avant du corps, entre le cou et le ventre. Le médecin l’écoute quand tu tousses.",
+        "de": "Die Vorderseite des Körpers zwischen Hals und Bauch. Der Arzt hört sie ab, wenn du hustest."
+      },
+      "example": {
+        "text": "My chest hurts when I cough.",
+        "translation": {
+          "fr": "J’ai mal à la poitrine quand je tousse.",
+          "de": "Meine Brust tut weh, wenn ich huste."
+        }
+      }
+    },
+    {
+      "id": "blocked-nose",
+      "term": "blocked nose",
+      "teachingForm": "blocked nose",
+      "translations": { "fr": ["nez bouché"], "de": ["verstopfte Nase"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "With a blocked nose, it is hard to breathe through your nose. Say: I’ve got a blocked nose.",
+        "fr": "Avec un blocked nose, tu respires mal par le nez. On dit : I’ve got a blocked nose.",
+        "de": "Mit einer blocked nose bekommst du schlecht Luft durch die Nase. Man sagt: I’ve got a blocked nose."
+      },
+      "example": {
+        "text": "I’ve got a blocked nose and a headache.",
+        "translation": {
+          "fr": "J’ai le nez bouché et mal à la tête.",
+          "de": "Ich habe eine verstopfte Nase und Kopfschmerzen."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1440 @@
+{
+  "schemaVersion": 2,
+  "id": "de-interpreting-informally",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Informell dolmetschen",
+  "objective": {
+    "en": "Help two people without a common language: offer to translate, give the gist, quote literally and check back.",
+    "fr": "Aider deux personnes sans langue commune : proposer de traduire, rendre l’essentiel, citer mot à mot et vérifier.",
+    "de": "Zwischen zwei Menschen ohne gemeinsame Sprache vermitteln: Übersetzung anbieten, sinngemäß wiedergeben, wörtlich zitieren, nachfragen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:12:09.143Z",
+    "inputHashes": {
+      "outline": "e2dad12eaf21ff411eb03dbc35f3ba8a06d63dd3cd547e7dc394322bc7e9bed6",
+      "brief": "fc38151c9545bc1bb47b296bde8678ef571009f870f149a1d207b157aa70ec4d"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["wortlaut", "tonfall", "nuance", "vermitteln"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "darf-ich",
+                "er-meint",
+                "sinngemaess",
+                "woertlich",
+                "nachfragen",
+                "weitergeben"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 152,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "kundin",
+                  "text": "Guten Tag! Ich wollte fragen, ob mein Bücherregal bis Freitag fertig wird.",
+                  "translation": {
+                    "en": "Hello! I wanted to ask whether my bookcase will be ready by Friday.",
+                    "fr": "Bonjour ! Je voulais demander si ma bibliothèque sera prête d’ici vendredi."
+                  },
+                  "note": {
+                    "en": "Ich wollte fragen, ob … is a polite way to open a request.",
+                    "fr": "Ich wollte fragen, ob … introduit poliment une demande.",
+                    "de": "Ich wollte fragen, ob … leitet ein Anliegen höflich ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "nichte",
+                  "text": "Guten Tag, Frau Seidel. Mein Onkel spricht leider nur Portugiesisch. Darf ich kurz übersetzen?",
+                  "translation": {
+                    "en": "Hello, Ms Seidel. Unfortunately, my uncle only speaks Portuguese. May I quickly translate?",
+                    "fr": "Bonjour, Madame Seidel. Mon oncle ne parle malheureusement que portugais. Je peux traduire rapidement ?"
+                  },
+                  "note": {
+                    "en": "The niece explains the situation first, then offers her help.",
+                    "fr": "La nièce explique d’abord la situation, puis propose son aide.",
+                    "de": "Die Nichte erklärt erst die Lage und bietet dann ihre Hilfe an."
+                  },
+                  "expressionIds": ["darf-ich"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "kundin",
+                  "text": "Ja, gern, das ist sehr nett von Ihnen.",
+                  "translation": {
+                    "en": "Yes, please, that’s very kind of you.",
+                    "fr": "Oui, volontiers, c’est très gentil de votre part."
+                  },
+                  "note": {
+                    "en": "The customer accepts the offer and says Sie to the niece.",
+                    "fr": "La cliente accepte l’offre et vouvoie la nièce.",
+                    "de": "Die Kundin nimmt das Angebot an und siezt die Nichte."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "nichte",
+                  "text": "Also, er hat sehr ausführlich geantwortet. Er meint im Grunde, dass er mehr Zeit braucht.",
+                  "translation": {
+                    "en": "Well, he gave a very detailed answer. Basically, he means that he needs more time.",
+                    "fr": "Alors, il a répondu très longuement. Au fond, il veut dire qu’il a besoin de plus de temps."
+                  },
+                  "note": {
+                    "en": "She reduces a long answer to its main point.",
+                    "fr": "Elle ramène une longue réponse à l’essentiel.",
+                    "de": "Sie reduziert eine lange Antwort auf den Kern."
+                  },
+                  "expressionIds": ["er-meint"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "kundin",
+                  "text": "Er hat dabei aber gelacht. Was hat er denn genau gesagt?",
+                  "translation": {
+                    "en": "But he laughed as he said it. What exactly did he say?",
+                    "fr": "Mais il a ri en le disant. Qu’est-ce qu’il a dit exactement ?"
+                  },
+                  "note": {
+                    "en": "The customer wants to know the exact wording.",
+                    "fr": "La cliente veut connaître les termes exacts.",
+                    "de": "Die Kundin möchte den genauen Wortlaut wissen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "nichte",
+                  "text": "Das war ein Sprichwort. Wörtlich heißt das: „Die Eile ist die Feindin der Perfektion.“",
+                  "translation": {
+                    "en": "That was a proverb. Literally, that means: ‘Haste is the enemy of perfection.’",
+                    "fr": "C’était un proverbe. Littéralement, ça veut dire : « La hâte est l’ennemie de la perfection. »"
+                  },
+                  "note": {
+                    "en": "The Portuguese proverb is A pressa é inimiga da perfeição.",
+                    "fr": "Le proverbe portugais est A pressa é inimiga da perfeição.",
+                    "de": "Das portugiesische Sprichwort lautet A pressa é inimiga da perfeição."
+                  },
+                  "expressionIds": ["woertlich"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "kundin",
+                  "text": "Schön gesagt! Aber wann ist er denn fertig? Länger als zwei Wochen warte ich auf keinen Fall.",
+                  "translation": {
+                    "en": "Nicely put! But when will he be finished? There’s no way I’m waiting longer than two weeks.",
+                    "fr": "Joliment dit ! Mais quand aura-t-il fini ? Je n’attendrai en aucun cas plus de deux semaines."
+                  },
+                  "note": {
+                    "en": "Auf keinen Fall makes the limit sound quite firm.",
+                    "fr": "Auf keinen Fall rend la limite assez ferme.",
+                    "de": "Auf keinen Fall lässt die Grenze recht bestimmt klingen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "nichte",
+                  "text": "Da muss ich kurz nachfragen. Und das mit den zwei Wochen: Soll ich ihm das so weitergeben?",
+                  "translation": {
+                    "en": "I need to check that briefly. And the bit about the two weeks: shall I pass that on to him like that?",
+                    "fr": "Là, je dois vérifier rapidement. Et pour les deux semaines : je lui transmets ça tel quel ?"
+                  },
+                  "note": {
+                    "en": "She asks before passing on a firm statement unchanged.",
+                    "fr": "Elle demande avant de transmettre tel quel un propos ferme.",
+                    "de": "Sie fragt, bevor sie eine so bestimmte Aussage unverändert weitergibt."
+                  },
+                  "expressionIds": ["nachfragen", "weitergeben"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "kundin",
+                  "text": "Ja, aber formulieren Sie es ruhig etwas freundlicher.",
+                  "translation": {
+                    "en": "Yes, but do feel free to put it a little more kindly.",
+                    "fr": "Oui, mais n’hésitez pas à le formuler un peu plus gentiment."
+                  },
+                  "note": {
+                    "en": "Ruhig here means ‘feel free to’.",
+                    "fr": "Ruhig signifie ici « n’hésitez pas à ».",
+                    "de": "Ruhig bedeutet hier: Das dürfen Sie gern tun."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "nichte",
+                  "text": "So, ich habe mit ihm gesprochen. Sinngemäß hat er gesagt, er sei mit zwei Wochen einverstanden.",
+                  "translation": {
+                    "en": "Right, I’ve spoken to him. In essence, he said he agreed to two weeks.",
+                    "fr": "Voilà, je lui ai parlé. En substance, il a dit qu’il était d’accord pour deux semaines."
+                  },
+                  "note": {
+                    "en": "Er sei is Konjunktiv I: she is reporting his words, not her own view.",
+                    "fr": "Er sei est un Konjunktiv I : elle rapporte ses propos, pas son propre avis.",
+                    "de": "Er sei ist Konjunktiv I: Sie gibt seine Aussage wieder, nicht ihre eigene Meinung."
+                  },
+                  "expressionIds": ["sinngemaess"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "kundin",
+                  "text": "Wunderbar. Vielen Dank, dass Sie so geduldig zwischen uns vermitteln!",
+                  "translation": {
+                    "en": "Wonderful. Thank you very much for mediating between us so patiently!",
+                    "fr": "Parfait. Merci beaucoup de servir d’intermédiaire entre nous avec tant de patience !"
+                  },
+                  "note": {
+                    "en": "Zwischen takes the dative here: zwischen uns vermitteln.",
+                    "fr": "Zwischen est suivi ici du datif : zwischen uns vermitteln.",
+                    "de": "Zwischen steht hier mit Dativ: zwischen uns vermitteln."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "darf-ich",
+                  "answerExplanation": {
+                    "en": "Darf ich …? asks for permission to step in and translate.",
+                    "fr": "Darf ich …? demande la permission d’intervenir pour traduire.",
+                    "de": "Darf ich …? bittet um Erlaubnis, sich zum Übersetzen einzuschalten."
+                  }
+                },
+                {
+                  "id": "er-meint",
+                  "answerExplanation": {
+                    "en": "Im Grunde means ‘basically’: you give the main point.",
+                    "fr": "Im Grunde signifie « au fond » : tu donnes l’idée principale.",
+                    "de": "Im Grunde bedeutet „im Kern“: Du nennst das Wesentliche."
+                  }
+                },
+                {
+                  "id": "sinngemaess",
+                  "answerExplanation": {
+                    "en": "Sinngemäß means according to the sense, not word for word.",
+                    "fr": "Sinngemäß signifie selon le sens, et non mot à mot.",
+                    "de": "Sinngemäß bedeutet: dem Sinn nach, nicht Wort für Wort."
+                  }
+                },
+                {
+                  "id": "woertlich",
+                  "answerExplanation": {
+                    "en": "Wörtlich means word for word.",
+                    "fr": "Wörtlich signifie mot à mot.",
+                    "de": "Wörtlich bedeutet: Wort für Wort."
+                  }
+                },
+                {
+                  "id": "nachfragen",
+                  "answerExplanation": {
+                    "en": "Nachfragen means asking again or asking for more information.",
+                    "fr": "Nachfragen signifie redemander ou demander des précisions.",
+                    "de": "Nachfragen bedeutet: noch einmal oder genauer fragen."
+                  }
+                },
+                {
+                  "id": "weitergeben",
+                  "answerExplanation": {
+                    "en": "Weitergeben means passing something on; so means in this form.",
+                    "fr": "Weitergeben signifie transmettre ; so signifie sous cette forme.",
+                    "de": "Weitergeben heißt hier übermitteln; so heißt: in dieser Form."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "wortlaut",
+                  "answerExplanation": {
+                    "en": "Der Wortlaut is the exact words of a statement or text.",
+                    "fr": "Der Wortlaut désigne les mots exacts d’un propos ou d’un texte.",
+                    "de": "Der Wortlaut sind die genauen Worte einer Aussage oder eines Textes."
+                  }
+                },
+                {
+                  "id": "tonfall",
+                  "answerExplanation": {
+                    "en": "Der Tonfall is the way something is said.",
+                    "fr": "Der Tonfall est la manière de dire quelque chose.",
+                    "de": "Der Tonfall ist die Art, wie etwas gesagt wird."
+                  }
+                },
+                {
+                  "id": "nuance",
+                  "answerExplanation": {
+                    "en": "Die Nuance is a fine difference in meaning.",
+                    "fr": "Die Nuance est une fine différence de sens.",
+                    "de": "Die Nuance ist ein feiner Bedeutungsunterschied."
+                  }
+                },
+                {
+                  "id": "vermitteln",
+                  "answerExplanation": {
+                    "en": "Zwischen zwei Menschen vermitteln: to help them understand each other.",
+                    "fr": "Zwischen zwei Menschen vermitteln : les aider à se comprendre.",
+                    "de": "Zwischen zwei Menschen vermitteln: ihnen helfen, einander zu verstehen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["wortlaut", "tonfall", "nuance"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "darf-ich",
+              "context": {
+                "roleId": "kundin",
+                "text": "Ich habe Ihrem Onkel gerade alles erklärt, aber er schaut mich nur ratlos an."
+              },
+              "roleId": "nichte",
+              "before": "Er versteht leider kaum Deutsch.",
+              "after": "",
+              "choiceExpressionIds": ["er-meint", "darf-ich", "woertlich", "sinngemaess"],
+              "answerExplanation": {
+                "en": "She offers to translate. The other three are sentence openings that would need a continuation.",
+                "fr": "Elle propose de traduire. Les trois autres sont des débuts de phrase qui demandent une suite.",
+                "de": "Sie bietet an zu übersetzen. Die anderen drei sind Satzanfänge, die eine Fortsetzung brauchen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "er-meint",
+              "context": {
+                "roleId": "kundin",
+                "text": "Das war eine lange Antwort. Worauf will er hinaus?"
+              },
+              "roleId": "nichte",
+              "before": "",
+              "after": ", dass das Holz noch trocknen muss.",
+              "choiceExpressionIds": ["darf-ich", "nachfragen", "er-meint", "weitergeben"],
+              "answerExplanation": {
+                "en": "The customer wants the main point: Er meint im Grunde + dass clause.",
+                "fr": "La cliente veut l’essentiel : Er meint im Grunde + subordonnée en dass.",
+                "de": "Die Kundin will den Kern wissen: Er meint im Grunde + dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "sinngemaess",
+              "context": { "roleId": "kundin", "text": "Und wie hat er auf meine Bitte reagiert?" },
+              "roleId": "nichte",
+              "before": "",
+              "after": ", er sehe da kein Problem.",
+              "choiceExpressionIds": ["sinngemaess", "weitergeben", "darf-ich", "nachfragen"],
+              "answerExplanation": {
+                "en": "Er sehe is reported speech, so a verb of saying comes before it.",
+                "fr": "Er sehe est du discours indirect : il faut donc un verbe de parole avant.",
+                "de": "Er sehe ist indirekte Rede, davor steht also ein Verb des Sagens."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "woertlich",
+              "context": {
+                "roleId": "kundin",
+                "text": "Er sagt ständig „Calma“. Was bedeutet das Wort für Wort?"
+              },
+              "roleId": "nichte",
+              "before": "",
+              "after": "„Ruhe“, er will Sie damit aber nur beruhigen.",
+              "choiceExpressionIds": ["nachfragen", "weitergeben", "darf-ich", "woertlich"],
+              "answerExplanation": {
+                "en": "She asks for a word-for-word translation: Wörtlich heißt das …",
+                "fr": "Elle demande une traduction mot à mot : Wörtlich heißt das …",
+                "de": "Sie fragt nach der Übersetzung Wort für Wort: Wörtlich heißt das …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nachfragen",
+              "context": {
+                "roleId": "kundin",
+                "text": "Welches Holz will er für die Böden nehmen?"
+              },
+              "roleId": "nichte",
+              "before": "Das hat er mir noch nicht verraten.",
+              "after": ", ob er sich schon entschieden hat.",
+              "choiceExpressionIds": ["er-meint", "nachfragen", "weitergeben", "darf-ich"],
+              "answerExplanation": {
+                "en": "She does not know the answer. Nachfragen can take an indirect question with ob.",
+                "fr": "Elle ne connaît pas la réponse. Nachfragen peut être suivi d’une question indirecte avec ob.",
+                "de": "Sie kennt die Antwort nicht. Auf nachfragen kann eine indirekte Frage mit ob folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "weitergeben",
+              "context": {
+                "roleId": "kundin",
+                "text": "Sagen Sie ihm, das Regal sieht schief und billig aus!"
+              },
+              "roleId": "nichte",
+              "before": "Das wird ihn kränken.",
+              "after": "Oder soll ich es etwas netter formulieren?",
+              "choiceExpressionIds": ["woertlich", "er-meint", "weitergeben", "nachfragen"],
+              "answerExplanation": {
+                "en": "Oder soll ich … introduces the alternative: unchanged or put more kindly.",
+                "fr": "Oder soll ich … introduit l’alternative : tel quel ou plus gentiment.",
+                "de": "Oder soll ich … nennt die Alternative: unverändert oder netter formuliert."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "darf-ich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bevor Sie weitersprechen:" },
+                { "tokenId": "t2", "text": "Darf" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "kurz" },
+                { "tokenId": "t5", "text": "übersetzen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In the question the modal verb comes first and the infinitive last.",
+                "fr": "Dans la question, le verbe modal est en tête et l’infinitif à la fin.",
+                "de": "In der Frage steht das Modalverb vorn und der Infinitiv am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "er-meint",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Er" },
+                { "tokenId": "t2", "text": "meint" },
+                { "tokenId": "t3", "text": "im Grunde," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "er" },
+                { "tokenId": "t6", "text": "lieber" },
+                { "tokenId": "t7", "text": "warten" },
+                { "tokenId": "t8", "text": "möchte." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "In the dass clause the conjugated verb möchte goes to the end.",
+                "fr": "Dans la subordonnée en dass, le verbe conjugué möchte va à la fin.",
+                "de": "Im dass-Satz steht das konjugierte Verb möchte am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "sinngemaess",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sinngemäß" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "er" },
+                { "tokenId": "t4", "text": "gesagt," },
+                { "tokenId": "t5", "text": "der Preis" },
+                { "tokenId": "t6", "text": "sei" },
+                { "tokenId": "t7", "text": "in Ordnung." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After sinngemäß the verb hat comes second. Without dass, sei stays in second position.",
+                "fr": "Après sinngemäß, le verbe hat est en deuxième position. Sans dass, sei reste aussi en deuxième position.",
+                "de": "Nach sinngemäß steht hat an zweiter Stelle. Ohne dass bleibt auch sei an zweiter Stelle."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "woertlich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wörtlich" },
+                { "tokenId": "t2", "text": "heißt" },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "„Kraft“," },
+                { "tokenId": "t5", "text": "gemeint" },
+                { "tokenId": "t6", "text": "ist" },
+                { "tokenId": "t7", "text": "„Halte durch!“." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the literal translation, then the real meaning with gemeint ist.",
+                "fr": "D’abord la traduction littérale, puis le sens réel avec gemeint ist.",
+                "de": "Erst die wörtliche Übersetzung, dann mit gemeint ist die eigentliche Bedeutung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "nachfragen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "kurz" },
+                { "tokenId": "t5", "text": "nachfragen," },
+                { "tokenId": "t6", "text": "wie" },
+                { "tokenId": "t7", "text": "er" },
+                { "tokenId": "t8", "text": "das" },
+                { "tokenId": "t9", "text": "meint." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "In the indirect question with wie the verb meint goes to the end.",
+                "fr": "Dans la question indirecte avec wie, le verbe meint va à la fin.",
+                "de": "In der indirekten Frage mit wie steht das Verb meint am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "weitergeben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Soll" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "ihm das" },
+                { "tokenId": "t4", "text": "so" },
+                { "tokenId": "t5", "text": "weitergeben," },
+                { "tokenId": "t6", "text": "oder" },
+                { "tokenId": "t7", "text": "klingt" },
+                { "tokenId": "t8", "text": "es" },
+                { "tokenId": "t9", "text": "zu" },
+                { "tokenId": "t10", "text": "hart?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10"]],
+              "answerExplanation": {
+                "en": "Both questions start with their verb: soll and, after oder, klingt.",
+                "fr": "Les deux questions commencent par leur verbe : soll et, après oder, klingt.",
+                "de": "Beide Fragen beginnen mit ihrem Verb: soll und, nach oder, klingt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "darf-ich",
+              "context": {
+                "roleId": "kundin",
+                "text": "Also, ich hätte gern ein Regal aus Eiche, mit fünf Böden, zwei Schubladen und einer Tür."
+              },
+              "roleId": "nichte",
+              "options": [
+                { "optionId": "o1", "text": "Sinngemäß hat er gesagt, er habe schon gegessen." },
+                {
+                  "optionId": "o2",
+                  "text": "Verzeihung, das ist viel auf einmal. Darf ich kurz übersetzen?"
+                },
+                { "optionId": "o3", "text": "Wörtlich heißt das „Guten Morgen“." },
+                { "optionId": "o4", "text": "Er meint im Grunde, dass er Urlaub braucht." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The customer has listed many wishes, so the niece steps in to translate them.",
+                "fr": "La cliente a énuméré beaucoup de souhaits : la nièce intervient pour les traduire.",
+                "de": "Die Kundin hat viele Wünsche genannt, deshalb schaltet sich die Nichte zum Übersetzen ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "er-meint",
+              "context": {
+                "roleId": "kundin",
+                "text": "Er hat jetzt fünf Minuten geredet. Was heißt das in einem Satz?"
+              },
+              "roleId": "nichte",
+              "options": [
+                { "optionId": "o1", "text": "Soll ich ihm das so weitergeben?" },
+                { "optionId": "o2", "text": "Er hat bisher noch kein Wort gesagt." },
+                { "optionId": "o3", "text": "Das können Sie ihm gern selbst sagen." },
+                { "optionId": "o4", "text": "Er meint im Grunde, dass Eiche zu teuer wird." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for a one-sentence summary: Er meint im Grunde, dass …",
+                "fr": "Elle demande un résumé en une phrase : Er meint im Grunde, dass …",
+                "de": "Sie bittet um eine Zusammenfassung in einem Satz: Er meint im Grunde, dass …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "sinngemaess",
+              "context": {
+                "roleId": "kundin",
+                "text": "Und, was hat er zu meinem Preisvorschlag gesagt?"
+              },
+              "roleId": "nichte",
+              "options": [
+                { "optionId": "o1", "text": "Sinngemäß hat er gesagt, er könne damit gut leben." },
+                { "optionId": "o2", "text": "Wörtlich heißt das „Regal“." },
+                { "optionId": "o3", "text": "Soll ich ihm das so weitergeben?" },
+                { "optionId": "o4", "text": "Ich möchte lieber ein Regal aus Kiefer." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The niece reports the sense of his answer in reported speech: er könne.",
+                "fr": "La nièce rend le sens de sa réponse au discours indirect : er könne.",
+                "de": "Die Nichte gibt den Sinn seiner Antwort in indirekter Rede wieder: er könne."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "woertlich",
+              "context": {
+                "roleId": "kundin",
+                "text": "Er hat mir eben „Força!“ zugerufen. Was bedeutet das Wort für Wort?"
+              },
+              "roleId": "nichte",
+              "options": [
+                { "optionId": "o1", "text": "Er meint im Grunde, dass das Regal fertig ist." },
+                { "optionId": "o2", "text": "Da muss ich kurz nachfragen, wann er Zeit hat." },
+                {
+                  "optionId": "o3",
+                  "text": "Wörtlich heißt das „Kraft“, damit macht man jemandem Mut."
+                },
+                { "optionId": "o4", "text": "Sinngemäß hat er gesagt, er komme später." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks about the word itself, so the literal meaning comes first.",
+                "fr": "Elle demande le sens du mot lui-même : on donne donc d’abord le sens littéral.",
+                "de": "Sie fragt nach dem Wort selbst, also kommt zuerst die wörtliche Bedeutung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "nachfragen",
+              "context": {
+                "roleId": "kundin",
+                "text": "Wissen Sie, ob Ihr Onkel auch samstags arbeitet?"
+              },
+              "roleId": "nichte",
+              "options": [
+                { "optionId": "o1", "text": "Wörtlich heißt das „Werkstatt“." },
+                {
+                  "optionId": "o2",
+                  "text": "Nein, da muss ich kurz nachfragen, wie er das am Wochenende macht."
+                },
+                { "optionId": "o3", "text": "Ja, er hat das Regal gestern blau gestrichen." },
+                {
+                  "optionId": "o4",
+                  "text": "Soll ich ihm das so weitergeben, oder ist es zu unhöflich?"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The niece does not know, so she says she will ask him.",
+                "fr": "La nièce ne le sait pas : elle annonce donc qu’elle va le lui demander.",
+                "de": "Die Nichte weiß es nicht und kündigt deshalb an, ihn zu fragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "weitergeben",
+              "context": {
+                "roleId": "kundin",
+                "text": "Sagen Sie ihm, dass ich so eine Schlamperei noch nie erlebt habe!"
+              },
+              "roleId": "nichte",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Soll ich ihm das so weitergeben, oder darf ich es diplomatischer sagen?"
+                },
+                { "optionId": "o2", "text": "Wörtlich heißt das „Vielen Dank“." },
+                { "optionId": "o3", "text": "Er meint im Grunde, dass Sie sehr zufrieden sind." },
+                { "optionId": "o4", "text": "Sinngemäß hat er gesagt, er trinke keinen Kaffee." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The message is harsh, so the niece checks how she should pass it on.",
+                "fr": "Le message est dur : la nièce vérifie donc comment elle doit le transmettre.",
+                "de": "Die Botschaft ist hart, deshalb klärt die Nichte, wie sie sie weitergeben soll."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-wortlaut",
+              "wordId": "wortlaut",
+              "prompt": { "en": "exact wording (Wortl…)", "fr": "termes exacts (Wortl…)" },
+              "accepted": { "answers": ["der Wortlaut"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Wortlaut.",
+                "fr": "Nom masculin : der Wortlaut.",
+                "de": "Maskulines Nomen: der Wortlaut."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tonfall",
+              "wordId": "tonfall",
+              "prompt": { "en": "tone of voice (Tonf…)", "fr": "ton de la voix (Tonf…)" },
+              "accepted": { "answers": ["der Tonfall"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Tonfall.",
+                "fr": "Nom masculin : der Tonfall.",
+                "de": "Maskulines Nomen: der Tonfall."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nuance",
+              "wordId": "nuance",
+              "prompt": { "en": "nuance (Nu…)", "fr": "nuance (Nu…)" },
+              "accepted": { "answers": ["die Nuance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Nuance.",
+                "fr": "Nom féminin : die Nuance.",
+                "de": "Feminines Nomen: die Nuance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-vermitteln",
+              "wordId": "vermitteln",
+              "prompt": { "en": "to mediate (verm…)", "fr": "servir d’intermédiaire (verm…)" },
+              "accepted": { "answers": ["vermitteln"] },
+              "answerExplanation": {
+                "en": "Verb: zwischen zwei Menschen vermitteln.",
+                "fr": "Verbe : zwischen zwei Menschen vermitteln.",
+                "de": "Verb: zwischen zwei Menschen vermitteln."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "er-meint",
+              "context": {
+                "roleId": "kundin",
+                "text": "Er klingt ja ganz aufgeregt. Was ist denn los?"
+              },
+              "roleId": "nichte",
+              "tokens": [
+                { "tokenId": "t1", "text": "Er" },
+                { "tokenId": "t2", "text": "meint" },
+                { "tokenId": "t3", "text": "im Grunde," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Termin" },
+                { "tokenId": "t6", "text": "zu früh" },
+                { "tokenId": "t7", "text": "ist." },
+                { "tokenId": "t8", "text": "das" },
+                { "tokenId": "t9", "text": "sein." }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The conjunction is dass with -ss, and the conjugated verb ist ends the clause.",
+                "fr": "La conjonction est dass avec -ss, et le verbe conjugué ist termine la subordonnée.",
+                "de": "Die Konjunktion ist dass mit -ss, und das konjugierte Verb ist steht am Ende."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "sinngemaess",
+              "context": { "roleId": "kundin", "text": "Hat er meinen Vorschlag etwa abgelehnt?" },
+              "roleId": "nichte",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein, sinngemäß" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "er" },
+                { "tokenId": "t4", "text": "gesagt," },
+                { "tokenId": "t5", "text": "das" },
+                { "tokenId": "t6", "text": "sei" },
+                { "tokenId": "t7", "text": "eine gute Idee." },
+                { "tokenId": "t8", "text": "seien" },
+                { "tokenId": "t9", "text": "habe" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Reported speech: das sei eine gute Idee. Seien is plural here, and habe comes from haben.",
+                "fr": "Discours indirect : das sei eine gute Idee. Seien est ici un pluriel, et habe vient de haben.",
+                "de": "Indirekte Rede: das sei eine gute Idee. Seien ist hier Plural, und habe kommt von haben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "nachfragen",
+              "context": { "roleId": "kundin", "text": "Baut Ihr Onkel auch Türen mit Glas?" },
+              "roleId": "nichte",
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "kurz nachfragen," },
+                { "tokenId": "t5", "text": "ob er" },
+                { "tokenId": "t6", "text": "das" },
+                { "tokenId": "t7", "text": "macht." },
+                { "tokenId": "t8", "text": "dass er" },
+                { "tokenId": "t9", "text": "müssen" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "An indirect yes/no question starts with ob, not dass; ich takes muss.",
+                "fr": "Une question indirecte fermée commence par ob, pas par dass ; avec ich, on dit muss.",
+                "de": "Eine indirekte Ja-Nein-Frage beginnt mit ob, nicht mit dass; zu ich gehört muss."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "weitergeben",
+              "context": { "roleId": "kundin", "text": "Sagen Sie ihm, dass er ein Dickkopf ist!" },
+              "roleId": "nichte",
+              "tokens": [
+                { "tokenId": "t1", "text": "Soll" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "ihm das" },
+                { "tokenId": "t4", "text": "so weitergeben," },
+                { "tokenId": "t5", "text": "oder" },
+                { "tokenId": "t6", "text": "ist" },
+                { "tokenId": "t7", "text": "das" },
+                { "tokenId": "t8", "text": "zu direkt?" },
+                { "tokenId": "t9", "text": "ihn das" },
+                { "tokenId": "t10", "text": "sind" }
+              ],
+              "distractorTokenIds": ["t9", "t10"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Weitergeben takes the person in the dative: ihm. The singular das goes with ist.",
+                "fr": "Avec weitergeben, la personne est au datif : ihm. Le singulier das va avec ist.",
+                "de": "Bei weitergeben steht die Person im Dativ: ihm. Zum Singular das gehört ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "kundin",
+                  "before": "Guten Tag! Ich möchte einen Esstisch bestellen, am liebsten aus Kirschholz.",
+                  "translation": {
+                    "en": "Hello! I’d like to order a dining table, preferably in cherry wood.",
+                    "fr": "Bonjour ! Je voudrais commander une table de salle à manger, de préférence en cerisier."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "nichte",
+                  "before": "Guten Tag! Mein Onkel hat das leider nicht verstanden.",
+                  "translation": {
+                    "en": "Hello! Unfortunately, my uncle didn’t understand that. May I quickly translate?",
+                    "fr": "Bonjour ! Mon oncle n’a malheureusement pas compris. Je peux traduire rapidement ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "darf-ich",
+                    "accepted": {
+                      "answers": [
+                        "Darf ich kurz übersetzen",
+                        "Darf ich das kurz übersetzen",
+                        "Darf ich es kurz übersetzen",
+                        "Darf ich ihm das kurz übersetzen",
+                        "Darf ich es ihm kurz übersetzen",
+                        "Dürfte ich kurz übersetzen",
+                        "Dürfte ich das kurz übersetzen",
+                        "Dürfte ich ihm das kurz übersetzen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks permission to translate: Darf ich kurz übersetzen?",
+                      "fr": "Elle demande la permission de traduire : Darf ich kurz übersetzen?",
+                      "de": "Sie bittet um Erlaubnis zu übersetzen: Darf ich kurz übersetzen?"
+                    }
+                  },
+                  "after": "? (dürfen, kurz, übersetzen)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "kundin",
+                  "before": "Natürlich. Mich interessiert vor allem, wann er anfangen könnte.",
+                  "translation": {
+                    "en": "Of course. I’m mainly interested in when he could start.",
+                    "fr": "Bien sûr. Ce qui m’intéresse surtout, c’est quand il pourrait commencer."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "nichte",
+                  "before": "Das weiß ich nicht.",
+                  "translation": {
+                    "en": "I don’t know. I need to check briefly when he has time again.",
+                    "fr": "Je ne sais pas. Là, je dois vérifier rapidement quand il aura de nouveau le temps."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "nachfragen",
+                    "accepted": {
+                      "answers": [
+                        "Da muss ich kurz nachfragen",
+                        "Ich muss da kurz nachfragen",
+                        "Da muss ich kurz bei ihm nachfragen",
+                        "Da muss ich bei ihm kurz nachfragen",
+                        "Ich muss da kurz bei ihm nachfragen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She does not know the answer: Da muss ich kurz nachfragen + indirect question.",
+                      "fr": "Elle ne connaît pas la réponse : Da muss ich kurz nachfragen + question indirecte.",
+                      "de": "Sie kennt die Antwort nicht: Da muss ich kurz nachfragen + indirekte Frage."
+                    }
+                  },
+                  "after": ", wann er wieder Zeit hat. (da, müssen, kurz, nachfragen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "kundin",
+                  "before": "Oje, das war aber eine lange Antwort! Was will er damit sagen?",
+                  "translation": {
+                    "en": "Oh dear, that was a long answer! What is he trying to say?",
+                    "fr": "Oh là là, quelle longue réponse ! Qu’est-ce qu’il veut dire par là ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "nichte",
+                  "before": "",
+                  "translation": {
+                    "en": "Basically, he means that he can’t start until May.",
+                    "fr": "Au fond, il veut dire qu’il ne peut commencer qu’en mai."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "er-meint",
+                    "accepted": { "answers": ["Er meint im Grunde", "Im Grunde meint er"] },
+                    "answerExplanation": {
+                      "en": "She sums up the long answer: Er meint im Grunde, dass …",
+                      "fr": "Elle résume la longue réponse : Er meint im Grunde, dass …",
+                      "de": "Sie fasst die lange Antwort zusammen: Er meint im Grunde, dass …"
+                    }
+                  },
+                  "after": ", dass er erst im Mai anfangen kann. (meinen, im Grunde)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "kundin",
+                  "before": "Mai passt mir gut. Und was war das für ein Spruch am Ende?",
+                  "translation": {
+                    "en": "May suits me fine. And what was that saying at the end?",
+                    "fr": "Mai me convient bien. Et c’était quoi, ce dicton à la fin ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "nichte",
+                  "before": "Ein portugiesisches Sprichwort.",
+                  "translation": {
+                    "en": "A Portuguese proverb. Literally, that means: ‘Whoever waits always achieves something.’",
+                    "fr": "Un proverbe portugais. Littéralement, ça veut dire : « Qui attend obtient toujours quelque chose. »"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "woertlich",
+                    "accepted": {
+                      "answers": [
+                        "Wörtlich heißt das",
+                        "Das heißt wörtlich",
+                        "Wörtlich heißt es",
+                        "Es heißt wörtlich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A word-for-word translation follows: Wörtlich heißt das …",
+                      "fr": "Une traduction mot à mot suit : Wörtlich heißt das …",
+                      "de": "Es folgt eine Übersetzung Wort für Wort: Wörtlich heißt das …"
+                    }
+                  },
+                  "after": ": „Wer wartet, erreicht immer etwas.“ (wörtlich, heißen)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "kundin",
+                  "before": "Das gefällt mir! Ich würde ihm 900 Euro zahlen. Was sagt er dazu?",
+                  "translation": {
+                    "en": "I like that! I would pay him 900 euros. What does he say to that?",
+                    "fr": "Ça me plaît ! Je lui paierais 900 euros. Qu’est-ce qu’il en dit ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "nichte",
+                  "before": "Er hat sofort genickt.",
+                  "translation": {
+                    "en": "He nodded straight away. In essence, he said he agreed.",
+                    "fr": "Il a tout de suite hoché la tête. En substance, il a dit qu’il était d’accord."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "sinngemaess",
+                    "accepted": {
+                      "answers": ["Sinngemäß hat er gesagt", "Er hat sinngemäß gesagt"]
+                    },
+                    "answerExplanation": {
+                      "en": "She gives the sense of his words, followed by reported speech: er sei einverstanden.",
+                      "fr": "Elle rend le sens de ses paroles, suivi du discours indirect : er sei einverstanden.",
+                      "de": "Sie gibt den Sinn seiner Worte wieder, danach folgt indirekte Rede: er sei einverstanden."
+                    }
+                  },
+                  "after": ", er sei einverstanden. (sinngemäß, sagen, Perfekt)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

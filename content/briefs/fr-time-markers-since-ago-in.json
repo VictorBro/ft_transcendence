@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-time-markers-since-ago-in",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Depuis deux ans, il y a trois jours, dans une semaine",
+  "objective": {
+    "en": "Place events in time with depuis (since, for), il y a (ago) and dans (in).",
+    "fr": "Situer un événement dans le temps avec depuis, il y a et dans.",
+    "de": "Ereignisse zeitlich einordnen mit depuis (seit), il y a (vor) und dans (in)."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:37:43.643Z",
+    "inputHashes": { "outline": "30b533f82efa06aab6a737b6edd299d7fa4b36ff3519201e2df706bf6751760b" }
+  },
+  "kind": "grammar",
+  "topic": "prepositions_and_case",
+  "scopeBoundaries": {
+    "en": "Covers depuis with the present, il y a with the passé composé, and dans with the present or the futur proche. Leaves out pendant, ça fait… que, depuis que and depuis with a past tense.",
+    "fr": "Couvre depuis avec le présent, il y a avec le passé composé, et dans avec le présent ou le futur proche. Exclut pendant, ça fait… que, depuis que et depuis avec un temps du passé.",
+    "de": "Behandelt depuis mit Präsens, il y a mit Passé composé und dans mit Präsens oder Futur proche. Nicht behandelt: pendant, ça fait… que, depuis que und depuis mit einer Vergangenheitsform."
+  },
+  "prerequisites": [
+    {
+      "en": "The present tense of common verbs",
+      "fr": "Le présent des verbes courants",
+      "de": "Das Präsens häufiger Verben"
+    },
+    {
+      "en": "The passé composé with avoir",
+      "fr": "Le passé composé avec avoir",
+      "de": "Das Passé composé mit avoir"
+    },
+    {
+      "en": "The futur proche: aller + infinitive",
+      "fr": "Le futur proche : aller + infinitif",
+      "de": "Das Futur proche: aller + Infinitiv"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-depuis",
+      "summary": {
+        "en": "depuis + duration or starting point: the situation began in the past and is still going on; the verb is in the present.",
+        "fr": "depuis + durée ou point de départ : la situation a commencé dans le passé et continue ; le verbe est au présent.",
+        "de": "depuis + Dauer oder Anfangspunkt: Die Situation hat in der Vergangenheit begonnen und dauert an; das Verb steht im Präsens."
+      }
+    },
+    {
+      "id": "rule-il-y-a",
+      "summary": {
+        "en": "il y a + duration: how long ago a past action happened; the verb is in the passé composé.",
+        "fr": "il y a + durée : le temps passé depuis une action passée ; le verbe est au passé composé.",
+        "de": "il y a + Dauer: wie lange eine vergangene Handlung zurückliegt; das Verb steht im Passé composé."
+      }
+    },
+    {
+      "id": "rule-dans",
+      "summary": {
+        "en": "dans + duration: how much time is left before a future action; the verb is in the present or the futur proche.",
+        "fr": "dans + durée : le temps qui reste avant une action future ; le verbe est au présent ou au futur proche.",
+        "de": "dans + Dauer: wie viel Zeit bis zu einer zukünftigen Handlung bleibt; das Verb steht im Präsens oder im Futur proche."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-depuis",
+      "title": {
+        "en": "depuis: it is still going on",
+        "fr": "depuis : ça continue",
+        "de": "depuis: Es dauert noch an"
+      },
+      "ruleIds": ["rule-depuis"],
+      "explanationPlan": {
+        "en": "Show that depuis links a past beginning to now, with the verb in the present. It takes a duration (deux ans) or a starting point (lundi, hier).",
+        "fr": "Montrer que depuis relie un début passé à maintenant, avec un verbe au présent. Il est suivi d'une durée (deux ans) ou d'un point de départ (lundi, hier).",
+        "de": "Zeigen, dass depuis einen Anfang in der Vergangenheit mit jetzt verbindet, mit dem Verb im Präsens. Danach steht eine Dauer (deux ans) oder ein Anfangspunkt (lundi, hier)."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "J'habite ici depuis deux ans.",
+          "translation": {
+            "en": "I have lived here for two years.",
+            "de": "Ich wohne seit zwei Jahren hier."
+          }
+        },
+        {
+          "text": "Elle est malade depuis hier.",
+          "translation": {
+            "en": "She has been ill since yesterday.",
+            "de": "Sie ist seit gestern krank."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English says 'I have lived here for two years'; French uses the present: j'habite ici depuis deux ans.",
+          "fr": "Pour une situation qui continue, garde le présent : j'habite ici depuis deux ans.",
+          "de": "Wie im Deutschen steht bei einer andauernden Situation das Präsens: j'habite ici depuis deux ans."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-depuis-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-depuis"],
+          "estimatedDurationS": 36
+        },
+        {
+          "id": "ex-depuis-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-depuis"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-il-y-a",
+      "title": {
+        "en": "il y a: a moment in the past",
+        "fr": "il y a : un moment du passé",
+        "de": "il y a: ein Moment in der Vergangenheit"
+      },
+      "ruleIds": ["rule-il-y-a", "rule-depuis"],
+      "explanationPlan": {
+        "en": "Show that il y a + duration says how long ago something happened, with the passé composé. Contrast it with depuis + present. Point out that it comes before the duration.",
+        "fr": "Montrer que il y a + durée dit quand une action passée a eu lieu, avec le passé composé. L'opposer à depuis + présent. Signaler sa place devant la durée.",
+        "de": "Zeigen, dass il y a + Dauer sagt, wie lange etwas her ist, mit dem Passé composé. Mit depuis + Präsens vergleichen. Auf die Stellung vor der Dauer hinweisen."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "Je suis arrivé il y a trois jours.",
+          "translation": {
+            "en": "I arrived three days ago.",
+            "de": "Ich bin vor drei Tagen angekommen."
+          }
+        },
+        {
+          "text": "Nous avons mangé il y a deux heures.",
+          "translation": {
+            "en": "We ate two hours ago.",
+            "de": "Wir haben vor zwei Stunden gegessen."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "'Ago' comes after the duration in English, but il y a comes before it: il y a trois jours.",
+          "fr": "Place il y a devant la durée : il y a trois jours.",
+          "de": "il y a heißt auch 'es gibt'; vor einer Dauer bedeutet es hier 'vor': il y a trois jours."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-ilya-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-il-y-a", "rule-depuis"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-ilya-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-il-y-a", "rule-depuis"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-ilya-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-il-y-a"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-dans",
+      "title": {
+        "en": "dans: a moment in the future",
+        "fr": "dans : un moment du futur",
+        "de": "dans: ein Moment in der Zukunft"
+      },
+      "ruleIds": ["rule-dans", "rule-depuis", "rule-il-y-a"],
+      "explanationPlan": {
+        "en": "Show that dans + duration counts from now to a future action, with the present or the futur proche. Then compare the three markers.",
+        "fr": "Montrer que dans + durée compte le temps de maintenant à une action future, avec le présent ou le futur proche. Comparer ensuite les trois marqueurs.",
+        "de": "Zeigen, dass dans + Dauer von jetzt bis zu einer zukünftigen Handlung zählt, mit Präsens oder Futur proche. Danach die drei Zeitangaben vergleichen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je pars dans une semaine.",
+          "translation": { "en": "I am leaving in a week.", "de": "Ich fahre in einer Woche ab." }
+        },
+        {
+          "text": "On va dormir dans une heure.",
+          "translation": {
+            "en": "We are going to sleep in an hour.",
+            "de": "Wir gehen in einer Stunde schlafen."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "dans also means 'inside' (dans la maison); before a duration, as here, it points to the future.",
+          "fr": "dans indique aussi un lieu (dans la maison) ; devant une durée, comme ici, il annonce le futur.",
+          "de": "dans bezeichnet auch einen Ort (dans la maison); vor einer Dauer wie hier weist es in die Zukunft."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-dans-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-dans", "rule-depuis", "rule-il-y-a"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-dans-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-dans"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-dans-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-dans", "rule-depuis", "rule-il-y-a"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-dans-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-dans", "rule-depuis", "rule-il-y-a"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-depuis", "rule-il-y-a", "rule-dans"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 140
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 5,
+        "ruleIds": ["rule-depuis", "rule-il-y-a", "rule-dans"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 160
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1669 @@
+{
+  "schemaVersion": 2,
+  "id": "en-showing-visitors-around-your-town",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Showing visitors around your town",
+  "objective": {
+    "en": "Show a visitor around your town: point out the sights, give some background, tell local stories and suggest where to go next.",
+    "fr": "Faire visiter ta ville : montrer les curiosités, donner un peu d’histoire, raconter les légendes locales et proposer la suite de la visite.",
+    "de": "Besuch durch deine Stadt führen: Sehenswürdigkeiten zeigen, Hintergründe und Geschichten erzählen und das nächste Ziel vorschlagen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:55:00.293Z",
+    "inputHashes": {
+      "outline": "9c16d5117898758215618aedd14711d2492a472b863b203772e5233cdedb5586",
+      "brief": "91fa7f8e4c3346230f5242cda96d614c28fbbde98bcc76f66078db3b94d9346a"
+    }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["haunted", "cobbled", "spire", "merchant"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "on-your-left",
+                "it-was-built-in",
+                "its-said-to-be",
+                "lets-head-over-to",
+                "it-used-to-be",
+                "the-story-goes-that",
+                "its-best-known-for",
+                "whats-the-story-behind"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "local",
+                  "text": "Right, welcome to my town! On your left you can see the old town hall.",
+                  "translation": {
+                    "fr": "Bon, bienvenue dans ma ville ! Sur ta gauche, tu peux voir l’ancien hôtel de ville.",
+                    "de": "So, willkommen in meiner Stadt! Links kannst du das alte Rathaus sehen."
+                  },
+                  "note": {
+                    "en": "Right at the start signals that the tour is beginning.",
+                    "fr": "Right, en début de phrase, signale que la visite commence.",
+                    "de": "Right am Satzanfang signalisiert, dass die Führung losgeht."
+                  },
+                  "expressionIds": ["on-your-left"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "visitor",
+                  "text": "What a beautiful building! How old is it?",
+                  "translation": {
+                    "fr": "Quel beau bâtiment ! De quand date-t-il ?",
+                    "de": "Was für ein schönes Gebäude! Wie alt ist es?"
+                  },
+                  "note": {
+                    "en": "A compliment plus a question keeps the tour going.",
+                    "fr": "Un compliment suivi d’une question relance la visite.",
+                    "de": "Ein Kompliment und eine Frage halten die Führung in Gang."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "local",
+                  "text": "It was built in the 1800s, when the town was getting rich from wool.",
+                  "translation": {
+                    "fr": "Il a été construit au XIXe siècle, quand la ville s’enrichissait grâce à la laine.",
+                    "de": "Es wurde im 19. Jahrhundert erbaut, als die Stadt durch Wolle reich wurde."
+                  },
+                  "note": {
+                    "en": "The 1800s is said “the eighteen hundreds”. A when clause adds some background.",
+                    "fr": "The 1800s se dit « the eighteen hundreds ». La proposition avec when ajoute du contexte.",
+                    "de": "The 1800s spricht man „the eighteen hundreds“. Der Nebensatz mit when liefert Hintergrund."
+                  },
+                  "expressionIds": ["it-was-built-in"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "visitor",
+                  "text": "And is it still the town hall today?",
+                  "translation": {
+                    "fr": "Et c’est toujours l’hôtel de ville aujourd’hui ?",
+                    "de": "Und ist es heute noch das Rathaus?"
+                  },
+                  "note": {
+                    "en": "Still asks whether something has stayed the same.",
+                    "fr": "Still sert à demander si quelque chose n’a pas changé.",
+                    "de": "Mit still fragt man, ob etwas gleich geblieben ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "local",
+                  "text": "No, it’s a museum now. It’s best known for its huge clock.",
+                  "translation": {
+                    "fr": "Non, c’est un musée maintenant. Il est surtout connu pour son immense horloge.",
+                    "de": "Nein, es ist jetzt ein Museum. Es ist vor allem für seine riesige Uhr bekannt."
+                  },
+                  "note": {
+                    "en": "It’s best known for + noun picks out the main attraction.",
+                    "fr": "It’s best known for + nom met en avant l’attraction principale.",
+                    "de": "It’s best known for + Nomen hebt die Hauptattraktion hervor."
+                  },
+                  "expressionIds": ["its-best-known-for"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "visitor",
+                  "text": "I love it. What’s the story behind that empty house next door?",
+                  "translation": {
+                    "fr": "J’adore. Quelle est l’histoire de cette maison vide, juste à côté ?",
+                    "de": "Toll. Welche Geschichte steckt hinter dem leeren Haus nebenan?"
+                  },
+                  "note": {
+                    "en": "The visitor suspects there is something interesting to tell.",
+                    "fr": "Le visiteur devine qu’il y a quelque chose d’intéressant à raconter.",
+                    "de": "Der Besucher ahnt, dass es etwas Interessantes zu erzählen gibt."
+                  },
+                  "expressionIds": ["whats-the-story-behind"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "local",
+                  "text": "Ah, that one! It used to be a hotel. It’s said to be haunted.",
+                  "translation": {
+                    "fr": "Ah, celle-là ! Avant, c’était un hôtel. On dit qu’elle est hantée.",
+                    "de": "Ach, das! Früher war es ein Hotel. Dort soll es spuken."
+                  },
+                  "note": {
+                    "en": "It used to be: no longer true. It’s said to be: people say so, but she does not promise it.",
+                    "fr": "It used to be : ce n’est plus vrai. It’s said to be : on le dit, mais elle ne le garantit pas.",
+                    "de": "It used to be: heute nicht mehr so. It’s said to be: Man sagt es, aber sie garantiert es nicht."
+                  },
+                  "expressionIds": ["it-used-to-be", "its-said-to-be"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "visitor",
+                  "text": "Really? Who’s the ghost?",
+                  "translation": {
+                    "fr": "Vraiment ? Qui est le fantôme ?",
+                    "de": "Wirklich? Wer ist der Geist?"
+                  },
+                  "note": {
+                    "en": "Really? shows surprise and invites more details.",
+                    "fr": "Really? montre la surprise et invite à en dire plus.",
+                    "de": "Really? zeigt Überraschung und lädt zum Weitererzählen ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "local",
+                  "text": "The story goes that a merchant died there and never left.",
+                  "translation": {
+                    "fr": "L’histoire raconte qu’un marchand y est mort et n’en est jamais parti.",
+                    "de": "Man erzählt sich, dass dort ein Kaufmann starb und nie fortging."
+                  },
+                  "note": {
+                    "en": "After The story goes that, she tells the story in the past.",
+                    "fr": "Après The story goes that, elle raconte l’histoire au passé.",
+                    "de": "Nach The story goes that erzählt sie die Geschichte in der Vergangenheit."
+                  },
+                  "expressionIds": ["the-story-goes-that"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "visitor",
+                  "text": "I’m glad we’re not sleeping there tonight!",
+                  "translation": {
+                    "fr": "Je suis content qu’on ne dorme pas là ce soir !",
+                    "de": "Ich bin froh, dass wir heute Nacht nicht dort schlafen!"
+                  },
+                  "note": {
+                    "en": "A light joke is a friendly way to react to a ghost story.",
+                    "fr": "Une petite blague est une façon sympathique de réagir à une histoire de fantôme.",
+                    "de": "Ein kleiner Scherz ist eine nette Reaktion auf eine Geistergeschichte."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "local",
+                  "text": "Me too. Let’s head over to the market square and get a coffee.",
+                  "translation": {
+                    "fr": "Moi aussi. Dirigeons-nous vers la place du marché pour prendre un café.",
+                    "de": "Ich auch. Gehen wir rüber zum Marktplatz und trinken einen Kaffee."
+                  },
+                  "note": {
+                    "en": "Let’s head over to moves the tour on to the next stop.",
+                    "fr": "Let’s head over to fait passer la visite à l’étape suivante.",
+                    "de": "Let’s head over to leitet zur nächsten Station über."
+                  },
+                  "expressionIds": ["lets-head-over-to"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "visitor",
+                  "text": "Good idea. Lead the way!",
+                  "translation": {
+                    "fr": "Bonne idée. Je te suis !",
+                    "de": "Gute Idee. Geh voran!"
+                  },
+                  "note": {
+                    "en": "Lead the way! means: you go first and I’ll follow.",
+                    "fr": "Lead the way! signifie : passe devant, je te suis.",
+                    "de": "Lead the way! heißt: Geh vor, ich folge dir."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "on-your-left",
+                  "answerExplanation": {
+                    "en": "Points out a sight on the left-hand side.",
+                    "fr": "Pour montrer quelque chose du côté gauche.",
+                    "de": "Zeigt auf etwas auf der linken Seite."
+                  }
+                },
+                {
+                  "id": "it-was-built-in",
+                  "answerExplanation": {
+                    "en": "Gives the year or period of construction.",
+                    "fr": "Pour donner l’année ou l’époque de la construction.",
+                    "de": "Nennt das Jahr oder die Zeit der Erbauung."
+                  }
+                },
+                {
+                  "id": "its-said-to-be",
+                  "answerExplanation": {
+                    "en": "Passes on what people say, without promising it is true.",
+                    "fr": "Pour rapporter ce qu’on dit, sans garantir que c’est vrai.",
+                    "de": "Gibt weiter, was man sagt, ohne dafür zu garantieren."
+                  }
+                },
+                {
+                  "id": "lets-head-over-to",
+                  "answerExplanation": {
+                    "en": "Suggests going to the next place.",
+                    "fr": "Pour proposer d’aller au lieu suivant.",
+                    "de": "Schlägt vor, zum nächsten Ort zu gehen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "it-used-to-be",
+                  "answerExplanation": {
+                    "en": "Says what a place was in the past but is no longer.",
+                    "fr": "Pour dire ce qu’un lieu était et n’est plus.",
+                    "de": "Sagt, was ein Ort früher war und nicht mehr ist."
+                  }
+                },
+                {
+                  "id": "the-story-goes-that",
+                  "answerExplanation": {
+                    "en": "Introduces a local legend or story.",
+                    "fr": "Pour introduire une légende ou une histoire locale.",
+                    "de": "Leitet eine Legende oder Geschichte aus dem Ort ein."
+                  }
+                },
+                {
+                  "id": "its-best-known-for",
+                  "answerExplanation": {
+                    "en": "Names what makes a place famous.",
+                    "fr": "Pour nommer ce qui rend un lieu célèbre.",
+                    "de": "Nennt, was einen Ort berühmt macht."
+                  }
+                },
+                {
+                  "id": "whats-the-story-behind",
+                  "answerExplanation": {
+                    "en": "Asks about the origin of something unusual.",
+                    "fr": "Pour demander l’origine d’une chose insolite.",
+                    "de": "Fragt nach der Herkunft von etwas Ungewöhnlichem."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "haunted",
+                  "answerExplanation": {
+                    "en": "People believe there are ghosts in a haunted place.",
+                    "fr": "Dans un lieu haunted, on croit qu’il y a des fantômes.",
+                    "de": "An einem Ort, der haunted ist, soll es Geister geben."
+                  }
+                },
+                {
+                  "id": "cobbled",
+                  "answerExplanation": {
+                    "en": "A cobbled street has a surface of small, rounded stones.",
+                    "fr": "Une rue cobbled est couverte de petites pierres arrondies.",
+                    "de": "Eine Straße, die cobbled ist, ist mit kleinen, runden Steinen gepflastert."
+                  }
+                },
+                {
+                  "id": "spire",
+                  "answerExplanation": {
+                    "en": "The tall, pointed top of a church tower.",
+                    "fr": "La partie haute et pointue d’un clocher.",
+                    "de": "Die hohe, spitze Bekrönung eines Kirchturms."
+                  }
+                },
+                {
+                  "id": "merchant",
+                  "answerExplanation": {
+                    "en": "A person who bought and sold goods in large quantities.",
+                    "fr": "Une personne qui achetait et vendait des marchandises en grande quantité.",
+                    "de": "Jemand, der Waren in großen Mengen kaufte und verkaufte."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "on-your-left",
+              "context": { "roleId": "visitor", "text": "What a view! What am I looking at?" },
+              "roleId": "local",
+              "before": "",
+              "after": "the river, and on your right, the castle.",
+              "choiceExpressionIds": [
+                "on-your-left",
+                "lets-head-over-to",
+                "it-was-built-in",
+                "its-best-known-for"
+              ],
+              "answerExplanation": {
+                "en": "She describes the view: the river on one side, the castle on the other (on your right).",
+                "fr": "Elle décrit la vue : la rivière d’un côté, le château de l’autre (on your right).",
+                "de": "Sie beschreibt die Aussicht: auf einer Seite der Fluss, auf der anderen die Burg (on your right)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "it-was-built-in",
+              "context": { "roleId": "visitor", "text": "How old is this bridge?" },
+              "roleId": "local",
+              "before": "",
+              "after": "1850, so it’s older than the station.",
+              "choiceExpressionIds": [
+                "its-said-to-be",
+                "it-was-built-in",
+                "it-used-to-be",
+                "its-best-known-for"
+              ],
+              "answerExplanation": {
+                "en": "The question is about age, and a year follows the gap: It was built in 1850.",
+                "fr": "La question porte sur l’âge, et une année suit le trou : It was built in 1850.",
+                "de": "Gefragt ist das Alter, und nach der Lücke steht ein Jahr: It was built in 1850."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "its-said-to-be",
+              "context": {
+                "roleId": "visitor",
+                "text": "Why does nobody go into that house at night?"
+              },
+              "roleId": "local",
+              "before": "",
+              "after": "full of ghosts, but I’ve never seen one.",
+              "choiceExpressionIds": [
+                "lets-head-over-to",
+                "its-best-known-for",
+                "its-said-to-be",
+                "it-was-built-in"
+              ],
+              "answerExplanation": {
+                "en": "She reports what people say but has no proof. The adjective full follows to be.",
+                "fr": "Elle rapporte ce qu’on dit, mais sans preuve. L’adjectif full suit to be.",
+                "de": "Sie gibt weiter, was man sagt, hat aber keinen Beweis. Das Adjektiv full folgt auf to be."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "lets-head-over-to",
+              "context": { "roleId": "visitor", "text": "I’m getting hungry." },
+              "roleId": "local",
+              "before": "",
+              "after": "the food market, then. It’s open until six.",
+              "choiceExpressionIds": [
+                "it-was-built-in",
+                "the-story-goes-that",
+                "its-best-known-for",
+                "lets-head-over-to"
+              ],
+              "answerExplanation": {
+                "en": "He is hungry, so she suggests going to the food market.",
+                "fr": "Il a faim, alors elle propose d’aller au marché alimentaire.",
+                "de": "Er hat Hunger, also schlägt sie vor, zum Lebensmittelmarkt zu gehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "it-used-to-be",
+              "context": {
+                "roleId": "visitor",
+                "text": "Has this building always been a library?"
+              },
+              "roleId": "local",
+              "before": "No.",
+              "after": "a school until the 1990s.",
+              "choiceExpressionIds": [
+                "it-used-to-be",
+                "its-said-to-be",
+                "lets-head-over-to",
+                "it-was-built-in"
+              ],
+              "answerExplanation": {
+                "en": "No and until the 1990s show that the school belongs to the past.",
+                "fr": "No et until the 1990s montrent que l’école appartient au passé.",
+                "de": "No und until the 1990s zeigen, dass die Schule der Vergangenheit angehört."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "the-story-goes-that",
+              "context": { "roleId": "visitor", "text": "Why is it called Lovers’ Bridge?" },
+              "roleId": "local",
+              "before": "",
+              "after": "two young lovers met here in secret.",
+              "choiceExpressionIds": [
+                "its-best-known-for",
+                "the-story-goes-that",
+                "it-was-built-in",
+                "it-used-to-be"
+              ],
+              "answerExplanation": {
+                "en": "A full sentence follows the gap (two young lovers met…), so it needs The story goes that.",
+                "fr": "Une phrase complète suit le trou (two young lovers met…) : il faut The story goes that.",
+                "de": "Nach der Lücke folgt ein ganzer Satz (two young lovers met…), also passt The story goes that."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "its-best-known-for",
+              "context": { "roleId": "visitor", "text": "Is your town famous for anything?" },
+              "roleId": "local",
+              "before": "Yes!",
+              "after": "its cheese. People come from all over to try it.",
+              "choiceExpressionIds": [
+                "the-story-goes-that",
+                "lets-head-over-to",
+                "its-best-known-for",
+                "it-was-built-in"
+              ],
+              "answerExplanation": {
+                "en": "He asks what the town is famous for: best known for names its main speciality.",
+                "fr": "Il demande pourquoi la ville est célèbre : best known for nomme sa grande spécialité.",
+                "de": "Er fragt, wofür die Stadt berühmt ist: best known for nennt ihre größte Spezialität."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "whats-the-story-behind",
+              "context": { "roleId": "local", "text": "And this is the Weeping Tower." },
+              "roleId": "visitor",
+              "before": "",
+              "after": "that name?",
+              "choiceExpressionIds": [
+                "on-your-left",
+                "it-used-to-be",
+                "lets-head-over-to",
+                "whats-the-story-behind"
+              ],
+              "answerExplanation": {
+                "en": "The name is strange, so he asks where it comes from.",
+                "fr": "Le nom est étrange, alors il demande d’où il vient.",
+                "de": "Der Name ist seltsam, deshalb fragt er, woher er kommt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "on-your-left",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On your left" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "can" },
+                { "tokenId": "t4", "text": "see" },
+                { "tokenId": "t5", "text": "the fishing harbour." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The place comes first, then the normal order: you + can + see.",
+                "fr": "Le lieu vient d’abord, puis l’ordre normal : you + can + see.",
+                "de": "Zuerst der Ort, dann die normale Wortstellung: you + can + see."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "it-was-built-in",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It" },
+                { "tokenId": "t2", "text": "was" },
+                { "tokenId": "t3", "text": "built" },
+                { "tokenId": "t4", "text": "in the 1700s" },
+                { "tokenId": "t5", "text": "by a rich merchant." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Passive: was + built, then the period; here the person comes at the end.",
+                "fr": "Passif : was + built, puis l’époque ; ici, la personne vient à la fin.",
+                "de": "Passiv: was + built, dann die Zeit; die Person steht hier am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "its-said-to-be",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "said" },
+                { "tokenId": "t3", "text": "to be" },
+                { "tokenId": "t4", "text": "the oldest" },
+                { "tokenId": "t5", "text": "pub" },
+                { "tokenId": "t6", "text": "in town." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "It’s said + to be + what people say about the place.",
+                "fr": "It’s said + to be + ce qu’on dit du lieu.",
+                "de": "It’s said + to be + das, was man über den Ort sagt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "lets-head-over-to",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Let’s" },
+                { "tokenId": "t2", "text": "head" },
+                { "tokenId": "t3", "text": "over" },
+                { "tokenId": "t4", "text": "to" },
+                { "tokenId": "t5", "text": "the castle" },
+                { "tokenId": "t6", "text": "before lunch." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Let’s + head + over to + the place; the time comes last here.",
+                "fr": "Let’s + head + over to + le lieu ; ici, le moment vient à la fin.",
+                "de": "Let’s + head + over to + Ort; die Zeitangabe steht hier am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "it-used-to-be",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It" },
+                { "tokenId": "t2", "text": "used" },
+                { "tokenId": "t3", "text": "to" },
+                { "tokenId": "t4", "text": "be" },
+                { "tokenId": "t5", "text": "a railway station." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Used to + base verb: It used to be + noun.",
+                "fr": "Used to + base verbale : It used to be + nom.",
+                "de": "Used to + Grundform: It used to be + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "the-story-goes-that",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The story" },
+                { "tokenId": "t2", "text": "goes" },
+                { "tokenId": "t3", "text": "that" },
+                { "tokenId": "t4", "text": "a ghost" },
+                { "tokenId": "t5", "text": "lives" },
+                { "tokenId": "t6", "text": "under the spire." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After The story goes that comes a full sentence: a ghost lives…",
+                "fr": "Après The story goes that vient une phrase complète : a ghost lives…",
+                "de": "Nach The story goes that kommt ein ganzer Satz: a ghost lives…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "its-best-known-for",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "best" },
+                { "tokenId": "t3", "text": "known" },
+                { "tokenId": "t4", "text": "for" },
+                { "tokenId": "t5", "text": "its" },
+                { "tokenId": "t6", "text": "cobbled streets." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Best stands before known, and for comes before the thing that is famous.",
+                "fr": "Best se place devant known, et for devant la chose célèbre.",
+                "de": "Best steht vor known, und for steht vor dem, was berühmt ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "whats-the-story-behind",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What’s" },
+                { "tokenId": "t2", "text": "the story" },
+                { "tokenId": "t3", "text": "behind" },
+                { "tokenId": "t4", "text": "this" },
+                { "tokenId": "t5", "text": "strange" },
+                { "tokenId": "t6", "text": "painting?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "What’s the story behind + the thing you are curious about.",
+                "fr": "What’s the story behind + la chose qui t’intrigue.",
+                "de": "What’s the story behind + das, was dich neugierig macht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "on-your-left",
+              "context": { "roleId": "visitor", "text": "What are we passing now?" },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "It was built in the 1920s." },
+                { "optionId": "o2", "text": "On your left you can see the old theatre." },
+                { "optionId": "o3", "text": "Let’s head over to the café." },
+                { "optionId": "o4", "text": "The story goes that he never came back." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks what they are passing, so she points out the theatre.",
+                "fr": "Il demande devant quoi ils passent : elle lui montre le théâtre.",
+                "de": "Er fragt, woran sie gerade vorbeikommen, also zeigt sie ihm das Theater."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "it-was-built-in",
+              "context": { "roleId": "visitor", "text": "How old is the town hall?" },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "It’s best known for its clock." },
+                { "optionId": "o2", "text": "It’s closed at weekends." },
+                { "optionId": "o3", "text": "Let’s head over to the park." },
+                { "optionId": "o4", "text": "It was built in the 1890s." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "How old…? asks about age, so the reply gives the period of construction.",
+                "fr": "How old…? porte sur l’âge : la réponse donne l’époque de la construction.",
+                "de": "How old…? fragt nach dem Alter, also nennt die Antwort die Bauzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "its-said-to-be",
+              "context": { "roleId": "visitor", "text": "Why are you so scared of that castle?" },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "It’s said to be haunted." },
+                { "optionId": "o2", "text": "It’s open every day." },
+                { "optionId": "o3", "text": "On your left you can see the gate." },
+                { "optionId": "o4", "text": "It’s best known for its gardens." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Ghosts are a reason to be scared; the other replies do not explain her fear.",
+                "fr": "Les fantômes sont une raison d’avoir peur ; les autres réponses n’expliquent pas sa peur.",
+                "de": "Geister sind ein Grund für Angst; die anderen Antworten erklären ihre Angst nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "lets-head-over-to",
+              "context": { "roleId": "visitor", "text": "Where shall we go next?" },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "It used to be a port." },
+                { "optionId": "o2", "text": "It was built in the 1960s." },
+                { "optionId": "o3", "text": "Let’s head over to the river." },
+                { "optionId": "o4", "text": "It’s best known for its bridges." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for the next stop, so she suggests a place.",
+                "fr": "Il demande la prochaine étape : elle propose un lieu.",
+                "de": "Er fragt nach der nächsten Station, also schlägt sie einen Ort vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "it-used-to-be",
+              "context": {
+                "roleId": "visitor",
+                "text": "What was this building before it was a hotel?"
+              },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "It’s got sixty rooms." },
+                { "optionId": "o2", "text": "It used to be a hospital." },
+                { "optionId": "o3", "text": "Let’s head over to the hotel bar." },
+                { "optionId": "o4", "text": "It’s best known for its breakfasts." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about the building’s earlier use: It used to be + noun.",
+                "fr": "Il demande à quoi servait le bâtiment avant : It used to be + nom.",
+                "de": "Er fragt nach der früheren Nutzung: It used to be + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "the-story-goes-that",
+              "context": {
+                "roleId": "visitor",
+                "text": "Do you know why nobody lives in the tower?"
+              },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "It’s about fifty metres from here." },
+                { "optionId": "o2", "text": "Let’s head over to the market." },
+                { "optionId": "o3", "text": "On your left you can see the church." },
+                { "optionId": "o4", "text": "The story goes that it brings bad luck." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks for a reason, and the local story gives one: bad luck.",
+                "fr": "Il demande une raison, et l’histoire locale en donne une : le malheur.",
+                "de": "Er fragt nach dem Grund, und die Geschichte aus dem Ort nennt einen: Unglück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "its-best-known-for",
+              "context": { "roleId": "visitor", "text": "What’s this restaurant famous for?" },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "It’s best known for its fish." },
+                { "optionId": "o2", "text": "It was built in the 1980s." },
+                { "optionId": "o3", "text": "It’s closed on Mondays." },
+                { "optionId": "o4", "text": "Let’s head over to the beach." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Famous for in the question is answered by best known for.",
+                "fr": "À famous for dans la question répond best known for.",
+                "de": "Auf famous for in der Frage antwortet best known for."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "whats-the-story-behind",
+              "context": {
+                "roleId": "local",
+                "text": "And this is our statue of a dog with three legs."
+              },
+              "roleId": "visitor",
+              "options": [
+                { "optionId": "o1", "text": "Is it open on Sundays?" },
+                { "optionId": "o2", "text": "How many rooms has it got?" },
+                { "optionId": "o3", "text": "What’s the story behind it?" },
+                { "optionId": "o4", "text": "It used to be a cinema." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The statue is unusual, so he asks about its origin. The other replies suit a building.",
+                "fr": "La statue est insolite, alors il demande son origine. Les autres réponses conviennent à un bâtiment.",
+                "de": "Die Statue ist ungewöhnlich, also fragt er nach ihrer Herkunft. Die anderen Antworten passen zu einem Gebäude."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-haunted",
+              "wordId": "haunted",
+              "prompt": { "fr": "hanté (par des fantômes)", "de": "von Geistern heimgesucht (h…)" },
+              "accepted": { "answers": ["haunted"] },
+              "answerExplanation": {
+                "en": "People believe there are ghosts in a haunted place.",
+                "fr": "Dans un lieu haunted, on croit qu’il y a des fantômes.",
+                "de": "An einem Ort, der haunted ist, soll es Geister geben."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-cobbled",
+              "wordId": "cobbled",
+              "prompt": {
+                "fr": "pavé, en parlant d’une rue ancienne (c…)",
+                "de": "mit Kopfsteinpflaster (c…)"
+              },
+              "accepted": { "answers": ["cobbled", "cobblestone", "cobblestoned"] },
+              "answerExplanation": {
+                "en": "A cobbled street has a surface of small, rounded stones.",
+                "fr": "Une rue cobbled est couverte de petites pierres arrondies.",
+                "de": "Eine Straße, die cobbled ist, ist mit kleinen, runden Steinen gepflastert."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-spire",
+              "wordId": "spire",
+              "prompt": { "fr": "flèche d’une église (sp…)", "de": "Kirchturmspitze (sp…)" },
+              "accepted": { "answers": ["spire"] },
+              "answerExplanation": {
+                "en": "The spire is the tall, pointed top of a church tower.",
+                "fr": "Spire désigne la partie haute et pointue d’un clocher.",
+                "de": "Spire ist die hohe, spitze Bekrönung eines Kirchturms."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-merchant",
+              "wordId": "merchant",
+              "prompt": {
+                "fr": "marchand, négociant d’autrefois (m…)",
+                "de": "Kaufmann in früheren Zeiten (m…)"
+              },
+              "accepted": { "answers": ["merchant"] },
+              "answerExplanation": {
+                "en": "A merchant bought and sold goods in large quantities.",
+                "fr": "Un merchant achetait et vendait des marchandises en grande quantité.",
+                "de": "Ein merchant kaufte und verkaufte Waren in großen Mengen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "its-said-to-be",
+              "context": { "roleId": "visitor", "text": "Why is nobody staying in that hotel?" },
+              "roleId": "local",
+              "tokens": [
+                { "tokenId": "t1", "text": "being" },
+                { "tokenId": "t2", "text": "It’s said" },
+                { "tokenId": "t3", "text": "haunted by a nun." },
+                { "tokenId": "t4", "text": "to be" },
+                { "tokenId": "t5", "text": "It’s told" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t2", "t4", "t3"]],
+              "answerExplanation": {
+                "en": "The pattern is It’s said + to be. Told and being do not fit this pattern.",
+                "fr": "La structure est It’s said + to be. Told et being n’entrent pas dans cette structure.",
+                "de": "Das Muster ist It’s said + to be. Told und being passen nicht in dieses Muster."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "it-was-built-in",
+              "context": { "roleId": "visitor", "text": "How old is the lighthouse?" },
+              "roleId": "local",
+              "tokens": [
+                { "tokenId": "t1", "text": "was built" },
+                { "tokenId": "t2", "text": "on" },
+                { "tokenId": "t3", "text": "the 1840s." },
+                { "tokenId": "t4", "text": "has been built" },
+                { "tokenId": "t5", "text": "It" },
+                { "tokenId": "t6", "text": "in" }
+              ],
+              "distractorTokenIds": ["t2", "t4"],
+              "acceptedOrders": [["t5", "t1", "t6", "t3"]],
+              "answerExplanation": {
+                "en": "A finished past period takes the past simple passive (was built) and in.",
+                "fr": "Une période passée et terminée demande le passif au prétérit (was built) et in.",
+                "de": "Ein abgeschlossener Zeitraum verlangt das Passiv im Simple Past (was built) und in."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "lets-head-over-to",
+              "context": { "roleId": "visitor", "text": "I’ve seen enough churches for one day!" },
+              "roleId": "local",
+              "tokens": [
+                { "tokenId": "t1", "text": "over to" },
+                { "tokenId": "t2", "text": "heading" },
+                { "tokenId": "t3", "text": "Let’s" },
+                { "tokenId": "t4", "text": "the beach instead." },
+                { "tokenId": "t5", "text": "head" },
+                { "tokenId": "t6", "text": "over at" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t3", "t5", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "Let’s takes the base verb (head), and to shows the direction.",
+                "fr": "Let’s est suivi de la base verbale (head), et to indique la direction.",
+                "de": "Nach let’s steht die Grundform (head), und to zeigt die Richtung."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "it-used-to-be",
+              "context": { "roleId": "visitor", "text": "Was this always a cinema?" },
+              "roleId": "local",
+              "tokens": [
+                { "tokenId": "t1", "text": "to being" },
+                { "tokenId": "t2", "text": "a church." },
+                { "tokenId": "t3", "text": "used" },
+                { "tokenId": "t4", "text": "No, it" },
+                { "tokenId": "t5", "text": "was used" },
+                { "tokenId": "t6", "text": "to be" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t4", "t3", "t6", "t2"]],
+              "answerExplanation": {
+                "en": "For a past state, use used to + base verb, without was: it used to be.",
+                "fr": "Pour un état passé, on emploie used to + base verbale, sans was : it used to be.",
+                "de": "Für einen früheren Zustand steht used to + Grundform, ohne was: it used to be."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. If there is a word in brackets, use it.",
+            "fr": "Complète chaque trou avec une expression de la leçon. S’il y a un mot entre parenthèses, utilise-le.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Steht ein Wort in Klammern, verwende es."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "local",
+                  "before": "Here we are in the old town.",
+                  "translation": {
+                    "fr": "Nous voilà dans la vieille ville. Sur ta gauche, tu peux voir le château.",
+                    "de": "Hier sind wir in der Altstadt. Links kannst du die Burg sehen."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "on-your-left",
+                    "accepted": {
+                      "answers": [
+                        "On your left you can see",
+                        "On your left, you can see",
+                        "On the left you can see",
+                        "On the left, you can see",
+                        "To your left you can see",
+                        "To your left, you can see",
+                        "To the left you can see",
+                        "To the left, you can see"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She points out a sight: On your left you can see + the place.",
+                      "fr": "Elle montre un lieu : On your left you can see + le lieu.",
+                      "de": "Sie zeigt auf etwas: On your left you can see + der Ort."
+                    }
+                  },
+                  "after": "the castle."
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "visitor",
+                  "before": "It’s enormous! How old is it?",
+                  "translation": {
+                    "fr": "Il est immense ! De quand date-t-il ?",
+                    "de": "Die ist ja riesig! Wie alt ist sie?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "local",
+                  "before": "",
+                  "translation": {
+                    "fr": "Il a été construit au XIVe siècle pour protéger la ville.",
+                    "de": "Sie wurde im 14. Jahrhundert erbaut, um die Stadt zu schützen."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "it-was-built-in",
+                    "accepted": {
+                      "answers": [
+                        "It was built in",
+                        "It was built during",
+                        "The castle was built in"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She gives the period of construction: It was built in the 1300s.",
+                      "fr": "Elle donne l’époque de la construction : It was built in the 1300s.",
+                      "de": "Sie nennt die Bauzeit: It was built in the 1300s."
+                    }
+                  },
+                  "after": "the 1300s to protect the town. (build)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "visitor",
+                  "before": "Interesting!",
+                  "translation": {
+                    "fr": "Intéressant ! Quelle est l’histoire de cette statue cassée ?",
+                    "de": "Interessant! Welche Geschichte steckt hinter dieser kaputten Statue?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "whats-the-story-behind",
+                    "accepted": {
+                      "answers": [
+                        "What’s the story behind",
+                        "What is the story behind",
+                        "What’s the story of",
+                        "What is the story of",
+                        "What’s the story with",
+                        "What is the story with"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks about the origin of the statue’s condition: What’s the story behind + noun.",
+                      "fr": "Il veut savoir ce qui est arrivé à la statue : What’s the story behind + nom.",
+                      "de": "Er möchte wissen, was es mit der Statue auf sich hat: What’s the story behind + Nomen."
+                    }
+                  },
+                  "after": "that broken statue? (story)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "local",
+                  "before": "",
+                  "translation": {
+                    "fr": "L’histoire raconte qu’un marchand jaloux l’a cassée une nuit.",
+                    "de": "Man erzählt sich, dass ein eifersüchtiger Kaufmann sie eines Nachts zerbrach."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "the-story-goes-that",
+                    "accepted": {
+                      "answers": [
+                        "The story goes that",
+                        "The story goes",
+                        "The story is that",
+                        "The story is",
+                        "The story says that",
+                        "The story says",
+                        "As the story goes,",
+                        "There’s a story that"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She introduces a local legend: The story goes that + a full sentence.",
+                      "fr": "Elle introduit une légende locale : The story goes that + une phrase complète.",
+                      "de": "Sie leitet eine Legende ein: The story goes that + ein ganzer Satz."
+                    }
+                  },
+                  "after": "a jealous merchant broke it one night. (story)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "visitor",
+                  "before": "Poor statue! And what’s the town famous for today?",
+                  "translation": {
+                    "fr": "Pauvre statue ! Et pour quoi la ville est-elle célèbre aujourd’hui ?",
+                    "de": "Arme Statue! Und wofür ist die Stadt heute berühmt?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "local",
+                  "before": "",
+                  "translation": {
+                    "fr": "Elle est surtout connue pour son chocolat.",
+                    "de": "Sie ist vor allem für ihre Schokolade bekannt."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-5",
+                    "expressionId": "its-best-known-for",
+                    "accepted": {
+                      "answers": [
+                        "It’s best known for",
+                        "It is best known for",
+                        "The town is best known for",
+                        "The town’s best known for"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names the town’s main speciality: It’s best known for + noun.",
+                      "fr": "Elle nomme la grande spécialité de la ville : It’s best known for + nom.",
+                      "de": "Sie nennt die größte Spezialität der Stadt: It’s best known for + Nomen."
+                    }
+                  },
+                  "after": "its chocolate. (best)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "visitor",
+                  "before": "I love chocolate! Can we try some?",
+                  "translation": {
+                    "fr": "J’adore le chocolat ! On peut en goûter ?",
+                    "de": "Ich liebe Schokolade! Können wir welche probieren?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "local",
+                  "before": "Of course!",
+                  "translation": {
+                    "fr": "Bien sûr ! Dirigeons-nous vers la meilleure boutique de la ville.",
+                    "de": "Natürlich! Gehen wir rüber zum besten Laden der Stadt."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-6",
+                    "expressionId": "lets-head-over-to",
+                    "accepted": {
+                      "answers": [
+                        "Let’s head over to",
+                        "Let us head over to",
+                        "Let’s head to",
+                        "Let’s head for",
+                        "Let’s head towards",
+                        "Let’s head across to",
+                        "Let’s head on over to"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She suggests the next stop: Let’s head over to + place.",
+                      "fr": "Elle propose l’étape suivante : Let’s head over to + lieu.",
+                      "de": "Sie schlägt die nächste Station vor: Let’s head over to + Ort."
+                    }
+                  },
+                  "after": "the best shop in town. (head)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "visitor",
+                  "before": "Perfect. Thank you for showing me around!",
+                  "translation": {
+                    "fr": "Parfait. Merci de me faire visiter !",
+                    "de": "Perfekt. Danke, dass du mir alles zeigst!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

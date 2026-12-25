@@ -1,0 +1,1696 @@
+{
+  "schemaVersion": 2,
+  "id": "de-hosting-an-event",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Veranstaltung moderieren",
+  "objective": {
+    "en": "Host a formal event: welcome the guests, announce speakers, thank them, link the items on the programme and close the evening.",
+    "fr": "Animer une manifestation officielle : accueillir les invités, annoncer les orateurs, les remercier, faire les transitions et conclure la soirée.",
+    "de": "Durch eine festliche Veranstaltung führen: Gäste begrüßen, Redner ankündigen und ihnen danken, überleiten und den Abend beschließen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:13:24.510Z",
+    "inputHashes": {
+      "outline": "d8b4c0f120f8fe969bccc15541e4227841e070f35181f258ee883cba76d3cd77",
+      "brief": "b78baf8501b429dc47f4a1b693e89e850672f8f85b706b5840a3a86926bd9e20"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["grusswort", "laudatio", "ueberleitung", "ehrengast"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "aufmerksamkeit",
+                "grosse-freude",
+                "fuehren",
+                "wort",
+                "dank",
+                "ueberleiten",
+                "begruessen",
+                "ausklingen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "moderatorin",
+                  "text": "Meine Damen und Herren, liebe Gäste, darf ich um Ihre Aufmerksamkeit bitten?",
+                  "translation": {
+                    "en": "Ladies and gentlemen, dear guests, may I have your attention, please?",
+                    "fr": "Mesdames et messieurs, chers invités, puis-je vous demander un instant d’attention ?"
+                  },
+                  "note": {
+                    "en": "The question is a polite request for silence; nobody answers it.",
+                    "fr": "Cette question est une demande polie de silence ; personne n’y répond.",
+                    "de": "Die Frage ist eine höfliche Bitte um Ruhe; niemand beantwortet sie."
+                  },
+                  "expressionIds": ["aufmerksamkeit"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "moderator",
+                  "text": "Es ist mir eine große Freude, Sie zum Jubiläum unseres Stadtmuseums zu begrüßen.",
+                  "translation": {
+                    "en": "It is a great pleasure for me to welcome you to the anniversary of our city museum.",
+                    "fr": "C’est pour moi une grande joie de vous accueillir pour l’anniversaire de notre musée municipal."
+                  },
+                  "note": {
+                    "en": "The occasion is named straight away with zu: zum Jubiläum.",
+                    "fr": "L’occasion est nommée tout de suite avec zu : zum Jubiläum.",
+                    "de": "Der Anlass wird gleich mit zu genannt: zum Jubiläum."
+                  },
+                  "expressionIds": ["grosse-freude"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "moderatorin",
+                  "text": "Wir führen Sie heute durch einen Abend mit Vorträgen, Musik und einer Preisverleihung.",
+                  "translation": {
+                    "en": "Today we’ll be taking you through an evening of talks, music and an award ceremony.",
+                    "fr": "Nous vous guidons aujourd’hui à travers une soirée avec des conférences, de la musique et une remise de prix."
+                  },
+                  "note": {
+                    "en": "A short overview tells the guests what to expect.",
+                    "fr": "Un bref aperçu indique aux invités ce qui les attend.",
+                    "de": "Ein kurzer Überblick sagt den Gästen, was sie erwartet."
+                  },
+                  "expressionIds": ["fuehren"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "moderator",
+                  "text": "Am Anfang steht ein Grußwort der Stadt. Ich übergebe das Wort an Frau Doktor Seidel.",
+                  "translation": {
+                    "en": "We start with a welcome address from the city. I now hand over to Dr Seidel.",
+                    "fr": "Nous commençons par un mot de bienvenue de la ville. Je passe la parole à Madame Seidel."
+                  },
+                  "note": {
+                    "en": "First the item, then the name: the name comes last and triggers the applause.",
+                    "fr": "D’abord le point du programme, puis le nom : le nom vient en dernier et déclenche les applaudissements.",
+                    "de": "Erst der Programmpunkt, dann der Name: Er steht am Schluss und löst den Applaus aus."
+                  },
+                  "expressionIds": ["wort"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "moderatorin",
+                  "text": "Haben Sie herzlichen Dank für diese persönlichen Worte, Frau Doktor Seidel.",
+                  "translation": {
+                    "en": "Thank you most warmly for these personal words, Dr Seidel.",
+                    "fr": "Recevez mes chaleureux remerciements pour ces paroles personnelles, Madame Seidel."
+                  },
+                  "note": {
+                    "en": "Said after the address. A precise adjective (persönlich) shows that you listened.",
+                    "fr": "Se dit après l’allocution. Un adjectif précis (persönlich) montre que tu as écouté.",
+                    "de": "Das folgt nach dem Grußwort. Ein treffendes Adjektiv (persönlich) zeigt, dass du zugehört hast."
+                  },
+                  "expressionIds": ["dank"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "moderator",
+                  "text": "Sie haben vom Mut der Gründer gesprochen. Damit leite ich über zu unserem Ehrengast.",
+                  "translation": {
+                    "en": "You spoke of the founders’ courage. With that, I’ll move on to our guest of honour.",
+                    "fr": "Vous avez parlé du courage des fondateurs. Cela me permet d’enchaîner avec notre invitée d’honneur."
+                  },
+                  "note": {
+                    "en": "A good transition picks up a thought from the last speaker.",
+                    "fr": "Une bonne transition reprend une idée de l’oratrice précédente.",
+                    "de": "Eine gute Überleitung greift einen Gedanken der letzten Rednerin auf."
+                  },
+                  "expressionIds": ["ueberleiten"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "moderatorin",
+                  "text": "Kaum jemand kennt die Geschichte dieses Hauses besser. Bitte begrüßen Sie mit mir Frau Professorin Lange.",
+                  "translation": {
+                    "en": "Hardly anyone knows the history of this house better. Please join me in welcoming Professor Lange.",
+                    "fr": "Presque personne ne connaît mieux l’histoire de cette maison. Veuillez accueillir avec moi Madame la professeure Lange."
+                  },
+                  "note": {
+                    "en": "One sentence about the guest is enough before the name.",
+                    "fr": "Une seule phrase sur l’invitée suffit avant le nom.",
+                    "de": "Ein Satz über den Gast genügt, bevor der Name fällt."
+                  },
+                  "expressionIds": ["begruessen"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "moderator",
+                  "text": "Was für ein Vortrag! Frau Professorin Lange beantwortet nun gern Ihre Fragen.",
+                  "translation": {
+                    "en": "What a talk! Professor Lange will now be happy to answer your questions.",
+                    "fr": "Quelle conférence ! Madame la professeure Lange répond maintenant volontiers à vos questions."
+                  },
+                  "note": {
+                    "en": "The host praises the talk and opens the discussion.",
+                    "fr": "Le présentateur salue la conférence et ouvre la discussion.",
+                    "de": "Der Moderator lobt den Vortrag und eröffnet die Fragerunde."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "moderatorin",
+                  "text": "Vielen Dank für die angeregte Diskussion. Es folgt die Laudatio auf unseren Preisträger.",
+                  "translation": {
+                    "en": "Thank you for the lively discussion. Next comes the laudatory speech for our prizewinner.",
+                    "fr": "Merci pour cette discussion animée. Voici maintenant le discours d’éloge de notre lauréat."
+                  },
+                  "note": {
+                    "en": "Es folgt … announces the next item briefly.",
+                    "fr": "Es folgt … annonce brièvement le point suivant.",
+                    "de": "Es folgt … kündigt den nächsten Punkt knapp an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "moderator",
+                  "text": "Herzlichen Glückwunsch an den Preisträger! Damit endet der offizielle Teil.",
+                  "translation": {
+                    "en": "Congratulations to the prizewinner! That concludes the official part.",
+                    "fr": "Félicitations au lauréat ! Ainsi s’achève la partie officielle."
+                  },
+                  "note": {
+                    "en": "This is said after the award has been presented.",
+                    "fr": "Cela se dit une fois le prix remis.",
+                    "de": "Das sagt er, nachdem der Preis überreicht worden ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "moderatorin",
+                  "text": "Im Foyer warten Wein und kleine Köstlichkeiten. Lassen Sie den Abend mit uns ausklingen!",
+                  "translation": {
+                    "en": "Wine and small delicacies are waiting in the foyer. Stay and round off the evening with us!",
+                    "fr": "Du vin et des petites gourmandises vous attendent dans le foyer. Terminez la soirée en douceur avec nous !"
+                  },
+                  "note": {
+                    "en": "The invitation leads from the programme to the informal part.",
+                    "fr": "L’invitation mène du programme à la partie conviviale.",
+                    "de": "Die Einladung führt vom Programm zum geselligen Teil."
+                  },
+                  "expressionIds": ["ausklingen"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "moderator",
+                  "text": "Wir danken Ihnen für Ihr Kommen und wünschen Ihnen noch angenehme Stunden.",
+                  "translation": {
+                    "en": "We thank you for coming and wish you a pleasant rest of the evening.",
+                    "fr": "Nous vous remercions d’être venus et vous souhaitons encore d’agréables moments."
+                  },
+                  "note": {
+                    "en": "The last word belongs to the guests: thanks and good wishes.",
+                    "fr": "Le dernier mot est pour les invités : remerciements et bons vœux.",
+                    "de": "Das letzte Wort gilt den Gästen: Dank und gute Wünsche."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "aufmerksamkeit",
+                  "answerExplanation": {
+                    "en": "Um Aufmerksamkeit bitten: to ask for attention.",
+                    "fr": "Um Aufmerksamkeit bitten : demander l’attention.",
+                    "de": "Um Aufmerksamkeit bitten: Das Publikum soll zuhören."
+                  }
+                },
+                {
+                  "id": "grosse-freude",
+                  "answerExplanation": {
+                    "en": "Die Freude is joy or pleasure; mir says whose it is.",
+                    "fr": "Die Freude est la joie ; mir dit de qui il s’agit.",
+                    "de": "Mir sagt, wer die Freude empfindet."
+                  }
+                },
+                {
+                  "id": "fuehren",
+                  "answerExplanation": {
+                    "en": "Jemanden durch etwas führen: to guide someone through something.",
+                    "fr": "Jemanden durch etwas führen : guider quelqu’un à travers quelque chose.",
+                    "de": "Jemanden durch etwas führen: ihn dabei leiten und begleiten."
+                  }
+                },
+                {
+                  "id": "wort",
+                  "answerExplanation": {
+                    "en": "Das Wort is here the right to speak, which you hand over.",
+                    "fr": "Das Wort est ici la parole, que l’on passe à quelqu’un.",
+                    "de": "Das Wort ist hier das Recht zu sprechen, das man weitergibt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "dank",
+                  "answerExplanation": {
+                    "en": "Der Dank means thanks; für names the reason.",
+                    "fr": "Der Dank signifie le remerciement ; für en donne la raison.",
+                    "de": "Für nennt, wofür man dankt."
+                  }
+                },
+                {
+                  "id": "ueberleiten",
+                  "answerExplanation": {
+                    "en": "Überleiten: to make the link to the next item.",
+                    "fr": "Überleiten : faire le lien avec le point suivant.",
+                    "de": "Überleiten: die Verbindung zum nächsten Punkt herstellen."
+                  }
+                },
+                {
+                  "id": "begruessen",
+                  "answerExplanation": {
+                    "en": "Mit mir invites the audience to welcome the guest together with you.",
+                    "fr": "Mit mir invite le public à accueillir l’invité avec toi.",
+                    "de": "Mit mir lädt das Publikum ein, den Gast gemeinsam mit dir zu begrüßen."
+                  }
+                },
+                {
+                  "id": "ausklingen",
+                  "answerExplanation": {
+                    "en": "Etwas ausklingen lassen: to let something come to a gentle end.",
+                    "fr": "Etwas ausklingen lassen : laisser quelque chose s’achever en douceur.",
+                    "de": "Etwas ausklingen lassen: es in Ruhe zu Ende gehen lassen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "grusswort",
+                  "answerExplanation": {
+                    "en": "Der Gruß (greeting) + das Wort: a short welcome address.",
+                    "fr": "Der Gruß (la salutation) + das Wort : un bref mot de bienvenue.",
+                    "de": "Der Gruß + das Wort: eine kurze Ansprache zur Begrüßung."
+                  }
+                },
+                {
+                  "id": "laudatio",
+                  "answerExplanation": {
+                    "en": "From Latin laudare, to praise.",
+                    "fr": "Du latin laudare, louer.",
+                    "de": "Von lateinisch laudare, loben."
+                  }
+                },
+                {
+                  "id": "ueberleitung",
+                  "answerExplanation": {
+                    "en": "The noun belongs to the verb überleiten.",
+                    "fr": "Ce nom vient du verbe überleiten.",
+                    "de": "Das Nomen gehört zum Verb überleiten."
+                  }
+                },
+                {
+                  "id": "ehrengast",
+                  "answerExplanation": {
+                    "en": "Die Ehre (honour) + der Gast (guest).",
+                    "fr": "Die Ehre (l’honneur) + der Gast (l’invité).",
+                    "de": "Die Ehre + der Gast: ein Gast, den man besonders ehrt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["grusswort", "laudatio", "ueberleitung", "ehrengast"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "aufmerksamkeit",
+              "context": {
+                "roleId": "moderator",
+                "text": "Guten Abend! Bitte nehmen Sie Ihre Plätze ein."
+              },
+              "roleId": "moderatorin",
+              "before": "Liebe Gäste!",
+              "after": "Wir möchten pünktlich anfangen.",
+              "choiceExpressionIds": ["ausklingen", "wort", "aufmerksamkeit", "dank"],
+              "answerExplanation": {
+                "en": "The event is about to start, so she asks for silence.",
+                "fr": "La soirée va commencer : elle demande donc le silence.",
+                "de": "Die Veranstaltung fängt gleich an, also bittet sie um Ruhe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "grosse-freude",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Der Saal ist bis auf den letzten Platz besetzt."
+              },
+              "roleId": "moderator",
+              "before": "",
+              "after": ", so viele Gäste begrüßen zu dürfen.",
+              "choiceExpressionIds": ["grosse-freude", "fuehren", "dank", "ueberleiten"],
+              "answerExplanation": {
+                "en": "The comma and the infinitive with zu follow Es ist mir eine große Freude.",
+                "fr": "La virgule et l’infinitif avec zu suivent Es ist mir eine große Freude.",
+                "de": "Das Komma und der Infinitiv mit zu gehören zu Es ist mir eine große Freude."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "fuehren",
+              "context": {
+                "roleId": "moderator",
+                "text": "Herzlich willkommen zur Langen Nacht der Literatur!"
+              },
+              "roleId": "moderatorin",
+              "before": "",
+              "after": "vier Stunden voller Lesungen und Gespräche.",
+              "choiceExpressionIds": ["begruessen", "fuehren", "grosse-freude", "wort"],
+              "answerExplanation": {
+                "en": "Hosts guide the audience through the hours of the programme: durch vier Stunden.",
+                "fr": "Les présentateurs guident le public à travers les heures du programme : durch vier Stunden.",
+                "de": "Moderatoren führen das Publikum durch die Stunden des Programms: durch vier Stunden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "wort",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Die Eröffnungsrede hält heute der Intendant persönlich."
+              },
+              "roleId": "moderator",
+              "before": "",
+              "after": "ihn und setze mich in die erste Reihe.",
+              "choiceExpressionIds": ["ueberleiten", "begruessen", "dank", "wort"],
+              "answerExplanation": {
+                "en": "An + accusative gives an ihn; setze also needs the subject ich.",
+                "fr": "An + accusatif donne an ihn ; de plus, setze demande le sujet ich.",
+                "de": "An + Akkusativ ergibt an ihn; außerdem braucht setze das Subjekt ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "dank",
+              "context": {
+                "roleId": "moderator",
+                "text": "Das war Frau Doktor Brandt mit ihrem Vortrag über die Stadtgründung."
+              },
+              "roleId": "moderatorin",
+              "before": "",
+              "after": "diesen lebendigen Einblick, Frau Doktor Brandt.",
+              "choiceExpressionIds": ["wort", "dank", "ueberleiten", "fuehren"],
+              "answerExplanation": {
+                "en": "The talk is over and the speaker is addressed directly: she is thanked.",
+                "fr": "La conférence est finie et l’on s’adresse à l’oratrice : on la remercie.",
+                "de": "Der Vortrag ist vorbei und die Rednerin wird direkt angesprochen: Man dankt ihr."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "ueberleiten",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Wir haben viel über die Vergangenheit des Theaters gehört."
+              },
+              "roleId": "moderator",
+              "before": "Doch wie sieht seine Zukunft aus?",
+              "after": "unserer Podiumsdiskussion.",
+              "choiceExpressionIds": ["ueberleiten", "fuehren", "wort", "dank"],
+              "answerExplanation": {
+                "en": "Unserer is dative here, so zu fits; durch, an and für would need unsere.",
+                "fr": "Unserer est ici au datif : zu convient ; durch, an et für demanderaient unsere.",
+                "de": "Unserer ist hier Dativ, also passt zu; nach durch, an und für stünde unsere."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "begruessen",
+              "context": {
+                "roleId": "moderator",
+                "text": "Unser nächster Gast hat den Preis für das beste Debüt gewonnen."
+              },
+              "roleId": "moderatorin",
+              "before": "",
+              "after": "den Schriftsteller Jonas Reuter!",
+              "choiceExpressionIds": ["fuehren", "grosse-freude", "begruessen", "ueberleiten"],
+              "answerExplanation": {
+                "en": "A guest is announced by name, in the accusative after begrüßen.",
+                "fr": "Un invité est annoncé par son nom, à l’accusatif après begrüßen.",
+                "de": "Ein Gast wird mit Namen angekündigt, im Akkusativ nach begrüßen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "ausklingen",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Damit endet der offizielle Teil unseres Programms."
+              },
+              "roleId": "moderator",
+              "before": "Im Innenhof spielt noch eine Band.",
+              "after": "",
+              "choiceExpressionIds": ["dank", "begruessen", "wort", "ausklingen"],
+              "answerExplanation": {
+                "en": "The programme is over; the guests are invited to stay. The other expressions would need a continuation.",
+                "fr": "Le programme est fini ; les invités peuvent rester. Les autres expressions demanderaient une suite.",
+                "de": "Das Programm ist vorbei, die Gäste sollen noch bleiben. Die anderen Ausdrücke bräuchten eine Fortsetzung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "aufmerksamkeit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Verehrte Gäste," },
+                { "tokenId": "t2", "text": "darf ich" },
+                { "tokenId": "t3", "text": "um Ihre" },
+                { "tokenId": "t4", "text": "Aufmerksamkeit" },
+                { "tokenId": "t5", "text": "bitten?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The address comes first; the infinitive bitten closes the question.",
+                "fr": "On s’adresse d’abord au public ; l’infinitif bitten termine la question.",
+                "de": "Zuerst die Anrede; der Infinitiv bitten schließt die Frage ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "grosse-freude",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Es ist mir" },
+                { "tokenId": "t2", "text": "eine große Freude," },
+                { "tokenId": "t3", "text": "Sie in" },
+                { "tokenId": "t4", "text": "unserem Haus" },
+                { "tokenId": "t5", "text": "zu begrüßen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After the comma, the infinitive with zu stands at the end.",
+                "fr": "Après la virgule, l’infinitif avec zu se place à la fin.",
+                "de": "Nach dem Komma steht der Infinitiv mit zu am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "fuehren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir führen" },
+                { "tokenId": "t2", "text": "Sie heute" },
+                { "tokenId": "t3", "text": "durch eine Nacht" },
+                { "tokenId": "t4", "text": "voller" },
+                { "tokenId": "t5", "text": "Musik." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The people come first (Sie), then the time, then durch + accusative.",
+                "fr": "D’abord les personnes (Sie), puis le temps, puis durch + accusatif.",
+                "de": "Erst die Personen (Sie), dann die Zeit, dann durch + Akkusativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "wort",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich übergebe" },
+                { "tokenId": "t2", "text": "das Wort" },
+                { "tokenId": "t3", "text": "an unseren" },
+                { "tokenId": "t4", "text": "neuen" },
+                { "tokenId": "t5", "text": "Intendanten." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Übergeben is inseparable: Ich übergebe das Wort an + accusative.",
+                "fr": "Übergeben est inséparable : Ich übergebe das Wort an + accusatif.",
+                "de": "Übergeben ist untrennbar: Ich übergebe das Wort an + Akkusativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "dank",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Haben Sie" },
+                { "tokenId": "t2", "text": "herzlichen Dank" },
+                { "tokenId": "t3", "text": "für Ihren" },
+                { "tokenId": "t4", "text": "klugen" },
+                { "tokenId": "t5", "text": "Beitrag." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Haben Sie is an imperative here, not a question; the reason follows with für.",
+                "fr": "Haben Sie est ici un impératif, pas une question ; la raison suit avec für.",
+                "de": "Haben Sie ist hier ein Imperativ, keine Frage; der Grund folgt mit für."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "ueberleiten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Damit" },
+                { "tokenId": "t2", "text": "leite ich" },
+                { "tokenId": "t3", "text": "über" },
+                { "tokenId": "t4", "text": "zu unserem" },
+                { "tokenId": "t5", "text": "musikalischen Teil." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In this formula the prefix über stands before the zu phrase.",
+                "fr": "Dans cette formule, le préfixe über se place avant le groupe avec zu.",
+                "de": "In dieser Formel steht die Vorsilbe über vor der Gruppe mit zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "begruessen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bitte" },
+                { "tokenId": "t2", "text": "begrüßen Sie" },
+                { "tokenId": "t3", "text": "mit mir" },
+                { "tokenId": "t4", "text": "den Preisträger" },
+                { "tokenId": "t5", "text": "des Abends!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The guest is named last, so that the applause can follow.",
+                "fr": "L’invité est nommé en dernier, pour que les applaudissements suivent.",
+                "de": "Der Gast wird zuletzt genannt, damit der Applaus folgen kann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "ausklingen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bleiben Sie" },
+                { "tokenId": "t2", "text": "noch und" },
+                { "tokenId": "t3", "text": "lassen Sie" },
+                { "tokenId": "t4", "text": "den Abend mit uns" },
+                { "tokenId": "t5", "text": "ausklingen!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Two imperatives joined by und; the infinitive ausklingen comes last.",
+                "fr": "Deux impératifs reliés par und ; l’infinitif ausklingen vient à la fin.",
+                "de": "Zwei Imperative, verbunden mit und; der Infinitiv ausklingen steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "aufmerksamkeit",
+              "context": { "roleId": "moderator", "text": "Es ist acht Uhr, wir können anfangen." },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Damit leite ich über zum letzten Beitrag." },
+                {
+                  "optionId": "o2",
+                  "text": "Meine Damen und Herren, darf ich um Ihre Aufmerksamkeit bitten?"
+                },
+                { "optionId": "o3", "text": "Lassen Sie den Abend mit uns ausklingen!" },
+                { "optionId": "o4", "text": "Haben Sie herzlichen Dank für Ihren Vortrag." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Before the start you ask for attention; the other replies come later in an event.",
+                "fr": "Avant de commencer, on demande l’attention ; les autres répliques viennent plus tard.",
+                "de": "Vor dem Beginn bittet man um Aufmerksamkeit; die anderen Sätze kommen erst später."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "grosse-freude",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Herzlich willkommen zum zehnten Kulturfest unserer Stadt!"
+              },
+              "roleId": "moderator",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Es ist mir eine große Freude, dieses Jubiläum mit Ihnen zu feiern."
+                },
+                { "optionId": "o2", "text": "Damit leite ich über zum Schlusswort." },
+                { "optionId": "o3", "text": "Haben Sie herzlichen Dank für Ihre Laudatio." },
+                { "optionId": "o4", "text": "Kommen Sie gut nach Hause!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "After the welcome, he expresses his pleasure at the anniversary.",
+                "fr": "Après les mots d’accueil, il exprime sa joie de fêter cet anniversaire.",
+                "de": "Nach dem Willkommen drückt er seine Freude über das Jubiläum aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "fuehren",
+              "context": {
+                "roleId": "moderator",
+                "text": "Guten Abend! Mein Name ist Paul Winter, und neben mir steht meine Kollegin Eva Roth."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Das war unser letzter Beitrag." },
+                { "optionId": "o2", "text": "Haben Sie herzlichen Dank für diese Rede." },
+                { "optionId": "o3", "text": "Und damit verabschieden wir uns von Ihnen." },
+                { "optionId": "o4", "text": "Wir führen Sie heute durch das Programm." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The hosts have given their names; now she explains their role.",
+                "fr": "Les présentateurs ont donné leurs noms ; elle explique maintenant leur rôle.",
+                "de": "Die Namen sind genannt; nun erklärt sie, welche Aufgabe die beiden haben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "wort",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Das Grußwort spricht heute unsere Bürgermeisterin."
+              },
+              "roleId": "moderator",
+              "options": [
+                { "optionId": "o1", "text": "Ich übergebe das Wort an unseren Pianisten." },
+                { "optionId": "o2", "text": "Haben Sie herzlichen Dank für Ihr Grußwort." },
+                { "optionId": "o3", "text": "Ich übergebe das Wort an Frau Bürgermeisterin Kaya." },
+                { "optionId": "o4", "text": "Damit endet unser Programm." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The mayor speaks next, so the floor goes to her; thanks would come afterwards.",
+                "fr": "C’est au tour de la maire : on lui passe la parole ; les remerciements viendraient après.",
+                "de": "Als Nächste spricht die Bürgermeisterin, also bekommt sie das Wort; der Dank käme erst danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "dank",
+              "context": {
+                "roleId": "moderator",
+                "text": "Mit diesem Gedanken endet der Vortrag von Herrn Professor Albers."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Bitte begrüßen Sie mit mir Herrn Professor Albers." },
+                {
+                  "optionId": "o2",
+                  "text": "Haben Sie herzlichen Dank für Ihre Ausführungen, Herr Professor Albers."
+                },
+                { "optionId": "o3", "text": "Ich übergebe das Wort an Herrn Professor Albers." },
+                { "optionId": "o4", "text": "Herr Professor Albers hält nun seinen Vortrag." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The talk is over, so the speaker is thanked; the other replies would come before it.",
+                "fr": "La conférence est finie : on remercie l’orateur ; les autres répliques viendraient avant.",
+                "de": "Der Vortrag ist zu Ende, also dankt man dem Redner; die anderen Sätze stünden davor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "ueberleiten",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "So viel zur Geschichte des Walzers. Jetzt möchten wir ihn auch hören."
+              },
+              "roleId": "moderator",
+              "options": [
+                { "optionId": "o1", "text": "Damit leite ich über zu unserem Buchstand." },
+                { "optionId": "o2", "text": "Haben Sie herzlichen Dank für dieses Konzert." },
+                { "optionId": "o3", "text": "Ich übergebe das Wort an den Fotografen." },
+                { "optionId": "o4", "text": "Damit leite ich über zu unserem Streichquartett." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "They want to hear a waltz, so the transition leads to the musicians.",
+                "fr": "On veut entendre une valse : la transition mène donc aux musiciens.",
+                "de": "Man möchte einen Walzer hören, also führt die Überleitung zu den Musikern."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "begruessen",
+              "context": {
+                "roleId": "moderator",
+                "text": "Unsere nächste Rednerin ist eigens aus Zürich angereist."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Bitte begrüßen Sie mit mir Frau Doktor Keller." },
+                { "optionId": "o2", "text": "Bitte begrüßen Sie mit mir Herrn Doktor Keller." },
+                {
+                  "optionId": "o3",
+                  "text": "Haben Sie herzlichen Dank für Ihre Rede, Frau Doktor Keller."
+                },
+                { "optionId": "o4", "text": "Frau Doktor Keller ist leider nicht gekommen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Rednerin is a woman, she is here, and she has not spoken yet.",
+                "fr": "Rednerin désigne une femme ; elle est là et n’a pas encore parlé.",
+                "de": "Die Rednerin ist eine Frau, sie ist da, und sie hat noch nicht gesprochen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "ausklingen",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Das war der letzte Beitrag. Im Garten stehen Getränke für Sie bereit."
+              },
+              "roleId": "moderator",
+              "options": [
+                { "optionId": "o1", "text": "Wir beginnen mit dem ersten Vortrag." },
+                { "optionId": "o2", "text": "Ich übergebe das Wort an die nächste Rednerin." },
+                { "optionId": "o3", "text": "Lassen Sie den Abend mit uns ausklingen!" },
+                { "optionId": "o4", "text": "Wir führen Sie heute durch den Abend." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The programme is over, and the drinks invite the guests to stay.",
+                "fr": "Le programme est terminé et les boissons invitent à rester.",
+                "de": "Das Programm ist vorbei, und die Getränke laden zum Bleiben ein."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article. Letters in brackets show how the noun begins.",
+            "fr": "Traduis chaque mot en allemand, avec son article. Les lettres entre parenthèses sont le début du nom.",
+            "de": "Übersetze jedes Wort ins Deutsche, mit Artikel. Die Buchstaben in Klammern zeigen den Anfang des Nomens."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-grusswort",
+              "wordId": "grusswort",
+              "prompt": { "en": "welcome address (Grußw…)", "fr": "mot de bienvenue (Grußw…)" },
+              "accepted": { "answers": ["das Grußwort"] },
+              "answerExplanation": {
+                "en": "Neuter, like das Wort: das Grußwort.",
+                "fr": "Neutre, comme das Wort : das Grußwort.",
+                "de": "Neutral wie das Wort: das Grußwort."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-laudatio",
+              "wordId": "laudatio",
+              "prompt": { "en": "laudatory speech (Lau…)", "fr": "discours d’éloge (Lau…)" },
+              "accepted": { "answers": ["die Laudatio"] },
+              "answerExplanation": {
+                "en": "Feminine noun of Latin origin: die Laudatio.",
+                "fr": "Nom féminin d’origine latine : die Laudatio.",
+                "de": "Feminines Nomen aus dem Lateinischen: die Laudatio."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ueberleitung",
+              "wordId": "ueberleitung",
+              "prompt": { "en": "transition (Überl…)", "fr": "transition (Überl…)" },
+              "accepted": { "answers": ["die Überleitung"] },
+              "answerExplanation": {
+                "en": "Nouns formed from verbs with -ung are feminine: die Überleitung.",
+                "fr": "Les noms formés sur un verbe avec -ung sont féminins : die Überleitung.",
+                "de": "Von Verben abgeleitete Nomen auf -ung sind feminin: die Überleitung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ehrengast",
+              "wordId": "ehrengast",
+              "prompt": { "en": "guest of honour", "fr": "invité d’honneur" },
+              "accepted": { "answers": ["der Ehrengast"] },
+              "answerExplanation": {
+                "en": "Masculine, like der Gast: der Ehrengast.",
+                "fr": "Masculin, comme der Gast : der Ehrengast.",
+                "de": "Maskulin wie der Gast: der Ehrengast."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "aufmerksamkeit",
+              "context": {
+                "roleId": "moderator",
+                "text": "Die Türen sind geschlossen, das Konzert kann beginnen."
+              },
+              "roleId": "moderatorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Liebe Musikfreunde, darf ich" },
+                { "tokenId": "t2", "text": "um Ihre" },
+                { "tokenId": "t3", "text": "Aufmerksamkeit" },
+                { "tokenId": "t4", "text": "bitten?" },
+                { "tokenId": "t5", "text": "auf Ihre" },
+                { "tokenId": "t6", "text": "fragen?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "You ask for something with um … bitten; fragen would mean asking a question.",
+                "fr": "On demande quelque chose avec um … bitten ; fragen signifierait poser une question.",
+                "de": "Man bittet um etwas; fragen hieße, eine Frage zu stellen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "wort",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Die Festrede hält der Gründer unseres Vereins."
+              },
+              "roleId": "moderator",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich übergebe das" },
+                { "tokenId": "t2", "text": "Wort" },
+                { "tokenId": "t3", "text": "an Herrn" },
+                { "tokenId": "t4", "text": "Doktor Hofer." },
+                { "tokenId": "t5", "text": "an Herr" },
+                { "tokenId": "t6", "text": "zu Herrn" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Das Wort übergeben takes an + accusative, and Herr becomes Herrn.",
+                "fr": "Das Wort übergeben se construit avec an + accusatif, et Herr devient Herrn.",
+                "de": "Das Wort übergeben steht mit an + Akkusativ, und Herr wird zu Herrn."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "ueberleiten",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Über das Kino von gestern wissen wir nun Bescheid."
+              },
+              "roleId": "moderator",
+              "tokens": [
+                { "tokenId": "t1", "text": "Damit" },
+                { "tokenId": "t2", "text": "leite ich" },
+                { "tokenId": "t3", "text": "über zu" },
+                { "tokenId": "t4", "text": "unserem" },
+                { "tokenId": "t5", "text": "heutigen Film." },
+                { "tokenId": "t6", "text": "über an" },
+                { "tokenId": "t7", "text": "unseren" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Überleiten takes zu + dative: zu unserem heutigen Film.",
+                "fr": "Überleiten se construit avec zu + datif : zu unserem heutigen Film.",
+                "de": "Überleiten steht mit zu + Dativ: zu unserem heutigen Film."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "ausklingen",
+              "context": {
+                "roleId": "moderatorin",
+                "text": "Unser Programm ist zu Ende, doch das Foyer bleibt geöffnet."
+              },
+              "roleId": "moderator",
+              "tokens": [
+                { "tokenId": "t1", "text": "Kommen Sie mit und" },
+                { "tokenId": "t2", "text": "lassen Sie" },
+                { "tokenId": "t3", "text": "den Abend mit uns" },
+                { "tokenId": "t4", "text": "ausklingen!" },
+                { "tokenId": "t5", "text": "der Abend mit uns" },
+                { "tokenId": "t6", "text": "auszuklingen!" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Lassen takes the accusative (den Abend) and an infinitive without zu.",
+                "fr": "Lassen demande l’accusatif (den Abend) et un infinitif sans zu.",
+                "de": "Lassen verlangt den Akkusativ (den Abend) und einen Infinitiv ohne zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses à la bonne forme.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern in der richtigen Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "moderatorin",
+                  "before": "Guten Abend, verehrte Gäste.",
+                  "translation": {
+                    "en": "Good evening, honoured guests. It is a great pleasure for me to welcome you to the Literaturhaus.",
+                    "fr": "Bonsoir, chers invités. C’est pour moi une grande joie de vous accueillir à la Literaturhaus."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "grosse-freude",
+                    "accepted": {
+                      "answers": [
+                        "Es ist mir eine große Freude",
+                        "Es ist für mich eine große Freude",
+                        "Es ist eine große Freude für mich",
+                        "Mir ist es eine große Freude",
+                        "Für mich ist es eine große Freude",
+                        "Es ist eine große Freude"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The formal opening before an infinitive with zu: Es ist mir eine große Freude.",
+                      "fr": "L’ouverture formelle devant un infinitif avec zu : Es ist mir eine große Freude.",
+                      "de": "Die formelle Eröffnung vor einem Infinitiv mit zu: Es ist mir eine große Freude."
+                    }
+                  },
+                  "after": ", Sie im Literaturhaus zu begrüßen. (es, sein, groß, Freude)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "moderator",
+                  "before": "Mein Name ist Paul Winter, und das ist Eva Roth.",
+                  "translation": {
+                    "en": "My name is Paul Winter, and this is Eva Roth. Today we’ll be taking you through an evening full of stories.",
+                    "fr": "Je m’appelle Paul Winter, et voici Eva Roth. Nous vous guidons aujourd’hui à travers une soirée pleine d’histoires."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "fuehren",
+                    "accepted": {
+                      "answers": ["Wir führen Sie heute durch", "Heute führen wir Sie durch"]
+                    },
+                    "answerExplanation": {
+                      "en": "Jemanden durch etwas führen: Wir führen Sie heute durch + accusative.",
+                      "fr": "Jemanden durch etwas führen : Wir führen Sie heute durch + accusatif.",
+                      "de": "Jemanden durch etwas führen: Wir führen Sie heute durch + Akkusativ."
+                    }
+                  },
+                  "after": "einen Abend voller Geschichten. (wir, führen, heute)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "moderatorin",
+                  "before": "Unsere erste Autorin hat lange in Lissabon gelebt, und davon erzählt ihr neuer Roman.",
+                  "translation": {
+                    "en": "Our first author lived in Lisbon for a long time, and that is what her new novel is about.",
+                    "fr": "Notre première autrice a longtemps vécu à Lisbonne, et c’est ce que raconte son nouveau roman."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "moderator",
+                  "before": "",
+                  "translation": {
+                    "en": "Please join me in welcoming Clara Stein!",
+                    "fr": "Veuillez accueillir avec moi Clara Stein !"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "begruessen",
+                    "accepted": {
+                      "answers": [
+                        "Bitte begrüßen Sie mit mir",
+                        "Begrüßen Sie bitte mit mir",
+                        "Begrüßen Sie mit mir bitte",
+                        "Bitte begrüßen Sie gemeinsam mit mir",
+                        "Bitte begrüßen Sie zusammen mit mir",
+                        "Begrüßen Sie bitte gemeinsam mit mir",
+                        "Begrüßen Sie bitte zusammen mit mir"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Mit mir includes the audience in the welcome: Bitte begrüßen Sie mit mir.",
+                      "fr": "Mit mir associe le public à l’accueil : Bitte begrüßen Sie mit mir.",
+                      "de": "Mit mir bezieht das Publikum in die Begrüßung ein: Bitte begrüßen Sie mit mir."
+                    }
+                  },
+                  "after": "Clara Stein! (bitte, begrüßen, mit)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "moderatorin",
+                  "before": "Was für eine Lesung! Der Applaus spricht für sich.",
+                  "translation": {
+                    "en": "What a reading! The applause speaks for itself.",
+                    "fr": "Quelle lecture ! Les applaudissements parlent d’eux-mêmes."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "moderator",
+                  "before": "Liebe Frau Stein,",
+                  "translation": {
+                    "en": "Dear Ms Stein, thank you most warmly for this moving reading.",
+                    "fr": "Chère Madame Stein, recevez mes chaleureux remerciements pour cette lecture émouvante."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "dank",
+                    "accepted": {
+                      "answers": [
+                        "haben Sie herzlichen Dank für",
+                        "haben Sie ganz herzlichen Dank für",
+                        "haben Sie recht herzlichen Dank für"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The elevated thanks: haben Sie herzlichen Dank für + accusative, with a small h after the comma.",
+                      "fr": "Le remerciement soutenu : haben Sie herzlichen Dank für + accusatif, avec un h minuscule après la virgule.",
+                      "de": "Der gehobene Dank: haben Sie herzlichen Dank für + Akkusativ, nach dem Komma kleingeschrieben."
+                    }
+                  },
+                  "after": "diese bewegende Lesung. (haben, herzlich, Dank)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "moderatorin",
+                  "before": "Nach der Pause hören Sie die Laudatio auf den diesjährigen Preisträger.",
+                  "translation": {
+                    "en": "After the break you will hear the laudatory speech for this year’s prizewinner.",
+                    "fr": "Après la pause, vous entendrez le discours d’éloge du lauréat de cette année."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "moderator",
+                  "before": "Wir sehen uns in zwanzig Minuten wieder. Im Foyer gibt es Getränke.",
+                  "translation": {
+                    "en": "We’ll see you again in twenty minutes. There are drinks in the foyer.",
+                    "fr": "Nous nous retrouvons dans vingt minutes. Des boissons vous attendent dans le foyer."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "moderatorin",
+                  "before": "Die Pause ist vorbei.",
+                  "translation": {
+                    "en": "The break is over. May I have your attention, please?",
+                    "fr": "La pause est terminée. Puis-je vous demander un instant d’attention ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "aufmerksamkeit",
+                    "accepted": {
+                      "answers": [
+                        "Darf ich um Ihre Aufmerksamkeit bitten",
+                        "Darf ich Sie um Ihre Aufmerksamkeit bitten",
+                        "Dürfte ich um Ihre Aufmerksamkeit bitten",
+                        "Dürfte ich Sie um Ihre Aufmerksamkeit bitten",
+                        "Darf ich um Aufmerksamkeit bitten",
+                        "Darf ich Sie um Aufmerksamkeit bitten",
+                        "Dürfte ich um Aufmerksamkeit bitten",
+                        "Dürfte ich Sie um Aufmerksamkeit bitten"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The polite request for silence: Darf ich um Ihre Aufmerksamkeit bitten?",
+                      "fr": "La demande polie de silence : Darf ich um Ihre Aufmerksamkeit bitten?",
+                      "de": "Die höfliche Bitte um Ruhe: Darf ich um Ihre Aufmerksamkeit bitten?"
+                    }
+                  },
+                  "after": "? (dürfen, ich, Aufmerksamkeit, bitten)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "moderator",
+                  "before": "Auf der Bühne steht nun Frau Professorin Lange mit ihrer Laudatio.",
+                  "translation": {
+                    "en": "On stage now is Professor Lange with her laudatory speech.",
+                    "fr": "Sur scène, voici maintenant Madame la professeure Lange avec son discours d’éloge."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "moderatorin",
+                  "before": "Wir gratulieren dem Preisträger und danken allen Mitwirkenden.",
+                  "translation": {
+                    "en": "We congratulate the prizewinner and thank everyone who took part.",
+                    "fr": "Nous félicitons le lauréat et remercions tous les participants."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "moderator",
+                  "before": "Kommen Sie gut nach Hause, und bis zum nächsten Jahr!",
+                  "translation": {
+                    "en": "Have a safe journey home, and see you next year!",
+                    "fr": "Rentrez bien, et à l’année prochaine !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

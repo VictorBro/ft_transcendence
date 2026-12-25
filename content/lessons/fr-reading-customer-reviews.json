@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-customer-reviews",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire des avis de clients",
+  "objective": {
+    "en": "Read ten customer reviews of a product, separate the good points from the bad ones and decide whether it is worth buying.",
+    "fr": "Lire dix avis de clients sur un produit, séparer les points positifs et négatifs et décider si l’achat en vaut la peine.",
+    "de": "Zehn Kundenbewertungen zu einem Produkt lesen, Vor- und Nachteile unterscheiden und entscheiden, ob sich der Kauf lohnt."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:42:16.215Z",
+    "inputHashes": {
+      "outline": "a4d3e2ca8386f8f11f49d3afe20897b60c4c7d36c533e614a187d4722e012982",
+      "brief": "1eb7d1a2fb16bc5f718d16ffd4a79cfcce22683f8cfad1c1927b2735ac415252"
+    }
+  },
+  "kind": "reading",
+  "theme": "shopping",
+  "genre": "review",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Ventilateur sur pied Brisa, 49 €",
+      "meta": ["Note moyenne : 3,4 sur 5", "10 avis de clients"],
+      "paragraphs": [
+        "Karim, 5/5 : Très facile à monter : dix minutes, sans outils. Il rafraîchit bien tout mon salon.",
+        "Sophie, 4/5 : Joli et léger. Pour 49 €, c’est vraiment un bon rapport qualité-prix.",
+        "Julien, 2/5 : Beaucoup trop bruyant ! Je l’avais acheté pour ma chambre, mais impossible de dormir à côté.",
+        "Nadia, 5/5 : Je l’utilise tous les jours dans mon bureau depuis deux étés et il marche toujours parfaitement.",
+        "Marc, 1/5 : Le pied en plastique est très fragile : il s’est cassé au bout de trois semaines. Je suis très déçu.",
+        "Élodie, 4/5 : Ma fille de douze ans l’a monté toute seule. Dommage que le câble soit si court.",
+        "Thomas, 3/5 : Efficace, c’est vrai, mais on l’entend dès la deuxième vitesse. Pour regarder la télé, c’est gênant.",
+        "Inès, 2/5 : Une pièce est arrivée cassée. Le service client l’a remplacée en une semaine, mais le plastique n’inspire pas confiance.",
+        "Paul, 4/5 : Il fait un peu de bruit, mais la journée, ça ne me dérange pas. Attention quand même à ne pas le faire tomber !",
+        "Claire, 4/5 : Si vous cherchez un appareil silencieux, passez votre chemin. Mais pour un salon ou un bureau, l’achat en vaut la peine."
+      ],
+      "highlights": [
+        { "keywordId": "facile-a-monter", "text": "facile à monter" },
+        { "keywordId": "rapport-qualite-prix", "text": "un bon rapport qualité-prix" },
+        { "keywordId": "bruyant", "text": "bruyant" },
+        { "keywordId": "fragile", "text": "fragile" },
+        { "keywordId": "decu", "text": "déçu" },
+        { "keywordId": "en-valoir-la-peine", "text": "en vaut la peine" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Aspirateur sans fil Volto, 89 €",
+      "meta": ["Note moyenne : 3,2 sur 5", "5 avis de clients"],
+      "paragraphs": [
+        "Lucie, 5/5 : Très léger et presque silencieux : je peux passer l’aspirateur pendant la sieste de mon bébé.",
+        "Hugo, 4/5 : Parfait pour mon studio de 20 m². En plus, il se range facilement derrière une porte.",
+        "Fatou, 2/5 : La batterie ne tient que quinze minutes. J’habite une grande maison et je dois le recharger deux fois pour tout nettoyer.",
+        "Denis, 2/5 : Le bouton est fragile : il s’est cassé le premier mois. Heureusement, le magasin m’a remboursé.",
+        "Anne, 3/5 : Il aspire bien la poussière, mais pas les poils de mon chien. Sans animaux, il en vaut la peine."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "facile-a-monter",
+                "bruyant",
+                "fragile",
+                "rapport-qualite-prix",
+                "decu",
+                "en-valoir-la-peine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "facile-a-monter",
+                "bruyant",
+                "fragile",
+                "rapport-qualite-prix",
+                "decu",
+                "en-valoir-la-peine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 135,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 115
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi ces personnes ont-elles écrit ces textes ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour vendre leur ventilateur d’occasion" },
+                { "optionId": "o2", "text": "Pour donner leur opinion sur un produit" },
+                { "optionId": "o3", "text": "Pour demander un remboursement au magasin" },
+                { "optionId": "o4", "text": "Pour expliquer comment réparer un ventilateur" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Each customer gives a mark out of 5 and says what they liked or disliked: these are reviews.",
+                "fr": "Chaque client donne une note sur 5 et dit ce qui lui a plu ou déplu : ce sont des avis.",
+                "de": "Jeder Kunde vergibt bis zu 5 Punkte und sagt, was ihm gefallen oder nicht gefallen hat: Es sind Bewertungen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-positive",
+              "question": "Quel point positif trouve-t-on à la fois chez Karim et chez Élodie ?",
+              "options": [
+                { "optionId": "o1", "text": "Le ventilateur est silencieux." },
+                { "optionId": "o2", "text": "Le câble est assez long." },
+                { "optionId": "o3", "text": "Le ventilateur est facile à monter." },
+                { "optionId": "o4", "text": "Le plastique est solide." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Karim needed ten minutes and no tools; Élodie’s twelve-year-old daughter assembled it on her own (l’a monté toute seule).",
+                "fr": "Karim a mis dix minutes, sans outils ; la fille d’Élodie, douze ans, l’a monté toute seule.",
+                "de": "Karim brauchte zehn Minuten und kein Werkzeug; Élodies zwölfjährige Tochter hat ihn allein aufgebaut (l’a monté toute seule)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-negative",
+              "question": "Quel défaut Julien, Thomas et Paul remarquent-ils tous les trois ?",
+              "options": [
+                { "optionId": "o1", "text": "Le bruit" },
+                { "optionId": "o2", "text": "Le prix" },
+                { "optionId": "o3", "text": "La longueur du câble" },
+                { "optionId": "o4", "text": "Le manque d’efficacité" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Julien: trop bruyant. Thomas: on l’entend dès la deuxième vitesse. Paul: il fait un peu de bruit, but it does not bother him.",
+                "fr": "Julien : trop bruyant. Thomas : on l’entend dès la deuxième vitesse. Paul : il fait un peu de bruit, mais cela ne le dérange pas.",
+                "de": "Julien: trop bruyant. Thomas: on l’entend dès la deuxième vitesse. Paul: il fait un peu de bruit, aber es stört ihn nicht."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-solid",
+              "statement": "Marc et Inès trouvent que le plastique est de bonne qualité.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: for Marc the plastic base is très fragile, and Inès writes that the plastic n’inspire pas confiance (she does not trust it).",
+                "fr": "Faux : pour Marc, le pied en plastique est très fragile, et Inès écrit que le plastique n’inspire pas confiance.",
+                "de": "Falsch: Für Marc ist der Plastikfuß très fragile, und Inès schreibt, das Plastik n’inspire pas confiance (sie traut ihm nicht)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-worth",
+              "question": "D’après l’ensemble des avis, pour qui l’achat en vaut-il la peine ?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Pour une personne qui a besoin de silence pour dormir"
+                },
+                { "optionId": "o2", "text": "Pour une personne qui veut un appareil très solide" },
+                {
+                  "optionId": "o3",
+                  "text": "Pour une personne qui veut regarder la télé sans aucun bruit"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Pour une personne qui veut rafraîchir son bureau sans trop dépenser"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Nadia is happy with it in her office, Sophie finds it good value and Claire recommends it for a living room or an office. It is noisy, and several customers doubt that it is strong.",
+                "fr": "Nadia en est contente dans son bureau, Sophie trouve le prix intéressant et Claire le conseille pour un salon ou un bureau. Mais il est bruyant, et plusieurs clients doutent de sa solidité.",
+                "de": "Nadia ist im Büro damit zufrieden, Sophie findet den Preis gut und Claire empfiehlt ihn für Wohnzimmer oder Büro. Aber er ist laut, und mehrere Kunden zweifeln an seiner Stabilität."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order of the reviews, from the first to the last.",
+            "fr": "Remets les informations dans l’ordre des avis, du premier au dernier.",
+            "de": "Bring die Informationen in die Reihenfolge der Bewertungen, von der ersten bis zur letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Le service client a remplacé une pièce." },
+                { "pieceId": "p2", "text": "Le ventilateur fonctionne bien depuis deux étés." },
+                {
+                  "pieceId": "p5",
+                  "text": "Une cliente conseille l’achat pour un salon ou un bureau."
+                },
+                { "pieceId": "p1", "text": "Un client n’arrive pas à dormir à cause du bruit." },
+                { "pieceId": "p3", "text": "Le pied s’est cassé après trois semaines." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Julien cannot sleep, Nadia has used it for two summers, Marc’s broke, Inès received a new part, and Claire gives the conclusion.",
+                "fr": "Julien ne peut pas dormir, Nadia l’utilise depuis deux étés, celui de Marc s’est cassé, Inès a reçu une nouvelle pièce et Claire donne la conclusion.",
+                "de": "Julien kann nicht schlafen, Nadia benutzt ihn seit zwei Sommern, der von Marc ist kaputtgegangen, Inès hat ein neues Teil bekommen, und Claire zieht das Fazit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-lucie",
+              "question": "Qu’est-ce que Lucie apprécie dans cet aspirateur ?",
+              "options": [
+                { "optionId": "o1", "text": "Sa batterie dure longtemps." },
+                { "optionId": "o2", "text": "Il fait très peu de bruit." },
+                { "optionId": "o3", "text": "Il coûte moins cher que les autres." },
+                { "optionId": "o4", "text": "Il aspire bien les poils d’animaux." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is presque silencieux: she can use it while her baby is asleep.",
+                "fr": "Il est presque silencieux : elle peut l’utiliser pendant que son bébé dort.",
+                "de": "Er ist presque silencieux: Sie kann ihn benutzen, während ihr Baby schläft."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-hugo",
+              "statement": "Hugo a du mal à ranger l’aspirateur dans son studio.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: il se range facilement derrière une porte. For Hugo, this is a good point.",
+                "fr": "Faux : il se range facilement derrière une porte. Pour Hugo, c’est un point positif.",
+                "de": "Falsch: il se range facilement derrière une porte. Für Hugo ist das ein Vorteil."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-fatou",
+              "question": "Pourquoi Fatou est-elle déçue ?",
+              "options": [
+                { "optionId": "o1", "text": "L’appareil est trop lourd." },
+                { "optionId": "o2", "text": "Un bouton s’est cassé." },
+                { "optionId": "o3", "text": "Le magasin ne répond pas." },
+                { "optionId": "o4", "text": "La batterie se vide trop vite." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "La batterie ne tient que quinze minutes: that is too short for her large house. The broken button is Denis’s problem.",
+                "fr": "La batterie ne tient que quinze minutes : c’est trop court pour sa grande maison. Le bouton cassé, c’est le problème de Denis.",
+                "de": "La batterie ne tient que quinze minutes: Das ist zu kurz für ihr großes Haus. Der kaputte Knopf ist das Problem von Denis."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-denis",
+              "statement": "Le magasin a rendu son argent à Denis.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: le magasin m’a remboursé means that the shop gave him his money back.",
+                "fr": "Vrai : le magasin m’a remboursé veut dire qu’on lui a rendu son argent.",
+                "de": "Richtig: le magasin m’a remboursé bedeutet, dass er sein Geld zurückbekommen hat."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-advice",
+              "question": "À qui peut-on conseiller cet aspirateur ?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "À une personne qui vit dans un petit appartement, sans animaux"
+                },
+                { "optionId": "o2", "text": "À une famille qui a deux chiens" },
+                {
+                  "optionId": "o3",
+                  "text": "À une personne qui veut nettoyer une grande maison en une seule fois"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "À une personne qui cherche une batterie qui dure une heure"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "It is perfect for Hugo’s studio flat and, according to Anne, worth it if you have no pets. The battery lasts only fifteen minutes.",
+                "fr": "Il est parfait pour le studio de Hugo et, d’après Anne, il en vaut la peine si on n’a pas d’animaux. La batterie ne dure que quinze minutes.",
+                "de": "Er ist perfekt für Hugos Einzimmerwohnung und lohnt sich laut Anne, wenn man keine Tiere hat. Der Akku hält nur fünfzehn Minuten."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

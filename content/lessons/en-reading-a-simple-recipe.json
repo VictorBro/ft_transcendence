@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-simple-recipe",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a simple recipe",
+  "objective": {
+    "en": "Read a short recipe, find the ingredients and the amounts, and follow the steps in order: first, then, after that, finally.",
+    "fr": "Lire une recette courte, trouver les ingrédients et les quantités, et suivre les étapes dans l’ordre : first, then, after that, finally.",
+    "de": "Ein kurzes Rezept lesen, Zutaten und Mengen finden und die Schritte in der richtigen Reihenfolge verstehen: first, then, after that, finally."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:59:40.370Z",
+    "inputHashes": {
+      "outline": "bb1f6e9e586e78827e15e94170fda135b6e1e97bbef6a5d4140a92c6098e8ad5",
+      "brief": "a8d67d531c7fe4e11d7296da9d748befca4ba66aa337e2b41ee7a7266832b5a3"
+    }
+  },
+  "kind": "reading",
+  "theme": "food_and_drink",
+  "genre": "recipe",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Easy pancakes",
+      "meta": ["By Rosie Clarke", "Makes 8 pancakes", "Time: 30 minutes"],
+      "paragraphs": [
+        "You need:\n200 g flour\n2 eggs\n400 ml milk\na pinch of salt\na little butter for the pan\nlemon and sugar",
+        "1. First, put the flour and the salt in a big bowl. Add the eggs and half of the milk, and mix well.",
+        "2. Then slowly add the rest of the milk. Stir until the mixture is smooth.",
+        "3. After that, heat a little butter in a frying pan. Pour in some of the mixture and cook the pancake for one minute on each side. Do the same with the rest of the mixture.",
+        "4. Finally, put some lemon juice and sugar on your pancakes. Eat them while they are hot!"
+      ],
+      "highlights": [
+        { "keywordId": "flour", "text": "flour" },
+        { "keywordId": "a-pinch-of", "text": "a pinch of" },
+        { "keywordId": "add", "text": "Add" },
+        { "keywordId": "the-mixture", "text": "the mixture" },
+        { "keywordId": "after-that", "text": "After that" },
+        { "keywordId": "finally", "text": "Finally" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Cheese biscuits",
+      "meta": ["By Ben Walker", "Makes 20 biscuits"],
+      "paragraphs": [
+        "You need:\n150 g flour\n100 g butter\n100 g cheese\n1 egg\na pinch of salt",
+        "First, mix the flour, the butter and the salt in a bowl. Then add the egg and half of the cheese.",
+        "After that, make 20 small balls with the mixture and put the rest of the cheese on top. Finally, bake the biscuits for 15 minutes."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["flour", "a-pinch-of", "add", "the-mixture", "after-that", "finally"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["flour", "a-pinch-of", "add", "the-mixture", "after-that", "finally"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 105,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 85
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why did Rosie write this text?",
+              "options": [
+                { "optionId": "o1", "text": "To invite friends to breakfast" },
+                { "optionId": "o2", "text": "To show people how to make pancakes" },
+                { "optionId": "o3", "text": "To sell pancakes in her café" },
+                { "optionId": "o4", "text": "To say where you can eat good pancakes" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The text gives a list of ingredients (You need) and four steps: it is a recipe, so it shows you how to make something.",
+                "fr": "Le texte donne une liste d’ingrédients (You need) et quatre étapes : c’est une recette, elle explique donc comment faire quelque chose.",
+                "de": "Der Text nennt Zutaten (You need) und vier Schritte: Es ist ein Rezept, also erklärt es, wie man etwas macht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-flour",
+              "question": "How much flour do you need?",
+              "options": [
+                { "optionId": "o1", "text": "400 g" },
+                { "optionId": "o2", "text": "30 g" },
+                { "optionId": "o3", "text": "200 g" },
+                { "optionId": "o4", "text": "a pinch" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The list says 200 g flour. 400 is for the milk (400 ml), 30 is the time in minutes, and the pinch is for the salt.",
+                "fr": "La liste dit 200 g flour. 400, c’est pour le lait (400 ml), 30, c’est le temps en minutes, et la pincée, c’est pour le sel.",
+                "de": "In der Liste steht 200 g flour. 400 gehört zur Milch (400 ml), 30 ist die Zeit in Minuten, und die Prise gehört zum Salz."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-first",
+              "question": "What do you put in the bowl first?",
+              "options": [
+                { "optionId": "o1", "text": "The flour and the salt" },
+                { "optionId": "o2", "text": "The eggs and half of the milk" },
+                { "optionId": "o3", "text": "The rest of the milk" },
+                { "optionId": "o4", "text": "The lemon juice and the sugar" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "First, put the flour and the salt in a big bowl. The eggs and the milk come later; the lemon juice and the sugar go on the pancakes.",
+                "fr": "First, put the flour and the salt in a big bowl. Les œufs et le lait viennent plus tard ; le jus de citron et le sucre vont sur les pancakes.",
+                "de": "First, put the flour and the salt in a big bowl. Eier und Milch kommen später; Zitronensaft und Zucker kommen auf die Pfannkuchen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-milk",
+              "statement": "You add all the milk at the same time.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: you add half of the milk in step 1 and the rest of the milk in step 2.",
+                "fr": "Faux : tu ajoutes la moitié du lait (half of the milk) à l’étape 1 et le reste (the rest of the milk) à l’étape 2.",
+                "de": "Falsch: Du gibst in Schritt 1 die Hälfte der Milch dazu (half of the milk) und in Schritt 2 den Rest (the rest of the milk)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-time",
+              "question": "How long do you cook each side of a pancake?",
+              "options": [
+                { "optionId": "o1", "text": "Two minutes" },
+                { "optionId": "o2", "text": "Eight minutes" },
+                { "optionId": "o3", "text": "Thirty minutes" },
+                { "optionId": "o4", "text": "One minute" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Cook the pancake for one minute on each side. Thirty minutes is the time for the whole recipe, and eight is the number of pancakes.",
+                "fr": "Cook the pancake for one minute on each side. Trente minutes, c’est le temps pour toute la recette, et huit, c’est le nombre de pancakes.",
+                "de": "Cook the pancake for one minute on each side. Dreißig Minuten dauert das ganze Rezept, und acht ist die Zahl der Pfannkuchen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 90,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "How do you make the pancakes? Put the steps in order, from first to last.",
+            "fr": "Comment fait-on les pancakes ? Remets les étapes dans l’ordre, de la première à la dernière.",
+            "de": "Wie macht man die Pfannkuchen? Bring die Schritte in die richtige Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Heat some butter in a frying pan." },
+                { "pieceId": "p2", "text": "Add the eggs and half of the milk." },
+                { "pieceId": "p6", "text": "Put lemon juice and sugar on the pancakes." },
+                { "pieceId": "p1", "text": "Put the flour and the salt in a bowl." },
+                { "pieceId": "p5", "text": "Cook the pancakes on both sides." },
+                { "pieceId": "p3", "text": "Add the rest of the milk." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5", "p6"]],
+              "answerExplanation": {
+                "en": "Follow the signal words: First (flour and salt, then eggs and half of the milk), Then (the rest of the milk), After that (butter, then the pancakes), Finally (lemon juice and sugar).",
+                "fr": "Suis les mots repères : First (farine et sel, puis œufs et moitié du lait), Then (le reste du lait), After that (le beurre, puis les pancakes), Finally (jus de citron et sucre).",
+                "de": "Achte auf die Signalwörter: First (Mehl und Salz, dann Eier und die Hälfte der Milch), Then (der Rest der Milch), After that (Butter, dann die Pfannkuchen), Finally (Zitronensaft und Zucker)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 147,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cheese",
+              "question": "How much cheese do you need?",
+              "options": [
+                { "optionId": "o1", "text": "150 g" },
+                { "optionId": "o2", "text": "100 g" },
+                { "optionId": "o3", "text": "20 g" },
+                { "optionId": "o4", "text": "15 g" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The list says 100 g cheese. 150 g is the flour, 20 is the number of biscuits and 15 is the time in minutes.",
+                "fr": "La liste dit 100 g cheese. 150 g, c’est la farine, 20, c’est le nombre de biscuits et 15, c’est le temps en minutes.",
+                "de": "In der Liste steht 100 g cheese. 150 g ist das Mehl, 20 ist die Zahl der Kekse und 15 ist die Zeit in Minuten."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-salt",
+              "statement": "You need only a little salt.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: a pinch of salt is a very small amount.",
+                "fr": "Vrai : a pinch of salt est une très petite quantité.",
+                "de": "Richtig: a pinch of salt ist eine sehr kleine Menge."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-egg",
+              "question": "When do you add the egg?",
+              "options": [
+                { "optionId": "o1", "text": "Before you mix the flour and the butter" },
+                { "optionId": "o2", "text": "After you make the small balls" },
+                { "optionId": "o3", "text": "After you bake the biscuits" },
+                { "optionId": "o4", "text": "After you mix the flour, the butter and the salt" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "First, mix the flour, the butter and the salt. Then add the egg: then shows the next step.",
+                "fr": "First, mix the flour, the butter and the salt. Then add the egg : then indique l’étape suivante.",
+                "de": "First, mix the flour, the butter and the salt. Then add the egg: then zeigt den nächsten Schritt."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-top",
+              "statement": "All of the cheese goes in the bowl with the egg.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: half of the cheese goes in with the egg. You put the rest of the cheese on top of the balls.",
+                "fr": "Faux : la moitié du fromage (half of the cheese) va avec l’œuf. Tu mets le reste (the rest of the cheese) sur les boules.",
+                "de": "Falsch: Die Hälfte des Käses (half of the cheese) kommt mit dem Ei dazu. Den Rest (the rest of the cheese) gibst du auf die Kugeln."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-last",
+              "question": "What is the last step of the recipe?",
+              "options": [
+                { "optionId": "o1", "text": "Bake the biscuits" },
+                { "optionId": "o2", "text": "Put cheese on top" },
+                { "optionId": "o3", "text": "Make small balls" },
+                { "optionId": "o4", "text": "Add the egg" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Finally, bake the biscuits for 15 minutes. Finally introduces the last step.",
+                "fr": "Finally, bake the biscuits for 15 minutes. Finally introduit la dernière étape.",
+                "de": "Finally, bake the biscuits for 15 minutes. Mit finally beginnt der letzte Schritt."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

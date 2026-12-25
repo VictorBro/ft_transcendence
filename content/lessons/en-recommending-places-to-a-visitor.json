@@ -1,0 +1,1618 @@
+{
+  "schemaVersion": 2,
+  "id": "en-recommending-places-to-a-visitor",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "What should I see? Recommending places to a visitor",
+  "objective": {
+    "en": "Recommend places in your town to a visitor, say why they are worth seeing, and warn about places to avoid.",
+    "fr": "Recommander des lieux de ta ville à une visiteuse, dire pourquoi ils valent la visite et signaler ceux à éviter.",
+    "de": "Einer Besucherin Orte in deiner Stadt empfehlen, sagen, warum sie sich lohnen, und von anderen abraten."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:36:41.833Z",
+    "inputHashes": {
+      "outline": "9291722f4431d31bc32e4adbdeedfa4cd6c757c70570239de593c4f94127b608",
+      "brief": "a9fac782ba3112c521cea39d6717435a9cae3991fd749280ef97a8d8b631a439"
+    }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["harbour", "viewpoint", "side-street", "entrance-fee", "hidden-gem"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "what-recommend",
+                "must-see",
+                "well-worth",
+                "if-you-like",
+                "wouldnt-bother",
+                "best-thing",
+                "tourist-trap"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "visitor",
+                  "text": "I’ve got two days in your town. What would you recommend?",
+                  "translation": {
+                    "fr": "J’ai deux jours dans ta ville. Qu’est-ce que tu me conseilles ?",
+                    "de": "Ich habe zwei Tage in deiner Stadt. Was würdest du empfehlen?"
+                  },
+                  "note": {
+                    "en": "Mia says how much time she has, then asks for advice.",
+                    "fr": "Mia dit combien de temps elle a, puis demande un conseil.",
+                    "de": "Mia sagt, wie viel Zeit sie hat, und bittet dann um Rat."
+                  },
+                  "expressionIds": ["what-recommend"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "local",
+                  "text": "Well, you really must see the old harbour. The fishing boats come in every morning.",
+                  "translation": {
+                    "fr": "Eh bien, tu dois absolument voir le vieux port. Les bateaux de pêche rentrent tous les matins.",
+                    "de": "Also, du musst unbedingt den alten Hafen sehen. Die Fischerboote kommen jeden Morgen herein."
+                  },
+                  "note": {
+                    "en": "You really must see … is enthusiastic, and the second sentence gives the reason.",
+                    "fr": "You really must see … est enthousiaste, et la deuxième phrase donne la raison.",
+                    "de": "You really must see … klingt begeistert, und der zweite Satz nennt den Grund."
+                  },
+                  "expressionIds": ["must-see"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "visitor",
+                  "text": "That sounds lovely. What else is there to do?",
+                  "translation": {
+                    "fr": "Ça a l’air charmant. Qu’est-ce qu’il y a d’autre à faire ?",
+                    "de": "Das klingt schön. Was kann man sonst noch machen?"
+                  },
+                  "note": {
+                    "en": "What else …? asks for more ideas.",
+                    "fr": "What else …? demande d’autres idées.",
+                    "de": "What else …? fragt nach weiteren Ideen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "local",
+                  "text": "If you like art, try the small gallery in a side street near here. It’s a real hidden gem.",
+                  "translation": {
+                    "fr": "Si tu aimes l’art, essaie la petite galerie dans une rue transversale près d’ici. C’est un vrai trésor caché.",
+                    "de": "Wenn du Kunst magst, probier die kleine Galerie in einer Seitenstraße hier in der Nähe. Sie ist ein echter Geheimtipp."
+                  },
+                  "note": {
+                    "en": "If you like + interest, try + place: the advice fits the person.",
+                    "fr": "If you like + centre d’intérêt, try + lieu : le conseil est adapté à la personne.",
+                    "de": "If you like + Interesse, try + Ort: Der Rat passt zur Person."
+                  },
+                  "expressionIds": ["if-you-like"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "visitor",
+                  "text": "I love art! Is it expensive?",
+                  "translation": {
+                    "fr": "J’adore l’art ! C’est cher ?",
+                    "de": "Ich liebe Kunst! Ist es teuer?"
+                  },
+                  "note": {
+                    "en": "It means the gallery.",
+                    "fr": "It désigne la galerie.",
+                    "de": "It steht für die Galerie."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "local",
+                  "text": "No, there’s no entrance fee. The best thing about it is the view from the café.",
+                  "translation": {
+                    "fr": "Non, l’entrée est gratuite. Le mieux, c’est la vue depuis le café.",
+                    "de": "Nein, der Eintritt ist frei. Das Beste daran ist die Aussicht vom Café."
+                  },
+                  "note": {
+                    "en": "The best thing about it is … gives Tom’s main reason.",
+                    "fr": "The best thing about it is … donne la raison principale de Tom.",
+                    "de": "The best thing about it is … nennt Toms Hauptgrund."
+                  },
+                  "expressionIds": ["best-thing"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "visitor",
+                  "text": "Great. And what about the castle?",
+                  "translation": {
+                    "fr": "Super. Et le château ?",
+                    "de": "Super. Und was ist mit dem Schloss?"
+                  },
+                  "note": {
+                    "en": "What about …? asks for an opinion on another place.",
+                    "fr": "What about …? demande un avis sur un autre lieu.",
+                    "de": "What about …? fragt nach der Meinung zu einem anderen Ort."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "local",
+                  "text": "I wouldn’t bother with the castle. It’s a bit of a tourist trap.",
+                  "translation": {
+                    "fr": "À ta place, je ne perdrais pas mon temps avec le château. C’est un peu un piège à touristes.",
+                    "de": "Ich würde mir das Schloss sparen. Das ist ein bisschen eine Touristenfalle."
+                  },
+                  "note": {
+                    "en": "Tom advises against the castle and says why, but in a soft way.",
+                    "fr": "Tom déconseille le château et dit pourquoi, mais en douceur.",
+                    "de": "Tom rät vom Schloss ab und sagt warum, aber auf milde Art."
+                  },
+                  "expressionIds": ["wouldnt-bother", "tourist-trap"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "visitor",
+                  "text": "OK, thanks for the warning. Is there anywhere quieter?",
+                  "translation": {
+                    "fr": "D’accord, merci de me prévenir. Y a-t-il un endroit plus calme ?",
+                    "de": "Okay, danke für die Warnung. Gibt es einen ruhigeren Ort?"
+                  },
+                  "note": {
+                    "en": "Anywhere quieter means a place with fewer people and less noise.",
+                    "fr": "Anywhere quieter désigne un endroit avec moins de monde et moins de bruit.",
+                    "de": "Anywhere quieter meint einen Ort mit weniger Menschen und weniger Lärm."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "local",
+                  "text": "Yes, walk up to the viewpoint above the town. It’s well worth a visit.",
+                  "translation": {
+                    "fr": "Oui, monte au point de vue au-dessus de la ville. Ça vaut vraiment la visite.",
+                    "de": "Ja, geh hinauf zum Aussichtspunkt über der Stadt. Ein Besuch lohnt sich wirklich."
+                  },
+                  "note": {
+                    "en": "After worth comes a noun (a visit) or a verb in -ing (visiting).",
+                    "fr": "Après worth, on met un nom (a visit) ou un verbe en -ing (visiting).",
+                    "de": "Nach worth steht ein Nomen (a visit) oder ein Verb mit -ing (visiting)."
+                  },
+                  "expressionIds": ["well-worth"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "visitor",
+                  "text": "Perfect. I’ll go there this evening.",
+                  "translation": {
+                    "fr": "Parfait. J’irai ce soir.",
+                    "de": "Perfekt. Ich gehe heute Abend hin."
+                  },
+                  "note": {
+                    "en": "I’ll shows a decision she makes now.",
+                    "fr": "I’ll montre une décision qu’elle prend maintenant.",
+                    "de": "I’ll zeigt eine Entscheidung, die sie jetzt trifft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "local",
+                  "text": "Good idea. Enjoy your stay!",
+                  "translation": {
+                    "fr": "Bonne idée. Profite bien de ton séjour !",
+                    "de": "Gute Idee. Genieß deinen Aufenthalt!"
+                  },
+                  "note": {
+                    "en": "Enjoy your stay! is a friendly wish to a visitor.",
+                    "fr": "Enjoy your stay! est un souhait amical pour une personne en visite.",
+                    "de": "Enjoy your stay! ist ein freundlicher Wunsch für Besucher."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "what-recommend",
+                  "answerExplanation": {
+                    "en": "The question a visitor asks to get advice.",
+                    "fr": "La question qu’on pose pour avoir un conseil de visite.",
+                    "de": "Die Frage, mit der man um einen Tipp bittet."
+                  }
+                },
+                {
+                  "id": "must-see",
+                  "answerExplanation": {
+                    "en": "Must see + place: a strong recommendation.",
+                    "fr": "Must see + lieu : une forte recommandation.",
+                    "de": "Must see + Ort: eine starke Empfehlung."
+                  }
+                },
+                {
+                  "id": "well-worth",
+                  "answerExplanation": {
+                    "en": "Worth a visit: the place deserves your time.",
+                    "fr": "Worth a visit : le lieu mérite ton temps.",
+                    "de": "Worth a visit: Der Ort ist deine Zeit wert."
+                  }
+                },
+                {
+                  "id": "if-you-like",
+                  "answerExplanation": {
+                    "en": "If introduces the interest, then the advice follows.",
+                    "fr": "If introduit le centre d’intérêt, puis vient le conseil.",
+                    "de": "If leitet das Interesse ein, dann folgt der Rat."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "wouldnt-bother",
+                  "answerExplanation": {
+                    "en": "Not bother with something: not spend time or effort on it.",
+                    "fr": "Not bother with something : ne pas y consacrer de temps ni d’effort.",
+                    "de": "Not bother with something: keine Zeit oder Mühe dafür aufwenden."
+                  }
+                },
+                {
+                  "id": "best-thing",
+                  "answerExplanation": {
+                    "en": "It introduces your main reason for liking a place.",
+                    "fr": "Cette expression introduit ta raison principale d’aimer un lieu.",
+                    "de": "Der Ausdruck leitet deinen Hauptgrund ein, warum du einen Ort magst."
+                  }
+                },
+                {
+                  "id": "tourist-trap",
+                  "answerExplanation": {
+                    "en": "A trap catches you: here, it catches tourists’ money.",
+                    "fr": "Trap veut dire piège : ici, un piège pour l’argent des touristes.",
+                    "de": "Trap bedeutet Falle: hier eine Falle für das Geld der Touristen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "harbour",
+                  "answerExplanation": {
+                    "en": "Boats stay in a harbour.",
+                    "fr": "Les bateaux restent dans un harbour.",
+                    "de": "In einem harbour liegen Boote."
+                  }
+                },
+                {
+                  "id": "viewpoint",
+                  "answerExplanation": {
+                    "en": "View + point: a point with a view.",
+                    "fr": "View (vue) + point : un point avec une vue.",
+                    "de": "View (Aussicht) + point (Punkt): ein Punkt mit Aussicht."
+                  }
+                },
+                {
+                  "id": "side-street",
+                  "answerExplanation": {
+                    "en": "It leads off the main street, to the side.",
+                    "fr": "Elle part de la rue principale, sur le côté (side).",
+                    "de": "Sie geht seitlich (side) von der Hauptstraße ab."
+                  }
+                },
+                {
+                  "id": "entrance-fee",
+                  "answerExplanation": {
+                    "en": "Entrance is the way in; a fee is money you pay.",
+                    "fr": "Entrance est l’entrée ; fee est une somme à payer.",
+                    "de": "Entrance ist der Eingang, fee eine Gebühr."
+                  }
+                },
+                {
+                  "id": "hidden-gem",
+                  "answerExplanation": {
+                    "en": "Hidden comes from hide: few people know the place.",
+                    "fr": "Hidden vient de hide (cacher) : peu de gens connaissent le lieu.",
+                    "de": "Hidden kommt von hide (verstecken): Nur wenige kennen den Ort."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "what-recommend",
+              "context": { "roleId": "local", "text": "So, this is your first time here!" },
+              "roleId": "visitor",
+              "before": "Yes, and I’ve only got one day.",
+              "after": "",
+              "choiceExpressionIds": [
+                "must-see",
+                "what-recommend",
+                "if-you-like",
+                "wouldnt-bother"
+              ],
+              "answerExplanation": {
+                "en": "The visitor needs advice, so she asks a question. The other expressions need more words after them.",
+                "fr": "La visiteuse a besoin d’un conseil, donc elle pose une question. Les autres expressions demandent une suite.",
+                "de": "Die Besucherin braucht einen Rat, also stellt sie eine Frage. Die anderen Ausdrücke brauchen eine Fortsetzung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "must-see",
+              "context": { "roleId": "visitor", "text": "What should I do first?" },
+              "roleId": "local",
+              "before": "",
+              "after": "the cathedral. It’s the most beautiful building in town.",
+              "choiceExpressionIds": ["wouldnt-bother", "if-you-like", "must-see", "tourist-trap"],
+              "answerExplanation": {
+                "en": "The most beautiful building is a reason to go, so he recommends it strongly.",
+                "fr": "Le plus beau bâtiment de la ville est une raison d’y aller, donc il le recommande vivement.",
+                "de": "Das schönste Gebäude der Stadt ist ein Grund hinzugehen, also empfiehlt er es sehr."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "if-you-like",
+              "context": { "roleId": "visitor", "text": "What can I do tomorrow?" },
+              "roleId": "local",
+              "before": "",
+              "after": "old ships, try the museum by the harbour.",
+              "choiceExpressionIds": ["if-you-like", "best-thing", "must-see", "wouldnt-bother"],
+              "answerExplanation": {
+                "en": "The comma and try show the pattern: If you like + interest, try + place.",
+                "fr": "La virgule et try montrent la structure : If you like + centre d’intérêt, try + lieu.",
+                "de": "Das Komma und try zeigen das Muster: If you like + Interesse, try + Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "wouldnt-bother",
+              "context": { "roleId": "visitor", "text": "Should I go to the wax museum?" },
+              "roleId": "local",
+              "before": "No,",
+              "after": "it. It’s expensive and quite boring.",
+              "choiceExpressionIds": ["best-thing", "must-see", "if-you-like", "wouldnt-bother"],
+              "answerExplanation": {
+                "en": "No, expensive and boring show that he advises against it.",
+                "fr": "No, expensive et boring montrent qu’il le déconseille.",
+                "de": "No, expensive und boring zeigen, dass er davon abrät."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "best-thing",
+              "context": { "roleId": "visitor", "text": "Why do you like the park so much?" },
+              "roleId": "local",
+              "before": "",
+              "after": "that it’s never crowded.",
+              "choiceExpressionIds": ["must-see", "best-thing", "wouldnt-bother", "if-you-like"],
+              "answerExplanation": {
+                "en": "He gives his main reason. That + a sentence can follow The best thing about it is.",
+                "fr": "Il donne sa raison principale. That + une phrase peut suivre The best thing about it is.",
+                "de": "Er nennt seinen Hauptgrund. Nach The best thing about it is kann that + ein Satz stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "well-worth",
+              "context": { "roleId": "visitor", "text": "Is the Roman theatre interesting?" },
+              "roleId": "local",
+              "before": "Yes, I take all my friends there.",
+              "after": "",
+              "choiceExpressionIds": ["tourist-trap", "must-see", "well-worth", "what-recommend"],
+              "answerExplanation": {
+                "en": "He takes his friends there, so his opinion is positive.",
+                "fr": "Il y emmène ses amis, donc son avis est positif.",
+                "de": "Er geht mit seinen Freunden dorthin, also ist seine Meinung positiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "tourist-trap",
+              "context": {
+                "roleId": "visitor",
+                "text": "What’s the restaurant on the main square like?"
+              },
+              "roleId": "local",
+              "before": "Don’t eat there. The food is bad and the prices are high.",
+              "after": "",
+              "choiceExpressionIds": ["well-worth", "tourist-trap", "best-thing", "what-recommend"],
+              "answerExplanation": {
+                "en": "Bad food and high prices are typical of a tourist trap.",
+                "fr": "Une mauvaise cuisine et des prix élevés sont typiques d’un piège à touristes.",
+                "de": "Schlechtes Essen und hohe Preise sind typisch für eine Touristenfalle."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "what-recommend",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "would" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "recommend" },
+                { "tokenId": "t5", "text": "for a rainy day?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In the question, would comes before you.",
+                "fr": "Dans la question, would se place avant you.",
+                "de": "In der Frage steht would vor you."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "must-see",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "You" },
+                { "tokenId": "t2", "text": "really" },
+                { "tokenId": "t3", "text": "must see" },
+                { "tokenId": "t4", "text": "the view" },
+                { "tokenId": "t5", "text": "from the bridge." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In this expression, really comes before must.",
+                "fr": "Dans cette expression, really se place avant must.",
+                "de": "In diesem Ausdruck steht really vor must."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "if-you-like",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "If" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "like" },
+                { "tokenId": "t4", "text": "history," },
+                { "tokenId": "t5", "text": "try" },
+                { "tokenId": "t6", "text": "the town walls." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the interest, then the comma, then try + place.",
+                "fr": "D’abord le centre d’intérêt, puis la virgule, puis try + lieu.",
+                "de": "Erst das Interesse, dann das Komma, dann try + Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "wouldnt-bother",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "wouldn’t" },
+                { "tokenId": "t3", "text": "bother" },
+                { "tokenId": "t4", "text": "with" },
+                { "tokenId": "t5", "text": "the bus tour." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Bother is followed by with + the thing you advise against.",
+                "fr": "Bother est suivi de with + la chose que tu déconseilles.",
+                "de": "Nach bother steht with + die Sache, von der du abrätst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "best-thing",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The best" },
+                { "tokenId": "t2", "text": "thing" },
+                { "tokenId": "t3", "text": "about it" },
+                { "tokenId": "t4", "text": "is" },
+                { "tokenId": "t5", "text": "the live music." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "About it follows thing, and the reason comes after is.",
+                "fr": "About it suit thing, et la raison vient après is.",
+                "de": "About it folgt auf thing, und der Grund steht nach is."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "well-worth",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "a long walk," },
+                { "tokenId": "t3", "text": "but" },
+                { "tokenId": "t4", "text": "it’s" },
+                { "tokenId": "t5", "text": "well worth" },
+                { "tokenId": "t6", "text": "a visit." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the problem, then but and the recommendation.",
+                "fr": "D’abord l’inconvénient, puis but et la recommandation.",
+                "de": "Erst der Nachteil, dann but und die Empfehlung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "tourist-trap",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The market" },
+                { "tokenId": "t2", "text": "is fun," },
+                { "tokenId": "t3", "text": "but" },
+                { "tokenId": "t4", "text": "it’s" },
+                { "tokenId": "t5", "text": "a bit of" },
+                { "tokenId": "t6", "text": "a tourist trap." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "A bit of comes before a + noun.",
+                "fr": "A bit of se place avant a + nom.",
+                "de": "A bit of steht vor a + Nomen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "what-recommend",
+              "context": {
+                "roleId": "local",
+                "text": "Welcome to our town! How long are you here for?"
+              },
+              "roleId": "visitor",
+              "options": [
+                { "optionId": "o1", "text": "It’s well worth a visit." },
+                { "optionId": "o2", "text": "Just for the weekend. What would you recommend?" },
+                { "optionId": "o3", "text": "I wouldn’t bother with the castle." },
+                { "optionId": "o4", "text": "The best thing about it is the view." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She says how long she is staying, then asks for advice.",
+                "fr": "Elle dit combien de temps elle reste, puis demande un conseil.",
+                "de": "Sie sagt, wie lange sie bleibt, und bittet dann um Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "must-see",
+              "context": {
+                "roleId": "visitor",
+                "text": "It’s my first day. Where should I start?"
+              },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "You really must see the old town. Start there." },
+                { "optionId": "o2", "text": "What would you recommend?" },
+                { "optionId": "o3", "text": "No, there’s no entrance fee." },
+                { "optionId": "o4", "text": "It closed at five yesterday." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Where should I start? asks for a place, and the old town is one.",
+                "fr": "Where should I start? demande un lieu, et la vieille ville en est un.",
+                "de": "Where should I start? fragt nach einem Ort, und die Altstadt ist einer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "if-you-like",
+              "context": {
+                "roleId": "visitor",
+                "text": "I love old trains. Is there anything for me here?"
+              },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "If you like flowers, try the park." },
+                { "optionId": "o2", "text": "The last train leaves at ten." },
+                { "optionId": "o3", "text": "What would you recommend?" },
+                { "optionId": "o4", "text": "If you like trains, try the railway museum." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The advice must fit her interest: old trains.",
+                "fr": "Le conseil doit correspondre à ce qu’elle aime : les vieux trains.",
+                "de": "Der Rat muss zu ihrem Interesse passen: alte Züge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "wouldnt-bother",
+              "context": { "roleId": "visitor", "text": "Is the zoo any good?" },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it’s really boring." },
+                { "optionId": "o2", "text": "I’d love to, thanks." },
+                { "optionId": "o3", "text": "Not really. I wouldn’t bother with it." },
+                { "optionId": "o4", "text": "Not really. You must see it." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Not really and I wouldn’t bother with it are both negative, so they go together.",
+                "fr": "Not really et I wouldn’t bother with it sont tous les deux négatifs, donc ils vont ensemble.",
+                "de": "Not really und I wouldn’t bother with it sind beide negativ, also passen sie zusammen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "best-thing",
+              "context": { "roleId": "visitor", "text": "What’s so special about the beach café?" },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "It’s behind the station." },
+                { "optionId": "o2", "text": "The best thing about it is the homemade cake." },
+                { "optionId": "o3", "text": "Yes, I’d like a coffee, please." },
+                { "optionId": "o4", "text": "What would you recommend?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "What’s so special …? asks for a reason: the cake.",
+                "fr": "What’s so special …? demande une raison : le gâteau.",
+                "de": "What’s so special …? fragt nach einem Grund: dem Kuchen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "well-worth",
+              "context": {
+                "roleId": "visitor",
+                "text": "Should I go to the lighthouse, or is it boring?"
+              },
+              "roleId": "local",
+              "options": [
+                { "optionId": "o1", "text": "Do go. It’s really boring." },
+                { "optionId": "o2", "text": "It’s a quarter past two." },
+                { "optionId": "o3", "text": "Don’t go. You must see it." },
+                { "optionId": "o4", "text": "Do go. It’s well worth a visit." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Do go is a recommendation, so a positive reason follows.",
+                "fr": "Do go est une recommandation, donc une raison positive suit.",
+                "de": "Do go ist eine Empfehlung, also folgt ein positiver Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "tourist-trap",
+              "context": { "roleId": "visitor", "text": "Why don’t you like the market?" },
+              "roleId": "local",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "It’s a bit of a tourist trap. Everything costs too much."
+                },
+                { "optionId": "o2", "text": "It’s well worth a visit. I love it." },
+                { "optionId": "o3", "text": "The best thing about it is the cheese." },
+                { "optionId": "o4", "text": "Try the market on Saturday." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The question asks for a negative reason: the high prices.",
+                "fr": "La question demande une raison négative : les prix élevés.",
+                "de": "Die Frage verlangt einen negativen Grund: die hohen Preise."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into English. The first letters help you.",
+            "fr": "Traduis chaque mot en anglais. Les premières lettres t’aident.",
+            "de": "Übersetze jedes Wort ins Englische. Die Anfangsbuchstaben helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-harbour",
+              "wordId": "harbour",
+              "prompt": { "fr": "port (h…)", "de": "Hafen (h…)" },
+              "accepted": {
+                "answers": [
+                  "harbour",
+                  "harbor",
+                  "a harbour",
+                  "the harbour",
+                  "a harbor",
+                  "the harbor"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Harbour is the British spelling; harbor is American.",
+                "fr": "Harbour est l’orthographe britannique ; harbor est américain.",
+                "de": "Harbour ist die britische Schreibweise, harbor die amerikanische."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-viewpoint",
+              "wordId": "viewpoint",
+              "prompt": {
+                "fr": "point de vue, d’où l’on voit le paysage (v…)",
+                "de": "Aussichtspunkt (v…)"
+              },
+              "accepted": {
+                "answers": [
+                  "viewpoint",
+                  "a viewpoint",
+                  "the viewpoint",
+                  "vantage point",
+                  "a vantage point",
+                  "viewing point",
+                  "a viewing point"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Viewpoint is written as one word.",
+                "fr": "Viewpoint s’écrit en un seul mot.",
+                "de": "Viewpoint schreibt man als ein Wort."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-side-street",
+              "wordId": "side-street",
+              "prompt": { "fr": "rue transversale (si… st…)", "de": "Seitenstraße (si… st…)" },
+              "accepted": {
+                "answers": ["side street", "side-street", "a side street", "the side street"]
+              },
+              "answerExplanation": {
+                "en": "Side + street: a street to the side of the main one.",
+                "fr": "Side (côté) + street : une rue à côté de la rue principale.",
+                "de": "Side (Seite) + street: eine Straße neben der Hauptstraße."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-entrance-fee",
+              "wordId": "entrance-fee",
+              "prompt": { "fr": "prix d’entrée (e… f…)", "de": "Eintrittspreis (e… f…)" },
+              "accepted": {
+                "answers": [
+                  "entrance fee",
+                  "an entrance fee",
+                  "the entrance fee",
+                  "entry fee",
+                  "an entry fee",
+                  "the entry fee"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Entrance fee; entry fee is also correct.",
+                "fr": "Entrance fee ; entry fee est aussi correct.",
+                "de": "Entrance fee; entry fee ist auch richtig."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-hidden-gem",
+              "wordId": "hidden-gem",
+              "prompt": {
+                "fr": "trésor caché, lieu peu connu (h… g…)",
+                "de": "Geheimtipp, wenig bekannter Ort (h… g…)"
+              },
+              "accepted": { "answers": ["hidden gem", "a hidden gem", "the hidden gem"] },
+              "answerExplanation": {
+                "en": "Hidden + gem: a precious place that few people know.",
+                "fr": "Hidden (caché) + gem (pierre précieuse) : un lieu précieux et peu connu.",
+                "de": "Hidden (versteckt) + gem (Edelstein): ein wertvoller, wenig bekannter Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "must-see",
+              "context": {
+                "roleId": "visitor",
+                "text": "I’ve only got one hour. Where should I go?"
+              },
+              "roleId": "local",
+              "tokens": [
+                { "tokenId": "t1", "text": "to see" },
+                { "tokenId": "t2", "text": "You really" },
+                { "tokenId": "t3", "text": "the cathedral." },
+                { "tokenId": "t4", "text": "must" },
+                { "tokenId": "t5", "text": "seeing" },
+                { "tokenId": "t6", "text": "see" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t2", "t4", "t6", "t3"]],
+              "answerExplanation": {
+                "en": "After must, the verb has no to and no -ing: must see.",
+                "fr": "Après must, le verbe n’a ni to ni -ing : must see.",
+                "de": "Nach must steht das Verb ohne to und ohne -ing: must see."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "wouldnt-bother",
+              "context": { "roleId": "visitor", "text": "What do you think of the boat trip?" },
+              "roleId": "local",
+              "tokens": [
+                { "tokenId": "t1", "text": "bother with" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "bothering with" },
+                { "tokenId": "t4", "text": "the boat trip." },
+                { "tokenId": "t5", "text": "wouldn’t" },
+                { "tokenId": "t6", "text": "bother for" }
+              ],
+              "distractorTokenIds": ["t3", "t6"],
+              "acceptedOrders": [["t2", "t5", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "Wouldn’t + bother without -ing, then with, not for.",
+                "fr": "Wouldn’t + bother sans -ing, puis with, pas for.",
+                "de": "Wouldn’t + bother ohne -ing, dann with, nicht for."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "if-you-like",
+              "context": { "roleId": "visitor", "text": "Where can I hear some good music?" },
+              "roleId": "local",
+              "tokens": [
+                { "tokenId": "t1", "text": "try" },
+                { "tokenId": "t2", "text": "likes jazz," },
+                { "tokenId": "t3", "text": "If you" },
+                { "tokenId": "t4", "text": "the Blue Door Club." },
+                { "tokenId": "t5", "text": "like jazz," },
+                { "tokenId": "t6", "text": "trying" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t3", "t5", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "You like has no -s, and the advice uses the imperative try.",
+                "fr": "You like ne prend pas de -s, et le conseil est à l’impératif : try.",
+                "de": "You like hat kein -s, und der Rat steht im Imperativ: try."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "well-worth",
+              "context": { "roleId": "visitor", "text": "Is the lighthouse interesting?" },
+              "roleId": "local",
+              "tokens": [
+                { "tokenId": "t1", "text": "to visit." },
+                { "tokenId": "t2", "text": "well worth" },
+                { "tokenId": "t3", "text": "good worth" },
+                { "tokenId": "t4", "text": "a visit." },
+                { "tokenId": "t5", "text": "Yes, it’s" }
+              ],
+              "distractorTokenIds": ["t1", "t3"],
+              "acceptedOrders": [["t5", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "We say well worth, not good worth, and a noun follows: a visit.",
+                "fr": "On dit well worth, pas good worth, et un nom suit : a visit.",
+                "de": "Man sagt well worth, nicht good worth, und danach steht ein Nomen: a visit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 252,
+          "timeLimitS": 378,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "local",
+                  "before": "Hi! Is this your first time in the city?",
+                  "translation": {
+                    "fr": "Salut ! C’est la première fois que tu viens dans cette ville ?",
+                    "de": "Hallo! Bist du zum ersten Mal in der Stadt?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "visitor",
+                  "before": "Yes, and I’m leaving on Monday.",
+                  "translation": {
+                    "fr": "Oui, et je pars lundi. Qu’est-ce que tu me conseilles ?",
+                    "de": "Ja, und ich reise am Montag ab. Was würdest du empfehlen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "what-recommend",
+                    "accepted": {
+                      "answers": [
+                        "What would you recommend",
+                        "What would you recommend?",
+                        "What would you recommend ?"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for advice: What would you recommend?",
+                      "fr": "Elle demande un conseil : What would you recommend?",
+                      "de": "Sie bittet um Rat: What would you recommend?"
+                    }
+                  },
+                  "after": "? (would, recommend)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "local",
+                  "before": "First of all,",
+                  "translation": {
+                    "fr": "Tout d’abord, tu dois absolument voir le vieux pont.",
+                    "de": "Zuallererst musst du unbedingt die alte Brücke sehen."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "must-see",
+                    "accepted": { "answers": ["you really must see", "you must really see"] },
+                    "answerExplanation": {
+                      "en": "A strong recommendation: you really must see + place.",
+                      "fr": "Une forte recommandation : you really must see + lieu.",
+                      "de": "Eine starke Empfehlung: you really must see + Ort."
+                    }
+                  },
+                  "after": "the old bridge. (really, must, see)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "visitor",
+                  "before": "OK. And what can I do if it rains?",
+                  "translation": {
+                    "fr": "D’accord. Et qu’est-ce que je peux faire s’il pleut ?",
+                    "de": "Okay. Und was kann ich machen, wenn es regnet?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "local",
+                  "before": "",
+                  "translation": {
+                    "fr": "Si tu aimes l’histoire, essaie le musée de la ville.",
+                    "de": "Wenn du Geschichte magst, probier das Stadtmuseum."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "if-you-like",
+                    "accepted": { "answers": ["If you like"] },
+                    "answerExplanation": {
+                      "en": "If you like + interest, try + place.",
+                      "fr": "If you like + centre d’intérêt, try + lieu.",
+                      "de": "If you like + Interesse, try + Ort."
+                    }
+                  },
+                  "after": "history, try the city museum. (if, like)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "visitor",
+                  "before": "What’s so good about that museum?",
+                  "translation": {
+                    "fr": "Qu’est-ce qu’il a de si bien, ce musée ?",
+                    "de": "Was ist an dem Museum so gut?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "local",
+                  "before": "",
+                  "translation": {
+                    "fr": "Le mieux, c’est la collection de cartes anciennes.",
+                    "de": "Das Beste daran ist die Sammlung alter Karten."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "best-thing",
+                    "accepted": { "answers": ["The best thing about it is"] },
+                    "answerExplanation": {
+                      "en": "He gives his main reason: The best thing about it is + noun.",
+                      "fr": "Il donne sa raison principale : The best thing about it is + nom.",
+                      "de": "Er nennt seinen Hauptgrund: The best thing about it is + Nomen."
+                    }
+                  },
+                  "after": "the collection of old maps. (best thing, about it)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "visitor",
+                  "before": "Great. And should I go on the big wheel?",
+                  "translation": {
+                    "fr": "Super. Et est-ce que je devrais faire un tour de grande roue ?",
+                    "de": "Super. Und soll ich mit dem Riesenrad fahren?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "local",
+                  "before": "Honestly,",
+                  "translation": {
+                    "fr": "Franchement, à ta place, je ne perdrais pas mon temps avec ça.",
+                    "de": "Ehrlich gesagt würde ich mir das sparen."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "wouldnt-bother",
+                    "accepted": {
+                      "answers": [
+                        "I wouldn’t bother with",
+                        "I wouldn't bother with",
+                        "I would not bother with",
+                        "I’d not bother with"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He advises against it: I wouldn’t bother with + thing.",
+                      "fr": "Il le déconseille : I wouldn’t bother with + chose.",
+                      "de": "Er rät davon ab: I wouldn’t bother with + Sache."
+                    }
+                  },
+                  "after": "that. (would, not, bother)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "visitor",
+                  "before": "Really? Why not?",
+                  "translation": {
+                    "fr": "Ah bon ? Pourquoi pas ?",
+                    "de": "Wirklich? Warum nicht?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "local",
+                  "before": "The queues are long and the tickets cost a lot.",
+                  "translation": {
+                    "fr": "Les files d’attente sont longues et les billets coûtent cher. C’est un peu un piège à touristes.",
+                    "de": "Die Schlangen sind lang und die Karten kosten viel. Das ist ein bisschen eine Touristenfalle."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "tourist-trap",
+                    "accepted": {
+                      "answers": [
+                        "It’s a bit of a tourist trap",
+                        "It's a bit of a tourist trap",
+                        "It is a bit of a tourist trap",
+                        "It’s a bit of a tourist trap.",
+                        "It's a bit of a tourist trap.",
+                        "It is a bit of a tourist trap."
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A bit of a + noun softens the criticism: a bit of a tourist trap.",
+                      "fr": "A bit of a + nom adoucit la critique : a bit of a tourist trap.",
+                      "de": "A bit of a + Nomen macht die Kritik milder: a bit of a tourist trap."
+                    }
+                  },
+                  "after": ". (it, a bit of, trap)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "visitor",
+                  "before": "Thanks for telling me. And what about the island?",
+                  "translation": {
+                    "fr": "Merci de me le dire. Et l’île ?",
+                    "de": "Danke, dass du mir das sagst. Und was ist mit der Insel?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "local",
+                  "before": "Oh yes, take the ferry on Sunday.",
+                  "translation": {
+                    "fr": "Ah oui, prends le ferry dimanche. Ça vaut vraiment la visite.",
+                    "de": "Oh ja, nimm am Sonntag die Fähre. Ein Besuch lohnt sich wirklich."
+                  },
+                  "gap": {
+                    "gapId": "gap-13",
+                    "expressionId": "well-worth",
+                    "accepted": {
+                      "answers": [
+                        "It’s well worth a visit",
+                        "It's well worth a visit",
+                        "It is well worth a visit",
+                        "It’s well worth a visit.",
+                        "It's well worth a visit.",
+                        "It is well worth a visit."
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He recommends the island: It’s well worth a visit.",
+                      "fr": "Il recommande l’île : It’s well worth a visit.",
+                      "de": "Er empfiehlt die Insel: It’s well worth a visit."
+                    }
+                  },
+                  "after": ". (it, well, a visit)"
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "visitor",
+                  "before": "Brilliant, I’ll do that. Thank you!",
+                  "translation": {
+                    "fr": "Génial, je vais faire ça. Merci !",
+                    "de": "Super, das mache ich. Danke!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

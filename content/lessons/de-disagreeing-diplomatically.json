@@ -1,0 +1,1526 @@
+{
+  "schemaVersion": 2,
+  "id": "de-disagreeing-diplomatically",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Diplomatisch widersprechen",
+  "objective": {
+    "en": "Disagree politely and factually in a work discussion without showing the other person up.",
+    "fr": "Exprimer un désaccord de façon polie et factuelle dans une discussion professionnelle, sans humilier l’autre.",
+    "de": "In einer beruflichen Diskussion sachlich und höflich widersprechen, ohne das Gegenüber bloßzustellen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:34:08.777Z",
+    "inputHashes": {
+      "outline": "f310817abd67e2673ab65823ee8e80651401c4fdc8e0c3edab291f6bb1308321",
+      "brief": "7395f2aca35e9708c72e6d303bfbf82b4df64fb97ea1e72660895833e7fa9ee3"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["standpunkt", "gegenueber", "unterstellung", "sachlich", "blossstellen"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "standpunkt-verstehen",
+                "verkuerzt",
+                "differenzierter",
+                "bedingt",
+                "frage-mich",
+                "verstaendnis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "leiterin",
+                  "text": "Herr Brandt, ein Umzug an den Stadtrand löst alle unsere Platzprobleme.",
+                  "translation": {
+                    "en": "Mr Brandt, a move to the outskirts will solve all our space problems.",
+                    "fr": "Monsieur Brandt, un déménagement en périphérie résoudra tous nos problèmes de place."
+                  },
+                  "note": {
+                    "en": "A sweeping claim: the word alle invites an objection.",
+                    "fr": "Une affirmation très générale : le mot alle appelle une objection.",
+                    "de": "Eine pauschale Aussage: Das Wort alle lädt zum Widerspruch ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "projektleiter",
+                  "text": "Das sehe ich etwas differenzierter. Mehr Platz hätten wir, aber viele im Team wären deutlich länger unterwegs.",
+                  "translation": {
+                    "en": "I take a slightly more nuanced view of that. We would have more space, but many in the team would have a much longer journey.",
+                    "fr": "J’ai un avis un peu plus nuancé là-dessus. Nous aurions plus de place, mais beaucoup dans l’équipe auraient un trajet nettement plus long."
+                  },
+                  "note": {
+                    "en": "He grants what is right (more space) before naming the drawback.",
+                    "fr": "Il admet ce qui est juste (plus de place) avant de nommer l’inconvénient.",
+                    "de": "Er räumt ein, was stimmt (mehr Platz), und nennt dann den Nachteil."
+                  },
+                  "expressionIds": ["differenzierter"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "leiterin",
+                  "text": "Bei allem Verständnis für lange Arbeitswege: Die Miete hier können wir uns kaum noch leisten.",
+                  "translation": {
+                    "en": "While I fully understand the issue of long commutes, we can hardly afford the rent here any more.",
+                    "fr": "Même si je comprends tout à fait le problème des longs trajets, nous ne pouvons presque plus payer le loyer ici."
+                  },
+                  "note": {
+                    "en": "She takes up his concern first; the colon introduces her objection.",
+                    "fr": "Elle reprend d’abord son souci ; les deux-points introduisent son objection.",
+                    "de": "Sie greift zuerst seine Sorge auf; der Doppelpunkt leitet ihren Einwand ein."
+                  },
+                  "expressionIds": ["verstaendnis"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "projektleiter",
+                  "text": "Ich verstehe Ihren Standpunkt, gebe aber zu bedenken, dass auch ein Umzug hohe Kosten verursacht.",
+                  "translation": {
+                    "en": "I understand your position, but I would point out that a move is expensive too.",
+                    "fr": "Je comprends votre point de vue, mais je vous ferais remarquer qu’un déménagement coûte cher aussi."
+                  },
+                  "note": {
+                    "en": "Zu bedenken geben presents the objection as something to think about, not as a correction.",
+                    "fr": "Zu bedenken geben présente l’objection comme un point à considérer, pas comme une correction.",
+                    "de": "Zu bedenken geben stellt den Einwand als Denkanstoß dar, nicht als Korrektur."
+                  },
+                  "expressionIds": ["standpunkt-verstehen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "leiterin",
+                  "text": "Dem kann ich nur bedingt zustimmen. Diese Kosten fallen nur einmal an, die Miete zahlen wir jeden Monat.",
+                  "translation": {
+                    "en": "I can only agree with that up to a point. Those costs arise only once, whereas we pay the rent every month.",
+                    "fr": "Je ne peux approuver cela que dans une certaine mesure. Ces coûts ne surviennent qu’une fois, alors que nous payons le loyer tous les mois."
+                  },
+                  "note": {
+                    "en": "The reservation is followed straight away by a reason.",
+                    "fr": "La réserve est tout de suite suivie d’une raison.",
+                    "de": "Auf die Einschränkung folgt sofort eine Begründung."
+                  },
+                  "expressionIds": ["bedingt"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "projektleiter",
+                  "text": "Das stimmt. Ich frage mich allerdings, ob wir die Fläche überhaupt noch brauchen, wenn so viele zu Hause arbeiten.",
+                  "translation": {
+                    "en": "That’s true. I do wonder, though, whether we still need the space at all when so many people work from home.",
+                    "fr": "C’est vrai. Je me demande toutefois si nous avons encore besoin de cette surface, quand tant de gens travaillent chez eux."
+                  },
+                  "note": {
+                    "en": "The doubt sounds like an open question and leaves her room to answer.",
+                    "fr": "Le doute sonne comme une question ouverte et lui laisse la place de répondre.",
+                    "de": "Der Zweifel klingt wie eine offene Frage und lässt ihr Raum für eine Antwort."
+                  },
+                  "expressionIds": ["frage-mich"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "leiterin",
+                  "text": "Sie meinen also, wir sollten einfach alle ins Homeoffice schicken?",
+                  "translation": {
+                    "en": "So you mean we should simply send everyone to work from home?",
+                    "fr": "Vous voulez donc dire que nous devrions simplement mettre tout le monde en télétravail ?"
+                  },
+                  "note": {
+                    "en": "She sums up his idea too simply; einfach alle exaggerates it.",
+                    "fr": "Elle résume son idée trop simplement ; einfach alle l’exagère.",
+                    "de": "Sie fasst seine Idee zu einfach zusammen; einfach alle übertreibt sie."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "projektleiter",
+                  "text": "Das halte ich für etwas verkürzt. Mir geht es um eine kleinere Fläche, nicht um die Abschaffung des Büros.",
+                  "translation": {
+                    "en": "I think that’s a bit of an oversimplification. What I have in mind is a smaller space, not getting rid of the office.",
+                    "fr": "Je trouve cela un peu réducteur. Je pense à une surface plus petite, pas à la suppression du bureau."
+                  },
+                  "note": {
+                    "en": "He corrects the summary without accusing her of anything.",
+                    "fr": "Il corrige le résumé sans rien lui reprocher.",
+                    "de": "Er korrigiert die Zusammenfassung, ohne ihr etwas vorzuwerfen."
+                  },
+                  "expressionIds": ["verkuerzt"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "leiterin",
+                  "text": "Einverstanden, das ist ein wichtiger Unterschied. Können Sie beide Varianten bis Montag durchrechnen?",
+                  "translation": {
+                    "en": "Agreed, that is an important difference. Can you work out the figures for both options by Monday?",
+                    "fr": "D’accord, c’est une différence importante. Pouvez-vous chiffrer les deux variantes d’ici lundi ?"
+                  },
+                  "note": {
+                    "en": "Polite disagreement leads to a next step instead of a quarrel.",
+                    "fr": "Un désaccord poli mène à une étape suivante, pas à une dispute.",
+                    "de": "Höflicher Widerspruch führt zu einem nächsten Schritt statt zu einem Streit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "projektleiter",
+                  "text": "Gern. Dann haben wir eine sachliche Grundlage für die Entscheidung.",
+                  "translation": {
+                    "en": "Gladly. Then we’ll have an objective basis for the decision.",
+                    "fr": "Volontiers. Nous aurons alors une base objective pour la décision."
+                  },
+                  "note": {
+                    "en": "Sachlich: based on facts, not on personal feelings.",
+                    "fr": "Sachlich : fondé sur les faits, pas sur les sentiments personnels.",
+                    "de": "Sachlich: auf Fakten gestützt, nicht auf persönliche Gefühle."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "standpunkt-verstehen",
+                  "answerExplanation": {
+                    "en": "Zu bedenken geben means to raise a point the other person should consider.",
+                    "fr": "Zu bedenken geben signifie soulever un point que l’autre devrait prendre en compte.",
+                    "de": "Zu bedenken geben heißt, einen Punkt zu nennen, den das Gegenüber berücksichtigen sollte."
+                  }
+                },
+                {
+                  "id": "verkuerzt",
+                  "answerExplanation": {
+                    "en": "Verkürzt literally means shortened: something important is missing from the claim.",
+                    "fr": "Verkürzt signifie littéralement raccourci : il manque quelque chose d’important à l’affirmation.",
+                    "de": "Verkürzt heißt wörtlich kürzer gemacht: In der Aussage fehlt etwas Wichtiges."
+                  }
+                },
+                {
+                  "id": "differenzierter",
+                  "answerExplanation": {
+                    "en": "Differenziert means making distinctions; the comparative with etwas sounds modest.",
+                    "fr": "Differenziert signifie qui fait des distinctions ; le comparatif avec etwas sonne modeste.",
+                    "de": "Differenziert heißt, Unterschiede zu machen; der Komparativ mit etwas klingt zurückhaltend."
+                  }
+                },
+                {
+                  "id": "bedingt",
+                  "answerExplanation": {
+                    "en": "Nur bedingt limits the agreement: you agree with reservations.",
+                    "fr": "Nur bedingt limite l’accord : tu es d’accord avec des réserves.",
+                    "de": "Nur bedingt schränkt die Zustimmung ein: Du stimmst mit Vorbehalten zu."
+                  }
+                },
+                {
+                  "id": "frage-mich",
+                  "answerExplanation": {
+                    "en": "Sich fragen, ob expresses a doubt; allerdings marks the contrast.",
+                    "fr": "Sich fragen, ob exprime un doute ; allerdings marque l’opposition.",
+                    "de": "Sich fragen, ob drückt einen Zweifel aus; allerdings markiert den Gegensatz."
+                  }
+                },
+                {
+                  "id": "verstaendnis",
+                  "answerExplanation": {
+                    "en": "Bei allem + noun concedes something before the objection follows.",
+                    "fr": "Bei allem + nom concède quelque chose avant l’objection.",
+                    "de": "Bei allem + Nomen räumt etwas ein, bevor der Einwand folgt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "standpunkt",
+                  "answerExplanation": {
+                    "en": "Der Standpunkt is the opinion somebody holds on an issue.",
+                    "fr": "Der Standpunkt est l’opinion que quelqu’un défend sur une question.",
+                    "de": "Der Standpunkt ist die Meinung, die jemand zu einer Frage hat."
+                  }
+                },
+                {
+                  "id": "gegenueber",
+                  "answerExplanation": {
+                    "en": "Das Gegenüber is the person facing you in a conversation.",
+                    "fr": "Das Gegenüber est la personne en face de toi dans une conversation.",
+                    "de": "Das Gegenüber ist die Person, mit der du sprichst."
+                  }
+                },
+                {
+                  "id": "unterstellung",
+                  "answerExplanation": {
+                    "en": "Die Unterstellung comes from jemandem etwas unterstellen: to accuse somebody of something without proof.",
+                    "fr": "Die Unterstellung vient de jemandem etwas unterstellen : prêter à quelqu’un une intention ou une faute sans preuve.",
+                    "de": "Die Unterstellung kommt von jemandem etwas unterstellen: etwas ohne Beweis über jemanden behaupten."
+                  }
+                },
+                {
+                  "id": "sachlich",
+                  "answerExplanation": {
+                    "en": "Sachlich comes from die Sache: the matter counts, not the person.",
+                    "fr": "Sachlich vient de die Sache : c’est le sujet qui compte, pas la personne.",
+                    "de": "Sachlich kommt von die Sache: Es zählt das Thema, nicht die Person."
+                  }
+                },
+                {
+                  "id": "blossstellen",
+                  "answerExplanation": {
+                    "en": "Bloßstellen: to embarrass somebody in front of others.",
+                    "fr": "Bloßstellen : mettre quelqu’un dans l’embarras devant les autres.",
+                    "de": "Bloßstellen: jemanden vor anderen blamieren."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["standpunkt", "gegenueber", "unterstellung"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "differenzierter",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Die Umfrage zeigt doch klar, dass alle zufrieden sind."
+              },
+              "roleId": "projektleiter",
+              "before": "",
+              "after": "Zufrieden sind vor allem die, die schon lange dabei sind.",
+              "choiceExpressionIds": [
+                "standpunkt-verstehen",
+                "differenzierter",
+                "frage-mich",
+                "verstaendnis"
+              ],
+              "answerExplanation": {
+                "en": "A new main clause follows, so the gap needs a complete sentence. He then makes the distinction he announced.",
+                "fr": "Une nouvelle phrase principale suit : il faut donc une phrase complète. Il donne ensuite la nuance annoncée.",
+                "de": "Es folgt ein neuer Hauptsatz, also braucht die Lücke einen vollständigen Satz. Danach nennt er den angekündigten Unterschied."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "verstaendnis",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Das Team braucht nach diesem Jahr dringend eine Pause."
+              },
+              "roleId": "leiterin",
+              "before": "",
+              "after": "den Wunsch nach Ruhe: Der Termin mit dem Kunden steht fest.",
+              "choiceExpressionIds": [
+                "bedingt",
+                "frage-mich",
+                "verstaendnis",
+                "standpunkt-verstehen"
+              ],
+              "answerExplanation": {
+                "en": "Only a noun phrase in the accusative follows before the colon: für den Wunsch.",
+                "fr": "Avant les deux-points, il n’y a qu’un groupe nominal à l’accusatif : für den Wunsch.",
+                "de": "Vor dem Doppelpunkt steht nur eine Nominalgruppe im Akkusativ: für den Wunsch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "standpunkt-verstehen",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Wir sollten die Schulung streichen, sie kostet zu viel."
+              },
+              "roleId": "projektleiter",
+              "before": "",
+              "after": "Fehler durch mangelndes Wissen noch teurer sind.",
+              "choiceExpressionIds": [
+                "standpunkt-verstehen",
+                "verkuerzt",
+                "verstaendnis",
+                "differenzierter"
+              ],
+              "answerExplanation": {
+                "en": "The verb sind is at the end, so a dass clause is needed.",
+                "fr": "Le verbe sind est à la fin : il faut donc une subordonnée avec dass.",
+                "de": "Das Verb sind steht am Ende, also braucht man einen dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "frage-mich",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Mit der neuen Software sparen wir ab sofort Zeit."
+              },
+              "roleId": "leiterin",
+              "before": "Das klingt gut.",
+              "after": "die Einarbeitung nicht länger dauert als geplant.",
+              "choiceExpressionIds": ["verkuerzt", "bedingt", "verstaendnis", "frage-mich"],
+              "answerExplanation": {
+                "en": "A subordinate clause with the verb after its subject and adverbs follows: ob introduces her doubt.",
+                "fr": "Une subordonnée suit, avec le verbe après le sujet et les adverbes : ob introduit son doute.",
+                "de": "Es folgt ein Nebensatz, in dem das Verb nicht an zweiter Stelle steht: ob leitet ihren Zweifel ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "bedingt",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Die Verzögerung liegt allein am Lieferanten."
+              },
+              "roleId": "leiterin",
+              "before": "",
+              "after": "Auch wir haben die Unterlagen zu spät geschickt.",
+              "choiceExpressionIds": [
+                "verstaendnis",
+                "standpunkt-verstehen",
+                "bedingt",
+                "frage-mich"
+              ],
+              "answerExplanation": {
+                "en": "She agrees only in part: the supplier shares the blame with them. A complete sentence is needed.",
+                "fr": "Elle n’est d’accord qu’en partie : le fournisseur partage la faute avec eux. Il faut une phrase complète.",
+                "de": "Sie stimmt nur zum Teil zu: Der Lieferant ist nicht allein schuld. Gebraucht wird ein vollständiger Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "verkuerzt",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Kurz gesagt: Ihr Team will keine Veränderung."
+              },
+              "roleId": "projektleiter",
+              "before": "",
+              "after": "Wir wollen Veränderung, aber in kleineren Schritten.",
+              "choiceExpressionIds": [
+                "frage-mich",
+                "verkuerzt",
+                "standpunkt-verstehen",
+                "verstaendnis"
+              ],
+              "answerExplanation": {
+                "en": "Her summary leaves out something important, and a complete sentence is needed before the new main clause.",
+                "fr": "Son résumé oublie quelque chose d’important, et il faut une phrase complète avant la nouvelle phrase principale.",
+                "de": "In ihrer Zusammenfassung fehlt etwas Wichtiges, und vor dem neuen Hauptsatz braucht man einen vollständigen Satz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "verkuerzt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "halte" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "für etwas" },
+                { "tokenId": "t5", "text": "verkürzt," },
+                { "tokenId": "t6", "text": "Frau Seidel." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Das comes first, the verb second, then the subject: etwas für … halten.",
+                "fr": "Das est en tête, le verbe en deuxième position, puis le sujet : etwas für … halten.",
+                "de": "Das steht am Anfang, das Verb auf Position 2, dann das Subjekt: etwas für … halten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "differenzierter",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "sehe" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "etwas differenzierter," },
+                { "tokenId": "t5", "text": "denn" },
+                { "tokenId": "t6", "text": "jede Abteilung" },
+                { "tokenId": "t7", "text": "arbeitet anders." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The reason follows with denn, which keeps main clause word order.",
+                "fr": "La raison suit avec denn, qui garde l’ordre de la phrase principale.",
+                "de": "Die Begründung folgt mit denn; danach bleibt die Hauptsatzstellung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "bedingt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dem" },
+                { "tokenId": "t2", "text": "kann" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "nur bedingt" },
+                { "tokenId": "t5", "text": "zustimmen," },
+                { "tokenId": "t6", "text": "weil" },
+                { "tokenId": "t7", "text": "wichtige Zahlen" },
+                { "tokenId": "t8", "text": "fehlen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The infinitive zustimmen closes the main clause; after weil the verb goes to the end.",
+                "fr": "L’infinitif zustimmen termine la principale ; après weil, le verbe va à la fin.",
+                "de": "Der Infinitiv zustimmen schließt den Hauptsatz; nach weil steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "frage-mich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "frage" },
+                { "tokenId": "t3", "text": "mich" },
+                { "tokenId": "t4", "text": "allerdings," },
+                { "tokenId": "t5", "text": "ob" },
+                { "tokenId": "t6", "text": "der Zeitplan" },
+                { "tokenId": "t7", "text": "realistisch" },
+                { "tokenId": "t8", "text": "ist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Allerdings follows mich; in the ob clause the verb ist comes last.",
+                "fr": "Allerdings suit mich ; dans la subordonnée avec ob, le verbe ist est à la fin.",
+                "de": "Allerdings folgt auf mich; im ob-Satz steht das Verb ist am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "verstaendnis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bei allem" },
+                { "tokenId": "t2", "text": "Verständnis" },
+                { "tokenId": "t3", "text": "für" },
+                { "tokenId": "t4", "text": "Ihren Ärger:" },
+                { "tokenId": "t5", "text": "So" },
+                { "tokenId": "t6", "text": "kommen" },
+                { "tokenId": "t7", "text": "wir" },
+                { "tokenId": "t8", "text": "nicht weiter." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "First the concession up to the colon, then the objection as a main clause.",
+                "fr": "D’abord la concession jusqu’aux deux-points, puis l’objection en phrase principale.",
+                "de": "Zuerst das Zugeständnis bis zum Doppelpunkt, dann der Einwand als Hauptsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "standpunkt-verstehen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich verstehe" },
+                { "tokenId": "t2", "text": "Ihren Standpunkt," },
+                { "tokenId": "t3", "text": "gebe aber" },
+                { "tokenId": "t4", "text": "zu bedenken," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "uns die Zeit" },
+                { "tokenId": "t7", "text": "fehlt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ich is the subject of both verstehe and gebe, so it is not repeated.",
+                "fr": "Ich est le sujet de verstehe et de gebe : on ne le répète donc pas.",
+                "de": "Ich ist das Subjekt von verstehe und gebe und wird deshalb nicht wiederholt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "verkuerzt",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Die Kunden gehen also nur wegen der Preise zur Konkurrenz."
+              },
+              "roleId": "projektleiter",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das halte ich für etwas verkürzt. Die Preise sind der einzige Grund."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Das halte ich für etwas verkürzt. Auch der Service spielt eine Rolle."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Dem kann ich voll und ganz zustimmen. Der Preis ist ihnen egal."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Da haben Sie recht. Die Kunden bleiben uns alle treu."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He finds the claim too simple and adds a second reason. The other replies contradict themselves.",
+                "fr": "Il trouve l’affirmation trop simple et ajoute une deuxième raison. Les autres réponses se contredisent.",
+                "de": "Er findet die Aussage zu einfach und ergänzt einen zweiten Grund. Die anderen Antworten widersprechen sich selbst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "differenzierter",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Homeoffice macht alle produktiver."
+              },
+              "roleId": "leiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das sehe ich genauso. Zu Hause schafft kaum jemand etwas."
+                },
+                { "optionId": "o2", "text": "Da haben Sie recht. Im Büro arbeiten alle besser." },
+                {
+                  "optionId": "o3",
+                  "text": "Das sehe ich etwas differenzierter. Es gilt ausnahmslos für alle."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Das sehe ich etwas differenzierter. Manchen fehlt zu Hause die Ruhe."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She qualifies alle by naming people for whom it is not true.",
+                "fr": "Elle nuance alle en citant des personnes pour qui ce n’est pas vrai.",
+                "de": "Sie schränkt alle ein, indem sie Menschen nennt, für die das nicht stimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "bedingt",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Die Werbekampagne war ein voller Erfolg."
+              },
+              "roleId": "projektleiter",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dem kann ich nur bedingt zustimmen. Bei Jüngeren kam sie kaum an."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Dem kann ich nur bedingt zustimmen. Sie war in jeder Hinsicht gelungen."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Dem stimme ich ohne Einschränkung zu. Kaum jemand hat sie bemerkt."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Da bin ich ganz Ihrer Meinung. Sie war leider ein Misserfolg."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "After nur bedingt comes a reservation: younger people did not like the campaign much.",
+                "fr": "Après nur bedingt vient une réserve : la campagne a peu plu aux plus jeunes.",
+                "de": "Auf nur bedingt folgt eine Einschränkung: Jüngeren gefiel die Kampagne kaum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "frage-mich",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Wir könnten die Sitzung auf Freitagabend legen."
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Gute Idee. Freitagabend passt wirklich niemandem." },
+                { "optionId": "o2", "text": "Einverstanden. Dann sagen wir also Donnerstag." },
+                {
+                  "optionId": "o3",
+                  "text": "Möglich. Ich frage mich allerdings, ob dann noch jemand kommt."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Stimmt, Montagmorgen ist wirklich ein guter Vorschlag."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She does not reject the idea; she voices a doubt about Friday evening.",
+                "fr": "Elle ne rejette pas l’idée ; elle exprime un doute sur le vendredi soir.",
+                "de": "Sie lehnt die Idee nicht ab, sondern äußert einen Zweifel am Freitagabend."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "verstaendnis",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Ich brauche den Bericht schon morgen, der Vorstand macht Druck."
+              },
+              "roleId": "projektleiter",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Kein Problem. Bis morgen schaffe ich das auf keinen Fall."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Bei allem Verständnis für den Zeitdruck: Bis morgen ist das nicht zu schaffen."
+                },
+                { "optionId": "o3", "text": "Schön, dass der Vorstand es nicht eilig hat." },
+                {
+                  "optionId": "o4",
+                  "text": "Gern. Dann bekommen Sie ihn wie gewünscht in zwei Wochen."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He shows understanding for the pressure, then says clearly that it cannot be done.",
+                "fr": "Il montre qu’il comprend la pression, puis dit clairement que c’est impossible.",
+                "de": "Er zeigt Verständnis für den Druck und sagt dann klar, dass es nicht geht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "standpunkt-verstehen",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Wir sollten das Projekt sofort stoppen."
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Sie haben recht, wir machen unverändert weiter." },
+                {
+                  "optionId": "o2",
+                  "text": "Da stimme ich Ihnen zu. Ein Abbruch kommt nicht infrage."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Ich verstehe Ihren Standpunkt, gebe aber zu bedenken, dass wir es sofort stoppen sollten."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Ich verstehe Ihren Standpunkt, gebe aber zu bedenken, dass wir schon Verträge unterschrieben haben."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The signed contracts are a real objection to stopping at once.",
+                "fr": "Les contrats signés sont une vraie objection à un arrêt immédiat.",
+                "de": "Die unterschriebenen Verträge sind ein echter Einwand gegen einen sofortigen Stopp."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-standpunkt",
+              "wordId": "standpunkt",
+              "prompt": {
+                "en": "position, point of view (noun, Sta…)",
+                "fr": "point de vue, position (nom, Sta…)"
+              },
+              "accepted": { "answers": ["der Standpunkt"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Standpunkt.",
+                "fr": "Nom masculin : der Standpunkt.",
+                "de": "Maskulines Nomen: der Standpunkt."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gegenueber",
+              "wordId": "gegenueber",
+              "prompt": {
+                "en": "the person you are talking to (noun, Geg…)",
+                "fr": "la personne en face de soi, l’interlocuteur (nom, Geg…)"
+              },
+              "accepted": { "answers": ["das Gegenüber"] },
+              "answerExplanation": {
+                "en": "Neuter noun, for a man or a woman: das Gegenüber.",
+                "fr": "Nom neutre, pour un homme ou une femme : das Gegenüber.",
+                "de": "Neutrales Nomen, für Mann oder Frau: das Gegenüber."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-unterstellung",
+              "wordId": "unterstellung",
+              "prompt": {
+                "en": "unfounded allegation, insinuation (noun, Unt…)",
+                "fr": "procès d’intention, insinuation (nom, Unt…)"
+              },
+              "accepted": { "answers": ["die Unterstellung"] },
+              "answerExplanation": {
+                "en": "Nouns ending in -ung like this one are feminine: die Unterstellung.",
+                "fr": "Les noms formés avec -ung comme celui-ci sont féminins : die Unterstellung.",
+                "de": "Mit -ung gebildete Nomen wie dieses sind feminin: die Unterstellung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sachlich",
+              "wordId": "sachlich",
+              "prompt": {
+                "en": "objective, matter-of-fact (adjective, sa…)",
+                "fr": "objectif, factuel (adjectif, sa…)"
+              },
+              "accepted": { "answers": ["sachlich"] },
+              "answerExplanation": {
+                "en": "Adjective from die Sache: sachlich.",
+                "fr": "Adjectif formé sur die Sache : sachlich.",
+                "de": "Adjektiv zu die Sache: sachlich."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-blossstellen",
+              "wordId": "blossstellen",
+              "prompt": {
+                "en": "to show somebody up in front of others (verb, blo…)",
+                "fr": "humilier quelqu’un en public (verbe, blo…)"
+              },
+              "accepted": {
+                "answers": [
+                  "bloßstellen",
+                  "jemanden bloßstellen",
+                  "blossstellen",
+                  "jemanden blossstellen"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Separable verb: bloßstellen, written with ß after the long vowel (ss in Switzerland).",
+                "fr": "Verbe séparable : bloßstellen, avec un eszett après la voyelle longue (ss en Suisse).",
+                "de": "Trennbares Verb: bloßstellen, mit Eszett nach dem langen Vokal (in der Schweiz ss)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "standpunkt-verstehen",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Wir sollten zwei Stellen streichen, dann stimmt das Budget."
+              },
+              "roleId": "projektleiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich verstehe" },
+                { "tokenId": "t2", "text": "Ihren Standpunkt, gebe" },
+                { "tokenId": "t3", "text": "aber zu bedenken," },
+                { "tokenId": "t4", "text": "dass die Arbeit" },
+                { "tokenId": "t5", "text": "nicht weniger" },
+                { "tokenId": "t6", "text": "wird." },
+                { "tokenId": "t7", "text": "Ihrem Standpunkt, gebe" },
+                { "tokenId": "t8", "text": "aber in Bedenken," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Verstehen takes the accusative (Ihren Standpunkt), and the fixed phrase is zu bedenken geben.",
+                "fr": "Verstehen demande l’accusatif (Ihren Standpunkt), et la tournure figée est zu bedenken geben.",
+                "de": "Verstehen verlangt den Akkusativ (Ihren Standpunkt), und die feste Wendung heißt zu bedenken geben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "frage-mich",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Die Messe im Herbst wäre ideal für unser neues Produkt."
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich frage" },
+                { "tokenId": "t2", "text": "mich allerdings," },
+                { "tokenId": "t3", "text": "ob es bis dahin" },
+                { "tokenId": "t4", "text": "fertig" },
+                { "tokenId": "t5", "text": "ist." },
+                { "tokenId": "t6", "text": "mir allerdings," },
+                { "tokenId": "t7", "text": "dass es bis dahin" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Sich fragen takes the accusative (mich) and is followed here by ob, not dass.",
+                "fr": "Sich fragen demande l’accusatif (mich) et est suivi ici de ob, pas de dass.",
+                "de": "Sich fragen steht mit Akkusativ (mich); hier folgt ob, nicht dass."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "verstaendnis",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Können wir die Präsentation nicht auf nächste Woche verschieben?"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Bei allem" },
+                { "tokenId": "t2", "text": "Verständnis für" },
+                { "tokenId": "t3", "text": "Ihre Belastung:" },
+                { "tokenId": "t4", "text": "Der Kunde" },
+                { "tokenId": "t5", "text": "erwartet uns morgen." },
+                { "tokenId": "t6", "text": "Bei allen" },
+                { "tokenId": "t7", "text": "Verständnis über" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Verständnis is neuter, so the dative is allem; the noun goes with für.",
+                "fr": "Verständnis est neutre, d’où le datif allem ; ce nom se construit avec für.",
+                "de": "Verständnis ist neutral, daher der Dativ allem; das Nomen steht mit für."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "bedingt",
+              "context": {
+                "roleId": "leiterin",
+                "text": "An den schlechten Zahlen ist allein der Vertrieb schuld."
+              },
+              "roleId": "projektleiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dem kann" },
+                { "tokenId": "t2", "text": "ich nur bedingt" },
+                { "tokenId": "t3", "text": "zustimmen, denn" },
+                { "tokenId": "t4", "text": "auch die Produktion" },
+                { "tokenId": "t5", "text": "hatte Probleme." },
+                { "tokenId": "t6", "text": "Den kann" },
+                { "tokenId": "t7", "text": "einstimmen, denn" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Zustimmen takes the dative (dem). Einstimmen means to join in, for example in a song.",
+                "fr": "Zustimmen demande le datif (dem). Einstimmen signifie se joindre à, par exemple à un chant.",
+                "de": "Zustimmen verlangt den Dativ (dem). Einstimmen heißt mitmachen, zum Beispiel bei einem Lied."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "projektleiter",
+                  "before": "Frau Seidel, ein Chatbot könnte unsere Hotline komplett ersetzen.",
+                  "translation": {
+                    "en": "Ms Seidel, a chatbot could replace our hotline completely.",
+                    "fr": "Madame Seidel, un chatbot pourrait remplacer entièrement notre hotline."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "leiterin",
+                  "before": "",
+                  "translation": {
+                    "en": "I take a slightly more nuanced view of that. It helps with simple questions, but hardly with complaints.",
+                    "fr": "J’ai un avis un peu plus nuancé là-dessus. Il aide pour les questions simples, mais guère pour les réclamations."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "differenzierter",
+                    "accepted": {
+                      "answers": [
+                        "Das sehe ich etwas differenzierter",
+                        "Ich sehe das etwas differenzierter",
+                        "Das sehe ich ein wenig differenzierter",
+                        "Ich sehe das ein wenig differenzierter",
+                        "Das sehe ich ein bisschen differenzierter",
+                        "Ich sehe das ein bisschen differenzierter"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She distinguishes between simple questions and complaints: Das sehe ich etwas differenzierter.",
+                      "fr": "Elle distingue les questions simples des réclamations : Das sehe ich etwas differenzierter.",
+                      "de": "Sie unterscheidet einfache Fragen und Beschwerden: Das sehe ich etwas differenzierter."
+                    }
+                  },
+                  "after": ". Bei einfachen Fragen hilft er, bei Beschwerden kaum. (sehen, differenziert)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "projektleiter",
+                  "before": "Die Kunden wollen doch vor allem schnelle Antworten.",
+                  "translation": {
+                    "en": "But what customers want above all is quick answers.",
+                    "fr": "Mais les clients veulent avant tout des réponses rapides."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "leiterin",
+                  "before": "",
+                  "translation": {
+                    "en": "I can only agree with that up to a point. Many would like to speak to a human being.",
+                    "fr": "Je ne peux approuver cela que dans une certaine mesure. Beaucoup souhaitent parler à un être humain."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "bedingt",
+                    "accepted": {
+                      "answers": [
+                        "Dem kann ich nur bedingt zustimmen",
+                        "Ich kann dem nur bedingt zustimmen",
+                        "Dem stimme ich nur bedingt zu",
+                        "Ich stimme dem nur bedingt zu"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She agrees with reservations; zustimmen takes the dative: Dem kann ich nur bedingt zustimmen.",
+                      "fr": "Elle est d’accord avec des réserves ; zustimmen demande le datif : Dem kann ich nur bedingt zustimmen.",
+                      "de": "Sie stimmt mit Einschränkungen zu; zustimmen verlangt den Dativ: Dem kann ich nur bedingt zustimmen."
+                    }
+                  },
+                  "after": ". Viele möchten mit einem Menschen sprechen. (dem, zustimmen, bedingt)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "projektleiter",
+                  "before": "",
+                  "translation": {
+                    "en": "While I fully understand this wish, the hotline isn’t staffed at night.",
+                    "fr": "Même si je comprends tout à fait ce souhait, la hotline n’est pas assurée la nuit."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "verstaendnis",
+                    "accepted": {
+                      "answers": ["Bei allem Verständnis für", "Bei all meinem Verständnis für"]
+                    },
+                    "answerExplanation": {
+                      "en": "He concedes the point before objecting: Bei allem Verständnis für + accusative.",
+                      "fr": "Il concède ce point avant d’objecter : Bei allem Verständnis für + accusatif.",
+                      "de": "Er räumt den Punkt ein, bevor er widerspricht: Bei allem Verständnis für + Akkusativ."
+                    }
+                  },
+                  "after": "diesen Wunsch: Nachts ist die Hotline nicht besetzt. (bei, Verständnis)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "leiterin",
+                  "before": "Das ist ein berechtigter Einwand. Nachts wäre ein Chatbot tatsächlich sinnvoll.",
+                  "translation": {
+                    "en": "That’s a fair objection. At night a chatbot would indeed make sense.",
+                    "fr": "C’est une objection légitime. La nuit, un chatbot serait effectivement utile."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "projektleiter",
+                  "before": "Und tagsüber geht es Ihnen also nur um die Arbeitsplätze?",
+                  "translation": {
+                    "en": "And during the day, you’re only concerned about the jobs, then?",
+                    "fr": "Et pendant la journée, vous ne pensez donc qu’aux emplois ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "leiterin",
+                  "before": "",
+                  "translation": {
+                    "en": "I think that’s a bit of an oversimplification. I’m also concerned about the quality of the advice.",
+                    "fr": "Je trouve cela un peu réducteur. Je pense aussi à la qualité du conseil."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "verkuerzt",
+                    "accepted": {
+                      "answers": [
+                        "Das halte ich für etwas verkürzt",
+                        "Ich halte das für etwas verkürzt",
+                        "Das halte ich für ein wenig verkürzt",
+                        "Ich halte das für ein wenig verkürzt",
+                        "Das halte ich für ein bisschen verkürzt",
+                        "Ich halte das für ein bisschen verkürzt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "His summary leaves out her second reason: Das halte ich für etwas verkürzt.",
+                      "fr": "Son résumé oublie sa deuxième raison : Das halte ich für etwas verkürzt.",
+                      "de": "In seiner Zusammenfassung fehlt ihr zweiter Grund: Das halte ich für etwas verkürzt."
+                    }
+                  },
+                  "after": ". Mir geht es auch um die Qualität der Beratung. (halten, verkürzt)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "projektleiter",
+                  "before": "Das leuchtet mir ein. Wir könnten den Chatbot zunächst nur nachts einsetzen.",
+                  "translation": {
+                    "en": "That makes sense to me. We could use the chatbot only at night to begin with.",
+                    "fr": "Cela me paraît logique. Nous pourrions d’abord utiliser le chatbot seulement la nuit."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "leiterin",
+                  "before": "Einverstanden. Testen wir das drei Monate lang.",
+                  "translation": {
+                    "en": "Agreed. Let’s test that for three months.",
+                    "fr": "D’accord. Testons cela pendant trois mois."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-cash-machine-screens",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading cash machine screens",
+  "objective": {
+    "en": "Read the screens of a cash machine, follow them step by step to get cash, and understand messages such as Transaction cancelled.",
+    "fr": "Lire les écrans d’un distributeur de billets, les suivre étape par étape pour retirer de l’argent et comprendre des messages comme Transaction cancelled.",
+    "de": "Die Anzeigen eines Geldautomaten lesen, ihnen Schritt für Schritt folgen, um Geld abzuheben, und Meldungen wie Transaction cancelled verstehen."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:35:46.686Z",
+    "inputHashes": {
+      "outline": "4f52cdcec0a6f8f699fdf3106bd52815d939ec36bb5e993cc6bc6f93fa3eb206",
+      "brief": "b0aa94ad148f8dfc0f845556cd174387ed49a40204703b10fb35092b6db5a2fe"
+    }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Northgate Bank",
+      "meta": ["Open 24 hours"],
+      "paragraphs": [
+        "Screen 1\nWelcome. Please insert your card.",
+        "Screen 2\nEnter your PIN. Cover the keypad with your hand so nobody can see it. Then press ENTER.",
+        "Screen 3\nChoose a service:\nWithdraw cash\nCheck your balance\nChange your PIN",
+        "Screen 4\nHow much money would you like?\n£10 / £20 / £50\nOther amount",
+        "Screen 5\nWould you like a receipt?\nYes / No",
+        "Screen 6\nPlease wait. We are checking your account.",
+        "Screen 7\nTake your card. Your cash will come out next.",
+        "Screen 8\nTake your cash and your receipt. Thank you. Goodbye.",
+        "Problem messages\nWrong PIN. Please try again. After three wrong PINs, the machine keeps your card.\nTransaction cancelled. No money has left your account. Please take your card."
+      ],
+      "highlights": [
+        { "keywordId": "insert", "text": "insert" },
+        { "keywordId": "enter", "text": "Enter" },
+        { "keywordId": "withdraw", "text": "Withdraw" },
+        { "keywordId": "receipt", "text": "receipt" },
+        { "keywordId": "transaction", "text": "Transaction" },
+        { "keywordId": "cancelled", "text": "cancelled" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Citypoint Cash",
+      "meta": ["Station Road"],
+      "paragraphs": [
+        "Welcome. This machine is free to use. Insert your card and enter your PIN.",
+        "Sorry, there are no receipts today. Would you like to continue?\nYes / No",
+        "Choose an amount:\n£20 / £40 / £60",
+        "Please take your card and wait for your cash.",
+        "Message after 30 seconds without an answer:\nTransaction cancelled. No money has left your account. Take your card and start again."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["insert", "enter", "withdraw", "receipt", "transaction", "cancelled"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["insert", "enter", "withdraw", "receipt", "transaction", "cancelled"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 105,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 85
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "What do these screens help you to do?",
+              "options": [
+                { "optionId": "o1", "text": "Open a new bank account" },
+                { "optionId": "o2", "text": "Get cash from a machine" },
+                { "optionId": "o3", "text": "Pay by card in a shop" },
+                { "optionId": "o4", "text": "Send money to a friend" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Insert your card, Withdraw cash and Take your cash are the steps for getting money from a cash machine.",
+                "fr": "Insert your card, Withdraw cash et Take your cash sont les étapes pour retirer de l’argent à un distributeur.",
+                "de": "Insert your card, Withdraw cash und Take your cash sind die Schritte, um am Geldautomaten Geld abzuheben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-pin",
+              "question": "You are on Screen 2. What do you do before you press ENTER?",
+              "options": [
+                { "optionId": "o1", "text": "Take your card" },
+                { "optionId": "o2", "text": "Choose an amount" },
+                { "optionId": "o3", "text": "Type your PIN" },
+                { "optionId": "o4", "text": "Ask for a receipt" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Screen 2 says Enter your PIN, then press ENTER. Here, enter means type. The other steps come on later screens.",
+                "fr": "L’écran 2 dit Enter your PIN, puis press ENTER. Ici, enter veut dire taper. Les autres étapes viennent sur les écrans suivants.",
+                "de": "Auf Anzeige 2 steht Enter your PIN, dann press ENTER. Enter heißt hier eintippen. Die anderen Schritte kommen auf späteren Anzeigen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-service",
+              "question": "You want to see how much money is in your account. What do you choose on Screen 3?",
+              "options": [
+                { "optionId": "o1", "text": "Check your balance" },
+                { "optionId": "o2", "text": "Withdraw cash" },
+                { "optionId": "o3", "text": "Change your PIN" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Your balance is the amount of money in your account. Withdraw cash is for taking money out.",
+                "fr": "Balance est le solde, la somme qu’il y a sur ton compte. Withdraw cash sert à retirer de l’argent.",
+                "de": "Balance ist der Kontostand, also das Geld auf deinem Konto. Withdraw cash ist zum Geldabheben."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-card",
+              "statement": "The cash comes out before you take your card.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Screen 7 says Take your card. Your cash will come out next. The card is first, then the cash.",
+                "fr": "Faux : l’écran 7 dit Take your card. Your cash will come out next. D’abord la carte, ensuite l’argent.",
+                "de": "Falsch: Auf Anzeige 7 steht Take your card. Your cash will come out next. Zuerst kommt die Karte, dann das Geld."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-cancelled",
+              "question": "You see the message “Transaction cancelled”. What does it tell you?",
+              "options": [
+                { "optionId": "o1", "text": "Your cash is ready to take." },
+                { "optionId": "o2", "text": "The machine is keeping your card." },
+                { "optionId": "o3", "text": "You need a new PIN." },
+                { "optionId": "o4", "text": "Your money is still in your account." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The message continues: No money has left your account. You also get your card back: Please take your card.",
+                "fr": "Le message continue : No money has left your account. Tu récupères aussi ta carte : Please take your card.",
+                "de": "Die Meldung geht weiter: No money has left your account. Du bekommst auch deine Karte zurück: Please take your card."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "You want to get £20. Put the steps in the order of the screens.",
+            "fr": "Tu veux retirer 20 £. Remets les étapes dans l’ordre des écrans.",
+            "de": "Du willst 20 £ abheben. Bring die Schritte in die Reihenfolge der Anzeigen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Take your card back." },
+                { "pieceId": "p2", "text": "Type your PIN." },
+                { "pieceId": "p5", "text": "Take the £20." },
+                { "pieceId": "p1", "text": "Put your card in the machine." },
+                { "pieceId": "p3", "text": "Choose how much money you want." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Insert your card (Screen 1), enter your PIN (2), choose the amount (4), take your card (7), then take your cash (8).",
+                "fr": "Insert your card (écran 1), Enter your PIN (2), le choix de la somme (4), Take your card (7), puis Take your cash (8).",
+                "de": "Insert your card (Anzeige 1), Enter your PIN (2), den Betrag wählen (4), Take your card (7), dann Take your cash (8)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 145,
+          "timeLimitS": 220,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cost",
+              "question": "How much do you pay to use this machine?",
+              "options": [
+                { "optionId": "o1", "text": "£20" },
+                { "optionId": "o2", "text": "£30" },
+                { "optionId": "o3", "text": "Nothing" },
+                { "optionId": "o4", "text": "£60" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "This machine is free to use: you pay nothing. £20 and £60 are amounts you can take out.",
+                "fr": "This machine is free to use : tu ne paies rien. £20 et £60 sont des sommes que tu peux retirer.",
+                "de": "This machine is free to use: Du zahlst nichts. £20 und £60 sind Beträge, die du abheben kannst."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-receipt",
+              "statement": "This machine can give you a receipt today.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the screen says Sorry, there are no receipts today.",
+                "fr": "Faux : l’écran dit Sorry, there are no receipts today.",
+                "de": "Falsch: Auf der Anzeige steht Sorry, there are no receipts today."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-amount",
+              "question": "Which amount can you choose on this machine?",
+              "options": [
+                { "optionId": "o1", "text": "£10" },
+                { "optionId": "o2", "text": "£40" },
+                { "optionId": "o3", "text": "£50" },
+                { "optionId": "o4", "text": "£100" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The machine offers three amounts: £20, £40 and £60.",
+                "fr": "La machine propose trois sommes : £20, £40 et £60.",
+                "de": "Der Automat bietet drei Beträge an: £20, £40 und £60."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-why",
+              "question": "Why does the machine cancel the transaction?",
+              "options": [
+                { "optionId": "o1", "text": "The customer doesn’t answer for 30 seconds." },
+                { "optionId": "o2", "text": "The customer enters the wrong PIN." },
+                { "optionId": "o3", "text": "There is no cash in the machine." },
+                { "optionId": "o4", "text": "There is no money in the account." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The message comes after 30 seconds without an answer. The screens say nothing about the other three problems.",
+                "fr": "Le message arrive after 30 seconds without an answer, après 30 secondes sans réponse. Les écrans ne parlent pas des trois autres problèmes.",
+                "de": "Die Meldung kommt after 30 seconds without an answer, nach 30 Sekunden ohne Antwort. Von den anderen drei Problemen steht dort nichts."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-next",
+              "question": "The transaction is cancelled, but you still want cash. What does the machine tell you to do?",
+              "options": [
+                { "optionId": "o1", "text": "Wait for your cash." },
+                { "optionId": "o2", "text": "Go into the bank." },
+                { "optionId": "o3", "text": "Use a different card." },
+                { "optionId": "o4", "text": "Take your card and begin again." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The message says Take your card and start again. Start again means begin again.",
+                "fr": "Le message dit Take your card and start again. Start again veut dire recommencer.",
+                "de": "Die Meldung sagt Take your card and start again. Start again heißt: von vorn anfangen."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-patent-specification",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Patentschrift lesen",
+  "objective": {
+    "en": "Read the description and claims of a patent specification and work out exactly what is protected and what a competitor could still make.",
+    "fr": "Lire la description et les revendications d’un brevet et déterminer ce qui est exactement protégé et ce qu’un concurrent pourrait encore fabriquer.",
+    "de": "Beschreibung und Ansprüche einer Patentschrift lesen und herausfinden, was genau geschützt ist und was ein Wettbewerber noch herstellen dürfte."
+  },
+  "estimatedMinutes": 13,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:46:45.441Z",
+    "inputHashes": { "outline": "466724c2cbca559b5fd7a816c8558c8ca3707b003ea57e1d99a1a76528e9482d" }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "other",
+  "situation": {
+    "en": "A manufacturer of kitchenware has patented a chopping board. A competitor reads the specification before developing a board of its own.",
+    "fr": "Un fabricant d’ustensiles de cuisine a fait breveter une planche à découper. Un concurrent lit le brevet avant de concevoir sa propre planche.",
+    "de": "Ein Hersteller von Küchenbedarf hat ein Schneidebrett patentieren lassen. Ein Wettbewerber liest die Patentschrift, bevor er ein eigenes Brett entwickelt."
+  },
+  "readerTask": {
+    "en": "Separate what was already known from what is new, tell the main claim from the dependent claims, and find a variant that the wording does not cover.",
+    "fr": "Distinguer le connu du nouveau, la revendication principale des revendications dépendantes, et trouver une variante que le texte ne couvre pas.",
+    "de": "Bekanntes von Neuem trennen, den Hauptanspruch von den Unteransprüchen unterscheiden und eine Variante finden, die der Wortlaut nicht erfasst."
+  },
+  "keywords": [
+    {
+      "id": "patentanspruch",
+      "term": "der Patentanspruch",
+      "translations": {
+        "en": ["patent claim", "claim"],
+        "fr": ["la revendication", "la revendication de brevet"]
+      },
+      "explanation": {
+        "en": "A numbered sentence at the end of the specification that defines what is protected. The description only helps to interpret it.",
+        "fr": "Phrase numérotée à la fin du brevet, qui définit ce qui est protégé. La description aide seulement à l’interpréter.",
+        "de": "Nummerierter Satz am Ende der Patentschrift, der festlegt, was geschützt ist. Die Beschreibung hilft nur bei der Auslegung."
+      }
+    },
+    {
+      "id": "gekennzeichnet",
+      "term": "dadurch gekennzeichnet, dass",
+      "translations": { "en": ["characterised in that"], "fr": ["caractérisé en ce que"] },
+      "explanation": {
+        "en": "The hinge of a claim: before it stands what is already known, after it the features that set the invention apart.",
+        "fr": "La charnière d’une revendication : avant elle, ce qui est déjà connu ; après elle, les caractéristiques qui distinguent l’invention.",
+        "de": "Das Scharnier eines Anspruchs: Davor steht das bereits Bekannte, danach stehen die Merkmale, die die Erfindung davon abheben."
+      }
+    },
+    {
+      "id": "stand-der-technik",
+      "term": "der Stand der Technik",
+      "translations": { "en": ["prior art", "state of the art"], "fr": ["l’état de la technique"] },
+      "explanation": {
+        "en": "Everything that was publicly known before the filing date. An invention must differ from it.",
+        "fr": "Tout ce qui était connu du public avant la date de dépôt. Une invention doit s’en distinguer.",
+        "de": "Alles, was vor dem Anmeldetag öffentlich bekannt war. Eine Erfindung muss sich davon unterscheiden."
+      }
+    },
+    {
+      "id": "ausfuehrungsform",
+      "term": "die Ausführungsform",
+      "translations": { "en": ["embodiment"], "fr": ["le mode de réalisation"] },
+      "explanation": {
+        "en": "One concrete way of building the invention. It is an example and does not normally limit the claims.",
+        "fr": "Une manière concrète de réaliser l’invention. C’est un exemple qui, en principe, ne limite pas les revendications.",
+        "de": "Eine konkrete Art, die Erfindung zu bauen. Sie ist ein Beispiel und schränkt die Ansprüche in der Regel nicht ein."
+      }
+    },
+    {
+      "id": "schutzumfang",
+      "term": "der Schutzumfang",
+      "translations": { "en": ["scope of protection"], "fr": ["l’étendue de la protection"] },
+      "explanation": {
+        "en": "How far the patent reaches: what others may not make without permission. The claims determine it.",
+        "fr": "La portée du brevet : ce que d’autres ne peuvent pas fabriquer sans autorisation. Les revendications la déterminent.",
+        "de": "Die Reichweite des Patents: was andere nicht ohne Erlaubnis herstellen dürfen. Die Ansprüche bestimmen ihn."
+      }
+    },
+    {
+      "id": "vorzugsweise",
+      "term": "vorzugsweise",
+      "translations": { "en": ["preferably"], "fr": ["de préférence"] },
+      "explanation": {
+        "en": "A signal word: what follows is recommended but not required.",
+        "fr": "Un mot-signal : ce qui suit est recommandé, mais pas obligatoire.",
+        "de": "Ein Signalwort: Was folgt, ist empfohlen, aber nicht zwingend."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 585,
+      "contents": {
+        "en": "Extract from a fictional patent for a chopping board with a catch tray. Known boards have rails that clog or magnets that let the tray slip. The invention adds a continuous groove with the magnets at its bottom. An example, a variant with pegs that is not claimed, then one main claim and four dependent claims.",
+        "fr": "Extrait d’un brevet fictif pour une planche à découper avec bac. Les planches connues ont des rails qui s’encrassent ou des aimants qui laissent glisser le bac. L’invention ajoute une rainure périphérique, avec les aimants au fond. Un exemple, une variante à tenons non revendiquée, puis une revendication principale et quatre dépendantes.",
+        "de": "Auszug aus einer fiktiven Patentschrift für ein Schneidebrett mit Auffangschale. Bekannte Bretter haben Schienen, die verschmutzen, oder Magnete, an denen die Schale abgleitet. Neu ist eine umlaufende Nut mit den Magneten im Grund. Ein Beispiel, eine nicht beanspruchte Variante mit Zapfen, dann ein Hauptanspruch und vier Unteransprüche."
+      }
+    },
+    "exam": {
+      "targetWords": 296,
+      "contents": {
+        "en": "Extract from a fictional patent for a planter with a water reservoir. A float mechanically opens an overflow flap at the maximum level. A motor-driven solution is mentioned but not claimed. One main claim and three dependent claims.",
+        "fr": "Extrait d’un brevet fictif pour un pot à réserve d’eau. Un flotteur ouvre mécaniquement un clapet de trop-plein au niveau maximal. Une solution motorisée est mentionnée, mais non revendiquée. Une revendication principale et trois dépendantes.",
+        "de": "Auszug aus einer fiktiven Patentschrift für ein Pflanzgefäß mit Wasserspeicher. Ein Schwimmer öffnet beim Höchststand mechanisch eine Überlaufklappe. Eine Lösung mit Motor wird erwähnt, aber nicht beansprucht. Ein Hauptanspruch und drei Unteransprüche."
+      }
+    }
+  },
+  "skim": { "focus": "purpose" },
+  "detailQuestions": [
+    {
+      "id": "q-drawback",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The drawback of the known boards with magnets",
+        "fr": "L’inconvénient des planches à aimants déjà connues",
+        "de": "Der Nachteil der bekannten Bretter mit Magneten"
+      }
+    },
+    {
+      "id": "q-new",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The feature that sets claim 1 apart from what was known",
+        "fr": "La caractéristique qui distingue la revendication 1 de ce qui était connu",
+        "de": "Das Merkmal, das Anspruch 1 vom Bekannten abgrenzt"
+      }
+    },
+    {
+      "id": "q-competitor",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The variant that the wording of claim 1 does not cover",
+        "fr": "La variante que le texte de la revendication 1 ne couvre pas",
+        "de": "Die Variante, die der Wortlaut von Anspruch 1 nicht erfasst"
+      }
+    },
+    {
+      "id": "q-wood",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "Whether a dependent claim narrows the main claim",
+        "fr": "Si une revendication dépendante restreint la revendication principale",
+        "de": "Ob ein Unteranspruch den Hauptanspruch einschränkt"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

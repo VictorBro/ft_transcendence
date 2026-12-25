@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 2,
+  "id": "en-comparing-two-flats",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Comparing two flats",
+  "objective": {
+    "en": "Compare two flats with a friend, say which one you prefer and explain why.",
+    "fr": "Comparer deux appartements avec un ami, dire lequel tu préfères et expliquer pourquoi.",
+    "de": "Zwei Wohnungen mit einem Freund vergleichen, sagen, welche dir besser gefällt, und erklären, warum."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:33:30.336Z",
+    "inputHashes": { "outline": "1f837ded429e82c374de69b069cbefe26e720ae1c0b16189acc2ae55ec67ab87" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "Emma is looking for a flat. She and her friend Jack look at photos of two flats and compare them.",
+    "fr": "Emma cherche un appartement. Avec son ami Jack, elle regarde des photos de deux appartements et les compare.",
+    "de": "Emma sucht eine Wohnung. Mit ihrem Freund Jack sieht sie sich Fotos von zwei Wohnungen an und vergleicht sie."
+  },
+  "coverageNotes": {
+    "en": "Comparing (This one’s, but that one’s, It’s nearer, It isn’t as), asking about the other flat and about a preference (What’s the second one like?, Which one do you prefer?), and giving a preference with a reason (I prefer the first one because).",
+    "fr": "Comparer (This one’s, but that one’s, It’s nearer, It isn’t as), poser des questions sur l’autre appartement et sur la préférence (What’s the second one like?, Which one do you prefer?), donner sa préférence avec une raison (I prefer the first one because).",
+    "de": "Vergleichen (This one’s, but that one’s, It’s nearer, It isn’t as), nach der anderen Wohnung und nach der Vorliebe fragen (What’s the second one like?, Which one do you prefer?), eine Vorliebe mit Grund nennen (I prefer the first one because)."
+  },
+  "prerequisites": [
+    {
+      "en": "Comparative adjectives: bigger, cheaper.",
+      "fr": "Les adjectifs au comparatif : bigger, cheaper.",
+      "de": "Adjektive im Komparativ: bigger, cheaper."
+    },
+    {
+      "en": "Not as + adjective + as.",
+      "fr": "Not as + adjectif + as.",
+      "de": "Not as + Adjektiv + as."
+    },
+    {
+      "en": "One in place of a noun: this one, the first one.",
+      "fr": "One à la place d’un nom : this one, the first one.",
+      "de": "One anstelle eines Nomens: this one, the first one."
+    }
+  ],
+  "roles": [
+    { "id": "emma", "label": "Emma", "translation": { "fr": "Emma", "de": "Emma" } },
+    { "id": "jack", "label": "Jack", "translation": { "fr": "Jack", "de": "Jack" } }
+  ],
+  "expressions": [
+    {
+      "id": "what-like",
+      "text": "What’s the second one like?",
+      "openEnd": false,
+      "translations": { "fr": ["Comment est le deuxième ?"], "de": ["Wie ist die zweite?"] },
+      "explanation": {
+        "en": "Asks for a description of the second flat. Like is not the verb “to like” here.",
+        "fr": "Pour demander une description du deuxième appartement. Ici, like n’est pas le verbe « aimer ».",
+        "de": "Fragt nach einer Beschreibung der zweiten Wohnung. Like ist hier nicht das Verb „mögen“."
+      },
+      "example": {
+        "text": "The first flat is small. What’s the second one like?",
+        "translation": {
+          "fr": "Le premier appartement est petit. Comment est le deuxième ?",
+          "de": "Die erste Wohnung ist klein. Wie ist die zweite?"
+        }
+      }
+    },
+    {
+      "id": "this-one",
+      "text": "This one’s",
+      "openEnd": true,
+      "translations": { "fr": ["Celui-ci est"], "de": ["Diese hier ist"] },
+      "explanation": {
+        "en": "Describes the flat you are pointing at. This one’s = this one is.",
+        "fr": "Pour décrire l’appartement que tu montres. This one’s = this one is.",
+        "de": "Beschreibt die Wohnung, auf die du zeigst. This one’s = this one is."
+      },
+      "example": {
+        "text": "This one’s cheaper, and it has a garden.",
+        "translation": {
+          "fr": "Celui-ci est moins cher, et il a un jardin.",
+          "de": "Diese hier ist billiger, und sie hat einen Garten."
+        }
+      }
+    },
+    {
+      "id": "that-one",
+      "text": "but that one’s",
+      "openEnd": true,
+      "translations": { "fr": ["mais celui-là est"], "de": ["aber die da ist"] },
+      "explanation": {
+        "en": "Adds the other flat to the comparison, after a comma: This one’s …, but that one’s …",
+        "fr": "Pour ajouter l’autre appartement à la comparaison, après une virgule : This one’s …, but that one’s …",
+        "de": "Nimmt die andere Wohnung in den Vergleich auf, nach einem Komma: This one’s …, but that one’s …"
+      },
+      "example": {
+        "text": "This one’s modern, but that one’s prettier.",
+        "translation": {
+          "fr": "Celui-ci est moderne, mais celui-là est plus joli.",
+          "de": "Diese hier ist modern, aber die da ist hübscher."
+        }
+      }
+    },
+    {
+      "id": "its-nearer",
+      "text": "It’s nearer",
+      "openEnd": true,
+      "translations": { "fr": ["Il est plus près de"], "de": ["Sie ist näher an"] },
+      "explanation": {
+        "en": "Compares distances: It’s nearer + a place. You can say nearer the park or nearer to the park.",
+        "fr": "Pour comparer des distances : It’s nearer + un lieu. Tu peux dire nearer the park ou nearer to the park.",
+        "de": "Vergleicht Entfernungen: It’s nearer + ein Ort. Du kannst nearer the park oder nearer to the park sagen."
+      },
+      "example": {
+        "text": "I like this flat. It’s nearer the park.",
+        "translation": {
+          "fr": "J’aime bien cet appartement. Il est plus près du parc.",
+          "de": "Ich mag diese Wohnung. Sie ist näher am Park."
+        }
+      }
+    },
+    {
+      "id": "isnt-as",
+      "text": "It isn’t as",
+      "openEnd": true,
+      "translations": { "fr": ["Il n’est pas aussi"], "de": ["Sie ist nicht so"] },
+      "explanation": {
+        "en": "Says one flat is less noisy, less big … than the other: It isn’t as + adjective.",
+        "fr": "Pour dire qu’un appartement est moins bruyant, moins grand… que l’autre : It isn’t as + adjectif.",
+        "de": "Sagt, dass eine Wohnung weniger laut, weniger groß … ist als die andere: It isn’t as + Adjektiv."
+      },
+      "example": {
+        "text": "I like the first flat. It isn’t as expensive.",
+        "translation": {
+          "fr": "J’aime bien le premier appartement. Il n’est pas aussi cher.",
+          "de": "Ich mag die erste Wohnung. Sie ist nicht so teuer."
+        }
+      }
+    },
+    {
+      "id": "which-one",
+      "text": "Which one do you prefer?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Lequel préfères-tu ?", "Tu préfères lequel ?"],
+        "de": ["Welche gefällt dir besser?", "Welche bevorzugst du?"]
+      },
+      "explanation": {
+        "en": "Asks someone to choose between the flats. You can use it with friends and in formal situations.",
+        "fr": "Pour demander à quelqu’un de choisir entre les appartements. Tu peux l’utiliser avec des amis et dans une situation formelle.",
+        "de": "Bittet jemanden, zwischen den Wohnungen zu wählen. Du kannst es bei Freunden und in formellen Situationen sagen."
+      },
+      "example": {
+        "text": "They’re both nice. Which one do you prefer?",
+        "translation": {
+          "fr": "Ils sont bien tous les deux. Lequel préfères-tu ?",
+          "de": "Sie sind beide schön. Welche gefällt dir besser?"
+        }
+      }
+    },
+    {
+      "id": "i-prefer",
+      "text": "I prefer the first one because",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je préfère le premier parce que"],
+        "de": ["Mir gefällt die erste besser, weil"]
+      },
+      "explanation": {
+        "en": "Gives your choice and your reason. After because, use a subject and a verb: because it’s cheaper.",
+        "fr": "Pour donner ton choix et ta raison. Après because, mets un sujet et un verbe : because it’s cheaper.",
+        "de": "Nennt deine Wahl und deinen Grund. Nach because stehen Subjekt und Verb: because it’s cheaper."
+      },
+      "example": {
+        "text": "I prefer the first one because it has a balcony.",
+        "translation": {
+          "fr": "Je préfère le premier parce qu’il a un balcon.",
+          "de": "Mir gefällt die erste besser, weil sie einen Balkon hat."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "lift",
+      "term": "lift",
+      "teachingForm": "lift",
+      "translations": { "fr": ["ascenseur"], "de": ["Aufzug", "Fahrstuhl", "Lift"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "It takes you up and down in a building. Americans say elevator.",
+        "fr": "Il te fait monter et descendre dans un immeuble. Les Américains disent elevator.",
+        "de": "Er bringt dich in einem Gebäude nach oben und unten. Amerikaner sagen elevator."
+      },
+      "example": {
+        "text": "The flat is on the fifth floor, but there’s a lift.",
+        "translation": {
+          "fr": "L’appartement est au cinquième étage, mais il y a un ascenseur.",
+          "de": "Die Wohnung ist im fünften Stock, aber es gibt einen Aufzug."
+        }
+      }
+    },
+    {
+      "id": "view",
+      "term": "view",
+      "teachingForm": "view",
+      "translations": { "fr": ["vue"], "de": ["Aussicht", "Blick"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "What you can see from a window or a balcony.",
+        "fr": "Ce que tu peux voir d’une fenêtre ou d’un balcon.",
+        "de": "Das, was du von einem Fenster oder Balkon aus sehen kannst."
+      },
+      "example": {
+        "text": "The second flat has a lovely view.",
+        "translation": {
+          "fr": "Le deuxième appartement a une très belle vue.",
+          "de": "Die zweite Wohnung hat eine sehr schöne Aussicht."
+        }
+      }
+    },
+    {
+      "id": "noisy",
+      "term": "noisy",
+      "teachingForm": "noisy",
+      "translations": { "fr": ["bruyant"], "de": ["laut"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "With a lot of noise; the opposite of quiet.",
+        "fr": "Avec beaucoup de bruit ; le contraire de quiet.",
+        "de": "Mit viel Lärm; das Gegenteil von quiet."
+      },
+      "example": {
+        "text": "The street is noisy at night.",
+        "translation": { "fr": "La rue est bruyante la nuit.", "de": "Die Straße ist nachts laut." }
+      }
+    },
+    {
+      "id": "sunny",
+      "term": "sunny",
+      "teachingForm": "sunny",
+      "translations": { "fr": ["ensoleillé"], "de": ["sonnig"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "With a lot of light from the sun. The comparative is sunnier.",
+        "fr": "Avec beaucoup de soleil. Le comparatif est sunnier.",
+        "de": "Mit viel Sonnenlicht. Der Komparativ ist sunnier."
+      },
+      "example": {
+        "text": "The living room is sunny in the morning.",
+        "translation": {
+          "fr": "Le salon est ensoleillé le matin.",
+          "de": "Das Wohnzimmer ist morgens sonnig."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

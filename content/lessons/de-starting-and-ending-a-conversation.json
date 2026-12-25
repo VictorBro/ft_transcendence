@@ -1,0 +1,1662 @@
+{
+  "schemaVersion": 2,
+  "id": "de-starting-and-ending-a-conversation",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Gespräch beginnen, in Gang halten und beenden",
+  "objective": {
+    "en": "Start a conversation with someone you know slightly, keep it going with questions, and end it politely.",
+    "fr": "Engager la conversation avec une connaissance, la faire durer avec des questions et y mettre fin poliment.",
+    "de": "Mit Bekannten ins Gespräch kommen, es mit Fragen in Gang halten und es höflich beenden."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:38:32.648Z",
+    "inputHashes": {
+      "outline": "d7d6ccd2ea236f22df48aae946d33d6e5501cc57694a96f81b5f2168d9c5e43b",
+      "brief": "46533e173ac339b7a3a6c9223e25c1922f368ee009637b1e1767109082bff049"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["zufall", "eile", "thema", "plaudern"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "kennen-wir-uns",
+                "lange-nicht-gesehen",
+                "was-machst-du-so",
+                "uebrigens-wie-war",
+                "erzaehl-doch-mal",
+                "ich-muss-leider-los",
+                "gleich-einen-termin",
+                "schoen-dich-zu-sehen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "jonas",
+                  "text": "Hallo! Kennen wir uns nicht vom Spanischkurs?",
+                  "translation": {
+                    "en": "Hello! Don’t we know each other from the Spanish course?",
+                    "fr": "Salut ! On ne se connaît pas du cours d’espagnol ?"
+                  },
+                  "note": {
+                    "en": "The question with nicht expects the answer “yes”.",
+                    "fr": "La question avec nicht attend une réponse positive.",
+                    "de": "Die Frage mit nicht erwartet eine positive Antwort."
+                  },
+                  "expressionIds": ["kennen-wir-uns"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "miriam",
+                  "text": "Doch, natürlich! Du bist Jonas, oder? Wir haben uns ja lange nicht gesehen!",
+                  "translation": {
+                    "en": "Yes, of course! You’re Jonas, aren’t you? We haven’t seen each other for ages!",
+                    "fr": "Si, bien sûr ! Tu es Jonas, non ? Ça fait longtemps qu’on ne s’est pas vus !"
+                  },
+                  "note": {
+                    "en": "Doch says yes to a question with nicht.",
+                    "fr": "Doch répond « si » à une question avec nicht.",
+                    "de": "Mit doch antwortest du positiv auf eine Frage mit nicht."
+                  },
+                  "expressionIds": ["lange-nicht-gesehen"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "jonas",
+                  "text": "Stimmt, so ein Zufall! Und was machst du so, Miriam?",
+                  "translation": {
+                    "en": "That’s right, what a coincidence! And what are you up to these days, Miriam?",
+                    "fr": "C’est vrai, quel hasard ! Et qu’est-ce que tu deviens, Miriam ?"
+                  },
+                  "note": {
+                    "en": "An open question gives the other person a lot to talk about.",
+                    "fr": "Une question ouverte donne à l’autre beaucoup de choses à raconter.",
+                    "de": "Auf eine offene Frage kann der andere viel erzählen."
+                  },
+                  "expressionIds": ["was-machst-du-so"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "miriam",
+                  "text": "Ich arbeite jetzt in einer Buchhandlung. Übrigens, wie war dein Urlaub in Spanien?",
+                  "translation": {
+                    "en": "I work in a bookshop now. By the way, how was your holiday in Spain?",
+                    "fr": "Je travaille maintenant dans une librairie. Au fait, comment se sont passées tes vacances en Espagne ?"
+                  },
+                  "note": {
+                    "en": "Miriam answers briefly, then changes the topic with übrigens.",
+                    "fr": "Miriam répond brièvement, puis change de sujet avec übrigens.",
+                    "de": "Miriam antwortet kurz und wechselt dann mit übrigens das Thema."
+                  },
+                  "expressionIds": ["uebrigens-wie-war"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "jonas",
+                  "text": "Fantastisch! Ich bin zwei Wochen mit dem Fahrrad gefahren.",
+                  "translation": {
+                    "en": "Fantastic! I cycled for two weeks.",
+                    "fr": "Fantastique ! J’ai fait du vélo pendant deux semaines."
+                  },
+                  "note": {
+                    "en": "An extra detail helps to keep the conversation going.",
+                    "fr": "Un détail de plus aide à faire durer la conversation.",
+                    "de": "Ein zusätzliches Detail hilft, das Gespräch in Gang zu halten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "miriam",
+                  "text": "Echt? Das klingt spannend. Erzähl doch mal!",
+                  "translation": {
+                    "en": "Really? That sounds exciting. Tell me about it!",
+                    "fr": "Vraiment ? Ça a l’air passionnant. Raconte un peu !"
+                  },
+                  "note": {
+                    "en": "Echt? shows surprise and interest in a casual way.",
+                    "fr": "Echt? montre la surprise et l’intérêt de façon familière.",
+                    "de": "Echt? zeigt locker Überraschung und Interesse."
+                  },
+                  "expressionIds": ["erzaehl-doch-mal"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "jonas",
+                  "text": "Es war anstrengend, aber ich habe viele nette Leute getroffen.",
+                  "translation": {
+                    "en": "It was tiring, but I met lots of nice people.",
+                    "fr": "C’était fatigant, mais j’ai rencontré beaucoup de gens sympathiques."
+                  },
+                  "note": {
+                    "en": "Jonas tells his story in the Perfekt; with sein he uses war.",
+                    "fr": "Jonas raconte au Perfekt ; avec sein, il utilise war.",
+                    "de": "Jonas erzählt im Perfekt; bei sein benutzt er war."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "miriam",
+                  "text": "Das glaube ich dir. Oh, schon halb vier! Ich muss leider los.",
+                  "translation": {
+                    "en": "I believe you. Oh, half past three already! I’m afraid I have to go.",
+                    "fr": "Je te crois. Oh, déjà trois heures et demie ! Malheureusement, je dois y aller."
+                  },
+                  "note": {
+                    "en": "Looking at the time prepares the goodbye. Halb vier is 3:30.",
+                    "fr": "Parler de l’heure prépare le départ. Halb vier, c’est 3 h 30.",
+                    "de": "Der Blick auf die Uhr bereitet den Abschied vor. Halb vier ist 3:30 Uhr."
+                  },
+                  "expressionIds": ["ich-muss-leider-los"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "jonas",
+                  "text": "Schade! Bist du in Eile?",
+                  "translation": {
+                    "en": "What a pity! Are you in a hurry?",
+                    "fr": "Dommage ! Tu es pressée ?"
+                  },
+                  "note": {
+                    "en": "Schade! shows that he would have liked to talk longer.",
+                    "fr": "Schade! montre qu’il aurait aimé parler plus longtemps.",
+                    "de": "Schade! zeigt, dass er gern länger geredet hätte."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "miriam",
+                  "text": "Ja, ich habe gleich einen Termin. Aber es war schön, dich zu sehen!",
+                  "translation": {
+                    "en": "Yes, I have an appointment in a minute. But it was nice to see you!",
+                    "fr": "Oui, j’ai un rendez-vous dans un instant. Mais ça m’a fait plaisir de te voir !"
+                  },
+                  "note": {
+                    "en": "First the reason, then something kind: a polite way to end.",
+                    "fr": "D’abord la raison, puis un mot aimable : une façon polie de conclure.",
+                    "de": "Erst der Grund, dann etwas Nettes: So endet das Gespräch höflich."
+                  },
+                  "expressionIds": ["gleich-einen-termin", "schoen-dich-zu-sehen"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "jonas",
+                  "text": "Das finde ich auch. Wollen wir bald mal einen Kaffee trinken?",
+                  "translation": {
+                    "en": "I think so too. Shall we have a coffee together soon?",
+                    "fr": "Je trouve aussi. On prend un café ensemble bientôt ?"
+                  },
+                  "note": {
+                    "en": "Suggesting another meeting is a friendly way to finish.",
+                    "fr": "Proposer de se revoir est une façon amicale de terminer.",
+                    "de": "Ein neues Treffen vorzuschlagen ist ein freundlicher Abschluss."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "miriam",
+                  "text": "Gern! Ich schreibe dir. Mach’s gut, Jonas!",
+                  "translation": {
+                    "en": "I’d love to! I’ll write to you. Take care, Jonas!",
+                    "fr": "Avec plaisir ! Je t’écrirai. Porte-toi bien, Jonas !"
+                  },
+                  "note": {
+                    "en": "Mach’s gut! is a casual goodbye between people who say du.",
+                    "fr": "Mach’s gut! est un au revoir familier entre personnes qui se disent du.",
+                    "de": "Mach’s gut! ist ein lockerer Abschied unter Leuten, die sich duzen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "kennen-wir-uns",
+                  "answerExplanation": {
+                    "en": "Starts a conversation with someone who looks familiar.",
+                    "fr": "Pour aborder quelqu’un dont le visage t’est familier.",
+                    "de": "Damit sprichst du jemanden an, der dir bekannt vorkommt."
+                  }
+                },
+                {
+                  "id": "lange-nicht-gesehen",
+                  "answerExplanation": {
+                    "en": "For meeting someone again after a long time.",
+                    "fr": "Quand tu revois quelqu’un après longtemps.",
+                    "de": "Wenn du jemanden nach langer Zeit wiedertriffst."
+                  }
+                },
+                {
+                  "id": "was-machst-du-so",
+                  "answerExplanation": {
+                    "en": "Asks in general about someone’s life at the moment.",
+                    "fr": "Pour demander en général ce que l’autre fait en ce moment.",
+                    "de": "Fragt allgemein nach dem Leben im Moment."
+                  }
+                },
+                {
+                  "id": "uebrigens-wie-war",
+                  "answerExplanation": {
+                    "en": "Übrigens (by the way) opens a new topic.",
+                    "fr": "Übrigens (au fait) ouvre un nouveau sujet.",
+                    "de": "Übrigens leitet ein neues Thema ein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "erzaehl-doch-mal",
+                  "answerExplanation": {
+                    "en": "Encourages the other person to say more.",
+                    "fr": "Pour encourager l’autre à en dire plus.",
+                    "de": "Damit ermunterst du den anderen, mehr zu sagen."
+                  }
+                },
+                {
+                  "id": "ich-muss-leider-los",
+                  "answerExplanation": {
+                    "en": "Leider shows regret, los shows that you are leaving.",
+                    "fr": "Leider exprime le regret, los indique le départ.",
+                    "de": "Leider zeigt Bedauern, los zeigt, dass du gehst."
+                  }
+                },
+                {
+                  "id": "gleich-einen-termin",
+                  "answerExplanation": {
+                    "en": "Gives the reason for leaving; gleich means “very soon”.",
+                    "fr": "Donne la raison du départ ; gleich veut dire « dans très peu de temps ».",
+                    "de": "Nennt den Grund für den Abschied; gleich bedeutet „sehr bald“."
+                  }
+                },
+                {
+                  "id": "schoen-dich-zu-sehen",
+                  "answerExplanation": {
+                    "en": "A friendly closing sentence before the goodbye.",
+                    "fr": "Une phrase aimable avant de dire au revoir.",
+                    "de": "Ein freundlicher Schlusssatz vor dem Abschied."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "zufall",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Zufall.",
+                    "fr": "Nom masculin : der Zufall.",
+                    "de": "Maskulines Nomen: der Zufall."
+                  }
+                },
+                {
+                  "id": "eile",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Eile.",
+                    "fr": "Nom féminin : die Eile.",
+                    "de": "Feminines Nomen: die Eile."
+                  }
+                },
+                {
+                  "id": "thema",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Thema.",
+                    "fr": "Nom neutre : das Thema.",
+                    "de": "Neutrales Nomen: das Thema."
+                  }
+                },
+                {
+                  "id": "plaudern",
+                  "answerExplanation": {
+                    "en": "Verb: to talk in a relaxed way.",
+                    "fr": "Verbe : parler de façon détendue.",
+                    "de": "Verb: sich locker unterhalten."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["zufall", "eile", "thema"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "kennen-wir-uns",
+              "context": { "roleId": "miriam", "text": "Hallo! Ist der Platz hier noch frei?" },
+              "roleId": "jonas",
+              "before": "Ja, klar.",
+              "after": "aus dem Fitnessstudio?",
+              "choiceExpressionIds": [
+                "was-machst-du-so",
+                "kennen-wir-uns",
+                "uebrigens-wie-war",
+                "gleich-einen-termin"
+              ],
+              "answerExplanation": {
+                "en": "Aus dem Fitnessstudio says where they may know each other from.",
+                "fr": "Aus dem Fitnessstudio dit d’où ils se connaissent peut-être.",
+                "de": "Aus dem Fitnessstudio sagt, woher sie sich vielleicht kennen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "lange-nicht-gesehen",
+              "context": { "roleId": "jonas", "text": "Miriam! Bist du das wirklich?" },
+              "roleId": "miriam",
+              "before": "Ja, Jonas!",
+              "after": "Das letzte Mal war vor zwei Jahren.",
+              "choiceExpressionIds": [
+                "ich-muss-leider-los",
+                "erzaehl-doch-mal",
+                "lange-nicht-gesehen",
+                "gleich-einen-termin"
+              ],
+              "answerExplanation": {
+                "en": "Their last meeting was two years ago: that is a long time.",
+                "fr": "Leur dernière rencontre date d’il y a deux ans : ça fait longtemps.",
+                "de": "Das letzte Treffen war vor zwei Jahren, also vor langer Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "uebrigens-wie-war",
+              "context": { "roleId": "miriam", "text": "Seit Montag arbeite ich wieder." },
+              "roleId": "jonas",
+              "before": "",
+              "after": "deine Reise nach Italien?",
+              "choiceExpressionIds": [
+                "uebrigens-wie-war",
+                "kennen-wir-uns",
+                "ich-muss-leider-los",
+                "erzaehl-doch-mal"
+              ],
+              "answerExplanation": {
+                "en": "Wie war + event asks how something went.",
+                "fr": "Wie war + événement demande comment quelque chose s’est passé.",
+                "de": "Mit wie war + Ereignis fragst du, wie etwas gewesen ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "was-machst-du-so",
+              "context": { "roleId": "miriam", "text": "Mir geht es gut, danke." },
+              "roleId": "jonas",
+              "before": "Das freut mich.",
+              "after": "Arbeitest du noch im Krankenhaus?",
+              "choiceExpressionIds": [
+                "gleich-einen-termin",
+                "ich-muss-leider-los",
+                "schoen-dich-zu-sehen",
+                "was-machst-du-so"
+              ],
+              "answerExplanation": {
+                "en": "He asks about her life; the question about work follows naturally.",
+                "fr": "Il l’interroge sur sa vie ; la question sur le travail suit naturellement.",
+                "de": "Er fragt nach ihrem Leben; dazu passt die Frage nach der Arbeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "erzaehl-doch-mal",
+              "context": { "roleId": "jonas", "text": "Gestern ist mir etwas Lustiges passiert." },
+              "roleId": "miriam",
+              "before": "Wirklich?",
+              "after": "Ich bin neugierig.",
+              "choiceExpressionIds": [
+                "lange-nicht-gesehen",
+                "erzaehl-doch-mal",
+                "gleich-einen-termin",
+                "schoen-dich-zu-sehen"
+              ],
+              "answerExplanation": {
+                "en": "She is curious and wants to hear the story.",
+                "fr": "Elle est curieuse et veut entendre l’histoire.",
+                "de": "Sie ist neugierig und möchte die Geschichte hören."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "ich-muss-leider-los",
+              "context": { "roleId": "jonas", "text": "Trinken wir noch einen Kaffee?" },
+              "roleId": "miriam",
+              "before": "Das geht nicht.",
+              "after": "Mein Zug fährt in zehn Minuten.",
+              "choiceExpressionIds": [
+                "was-machst-du-so",
+                "erzaehl-doch-mal",
+                "ich-muss-leider-los",
+                "lange-nicht-gesehen"
+              ],
+              "answerExplanation": {
+                "en": "Her train leaves soon, so she has to go.",
+                "fr": "Son train part bientôt, elle doit donc y aller.",
+                "de": "Ihr Zug fährt bald, also muss sie gehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "gleich-einen-termin",
+              "context": { "roleId": "miriam", "text": "Warum musst du schon gehen?" },
+              "roleId": "jonas",
+              "before": "",
+              "after": "Um drei muss ich beim Zahnarzt sein.",
+              "choiceExpressionIds": [
+                "gleich-einen-termin",
+                "was-machst-du-so",
+                "lange-nicht-gesehen",
+                "erzaehl-doch-mal"
+              ],
+              "answerExplanation": {
+                "en": "She asks why; the appointment is the reason.",
+                "fr": "Elle demande pourquoi ; le rendez-vous est la raison.",
+                "de": "Sie fragt nach dem Grund, und der Termin ist der Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "schoen-dich-zu-sehen",
+              "context": { "roleId": "jonas", "text": "Ich muss jetzt zum Bus. Tschüss, Miriam!" },
+              "roleId": "miriam",
+              "before": "Tschüss, Jonas!",
+              "after": "Bis bald!",
+              "choiceExpressionIds": [
+                "kennen-wir-uns",
+                "uebrigens-wie-war",
+                "erzaehl-doch-mal",
+                "schoen-dich-zu-sehen"
+              ],
+              "answerExplanation": {
+                "en": "They are saying goodbye, so a friendly closing sentence fits.",
+                "fr": "Ils se disent au revoir : une phrase de conclusion aimable convient.",
+                "de": "Sie verabschieden sich, also passt ein freundlicher Schlusssatz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "kennen-wir-uns",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Kennen" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "uns" },
+                { "tokenId": "t4", "text": "nicht" },
+                { "tokenId": "t5", "text": "von der" },
+                { "tokenId": "t6", "text": "Party?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The verb comes first in this question; nicht stands before the place.",
+                "fr": "Le verbe est en tête de cette question ; nicht se place avant le lieu.",
+                "de": "Das Verb steht in dieser Frage am Anfang, nicht steht vor dem Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "lange-nicht-gesehen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Hallo, Miriam!" },
+                { "tokenId": "t2", "text": "Wir" },
+                { "tokenId": "t3", "text": "haben" },
+                { "tokenId": "t4", "text": "uns" },
+                { "tokenId": "t5", "text": "ja" },
+                { "tokenId": "t6", "text": "lange" },
+                { "tokenId": "t7", "text": "nicht" },
+                { "tokenId": "t8", "text": "gesehen!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Haben is in second position, the participle gesehen at the end.",
+                "fr": "Haben est en deuxième position, le participe gesehen à la fin.",
+                "de": "Haben steht auf Position 2, das Partizip gesehen am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "was-machst-du-so",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und" },
+                { "tokenId": "t2", "text": "was" },
+                { "tokenId": "t3", "text": "machst" },
+                { "tokenId": "t4", "text": "du" },
+                { "tokenId": "t5", "text": "so?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After was comes the verb, then du; so is at the end.",
+                "fr": "Après was vient le verbe, puis du ; so est à la fin.",
+                "de": "Nach was kommt das Verb, dann du; so steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "uebrigens-wie-war",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Übrigens," },
+                { "tokenId": "t2", "text": "wie" },
+                { "tokenId": "t3", "text": "war" },
+                { "tokenId": "t4", "text": "deine" },
+                { "tokenId": "t5", "text": "Prüfung?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Übrigens stands before the question here, separated by a comma.",
+                "fr": "Übrigens se place ici devant la question, séparé par une virgule.",
+                "de": "Übrigens steht hier vor der Frage, mit einem Komma getrennt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "erzaehl-doch-mal",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Erzähl" },
+                { "tokenId": "t2", "text": "doch" },
+                { "tokenId": "t3", "text": "mal," },
+                { "tokenId": "t4", "text": "wie" },
+                { "tokenId": "t5", "text": "es" },
+                { "tokenId": "t6", "text": "war!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Doch comes before mal; in the indirect question the verb is at the end.",
+                "fr": "Doch vient avant mal ; dans la question indirecte, le verbe est à la fin.",
+                "de": "Doch steht vor mal; in der indirekten Frage steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "ich-muss-leider-los",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "leider" },
+                { "tokenId": "t4", "text": "los," },
+                { "tokenId": "t5", "text": "es" },
+                { "tokenId": "t6", "text": "ist" },
+                { "tokenId": "t7", "text": "schon" },
+                { "tokenId": "t8", "text": "spät." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"],
+                ["t1", "t2", "t4", "t5", "t6", "t3", "t7", "t8"],
+                ["t1", "t2", "t4", "t3", "t6", "t5", "t7", "t8"]
+              ],
+              "answerExplanation": {
+                "en": "Los closes the first part; the reason follows after the comma.",
+                "fr": "Los termine la première partie ; la raison suit après la virgule.",
+                "de": "Los schließt den ersten Teil ab, nach dem Komma folgt der Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "gleich-einen-termin",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "habe" },
+                { "tokenId": "t3", "text": "gleich" },
+                { "tokenId": "t4", "text": "einen" },
+                { "tokenId": "t5", "text": "Termin" },
+                { "tokenId": "t6", "text": "beim" },
+                { "tokenId": "t7", "text": "Arzt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The time word gleich comes before einen Termin.",
+                "fr": "Le mot de temps gleich vient avant einen Termin.",
+                "de": "Die Zeitangabe gleich steht vor einen Termin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "schoen-dich-zu-sehen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Es" },
+                { "tokenId": "t2", "text": "war" },
+                { "tokenId": "t3", "text": "schön," },
+                { "tokenId": "t4", "text": "dich" },
+                { "tokenId": "t5", "text": "zu" },
+                { "tokenId": "t6", "text": "sehen," },
+                { "tokenId": "t7", "text": "Jonas!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After es war schön comes the infinitive with zu: dich zu sehen.",
+                "fr": "Après es war schön vient l’infinitif avec zu : dich zu sehen.",
+                "de": "Nach es war schön folgt der Infinitiv mit zu: dich zu sehen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "kennen-wir-uns",
+              "context": { "roleId": "miriam", "text": "Guten Abend! Ich bin Miriam." },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Mach’s gut, bis morgen!" },
+                { "optionId": "o2", "text": "Hallo, Miriam! Kennen wir uns nicht aus der Schule?" },
+                { "optionId": "o3", "text": "Nein, er kommt später." },
+                { "optionId": "o4", "text": "Gern, mit Milch und Zucker." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She introduces herself; he greets her and thinks he knows her.",
+                "fr": "Elle se présente ; il la salue et pense la connaître.",
+                "de": "Sie stellt sich vor; er grüßt sie und glaubt, sie zu kennen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "lange-nicht-gesehen",
+              "context": { "roleId": "jonas", "text": "Hallo, Miriam! Ich bin’s, Jonas." },
+              "roleId": "miriam",
+              "options": [
+                { "optionId": "o1", "text": "Nein, ich habe keinen Hunger." },
+                { "optionId": "o2", "text": "Gern, um acht Uhr." },
+                { "optionId": "o3", "text": "Ja, sie wohnt in Bremen." },
+                { "optionId": "o4", "text": "Jonas! Wir haben uns ja lange nicht gesehen!" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She recognises him and is happy to meet him again.",
+                "fr": "Elle le reconnaît et se réjouit de le revoir.",
+                "de": "Sie erkennt ihn und freut sich über das Wiedersehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "was-machst-du-so",
+              "context": { "roleId": "jonas", "text": "Mir geht es gut. Und dir?" },
+              "roleId": "miriam",
+              "options": [
+                { "optionId": "o1", "text": "Mir auch, danke. Was machst du so?" },
+                { "optionId": "o2", "text": "Er ist gestern angekommen." },
+                { "optionId": "o3", "text": "Sie hat am Montag Geburtstag." },
+                { "optionId": "o4", "text": "Das macht zwölf Euro." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She answers his question and asks one back.",
+                "fr": "Elle répond à sa question et lui en pose une à son tour.",
+                "de": "Sie beantwortet seine Frage und fragt zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "uebrigens-wie-war",
+              "context": { "roleId": "miriam", "text": "Ich bin seit gestern wieder zu Hause." },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Gute Reise und viel Spaß!" },
+                { "optionId": "o2", "text": "Guten Appetit!" },
+                { "optionId": "o3", "text": "Schön! Übrigens, wie war dein Urlaub?" },
+                { "optionId": "o4", "text": "Ja, das ist mein Bruder." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She is back, so he asks how her holiday was.",
+                "fr": "Elle est rentrée, il lui demande donc comment étaient ses vacances.",
+                "de": "Sie ist zurück, also fragt er nach ihrem Urlaub."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "erzaehl-doch-mal",
+              "context": { "roleId": "miriam", "text": "Ich habe eine neue Arbeit!" },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Gute Besserung!" },
+                { "optionId": "o2", "text": "Toll! Erzähl doch mal!" },
+                { "optionId": "o3", "text": "Nein, danke, ich bin satt." },
+                { "optionId": "o4", "text": "Um Viertel nach sieben." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He is pleased and wants to know more.",
+                "fr": "Il est content et veut en savoir plus.",
+                "de": "Er freut sich und möchte mehr wissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "ich-muss-leider-los",
+              "context": { "roleId": "jonas", "text": "Kommst du noch mit ins Café?" },
+              "roleId": "miriam",
+              "options": [
+                { "optionId": "o1", "text": "Nein, er kommt aus Bonn." },
+                { "optionId": "o2", "text": "Ja, das war gestern." },
+                { "optionId": "o3", "text": "Heute nicht, ich muss leider los." },
+                { "optionId": "o4", "text": "Doch, sie ist Lehrerin." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She politely declines because she has to go.",
+                "fr": "Elle refuse poliment, car elle doit partir.",
+                "de": "Sie lehnt höflich ab, weil sie gehen muss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "gleich-einen-termin",
+              "context": { "roleId": "miriam", "text": "Hast du noch Zeit für einen Kaffee?" },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Nein, ich habe gleich einen Termin." },
+                { "optionId": "o2", "text": "Ja, der Kaffee war teuer." },
+                { "optionId": "o3", "text": "Ja, seit zwei Jahren." },
+                { "optionId": "o4", "text": "Nein, das ist meine Tasche." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He has no time and gives the reason.",
+                "fr": "Il n’a pas le temps et donne la raison.",
+                "de": "Er hat keine Zeit und nennt den Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "schoen-dich-zu-sehen",
+              "context": { "roleId": "jonas", "text": "So, mein Bus kommt. Tschüss!" },
+              "roleId": "miriam",
+              "options": [
+                { "optionId": "o1", "text": "Kennen wir uns nicht vom Sport?" },
+                { "optionId": "o2", "text": "Hallo! Wie heißt du?" },
+                { "optionId": "o3", "text": "Guten Morgen! Hast du gut geschlafen?" },
+                { "optionId": "o4", "text": "Tschüss, Jonas! Es war schön, dich zu sehen." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He says goodbye; the other replies start a conversation.",
+                "fr": "Il dit au revoir ; les autres réponses commencent une conversation.",
+                "de": "Er verabschiedet sich; die anderen Antworten beginnen ein Gespräch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zufall",
+              "wordId": "zufall",
+              "prompt": { "en": "coincidence", "fr": "hasard" },
+              "accepted": { "answers": ["der Zufall"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Zufall.",
+                "fr": "Nom masculin : der Zufall.",
+                "de": "Maskulines Nomen: der Zufall."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-eile",
+              "wordId": "eile",
+              "prompt": { "en": "hurry (noun, E…)", "fr": "hâte (E…)" },
+              "accepted": { "answers": ["die Eile"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Eile.",
+                "fr": "Nom féminin : die Eile.",
+                "de": "Feminines Nomen: die Eile."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-thema",
+              "wordId": "thema",
+              "prompt": { "en": "topic (of a conversation)", "fr": "sujet (d’une conversation)" },
+              "accepted": { "answers": ["das Thema", "das Gesprächsthema"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Thema.",
+                "fr": "Nom neutre : das Thema.",
+                "de": "Neutrales Nomen: das Thema."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-plaudern",
+              "wordId": "plaudern",
+              "prompt": { "en": "to chat (pl…)", "fr": "bavarder (pl…)" },
+              "accepted": { "answers": ["plaudern", "plauschen"] },
+              "answerExplanation": {
+                "en": "Verb: plaudern, to talk in a relaxed way.",
+                "fr": "Verbe : plaudern, parler de façon détendue.",
+                "de": "Verb: plaudern, sich locker unterhalten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "lange-nicht-gesehen",
+              "context": {
+                "roleId": "jonas",
+                "text": "Hallo, Miriam! Das letzte Mal war auf Toms Hochzeit, oder?"
+              },
+              "roleId": "miriam",
+              "tokens": [
+                { "tokenId": "t1", "text": "Stimmt, wir" },
+                { "tokenId": "t2", "text": "sind" },
+                { "tokenId": "t3", "text": "haben" },
+                { "tokenId": "t4", "text": "uns ja lange nicht" },
+                { "tokenId": "t6", "text": "sehen!" },
+                { "tokenId": "t7", "text": "gesehen!" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t1", "t3", "t4", "t7"]],
+              "answerExplanation": {
+                "en": "Sehen forms the Perfekt with haben and the participle gesehen.",
+                "fr": "Sehen forme le Perfekt avec haben et le participe gesehen.",
+                "de": "Sehen bildet das Perfekt mit haben und dem Partizip gesehen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "uebrigens-wie-war",
+              "context": { "roleId": "miriam", "text": "Bei mir im Büro ist alles wie immer." },
+              "roleId": "jonas",
+              "tokens": [
+                { "tokenId": "t1", "text": "Übrigens," },
+                { "tokenId": "t2", "text": "was" },
+                { "tokenId": "t3", "text": "wie" },
+                { "tokenId": "t4", "text": "war" },
+                { "tokenId": "t5", "text": "deine" },
+                { "tokenId": "t6", "text": "dein" },
+                { "tokenId": "t7", "text": "Ausflug" },
+                { "tokenId": "t8", "text": "nach Wien?" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t1", "t3", "t4", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Wie asks how it was; Ausflug is masculine, so dein.",
+                "fr": "Wie demande comment c’était ; Ausflug est masculin, donc dein.",
+                "de": "Mit wie fragst du, wie es gewesen ist; Ausflug ist maskulin, also dein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "erzaehl-doch-mal",
+              "context": { "roleId": "miriam", "text": "Im Sommer war ich in Norwegen." },
+              "roleId": "jonas",
+              "tokens": [
+                { "tokenId": "t1", "text": "Erzählst" },
+                { "tokenId": "t2", "text": "Erzähl" },
+                { "tokenId": "t3", "text": "doch mal," },
+                { "tokenId": "t4", "text": "was du" },
+                { "tokenId": "t5", "text": "dort gemacht" },
+                { "tokenId": "t6", "text": "bist!" },
+                { "tokenId": "t7", "text": "hast!" }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t2", "t3", "t4", "t5", "t7"]],
+              "answerExplanation": {
+                "en": "The du imperative is erzähl, without -st; machen takes haben.",
+                "fr": "L’impératif avec du est erzähl, sans -st ; machen se conjugue avec haben.",
+                "de": "Der Imperativ mit du heißt erzähl, ohne -st; machen bildet das Perfekt mit haben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "schoen-dich-zu-sehen",
+              "context": {
+                "roleId": "jonas",
+                "text": "Mein Zug kommt gleich. Mach’s gut, Miriam!"
+              },
+              "roleId": "miriam",
+              "tokens": [
+                { "tokenId": "t1", "text": "Es war" },
+                { "tokenId": "t2", "text": "schöne," },
+                { "tokenId": "t3", "text": "schön," },
+                { "tokenId": "t4", "text": "dir" },
+                { "tokenId": "t5", "text": "dich" },
+                { "tokenId": "t6", "text": "zu sehen" },
+                { "tokenId": "t7", "text": "und mit dir" },
+                { "tokenId": "t8", "text": "zu plaudern!" }
+              ],
+              "distractorTokenIds": ["t2", "t4"],
+              "acceptedOrders": [["t1", "t3", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "After war the adjective has no ending; sehen takes the accusative dich.",
+                "fr": "Après war, l’adjectif n’a pas de terminaison ; sehen demande l’accusatif dich.",
+                "de": "Nach war hat das Adjektiv keine Endung; sehen braucht den Akkusativ dich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "jonas",
+                  "before": "Hallo!",
+                  "translation": {
+                    "en": "Hello! Don’t we know each other from the dance class?",
+                    "fr": "Salut ! On ne se connaît pas du cours de danse ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "kennen-wir-uns",
+                    "accepted": {
+                      "answers": [
+                        "Kennen wir uns nicht",
+                        "Kennen wir beide uns nicht",
+                        "Kennen wir zwei uns nicht"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He thinks he knows her: Kennen wir uns nicht …?",
+                      "fr": "Il pense la connaître : Kennen wir uns nicht …?",
+                      "de": "Er glaubt, sie zu kennen: Kennen wir uns nicht …?"
+                    }
+                  },
+                  "after": "vom Tanzkurs? (kennen, nicht)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "miriam",
+                  "before": "Doch, genau! Du bist Jonas, oder? Ich bin Miriam.",
+                  "translation": {
+                    "en": "Yes, exactly! You’re Jonas, aren’t you? I’m Miriam.",
+                    "fr": "Si, exactement ! Tu es Jonas, non ? Moi, c’est Miriam."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "jonas",
+                  "before": "Richtig! So ein Zufall! Wie geht es dir?",
+                  "translation": {
+                    "en": "That’s right! What a coincidence! How are you?",
+                    "fr": "C’est ça ! Quel hasard ! Comment vas-tu ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "miriam",
+                  "before": "Sehr gut, danke. Und du?",
+                  "translation": {
+                    "en": "Very well, thank you. And you? What are you up to these days?",
+                    "fr": "Très bien, merci. Et toi ? Qu’est-ce que tu deviens ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "was-machst-du-so",
+                    "accepted": {
+                      "answers": [
+                        "Was machst du so",
+                        "Was machst du denn so",
+                        "Was machst du zurzeit so",
+                        "Was machst du im Moment so",
+                        "Was machst du gerade so",
+                        "Was machst du jetzt so",
+                        "Was machst du eigentlich so",
+                        "Was machst du momentan so"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks in general about his life: Was machst du so?",
+                      "fr": "Elle l’interroge en général sur sa vie : Was machst du so?",
+                      "de": "Sie fragt allgemein nach seinem Leben: Was machst du so?"
+                    }
+                  },
+                  "after": "? (machen, so)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "jonas",
+                  "before": "Ich lerne jetzt Gitarre. Und du, tanzt du noch?",
+                  "translation": {
+                    "en": "I’m learning the guitar now. And you, do you still dance?",
+                    "fr": "J’apprends la guitare maintenant. Et toi, tu danses encore ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "miriam",
+                  "before": "Ja, jeden Dienstag. Komm doch mal wieder mit!",
+                  "translation": {
+                    "en": "Yes, every Tuesday. Why don’t you come along again some time?",
+                    "fr": "Oui, tous les mardis. Reviens donc avec nous un de ces jours !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "jonas",
+                  "before": "Gern! Oh, schon drei Uhr.",
+                  "translation": {
+                    "en": "I’d love to! Oh, three o’clock already. I’m afraid I have to go.",
+                    "fr": "Avec plaisir ! Oh, déjà trois heures. Malheureusement, je dois y aller."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "ich-muss-leider-los",
+                    "accepted": {
+                      "answers": [
+                        "Ich muss leider los",
+                        "Leider muss ich los",
+                        "Ich muss jetzt leider los",
+                        "Ich muss leider jetzt los",
+                        "Leider muss ich jetzt los",
+                        "Jetzt muss ich leider los",
+                        "Ich muss leider schon los",
+                        "Ich muss leider gleich los"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He announces politely that he is leaving: Ich muss leider los.",
+                      "fr": "Il annonce poliment qu’il part : Ich muss leider los.",
+                      "de": "Er sagt höflich, dass er geht: Ich muss leider los."
+                    }
+                  },
+                  "after": ". (leider, los)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "miriam",
+                  "before": "Schade! Warum bist du so in Eile?",
+                  "translation": {
+                    "en": "What a pity! Why are you in such a hurry?",
+                    "fr": "Dommage ! Pourquoi es-tu si pressé ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "jonas",
+                  "before": "Tut mir leid,",
+                  "translation": {
+                    "en": "Sorry, I have an appointment with my boss in a minute.",
+                    "fr": "Désolé, j’ai un rendez-vous avec ma cheffe dans un instant."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "gleich-einen-termin",
+                    "accepted": {
+                      "answers": [
+                        "ich habe gleich einen Termin",
+                        "ich hab gleich einen Termin",
+                        "ich hab’ gleich einen Termin",
+                        "gleich habe ich einen Termin",
+                        "gleich hab ich einen Termin",
+                        "ich habe gleich noch einen Termin",
+                        "ich habe jetzt gleich einen Termin"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives the reason: ich habe gleich einen Termin.",
+                      "fr": "Il donne la raison : ich habe gleich einen Termin.",
+                      "de": "Er nennt den Grund: ich habe gleich einen Termin."
+                    }
+                  },
+                  "after": "mit meiner Chefin. (gleich, Termin)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "miriam",
+                  "before": "Kein Problem. Dann bis bald im Tanzkurs!",
+                  "translation": {
+                    "en": "No problem. See you soon at the dance class, then!",
+                    "fr": "Pas de problème. Alors à bientôt au cours de danse !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

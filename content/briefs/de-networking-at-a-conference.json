@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 2,
+  "id": "de-networking-at-a-conference",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Auf einer Fachtagung Kontakte knüpfen",
+  "objective": {
+    "en": "Start a conversation at a conference, find common ground with a speaker and secure the contact before you part.",
+    "fr": "Engager la conversation lors d’un colloque, trouver des points communs avec une conférencière et garder le contact.",
+    "de": "Auf einer Tagung ins Gespräch kommen, Gemeinsamkeiten finden und den Kontakt sichern."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:32:32.730Z",
+    "inputHashes": { "outline": "89806a990a874879a8a1f17581f53cb430301613d774dd843d3a699eb74446af" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "At a specialist conference, a participant approaches a speaker after her talk.",
+    "fr": "Lors d’un colloque, un participant aborde une conférencière après son exposé.",
+    "de": "Auf einer Fachtagung spricht ein Teilnehmer eine Referentin nach ihrem Vortrag an."
+  },
+  "coverageNotes": {
+    "en": "Starting the conversation (Darf ich mich kurz vorstellen?, Ihren Vortrag fand ich sehr aufschlussreich.), asking and finding common ground (Mich würde interessieren, Woran arbeiten Sie gerade?, Da sehe ich einige Berührungspunkte.), securing the contact and leaving politely (Lassen Sie uns in Kontakt bleiben., Ich will Sie nicht länger aufhalten.).",
+    "fr": "Engager la conversation (Darf ich mich kurz vorstellen?, Ihren Vortrag fand ich sehr aufschlussreich.), questionner et trouver des points communs (Mich würde interessieren, Woran arbeiten Sie gerade?, Da sehe ich einige Berührungspunkte.), garder le contact et prendre congé poliment (Lassen Sie uns in Kontakt bleiben., Ich will Sie nicht länger aufhalten.).",
+    "de": "Ins Gespräch kommen (Darf ich mich kurz vorstellen?, Ihren Vortrag fand ich sehr aufschlussreich.), nachfragen und Gemeinsamkeiten finden (Mich würde interessieren, Woran arbeiten Sie gerade?, Da sehe ich einige Berührungspunkte.), den Kontakt sichern und sich höflich lösen (Lassen Sie uns in Kontakt bleiben., Ich will Sie nicht länger aufhalten.)."
+  },
+  "prerequisites": [
+    {
+      "en": "Indirect questions with ob and question words",
+      "fr": "Les questions indirectes avec ob et les mots interrogatifs",
+      "de": "Indirekte Fragen mit ob und W-Wörtern"
+    }
+  ],
+  "roles": [
+    {
+      "id": "teilnehmer",
+      "label": "der Teilnehmer",
+      "translation": { "en": "the participant", "fr": "le participant" }
+    },
+    {
+      "id": "referentin",
+      "label": "die Referentin",
+      "translation": { "en": "the speaker", "fr": "la conférencière" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "vorstellen",
+      "text": "Darf ich mich kurz vorstellen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["May I briefly introduce myself?"],
+        "fr": ["Puis-je me présenter rapidement ?"]
+      },
+      "explanation": {
+        "en": "A polite way to approach a stranger; your name and institution follow. It suits formal situations.",
+        "fr": "Une façon polie d’aborder une personne inconnue ; ton nom et ton institution suivent. Convient aux situations formelles.",
+        "de": "So sprichst du eine fremde Person höflich an; danach folgen Name und Institution. Passt in formellen Situationen."
+      },
+      "example": {
+        "text": "Entschuldigen Sie, darf ich mich kurz vorstellen? Mein Name ist Aylin Demir.",
+        "translation": {
+          "en": "Excuse me, may I briefly introduce myself? My name is Aylin Demir.",
+          "fr": "Excusez-moi, puis-je me présenter rapidement ? Je m’appelle Aylin Demir."
+        }
+      }
+    },
+    {
+      "id": "vortrag",
+      "text": "Ihren Vortrag fand ich sehr aufschlussreich.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I found your talk very illuminating."],
+        "fr": ["J’ai trouvé votre exposé très éclairant."]
+      },
+      "explanation": {
+        "en": "A professional compliment (Sie): aufschlussreich says that you gained new insights. Add a concrete detail to sound sincere.",
+        "fr": "Un compliment professionnel (Sie) : aufschlussreich dit que tu as appris quelque chose. Ajoute un détail concret pour paraître sincère.",
+        "de": "Ein fachliches Kompliment (Sie): aufschlussreich heißt, dass du neue Einsichten gewonnen hast. Mit einem konkreten Detail wirkt es ehrlich."
+      },
+      "example": {
+        "text": "Frau Dr. Wolf, Ihren Vortrag fand ich sehr aufschlussreich.",
+        "translation": {
+          "en": "Dr Wolf, I found your talk very illuminating.",
+          "fr": "Madame Wolf, j’ai trouvé votre exposé très éclairant."
+        }
+      }
+    },
+    {
+      "id": "interessieren",
+      "text": "Mich würde interessieren",
+      "openEnd": true,
+      "translations": { "en": ["I’d be interested to know"], "fr": ["J’aimerais savoir"] },
+      "explanation": {
+        "en": "Introduces a polite question. An indirect question follows, with the verb at the end: …, wie Sie das sehen.",
+        "fr": "Introduit une question polie. Une question indirecte suit, avec le verbe à la fin : …, wie Sie das sehen.",
+        "de": "Leitet eine höfliche Frage ein. Es folgt eine indirekte Frage mit dem Verb am Ende: …, wie Sie das sehen."
+      },
+      "example": {
+        "text": "Mich würde interessieren, wie Sie auf das Thema gekommen sind.",
+        "translation": {
+          "en": "I’d be interested to know how you came across the topic.",
+          "fr": "J’aimerais savoir comment vous en êtes venue à ce sujet."
+        }
+      }
+    },
+    {
+      "id": "woran",
+      "text": "Woran arbeiten Sie gerade?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What are you working on at the moment?"],
+        "fr": ["Sur quoi travaillez-vous en ce moment ?"]
+      },
+      "explanation": {
+        "en": "Shows interest in the other person’s work (Sie). Woran comes from arbeiten an.",
+        "fr": "Montre de l’intérêt pour le travail de l’autre (Sie). Woran vient de arbeiten an.",
+        "de": "Zeigt Interesse an der Arbeit des Gegenübers (Sie). Woran kommt von arbeiten an."
+      },
+      "example": {
+        "text": "Woran arbeiten Sie gerade, wenn ich fragen darf?",
+        "translation": {
+          "en": "What are you working on at the moment, if I may ask?",
+          "fr": "Sur quoi travaillez-vous en ce moment, si je puis me permettre ?"
+        }
+      }
+    },
+    {
+      "id": "beruehrung",
+      "text": "Da sehe ich einige Berührungspunkte.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I can see some common ground there."],
+        "fr": ["J’y vois quelques points communs."]
+      },
+      "explanation": {
+        "en": "Points out that your work and the other person’s overlap. A good bridge to a possible collaboration.",
+        "fr": "Souligne que ton travail et celui de l’autre se recoupent. Une bonne transition vers une éventuelle collaboration.",
+        "de": "Macht deutlich, dass sich deine Arbeit und die des anderen überschneiden. Eine gute Brücke zu einer möglichen Zusammenarbeit."
+      },
+      "example": {
+        "text": "Sie forschen zur Pflege? Da sehe ich einige Berührungspunkte.",
+        "translation": {
+          "en": "You do research on care? I can see some common ground there.",
+          "fr": "Vous faites de la recherche sur les soins ? J’y vois quelques points communs."
+        }
+      }
+    },
+    {
+      "id": "kontakt",
+      "text": "Lassen Sie uns in Kontakt bleiben.",
+      "openEnd": false,
+      "translations": { "en": ["Let’s stay in touch."], "fr": ["Restons en contact."] },
+      "explanation": {
+        "en": "A friendly suggestion near the end of the conversation (Sie). Often you then exchange cards or addresses.",
+        "fr": "Une proposition aimable vers la fin de la conversation (Sie). Souvent, on échange ensuite ses cartes ou ses adresses.",
+        "de": "Ein freundlicher Vorschlag gegen Ende des Gesprächs (Sie). Oft tauscht man danach Karten oder Adressen aus."
+      },
+      "example": {
+        "text": "Lassen Sie uns in Kontakt bleiben, auch nach der Tagung.",
+        "translation": {
+          "en": "Let’s stay in touch, even after the conference.",
+          "fr": "Restons en contact, même après le colloque."
+        }
+      }
+    },
+    {
+      "id": "aufhalten",
+      "text": "Ich will Sie nicht länger aufhalten.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I won’t keep you any longer."],
+        "fr": ["Je ne veux pas vous retenir plus longtemps."]
+      },
+      "explanation": {
+        "en": "Ends the conversation tactfully, out of consideration for the other person’s time (Sie).",
+        "fr": "Met fin à la conversation avec tact, par égard pour le temps de l’autre (Sie).",
+        "de": "Beendet das Gespräch taktvoll, mit Rücksicht auf die Zeit des anderen (Sie)."
+      },
+      "example": {
+        "text": "Ihr Taxi ist da, ich will Sie nicht länger aufhalten.",
+        "translation": {
+          "en": "Your taxi is here, I won’t keep you any longer.",
+          "fr": "Votre taxi est là, je ne veux pas vous retenir plus longtemps."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "visitenkarte",
+      "term": "Visitenkarte",
+      "teachingForm": "die Visitenkarte",
+      "translations": { "en": ["business card"], "fr": ["carte de visite"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Karte. Plural: die Visitenkarten.",
+        "fr": "Nom féminin, comme die Karte. Pluriel : die Visitenkarten.",
+        "de": "Feminines Nomen, wie die Karte. Plural: die Visitenkarten."
+      },
+      "example": {
+        "text": "Haben Sie eine Visitenkarte dabei?",
+        "translation": {
+          "en": "Do you have a business card with you?",
+          "fr": "Avez-vous une carte de visite sur vous ?"
+        }
+      }
+    },
+    {
+      "id": "namensschild",
+      "term": "Namensschild",
+      "teachingForm": "das Namensschild",
+      "translations": { "en": ["name badge"], "fr": ["badge nominatif"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Schild (sign). Plural: die Namensschilder.",
+        "fr": "Nom neutre, comme das Schild (panneau). Pluriel : die Namensschilder.",
+        "de": "Neutrales Nomen, wie das Schild. Plural: die Namensschilder."
+      },
+      "example": {
+        "text": "Das Namensschild bekommen Sie am Empfang.",
+        "translation": {
+          "en": "You’ll get the name badge at reception.",
+          "fr": "Vous recevrez le badge nominatif à l’accueil."
+        }
+      }
+    },
+    {
+      "id": "tagungsband",
+      "term": "Tagungsband",
+      "teachingForm": "der Tagungsband",
+      "translations": { "en": ["conference proceedings"], "fr": ["actes du colloque"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Band is a volume, here the book with the conference papers. Plural: die Tagungsbände.",
+        "fr": "Nom masculin : der Band est un volume, ici le livre qui réunit les contributions. Pluriel : die Tagungsbände.",
+        "de": "Maskulines Nomen: der Band ist ein Buch, hier das mit den Beiträgen der Tagung. Plural: die Tagungsbände."
+      },
+      "example": {
+        "text": "Der Tagungsband erscheint im Frühjahr.",
+        "translation": {
+          "en": "The conference proceedings will be published in spring.",
+          "fr": "Les actes du colloque paraîtront au printemps."
+        }
+      }
+    },
+    {
+      "id": "podiumsdiskussion",
+      "term": "Podiumsdiskussion",
+      "teachingForm": "die Podiumsdiskussion",
+      "translations": { "en": ["panel discussion"], "fr": ["table ronde"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Diskussion: experts debate in front of an audience.",
+        "fr": "Nom féminin, comme die Diskussion : des spécialistes débattent devant un public.",
+        "de": "Feminines Nomen, wie die Diskussion: Fachleute diskutieren vor Publikum."
+      },
+      "example": {
+        "text": "Nach der Podiumsdiskussion gibt es Kaffee.",
+        "translation": {
+          "en": "There will be coffee after the panel discussion.",
+          "fr": "Il y aura du café après la table ronde."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

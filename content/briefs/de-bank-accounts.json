@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 2,
+  "id": "de-bank-accounts",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Girokonto und Dauerauftrag",
+  "objective": {
+    "en": "Understand and use the key words for your own bank account, from opening it to paying back a loan.",
+    "fr": "Comprendre et utiliser les mots clés de ton compte bancaire, de l’ouverture au remboursement d’un crédit.",
+    "de": "Wichtige Wörter rund um das eigene Bankkonto verstehen und verwenden, vom Eröffnen bis zum Kredit."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:21:53.100Z",
+    "inputHashes": { "outline": "4e0719022afc282f7eb11c96aaa198683826fa912993ceb72810a9f8ccb78336" }
+  },
+  "kind": "vocabulary",
+  "theme": "services",
+  "coverageNotes": {
+    "en": "All eight words of the outline are taught: Girokonto, ein Konto eröffnen, Kontostand, Dauerauftrag, Onlinebanking, das Konto überziehen, Zinsen, Kredit. Six closely related words complete them: Sparkonto, Kontoinhaber, ein Konto auflösen, abbuchen, Dispokredit, zurückzahlen. Account fees are left to the later reading lesson about a letter from the bank.",
+    "fr": "Les huit mots du plan sont enseignés : Girokonto, ein Konto eröffnen, Kontostand, Dauerauftrag, Onlinebanking, das Konto überziehen, Zinsen, Kredit. Six mots proches les complètent : Sparkonto, Kontoinhaber, ein Konto auflösen, abbuchen, Dispokredit, zurückzahlen. Les frais de compte sont laissés à la leçon de lecture sur la lettre de la banque.",
+    "de": "Alle acht Wörter der Gliederung kommen vor: Girokonto, ein Konto eröffnen, Kontostand, Dauerauftrag, Onlinebanking, das Konto überziehen, Zinsen, Kredit. Sechs verwandte Wörter ergänzen sie: Sparkonto, Kontoinhaber, ein Konto auflösen, abbuchen, Dispokredit, zurückzahlen. Die Kontogebühren bleiben der späteren Leselektion über den Brief der Bank vorbehalten."
+  },
+  "targetCount": 14,
+  "countRationale": {
+    "en": "Fourteen words, as the outline asks: enough to manage an account without overloading the lesson.",
+    "fr": "Quatorze mots, comme le demande le plan : assez pour gérer un compte sans surcharger la leçon.",
+    "de": "Vierzehn Wörter, wie in der Gliederung vorgesehen: genug für das eigene Konto, ohne die Lektion zu überladen."
+  },
+  "difficultyBalance": {
+    "en": "Nine core words and five demanding ones (closing and overdrawing an account, debiting, the account holder, the overdraft facility).",
+    "fr": "Neuf mots de base et cinq plus exigeants (clôturer un compte, le mettre à découvert, prélever, le titulaire, le découvert autorisé).",
+    "de": "Neun Grundwörter und fünf anspruchsvollere (ein Konto auflösen, das Konto überziehen, abbuchen, der Kontoinhaber, der Dispokredit)."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic words for money and the bank (Geld, Bank, überweisen).",
+      "fr": "Les mots de base sur l’argent et la banque (Geld, Bank, überweisen).",
+      "de": "Grundwörter zu Geld und Bank (Geld, Bank, überweisen)."
+    }
+  ],
+  "groups": [
+    {
+      "id": "konto",
+      "label": { "en": "The account", "fr": "Le compte", "de": "Das Konto" },
+      "targetIds": ["girokonto", "sparkonto", "kontoinhaber", "konto-eroeffnen", "konto-aufloesen"],
+      "introduction": {
+        "en": "There are different accounts for **everyday payments** and for **saving**:\n\n- `das Girokonto` is for your salary, your rent and your shopping.\n- `das Sparkonto` is for money you want to keep for later.\n\nThe account belongs to `der Kontoinhaber`; a woman is `die Kontoinhaberin`. At the beginning you go to the bank to `ein Konto eröffnen`. If you no longer need it, you can `ein Konto auflösen`.",
+        "fr": "Il y a des comptes différents pour les **paiements de tous les jours** et pour **l’épargne** :\n\n- `das Girokonto` sert pour ton salaire, ton loyer et tes achats.\n- `das Sparkonto` sert pour l’argent que tu veux garder pour plus tard.\n\nLe compte appartient à la personne appelée `der Kontoinhaber` ; pour une femme, on dit `die Kontoinhaberin`. Au début, tu vas à la banque pour `ein Konto eröffnen`. Si tu n’en as plus besoin, tu peux `ein Konto auflösen`.",
+        "de": "Es gibt verschiedene Konten für **tägliche Zahlungen** und zum **Sparen**:\n\n- `das Girokonto` ist für dein Gehalt, deine Miete und deine Einkäufe da.\n- `das Sparkonto` ist für Geld da, das du für später behalten willst.\n\nDie Person, der das Konto gehört, heißt `der Kontoinhaber`; bei einer Frau sagt man `die Kontoinhaberin`. Am Anfang gehst du zur Bank und willst `ein Konto eröffnen`. Wenn du es nicht mehr brauchst, kannst du `ein Konto auflösen`."
+      }
+    },
+    {
+      "id": "alltag",
+      "label": {
+        "en": "Managing your account",
+        "fr": "Gérer son compte",
+        "de": "Das Konto im Alltag"
+      },
+      "targetIds": ["onlinebanking", "kontostand", "dauerauftrag", "abbuchen"],
+      "introduction": {
+        "en": "With `das Onlinebanking` you manage your account on your computer or phone. There you see `der Kontostand`, that is, **how much money is in the account**.\n\nTwo ways to make regular payments:\n\n- `der Dauerauftrag`: **you** tell the bank to transfer the same amount regularly, for example the rent.\n- `abbuchen`: **a company** takes the money from your account, with your permission.",
+        "fr": "Avec `das Onlinebanking`, tu gères ton compte sur ton ordinateur ou ton téléphone. Tu y vois `der Kontostand`, c’est-à-dire **combien d’argent il y a sur le compte**.\n\nDeux façons de payer régulièrement :\n\n- `der Dauerauftrag` : c’est **toi** qui demandes à la banque de virer régulièrement la même somme, par exemple le loyer.\n- `abbuchen` : **une entreprise** prend l’argent sur ton compte, avec ton autorisation.",
+        "de": "Mit `das Onlinebanking` ist die Kontoführung am Computer oder Handy gemeint. Dort siehst du `der Kontostand`, also **wie viel Geld auf dem Konto ist**.\n\nZwei Wege für regelmäßige Zahlungen:\n\n- `der Dauerauftrag`: **Du** sagst der Bank, dass sie regelmäßig den gleichen Betrag überweisen soll, zum Beispiel die Miete.\n- `abbuchen`: **Eine Firma** nimmt das Geld von deinem Konto, mit deiner Erlaubnis."
+      }
+    },
+    {
+      "id": "kredit-zinsen",
+      "label": { "en": "Borrowing money", "fr": "Emprunter de l’argent", "de": "Geld leihen" },
+      "targetIds": ["konto-ueberziehen", "dispokredit", "zinsen", "kredit", "zurueckzahlen"],
+      "introduction": {
+        "en": "If you spend **more than you have**, you `das Konto überziehen`. This is possible up to a limit if the bank has given you `der Dispokredit`.\n\nFor a big purchase, `der Kredit` is often a better choice:\n\n- The bank lends you a fixed amount.\n- You have to `zurückzahlen` the money.\n- You usually also pay `die Zinsen`, the price for borrowing.",
+        "fr": "Si tu dépenses **plus que ce que tu as**, on dit `das Konto überziehen`. C’est possible jusqu’à une limite si la banque t’a accordé `der Dispokredit`.\n\nPour un gros achat, `der Kredit` est souvent un meilleur choix :\n\n- La banque te prête une somme fixe.\n- Tu dois `zurückzahlen` l’argent.\n- En général, tu paies aussi `die Zinsen`, le prix de l’emprunt.",
+        "de": "Wenn du **mehr ausgibst, als du hast**, nennt man das `das Konto überziehen`. Das geht bis zu einer Grenze, wenn die Bank dir das erlaubt: Das ist `der Dispokredit`.\n\nFür einen großen Kauf ist `der Kredit` oft die bessere Wahl:\n\n- Die Bank leiht dir einen festen Betrag.\n- Du musst das Geld `zurückzahlen`.\n- Meistens zahlst du auch `die Zinsen`, den Preis für das Leihen."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "girokonto",
+      "term": "Girokonto",
+      "translations": { "en": ["current account"], "fr": ["compte courant"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Girokonto",
+      "examForms": ["das Girokonto"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈʒiːʁoˌkɔnto/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Mein Gehalt kommt am Monatsende auf mein Girokonto.",
+        "translation": {
+          "en": "My salary is paid into my current account at the end of the month.",
+          "fr": "Mon salaire arrive sur mon compte courant à la fin du mois."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Das Girokonto is the account for everyday payments: salary, rent, shopping.",
+        "fr": "Das Girokonto est le compte des paiements de tous les jours : salaire, loyer, achats.",
+        "de": "Das Girokonto ist das Konto für tägliche Zahlungen: Gehalt, Miete, Einkäufe."
+      },
+      "genderExplanation": {
+        "en": "A compound takes the gender of its last part: das Konto, so das Girokonto.",
+        "fr": "Un mot composé prend le genre de sa dernière partie : das Konto, donc das Girokonto.",
+        "de": "Das letzte Wort bestimmt das Genus: das Konto, also das Girokonto."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the current account (Gi…)", "fr": "le compte courant (Gi…)" },
+      "gap": {
+        "before": "Mein Gehalt kommt jeden Monat auf mein ",
+        "after": ", und von dort bezahle ich auch die Miete und die Einkäufe.",
+        "accepted": { "answers": ["Girokonto"] },
+        "referenceTargetIds": ["girokonto", "sparkonto", "onlinebanking", "kredit"],
+        "explanation": {
+          "en": "Salary, rent and shopping go through the current account; a Sparkonto is for saving.",
+          "fr": "Le salaire, le loyer et les achats passent par le compte courant ; un Sparkonto sert à épargner.",
+          "de": "Gehalt, Miete und Einkäufe laufen über das Girokonto; ein Sparkonto ist zum Sparen da."
+        }
+      },
+      "listeningOptionTargetIds": ["girokonto", "sparkonto", "kontostand", "kontoinhaber"]
+    },
+    {
+      "id": "sparkonto",
+      "term": "Sparkonto",
+      "translations": { "en": ["savings account"], "fr": ["compte d’épargne", "compte épargne"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Sparkonto",
+      "examForms": ["das Sparkonto"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈʃpaːɐ̯ˌkɔnto/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Auf dem Sparkonto liegt das Geld für unseren nächsten Urlaub.",
+        "translation": {
+          "en": "The money for our next holiday is in the savings account.",
+          "fr": "L’argent pour nos prochaines vacances est sur le compte d’épargne."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Das Sparkonto comes from sparen (to save) and Konto (account).",
+        "fr": "Das Sparkonto vient de sparen (épargner) et de Konto (compte).",
+        "de": "Das Sparkonto kommt von sparen und Konto: Dort liegt Geld für später."
+      },
+      "genderExplanation": {
+        "en": "A compound takes the gender of its last part: das Konto, so das Sparkonto.",
+        "fr": "Un mot composé prend le genre de sa dernière partie : das Konto, donc das Sparkonto.",
+        "de": "Das letzte Wort bestimmt das Genus: das Konto, also das Sparkonto."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the savings account", "fr": "le compte d’épargne" },
+      "gap": {
+        "before": "Für später überweise ich jeden Monat 50 Euro auf mein ",
+        "after": ": Dort bekomme ich mehr Zinsen als auf dem Girokonto.",
+        "accepted": { "answers": ["Sparkonto"] },
+        "referenceTargetIds": ["sparkonto", "girokonto", "kontostand", "dispokredit"],
+        "explanation": {
+          "en": "Money for later goes into the savings account; the sentence compares it with the Girokonto.",
+          "fr": "L’argent pour plus tard va sur le compte d’épargne ; la phrase le compare au Girokonto.",
+          "de": "Geld für später kommt auf das Sparkonto; der Satz vergleicht es mit dem Girokonto."
+        }
+      },
+      "listeningOptionTargetIds": ["sparkonto", "girokonto", "kontostand", "konto-aufloesen"]
+    },
+    {
+      "id": "kontoinhaber",
+      "term": "Kontoinhaber",
+      "translations": { "en": ["account holder"], "fr": ["titulaire du compte"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Kontoinhaber",
+      "examForms": ["der Kontoinhaber"],
+      "articleException": null,
+      "genderVariants": ["die Kontoinhaberin"],
+      "pronunciation": "/deːɐ̯ ˈkɔntoˌʔɪnhaːbɐ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Der Kontoinhaber muss das Formular selbst unterschreiben.",
+        "translation": {
+          "en": "The account holder has to sign the form himself.",
+          "fr": "Le titulaire du compte doit signer le formulaire lui-même."
+        }
+      },
+      "ambiguityNote": {
+        "en": "For a woman, say die Kontoinhaberin.",
+        "fr": "Pour une femme, on dit die Kontoinhaberin.",
+        "de": "Bei einer Frau sagt man die Kontoinhaberin."
+      },
+      "explanation": {
+        "en": "Der Kontoinhaber is the man the account belongs to; a woman is die Kontoinhaberin.",
+        "fr": "Der Kontoinhaber est l’homme à qui appartient le compte ; pour une femme, on dit die Kontoinhaberin.",
+        "de": "Dem Kontoinhaber gehört das Konto; bei einer Frau sagt man die Kontoinhaberin."
+      },
+      "genderExplanation": {
+        "en": "The last part is der Inhaber, so der Kontoinhaber is masculine.",
+        "fr": "La dernière partie est der Inhaber, donc der Kontoinhaber est masculin.",
+        "de": "Der letzte Teil ist der Inhaber, also ist der Kontoinhaber maskulin."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the account holder (a man, Kontoi…)",
+        "fr": "le titulaire du compte (un homme, Kontoi…)"
+      },
+      "gap": {
+        "before": "Das Konto gehört Herrn Brandt. Er ist der ",
+        "after": ".",
+        "accepted": { "answers": ["Kontoinhaber"] },
+        "referenceTargetIds": ["kontoinhaber", "dauerauftrag", "kontostand", "kredit"],
+        "explanation": {
+          "en": "The sentence describes a person, and Kontoinhaber is the word for the person who owns the account.",
+          "fr": "La phrase décrit une personne, et Kontoinhaber désigne la personne à qui appartient le compte.",
+          "de": "Der Satz beschreibt eine Person, und der Kontoinhaber ist die Person, der das Konto gehört."
+        }
+      },
+      "listeningOptionTargetIds": ["kontoinhaber", "kontostand", "girokonto", "konto-eroeffnen"]
+    },
+    {
+      "id": "konto-eroeffnen",
+      "term": "ein Konto eröffnen",
+      "translations": {
+        "en": ["to open an account", "open an account"],
+        "fr": ["ouvrir un compte"]
+      },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "ein Konto eröffnen",
+      "examForms": ["ein Konto eröffnen"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/aɪ̯n ˈkɔnto ɛɐ̯ˈʔœfnən/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Für meinen neuen Job muss ich in Deutschland ein Konto eröffnen.",
+        "translation": {
+          "en": "For my new job I have to open an account in Germany.",
+          "fr": "Pour mon nouveau travail, je dois ouvrir un compte en Allemagne."
+        }
+      },
+      "ambiguityNote": {
+        "en": "You öffnen a door or a window, but at the bank you say ein Konto eröffnen.",
+        "fr": "On dit öffnen pour une porte ou une fenêtre, mais à la banque on dit ein Konto eröffnen.",
+        "de": "Eine Tür oder ein Fenster öffnet man, aber bei der Bank sagt man ein Konto eröffnen."
+      },
+      "explanation": {
+        "en": "Ein Konto eröffnen means to start a new account; eröffnen has an o with an umlaut.",
+        "fr": "Ein Konto eröffnen signifie ouvrir un nouveau compte ; eröffnen s’écrit avec un o tréma (Umlaut).",
+        "de": "Ein Konto eröffnen heißt, ein neues Konto zu beginnen; eröffnen schreibt man mit o-Umlaut."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to open an account (ein … er…)",
+        "fr": "ouvrir un compte (ein … er…)"
+      },
+      "gap": {
+        "before": "Ich bin neu in Deutschland und habe hier noch keine Bank. Deshalb möchte ich ein ",
+        "after": ".",
+        "accepted": { "answers": ["Konto eröffnen"] },
+        "referenceTargetIds": ["konto-eroeffnen", "konto-aufloesen", "abbuchen", "zurueckzahlen"],
+        "explanation": {
+          "en": "Someone without a bank needs a new account. The article ein is already in the sentence.",
+          "fr": "Une personne sans banque a besoin d’un nouveau compte. L’article ein est déjà dans la phrase.",
+          "de": "Wer noch keine Bank hat, braucht ein neues Konto. Der Artikel ein steht schon im Satz."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "konto-eroeffnen",
+        "konto-aufloesen",
+        "konto-ueberziehen",
+        "kontoinhaber"
+      ]
+    },
+    {
+      "id": "konto-aufloesen",
+      "term": "ein Konto auflösen",
+      "translations": {
+        "en": ["to close an account", "close an account"],
+        "fr": ["clôturer un compte", "fermer un compte"]
+      },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "ein Konto auflösen",
+      "examForms": ["ein Konto auflösen"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/aɪ̯n ˈkɔnto ˈaʊ̯fˌløːzn̩/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Wenn man ein Konto auflösen will, schreibt man am besten einen Brief an die Bank.",
+        "translation": {
+          "en": "If you want to close an account, it is best to write a letter to the bank.",
+          "fr": "Si on veut clôturer un compte, le mieux est d’écrire une lettre à la banque."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Auflösen is separable: Ich löse das Konto auf.",
+        "fr": "Auflösen est séparable : Ich löse das Konto auf.",
+        "de": "Auflösen ist trennbar: Ich löse das Konto auf."
+      },
+      "explanation": {
+        "en": "Ein Konto auflösen is the opposite of ein Konto eröffnen: afterwards the account no longer exists.",
+        "fr": "Ein Konto auflösen est le contraire de ein Konto eröffnen : ensuite, le compte n’existe plus.",
+        "de": "Ein Konto auflösen ist das Gegenteil von ein Konto eröffnen: Danach gibt es das Konto nicht mehr."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to close an account (ein … auf…)",
+        "fr": "clôturer un compte (ein … auf…)"
+      },
+      "gap": {
+        "before": "Wer ein ",
+        "after": " möchte, weil er es nicht mehr braucht, muss der Bank Bescheid geben.",
+        "accepted": { "answers": ["Konto auflösen"] },
+        "referenceTargetIds": [
+          "konto-aufloesen",
+          "konto-eroeffnen",
+          "konto-ueberziehen",
+          "abbuchen"
+        ],
+        "explanation": {
+          "en": "The account is no longer needed, so it is closed. The article ein is already in the sentence.",
+          "fr": "On n’a plus besoin du compte, donc on le clôture. L’article ein est déjà dans la phrase.",
+          "de": "Man braucht das Konto nicht mehr, also löst man es auf. Der Artikel ein steht schon im Satz."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "konto-aufloesen",
+        "konto-eroeffnen",
+        "konto-ueberziehen",
+        "sparkonto"
+      ]
+    },
+    {
+      "id": "onlinebanking",
+      "term": "Onlinebanking",
+      "translations": {
+        "en": ["online banking"],
+        "fr": ["services bancaires en ligne", "banque en ligne"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Onlinebanking",
+      "examForms": ["das Onlinebanking", "das Online-Banking"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈɔnlaɪ̯nˌbɛŋkɪŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Das Onlinebanking funktioniert auch auf dem Handy.",
+        "translation": {
+          "en": "Online banking also works on a mobile phone.",
+          "fr": "Les services bancaires en ligne fonctionnent aussi sur le téléphone portable."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Das Onlinebanking lets you manage your account on the internet. The spelling Online-Banking is also correct.",
+        "fr": "Das Onlinebanking permet de gérer son compte sur Internet. On peut aussi écrire Online-Banking.",
+        "de": "Mit dem Onlinebanking verwaltest du dein Konto im Internet. Auch die Schreibung Online-Banking ist richtig."
+      },
+      "genderExplanation": {
+        "en": "Nouns in -ing borrowed from English are usually neuter: das Training, das Onlinebanking.",
+        "fr": "Les noms en -ing empruntés à l’anglais sont en général neutres : das Training, das Onlinebanking.",
+        "de": "Nomen auf -ing aus dem Englischen sind meistens neutral: das Training, das Onlinebanking."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "online banking (On…)",
+        "fr": "les services bancaires en ligne (On…, singulier en allemand)"
+      },
+      "gap": {
+        "before": "Beim ",
+        "after": " logge ich mich mit meinem Passwort ein und überweise das Geld von zu Hause aus.",
+        "accepted": { "answers": ["Onlinebanking", "Online-Banking"] },
+        "referenceTargetIds": ["onlinebanking", "kontostand", "sparkonto", "kredit"],
+        "explanation": {
+          "en": "Logging in with a password and paying from home are typical of online banking.",
+          "fr": "Se connecter avec un mot de passe et payer de chez soi, c’est typique de la banque en ligne.",
+          "de": "Sich mit einem Passwort einloggen und von zu Hause aus zahlen: Das ist typisch für das Onlinebanking."
+        }
+      },
+      "listeningOptionTargetIds": ["onlinebanking", "dauerauftrag", "abbuchen", "girokonto"]
+    },
+    {
+      "id": "kontostand",
+      "term": "Kontostand",
+      "translations": { "en": ["account balance", "balance"], "fr": ["solde du compte", "solde"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Kontostand",
+      "examForms": ["der Kontostand"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈkɔntoˌʃtant/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Ich prüfe meinen Kontostand einmal pro Woche.",
+        "translation": {
+          "en": "I check my account balance once a week.",
+          "fr": "Je vérifie le solde de mon compte une fois par semaine."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Kontostand tells you how much money is in the account at the moment.",
+        "fr": "Der Kontostand indique combien d’argent il y a sur le compte en ce moment.",
+        "de": "Der Kontostand zeigt, wie viel Geld im Moment auf dem Konto ist."
+      },
+      "genderExplanation": {
+        "en": "The last part decides: der Stand, so der Kontostand, although Konto is neuter.",
+        "fr": "La dernière partie décide : der Stand, donc der Kontostand, même si Konto est neutre.",
+        "de": "Der letzte Teil entscheidet: der Stand, also der Kontostand, obwohl Konto neutral ist."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the account balance (Kontost…)",
+        "fr": "le solde du compte (Kontost…)"
+      },
+      "gap": {
+        "before": "Bevor ich etwas Teures kaufe, prüfe ich meinen ",
+        "after": ": Habe ich noch genug Geld auf dem Konto?",
+        "accepted": { "answers": ["Kontostand"] },
+        "referenceTargetIds": ["kontostand", "dauerauftrag", "kredit", "kontoinhaber"],
+        "explanation": {
+          "en": "The question asks how much money is in the account: that is the Kontostand.",
+          "fr": "La question porte sur l’argent qui reste sur le compte : c’est le Kontostand.",
+          "de": "Die Frage ist, wie viel Geld auf dem Konto ist: Das ist der Kontostand."
+        }
+      },
+      "listeningOptionTargetIds": ["kontostand", "kontoinhaber", "sparkonto", "girokonto"]
+    },
+    {
+      "id": "dauerauftrag",
+      "term": "Dauerauftrag",
+      "translations": { "en": ["standing order"], "fr": ["virement permanent", "ordre permanent"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Dauerauftrag",
+      "examForms": ["der Dauerauftrag"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈdaʊ̯ɐˌʔaʊ̯ftʁaːk/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Ich bezahle die Miete per Dauerauftrag.",
+        "translation": {
+          "en": "I pay the rent by standing order.",
+          "fr": "Je paie le loyer par virement permanent."
+        }
+      },
+      "ambiguityNote": {
+        "en": "With a Dauerauftrag you give the order yourself. When a company takes the money from your account, use abbuchen.",
+        "fr": "Avec un Dauerauftrag, c’est toi qui donnes l’ordre. Quand une entreprise prend l’argent sur ton compte, on dit abbuchen.",
+        "de": "Den Dauerauftrag gibst du selbst. Wenn eine Firma das Geld von deinem Konto nimmt, sagt man abbuchen."
+      },
+      "explanation": {
+        "en": "With a Dauerauftrag the bank regularly transfers the same amount for you, for example the rent.",
+        "fr": "Avec un Dauerauftrag, la banque vire régulièrement la même somme pour toi, par exemple le loyer.",
+        "de": "Beim Dauerauftrag überweist die Bank regelmäßig den gleichen Betrag für dich, zum Beispiel die Miete."
+      },
+      "genderExplanation": {
+        "en": "The last part decides: der Auftrag, so der Dauerauftrag, although die Dauer is feminine.",
+        "fr": "La dernière partie décide : der Auftrag, donc der Dauerauftrag, même si die Dauer est féminin.",
+        "de": "Der letzte Teil entscheidet: der Auftrag, also der Dauerauftrag, obwohl die Dauer feminin ist."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the standing order", "fr": "le virement permanent" },
+      "gap": {
+        "before": "Die Miete ist jeden Monat gleich hoch. Deshalb habe ich einen ",
+        "after": " eingerichtet, und die Bank überweist sie immer am Monatsanfang.",
+        "accepted": { "answers": ["Dauerauftrag"] },
+        "referenceTargetIds": ["dauerauftrag", "kontostand", "kredit", "dispokredit"],
+        "explanation": {
+          "en": "The same amount is transferred every month: that is a standing order.",
+          "fr": "La même somme est virée chaque mois : c’est un virement permanent.",
+          "de": "Jeden Monat wird der gleiche Betrag überwiesen: Das ist ein Dauerauftrag."
+        }
+      },
+      "listeningOptionTargetIds": ["dauerauftrag", "kontostand", "dispokredit", "onlinebanking"]
+    },
+    {
+      "id": "abbuchen",
+      "term": "abbuchen",
+      "translations": { "en": ["to debit", "debit"], "fr": ["prélever", "débiter"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "abbuchen",
+      "examForms": ["abbuchen"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈapˌbuːxn̩/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Die Stromfirma bucht jeden Monat 60 Euro von meinem Konto ab.",
+        "translation": {
+          "en": "The electricity company debits 60 euros from my account every month.",
+          "fr": "La compagnie d’électricité prélève 60 euros sur mon compte chaque mois."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Abbuchen is separable: Die Firma bucht das Geld ab.",
+        "fr": "Abbuchen est séparable : Die Firma bucht das Geld ab.",
+        "de": "Abbuchen ist trennbar: Die Firma bucht das Geld ab."
+      },
+      "explanation": {
+        "en": "Abbuchen means to take an amount from an account, for example for electricity or a subscription.",
+        "fr": "Abbuchen signifie prélever une somme sur un compte, par exemple pour l’électricité ou un abonnement.",
+        "de": "Abbuchen heißt, einen Betrag von einem Konto zu nehmen, zum Beispiel für Strom oder ein Abo."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to debit money from an account (one verb: abb…)",
+        "fr": "prélever de l’argent sur un compte (un seul verbe : abb…)"
+      },
+      "gap": {
+        "before": "Das Fitnessstudio darf den Beitrag jeden Monat von meinem Konto ",
+        "after": ".",
+        "accepted": { "answers": ["abbuchen"] },
+        "referenceTargetIds": ["abbuchen", "zurueckzahlen", "konto-eroeffnen", "konto-ueberziehen"],
+        "explanation": {
+          "en": "The gym takes the money from the account: von einem Konto abbuchen.",
+          "fr": "La salle de sport prend l’argent sur le compte : von einem Konto abbuchen.",
+          "de": "Das Fitnessstudio nimmt das Geld vom Konto: von einem Konto abbuchen."
+        }
+      },
+      "listeningOptionTargetIds": ["abbuchen", "zurueckzahlen", "konto-aufloesen", "dauerauftrag"]
+    },
+    {
+      "id": "konto-ueberziehen",
+      "term": "das Konto überziehen",
+      "translations": {
+        "en": ["to overdraw the account", "overdraw the account"],
+        "fr": ["mettre le compte à découvert", "être à découvert"]
+      },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "das Konto überziehen",
+      "examForms": ["das Konto überziehen"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈkɔnto yːbɐˈtsiːən/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Im Dezember mussten wir das Konto überziehen.",
+        "translation": {
+          "en": "In December we had to overdraw the account.",
+          "fr": "En décembre, nous avons dû mettre le compte à découvert."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In this meaning überziehen is not separable: Ich überziehe das Konto. Ich habe das Konto überzogen.",
+        "fr": "Dans ce sens, überziehen n’est pas séparable : Ich überziehe das Konto. Ich habe das Konto überzogen.",
+        "de": "In dieser Bedeutung ist überziehen nicht trennbar: Ich überziehe das Konto. Ich habe das Konto überzogen."
+      },
+      "explanation": {
+        "en": "Das Konto überziehen means to spend more than there is in the account; the balance is then below zero.",
+        "fr": "Das Konto überziehen signifie dépenser plus que ce qu’il y a sur le compte ; le solde est alors négatif.",
+        "de": "Das Konto überziehen heißt, mehr auszugeben, als auf dem Konto ist; der Kontostand ist dann unter null."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to overdraw the account (das …)",
+        "fr": "mettre le compte à découvert (das … über…)"
+      },
+      "gap": {
+        "before": "Ich habe nur noch 20 Euro, aber die Rechnung ist viel höher. Wenn ich sie heute bezahle, muss ich das ",
+        "after": ".",
+        "accepted": { "answers": ["Konto überziehen"] },
+        "referenceTargetIds": [
+          "konto-ueberziehen",
+          "konto-eroeffnen",
+          "konto-aufloesen",
+          "zurueckzahlen"
+        ],
+        "explanation": {
+          "en": "The bill is higher than the balance, so the account goes below zero. The article das is already in the sentence.",
+          "fr": "La facture dépasse le solde, donc le compte passe à découvert. L’article das est déjà dans la phrase.",
+          "de": "Die Rechnung ist höher als der Kontostand, also kommt das Konto unter null. Der Artikel das steht schon im Satz."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "konto-ueberziehen",
+        "konto-eroeffnen",
+        "konto-aufloesen",
+        "zurueckzahlen"
+      ]
+    },
+    {
+      "id": "dispokredit",
+      "term": "Dispokredit",
+      "translations": {
+        "en": ["overdraft facility", "arranged overdraft"],
+        "fr": ["découvert autorisé", "autorisation de découvert"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Dispokredit",
+      "examForms": ["der Dispokredit"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈdɪspokʁeˌdiːt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Der Dispokredit ist praktisch, aber oft teuer.",
+        "translation": {
+          "en": "The overdraft facility is practical but often expensive.",
+          "fr": "Le découvert autorisé est pratique, mais souvent cher."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In conversation people often just say der Dispo. The full word is der Dispositionskredit.",
+        "fr": "À l’oral, on dit souvent simplement der Dispo. Le mot complet est der Dispositionskredit.",
+        "de": "Im Gespräch sagt man oft nur der Dispo. Das volle Wort ist der Dispositionskredit."
+      },
+      "explanation": {
+        "en": "With a Dispokredit the bank allows you to overdraw your current account up to a certain limit.",
+        "fr": "Avec un Dispokredit, la banque te permet d’être à découvert jusqu’à une certaine limite.",
+        "de": "Mit dem Dispokredit erlaubt dir die Bank, dein Girokonto bis zu einer bestimmten Grenze zu überziehen."
+      },
+      "genderExplanation": {
+        "en": "The last part decides: der Kredit, so der Dispokredit.",
+        "fr": "La dernière partie décide : der Kredit, donc der Dispokredit.",
+        "de": "Der letzte Teil entscheidet: der Kredit, also der Dispokredit."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the overdraft facility (Dispok…)",
+        "fr": "le découvert autorisé (Dispok…)"
+      },
+      "gap": {
+        "before": "Mit dem ",
+        "after": " darf ich mein Girokonto um bis zu 1000 Euro überziehen.",
+        "accepted": { "answers": ["Dispokredit"] },
+        "referenceTargetIds": ["dispokredit", "kontostand", "dauerauftrag", "sparkonto"],
+        "explanation": {
+          "en": "Permission to overdraw the account up to a limit is called Dispokredit.",
+          "fr": "L’autorisation d’être à découvert jusqu’à une limite s’appelle Dispokredit.",
+          "de": "Die Erlaubnis, das Konto bis zu einer Grenze zu überziehen, heißt Dispokredit."
+        }
+      },
+      "listeningOptionTargetIds": ["dispokredit", "kredit", "dauerauftrag", "zinsen"]
+    },
+    {
+      "id": "zinsen",
+      "term": "Zinsen",
+      "translations": { "en": ["interest"], "fr": ["intérêts"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "plural",
+      "teachingForm": "die Zinsen",
+      "examForms": ["die Zinsen"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈtsɪnzn̩/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Zinsen für den Kredit sind dieses Jahr gestiegen.",
+        "translation": {
+          "en": "The interest on the loan has gone up this year.",
+          "fr": "Les intérêts du crédit ont augmenté cette année."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Zinsen is about money. Interest in a hobby or a topic is das Interesse.",
+        "fr": "Zinsen concerne l’argent. L’intérêt pour un loisir ou un sujet se dit das Interesse.",
+        "de": "Bei Zinsen geht es um Geld. Für ein Hobby oder ein Thema hat man Interesse."
+      },
+      "explanation": {
+        "en": "Die Zinsen are the price for borrowed money; you can also receive them on savings. The word is mostly used in the plural.",
+        "fr": "Die Zinsen sont le prix de l’argent emprunté ; on peut aussi en recevoir sur son épargne. Le mot s’emploie surtout au pluriel.",
+        "de": "Die Zinsen sind der Preis für geliehenes Geld; man kann sie auch für Erspartes bekommen. Das Wort steht meistens im Plural."
+      },
+      "genderExplanation": {
+        "en": "The singular is der Zins, so the noun is masculine. In the plural the article is die: die Zinsen.",
+        "fr": "Le singulier est der Zins : le nom est donc masculin. Au pluriel, l’article est die : die Zinsen.",
+        "de": "Der Singular ist der Zins, das Nomen ist also maskulin. Im Plural ist der Artikel die: die Zinsen."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the interest (on a loan; plural in German)",
+        "fr": "les intérêts (d’un crédit)"
+      },
+      "gap": {
+        "before": "Wer sich bei der Bank Geld leiht, muss meistens mehr zurückgeben, denn es kommen noch ",
+        "after": " dazu.",
+        "accepted": { "answers": ["Zinsen"] },
+        "referenceTargetIds": ["zinsen", "kontostand", "kredit", "dauerauftrag"],
+        "explanation": {
+          "en": "What you pay on top of the borrowed money is the interest. The verb kommen also shows that a plural is needed.",
+          "fr": "Ce qu’on paie en plus de l’argent emprunté, ce sont les intérêts. Le verbe kommen montre aussi qu’il faut un pluriel.",
+          "de": "Was man zusätzlich zum geliehenen Geld zahlt, sind die Zinsen. Auch das Verb kommen zeigt, dass ein Plural fehlt."
+        }
+      },
+      "listeningOptionTargetIds": ["zinsen", "zurueckzahlen", "kredit", "dispokredit"]
+    },
+    {
+      "id": "kredit",
+      "term": "Kredit",
+      "translations": { "en": ["loan"], "fr": ["crédit", "prêt"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Kredit",
+      "examForms": ["der Kredit"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ kʁeˈdiːt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Für die neue Küche haben wir einen Kredit aufgenommen.",
+        "translation": {
+          "en": "We took out a loan for the new kitchen.",
+          "fr": "Nous avons pris un crédit pour la nouvelle cuisine."
+        }
+      },
+      "ambiguityNote": {
+        "en": "You say einen Kredit aufnehmen (to take out a loan). A Dispokredit is different: it belongs to the current account.",
+        "fr": "On dit einen Kredit aufnehmen (prendre un crédit). Le Dispokredit est différent : il est lié au compte courant.",
+        "de": "Man sagt einen Kredit aufnehmen. Der Dispokredit ist etwas anderes: Er gehört zum Girokonto."
+      },
+      "explanation": {
+        "en": "Der Kredit is money that the bank lends you and that you pay back later, usually with interest.",
+        "fr": "Der Kredit est de l’argent que la banque te prête et que tu rembourses plus tard, en général avec des intérêts.",
+        "de": "Der Kredit ist Geld, das die Bank dir leiht und das du später zurückzahlst, meistens mit Zinsen."
+      },
+      "genderExplanation": {
+        "en": "Kredit is masculine when it means a loan: der Kredit.",
+        "fr": "Kredit est masculin quand il désigne un prêt : der Kredit.",
+        "de": "Kredit ist maskulin, wenn es um geliehenes Geld geht: der Kredit."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the loan (K…)", "fr": "le crédit, le prêt (K…)" },
+      "gap": {
+        "before": "Für das neue Auto hat unser Geld nicht gereicht. Deshalb haben wir bei der Bank einen ",
+        "after": " über 8000 Euro aufgenommen.",
+        "accepted": { "answers": ["Kredit"] },
+        "referenceTargetIds": ["kredit", "dauerauftrag", "kontostand", "kontoinhaber"],
+        "explanation": {
+          "en": "The bank lends the money for the car: einen Kredit aufnehmen.",
+          "fr": "La banque prête l’argent pour la voiture : einen Kredit aufnehmen.",
+          "de": "Die Bank leiht das Geld für das Auto: einen Kredit aufnehmen."
+        }
+      },
+      "listeningOptionTargetIds": ["kredit", "dispokredit", "zinsen", "kontostand"]
+    },
+    {
+      "id": "zurueckzahlen",
+      "term": "zurückzahlen",
+      "translations": {
+        "en": ["to pay back", "pay back", "to repay", "repay"],
+        "fr": ["rembourser"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "zurückzahlen",
+      "examForms": ["zurückzahlen"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/tsuˈʁʏkˌtsaːlən/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Wir zahlen den Kredit in fünf Jahren zurück.",
+        "translation": {
+          "en": "We are paying back the loan over five years.",
+          "fr": "Nous remboursons le crédit en cinq ans."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Zurückzahlen is separable: Ich zahle das Geld zurück.",
+        "fr": "Zurückzahlen est séparable : Ich zahle das Geld zurück.",
+        "de": "Zurückzahlen ist trennbar: Ich zahle das Geld zurück."
+      },
+      "explanation": {
+        "en": "Zurückzahlen means to give borrowed money back; it is written with an umlaut on the second u.",
+        "fr": "Zurückzahlen signifie rendre l’argent emprunté ; le deuxième u porte un tréma (Umlaut).",
+        "de": "Zurückzahlen heißt, geliehenes Geld zurückzugeben; das zweite u hat einen Umlaut."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to pay back (a loan; zurückz…)",
+        "fr": "rembourser (un crédit ; zurückz…)"
+      },
+      "gap": {
+        "before": "Sie hat sich 5000 Euro geliehen und muss der Bank das Geld bis nächstes Jahr ",
+        "after": ".",
+        "accepted": { "answers": ["zurückzahlen"] },
+        "referenceTargetIds": ["zurueckzahlen", "abbuchen", "konto-eroeffnen", "konto-ueberziehen"],
+        "explanation": {
+          "en": "Borrowed money has to be paid back to the bank: zurückzahlen.",
+          "fr": "L’argent emprunté doit être remboursé à la banque : zurückzahlen.",
+          "de": "Geliehenes Geld muss man der Bank zurückzahlen."
+        }
+      },
+      "listeningOptionTargetIds": ["zurueckzahlen", "abbuchen", "konto-ueberziehen", "zinsen"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

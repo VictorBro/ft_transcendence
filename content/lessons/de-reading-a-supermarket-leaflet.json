@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-supermarket-leaflet",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Supermarktprospekt lesen",
+  "objective": {
+    "en": "Read a supermarket leaflet and find what is on offer, how much you get and what it costs.",
+    "fr": "Lire le prospectus d’un supermarché et trouver ce qui est en promotion, quelle quantité on reçoit et combien ça coûte.",
+    "de": "Den Prospekt eines Supermarkts lesen und finden, was im Angebot ist, wie viel man bekommt und was es kostet."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:07:57.759Z",
+    "inputHashes": {
+      "outline": "edd64025f0a3336532a1425c9927b3b34090fea58aaf1a7d3b659fdf710af29b",
+      "brief": "c28859c2aeb9eaa8d555a314d34e3de2ea3c98bb4edc86a33220f611cf56f8e4"
+    }
+  },
+  "kind": "reading",
+  "theme": "shopping",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Frischmarkt Berger",
+      "meta": ["Angebote der Woche"],
+      "paragraphs": [
+        "Diese Woche im Angebot! Die Preise sind gültig bis Samstag, 9. Mai.",
+        "Obst und Gemüse\nÄpfel aus Deutschland: 1 kg statt 2,49 nur 1,99 Euro\nGurken: pro Stück 0,59 Euro",
+        "Fleisch und Käse\nHähnchen: 500 g statt 5,99 nur 4,49 Euro\nKäse: 200 g statt 2,99 nur 2,29 Euro",
+        "Getränke\nOrangensaft: 1 Liter nur 1,79 Euro",
+        "Nur am Samstag: Schokolade, 100 g für 0,79 Euro!"
+      ],
+      "highlights": [
+        { "keywordId": "im-angebot", "text": "im Angebot" },
+        { "keywordId": "gueltig", "text": "gültig" },
+        { "keywordId": "statt", "text": "statt" },
+        { "keywordId": "nur", "text": "nur" },
+        { "keywordId": "nur", "text": "Nur" },
+        { "keywordId": "pro-stueck", "text": "pro Stück" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Supermarkt Sonne",
+      "meta": ["Unsere Angebote"],
+      "paragraphs": [
+        "Nur am Freitag und Samstag im Angebot:",
+        "Tomaten: 500 g statt 1,99 nur 1,49 Euro\nBrötchen: pro Stück 0,25 Euro\nReis: 1 kg statt 2,79 nur 2,29 Euro",
+        "Am Sonntag geschlossen."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["im-angebot", "statt", "nur", "pro-stueck", "gueltig"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["im-angebot", "statt", "nur", "pro-stueck", "gueltig"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Was für ein Text ist das?",
+              "options": [
+                { "optionId": "o1", "text": "eine Speisekarte aus einem Café" },
+                { "optionId": "o2", "text": "ein Prospekt von einem Supermarkt" },
+                { "optionId": "o3", "text": "ein Rezept mit Hähnchen und Käse" },
+                { "optionId": "o4", "text": "ein Einkaufszettel von einer Familie" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Angebote der Woche, many products, quantities and prices: this is a supermarket leaflet.",
+                "fr": "Angebote der Woche, beaucoup de produits, des quantités et des prix : c’est le prospectus d’un supermarché.",
+                "de": "Angebote der Woche, viele Produkte, Mengen und Preise: Das ist ein Prospekt von einem Supermarkt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-offer",
+              "question": "Was ist diese Woche im Angebot?",
+              "options": [
+                { "optionId": "o1", "text": "Fisch" },
+                { "optionId": "o2", "text": "Reis" },
+                { "optionId": "o3", "text": "Hähnchen" },
+                { "optionId": "o4", "text": "Milch" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Under Fleisch und Käse you read: Hähnchen: 500 g statt 5,99 nur 4,49 Euro. Fish, rice and milk are not in the leaflet.",
+                "fr": "Sous Fleisch und Käse, tu lis : Hähnchen: 500 g statt 5,99 nur 4,49 Euro. Le poisson, le riz et le lait ne sont pas dans le prospectus.",
+                "de": "Unter Fleisch und Käse steht: Hähnchen: 500 g statt 5,99 nur 4,49 Euro. Fisch, Reis und Milch stehen nicht im Prospekt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-price",
+              "question": "Was kostet ein Kilo Äpfel diese Woche?",
+              "options": [
+                { "optionId": "o1", "text": "1,99 Euro" },
+                { "optionId": "o2", "text": "2,49 Euro" },
+                { "optionId": "o3", "text": "0,59 Euro" },
+                { "optionId": "o4", "text": "1,79 Euro" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Statt 2,49 nur 1,99 Euro: 2,49 is the old price, 1,99 is the price this week.",
+                "fr": "Statt 2,49 nur 1,99 Euro : 2,49 est l’ancien prix, 1,99 est le prix de cette semaine.",
+                "de": "Statt 2,49 nur 1,99 Euro: 2,49 ist der alte Preis, 1,99 ist der Preis diese Woche."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-quantity",
+              "question": "Wie viel Käse bekommt man für 2,29 Euro?",
+              "options": [
+                { "optionId": "o1", "text": "100 g" },
+                { "optionId": "o2", "text": "500 g" },
+                { "optionId": "o3", "text": "1 kg" },
+                { "optionId": "o4", "text": "200 g" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Käse: 200 g statt 2,99 nur 2,29 Euro. 100 g is the chocolate, 500 g the chicken and 1 kg the apples.",
+                "fr": "Käse: 200 g statt 2,99 nur 2,29 Euro. 100 g, c’est le chocolat, 500 g le poulet et 1 kg les pommes.",
+                "de": "Käse: 200 g statt 2,99 nur 2,29 Euro. 100 g ist die Schokolade, 500 g das Hähnchen und 1 kg die Äpfel."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-each",
+              "statement": "Ein Kilo Gurken kostet 0,59 Euro.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: pro Stück 0,59 Euro is the price of one cucumber, not of a kilo.",
+                "fr": "Faux : pro Stück 0,59 Euro est le prix d’un concombre, pas d’un kilo.",
+                "de": "Falsch: pro Stück 0,59 Euro ist der Preis für eine Gurke, nicht für ein Kilo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Ein Liter Orangensaft kostet 1,79 Euro." },
+                { "pieceId": "p2", "text": "Es gibt Äpfel und Gurken." },
+                { "pieceId": "p5", "text": "Am Samstag ist auch Schokolade im Angebot." },
+                { "pieceId": "p1", "text": "Die Preise sind bis zum 9. Mai gültig." },
+                { "pieceId": "p3", "text": "Es gibt Hähnchen und Käse." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First the date (gültig bis Samstag, 9. Mai), then Obst und Gemüse, Fleisch und Käse, Getränke, and at the end the offer for Saturday.",
+                "fr": "D’abord la date (gültig bis Samstag, 9. Mai), puis Obst und Gemüse, Fleisch und Käse, Getränke, et à la fin la promotion du samedi.",
+                "de": "Zuerst das Datum (gültig bis Samstag, 9. Mai), dann Obst und Gemüse, Fleisch und Käse, Getränke und am Ende das Angebot für Samstag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 128,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-days",
+              "question": "Wann sind die Tomaten im Angebot?",
+              "options": [
+                { "optionId": "o1", "text": "am Samstag und Sonntag" },
+                { "optionId": "o2", "text": "am Freitag und Samstag" },
+                { "optionId": "o3", "text": "am Montag und Dienstag" },
+                { "optionId": "o4", "text": "von Montag bis Samstag" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Nur am Freitag und Samstag im Angebot: the offer is for these two days only. On Sunday the supermarket is closed.",
+                "fr": "Nur am Freitag und Samstag im Angebot : la promotion est valable seulement ces deux jours. Le dimanche, le supermarché est fermé.",
+                "de": "Nur am Freitag und Samstag im Angebot: Das Angebot ist nur an diesen zwei Tagen gültig. Am Sonntag ist der Supermarkt geschlossen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-rice",
+              "question": "Was kostet ein Kilo Reis im Angebot?",
+              "options": [
+                { "optionId": "o1", "text": "2,79 Euro" },
+                { "optionId": "o2", "text": "1,49 Euro" },
+                { "optionId": "o3", "text": "2,29 Euro" },
+                { "optionId": "o4", "text": "1,99 Euro" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Reis: 1 kg statt 2,79 nur 2,29 Euro. 2,79 is the old price.",
+                "fr": "Reis: 1 kg statt 2,79 nur 2,29 Euro. 2,79 est l’ancien prix.",
+                "de": "Reis: 1 kg statt 2,79 nur 2,29 Euro. 2,79 ist der alte Preis."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-tomatoes",
+              "question": "Wie viel Gramm Tomaten bekommt man für 1,49 Euro?",
+              "options": [
+                { "optionId": "o1", "text": "500 g" },
+                { "optionId": "o2", "text": "100 g" },
+                { "optionId": "o3", "text": "250 g" },
+                { "optionId": "o4", "text": "1000 g" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Tomaten: 500 g statt 1,99 nur 1,49 Euro. You get half a kilo.",
+                "fr": "Tomaten: 500 g statt 1,99 nur 1,49 Euro. Tu reçois un demi-kilo.",
+                "de": "Tomaten: 500 g statt 1,99 nur 1,49 Euro. Du bekommst ein halbes Kilo."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-old-price",
+              "statement": "Am Samstag kosten 500 g Tomaten 1,99 Euro.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: 1,99 comes after statt, so it is the old price. On Saturday they cost 1,49 Euro.",
+                "fr": "Faux : 1,99 vient après statt, c’est donc l’ancien prix. Samedi, elles coûtent 1,49 Euro.",
+                "de": "Falsch: 1,99 steht nach statt, das ist also der alte Preis. Am Samstag kosten sie 1,49 Euro."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-rolls",
+              "statement": "Am Freitag kosten zwei Brötchen 0,50 Euro.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: pro Stück 0,25 Euro is the price of one roll, so two rolls cost 0,50 Euro.",
+                "fr": "Vrai : pro Stück 0,25 Euro est le prix d’un petit pain, donc deux petits pains coûtent 0,50 Euro.",
+                "de": "Richtig: pro Stück 0,25 Euro ist der Preis für ein Brötchen, also kosten zwei Brötchen 0,50 Euro."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

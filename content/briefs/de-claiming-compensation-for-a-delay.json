@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "de-claiming-compensation-for-a-delay",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Entschädigung einfordern",
+  "objective": {
+    "en": "Claim compensation at the ticket counter after a long train delay, show your receipts, turn down a voucher and insist on your rights.",
+    "fr": "Réclamer une indemnisation au guichet après un long retard de train, présenter tes justificatifs, refuser un bon d’achat et insister sur tes droits.",
+    "de": "Nach einer langen Zugverspätung am Schalter eine Entschädigung einfordern, Belege vorlegen, einen Gutschein ablehnen und auf deinem Recht bestehen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:50:02.698Z",
+    "inputHashes": { "outline": "0ada457e05ebe06a1d2aa511d5e93e3f3718e3c07e1e08314e1f2940bfe70dfd" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A passenger arrived two hours late and claims compensation from the clerk at the railway counter.",
+    "fr": "Un passager est arrivé avec deux heures de retard et réclame une indemnisation à l’employée du guichet de la gare.",
+    "de": "Ein Fahrgast ist zwei Stunden zu spät angekommen und fordert bei der Mitarbeiterin am Bahnschalter eine Entschädigung."
+  },
+  "coverageNotes": {
+    "en": "Stating the problem (Ich hatte zwei Stunden Verspätung), giving evidence (Hier sind meine Belege), claiming a right (Mir steht eine Entschädigung zu), refusing an offer (Ein Gutschein reicht mir nicht), insisting (Ich bestehe auf), securing the result in writing and asking when the money will arrive.",
+    "fr": "Exposer le problème (Ich hatte zwei Stunden Verspätung), fournir des preuves (Hier sind meine Belege), faire valoir un droit (Mir steht eine Entschädigung zu), refuser une offre (Ein Gutschein reicht mir nicht), insister (Ich bestehe auf), obtenir une trace écrite et demander quand l’argent arrivera.",
+    "de": "Das Problem nennen (Ich hatte zwei Stunden Verspätung), Nachweise vorlegen (Hier sind meine Belege), ein Recht geltend machen (Mir steht eine Entschädigung zu), ein Angebot ablehnen (Ein Gutschein reicht mir nicht), auf etwas bestehen (Ich bestehe auf), sich das Ergebnis schriftlich geben lassen und nach dem Zahlungstermin fragen."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic facts about rail passenger rights",
+      "fr": "Notions de base sur les droits des voyageurs en train",
+      "de": "Grundwissen über Fahrgastrechte"
+    }
+  ],
+  "roles": [
+    {
+      "id": "mitarbeiterin",
+      "label": "die Mitarbeiterin",
+      "translation": { "en": "the clerk", "fr": "l’employée" }
+    },
+    {
+      "id": "fahrgast",
+      "label": "der Fahrgast",
+      "translation": { "en": "the passenger", "fr": "le passager" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "verspaetung",
+      "text": "Ich hatte zwei Stunden Verspätung.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I was delayed by two hours.", "I had a two-hour delay."],
+        "fr": ["J’ai eu deux heures de retard."]
+      },
+      "explanation": {
+        "en": "States the facts: how late you were. German says Verspätung haben, literally “to have delay”.",
+        "fr": "Pour exposer les faits : la durée du retard. On dit Verspätung haben, comme « avoir du retard ».",
+        "de": "Damit nennst du die Tatsachen: wie groß die Verspätung war. Die Wendung heißt Verspätung haben."
+      },
+      "example": {
+        "text": "Guten Tag. Ich hatte zwei Stunden Verspätung.",
+        "translation": {
+          "en": "Hello. I was delayed by two hours.",
+          "fr": "Bonjour. J’ai eu deux heures de retard."
+        }
+      }
+    },
+    {
+      "id": "belege",
+      "text": "Hier sind meine Belege.",
+      "openEnd": false,
+      "translations": { "en": ["Here are my receipts."], "fr": ["Voici mes justificatifs."] },
+      "explanation": {
+        "en": "Say this as you hand over tickets, bills or receipts that support your claim.",
+        "fr": "À dire quand tu remets les billets, factures ou reçus qui appuient ta demande.",
+        "de": "Das sagst du, wenn du Fahrkarten, Rechnungen oder Quittungen vorlegst, die deine Forderung stützen."
+      },
+      "example": {
+        "text": "Fahrkarte und Hotelrechnung: Hier sind meine Belege.",
+        "translation": {
+          "en": "Ticket and hotel bill: here are my receipts.",
+          "fr": "Billet et facture d’hôtel : voici mes justificatifs."
+        }
+      }
+    },
+    {
+      "id": "zustehen",
+      "text": "Mir steht eine Entschädigung zu.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I am entitled to compensation."],
+        "fr": ["J’ai droit à une indemnisation."]
+      },
+      "explanation": {
+        "en": "Firm but polite: you claim a right. With zustehen, the person is in the dative (mir).",
+        "fr": "Ferme mais poli : tu fais valoir un droit. Avec zustehen, la personne est au datif (mir).",
+        "de": "Bestimmt, aber höflich: Du machst ein Recht geltend. Bei zustehen steht die Person im Dativ (mir)."
+      },
+      "example": {
+        "text": "Mir steht eine Entschädigung zu, und zwar die Hälfte des Fahrpreises.",
+        "translation": {
+          "en": "I am entitled to compensation, namely half the fare.",
+          "fr": "J’ai droit à une indemnisation, à savoir la moitié du prix du billet."
+        }
+      }
+    },
+    {
+      "id": "gutschein-reicht-nicht",
+      "text": "Ein Gutschein reicht mir nicht.",
+      "openEnd": false,
+      "translations": {
+        "en": ["A voucher is not enough for me."],
+        "fr": ["Un bon d’achat ne me suffit pas."]
+      },
+      "explanation": {
+        "en": "Turns down an offer that is too low. The person is in the dative: Das reicht mir nicht.",
+        "fr": "Pour refuser une offre insuffisante. La personne est au datif : Das reicht mir nicht.",
+        "de": "Damit lehnst du ein zu geringes Angebot ab. Die Person steht im Dativ: Das reicht mir nicht."
+      },
+      "example": {
+        "text": "Danke für das Angebot, aber ein Gutschein reicht mir nicht.",
+        "translation": {
+          "en": "Thank you for the offer, but a voucher is not enough for me.",
+          "fr": "Merci pour l’offre, mais un bon d’achat ne me suffit pas."
+        }
+      }
+    },
+    {
+      "id": "bestehen-auf",
+      "text": "Ich bestehe auf",
+      "openEnd": true,
+      "translations": { "en": ["I insist on"], "fr": ["J’insiste pour avoir"] },
+      "explanation": {
+        "en": "Shows that you will not give in. Here auf takes the dative: auf einer Auszahlung.",
+        "fr": "Montre que tu ne céderas pas. Ici, auf est suivi du datif : auf einer Auszahlung.",
+        "de": "Zeigt, dass du nicht nachgibst. Hier steht auf mit Dativ: auf einer Auszahlung."
+      },
+      "example": {
+        "text": "Ich bestehe auf einer Auszahlung.",
+        "translation": { "en": "I insist on a payout.", "fr": "J’insiste pour avoir un versement." }
+      }
+    },
+    {
+      "id": "schriftlich",
+      "text": "Könnten Sie mir das schriftlich geben?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could you give me that in writing?"],
+        "fr": ["Pourriez-vous me donner cela par écrit ?"]
+      },
+      "explanation": {
+        "en": "A polite request (Sie) for written proof of a promise or a refusal.",
+        "fr": "Demande polie (Sie) pour obtenir une trace écrite d’une promesse ou d’un refus.",
+        "de": "Eine höfliche Bitte (Sie) um einen schriftlichen Nachweis für eine Zusage oder Ablehnung."
+      },
+      "example": {
+        "text": "Sie lehnen also ab? Könnten Sie mir das schriftlich geben?",
+        "translation": {
+          "en": "So you are refusing? Could you give me that in writing?",
+          "fr": "Vous refusez donc ? Pourriez-vous me donner cela par écrit ?"
+        }
+      }
+    },
+    {
+      "id": "geld-rechnen",
+      "text": "Wann kann ich mit dem Geld rechnen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["When can I expect the money?"],
+        "fr": ["Quand puis-je espérer recevoir l’argent ?"]
+      },
+      "explanation": {
+        "en": "Asks for a date once the claim is accepted. Mit etwas rechnen means “to expect something”.",
+        "fr": "Pour demander une date une fois la demande acceptée. Mit etwas rechnen veut dire « s’attendre à quelque chose ».",
+        "de": "Damit fragst du nach einem Termin, wenn der Antrag angenommen ist. Mit etwas rechnen heißt: etwas erwarten."
+      },
+      "example": {
+        "text": "Und wann kann ich mit dem Geld rechnen?",
+        "translation": {
+          "en": "And when can I expect the money?",
+          "fr": "Et quand puis-je espérer recevoir l’argent ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "entschaedigung",
+      "term": "Entschädigung",
+      "teachingForm": "die Entschädigung",
+      "translations": { "en": ["compensation"], "fr": ["indemnisation", "dédommagement"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Money you receive for a loss or inconvenience. Nouns in -ung are feminine.",
+        "fr": "Argent reçu pour une perte ou un désagrément. Les noms en -ung sont féminins.",
+        "de": "Geld, das du für einen Schaden oder Nachteil bekommst. Nomen auf -ung sind feminin."
+      },
+      "example": {
+        "text": "Die Entschädigung beträgt vierzig Euro.",
+        "translation": {
+          "en": "The compensation amounts to forty euros.",
+          "fr": "L’indemnisation s’élève à quarante euros."
+        }
+      }
+    },
+    {
+      "id": "beleg",
+      "term": "Beleg",
+      "teachingForm": "der Beleg",
+      "translations": { "en": ["receipt"], "fr": ["justificatif", "reçu"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "A document that proves a payment. Masculine noun, plural: die Belege.",
+        "fr": "Document qui prouve un paiement. Nom masculin, pluriel : die Belege.",
+        "de": "Ein Dokument, das eine Zahlung nachweist. Maskulines Nomen, Plural: die Belege."
+      },
+      "example": {
+        "text": "Ohne Beleg bekommen Sie das Taxi nicht bezahlt.",
+        "translation": {
+          "en": "Without a receipt, you won’t be reimbursed for the taxi.",
+          "fr": "Sans justificatif, le taxi ne vous sera pas remboursé."
+        }
+      }
+    },
+    {
+      "id": "gutschein",
+      "term": "Gutschein",
+      "teachingForm": "der Gutschein",
+      "translations": { "en": ["voucher"], "fr": ["bon d’achat"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "You use it to pay instead of money. Masculine noun, like der Schein.",
+        "fr": "Il sert à payer à la place de l’argent. Nom masculin, comme der Schein.",
+        "de": "Damit bezahlst du statt mit Geld. Maskulines Nomen, wie der Schein."
+      },
+      "example": {
+        "text": "Der Gutschein ist drei Jahre gültig.",
+        "translation": {
+          "en": "The voucher is valid for three years.",
+          "fr": "Le bon d’achat est valable trois ans."
+        }
+      }
+    },
+    {
+      "id": "anspruch",
+      "term": "Anspruch",
+      "teachingForm": "der Anspruch",
+      "translations": { "en": ["entitlement", "claim"], "fr": ["droit (à quelque chose)"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "A right to receive something: Anspruch auf + accusative. Masculine noun.",
+        "fr": "Le droit de recevoir quelque chose : Anspruch auf + accusatif. Nom masculin.",
+        "de": "Das Recht, etwas zu bekommen: Anspruch auf + Akkusativ. Maskulines Nomen."
+      },
+      "example": {
+        "text": "Sie haben Anspruch auf die Hälfte des Fahrpreises.",
+        "translation": {
+          "en": "You are entitled to half the fare.",
+          "fr": "Vous avez droit à la moitié du prix du billet."
+        }
+      }
+    },
+    {
+      "id": "auszahlung",
+      "term": "Auszahlung",
+      "teachingForm": "die Auszahlung",
+      "translations": { "en": ["payout"], "fr": ["versement"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "The act of paying money out to someone. Feminine noun, from auszahlen.",
+        "fr": "Le fait de verser de l’argent à quelqu’un. Nom féminin, de auszahlen.",
+        "de": "Jemand bekommt Geld ausgezahlt. Feminines Nomen, von auszahlen."
+      },
+      "example": {
+        "text": "Die Auszahlung dauert ungefähr vier Wochen.",
+        "translation": {
+          "en": "The payout takes about four weeks.",
+          "fr": "Le versement prend environ quatre semaines."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

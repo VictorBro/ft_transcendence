@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-contracted-articles",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Au, aux, du, des : les articles contractés",
+  "objective": {
+    "en": "Combine à and de with the definite article: au, aux, du, des, but à la, à l', de la, de l'.",
+    "fr": "Contracter à et de avec l'article défini : au, aux, du, des, mais garder à la, à l', de la, de l'.",
+    "de": "À und de mit dem bestimmten Artikel verbinden: au, aux, du, des, aber à la, à l', de la, de l'."
+  },
+  "estimatedMinutes": 13,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:45:30.524Z",
+    "inputHashes": { "outline": "af64e3aa37ba67b40999f253a3074cc57a550240c2c9db8d4e098d0978ff80b4" }
+  },
+  "kind": "grammar",
+  "topic": "prepositions_and_case",
+  "scopeBoundaries": {
+    "en": "Covers à and de + definite article before a noun, for places, people and possession. Excludes the partitive (du pain), countries, and the verb venir.",
+    "fr": "Couvre à et de + article défini devant un nom, pour les lieux, les personnes et la possession. Exclut le partitif (du pain), les pays et le verbe venir.",
+    "de": "Behandelt à und de + bestimmter Artikel vor einem Nomen, für Orte, Personen und Besitz. Ausgeschlossen sind der Teilungsartikel (du pain), Länder und das Verb venir."
+  },
+  "prerequisites": [
+    {
+      "en": "The definite articles le, la, l', les",
+      "fr": "Les articles définis le, la, l', les",
+      "de": "Die bestimmten Artikel le, la, l', les"
+    },
+    {
+      "en": "The verb aller in the present and places in town",
+      "fr": "Le verbe aller au présent et les lieux de la ville",
+      "de": "Das Verb aller im Präsens und Orte in der Stadt"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-au-aux",
+      "summary": {
+        "en": "Before a noun, à + le becomes au and à + les becomes aux.",
+        "fr": "Devant un nom, à + le devient au et à + les devient aux.",
+        "de": "Vor einem Nomen wird à + le zu au und à + les zu aux."
+      }
+    },
+    {
+      "id": "rule-a-la",
+      "summary": {
+        "en": "à la and à l' do not change.",
+        "fr": "à la et à l' ne changent pas.",
+        "de": "à la und à l' bleiben unverändert."
+      }
+    },
+    {
+      "id": "rule-du-des",
+      "summary": {
+        "en": "Before a noun, de + le becomes du and de + les becomes des.",
+        "fr": "Devant un nom, de + le devient du et de + les devient des.",
+        "de": "Vor einem Nomen wird de + le zu du und de + les zu des."
+      }
+    },
+    {
+      "id": "rule-de-la",
+      "summary": {
+        "en": "de la and de l' do not change.",
+        "fr": "de la et de l' ne changent pas.",
+        "de": "de la und de l' bleiben unverändert."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-a",
+      "title": {
+        "en": "With à: au, aux, à la, à l'",
+        "fr": "Avec à : au, aux, à la, à l'",
+        "de": "Mit à: au, aux, à la, à l'"
+      },
+      "ruleIds": ["rule-au-aux", "rule-a-la"],
+      "explanationPlan": {
+        "en": "Show that à joins with le and les (au, aux) but not with la and l'. Use places and people.",
+        "fr": "Montrer que à se contracte avec le et les (au, aux), mais pas avec la et l'. Utiliser des lieux et des personnes.",
+        "de": "Zeigen, dass à mit le und les verschmilzt (au, aux), aber nicht mit la und l'. Orte und Personen verwenden."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je vais au cinéma.",
+          "translation": { "en": "I am going to the cinema.", "de": "Ich gehe ins Kino." }
+        },
+        {
+          "text": "Il est aux toilettes.",
+          "translation": { "en": "He is in the toilet.", "de": "Er ist auf der Toilette." }
+        },
+        {
+          "text": "Nous allons à la gare.",
+          "translation": { "en": "We are going to the station.", "de": "Wir gehen zum Bahnhof." }
+        },
+        {
+          "text": "Elle est à l'hôpital.",
+          "translation": { "en": "She is in hospital.", "de": "Sie ist im Krankenhaus." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Before a singular noun starting with a vowel sound, use à l', even if the noun is masculine: à l'hôpital.",
+          "fr": "Devant un nom singulier qui commence par un son de voyelle, on dit à l', même au masculin : à l'hôpital.",
+          "de": "Vor einem Nomen im Singular, das mit einem Vokallaut beginnt, steht à l', auch im Maskulinum: à l'hôpital."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-a-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-au-aux", "rule-a-la"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-a-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-au-aux", "rule-a-la"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-a-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-au-aux"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-de",
+      "title": {
+        "en": "With de: du, des, de la, de l'",
+        "fr": "Avec de : du, des, de la, de l'",
+        "de": "Mit de: du, des, de la, de l'"
+      },
+      "ruleIds": ["rule-du-des", "rule-de-la"],
+      "explanationPlan": {
+        "en": "Show that de joins with le and les (du, des) but not with la and l'. Use de to say who or what something belongs to.",
+        "fr": "Montrer que de se contracte avec le et les (du, des), mais pas avec la et l'. Utiliser de pour dire à qui ou à quoi une chose appartient.",
+        "de": "Zeigen, dass de mit le und les verschmilzt (du, des), aber nicht mit la und l'. Mit de sagen, zu wem oder wozu etwas gehört."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "C'est le livre du professeur.",
+          "translation": {
+            "en": "It is the teacher's book.",
+            "de": "Das ist das Buch des Lehrers."
+          }
+        },
+        {
+          "text": "Voici la maison des voisins.",
+          "translation": {
+            "en": "Here is the neighbours' house.",
+            "de": "Hier ist das Haus der Nachbarn."
+          }
+        },
+        {
+          "text": "C'est la porte de la banque.",
+          "translation": { "en": "It is the door of the bank.", "de": "Das ist die Tür der Bank." }
+        },
+        {
+          "text": "C'est le nom de l'hôtel.",
+          "translation": {
+            "en": "It is the name of the hotel.",
+            "de": "Das ist der Name des Hotels."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "des can also be the plural of un and une: des livres (books). In la maison des voisins, it is de + les.",
+          "fr": "des est aussi le pluriel de un et une : des livres. Dans la maison des voisins, c'est de + les.",
+          "de": "des ist auch der Plural von un und une: des livres (Bücher). In la maison des voisins ist es de + les."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-de-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-du-des", "rule-de-la"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-de-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-du-des", "rule-de-la"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-de-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-du-des", "rule-de-la"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [{ "infinitive": "parler", "translations": { "en": "to talk", "de": "sprechen" } }],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-a",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-au-aux", "rule-a-la"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      },
+      {
+        "pageId": "exam-de",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-du-des", "rule-de-la"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-au-aux", "rule-a-la", "rule-du-des"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

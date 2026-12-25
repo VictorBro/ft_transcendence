@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "id": "de-comforting-someone-in-a-crisis",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Jemandem nach einer schweren Diagnose beistehen",
+  "objective": {
+    "en": "Support someone after a serious diagnosis: be honest, allow every feeling, take away pressure and offer concrete help without empty phrases.",
+    "fr": "Soutenir quelqu’un après un diagnostic grave : être honnête, accueillir toutes les émotions, enlever la pression et proposer une aide concrète, sans formules creuses.",
+    "de": "Jemandem nach einer schweren Diagnose beistehen: ehrlich sein, alle Gefühle zulassen, Druck nehmen und konkrete Hilfe anbieten, ohne leere Floskeln."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:57:04.929Z",
+    "inputHashes": { "outline": "db8ea3ab146da799169e6a86b78e5ad8c7eeb3f3ca0af20c9edfc2eceadd0d9f" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "Miriam has just received a serious diagnosis; her close friend Jonas is with her and tries to support her without platitudes.",
+    "fr": "Miriam vient de recevoir un diagnostic grave ; son ami proche Jonas est auprès d’elle et essaie de la soutenir sans formules creuses.",
+    "de": "Miriam hat gerade eine schwere Diagnose bekommen; ihr enger Freund Jonas ist bei ihr und versucht, ihr ohne Floskeln beizustehen."
+  },
+  "coverageNotes": {
+    "en": "The three sentences of the intent (nothing to decide now, being there, sadness and anger are all right) plus three moves that replace platitudes: admitting that words fail you, refusing to sugar-coat, and offering concrete help as a question. Typical platitudes appear as wrong replies in the listening step.",
+    "fr": "Les trois phrases de l’objectif (rien à décider maintenant, être là, tristesse et colère sont légitimes) et trois gestes qui remplacent les formules creuses : avouer que les mots manquent, refuser d’enjoliver, proposer une aide concrète sous forme de question. Des formules creuses typiques servent de mauvaises réponses dans l’étape d’écoute.",
+    "de": "Die drei Sätze der Vorgabe (nichts entscheiden müssen, da sein, Trauer und Wut sind in Ordnung) und drei Schritte, die Floskeln ersetzen: zugeben, dass die Worte fehlen, nichts schönreden, konkrete Hilfe als Frage anbieten. Typische Floskeln erscheinen beim Hören als falsche Antworten."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "freund", "label": "der Freund", "translation": { "en": "the friend", "fr": "l’ami" } },
+    {
+      "id": "erkrankte",
+      "label": "die Erkrankte",
+      "translation": { "en": "the woman who is ill", "fr": "la malade" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "fehlen-worte",
+      "text": "Mir fehlen die Worte.",
+      "openEnd": false,
+      "translations": { "en": ["I’m lost for words."], "fr": ["Les mots me manquent."] },
+      "explanation": {
+        "en": "Honestly admits that you don’t know what to say. The plural is Worte here, not Wörter, because connected speech is meant.",
+        "fr": "Avoue honnêtement qu’on ne sait pas quoi dire. Le pluriel est ici Worte, et non Wörter, car il s’agit de paroles.",
+        "de": "Gibt ehrlich zu, dass man nicht weiß, was man sagen soll. Der Plural heißt hier Worte, nicht Wörter, weil zusammenhängende Rede gemeint ist."
+      },
+      "example": {
+        "text": "Mir fehlen die Worte, aber ich wollte dich nicht allein lassen.",
+        "translation": {
+          "en": "I’m lost for words, but I didn’t want to leave you on your own.",
+          "fr": "Les mots me manquent, mais je ne voulais pas te laisser seule."
+        }
+      }
+    },
+    {
+      "id": "schoenreden",
+      "text": "Ich will dir nichts schönreden.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m not going to sugar-coat anything for you."],
+        "fr": ["Je ne veux pas te dorer la pilule."]
+      },
+      "explanation": {
+        "en": "Shows that you take the situation seriously. Etwas schönreden means making something bad sound better than it is. Informal (du).",
+        "fr": "Montre que tu prends la situation au sérieux. Etwas schönreden : présenter une chose grave comme meilleure qu’elle ne l’est. Informel (du).",
+        "de": "Zeigt, dass du die Lage ernst nimmst. Etwas schönreden heißt, etwas Schlimmes besser darzustellen, als es ist. Informell (du)."
+      },
+      "example": {
+        "text": "Ich will dir nichts schönreden, die nächsten Monate werden hart.",
+        "translation": {
+          "en": "I’m not going to sugar-coat anything for you, the next few months will be tough.",
+          "fr": "Je ne veux pas te dorer la pilule, les prochains mois seront durs."
+        }
+      }
+    },
+    {
+      "id": "in-ordnung",
+      "text": "Es ist völlig in Ordnung",
+      "openEnd": true,
+      "translations": { "en": ["It’s completely all right"], "fr": ["C’est tout à fait légitime"] },
+      "explanation": {
+        "en": "Allows the other person to feel or do something, instead of talking them out of it. Often followed by a comma and an infinitive with zu.",
+        "fr": "Autorise l’autre à ressentir ou à faire quelque chose, au lieu de l’en dissuader. Souvent suivi d’une virgule et d’un infinitif avec zu.",
+        "de": "Erlaubt dem anderen ein Gefühl oder ein Verhalten, statt es ihm auszureden. Oft folgen ein Komma und ein Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Es ist völlig in Ordnung, heute niemanden zurückzurufen.",
+        "translation": {
+          "en": "It’s completely all right not to call anyone back today.",
+          "fr": "C’est tout à fait légitime de ne rappeler personne aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "nichts-entscheiden",
+      "text": "Du musst jetzt gar nichts entscheiden.",
+      "openEnd": false,
+      "translations": {
+        "en": ["You don’t have to decide anything at all right now."],
+        "fr": ["Tu n’as absolument rien à décider maintenant."]
+      },
+      "explanation": {
+        "en": "Takes away pressure in the first shock. Gar strengthens nichts; jetzt makes clear that decisions can come later. Informal (du).",
+        "fr": "Enlève la pression sous le premier choc. Gar renforce nichts ; jetzt montre que les décisions peuvent venir plus tard. Informel (du).",
+        "de": "Nimmt im ersten Schock den Druck. Gar verstärkt nichts; jetzt macht klar, dass Entscheidungen später kommen können. Informell (du)."
+      },
+      "example": {
+        "text": "Schlaf erst einmal. Du musst jetzt gar nichts entscheiden.",
+        "translation": {
+          "en": "Get some sleep first. You don’t have to decide anything at all right now.",
+          "fr": "Dors d’abord. Tu n’as absolument rien à décider maintenant."
+        }
+      }
+    },
+    {
+      "id": "waere-recht",
+      "text": "Wäre es dir recht, wenn ich",
+      "openEnd": true,
+      "translations": {
+        "en": ["Would you be happy for me to"],
+        "fr": ["Est-ce que ça t’irait si je"]
+      },
+      "explanation": {
+        "en": "Offers concrete help but leaves the choice to the other person. The verb goes to the end: wenn ich mitkomme. Informal (dir).",
+        "fr": "Propose une aide concrète tout en laissant le choix à l’autre. Le verbe va à la fin : wenn ich mitkomme. Informel (dir).",
+        "de": "Bietet konkrete Hilfe an, lässt dem anderen aber die Wahl. Das Verb steht am Ende: wenn ich mitkomme. Informell (dir)."
+      },
+      "example": {
+        "text": "Wäre es dir recht, wenn ich die Kinder von der Schule abhole?",
+        "translation": {
+          "en": "Would you be happy for me to pick the children up from school?",
+          "fr": "Est-ce que ça t’irait si je passais prendre les enfants à l’école ?"
+        }
+      }
+    },
+    {
+      "id": "fuer-dich-da",
+      "text": "Ich bin für dich da.",
+      "openEnd": false,
+      "translations": { "en": ["I’m here for you."], "fr": ["Je suis là pour toi."] },
+      "explanation": {
+        "en": "Promises support. It sounds sincere when something concrete goes with it, such as a time or an offer. Informal (dich).",
+        "fr": "Promet un soutien. La phrase sonne juste quand quelque chose de concret l’accompagne, par exemple un moment ou une proposition. Informel (dich).",
+        "de": "Verspricht Unterstützung. Der Satz klingt aufrichtig, wenn etwas Konkretes dazukommt, etwa eine Zeit oder ein Angebot. Informell (dich)."
+      },
+      "example": {
+        "text": "Ich bin für dich da, ob du reden willst oder nicht.",
+        "translation": {
+          "en": "I’m here for you, whether you want to talk or not.",
+          "fr": "Je suis là pour toi, que tu veuilles parler ou non."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "floskel",
+      "term": "Floskel",
+      "teachingForm": "die Floskel",
+      "translations": {
+        "en": ["platitude", "empty phrase"],
+        "fr": ["formule creuse", "formule toute faite"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a set phrase that says little, such as Kopf hoch! Plural: die Floskeln.",
+        "fr": "Nom féminin : une formule figée qui ne dit pas grand-chose, comme Kopf hoch ! Pluriel : die Floskeln.",
+        "de": "Feminines Nomen: eine feste Wendung, die wenig sagt, etwa Kopf hoch! Plural: die Floskeln."
+      },
+      "example": {
+        "text": "Diese Floskel hat mich mehr verletzt als getröstet.",
+        "translation": {
+          "en": "That platitude hurt me more than it comforted me.",
+          "fr": "Cette formule creuse m’a plus blessée que consolée."
+        }
+      }
+    },
+    {
+      "id": "beistand",
+      "term": "Beistand",
+      "teachingForm": "der Beistand",
+      "translations": {
+        "en": ["support in hard times", "support"],
+        "fr": ["soutien dans l’épreuve", "soutien"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, elevated: help and closeness in a difficult situation. The verb is jemandem beistehen.",
+        "fr": "Nom masculin, soutenu : aide et présence dans une situation difficile. Le verbe est jemandem beistehen.",
+        "de": "Maskulines Nomen, gehoben: Hilfe und Nähe in einer schwierigen Lage. Das Verb ist jemandem beistehen."
+      },
+      "example": {
+        "text": "In den ersten Wochen war sein Beistand für mich unbezahlbar.",
+        "translation": {
+          "en": "In the first few weeks his support was invaluable to me.",
+          "fr": "Les premières semaines, son soutien a été inestimable pour moi."
+        }
+      }
+    },
+    {
+      "id": "schweigen",
+      "term": "Schweigen",
+      "teachingForm": "das Schweigen",
+      "translations": { "en": ["silence"], "fr": ["silence"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun from the verb schweigen: the fact that nobody speaks. Die Stille is the absence of any sound.",
+        "fr": "Nom neutre tiré du verbe schweigen : le fait de ne pas parler. Die Stille désigne l’absence de bruit.",
+        "de": "Neutrales Nomen vom Verb schweigen: Niemand spricht. Die Stille bezeichnet dagegen das Fehlen von Geräuschen."
+      },
+      "example": {
+        "text": "Manchmal ist gemeinsames Schweigen tröstlicher als jeder Rat.",
+        "translation": {
+          "en": "Sometimes shared silence is more comforting than any advice.",
+          "fr": "Parfois, un silence partagé console mieux que n’importe quel conseil."
+        }
+      }
+    },
+    {
+      "id": "behutsam",
+      "term": "behutsam",
+      "teachingForm": "behutsam",
+      "translations": {
+        "en": ["gentle and careful", "gently"],
+        "fr": ["avec délicatesse", "délicat"]
+      },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective, also used as an adverb: careful and considerate, so as not to hurt anyone.",
+        "fr": "Adjectif, employé aussi comme adverbe : prudent et plein d’égards, pour ne blesser personne.",
+        "de": "Adjektiv, auch als Adverb gebraucht: vorsichtig und rücksichtsvoll, um niemanden zu verletzen."
+      },
+      "example": {
+        "text": "Sie hat sehr behutsam nachgefragt, wie es mir geht.",
+        "translation": {
+          "en": "She asked very gently how I was.",
+          "fr": "Elle m’a demandé avec beaucoup de délicatesse comment j’allais."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

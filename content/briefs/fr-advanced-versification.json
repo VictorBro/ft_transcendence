@@ -1,0 +1,635 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-advanced-versification",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Hémistiche, césure, diérèse : analyser un vers",
+  "objective": {
+    "en": "Analyse a line of French verse with ten precise terms: its break, its syllables, its rhymes and its overflow.",
+    "fr": "Analyser un vers avec dix termes précis : sa coupe, ses syllabes, ses rimes et ses débordements.",
+    "de": "Einen französischen Vers mit zehn präzisen Begriffen analysieren: Einschnitt, Silben, Reime und Zeilensprung."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:05:45.966Z",
+    "inputHashes": { "outline": "836222c8bfbc4e2b40c9c4941524a152bf19c13584f0d88e84197fe045c94411" }
+  },
+  "kind": "vocabulary",
+  "theme": "free_time",
+  "coverageNotes": {
+    "en": "The ten terms of the outline: hemistich, caesura, diaeresis, synaeresis, mute e, rich, enclosed and alternate rhymes, enjambment and rejet. Enjambment was met in the general lesson on poetry; here it is set against the rejet.",
+    "fr": "Les dix termes du plan : hémistiche, césure, diérèse, synérèse, e muet, rime riche, rimes embrassées, rimes croisées, enjambement et rejet. L’enjambement a été vu dans la leçon générale sur la poésie ; il est ici opposé au rejet.",
+    "de": "Die zehn Begriffe der Gliederung: Hemistichion, Zäsur, Diärese, Synärese, stummes e, reicher Reim, umarmende Reime, Kreuzreime, Enjambement und Rejet. Das Enjambement kam schon in der allgemeinen Lektion zur Poesie vor; hier wird es vom Rejet abgegrenzt."
+  },
+  "targetCount": 10,
+  "countRationale": {
+    "en": "Ten terms are enough for a first full analysis of a line, and each one can be tied to a real example.",
+    "fr": "Dix termes suffisent pour une première analyse complète d’un vers, et chacun s’appuie sur un exemple réel.",
+    "de": "Zehn Begriffe reichen für eine erste vollständige Versanalyse, und jeder lässt sich an einem echten Beispiel zeigen."
+  },
+  "difficultyBalance": {
+    "en": "Five core terms and five demanding ones, which are easily confused or have an unexpected gender.",
+    "fr": "Cinq termes de base et cinq termes exigeants, faciles à confondre ou au genre inattendu.",
+    "de": "Fünf Grundbegriffe und fünf anspruchsvolle, die man leicht verwechselt oder deren Genus überrascht."
+  },
+  "prerequisites": [
+    {
+      "en": "Know the basic words of poetry: line, stanza, rhyme, sonnet, alexandrine.",
+      "fr": "Connaître les mots de base de la poésie : vers, strophe, rime, sonnet, alexandrin.",
+      "de": "Die Grundbegriffe der Poesie kennen: Vers, Strophe, Reim, Sonett, Alexandriner."
+    }
+  ],
+  "groups": [
+    {
+      "id": "mesure",
+      "label": {
+        "en": "Dividing and counting the line",
+        "fr": "Couper et compter le vers",
+        "de": "Den Vers teilen und zählen"
+      },
+      "targetIds": ["hemistiche", "cesure", "dierese", "synerese", "e-muet"],
+      "introduction": {
+        "en": "Take this alexandrine by Racine: `C’était pendant l’horreur d’une profonde nuit`. It has twelve syllables, with a break after the sixth.\n\n- `une césure` is that **main break** inside the line.\n- `un hémistiche` is each of the **two parts** on either side of it.\n- `un e muet` counts as a syllable before a consonant, as in `profonde nuit`; it does not count before a vowel or at the end of the line.\n- `une diérèse` splits two neighbouring vowel sounds into **two syllables**: `vi-o-lons`.\n- `une synérèse` keeps them in **one syllable**: `vio-lons`.",
+        "fr": "Prends cet alexandrin de Racine : `C’était pendant l’horreur d’une profonde nuit`. Il compte douze syllabes, avec une coupe après la sixième.\n\n- `une césure` est cette **coupe principale** à l’intérieur du vers.\n- `un hémistiche` est chacune des **deux parties** qu’elle sépare.\n- `un e muet` compte pour une syllabe devant une consonne, comme dans `profonde nuit` ; il ne compte pas devant une voyelle ni à la fin du vers.\n- `une diérèse` sépare deux sons vocaliques voisins en **deux syllabes** : `vi-o-lons`.\n- `une synérèse` les garde en **une seule syllabe** : `vio-lons`.",
+        "de": "Nimm diesen Alexandriner von Racine: `C’était pendant l’horreur d’une profonde nuit`. Er hat zwölf Silben, mit einem Einschnitt nach der sechsten.\n\n- `une césure` ist dieser **Haupteinschnitt** im Inneren des Verses.\n- `un hémistiche` ist jeder der **beiden Teile** links und rechts davon.\n- `un e muet` zählt vor einem Konsonanten als Silbe, wie in `profonde nuit`; vor einem Vokal und am Versende zählt es nicht.\n- `une diérèse` trennt zwei benachbarte Vokallaute in **zwei Silben**: `vi-o-lons`.\n- `une synérèse` behält sie in **einer einzigen Silbe**: `vio-lons`."
+      }
+    },
+    {
+      "id": "rimes",
+      "label": {
+        "en": "Describing the rhymes",
+        "fr": "Décrire les rimes",
+        "de": "Die Reime beschreiben"
+      },
+      "targetIds": ["rime-riche", "rimes-embrassees", "rimes-croisees"],
+      "introduction": {
+        "en": "Two questions help you describe rhymes: how many sounds do they share, and in what order do they come?\n\n- `une rime riche` shares **at least three sounds**: `cheval` and `rival`.\n- `des rimes embrassées` follow the pattern **ABBA**: one pair encloses the other.\n- `des rimes croisées` follow the pattern **ABAB**: the two pairs alternate.\n\nThe first term is about **quality**, the other two about **arrangement**, so a rhyme can be both rich and enclosed.",
+        "fr": "Deux questions t’aident à décrire les rimes : combien de sons ont-elles en commun, et dans quel ordre viennent-elles ?\n\n- `une rime riche` a **au moins trois sons** communs : `cheval` et `rival`.\n- `des rimes embrassées` suivent le schéma **ABBA** : une paire encadre l’autre.\n- `des rimes croisées` suivent le schéma **ABAB** : les deux paires alternent.\n\nLe premier terme concerne la **qualité**, les deux autres la **disposition** : une rime peut donc être à la fois riche et embrassée.",
+        "de": "Zwei Fragen helfen dir, Reime zu beschreiben: Wie viele Laute haben sie gemeinsam, und in welcher Reihenfolge stehen sie?\n\n- `une rime riche` hat **mindestens drei Laute** gemeinsam: `cheval` und `rival`.\n- `des rimes embrassées` folgen dem Schema **ABBA**: Ein Paar umschließt das andere.\n- `des rimes croisées` folgen dem Schema **ABAB**: Die beiden Paare wechseln sich ab.\n\nDer erste Begriff betrifft die **Qualität**, die beiden anderen die **Anordnung**: Ein Reim kann also zugleich reich und umarmend sein."
+      }
+    },
+    {
+      "id": "debordement",
+      "label": {
+        "en": "When the sentence overflows the line",
+        "fr": "Quand la phrase déborde le vers",
+        "de": "Wenn der Satz über den Vers hinausgeht"
+      },
+      "targetIds": ["enjambement", "rejet"],
+      "introduction": {
+        "en": "Sometimes the sentence does not stop where the line stops.\n\n- `un enjambement` is the general term: the sentence **runs on** into the next line.\n- `un rejet` is a particular case: only a **short element** is carried over, and its position highlights it.\n\nIn Rimbaud, the haillons are not complete until the next line: `des haillons / D’argent`. The words `D’argent` form the rejet.",
+        "fr": "Parfois, la phrase ne s’arrête pas là où s’arrête le vers.\n\n- `un enjambement` est le terme général : la phrase **se poursuit** au vers suivant.\n- `un rejet` est un cas particulier : seul un **élément bref** est reporté, et sa place le met en relief.\n\nChez Rimbaud, il faut attendre le vers suivant pour compléter les haillons : `des haillons / D’argent`. Les mots `D’argent` forment le rejet.",
+        "de": "Manchmal endet der Satz nicht dort, wo der Vers endet.\n\n- `un enjambement` ist der allgemeine Begriff: Der Satz **läuft** im nächsten Vers **weiter**.\n- `un rejet` ist ein Sonderfall: Nur ein **kurzes Element** wird hinübergezogen, und seine Stellung hebt es hervor.\n\nBei Rimbaud werden die Lumpen erst im nächsten Vers näher bestimmt: `des haillons / D’argent`. Die Wörter `D’argent` bilden das Rejet."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "hemistiche",
+      "term": "hémistiche",
+      "translations": { "en": ["hemistich", "half-line"], "de": ["Hemistichion", "Halbvers"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un hémistiche",
+      "examForms": ["un hémistiche"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿emistiʃ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Dans un alexandrin classique, chaque hémistiche compte six syllabes.",
+        "translation": {
+          "en": "In a classical alexandrine, each hemistich has six syllables.",
+          "de": "In einem klassischen Alexandriner hat jedes Hemistichion sechs Silben."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The hemistich is a part of the line; the caesura is the break between the two parts.",
+        "fr": "L’hémistiche est une partie du vers ; la césure est la coupe entre les deux parties.",
+        "de": "Das Hemistichion ist ein Teil des Verses; die Zäsur ist der Einschnitt zwischen den beiden Teilen."
+      },
+      "explanation": {
+        "en": "Un hémistiche is each of the two parts of a line divided by the caesura. It starts with a silent h and takes an accent aigu on the first e.",
+        "fr": "Un hémistiche est chacune des deux parties d’un vers coupé par la césure. Le mot commence par un h muet et prend un accent aigu sur le premier e.",
+        "de": "Un hémistiche ist jeder der beiden Teile eines Verses, den die Zäsur teilt. Das Wort beginnt mit stummem h und hat einen Accent aigu auf dem ersten e."
+      },
+      "genderExplanation": {
+        "en": "Hémistiche is masculine, although it ends in -e: un hémistiche.",
+        "fr": "Hémistiche est masculin, malgré son -e final : un hémistiche.",
+        "de": "Hémistiche ist trotz der Endung -e maskulin: un hémistiche."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a hemistich (one of the two parts of a divided line)",
+        "de": "ein Hemistichion (einer der beiden Teile eines geteilten Verses)"
+      },
+      "gap": {
+        "before": "« C’était pendant l’horreur » forme le premier ",
+        "after": " de l’alexandrin de Racine : six syllabes, juste avant la coupe centrale.",
+        "accepted": { "answers": ["hémistiche"] },
+        "referenceTargetIds": ["hemistiche", "cesure", "rejet", "enjambement"],
+        "explanation": {
+          "en": "The six syllables before the central break make up the first hémistiche.",
+          "fr": "Les six syllabes placées avant la coupe centrale constituent le premier hémistiche.",
+          "de": "Die sechs Silben vor dem mittleren Einschnitt bilden den ersten hémistiche."
+        }
+      },
+      "listeningOptionTargetIds": ["hemistiche", "synerese", "cesure", "rime-riche"]
+    },
+    {
+      "id": "cesure",
+      "term": "césure",
+      "translations": { "en": ["caesura"], "de": ["Zäsur"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une césure",
+      "examForms": ["une césure"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn sezyʁ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Le poète place le mot « horreur » juste avant la césure.",
+        "translation": {
+          "en": "The poet places the word “horreur” just before the caesura.",
+          "de": "Der Dichter setzt das Wort „horreur“ direkt vor die Zäsur."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une césure is the main break inside a line; it separates the two hemistichs. The word takes an accent aigu on the first e.",
+        "fr": "Une césure est la coupe principale à l’intérieur d’un vers ; elle sépare les deux hémistiches. Le mot prend un accent aigu sur le premier e.",
+        "de": "Une césure ist der Haupteinschnitt im Inneren eines Verses; sie trennt die beiden Hemistichien. Das Wort hat einen Accent aigu auf dem ersten e."
+      },
+      "genderExplanation": {
+        "en": "Césure is feminine, like coupure and mesure: une césure.",
+        "fr": "Césure est féminin, comme coupure et mesure : une césure.",
+        "de": "Césure ist feminin, wie coupure und mesure: une césure."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a caesura (main break inside the line)",
+        "de": "eine Zäsur (Haupteinschnitt im Vers)"
+      },
+      "gap": {
+        "before": "Dans cet alexandrin classique, la ",
+        "after": " tombe après la sixième syllabe et sépare les deux moitiés du vers.",
+        "accepted": { "answers": ["césure"] },
+        "referenceTargetIds": ["cesure", "hemistiche", "dierese", "synerese"],
+        "explanation": {
+          "en": "What separates the two halves of the line is the césure; diérèse and synérèse concern the syllables of a word.",
+          "fr": "Ce qui sépare les deux moitiés du vers, c’est la césure ; la diérèse et la synérèse concernent les syllabes d’un mot.",
+          "de": "Was die beiden Vershälften trennt, ist die césure; diérèse und synérèse betreffen die Silben eines Wortes."
+        }
+      },
+      "listeningOptionTargetIds": ["cesure", "synerese", "dierese", "hemistiche"]
+    },
+    {
+      "id": "dierese",
+      "term": "diérèse",
+      "translations": { "en": ["diaeresis"], "de": ["Diärese"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une diérèse",
+      "examForms": ["une diérèse"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn djeʁɛz/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "La diérèse sur « violons » allonge le mot et ralentit le vers.",
+        "translation": {
+          "en": "The diaeresis on “violons” lengthens the word and slows the line down.",
+          "de": "Die Diärese bei „violons“ dehnt das Wort und verlangsamt den Vers."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Here the word is about counting syllables, not about the two dots over a vowel, which French calls un tréma.",
+        "fr": "Il s’agit ici du compte des syllabes, et non des deux points sur une voyelle, qu’on appelle un tréma.",
+        "de": "Hier geht es um das Zählen der Silben. In der deutschen Metrik kann „Diärese“ auch einen Einschnitt zwischen zwei Versfüßen bezeichnen; das ist hier nicht gemeint."
+      },
+      "explanation": {
+        "en": "Une diérèse splits two neighbouring vowel sounds into two syllables: vi-o-lons. The word takes an accent aigu, then an accent grave.",
+        "fr": "Une diérèse sépare deux sons vocaliques voisins en deux syllabes : vi-o-lons. Le mot prend un accent aigu, puis un accent grave.",
+        "de": "Une diérèse trennt zwei benachbarte Vokallaute in zwei Silben: vi-o-lons. Das Wort hat erst einen Accent aigu, dann einen Accent grave."
+      },
+      "genderExplanation": {
+        "en": "Diérèse is feminine: une diérèse.",
+        "fr": "Diérèse est féminin : une diérèse.",
+        "de": "Diérèse ist feminin: une diérèse."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a diaeresis (two vowel sounds split into two syllables)",
+        "de": "eine Diärese (zwei Vokallaute, in zwei Silben getrennt)"
+      },
+      "gap": {
+        "before": "Pour que « violons » compte trois syllabes chez Verlaine, il faut faire la ",
+        "after": " : vi-o-lons.",
+        "accepted": { "answers": ["diérèse"] },
+        "referenceTargetIds": ["dierese", "synerese", "cesure", "rime-riche"],
+        "explanation": {
+          "en": "Splitting vio- into vi-o- adds a syllable: that is a diérèse. The synérèse would do the opposite.",
+          "fr": "Séparer vio- en vi-o- ajoute une syllabe : c’est une diérèse. La synérèse ferait l’inverse.",
+          "de": "Wer vio- in vi-o- trennt, gewinnt eine Silbe: Das ist eine diérèse. Die synérèse würde das Gegenteil bewirken."
+        }
+      },
+      "listeningOptionTargetIds": ["dierese", "synerese", "cesure", "hemistiche"]
+    },
+    {
+      "id": "synerese",
+      "term": "synérèse",
+      "translations": { "en": ["synaeresis"], "de": ["Synärese"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une synérèse",
+      "examForms": ["une synérèse"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn sineʁɛz/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Dans la conversation, on prononce « violon » avec une synérèse, en deux syllabes.",
+        "translation": {
+          "en": "In conversation, “violon” is pronounced with a synaeresis, in two syllables.",
+          "de": "Im Gespräch spricht man „violon“ mit einer Synärese aus, also zweisilbig."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Synaeresis joins, diaeresis splits: the two terms are opposites.",
+        "fr": "La synérèse réunit, la diérèse sépare : les deux termes s’opposent.",
+        "de": "Die Synärese verbindet, die Diärese trennt: Die beiden Begriffe sind Gegensätze."
+      },
+      "explanation": {
+        "en": "Une synérèse keeps two neighbouring vowel sounds in one syllable: vio-lons. The word starts with sy- and takes an accent aigu, then an accent grave.",
+        "fr": "Une synérèse garde deux sons vocaliques voisins en une seule syllabe : vio-lons. Le mot commence par sy- et prend un accent aigu, puis un accent grave.",
+        "de": "Une synérèse behält zwei benachbarte Vokallaute in einer einzigen Silbe: vio-lons. Das Wort beginnt mit sy- und hat erst einen Accent aigu, dann einen Accent grave."
+      },
+      "genderExplanation": {
+        "en": "Synérèse is feminine, like its opposite diérèse: une synérèse.",
+        "fr": "Synérèse est féminin, comme son contraire diérèse : une synérèse.",
+        "de": "Synérèse ist feminin, wie das Gegenstück diérèse: une synérèse."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a synaeresis (two vowel sounds kept in one syllable)",
+        "de": "eine Synärese (zwei Vokallaute in einer einzigen Silbe)"
+      },
+      "gap": {
+        "before": "Prononcer « lion » en une seule syllabe, et non en deux, c’est faire une ",
+        "after": ".",
+        "accepted": { "answers": ["synérèse"] },
+        "referenceTargetIds": ["synerese", "dierese", "cesure", "rime-riche"],
+        "explanation": {
+          "en": "The two vowel sounds stay in one syllable, so it is a synérèse; with a diérèse, you would say li-on.",
+          "fr": "Les deux sons vocaliques restent dans une seule syllabe : c’est une synérèse. Avec une diérèse, tu dirais li-on.",
+          "de": "Die beiden Vokallaute bleiben in einer Silbe, also ist es eine synérèse; mit einer diérèse würdest du li-on sagen."
+        }
+      },
+      "listeningOptionTargetIds": ["synerese", "dierese", "cesure", "hemistiche"]
+    },
+    {
+      "id": "e-muet",
+      "term": "e muet",
+      "translations": { "en": ["mute e", "silent e"], "de": ["stummes e"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un e muet",
+      "examForms": ["un e muet"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ ə mɥɛ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "À la fin d’un vers, le e muet ne compte pas pour une syllabe.",
+        "translation": {
+          "en": "At the end of a line, the mute e does not count as a syllable.",
+          "de": "Am Versende zählt das stumme e nicht als Silbe."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Despite its name, the mute e is pronounced in classical verse when a consonant follows within the line.",
+        "fr": "Malgré son nom, le e muet se prononce dans le vers classique quand une consonne le suit à l’intérieur du vers.",
+        "de": "Trotz seines Namens wird das stumme e im klassischen Vers ausgesprochen, wenn im Versinneren ein Konsonant folgt."
+      },
+      "explanation": {
+        "en": "Un e muet is the e that everyday speech often drops. In classical verse it counts before a consonant, but not before a vowel or at the end of the line.",
+        "fr": "Un e muet est le e que la langue courante laisse souvent tomber. Dans le vers classique, il compte devant une consonne, mais pas devant une voyelle ni en fin de vers.",
+        "de": "Un e muet ist das e, das in der Alltagssprache oft wegfällt. Im klassischen Vers zählt es vor einem Konsonanten, aber nicht vor einem Vokal oder am Versende."
+      },
+      "genderExplanation": {
+        "en": "Names of letters are masculine in current usage, and the adjective agrees: un e muet.",
+        "fr": "Les noms de lettres sont masculins dans l’usage actuel, et l’adjectif s’accorde : un e muet.",
+        "de": "Buchstabennamen sind im heutigen Gebrauch maskulin, und das Adjektiv richtet sich danach: un e muet."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a mute e (two words: the letter + m…)",
+        "de": "ein stummes e (zwei Wörter: der Buchstabe + m…)"
+      },
+      "gap": {
+        "before": "Dans « une profonde nuit », le ",
+        "after": " de « profonde » se prononce et compte dans la mesure, car une consonne le suit.",
+        "accepted": { "answers": ["e muet"] },
+        "referenceTargetIds": ["e-muet", "rejet", "hemistiche", "enjambement"],
+        "explanation": {
+          "en": "The final e of profonde comes before the n of nuit, so this e muet counts as part of a syllable.",
+          "fr": "Le e final de profonde précède le n de nuit : cet e muet compte donc dans une syllabe.",
+          "de": "Das End-e von profonde steht vor dem n von nuit; dieses e muet zählt also als Teil einer Silbe."
+        }
+      },
+      "listeningOptionTargetIds": ["e-muet", "rejet", "hemistiche", "enjambement"]
+    },
+    {
+      "id": "rime-riche",
+      "term": "rime riche",
+      "translations": { "en": ["rich rhyme"], "de": ["reicher Reim"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une rime riche",
+      "examForms": ["une rime riche"],
+      "articleException": null,
+      "genderVariants": ["des rimes riches"],
+      "pronunciation": "/yn ʁim ʁiʃ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "« Cheval » et « rival » forment une rime riche.",
+        "translation": {
+          "en": "“Cheval” and “rival” form a rich rhyme.",
+          "de": "„Cheval“ und „rival“ bilden einen reichen Reim."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Count the sounds, not the letters: the usual French definition asks for at least three shared sounds.",
+        "fr": "Compte les sons et non les lettres : la définition courante demande au moins trois sons communs.",
+        "de": "Zähle die Laute, nicht die Buchstaben: Die übliche französische Definition verlangt mindestens drei gemeinsame Laute."
+      },
+      "explanation": {
+        "en": "Une rime riche shares at least three sounds, as in cheval and rival. The term is about the quality of the rhyme, not its place in the stanza.",
+        "fr": "Une rime riche a au moins trois sons communs, comme dans cheval et rival. Le terme concerne la qualité de la rime, et non sa place dans la strophe.",
+        "de": "Une rime riche hat mindestens drei gemeinsame Laute, wie in cheval und rival. Der Begriff betrifft die Qualität des Reims, nicht seine Stellung in der Strophe."
+      },
+      "genderExplanation": {
+        "en": "Rime is feminine: une rime riche.",
+        "fr": "Rime est féminin : une rime riche.",
+        "de": "Rime ist feminin: une rime riche."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a rich rhyme (singular; at least three shared sounds)",
+        "de": "ein reicher Reim (Singular; mindestens drei gemeinsame Laute)"
+      },
+      "gap": {
+        "before": "« Cheval » et « rival » ont trois sons en commun, [v], [a] et [l] : c’est une ",
+        "after": ".",
+        "accepted": { "answers": ["rime riche"] },
+        "referenceTargetIds": ["rime-riche", "rimes-embrassees", "rimes-croisees", "dierese"],
+        "explanation": {
+          "en": "Three shared sounds make a rime riche. Embrassées and croisées describe the order of the rhymes in the stanza.",
+          "fr": "Trois sons communs font une rime riche. Embrassées et croisées décrivent l’ordre des rimes dans la strophe.",
+          "de": "Drei gemeinsame Laute ergeben eine rime riche. Embrassées und croisées beschreiben die Reihenfolge der Reime in der Strophe."
+        }
+      },
+      "listeningOptionTargetIds": ["rime-riche", "rimes-croisees", "rimes-embrassees", "hemistiche"]
+    },
+    {
+      "id": "rimes-embrassees",
+      "term": "rimes embrassées",
+      "translations": {
+        "en": ["enclosed rhymes", "envelope rhymes"],
+        "de": ["umarmende Reime", "umschließende Reime"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "plural",
+      "teachingForm": "des rimes embrassées",
+      "examForms": ["des rimes embrassées"],
+      "articleException": null,
+      "genderVariants": ["une rime embrassée"],
+      "pronunciation": "/de ʁim ɑ̃bʁase/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Le premier quatrain de « Correspondances », de Baudelaire, est en rimes embrassées.",
+        "translation": {
+          "en": "The first quatrain of Baudelaire’s “Correspondances” is in enclosed rhymes.",
+          "de": "Das erste Quartett von Baudelaires „Correspondances“ steht in umarmenden Reimen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Des rimes embrassées follow the pattern ABBA: the outer pair “embraces” the inner one. The feminine plural participle ends in -ées, with an accent aigu.",
+        "fr": "Des rimes embrassées suivent le schéma ABBA : la paire extérieure « embrasse » l’autre. Le participe au féminin pluriel se termine par -ées, avec un accent aigu.",
+        "de": "Des rimes embrassées folgen dem Schema ABBA: Das äußere Paar „umarmt“ das innere. Das Partizip im Femininum Plural endet auf -ées, mit Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "Rime is feminine, so the participle takes -es in the plural: des rimes embrassées.",
+        "fr": "Rime est féminin, donc le participe prend -es au pluriel : des rimes embrassées.",
+        "de": "Rime ist feminin, daher bekommt das Partizip im Plural -es: des rimes embrassées."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "enclosed rhymes (plural, pattern ABBA)",
+        "de": "umarmende Reime (Plural, Schema ABBA)"
+      },
+      "gap": {
+        "before": "Dans ce quatrain, les vers 1 et 4 riment ensemble et encadrent les vers 2 et 3, qui riment entre eux : ce sont des ",
+        "after": ".",
+        "accepted": { "answers": ["rimes embrassées"] },
+        "referenceTargetIds": ["rimes-embrassees", "rimes-croisees", "rime-riche", "hemistiche"],
+        "explanation": {
+          "en": "One pair encloses the other, so the pattern is ABBA: rimes embrassées. Rimes croisées would alternate.",
+          "fr": "Une paire encadre l’autre, le schéma est donc ABBA : rimes embrassées. Des rimes croisées alterneraient.",
+          "de": "Ein Paar umschließt das andere, das Schema ist also ABBA: rimes embrassées. Rimes croisées würden sich abwechseln."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "rimes-embrassees",
+        "rimes-croisees",
+        "rime-riche",
+        "enjambement"
+      ]
+    },
+    {
+      "id": "rimes-croisees",
+      "term": "rimes croisées",
+      "translations": {
+        "en": ["alternate rhymes", "alternating rhymes"],
+        "de": ["Kreuzreime", "gekreuzte Reime"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "plural",
+      "teachingForm": "des rimes croisées",
+      "examForms": ["des rimes croisées"],
+      "articleException": null,
+      "genderVariants": ["une rime croisée"],
+      "pronunciation": "/de ʁim kʁwaze/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Hugo a écrit « Demain, dès l’aube… » en rimes croisées.",
+        "translation": {
+          "en": "Hugo wrote “Demain, dès l’aube…” in alternate rhymes.",
+          "de": "Hugo hat „Demain, dès l’aube…“ in Kreuzreimen geschrieben."
+        }
+      },
+      "ambiguityNote": {
+        "en": "You will also read rimes alternées for the same ABAB pattern.",
+        "fr": "Tu liras aussi « rimes alternées » pour ce même schéma ABAB.",
+        "de": "Für dasselbe Schema ABAB liest man auch rimes alternées."
+      },
+      "explanation": {
+        "en": "Des rimes croisées follow the pattern ABAB: the two pairs alternate. The feminine plural participle ends in -ées, with an accent aigu.",
+        "fr": "Des rimes croisées suivent le schéma ABAB : les deux paires alternent. Le participe au féminin pluriel se termine par -ées, avec un accent aigu.",
+        "de": "Des rimes croisées folgen dem Schema ABAB: Die beiden Paare wechseln sich ab. Das Partizip im Femininum Plural endet auf -ées, mit Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "Rime is feminine, so the participle takes -es in the plural: des rimes croisées.",
+        "fr": "Rime est féminin, donc le participe prend -es au pluriel : des rimes croisées.",
+        "de": "Rime ist feminin, daher bekommt das Partizip im Plural -es: des rimes croisées."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "alternate rhymes (plural, pattern ABAB: rimes c…)",
+        "de": "Kreuzreime (Plural, Schema ABAB: rimes c…)"
+      },
+      "gap": {
+        "before": "« Campagne », « attends », « montagne », « longtemps » : ce quatrain de Hugo est en ",
+        "after": ", selon le schéma ABAB.",
+        "accepted": { "answers": ["rimes croisées"] },
+        "referenceTargetIds": ["rimes-croisees", "rimes-embrassees", "rime-riche", "synerese"],
+        "explanation": {
+          "en": "Campagne rhymes with montagne and attends with longtemps, in turn: rimes croisées. Rimes embrassées would give ABBA.",
+          "fr": "Campagne rime avec montagne et attends avec longtemps, en alternance : rimes croisées. Des rimes embrassées donneraient ABBA.",
+          "de": "Campagne reimt sich auf montagne und attends auf longtemps, im Wechsel: rimes croisées. Rimes embrassées ergäben ABBA."
+        }
+      },
+      "listeningOptionTargetIds": ["rimes-croisees", "rimes-embrassees", "rime-riche", "synerese"]
+    },
+    {
+      "id": "enjambement",
+      "term": "enjambement",
+      "translations": {
+        "en": ["enjambment", "run-on line"],
+        "de": ["Enjambement", "Zeilensprung"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un enjambement",
+      "examForms": ["un enjambement"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿ɑ̃ʒɑ̃bmɑ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Grâce à l’enjambement, la phrase coule d’un vers à l’autre sans pause.",
+        "translation": {
+          "en": "Thanks to the enjambment, the sentence flows from one line to the next without a pause.",
+          "de": "Dank des Enjambements fließt der Satz ohne Pause von einem Vers in den nächsten."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Enjambement is the general term; use rejet when only a short element is carried over.",
+        "fr": "Enjambement est le terme général ; emploie rejet quand seul un élément bref est reporté.",
+        "de": "Enjambement ist der allgemeine Begriff; verwende rejet, wenn nur ein kurzes Element hinübergezogen wird."
+      },
+      "explanation": {
+        "en": "With un enjambement, the sentence runs on past the end of the line into the next one. French keeps an e in the middle: enjambement.",
+        "fr": "Avec un enjambement, la phrase déborde la fin du vers et se poursuit au vers suivant. N’oublie pas le e au milieu du mot : enjambement.",
+        "de": "Bei un enjambement läuft der Satz über das Versende hinaus in den nächsten Vers weiter. Vergiss das e in der Mitte nicht: enjambement."
+      },
+      "genderExplanation": {
+        "en": "Enjambement is masculine, like most nouns in -ement: un enjambement.",
+        "fr": "Enjambement est masculin, comme la plupart des noms en -ement : un enjambement.",
+        "de": "Enjambement ist maskulin, wie die meisten Nomen auf -ement: un enjambement."
+      },
+      "matchingLabel": {
+        "en": "enjambment (general term: the sentence runs on)",
+        "de": "Zeilensprung (allgemein: der Satz läuft weiter)"
+      },
+      "examPrompt": {
+        "en": "an enjambment (general term: the sentence runs on into the next line)",
+        "de": "ein Zeilensprung (allgemeiner Begriff: der Satz läuft im nächsten Vers weiter)"
+      },
+      "gap": {
+        "before": "La phrase déborde la fin du vers et occupe tout le vers suivant : c’est un ",
+        "after": ", mais pas un rejet, car la partie reportée est longue.",
+        "accepted": { "answers": ["enjambement"] },
+        "referenceTargetIds": ["enjambement", "rejet", "hemistiche", "e-muet"],
+        "explanation": {
+          "en": "The sentence runs on for a whole line, so the general term enjambement is right; a rejet is short.",
+          "fr": "La phrase se poursuit sur tout un vers : le terme général, enjambement, convient ; un rejet est bref.",
+          "de": "Der Satz läuft einen ganzen Vers lang weiter, also passt der allgemeine Begriff enjambement; ein rejet ist kurz."
+        }
+      },
+      "listeningOptionTargetIds": ["enjambement", "rimes-embrassees", "rejet", "hemistiche"]
+    },
+    {
+      "id": "rejet",
+      "term": "rejet",
+      "translations": { "en": ["rejet"], "de": ["Rejet"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un rejet",
+      "examForms": ["un rejet"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ ʁəʒɛ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Dans « l’escalier / Dérobé », au début d’Hernani, le rejet de l’adjectif a fait scandale.",
+        "translation": {
+          "en": "In “l’escalier / Dérobé”, at the start of Hernani, the rejet of the adjective caused a scandal.",
+          "de": "In „l’escalier / Dérobé“ am Anfang von Hernani löste das Rejet des Adjektivs einen Skandal aus."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In everyday French, un rejet is also a refusal or rejection. In verse, it is a short element carried over to the next line.",
+        "fr": "Dans la langue courante, un rejet est aussi un refus. En versification, c’est un élément bref reporté au vers suivant.",
+        "de": "In der Alltagssprache bedeutet un rejet auch Ablehnung. In der Verslehre ist es ein kurzes Element, das in den nächsten Vers gezogen wird."
+      },
+      "explanation": {
+        "en": "Un rejet is a short element that completes the sentence at the start of the next line, where it stands out. The final t is silent.",
+        "fr": "Un rejet est un élément bref qui complète la phrase au début du vers suivant, où il est mis en relief. Le t final ne se prononce pas.",
+        "de": "Un rejet ist ein kurzes Element, das den Satz am Anfang des nächsten Verses ergänzt und dort hervorsticht. Das t am Ende ist stumm."
+      },
+      "genderExplanation": {
+        "en": "Rejet is masculine, like projet and trajet: un rejet.",
+        "fr": "Rejet est masculin, comme projet et trajet : un rejet.",
+        "de": "Rejet ist maskulin, wie projet und trajet: un rejet."
+      },
+      "matchingLabel": {
+        "en": "short element carried over to the next line",
+        "de": "kurzes Element, das in den nächsten Vers gezogen wird"
+      },
+      "examPrompt": {
+        "en": "a short element carried over to the start of the next line (r…)",
+        "de": "ein kurzes Element, das an den Anfang des nächsten Verses gezogen wird (r…)"
+      },
+      "gap": {
+        "before": "Chez Rimbaud, le verbe « Luit », isolé au début du vers, forme un ",
+        "after": ", ce cas particulier de l’enjambement où seul un élément bref déborde.",
+        "accepted": { "answers": ["rejet"] },
+        "referenceTargetIds": ["rejet", "enjambement", "hemistiche", "e-muet"],
+        "explanation": {
+          "en": "A single word is carried over to the next line: this short form of enjambment is a rejet.",
+          "fr": "Un seul mot est reporté au vers suivant : cette forme brève de l’enjambement est un rejet.",
+          "de": "Ein einziges Wort wird in den nächsten Vers gezogen: Diese kurze Form des Enjambements ist ein rejet."
+        }
+      },
+      "listeningOptionTargetIds": ["rejet", "e-muet", "enjambement", "rime-riche"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

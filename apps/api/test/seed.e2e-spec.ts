@@ -1,7 +1,9 @@
+import { execFile } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
-import { copyFile, mkdir, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
+import { promisify } from 'node:util';
 import { afterAll, afterEach, beforeAll, describe, expect, it } from 'vitest';
 
 import { LEARNABLE_LANGUAGES, LESSONS_PER_LEVEL, LEVELS, type Level } from '@ft/shared';
@@ -259,24 +261,54 @@ async function lessonFiles(): Promise<LessonFiles[]> {
   );
 }
 
+/** All the lessons of content/, 3,990 once every outline is written: more than a hook's 30 s. */
+const REAL_SEED_TIMEOUT = 180_000;
+
 /**
- * Fixture lessons use `<lang>-test-` ids, which the seed's unknown-id check
- * skips, so one left behind by an interrupted run never blocks a later seed.
- * Every content folder also carries the real outline and lesson files:
- * without the outlines, an outlined lesson already in the database would
- * count as deleted, and without the lesson files, a ready one would be
- * reseeded as not ready.
+ * An empty, migrated database next to the shared one, and what removes it.
+ * The seed takes every lesson in the database for one of content/: next to
+ * the real ones, each small test would have to seed all of them too.
  */
+async function ownDatabase(): Promise<{ prisma: PrismaService; drop: () => Promise<void> }> {
+  const shared = process.env.DATABASE_URL!;
+  const name = `seed_spec_${randomUUID().replaceAll('-', '')}`;
+  const url = new URL(shared);
+  url.pathname = `/${name}`;
+
+  const admin = new PrismaService();
+  await admin.$executeRawUnsafe(`CREATE DATABASE ${name}`);
+  await promisify(execFile)('pnpm', ['exec', 'prisma', 'migrate', 'deploy'], {
+    env: { ...process.env, DATABASE_URL: url.href },
+  });
+
+  // PrismaService reads its address from the environment, once, as it is built.
+  process.env.DATABASE_URL = url.href;
+  let prisma: PrismaService;
+  try {
+    prisma = new PrismaService();
+  } finally {
+    process.env.DATABASE_URL = shared;
+  }
+  const drop = async () => {
+    await prisma.$disconnect();
+    await admin.$executeRawUnsafe(`DROP DATABASE ${name} WITH (FORCE)`);
+    await admin.$disconnect();
+  };
+  return { prisma, drop };
+}
+
+/** Fixture lessons use `<lang>-test-` ids, which the seed's unknown-id check skips. */
 describe('seedLessons (e2e)', () => {
   const FIXTURE_IDS = {
     OR: [{ id: { startsWith: 'en-test-' } }, { id: { startsWith: 'fr-test-' } }],
   };
 
   let prisma: PrismaService;
+  let drop: () => Promise<void>;
   let dir: string;
   let userId: string | undefined;
 
-  /** Writes a content folder: the real files plus `outlines`, `briefs` and `lessons`, by file name. */
+  /** Writes a content folder: `outlines`, `briefs` and `lessons`, by file name. */
   async function writeContentDir(files: {
     outlines?: Record<string, unknown>;
     briefs?: Record<string, unknown>;
@@ -285,14 +317,6 @@ describe('seedLessons (e2e)', () => {
     await rm(dir, { recursive: true, force: true });
     for (const folder of ['outlines', 'briefs', 'lessons'] as const) {
       await mkdir(join(dir, folder), { recursive: true });
-    }
-    const realDir = dirname(findContentDir('outlines'));
-    for (const folder of ['outlines', 'briefs', 'lessons'] as const) {
-      for (const name of (await readdir(join(realDir, folder))).filter((n) =>
-        n.endsWith('.json'),
-      )) {
-        await copyFile(join(realDir, folder, name), join(dir, folder, name));
-      }
     }
     for (const folder of ['outlines', 'briefs', 'lessons'] as const) {
       for (const [name, content] of Object.entries(files[folder] ?? {})) {
@@ -350,11 +374,8 @@ describe('seedLessons (e2e)', () => {
   }
 
   beforeAll(async () => {
-    prisma = new PrismaService();
+    ({ prisma, drop } = await ownDatabase());
     dir = join(await mkdtemp(join(tmpdir(), 'seed-lessons-')), 'content');
-    // make ci migrates but does not seed: without this, the first test would
-    // also count every outlined lesson as written.
-    await seedLessons(dirname(findContentDir('outlines')), prisma);
   });
 
   afterEach(async () => {
@@ -370,7 +391,7 @@ describe('seedLessons (e2e)', () => {
     if (dir !== undefined) {
       await rm(join(dir, '..'), { recursive: true, force: true });
     }
-    await prisma?.$disconnect();
+    await drop?.();
   });
 
   it('maps an outline entry to a lesson, with lang, level and position from the file', async () => {
@@ -663,10 +684,28 @@ describe('seedLessons (e2e)', () => {
       /lessons\/fr-test-functions\.json \(it has no brief\)/,
     );
   });
+});
+
+/** On the shared database, which the other specs read their real lessons from. */
+describe('seedLessons on the real content (e2e)', () => {
+  const contentDir = dirname(findContentDir('outlines'));
+  let prisma: PrismaService;
+
+  // make ci migrates but does not seed.
+  beforeAll(async () => {
+    prisma = new PrismaService();
+    await seedLessons(contentDir, prisma);
+  }, REAL_SEED_TIMEOUT);
+
+  afterAll(async () => {
+    await prisma?.$disconnect();
+  });
+
+  it('writes nothing on a second run', { timeout: REAL_SEED_TIMEOUT }, async () => {
+    await expect(seedLessons(contentDir, prisma)).resolves.toBe(0);
+  });
 
   it('seeds every outline entry, with positions 1..N per lang and level', async () => {
-    await expect(seedLessons(dirname(findContentDir('outlines')), prisma)).resolves.toBe(0);
-
     const rows = await prisma.lesson.findMany({
       select: { id: true, lang: true, level: true, position: true },
       orderBy: { position: 'asc' },
@@ -684,12 +723,9 @@ describe('seedLessons (e2e)', () => {
     }
   });
 
-  // Today French A1 positions 1 to 12. Read off the files rather than
-  // hard-coded, so a content PR does not have to edit this test.
+  // Read off the files rather than hard-coded, so a content PR does not have
+  // to edit this test.
   it('makes ready exactly the lessons that have files, and no other', async () => {
-    const contentDir = dirname(findContentDir('outlines'));
-    await seedLessons(contentDir, prisma);
-
     const withFiles = (await readdir(join(contentDir, 'briefs')))
       .filter((name) => name.endsWith('.json'))
       .map((name) => name.slice(0, -'.json'.length))

@@ -1,0 +1,1651 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-an-administration",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Quels justificatifs faut-il ? Se renseigner au guichet",
+  "objective": {
+    "en": "Ask a public office about a procedure, the documents to provide and the waiting time, and find out what to do if a document is missing.",
+    "fr": "Se renseigner sur une démarche, les pièces à fournir et les délais, et demander quoi faire si un document manque.",
+    "de": "Sich bei einem Amt über ein Verfahren, die nötigen Unterlagen und die Fristen informieren und fragen, was man tut, wenn ein Dokument fehlt."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:28:46.999Z",
+    "inputHashes": {
+      "outline": "888d2382b9c9ce45d47ca4a35a6dd83bf3bca609c78df0de00c4f612be40b8a9",
+      "brief": "320824acdcb146764559a6702ce9b99cb1d8f4b81cf49d47f9fd1032d5cddd26"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["demarche", "guichet", "delai", "attestation", "recepisse", "fournir"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "me-renseigner",
+                "quelle-demarche",
+                "quels-justificatifs",
+                "copie-suffit",
+                "si-je-nai-pas",
+                "il-vous-manque",
+                "combien-de-temps"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "agent",
+                  "text": "Bonjour, madame. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Hello, madam. Can I help you?",
+                    "de": "Guten Tag. Kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "The official uses vous, as is usual in a public office.",
+                    "fr": "L’agent dit vous, comme c’est l’usage dans une administration.",
+                    "de": "Der Mitarbeiter sagt vous, wie es in einem Amt üblich ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "usagere",
+                  "text": "Bonjour. Je voudrais me renseigner sur les inscriptions à l’école maternelle.",
+                  "translation": {
+                    "en": "Hello. I would like some information about enrolment at nursery school.",
+                    "de": "Guten Tag. Ich möchte mich über die Anmeldung zur Vorschule informieren."
+                  },
+                  "note": {
+                    "en": "She gives the subject first: se renseigner sur + noun.",
+                    "fr": "Elle annonce d’abord le sujet : se renseigner sur + nom.",
+                    "de": "Sie nennt zuerst das Thema: se renseigner sur + Nomen."
+                  },
+                  "expressionIds": ["me-renseigner"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "agent",
+                  "text": "Bien sûr. C’est pour une première inscription ?",
+                  "translation": {
+                    "en": "Of course. Is it a first enrolment?",
+                    "de": "Natürlich. Ist es eine Erstanmeldung?"
+                  },
+                  "note": {
+                    "en": "The official checks which case applies to her.",
+                    "fr": "L’agent vérifie dans quel cas elle se trouve.",
+                    "de": "Der Mitarbeiter klärt, welcher Fall auf sie zutrifft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "usagere",
+                  "text": "Oui. Quelle est la démarche pour inscrire ma fille ?",
+                  "translation": {
+                    "en": "Yes. What is the procedure for enrolling my daughter?",
+                    "de": "Ja. Wie muss ich vorgehen, um meine Tochter anzumelden?"
+                  },
+                  "note": {
+                    "en": "Pour is followed by an infinitive here: inscrire.",
+                    "fr": "Ici, pour est suivi d’un infinitif : inscrire.",
+                    "de": "Auf pour folgt hier ein Infinitiv: inscrire."
+                  },
+                  "expressionIds": ["quelle-demarche"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "agent",
+                  "text": "Vous remplissez ce formulaire et vous le déposez au guichet deux.",
+                  "translation": {
+                    "en": "You fill in this form and hand it in at counter two.",
+                    "de": "Sie füllen dieses Formular aus und geben es an Schalter zwei ab."
+                  },
+                  "note": {
+                    "en": "The present tense is often used to give instructions.",
+                    "fr": "On emploie souvent le présent pour donner des consignes.",
+                    "de": "Für Anweisungen verwendet man oft das Präsens."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "usagere",
+                  "text": "D’accord. Quels justificatifs faut-il ?",
+                  "translation": {
+                    "en": "All right. What supporting documents are needed?",
+                    "de": "In Ordnung. Welche Nachweise braucht man?"
+                  },
+                  "note": {
+                    "en": "Justificatif is masculine, so: quels.",
+                    "fr": "Justificatif est masculin, donc : quels.",
+                    "de": "Justificatif ist maskulin, daher: quels."
+                  },
+                  "expressionIds": ["quels-justificatifs"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "agent",
+                  "text": "Il faut fournir le livret de famille, un justificatif de domicile et le carnet de santé.",
+                  "translation": {
+                    "en": "You need to provide the family record book, a proof of address and the child’s health record.",
+                    "de": "Sie müssen das Familienbuch, einen Wohnsitznachweis und das Gesundheitsheft einreichen."
+                  },
+                  "note": {
+                    "en": "The livret de famille is a French official booklet that records the parents and their children.",
+                    "fr": "Le livret de famille est un document officiel où figurent les parents et leurs enfants.",
+                    "de": "Das livret de famille ist ein amtliches französisches Heft, in dem Eltern und Kinder eingetragen sind."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "usagere",
+                  "text": "Pour le livret de famille, est-ce qu’une copie suffit ?",
+                  "translation": {
+                    "en": "For the family record book, is a copy enough?",
+                    "de": "Reicht für das Familienbuch eine Kopie?"
+                  },
+                  "note": {
+                    "en": "She names the document first, then asks her question.",
+                    "fr": "Elle nomme d’abord le document, puis elle pose sa question.",
+                    "de": "Sie nennt zuerst das Dokument und stellt dann ihre Frage."
+                  },
+                  "expressionIds": ["copie-suffit"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "agent",
+                  "text": "Non, nous devons voir l’original.",
+                  "translation": {
+                    "en": "No, we have to see the original.",
+                    "de": "Nein, wir müssen das Original sehen."
+                  },
+                  "note": {
+                    "en": "L’original is the opposite of une copie.",
+                    "fr": "L’original est le contraire d’une copie.",
+                    "de": "L’original ist das Gegenteil von une copie."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "usagere",
+                  "text": "Et si je n’ai pas l’original aujourd’hui ?",
+                  "translation": {
+                    "en": "And what if I don’t have the original today?",
+                    "de": "Und wenn ich das Original heute nicht habe?"
+                  },
+                  "note": {
+                    "en": "Et si + present: she asks what to do if there is a problem.",
+                    "fr": "Et si + présent : elle demande quoi faire en cas de problème.",
+                    "de": "Et si + Präsens: Sie fragt, was bei einem Problem zu tun ist."
+                  },
+                  "expressionIds": ["si-je-nai-pas"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "agent",
+                  "text": "Je note qu’il vous manque le livret, et vous l’apportez sous quinze jours.",
+                  "translation": {
+                    "en": "I’ll note that you are missing the record book, and you bring it within two weeks.",
+                    "de": "Ich notiere, dass Ihnen das Familienbuch fehlt, und Sie bringen es innerhalb von zwei Wochen."
+                  },
+                  "note": {
+                    "en": "Sous quinze jours means within two weeks.",
+                    "fr": "Sous quinze jours veut dire dans un délai de deux semaines.",
+                    "de": "Sous quinze jours heißt innerhalb von zwei Wochen."
+                  },
+                  "expressionIds": ["il-vous-manque"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "usagere",
+                  "text": "Très bien. Et pour la réponse, il faut compter combien de temps ?",
+                  "translation": {
+                    "en": "Very good. And how long should I allow for the reply?",
+                    "de": "Sehr gut. Und mit welcher Dauer muss man bei der Antwort rechnen?"
+                  },
+                  "note": {
+                    "en": "Here compter means to allow a certain time.",
+                    "fr": "Ici, compter veut dire prévoir un certain temps.",
+                    "de": "Hier heißt compter: eine bestimmte Zeit einplanen."
+                  },
+                  "expressionIds": ["combien-de-temps"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "agent",
+                  "text": "Environ trois semaines. Je vous donne un récépissé.",
+                  "translation": {
+                    "en": "About three weeks. I’ll give you a receipt.",
+                    "de": "Ungefähr drei Wochen. Ich gebe Ihnen eine Empfangsbestätigung."
+                  },
+                  "note": {
+                    "en": "The récépissé proves that she handed in her application.",
+                    "fr": "Le récépissé prouve qu’elle a déposé sa demande.",
+                    "de": "Das récépissé beweist, dass sie ihren Antrag abgegeben hat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "usagere",
+                  "text": "Merci beaucoup, monsieur. Bonne journée !",
+                  "translation": {
+                    "en": "Thank you very much. Have a nice day!",
+                    "de": "Vielen Dank. Einen schönen Tag noch!"
+                  },
+                  "note": {
+                    "en": "A polite way to end the conversation.",
+                    "fr": "Une façon polie de terminer la conversation.",
+                    "de": "Eine höfliche Art, das Gespräch zu beenden."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "me-renseigner",
+                  "answerExplanation": {
+                    "en": "Se renseigner sur means to get information about something.",
+                    "fr": "Se renseigner sur veut dire chercher des informations sur quelque chose.",
+                    "de": "Se renseigner sur heißt sich über etwas informieren."
+                  }
+                },
+                {
+                  "id": "quelle-demarche",
+                  "answerExplanation": {
+                    "en": "La démarche is the procedure to follow.",
+                    "fr": "La démarche, ce sont les étapes à suivre.",
+                    "de": "La démarche ist das Vorgehen, die nötigen Schritte."
+                  }
+                },
+                {
+                  "id": "quels-justificatifs",
+                  "answerExplanation": {
+                    "en": "Un justificatif is a document that proves something.",
+                    "fr": "Un justificatif est un document qui prouve quelque chose.",
+                    "de": "Un justificatif ist ein Dokument, das etwas nachweist."
+                  }
+                },
+                {
+                  "id": "copie-suffit",
+                  "answerExplanation": {
+                    "en": "Suffire means to be enough.",
+                    "fr": "Suffire veut dire être assez.",
+                    "de": "Suffire heißt reichen, genügen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "si-je-nai-pas",
+                  "answerExplanation": {
+                    "en": "Et si introduces a possible problem.",
+                    "fr": "Et si introduit un problème possible.",
+                    "de": "Et si leitet ein mögliches Problem ein."
+                  }
+                },
+                {
+                  "id": "il-vous-manque",
+                  "answerExplanation": {
+                    "en": "Il vous manque + what is not in the file.",
+                    "fr": "Il vous manque + ce qui n’est pas dans le dossier.",
+                    "de": "Il vous manque + das, was in den Unterlagen fehlt."
+                  }
+                },
+                {
+                  "id": "combien-de-temps",
+                  "answerExplanation": {
+                    "en": "Combien de temps asks about a duration.",
+                    "fr": "Combien de temps porte sur une durée.",
+                    "de": "Combien de temps fragt nach einer Dauer."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "demarche",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une démarche.",
+                    "fr": "Nom féminin : une démarche.",
+                    "de": "Feminines Nomen: une démarche."
+                  }
+                },
+                {
+                  "id": "guichet",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un guichet.",
+                    "fr": "Nom masculin : un guichet.",
+                    "de": "Maskulines Nomen: un guichet."
+                  }
+                },
+                {
+                  "id": "delai",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un délai. Lateness is un retard.",
+                    "fr": "Nom masculin : un délai. À ne pas confondre avec un retard.",
+                    "de": "Maskulines Nomen: un délai. Eine Verspätung ist un retard."
+                  }
+                },
+                {
+                  "id": "attestation",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une attestation.",
+                    "fr": "Nom féminin : une attestation.",
+                    "de": "Feminines Nomen: une attestation."
+                  }
+                },
+                {
+                  "id": "recepisse",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un récépissé.",
+                    "fr": "Nom masculin : un récépissé.",
+                    "de": "Maskulines Nomen: un récépissé."
+                  }
+                },
+                {
+                  "id": "fournir",
+                  "answerExplanation": {
+                    "en": "Verb: fournir un document.",
+                    "fr": "Verbe : fournir un document.",
+                    "de": "Verb: fournir un document."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["demarche", "guichet", "delai", "attestation", "recepisse"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "me-renseigner",
+              "context": { "roleId": "agent", "text": "Bonjour, madame. C’est à quel sujet ?" },
+              "roleId": "usagere",
+              "before": "Bonjour.",
+              "after": "les aides au logement, s’il vous plaît.",
+              "choiceExpressionIds": [
+                "il-vous-manque",
+                "me-renseigner",
+                "si-je-nai-pas",
+                "copie-suffit"
+              ],
+              "answerExplanation": {
+                "en": "The official asks why she has come: she gives the subject after sur.",
+                "fr": "L’agent demande pourquoi elle vient : elle donne le sujet après sur.",
+                "de": "Der Mitarbeiter fragt nach dem Anliegen: Sie nennt das Thema nach sur."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "quelle-demarche",
+              "context": { "roleId": "agent", "text": "Que puis-je faire pour vous ?" },
+              "roleId": "usagere",
+              "before": "",
+              "after": "obtenir une carte de bibliothèque ?",
+              "choiceExpressionIds": [
+                "me-renseigner",
+                "si-je-nai-pas",
+                "quelle-demarche",
+                "il-vous-manque"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive obtenir follows pour.",
+                "fr": "L’infinitif obtenir suit pour.",
+                "de": "Der Infinitiv obtenir folgt auf pour."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "quels-justificatifs",
+              "context": {
+                "roleId": "agent",
+                "text": "Votre dossier doit contenir plusieurs documents."
+              },
+              "roleId": "usagere",
+              "before": "",
+              "after": "Une facture et une pièce d’identité, c’est assez ?",
+              "choiceExpressionIds": [
+                "quels-justificatifs",
+                "combien-de-temps",
+                "quelle-demarche",
+                "me-renseigner"
+              ],
+              "answerExplanation": {
+                "en": "She then names two documents, so her question is about the supporting documents.",
+                "fr": "Elle cite ensuite deux documents : sa question porte donc sur les justificatifs.",
+                "de": "Danach nennt sie zwei Dokumente, also fragt sie nach den Nachweisen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "copie-suffit",
+              "context": { "roleId": "agent", "text": "Il faut aussi votre acte de naissance." },
+              "roleId": "usagere",
+              "before": "Je n’ai pas l’original sur moi.",
+              "after": "",
+              "choiceExpressionIds": [
+                "quels-justificatifs",
+                "il-vous-manque",
+                "me-renseigner",
+                "copie-suffit"
+              ],
+              "answerExplanation": {
+                "en": "Without the original, she asks whether a copy is enough.",
+                "fr": "Sans l’original, elle demande si une copie suffit.",
+                "de": "Ohne das Original fragt sie, ob eine Kopie reicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "si-je-nai-pas",
+              "context": {
+                "roleId": "agent",
+                "text": "Vous devez fournir votre dernier avis d’imposition."
+              },
+              "roleId": "usagere",
+              "before": "",
+              "after": "ce document ?",
+              "choiceExpressionIds": [
+                "il-vous-manque",
+                "si-je-nai-pas",
+                "quels-justificatifs",
+                "copie-suffit"
+              ],
+              "answerExplanation": {
+                "en": "She asks what happens if she does not have the document.",
+                "fr": "Elle demande ce qui se passe si elle n’a pas le document.",
+                "de": "Sie fragt, was passiert, wenn sie das Dokument nicht hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "il-vous-manque",
+              "context": { "roleId": "usagere", "text": "Voilà mon dossier. Il est complet ?" },
+              "roleId": "agent",
+              "before": "Pas encore, madame.",
+              "after": "une photo d’identité.",
+              "choiceExpressionIds": [
+                "me-renseigner",
+                "quelle-demarche",
+                "il-vous-manque",
+                "si-je-nai-pas"
+              ],
+              "answerExplanation": {
+                "en": "The file is not complete: the official says what is missing.",
+                "fr": "Le dossier n’est pas complet : l’agent dit ce qui manque.",
+                "de": "Die Unterlagen sind nicht vollständig: Der Mitarbeiter sagt, was fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "combien-de-temps",
+              "context": { "roleId": "agent", "text": "Votre demande est enregistrée." },
+              "roleId": "usagere",
+              "before": "Merci.",
+              "after": "Un mois ?",
+              "choiceExpressionIds": [
+                "copie-suffit",
+                "quels-justificatifs",
+                "me-renseigner",
+                "combien-de-temps"
+              ],
+              "answerExplanation": {
+                "en": "Un mois is a duration, so she is asking about the waiting time.",
+                "fr": "Un mois est une durée : elle demande donc le délai.",
+                "de": "Un mois ist eine Dauer, also fragt sie nach der Wartezeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "me-renseigner",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je voudrais" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "renseigner" },
+                { "tokenId": "t4", "text": "sur" },
+                { "tokenId": "t5", "text": "les cours du soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Me stands just before the infinitive renseigner.",
+                "fr": "Me se place juste avant l’infinitif renseigner.",
+                "de": "Me steht direkt vor dem Infinitiv renseigner."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "quelle-demarche",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Quelle" },
+                { "tokenId": "t2", "text": "est" },
+                { "tokenId": "t3", "text": "la démarche" },
+                { "tokenId": "t4", "text": "pour" },
+                { "tokenId": "t5", "text": "obtenir" },
+                { "tokenId": "t6", "text": "un permis de conduire ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Quelle est la démarche, then pour + infinitive.",
+                "fr": "Quelle est la démarche, puis pour + infinitif.",
+                "de": "Quelle est la démarche, dann pour + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "quels-justificatifs",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Quels" },
+                { "tokenId": "t2", "text": "justificatifs" },
+                { "tokenId": "t3", "text": "faut-il" },
+                { "tokenId": "t4", "text": "apporter" },
+                { "tokenId": "t5", "text": "demain ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "You can add an infinitive after faut-il: apporter.",
+                "fr": "On peut ajouter un infinitif après faut-il : apporter.",
+                "de": "Nach faut-il kann ein Infinitiv stehen: apporter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "copie-suffit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Est-ce" },
+                { "tokenId": "t2", "text": "qu’une" },
+                { "tokenId": "t3", "text": "copie" },
+                { "tokenId": "t4", "text": "suffit" },
+                { "tokenId": "t5", "text": "pour ce dossier ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After est-ce que, the subject comes before the verb: une copie suffit.",
+                "fr": "Après est-ce que, le sujet vient avant le verbe : une copie suffit.",
+                "de": "Nach est-ce que steht das Subjekt vor dem Verb: une copie suffit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "si-je-nai-pas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et si" },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "n’ai" },
+                { "tokenId": "t4", "text": "pas" },
+                { "tokenId": "t5", "text": "l’original" },
+                { "tokenId": "t6", "text": "avec moi ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The negation surrounds the verb: je n’ai pas.",
+                "fr": "La négation entoure le verbe : je n’ai pas.",
+                "de": "Die Verneinung umschließt das Verb: je n’ai pas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "il-vous-manque",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "manque" },
+                { "tokenId": "t4", "text": "encore" },
+                { "tokenId": "t5", "text": "deux documents." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Vous stands before the verb, encore after it.",
+                "fr": "Vous se place avant le verbe, encore après.",
+                "de": "Vous steht vor dem Verb, encore danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "combien-de-temps",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il faut" },
+                { "tokenId": "t2", "text": "compter" },
+                { "tokenId": "t3", "text": "combien" },
+                { "tokenId": "t4", "text": "de temps" },
+                { "tokenId": "t5", "text": "pour la réponse ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In this spoken question, combien de temps comes after the verb.",
+                "fr": "Dans cette question orale, combien de temps vient après le verbe.",
+                "de": "In dieser mündlichen Frage steht combien de temps nach dem Verb."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "me-renseigner",
+              "context": { "roleId": "agent", "text": "Bonjour, madame. Vous venez pour quoi ?" },
+              "roleId": "usagere",
+              "options": [
+                { "optionId": "o1", "text": "Oui, il est complet." },
+                {
+                  "optionId": "o2",
+                  "text": "Je voudrais me renseigner sur les cartes de transport."
+                },
+                { "optionId": "o3", "text": "Environ trois semaines, je crois." },
+                { "optionId": "o4", "text": "Non, une copie ne suffit pas." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The official asks why she has come: she says what she wants to know about.",
+                "fr": "L’agent demande pourquoi elle vient : elle dit sur quoi elle se renseigne.",
+                "de": "Der Mitarbeiter fragt, warum sie kommt: Sie sagt, worüber sie sich informieren möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "quelle-demarche",
+              "context": {
+                "roleId": "agent",
+                "text": "Vous voulez inscrire votre fils à la cantine ?"
+              },
+              "roleId": "usagere",
+              "options": [
+                { "optionId": "o1", "text": "Oui. Quelle est la démarche pour l’inscrire ?" },
+                { "optionId": "o2", "text": "Non, il faut l’original." },
+                { "optionId": "o3", "text": "Oui, il vous manque une photo." },
+                { "optionId": "o4", "text": "Je vous donne un récépissé." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She confirms, then asks how to go about it.",
+                "fr": "Elle confirme, puis demande comment faire.",
+                "de": "Sie bestätigt und fragt dann, wie sie vorgehen muss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "quels-justificatifs",
+              "context": {
+                "roleId": "agent",
+                "text": "Votre dossier doit être complet pour le rendez-vous."
+              },
+              "roleId": "usagere",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour. Je viens chercher mon passeport." },
+                { "optionId": "o2", "text": "Voilà, votre demande est acceptée." },
+                { "optionId": "o3", "text": "Vous pouvez le déposer ici." },
+                { "optionId": "o4", "text": "Très bien. Quels justificatifs faut-il ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "To have a complete file, she asks which documents are needed.",
+                "fr": "Pour avoir un dossier complet, elle demande quelles pièces il faut.",
+                "de": "Damit die Unterlagen vollständig sind, fragt sie, welche Nachweise nötig sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "copie-suffit",
+              "context": { "roleId": "agent", "text": "Il nous faut aussi votre diplôme." },
+              "roleId": "usagere",
+              "options": [
+                { "optionId": "o1", "text": "Oui, il est ouvert le samedi." },
+                { "optionId": "o2", "text": "Le guichet ferme à midi." },
+                { "optionId": "o3", "text": "D’accord. Est-ce qu’une copie suffit ?" },
+                { "optionId": "o4", "text": "Il vous manque une signature." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks whether she can give a copy of the diploma.",
+                "fr": "Elle demande si elle peut donner une copie du diplôme.",
+                "de": "Sie fragt, ob sie eine Kopie des Diploms abgeben kann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "si-je-nai-pas",
+              "context": {
+                "roleId": "agent",
+                "text": "Apportez l’original de votre contrat de location."
+              },
+              "roleId": "usagere",
+              "options": [
+                { "optionId": "o1", "text": "Oui, c’est ma première demande." },
+                { "optionId": "o2", "text": "Et si je n’ai pas l’original de ce contrat ?" },
+                { "optionId": "o3", "text": "Elle est valable dix ans." },
+                { "optionId": "o4", "text": "Un mois, c’est trop long." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She may not have the original, so she asks what to do in that case.",
+                "fr": "Elle n’a peut-être pas l’original : elle demande quoi faire dans ce cas.",
+                "de": "Vielleicht hat sie das Original nicht: Sie fragt, was dann zu tun ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "il-vous-manque",
+              "context": { "roleId": "usagere", "text": "Est-ce que mon dossier est complet ?" },
+              "roleId": "agent",
+              "options": [
+                { "optionId": "o1", "text": "Non, il vous manque une attestation d’assurance." },
+                { "optionId": "o2", "text": "Non, le bureau ouvre à neuf heures." },
+                { "optionId": "o3", "text": "Oui, vous prenez l’ascenseur." },
+                { "optionId": "o4", "text": "Quels justificatifs faut-il ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The official says which document is not in the file.",
+                "fr": "L’agent dit quel document n’est pas dans le dossier.",
+                "de": "Der Mitarbeiter sagt, welches Dokument in den Unterlagen fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "combien-de-temps",
+              "context": { "roleId": "agent", "text": "Vous recevrez la réponse par courrier." },
+              "roleId": "usagere",
+              "options": [
+                { "optionId": "o1", "text": "Oui, je l’ai signé hier." },
+                { "optionId": "o2", "text": "Voilà ma pièce d’identité." },
+                { "optionId": "o3", "text": "D’accord. Il faut compter combien de temps ?" },
+                { "optionId": "o4", "text": "Bonjour. C’est pour ma fille." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She wants to know how long the reply will take.",
+                "fr": "Elle veut savoir quand la réponse arrivera.",
+                "de": "Sie möchte wissen, wie lange die Antwort dauert."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-demarche",
+              "wordId": "demarche",
+              "prompt": { "en": "administrative procedure (dém…)", "de": "Behördengang (dém…)" },
+              "accepted": { "answers": ["une démarche", "une démarche administrative"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une démarche.",
+                "fr": "Nom féminin : une démarche.",
+                "de": "Feminines Nomen: une démarche."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-guichet",
+              "wordId": "guichet",
+              "prompt": { "en": "counter in an office (gui…)", "de": "Schalter im Amt (gui…)" },
+              "accepted": { "answers": ["un guichet"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un guichet.",
+                "fr": "Nom masculin : un guichet.",
+                "de": "Maskulines Nomen: un guichet."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-delai",
+              "wordId": "delai",
+              "prompt": { "en": "time needed or allowed (dél…)", "de": "Frist (dél…)" },
+              "accepted": { "answers": ["un délai"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un délai, with an accent aigu on the e.",
+                "fr": "Nom masculin : un délai, avec un accent aigu sur le e.",
+                "de": "Maskulines Nomen: un délai, mit Accent aigu auf dem e."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-attestation",
+              "wordId": "attestation",
+              "prompt": {
+                "en": "certificate, written statement (att…)",
+                "de": "Bescheinigung (att…)"
+              },
+              "accepted": { "answers": ["une attestation"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une attestation, with a double t at the start.",
+                "fr": "Nom féminin : une attestation, avec deux t au début.",
+                "de": "Feminines Nomen: une attestation, am Anfang mit zwei t."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-recepisse",
+              "wordId": "recepisse",
+              "prompt": {
+                "en": "receipt for an application (réc…)",
+                "de": "Empfangsbestätigung für einen Antrag (réc…)"
+              },
+              "accepted": { "answers": ["un récépissé"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un récépissé, with three accents aigus.",
+                "fr": "Nom masculin : un récépissé, avec trois accents aigus.",
+                "de": "Maskulines Nomen: un récépissé, mit drei Accents aigus."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fournir",
+              "wordId": "fournir",
+              "prompt": {
+                "en": "to provide a document: verb only (fou…)",
+                "de": "ein Dokument einreichen: nur das Verb (fou…)"
+              },
+              "accepted": { "answers": ["fournir"] },
+              "answerExplanation": {
+                "en": "Verb in the infinitive: fournir.",
+                "fr": "Verbe à l’infinitif : fournir.",
+                "de": "Verb im Infinitiv: fournir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "me-renseigner",
+              "context": { "roleId": "agent", "text": "Bonjour, madame. Je vous écoute." },
+              "roleId": "usagere",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je voudrais" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "renseigner" },
+                { "tokenId": "t4", "text": "sur" },
+                { "tokenId": "t5", "text": "le permis international." },
+                { "tokenId": "t6", "text": "se" },
+                { "tokenId": "t7", "text": "de" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With je, the pronoun is me; the subject of the enquiry follows sur, not de.",
+                "fr": "Avec je, le pronom est me ; le sujet de la demande suit sur, pas de.",
+                "de": "Bei je heißt das Pronomen me; das Thema folgt auf sur, nicht auf de."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "quelle-demarche",
+              "context": { "roleId": "agent", "text": "Que souhaitez-vous savoir ?" },
+              "roleId": "usagere",
+              "tokens": [
+                { "tokenId": "t1", "text": "Quelle" },
+                { "tokenId": "t2", "text": "est" },
+                { "tokenId": "t3", "text": "la démarche" },
+                { "tokenId": "t4", "text": "pour" },
+                { "tokenId": "t5", "text": "renouveler mon passeport ?" },
+                { "tokenId": "t6", "text": "Quel" },
+                { "tokenId": "t7", "text": "renouvelle mon passeport ?" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Démarche is feminine, so quelle; after pour, the verb is in the infinitive: renouveler.",
+                "fr": "Démarche est féminin, donc quelle ; après pour, le verbe est à l’infinitif : renouveler.",
+                "de": "Démarche ist feminin, daher quelle; nach pour steht der Infinitiv: renouveler."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "il-vous-manque",
+              "context": { "roleId": "usagere", "text": "J’ai tout apporté, je crois." },
+              "roleId": "agent",
+              "tokens": [
+                { "tokenId": "t1", "text": "Il vous" },
+                { "tokenId": "t2", "text": "manque" },
+                { "tokenId": "t3", "text": "deux" },
+                { "tokenId": "t4", "text": "photos." },
+                { "tokenId": "t5", "text": "Ils vous" },
+                { "tokenId": "t6", "text": "manquent" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Il is impersonal here: the verb stays singular, even before deux photos.",
+                "fr": "Ici, il est impersonnel : le verbe reste au singulier, même devant deux photos.",
+                "de": "Il ist hier unpersönlich: Das Verb bleibt im Singular, auch vor deux photos."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "si-je-nai-pas",
+              "context": {
+                "roleId": "agent",
+                "text": "Il me faut l’original de votre acte de naissance."
+              },
+              "roleId": "usagere",
+              "tokens": [
+                { "tokenId": "t1", "text": "Et si" },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "n’ai" },
+                { "tokenId": "t4", "text": "pas" },
+                { "tokenId": "t5", "text": "ce papier ?" },
+                { "tokenId": "t6", "text": "n’aurai" },
+                { "tokenId": "t7", "text": "n’aie" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After this si, use the present: je n’ai pas, not the future or the subjunctive.",
+                "fr": "Après ce si, on met le présent : je n’ai pas, ni le futur ni le subjonctif.",
+                "de": "Nach diesem si steht das Präsens: je n’ai pas, weder Futur noch Subjonctif."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets, in the present tense.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses, au présent.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern, im Präsens."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "usagere",
+                  "before": "Bonjour, monsieur. J’habite le quartier et je voudrais une carte de stationnement.",
+                  "translation": {
+                    "en": "Hello. I live in the area and I would like a parking permit.",
+                    "de": "Guten Tag. Ich wohne im Viertel und möchte einen Parkausweis."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "agent",
+                  "before": "Bonjour, madame. Vous pouvez déposer votre demande ici.",
+                  "translation": {
+                    "en": "Hello, madam. You can hand in your application here.",
+                    "de": "Guten Tag. Sie können Ihren Antrag hier abgeben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "usagere",
+                  "before": "Parfait.",
+                  "translation": {
+                    "en": "Perfect. What supporting documents are needed?",
+                    "de": "Perfekt. Welche Nachweise braucht man?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "quels-justificatifs",
+                    "accepted": {
+                      "answers": [
+                        "Quels justificatifs faut-il",
+                        "Il faut quels justificatifs",
+                        "Quels justificatifs est-ce qu’il faut",
+                        "Quels justificatifs il faut",
+                        "Quels justificatifs me faut-il",
+                        "Il me faut quels justificatifs",
+                        "Quels justificatifs est-ce qu’il me faut"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks which documents to provide: Quels justificatifs faut-il ?",
+                      "fr": "Elle demande les pièces à fournir : Quels justificatifs faut-il ?",
+                      "de": "Sie fragt nach den nötigen Unterlagen: Quels justificatifs faut-il ?"
+                    }
+                  },
+                  "after": "? (quels justificatifs, falloir)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "agent",
+                  "before": "La carte grise de la voiture et un justificatif de domicile.",
+                  "translation": {
+                    "en": "The car’s registration document and a proof of address.",
+                    "de": "Den Fahrzeugschein und einen Wohnsitznachweis."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "usagere",
+                  "before": "Je n’ai pas l’original de la carte grise sur moi.",
+                  "translation": {
+                    "en": "I don’t have the original registration document on me. Is a copy enough?",
+                    "de": "Ich habe das Original des Fahrzeugscheins nicht dabei. Reicht eine Kopie?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "copie-suffit",
+                    "accepted": {
+                      "answers": [
+                        "Est-ce qu’une copie suffit",
+                        "Une copie suffit-elle",
+                        "Une copie suffit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks whether a copy can replace the original: Est-ce qu’une copie suffit ?",
+                      "fr": "Elle demande si une copie peut remplacer l’original : Est-ce qu’une copie suffit ?",
+                      "de": "Sie fragt, ob eine Kopie das Original ersetzen kann: Est-ce qu’une copie suffit ?"
+                    }
+                  },
+                  "after": "? (une copie, suffire)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "agent",
+                  "before": "Oui, pas de problème. Par contre,",
+                  "translation": {
+                    "en": "Yes, no problem. However, you are missing the proof of address.",
+                    "de": "Ja, kein Problem. Allerdings fehlt Ihnen der Wohnsitznachweis."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "il-vous-manque",
+                    "accepted": { "answers": ["il vous manque"] },
+                    "answerExplanation": {
+                      "en": "The official says what is missing: il vous manque + the document.",
+                      "fr": "L’agent dit ce qui manque : il vous manque + le document.",
+                      "de": "Der Mitarbeiter sagt, was fehlt: il vous manque + das Dokument."
+                    }
+                  },
+                  "after": "le justificatif de domicile. (il, vous, manquer)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "usagere",
+                  "before": "Je viens de déménager.",
+                  "translation": {
+                    "en": "I have just moved. And what if I don’t have a bill in my name?",
+                    "de": "Ich bin gerade umgezogen. Und wenn ich keine Rechnung auf meinen Namen habe?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "si-je-nai-pas",
+                    "accepted": { "answers": ["Et si je n’ai pas"] },
+                    "answerExplanation": {
+                      "en": "Et si + present: Et si je n’ai pas de facture ?",
+                      "fr": "Et si + présent : Et si je n’ai pas de facture ?",
+                      "de": "Et si + Präsens: Et si je n’ai pas de facture ?"
+                    }
+                  },
+                  "after": "de facture à mon nom ? (et si, je, ne … pas, avoir)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "agent",
+                  "before": "Dans ce cas, apportez une attestation de votre propriétaire.",
+                  "translation": {
+                    "en": "In that case, bring a written statement from your landlord.",
+                    "de": "Bringen Sie in diesem Fall eine Bescheinigung Ihres Vermieters mit."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "usagere",
+                  "before": "D’accord. Et pour recevoir la carte,",
+                  "translation": {
+                    "en": "All right. And how long should I allow to receive the permit?",
+                    "de": "In Ordnung. Und mit welcher Dauer muss man rechnen, bis der Ausweis kommt?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "combien-de-temps",
+                    "accepted": {
+                      "answers": [
+                        "il faut compter combien de temps",
+                        "combien de temps faut-il compter",
+                        "combien de temps est-ce qu’il faut compter",
+                        "combien de temps il faut compter"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about the waiting time: il faut compter combien de temps ?",
+                      "fr": "Elle demande le délai : il faut compter combien de temps ?",
+                      "de": "Sie fragt nach der Wartezeit: il faut compter combien de temps ?"
+                    }
+                  },
+                  "after": "? (falloir, compter, combien de temps)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "agent",
+                  "before": "Environ dix jours. Vous la recevrez par courrier.",
+                  "translation": {
+                    "en": "About ten days. You will receive it by post.",
+                    "de": "Ungefähr zehn Tage. Sie bekommen ihn per Post."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "usagere",
+                  "before": "Très bien. Je reviens demain avec l’attestation.",
+                  "translation": {
+                    "en": "Very good. I’ll come back tomorrow with the statement.",
+                    "de": "Sehr gut. Ich komme morgen mit der Bescheinigung wieder."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "agent",
+                  "before": "Entendu. Bonne journée, madame !",
+                  "translation": {
+                    "en": "All right. Have a nice day, madam!",
+                    "de": "In Ordnung. Einen schönen Tag noch!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

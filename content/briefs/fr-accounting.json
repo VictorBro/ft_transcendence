@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-accounting",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Bilan, marge, exercice : lire les comptes d’une entreprise",
+  "objective": {
+    "en": "Understand a company’s budget and accounts with twelve key words, from the balance sheet to depreciation.",
+    "fr": "Comprendre le budget et les comptes d’une entreprise avec douze mots clés, du bilan à l’amortissement.",
+    "de": "Budget und Abschluss eines Unternehmens mit zwölf Schlüsselwörtern verstehen, von der Bilanz bis zur Abschreibung."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:50:53.987Z",
+    "inputHashes": { "outline": "f4bda9bf6f52b1ff9fc846384882bd462f2c7d02dc77c620a92baa5dce7e8b40" }
+  },
+  "kind": "vocabulary",
+  "theme": "daily_life",
+  "coverageNotes": {
+    "en": "The eight words of the outline (bilan, compte de résultat, exercice, charges, recettes, marge, trésorerie, amortissement), plus four that are needed to read a set of accounts: actif, passif, créance and provision. Chiffre d’affaires is left to the lesson on business, déposer le bilan to the one on entrepreneurship.",
+    "fr": "Les huit mots du plan (bilan, compte de résultat, exercice, charges, recettes, marge, trésorerie, amortissement), plus quatre mots nécessaires pour lire des comptes : actif, passif, créance et provision. Le chiffre d’affaires est laissé à la leçon sur l’entreprise, déposer le bilan à celle sur l’entrepreneuriat.",
+    "de": "Die acht Wörter der Gliederung (bilan, compte de résultat, exercice, charges, recettes, marge, trésorerie, amortissement) und vier weitere, die man zum Lesen eines Abschlusses braucht: actif, passif, créance und provision. Chiffre d’affaires bleibt der Lektion über Unternehmen überlassen, déposer le bilan der über Unternehmensgründung."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve words, as the outline asks: three groups of four, short enough to learn in one sitting.",
+    "fr": "Douze mots, comme le demande le plan : trois groupes de quatre, à apprendre en une séance.",
+    "de": "Zwölf Wörter, wie in der Gliederung vorgesehen: drei Vierergruppen, die man in einer Sitzung lernen kann."
+  },
+  "difficultyBalance": {
+    "en": "Seven core words and five more technical ones: passif, compte de résultat, créance, amortissement and provision.",
+    "fr": "Sept mots de base et cinq mots plus techniques : passif, compte de résultat, créance, amortissement et provision.",
+    "de": "Sieben Grundwörter und fünf fachsprachlichere: passif, compte de résultat, créance, amortissement und provision."
+  },
+  "prerequisites": [
+    {
+      "en": "Know the everyday vocabulary of business and money: a company, a customer, an invoice, a profit, a loss.",
+      "fr": "Connaître le vocabulaire courant de l’entreprise et de l’argent : une société, un client, une facture, un bénéfice, une perte.",
+      "de": "Den Grundwortschatz zu Unternehmen und Geld kennen: Firma, Kunde, Rechnung, Gewinn, Verlust."
+    }
+  ],
+  "groups": [
+    {
+      "id": "patrimoine",
+      "label": {
+        "en": "The year and the balance sheet",
+        "fr": "L’exercice et le bilan",
+        "de": "Geschäftsjahr und Bilanz"
+      },
+      "targetIds": ["exercice", "bilan", "actif", "passif"],
+      "introduction": {
+        "en": "A company divides its life into periods, usually of twelve months: each one is `un exercice`. At the end of it, the company draws up `un bilan`, a **snapshot** of its financial position on a given date.\n\nThe balance sheet has two sides:\n\n- what the company owns: a building or a machine, for example, is `un actif`;\n- where the money came from: debts and the owners’ funds make up `un passif`.\n\nThe two sides always show **the same total**.",
+        "fr": "Une entreprise découpe sa vie en périodes, en général de douze mois : chacune est `un exercice`. À la fin, elle établit `un bilan`, une **photographie** de sa situation financière à une date donnée.\n\nLe bilan a deux côtés :\n\n- ce que l’entreprise possède : un bâtiment ou une machine, par exemple, est `un actif` ;\n- d’où vient l’argent : les dettes et les fonds des propriétaires forment `un passif`.\n\nLes deux côtés affichent toujours **le même total**.",
+        "de": "Ein Unternehmen teilt sein Leben in Zeiträume von meist zwölf Monaten ein: Jeder davon ist `un exercice`. Am Ende erstellt es `un bilan`, eine **Momentaufnahme** seiner finanziellen Lage an einem bestimmten Stichtag.\n\nDie Bilanz hat zwei Seiten:\n\n- was das Unternehmen besitzt: Ein Gebäude oder eine Maschine ist zum Beispiel `un actif`;\n- woher das Geld kommt: Schulden und die Mittel der Eigentümer bilden `un passif`.\n\nBeide Seiten weisen immer **dieselbe Summe** auf."
+      }
+    },
+    {
+      "id": "activite",
+      "label": {
+        "en": "What comes in, what goes out",
+        "fr": "Ce qui entre, ce qui sort",
+        "de": "Was hereinkommt, was hinausgeht"
+      },
+      "targetIds": ["compte-resultat", "charges", "recettes", "marge"],
+      "introduction": {
+        "en": "The balance sheet is a snapshot; `un compte de résultat` is more like **the film of the year**. It shows whether the company made a profit or a loss.\n\n- `des recettes`: the money the business brings in\n- `des charges`: rent, wages, energy and other costs\n- `une marge`: the difference between a selling price and a cost\n\nIn a budget, **charges** and **recettes** are usually in the plural.",
+        "fr": "Le bilan est une photographie ; `un compte de résultat` ressemble plutôt au **film de l’année**. Il montre si l’entreprise a fait un bénéfice ou une perte.\n\n- `des recettes` : l’argent que l’activité fait entrer\n- `des charges` : le loyer, les salaires, l’énergie et d’autres coûts\n- `une marge` : la différence entre un prix de vente et un coût\n\nDans un budget, **charges** et **recettes** sont le plus souvent au pluriel.",
+        "de": "Die Bilanz ist eine Momentaufnahme; `un compte de résultat` ist eher **der Film des Jahres**. Es zeigt, ob das Unternehmen Gewinn oder Verlust gemacht hat.\n\n- `des recettes`: das Geld, das durch die Tätigkeit hereinkommt\n- `des charges`: Miete, Löhne, Energie und andere Kosten\n- `une marge`: die Differenz zwischen Verkaufspreis und Kosten\n\nIn einem Budget stehen **charges** und **recettes** meist im Plural."
+      }
+    },
+    {
+      "id": "prudence",
+      "label": {
+        "en": "Cash and caution",
+        "fr": "Trésorerie et prudence",
+        "de": "Liquidität und Vorsicht"
+      },
+      "targetIds": ["tresorerie", "creance", "amortissement", "provision"],
+      "introduction": {
+        "en": "A profitable company can still run out of money. What counts from day to day is `une trésorerie` that is healthy. An invoice the customer has not paid yet is `une créance`: the money is owed, but it is **not in the bank**.\n\nAccountants also record two less visible things:\n\n- `un amortissement` spreads the cost of an asset over the years it is used;\n- `une provision` sets an amount aside for a **probable** loss or expense.",
+        "fr": "Une entreprise rentable peut quand même manquer d’argent. Ce qui compte au quotidien, c’est `une trésorerie` saine. Une facture que le client n’a pas encore payée est `une créance` : l’argent est dû, mais il n’est **pas sur le compte**.\n\nLes comptables enregistrent aussi deux éléments moins visibles :\n\n- `un amortissement` répartit le coût d’un bien sur ses années d’utilisation ;\n- `une provision` met une somme de côté pour une perte ou une dépense **probable**.",
+        "de": "Auch einem rentablen Unternehmen kann das Geld ausgehen. Im Alltag zählt `une trésorerie`, die gesund ist. Eine Rechnung, die der Kunde noch nicht bezahlt hat, ist `une créance`: Das Geld ist geschuldet, aber **nicht auf dem Konto**.\n\nBuchhalter erfassen außerdem zwei weniger sichtbare Posten:\n\n- `un amortissement` verteilt die Kosten eines Guts auf seine Nutzungsjahre;\n- `une provision` legt einen Betrag für einen **wahrscheinlichen** Verlust oder Aufwand zurück."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "exercice",
+      "term": "exercice",
+      "translations": {
+        "en": ["financial year", "accounting period", "fiscal year"],
+        "de": ["Geschäftsjahr", "Rechnungsjahr"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un exercice",
+      "examForms": ["un exercice"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿ɛɡzɛʁsis/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La société a terminé l’exercice 2025 avec un léger bénéfice.",
+        "translation": {
+          "en": "The company ended the 2025 financial year with a small profit.",
+          "de": "Die Gesellschaft hat das Geschäftsjahr 2025 mit einem leichten Gewinn abgeschlossen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The same word means an exercise at school or in sport. In accounting, it is a period, usually of twelve months.",
+        "fr": "Le même mot désigne un exercice scolaire ou sportif. En comptabilité, c’est une période, en général de douze mois.",
+        "de": "Dasselbe Wort bezeichnet eine Übung in der Schule oder im Sport. In der Buchhaltung ist es ein Zeitraum von meist zwölf Monaten."
+      },
+      "explanation": {
+        "en": "Un exercice is the period covered by the accounts, usually twelve months. It is spelt with a c, not an s as in English “exercise”.",
+        "fr": "Un exercice est la période que couvrent les comptes, en général douze mois. Le mot se termine par -ice.",
+        "de": "Un exercice ist der Zeitraum, den der Abschluss umfasst, meist zwölf Monate. Das Wort endet auf -ice."
+      },
+      "genderExplanation": {
+        "en": "Exercice is masculine: un exercice. With l’exercice, the article does not show the gender.",
+        "fr": "Exercice est masculin : un exercice. Dans l’exercice, l’article ne montre pas le genre.",
+        "de": "Exercice ist maskulin: un exercice. Bei l’exercice zeigt der Artikel das Genus nicht."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a financial year (a single noun, ex…)",
+        "de": "ein Geschäftsjahr (ein einziges Nomen, ex…)"
+      },
+      "gap": {
+        "before": "Notre ",
+        "after": " ne coïncide pas avec l’année civile : il commence le 1er avril et se termine le 31 mars.",
+        "accepted": { "answers": ["exercice"] },
+        "referenceTargetIds": ["exercice", "bilan", "actif", "passif"],
+        "explanation": {
+          "en": "A period that begins on one date and ends on another is a financial year: un exercice.",
+          "fr": "Une période qui commence à une date et se termine à une autre, c’est un exercice.",
+          "de": "Ein Zeitraum, der an einem Datum beginnt und an einem anderen endet, ist ein Geschäftsjahr: un exercice."
+        }
+      },
+      "listeningOptionTargetIds": ["exercice", "actif", "passif", "amortissement"]
+    },
+    {
+      "id": "bilan",
+      "term": "bilan",
+      "translations": { "en": ["balance sheet"], "de": ["Bilanz"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un bilan",
+      "examForms": ["un bilan"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ bilɑ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La banque a demandé à voir le dernier bilan avant d’accorder le prêt.",
+        "translation": {
+          "en": "The bank asked to see the latest balance sheet before granting the loan.",
+          "de": "Die Bank wollte die letzte Bilanz sehen, bevor sie den Kredit bewilligte."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Outside accounting, faire le bilan means to take stock of a situation.",
+        "fr": "Hors de la comptabilité, faire le bilan signifie évaluer une situation dans son ensemble.",
+        "de": "Außerhalb der Buchhaltung bedeutet faire le bilan „Bilanz ziehen“."
+      },
+      "explanation": {
+        "en": "Un bilan shows what a company owns and how it is financed, on a given date.",
+        "fr": "Un bilan montre ce que l’entreprise possède et comment elle est financée, à une date donnée.",
+        "de": "Un bilan zeigt, was ein Unternehmen besitzt und wie es finanziert ist, an einem bestimmten Stichtag."
+      },
+      "genderExplanation": {
+        "en": "Bilan is masculine: un bilan, le bilan.",
+        "fr": "Bilan est masculin : un bilan, le bilan.",
+        "de": "Bilan ist maskulin, anders als „die Bilanz“: un bilan, le bilan."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a balance sheet", "de": "eine Bilanz" },
+      "gap": {
+        "before": "Photographie de l’entreprise à une date donnée, le ",
+        "after": " présente l’actif d’un côté et le passif de l’autre.",
+        "accepted": { "answers": ["bilan"] },
+        "referenceTargetIds": ["bilan", "compte-resultat", "exercice", "amortissement"],
+        "explanation": {
+          "en": "The document that sets actif against passif is the balance sheet: le bilan.",
+          "fr": "Le document qui met face à face l’actif et le passif, c’est le bilan.",
+          "de": "Das Dokument, das actif und passif gegenüberstellt, ist die Bilanz: le bilan."
+        }
+      },
+      "listeningOptionTargetIds": ["bilan", "passif", "amortissement", "compte-resultat"]
+    },
+    {
+      "id": "actif",
+      "term": "actif",
+      "translations": { "en": ["asset"], "de": ["Vermögenswert", "Aktivposten"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un actif",
+      "examForms": ["un actif"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿aktif/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Une marque connue peut être un actif précieux.",
+        "translation": {
+          "en": "A well-known brand can be a valuable asset.",
+          "de": "Eine bekannte Marke kann ein wertvoller Vermögenswert sein."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Un actif is one asset; l’actif is also the whole assets side of the balance sheet. Applied to a person, un actif is someone in the labour force.",
+        "fr": "Un actif est un élément de valeur ; l’actif désigne aussi tout ce côté du bilan. Pour une personne, un actif fait partie de la population active.",
+        "de": "Un actif ist ein einzelner Vermögenswert; l’actif bezeichnet auch die ganze Aktivseite der Bilanz. Bei Personen ist un actif eine Erwerbsperson."
+      },
+      "explanation": {
+        "en": "Un actif is something of value that the company owns: a building, a machine, a patent.",
+        "fr": "Un actif est un élément de valeur que l’entreprise possède : un bâtiment, une machine, un brevet.",
+        "de": "Un actif ist etwas Wertvolles, das dem Unternehmen gehört: ein Gebäude, eine Maschine, ein Patent."
+      },
+      "genderExplanation": {
+        "en": "Actif is masculine: un actif. With l’actif, the article does not show the gender.",
+        "fr": "Actif est masculin : un actif. Dans l’actif, l’article ne montre pas le genre.",
+        "de": "Actif ist maskulin: un actif. Bei l’actif zeigt der Artikel das Genus nicht."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "an asset (on the balance sheet, ac…)",
+        "de": "ein Vermögenswert (in der Bilanz, ac…)"
+      },
+      "gap": {
+        "before": "Cet entrepôt est le principal ",
+        "after": " de la société : s’il était vendu, il rapporterait deux millions d’euros.",
+        "accepted": { "answers": ["actif"] },
+        "referenceTargetIds": ["actif", "passif", "exercice", "amortissement"],
+        "explanation": {
+          "en": "A warehouse the company owns and could sell is an asset: un actif.",
+          "fr": "Un entrepôt que la société possède et pourrait vendre est un actif.",
+          "de": "Ein Lager, das der Gesellschaft gehört und verkauft werden könnte, ist ein Vermögenswert: un actif."
+        }
+      },
+      "listeningOptionTargetIds": ["actif", "passif", "exercice", "amortissement"]
+    },
+    {
+      "id": "passif",
+      "term": "passif",
+      "translations": {
+        "en": ["liabilities", "equity and liabilities"],
+        "de": ["Passiva", "Passivseite"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un passif",
+      "examForms": ["un passif"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ pasif/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le repreneur hérite d’un passif de trois millions d’euros.",
+        "translation": {
+          "en": "The buyer is inheriting liabilities of three million euros.",
+          "de": "Der Käufer übernimmt Verbindlichkeiten in Höhe von drei Millionen Euro."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In everyday business talk, le passif often means the debts. On a French balance sheet, that side also includes the owners’ funds.",
+        "fr": "Dans l’usage courant, le passif désigne souvent les dettes. Dans un bilan français, ce côté comprend aussi les capitaux propres.",
+        "de": "Im Alltag meint le passif oft die Schulden. In einer französischen Bilanz gehört auch das Eigenkapital zu dieser Seite."
+      },
+      "explanation": {
+        "en": "Un passif is the counterpart of assets: it includes the company’s debts. The French word is singular.",
+        "fr": "Un passif est la contrepartie de l’actif : il comprend notamment les dettes de l’entreprise.",
+        "de": "Un passif ist das Gegenstück zu den Aktiva: Dazu gehören die Schulden des Unternehmens. Das französische Wort steht im Singular."
+      },
+      "genderExplanation": {
+        "en": "Passif is masculine: un passif, le passif.",
+        "fr": "Passif est masculin : un passif, le passif.",
+        "de": "Passif ist maskulin: un passif, le passif."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "liabilities (counterpart of assets on the balance sheet; singular in French)",
+        "de": "Passiva (Gegenstück zu den Aktiva; im Französischen Singular)"
+      },
+      "gap": {
+        "before": "Les emprunts et les dettes envers les fournisseurs sont inscrits au ",
+        "after": " du bilan.",
+        "accepted": { "answers": ["passif"] },
+        "referenceTargetIds": ["passif", "actif", "exercice", "compte-resultat"],
+        "explanation": {
+          "en": "Debts appear on the liabilities side of the balance sheet: au passif.",
+          "fr": "Les dettes figurent du côté du passif, face à l’actif.",
+          "de": "Schulden stehen auf der Passivseite der Bilanz: au passif."
+        }
+      },
+      "listeningOptionTargetIds": ["passif", "actif", "bilan", "exercice"]
+    },
+    {
+      "id": "compte-resultat",
+      "term": "compte de résultat",
+      "translations": {
+        "en": ["profit and loss account", "income statement"],
+        "de": ["Gewinn- und Verlustrechnung", "GuV"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un compte de résultat",
+      "examForms": ["un compte de résultat", "un compte de résultats"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ kɔ̃t də ʁezylta/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "D’après le compte de résultat, l’entreprise a perdu de l’argent cette année.",
+        "translation": {
+          "en": "According to the profit and loss account, the company lost money this year.",
+          "de": "Laut Gewinn- und Verlustrechnung hat das Unternehmen dieses Jahr Geld verloren."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Do not confuse it with le bilan: the balance sheet describes a position on one date, the compte de résultat a whole period.",
+        "fr": "Ne le confonds pas avec le bilan : le bilan décrit une situation à une date, le compte de résultat toute une période.",
+        "de": "Nicht mit le bilan verwechseln: Die Bilanz beschreibt die Lage an einem Stichtag, der compte de résultat einen ganzen Zeitraum."
+      },
+      "explanation": {
+        "en": "Un compte de résultat sets income against expenses over a period and shows the profit or loss. Résultat takes an accent aigu.",
+        "fr": "Un compte de résultat compare les produits et les charges d’une période et montre le bénéfice ou la perte. Résultat prend un accent aigu.",
+        "de": "Un compte de résultat stellt Erträge und Aufwendungen eines Zeitraums gegenüber und zeigt Gewinn oder Verlust. Résultat hat einen Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "The main noun, compte, is masculine: un compte de résultat.",
+        "fr": "Le nom principal, compte, est masculin : un compte de résultat.",
+        "de": "Das Hauptwort compte ist maskulin: un compte de résultat."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a profit and loss account (article + three words)",
+        "de": "eine Gewinn- und Verlustrechnung (Artikel + drei Wörter)"
+      },
+      "gap": {
+        "before": "Le ",
+        "after": " récapitule ce que l’entreprise a gagné et dépensé pendant toute l’année, puis fait apparaître un bénéfice ou une perte.",
+        "accepted": { "answers": ["compte de résultat", "compte de résultats"] },
+        "referenceTargetIds": ["compte-resultat", "bilan", "passif", "amortissement"],
+        "explanation": {
+          "en": "The document that goes through a whole year’s income and spending is the profit and loss account: le compte de résultat.",
+          "fr": "Le document qui reprend les gains et les dépenses de toute l’année, c’est le compte de résultat.",
+          "de": "Das Dokument, das Erträge und Ausgaben des ganzen Jahres zusammenfasst, ist die Gewinn- und Verlustrechnung: le compte de résultat."
+        }
+      },
+      "listeningOptionTargetIds": ["compte-resultat", "bilan", "amortissement", "exercice"]
+    },
+    {
+      "id": "charges",
+      "term": "charges",
+      "translations": { "en": ["expenses", "costs"], "de": ["Aufwendungen", "Kosten"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "plural",
+      "teachingForm": "des charges",
+      "examForms": ["des charges"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/de ʃaʁʒ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Pour réduire ses charges, l’entreprise a déménagé dans des locaux plus petits.",
+        "translation": {
+          "en": "To reduce its expenses, the company moved to smaller premises.",
+          "de": "Um seine Kosten zu senken, ist das Unternehmen in kleinere Räume umgezogen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "For a tenant, les charges are the service charges paid on top of the rent. Here, they are all the company’s expenses.",
+        "fr": "Pour un locataire, les charges s’ajoutent au loyer. Ici, ce sont toutes les dépenses liées à l’activité de l’entreprise.",
+        "de": "Für Mieter sind les charges die Nebenkosten. Hier sind es die Aufwendungen des Unternehmens."
+      },
+      "explanation": {
+        "en": "Des charges are the costs of running the business: rent, wages, energy. The word is usually plural in this sense.",
+        "fr": "Des charges sont les coûts liés à l’activité : loyer, salaires, énergie. Dans ce sens, le mot est le plus souvent au pluriel.",
+        "de": "Des charges sind die Kosten des Betriebs: Miete, Löhne, Energie. In diesem Sinn steht das Wort meist im Plural."
+      },
+      "genderExplanation": {
+        "en": "Charge is feminine: une charge, des charges importantes.",
+        "fr": "Charge est féminin : une charge, des charges importantes.",
+        "de": "Charge ist feminin: une charge, des charges importantes."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "expenses (of a company, plural, ch…)",
+        "de": "Aufwendungen (eines Unternehmens, Plural, ch…)"
+      },
+      "gap": {
+        "before": "Loyer, salaires, électricité : les ",
+        "after": " ont tellement augmenté que l’entreprise perd de l’argent.",
+        "accepted": { "answers": ["charges"] },
+        "referenceTargetIds": ["charges", "recettes", "marge", "provision"],
+        "explanation": {
+          "en": "Rent, wages and electricity are money going out: les charges.",
+          "fr": "Le loyer, les salaires et l’électricité sont de l’argent qui sort : ce sont des charges.",
+          "de": "Miete, Löhne und Strom sind Geld, das hinausgeht: les charges."
+        }
+      },
+      "listeningOptionTargetIds": ["charges", "marge", "recettes", "creance"]
+    },
+    {
+      "id": "recettes",
+      "term": "recettes",
+      "translations": { "en": ["takings", "receipts", "revenue"], "de": ["Einnahmen"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "plural",
+      "teachingForm": "des recettes",
+      "examForms": ["des recettes"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/de ʁəsɛt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Les recettes du festival couvrent à peine les dépenses.",
+        "translation": {
+          "en": "The festival’s takings barely cover the costs.",
+          "de": "Die Einnahmen des Festivals decken kaum die Ausgaben."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Une recette is also a cooking recipe. In a budget, les recettes are the money coming in.",
+        "fr": "Une recette, c’est aussi une recette de cuisine. Dans un budget, les recettes sont l’argent qui entre.",
+        "de": "Une recette ist auch ein Kochrezept. In einem Budget sind les recettes die Einnahmen."
+      },
+      "explanation": {
+        "en": "Des recettes are the money a business brings in. The word has one c and two t’s.",
+        "fr": "Des recettes sont l’argent que l’activité fait entrer. Le mot prend un seul c et deux t.",
+        "de": "Des recettes sind das Geld, das durch die Tätigkeit hereinkommt. Das Wort hat ein c und zwei t."
+      },
+      "genderExplanation": {
+        "en": "Recette is feminine, like many nouns in -ette: une recette, des recettes.",
+        "fr": "Recette est féminin, comme beaucoup de noms en -ette : une recette, des recettes.",
+        "de": "Recette ist feminin, wie viele Nomen auf -ette: une recette, des recettes."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "takings (money coming in, plural, rece…)",
+        "de": "Einnahmen (Plural, rece…)"
+      },
+      "gap": {
+        "before": "Grâce à l’affluence des fêtes, les ",
+        "after": " du magasin ont doublé : les clients ont dépensé sans compter.",
+        "accepted": { "answers": ["recettes"] },
+        "referenceTargetIds": ["recettes", "charges", "marge", "tresorerie"],
+        "explanation": {
+          "en": "When customers spend more, more money comes in: les recettes go up.",
+          "fr": "Quand les clients dépensent davantage, plus d’argent entre : les recettes augmentent.",
+          "de": "Wenn die Kunden mehr ausgeben, kommt mehr Geld herein: les recettes steigen."
+        }
+      },
+      "listeningOptionTargetIds": ["recettes", "charges", "tresorerie", "creance"]
+    },
+    {
+      "id": "marge",
+      "term": "marge",
+      "translations": { "en": ["margin", "profit margin"], "de": ["Marge", "Gewinnspanne"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une marge",
+      "examForms": ["une marge"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn maʁʒ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Sur les produits frais, le commerçant fait une marge assez faible.",
+        "translation": {
+          "en": "On fresh produce, the shopkeeper makes a fairly small margin.",
+          "de": "Bei frischen Produkten erzielt der Händler eine recht geringe Marge."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Une marge is also the blank edge of a page. In business, it is the gap between a price and a cost.",
+        "fr": "Une marge est aussi l’espace blanc au bord d’une page. En affaires, c’est l’écart entre un prix et un coût.",
+        "de": "Une marge ist auch der Rand einer Seite. Im Geschäftsleben ist es der Abstand zwischen Preis und Kosten."
+      },
+      "explanation": {
+        "en": "Une marge is the difference between the selling price and the cost, as an amount or a percentage.",
+        "fr": "Une marge est la différence entre le prix de vente et le coût, en montant ou en pourcentage.",
+        "de": "Une marge ist die Differenz zwischen Verkaufspreis und Kosten, als Betrag oder in Prozent."
+      },
+      "genderExplanation": {
+        "en": "Marge is feminine: une marge, la marge.",
+        "fr": "Marge est féminin : une marge, la marge.",
+        "de": "Marge ist feminin, wie im Deutschen: une marge, la marge."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a margin (between cost and selling price)",
+        "de": "eine Marge (zwischen Kosten und Verkaufspreis)"
+      },
+      "gap": {
+        "before": "Hors taxes, ce sac est acheté 60 euros et revendu 100 : le commerçant réalise une ",
+        "after": " de 40 euros.",
+        "accepted": { "answers": ["marge"] },
+        "referenceTargetIds": ["marge", "provision", "creance", "tresorerie"],
+        "explanation": {
+          "en": "100 minus 60 leaves 40 euros: the difference between the two prices is the margin, la marge.",
+          "fr": "100 moins 60, il reste 40 euros : l’écart entre les deux prix est la marge.",
+          "de": "100 minus 60 ergibt 40 Euro: Die Differenz zwischen beiden Preisen ist die Marge, la marge."
+        }
+      },
+      "listeningOptionTargetIds": ["marge", "charges", "creance", "provision"]
+    },
+    {
+      "id": "tresorerie",
+      "term": "trésorerie",
+      "translations": {
+        "en": ["cash position", "available cash", "cash flow"],
+        "de": ["Liquidität", "flüssige Mittel"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une trésorerie",
+      "examForms": ["une trésorerie"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn tʁezɔʁʁi/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Avec une trésorerie solide, on peut faire face à un retard de paiement.",
+        "translation": {
+          "en": "With a solid cash position, you can cope with a late payment.",
+          "de": "Mit einer soliden Liquidität kann man einen Zahlungsverzug verkraften."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Profit and cash are different things: a company can be profitable and still be short of cash.",
+        "fr": "Le bénéfice et la trésorerie sont deux choses différentes : une entreprise peut être rentable et manquer d’argent disponible.",
+        "de": "Gewinn und Liquidität sind zweierlei: Ein Unternehmen kann rentabel sein und trotzdem zu wenig flüssige Mittel haben."
+      },
+      "explanation": {
+        "en": "Une trésorerie is the money a company has available straight away. The first e takes an accent aigu.",
+        "fr": "Une trésorerie est l’argent dont l’entreprise dispose tout de suite. Le premier e prend un accent aigu.",
+        "de": "Une trésorerie ist das Geld, über das ein Unternehmen sofort verfügt. Das erste e hat einen Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "Trésorerie is feminine, like other nouns in -erie: une trésorerie.",
+        "fr": "Trésorerie est féminin, comme les autres noms formés avec -erie : une trésorerie.",
+        "de": "Trésorerie ist feminin, wie andere mit -erie gebildete Nomen: une trésorerie."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a cash position (money available now, one noun, tr…)",
+        "de": "Liquidität (sofort verfügbares Geld, ein Nomen, tr…)"
+      },
+      "gap": {
+        "before": "L’entreprise est rentable, mais sa ",
+        "after": " est à sec : elle n’a plus de quoi payer les salaires à la fin du mois.",
+        "accepted": { "answers": ["trésorerie"] },
+        "referenceTargetIds": ["tresorerie", "marge", "creance", "provision"],
+        "explanation": {
+          "en": "The money needed to pay wages now is the available cash: la trésorerie. À sec means it has run out.",
+          "fr": "L’argent disponible pour payer les salaires, c’est la trésorerie. À sec signifie qu’il n’en reste plus.",
+          "de": "Das verfügbare Geld, mit dem man die Löhne zahlt, ist la trésorerie. À sec heißt, dass nichts mehr da ist."
+        }
+      },
+      "listeningOptionTargetIds": ["tresorerie", "creance", "recettes", "provision"]
+    },
+    {
+      "id": "creance",
+      "term": "créance",
+      "translations": { "en": ["receivable", "debt owed to the company"], "de": ["Forderung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une créance",
+      "examForms": ["une créance"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn kʁeɑ̃s/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le cabinet a fini par recouvrer une vieille créance.",
+        "translation": {
+          "en": "The firm finally recovered an old debt it was owed.",
+          "de": "Die Kanzlei hat schließlich eine alte Forderung eingetrieben."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Une créance is money others owe you; une dette is money you owe.",
+        "fr": "Une créance est l’argent qu’on te doit ; une dette est l’argent que tu dois.",
+        "de": "Une créance ist Geld, das man dir schuldet; une dette ist Geld, das du schuldest."
+      },
+      "explanation": {
+        "en": "Une créance is a sum someone owes the company, such as an unpaid invoice. The first e takes an accent aigu.",
+        "fr": "Une créance est une somme que quelqu’un doit à l’entreprise, comme une facture impayée. Le premier e prend un accent aigu.",
+        "de": "Une créance ist ein Betrag, den jemand dem Unternehmen schuldet, etwa eine unbezahlte Rechnung. Das erste e hat einen Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "Créance is feminine, like most nouns in -ance: une créance.",
+        "fr": "Créance est féminin, comme la plupart des noms en -ance : une créance.",
+        "de": "Créance ist feminin, wie die meisten Nomen auf -ance: une créance."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a receivable (a sum a customer still owes, one noun, cr…)",
+        "de": "eine Forderung (Betrag, den ein Kunde noch schuldet, cr…)"
+      },
+      "gap": {
+        "before": "Ce client n’a toujours pas réglé sa facture : nous avons donc une ",
+        "after": " de 5 000 euros sur lui.",
+        "accepted": { "answers": ["créance"] },
+        "referenceTargetIds": ["creance", "provision", "marge", "tresorerie"],
+        "explanation": {
+          "en": "The customer owes us money: we have une créance sur lui. Note the preposition sur.",
+          "fr": "Le client nous doit de l’argent : nous avons une créance sur lui. Retiens la préposition sur.",
+          "de": "Der Kunde schuldet uns Geld: Wir haben une créance sur lui. Merk dir die Präposition sur."
+        }
+      },
+      "listeningOptionTargetIds": ["creance", "tresorerie", "provision", "marge"]
+    },
+    {
+      "id": "amortissement",
+      "term": "amortissement",
+      "translations": { "en": ["depreciation", "amortisation"], "de": ["Abschreibung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un amortissement",
+      "examForms": ["un amortissement"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿amɔʁtismɑ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le comptable a prévu un amortissement sur cinq ans pour les camions.",
+        "translation": {
+          "en": "The accountant has planned depreciation over five years for the lorries.",
+          "de": "Der Buchhalter hat für die Lastwagen eine Abschreibung über fünf Jahre vorgesehen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "For a loan, l’amortissement is the gradual repayment of the capital. Here, it concerns an asset that is used over several years.",
+        "fr": "Pour un emprunt, l’amortissement est le remboursement progressif du capital. Ici, il concerne un bien utilisé plusieurs années.",
+        "de": "Bei einem Kredit ist l’amortissement die Tilgung. Hier geht es um ein Gut, das mehrere Jahre genutzt wird."
+      },
+      "explanation": {
+        "en": "Un amortissement spreads the cost of an asset over the years it is used. The word has one m at the start and two s’s.",
+        "fr": "Un amortissement répartit le coût d’un bien sur ses années d’utilisation. Le mot commence par am- avec un seul m et prend deux s.",
+        "de": "Un amortissement verteilt die Kosten eines Guts auf seine Nutzungsjahre. Das Wort beginnt mit am- (ein m) und hat zwei s."
+      },
+      "genderExplanation": {
+        "en": "Amortissement is masculine, like other nouns formed from a verb with -ment: un amortissement.",
+        "fr": "Amortissement est masculin, comme les autres noms formés sur un verbe avec -ment : un amortissement.",
+        "de": "Amortissement ist maskulin, wie andere mit -ment aus einem Verb gebildete Nomen: un amortissement."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "depreciation (cost of an asset spread over several years, am…)",
+        "de": "eine Abschreibung (Kosten eines Guts auf mehrere Jahre verteilt, am…)"
+      },
+      "gap": {
+        "before": "La machine a coûté 50 000 euros et servira cinq ans : on comptabilise donc chaque année un ",
+        "after": " de 10 000 euros.",
+        "accepted": { "answers": ["amortissement"] },
+        "referenceTargetIds": ["amortissement", "actif", "bilan", "passif"],
+        "explanation": {
+          "en": "The cost is spread over five years, 10,000 euros a year: that is depreciation, un amortissement.",
+          "fr": "Le coût est réparti sur cinq ans, à raison de 10 000 euros par an : c’est un amortissement.",
+          "de": "Die Kosten werden auf fünf Jahre verteilt, 10 000 Euro pro Jahr: Das ist eine Abschreibung, un amortissement."
+        }
+      },
+      "listeningOptionTargetIds": ["amortissement", "actif", "bilan", "exercice"]
+    },
+    {
+      "id": "provision",
+      "term": "provision",
+      "translations": { "en": ["provision"], "de": ["Rückstellung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une provision",
+      "examForms": ["une provision"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn pʁɔvizjɔ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le groupe a inscrit une provision dans ses comptes en prévision du litige.",
+        "translation": {
+          "en": "The group has entered a provision in its accounts in anticipation of the dispute.",
+          "de": "Der Konzern hat im Hinblick auf den Rechtsstreit eine Rückstellung in seinen Abschluss aufgenommen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Des provisions, in the plural, can also be food supplies. In accounting, une provision covers a probable loss or expense.",
+        "fr": "Des provisions, au pluriel, peuvent aussi être des réserves de nourriture. En comptabilité, une provision couvre une perte ou une dépense probable.",
+        "de": "Achtung: Die deutsche „Provision“ (Vermittlungsgebühr) heißt auf Französisch commission. Une provision ist hier eine Rückstellung."
+      },
+      "explanation": {
+        "en": "Une provision is an amount recorded in advance to cover a probable loss or expense.",
+        "fr": "Une provision est une somme inscrite à l’avance dans les comptes pour couvrir une perte ou une dépense probable.",
+        "de": "Une provision ist ein Betrag, der im Voraus für einen wahrscheinlichen Verlust oder Aufwand verbucht wird."
+      },
+      "genderExplanation": {
+        "en": "Provision is feminine, like most nouns in -sion: une provision.",
+        "fr": "Provision est féminin, comme la plupart des noms en -sion : une provision.",
+        "de": "Provision ist feminin, wie die meisten Nomen auf -sion: une provision."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a provision (amount set aside for a probable loss)",
+        "de": "eine Rückstellung (für einen wahrscheinlichen Verlust, pro…)"
+      },
+      "gap": {
+        "before": "Craignant de perdre son procès, la société a constitué une ",
+        "after": " de 80 000 euros pour couvrir d’éventuels dommages et intérêts.",
+        "accepted": { "answers": ["provision"] },
+        "referenceTargetIds": ["provision", "creance", "marge", "recettes"],
+        "explanation": {
+          "en": "The company sets money aside in case it loses: it makes a provision, constituer une provision.",
+          "fr": "La société met une somme de côté au cas où elle perdrait : elle constitue une provision.",
+          "de": "Die Gesellschaft legt für den Fall einer Niederlage Geld zurück: Sie bildet eine Rückstellung, constituer une provision."
+        }
+      },
+      "listeningOptionTargetIds": ["provision", "creance", "tresorerie", "marge"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-public-signs",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Schilder im Alltag lesen",
+  "objective": {
+    "en": "Read short signs at the station, at a shop and in the street, and know where to go, what to do at the door and what is forbidden.",
+    "fr": "Lire de courts panneaux à la gare, au magasin et dans la rue, et savoir où aller, quoi faire à la porte et ce qui est interdit.",
+    "de": "Kurze Schilder am Bahnhof, am Geschäft und auf der Straße lesen und wissen, wohin man geht, was man an der Tür macht und was verboten ist."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:11:09.995Z",
+    "inputHashes": {
+      "outline": "d809a318fd967ba5b5a77b273a1f2bf863fe916e42164fe4bd04ad9ecb704f0e",
+      "brief": "67532111955a8f885fc708e895d7f01423295dbaad767bab9a439131b4eb7c70"
+    }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "sign",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Schilder in der Stadt",
+      "meta": [],
+      "paragraphs": [
+        "Am Bahnhof\nEingang: Bahnhofstraße\nAusgang: Marktplatz\nRauchen im Bahnhof verboten!",
+        "Blumengeschäft Sommer\nMontag bis Samstag: 9–18 Uhr\nSonntag geschlossen\nEingang: Drücken\nAusgang: Ziehen\nKeine Hunde!",
+        "Gartenstraße 8\nArztpraxis Dr. Klein\nMontag bis Freitag: 8–12 Uhr\nBitte klingeln und kurz warten!\nParken vor der Tür verboten!"
+      ],
+      "highlights": [
+        { "keywordId": "eingang", "text": "Eingang" },
+        { "keywordId": "ausgang", "text": "Ausgang" },
+        { "keywordId": "druecken", "text": "Drücken" },
+        { "keywordId": "ziehen", "text": "Ziehen" },
+        { "keywordId": "verboten", "text": "verboten" },
+        { "keywordId": "klingeln", "text": "klingeln" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Stadtmuseum",
+      "meta": [],
+      "paragraphs": [
+        "Eingang: Parkstraße\nDienstag bis Sonntag: 10–17 Uhr\nMontag geschlossen",
+        "Tür zum Café: Bitte ziehen!\nFotografieren im Museum verboten!",
+        "Ausgang: Museumsgarten\nAusgang geschlossen? Bitte klingeln!"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["eingang", "ausgang", "druecken", "ziehen", "verboten", "klingeln"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["eingang", "ausgang", "druecken", "ziehen", "verboten", "klingeln"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 40
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Was sagen die Schilder?",
+              "options": [
+                { "optionId": "o1", "text": "Was Blumen und Kaffee kosten" },
+                { "optionId": "o2", "text": "Wohin man geht und was verboten ist" },
+                { "optionId": "o3", "text": "Wann die Züge fahren" },
+                { "optionId": "o4", "text": "Wer in der Stadt wohnt" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Eingang and Ausgang show where to go; verboten says what you must not do. There are no prices and no train times.",
+                "fr": "Eingang et Ausgang montrent où aller ; verboten dit ce qui est interdit. Il n’y a ni prix ni horaires de train.",
+                "de": "Eingang und Ausgang zeigen, wohin man geht; verboten sagt, was man nicht machen darf. Es gibt keine Preise und keine Zugzeiten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-exit",
+              "question": "Du bist im Bahnhof und möchtest zum Marktplatz. Welches Schild ist richtig?",
+              "options": [
+                { "optionId": "o1", "text": "Eingang" },
+                { "optionId": "o2", "text": "Bitte klingeln" },
+                { "optionId": "o3", "text": "Ausgang" },
+                { "optionId": "o4", "text": "Drücken" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The sign says Ausgang: Marktplatz. You are inside and want to go out. The Eingang is in Bahnhofstraße.",
+                "fr": "Le panneau dit Ausgang: Marktplatz. Tu es à l’intérieur et tu veux sortir. L’Eingang est dans la Bahnhofstraße.",
+                "de": "Auf dem Schild steht Ausgang: Marktplatz. Du bist im Bahnhof und möchtest hinaus. Der Eingang ist in der Bahnhofstraße."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-smoking",
+              "statement": "Rauchen ist im Bahnhof okay.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Rauchen im Bahnhof verboten! means that smoking is not allowed in the station.",
+                "fr": "Faux : Rauchen im Bahnhof verboten! veut dire qu’il est interdit de fumer dans la gare.",
+                "de": "Falsch: Auf dem Schild steht Rauchen im Bahnhof verboten! Man raucht dort also nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-door",
+              "question": "Du gehst in das Blumengeschäft. Was machst du an der Tür?",
+              "options": [
+                { "optionId": "o1", "text": "Ich drücke." },
+                { "optionId": "o2", "text": "Ich ziehe." },
+                { "optionId": "o3", "text": "Ich klingle." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "You are going in, so read Eingang: Drücken. Ziehen is for the way out, and you ring at the doctor’s.",
+                "fr": "Tu entres, donc lis Eingang: Drücken. Ziehen est pour la sortie, et on sonne chez le médecin.",
+                "de": "Du gehst hinein, also gilt Eingang: Drücken. Ziehen ist für den Ausgang, und man klingelt beim Arzt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bell",
+              "question": "Wo klingelt man?",
+              "options": [
+                { "optionId": "o1", "text": "Am Bahnhof" },
+                { "optionId": "o2", "text": "Am Marktplatz" },
+                { "optionId": "o3", "text": "Am Blumengeschäft" },
+                { "optionId": "o4", "text": "An der Arztpraxis" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Bitte klingeln und kurz warten! is on the sign of Dr. Klein’s surgery in Gartenstraße.",
+                "fr": "Bitte klingeln und kurz warten! est sur le panneau du cabinet du Dr. Klein, dans la Gartenstraße.",
+                "de": "Bitte klingeln und kurz warten! steht auf dem Schild der Arztpraxis Dr. Klein in der Gartenstraße."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Hier klingelt man." },
+                { "pieceId": "p1", "text": "Hier kommt man zum Marktplatz." },
+                { "pieceId": "p4", "text": "Hier parkt man nicht." },
+                { "pieceId": "p2", "text": "Hier kauft man Blumen." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First the station (Ausgang: Marktplatz), then the flower shop (Blumengeschäft), then the surgery: Bitte klingeln comes before Parken verboten.",
+                "fr": "D’abord la gare (Ausgang: Marktplatz), puis le fleuriste (Blumengeschäft), puis le cabinet médical : Bitte klingeln vient avant Parken verboten.",
+                "de": "Zuerst der Bahnhof (Ausgang: Marktplatz), dann das Blumengeschäft, dann die Arztpraxis: Bitte klingeln steht vor Parken verboten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-entrance",
+              "question": "Du möchtest in das Museum. Wohin gehst du?",
+              "options": [
+                { "optionId": "o1", "text": "In den Museumsgarten" },
+                { "optionId": "o2", "text": "In die Parkstraße" },
+                { "optionId": "o3", "text": "In die Bahnhofstraße" },
+                { "optionId": "o4", "text": "In die Gartenstraße" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The sign says Eingang: Parkstraße. The Museumsgarten is the way out.",
+                "fr": "Le panneau dit Eingang: Parkstraße. Le Museumsgarten, c’est la sortie.",
+                "de": "Auf dem Schild steht Eingang: Parkstraße. Am Museumsgarten ist der Ausgang."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-closed",
+              "question": "An welchem Tag ist das Museum geschlossen?",
+              "options": [
+                { "optionId": "o1", "text": "Am Sonntag" },
+                { "optionId": "o2", "text": "Am Dienstag" },
+                { "optionId": "o3", "text": "Am Samstag" },
+                { "optionId": "o4", "text": "Am Montag" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Montag geschlossen: the museum is closed on Monday. It is open from Tuesday to Sunday.",
+                "fr": "Montag geschlossen : le musée est fermé le lundi. Il est ouvert du mardi au dimanche.",
+                "de": "Montag geschlossen: Am Montag ist das Museum zu. Von Dienstag bis Sonntag ist es offen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cafe",
+              "question": "Du gehst in das Café. Was machst du an der Tür?",
+              "options": [
+                { "optionId": "o1", "text": "Ich ziehe." },
+                { "optionId": "o2", "text": "Ich drücke." },
+                { "optionId": "o3", "text": "Ich klingle." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Tür zum Café: Bitte ziehen! You pull the door towards you.",
+                "fr": "Tür zum Café: Bitte ziehen! Tu tires la porte vers toi.",
+                "de": "Tür zum Café: Bitte ziehen! Du ziehst die Tür zu dir hin."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-photos",
+              "statement": "Im Museum macht man keine Fotos.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Fotografieren im Museum verboten! means no photography in the museum.",
+                "fr": "Vrai : Fotografieren im Museum verboten! veut dire qu’il est interdit de prendre des photos dans le musée.",
+                "de": "Richtig: Fotografieren im Museum verboten! heißt, dass man dort keine Fotos macht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-exit",
+              "question": "Du bist am Ausgang, aber er ist geschlossen. Was machst du?",
+              "options": [
+                { "optionId": "o1", "text": "Ich drücke." },
+                { "optionId": "o2", "text": "Ich ziehe." },
+                { "optionId": "o3", "text": "Ich klingle." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ausgang geschlossen? Bitte klingeln! If the exit is closed, you ring the bell.",
+                "fr": "Ausgang geschlossen? Bitte klingeln! Si la sortie est fermée, tu sonnes.",
+                "de": "Ausgang geschlossen? Bitte klingeln! Ist der Ausgang zu, dann klingelst du."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

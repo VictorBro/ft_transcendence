@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 2,
+  "id": "de-making-guesses",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Vermutungen äußern",
+  "objective": {
+    "en": "Make guesses about the weather and plans, and say how sure you are.",
+    "fr": "Faire des suppositions sur le temps et les projets, et dire à quel point on est sûr.",
+    "de": "Vermutungen über Wetter und Pläne äußern und sagen, wie sicher man ist."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:50:53.715Z",
+    "inputHashes": { "outline": "7dd738a8bfe02f0c0c48e77e1e77e22faca7280e97f0cd87951ab53623456450" }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "situation": {
+    "en": "Two colleagues are planning an outing and wonder what the weather will be like and who will come.",
+    "fr": "Deux collègues préparent une excursion et se demandent quel temps il fera et qui viendra.",
+    "de": "Eine Kollegin und ein Kollege planen einen Ausflug und überlegen, wie das Wetter wird und wer mitkommt."
+  },
+  "coverageNotes": {
+    "en": "Three adverbs at the start of the sentence show the degree of certainty (Vielleicht, Wahrscheinlich, Bestimmt). Four sentence starts do the same with a dass or ob clause (Es kann sein, Ich nehme an, Ich bin mir sicher, Ich bin mir nicht sicher). All are used for weather and for plans.",
+    "fr": "Trois adverbes en début de phrase indiquent le degré de certitude (Vielleicht, Wahrscheinlich, Bestimmt). Quatre débuts de phrase font de même avec une subordonnée en dass ou ob (Es kann sein, Ich nehme an, Ich bin mir sicher, Ich bin mir nicht sicher). Tous servent pour le temps et pour les projets.",
+    "de": "Drei Adverbien am Satzanfang zeigen den Grad der Sicherheit (Vielleicht, Wahrscheinlich, Bestimmt). Vier Satzanfänge leisten dasselbe mit einem dass- oder ob-Satz (Es kann sein, Ich nehme an, Ich bin mir sicher, Ich bin mir nicht sicher). Alle werden für Wetter und Pläne verwendet."
+  },
+  "prerequisites": [
+    {
+      "en": "Subordinate clauses with dass and ob",
+      "fr": "Les subordonnées avec dass et ob",
+      "de": "Nebensätze mit dass und ob"
+    },
+    {
+      "en": "Inversion: the verb in second position",
+      "fr": "L’inversion : le verbe en deuxième position",
+      "de": "Inversion: das Verb auf Position 2"
+    }
+  ],
+  "roles": [
+    {
+      "id": "kollegin",
+      "label": "die Kollegin",
+      "translation": { "en": "the colleague (woman)", "fr": "la collègue" }
+    },
+    {
+      "id": "kollege",
+      "label": "der Kollege",
+      "translation": { "en": "the colleague (man)", "fr": "le collègue" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "vielleicht",
+      "text": "Vielleicht",
+      "openEnd": true,
+      "translations": { "en": ["perhaps", "maybe"], "fr": ["peut-être"] },
+      "explanation": {
+        "en": "You think something is possible, but you are not sure. At the start of a sentence, the verb follows directly. Neutral, with du and Sie.",
+        "fr": "Tu penses que c’est possible, mais tu n’es pas sûr. En début de phrase, le verbe suit directement. Neutre, avec du et Sie.",
+        "de": "Du hältst etwas für möglich, bist aber nicht sicher. Am Satzanfang folgt direkt das Verb. Neutral, mit du und Sie."
+      },
+      "example": {
+        "text": "Vielleicht regnet es morgen.",
+        "translation": {
+          "en": "Perhaps it will rain tomorrow.",
+          "fr": "Il pleuvra peut-être demain."
+        }
+      }
+    },
+    {
+      "id": "wahrscheinlich",
+      "text": "Wahrscheinlich",
+      "openEnd": true,
+      "translations": { "en": ["probably"], "fr": ["probablement"] },
+      "explanation": {
+        "en": "You have good reasons for your guess, but a little doubt remains. At the start of a sentence, the verb follows directly.",
+        "fr": "Tu as de bonnes raisons de le penser, mais il reste un petit doute. En début de phrase, le verbe suit directement.",
+        "de": "Du hast gute Gründe für deine Vermutung, aber ein kleiner Zweifel bleibt. Am Satzanfang folgt direkt das Verb."
+      },
+      "example": {
+        "text": "Wahrscheinlich fällt der Ausflug aus.",
+        "translation": {
+          "en": "The outing will probably be cancelled.",
+          "fr": "L’excursion sera probablement annulée."
+        }
+      }
+    },
+    {
+      "id": "bestimmt",
+      "text": "Bestimmt",
+      "openEnd": true,
+      "translations": { "en": ["certainly", "definitely"], "fr": ["certainement", "sûrement"] },
+      "explanation": {
+        "en": "You are almost certain. It often reassures the other person. At the start of a sentence, the verb follows directly.",
+        "fr": "Tu es presque certain. Cela rassure souvent l’autre personne. En début de phrase, le verbe suit directement.",
+        "de": "Du bist fast ganz sicher. Oft beruhigt man damit die andere Person. Am Satzanfang folgt direkt das Verb."
+      },
+      "example": {
+        "text": "Bestimmt kommt sie noch.",
+        "translation": {
+          "en": "She’ll certainly still come.",
+          "fr": "Elle va certainement arriver."
+        }
+      }
+    },
+    {
+      "id": "es-kann-sein",
+      "text": "Es kann sein",
+      "openEnd": true,
+      "translations": {
+        "en": ["it may be", "it’s possible"],
+        "fr": ["il se peut", "il est possible"]
+      },
+      "explanation": {
+        "en": "You name a possibility without saying how likely it is. Continue with a comma and dass; the verb goes to the end.",
+        "fr": "Tu évoques une possibilité sans dire si elle est probable. Continue avec une virgule et dass ; le verbe va à la fin.",
+        "de": "Du nennst eine Möglichkeit und sagst nicht, wie wahrscheinlich sie ist. Danach kommen ein Komma und dass; das Verb steht am Ende."
+      },
+      "example": {
+        "text": "Es kann sein, dass der Bus später kommt.",
+        "translation": {
+          "en": "It may be that the bus will come later.",
+          "fr": "Il se peut que le bus arrive plus tard."
+        }
+      }
+    },
+    {
+      "id": "ich-nehme-an",
+      "text": "Ich nehme an",
+      "openEnd": true,
+      "translations": { "en": ["I assume", "I suppose"], "fr": ["je suppose"] },
+      "explanation": {
+        "en": "You think something is true, but you do not know it for certain. The verb is annehmen. Continue with a comma and dass; the verb goes to the end.",
+        "fr": "Tu penses que c’est vrai, mais tu ne le sais pas avec certitude. Le verbe est annehmen. Continue avec une virgule et dass ; le verbe va à la fin.",
+        "de": "Du hältst etwas für richtig, weißt es aber nicht genau. Das Verb ist annehmen. Danach kommen ein Komma und dass; das Verb steht am Ende."
+      },
+      "example": {
+        "text": "Ich nehme an, dass es kalt wird.",
+        "translation": {
+          "en": "I assume that it will get cold.",
+          "fr": "Je suppose qu’il va faire froid."
+        }
+      }
+    },
+    {
+      "id": "ich-bin-mir-sicher",
+      "text": "Ich bin mir sicher",
+      "openEnd": true,
+      "translations": { "en": ["I’m sure"], "fr": ["je suis sûr", "je suis sûre"] },
+      "explanation": {
+        "en": "You have no doubt. The pronoun is in the dative: mir. Continue with a comma and dass; the verb goes to the end.",
+        "fr": "Tu n’as aucun doute. Le pronom est au datif : mir. Continue avec une virgule et dass ; le verbe va à la fin.",
+        "de": "Du hast keinen Zweifel. Das Pronomen steht im Dativ: mir. Danach kommen ein Komma und dass; das Verb steht am Ende."
+      },
+      "example": {
+        "text": "Ich bin mir sicher, dass morgen die Sonne scheint.",
+        "translation": {
+          "en": "I’m sure that the sun will shine tomorrow.",
+          "fr": "Je suis sûr que le soleil brillera demain."
+        }
+      }
+    },
+    {
+      "id": "ich-bin-mir-nicht-sicher",
+      "text": "Ich bin mir nicht sicher",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’m not sure"],
+        "fr": ["je ne suis pas sûr", "je ne suis pas sûre"]
+      },
+      "explanation": {
+        "en": "You do not know the answer to a yes-no question. Continue with a comma and ob; the verb goes to the end.",
+        "fr": "Tu ne connais pas la réponse à une question en oui ou non. Continue avec une virgule et ob ; le verbe va à la fin.",
+        "de": "Du weißt die Antwort auf eine Ja-Nein-Frage nicht. Danach kommen ein Komma und ob; das Verb steht am Ende."
+      },
+      "example": {
+        "text": "Ich bin mir nicht sicher, ob wir morgen wandern können.",
+        "translation": {
+          "en": "I’m not sure whether we can go hiking tomorrow.",
+          "fr": "Je ne suis pas sûr que nous puissions faire une randonnée demain."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "vorhersage",
+      "term": "Vorhersage",
+      "teachingForm": "die Vorhersage",
+      "translations": { "en": ["forecast"], "fr": ["prévision"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Vorhersage. For the weather, people also say die Wettervorhersage.",
+        "fr": "Nom féminin : die Vorhersage. Pour la météo, on dit aussi die Wettervorhersage.",
+        "de": "Feminines Nomen: die Vorhersage. Beim Wetter sagt man auch die Wettervorhersage."
+      },
+      "example": {
+        "text": "Die Vorhersage für morgen ist gut.",
+        "translation": {
+          "en": "The forecast for tomorrow is good.",
+          "fr": "Les prévisions pour demain sont bonnes."
+        }
+      }
+    },
+    {
+      "id": "ausflug",
+      "term": "Ausflug",
+      "teachingForm": "der Ausflug",
+      "translations": { "en": ["outing", "trip"], "fr": ["excursion"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Ausflug, plural die Ausflüge.",
+        "fr": "Nom masculin : der Ausflug, pluriel die Ausflüge.",
+        "de": "Maskulines Nomen: der Ausflug, Plural die Ausflüge."
+      },
+      "example": {
+        "text": "Der Ausflug beginnt um neun Uhr.",
+        "translation": {
+          "en": "The outing starts at nine o’clock.",
+          "fr": "L’excursion commence à neuf heures."
+        }
+      }
+    },
+    {
+      "id": "picknick",
+      "term": "Picknick",
+      "teachingForm": "das Picknick",
+      "translations": { "en": ["picnic"], "fr": ["pique-nique"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Picknick, plural die Picknicks.",
+        "fr": "Nom neutre : das Picknick, pluriel die Picknicks.",
+        "de": "Neutrales Nomen: das Picknick, Plural die Picknicks."
+      },
+      "example": {
+        "text": "Das Picknick am See war schön.",
+        "translation": {
+          "en": "The picnic by the lake was lovely.",
+          "fr": "Le pique-nique au bord du lac était agréable."
+        }
+      }
+    },
+    {
+      "id": "ausfallen",
+      "term": "ausfallen",
+      "teachingForm": "ausfallen",
+      "translations": { "en": ["to be cancelled"], "fr": ["être annulé", "ne pas avoir lieu"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb for an event that does not take place: Das Konzert fällt aus.",
+        "fr": "Verbe séparable pour un événement qui n’a pas lieu : Das Konzert fällt aus.",
+        "de": "Trennbares Verb für etwas, das nicht stattfindet: Das Konzert fällt aus."
+      },
+      "example": {
+        "text": "Der Kurs muss heute leider ausfallen.",
+        "translation": {
+          "en": "Unfortunately, the class has to be cancelled today.",
+          "fr": "Malheureusement, le cours doit être annulé aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "verschieben",
+      "term": "verschieben",
+      "teachingForm": "verschieben",
+      "translations": { "en": ["to postpone"], "fr": ["reporter"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "To move an appointment or event to another time. It is not separable: Wir verschieben den Termin.",
+        "fr": "Mettre un rendez-vous ou un événement à un autre moment. Il n’est pas séparable : Wir verschieben den Termin.",
+        "de": "Einen Termin oder ein Ereignis auf eine andere Zeit legen. Das Verb ist nicht trennbar: Wir verschieben den Termin."
+      },
+      "example": {
+        "text": "Können wir den Termin auf Montag verschieben?",
+        "translation": {
+          "en": "Can we postpone the appointment to Monday?",
+          "fr": "Pouvons-nous reporter le rendez-vous à lundi ?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

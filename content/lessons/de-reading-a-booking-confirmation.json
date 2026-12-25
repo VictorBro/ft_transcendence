@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-booking-confirmation",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Buchungsbestätigung lesen",
+  "objective": {
+    "en": "Read the confirmation of a hotel or train booking and check the dates, the price, what is included and the deadline for free cancellation.",
+    "fr": "Lire la confirmation d’une réservation d’hôtel ou de train et vérifier les dates, le prix, les prestations et la date limite d’annulation gratuite.",
+    "de": "Die Bestätigung einer Hotel- oder Bahnbuchung lesen und Daten, Preis, Leistungen und Stornofrist prüfen."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:38:57.549Z",
+    "inputHashes": {
+      "outline": "1c955438b3adea6175a7f31ee0d62b30ec851a6d895bb23e90d1c851b0d26a1e",
+      "brief": "eecd7b4e45831740351ffc86b5350ac10cfcc5c7f703c003a30543833266d8d5"
+    }
+  },
+  "kind": "reading",
+  "theme": "travel",
+  "genre": "email",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Ihre Buchungsbestätigung",
+      "meta": [
+        "Von: Hotel Seeblick, Konstanz",
+        "An: Jonas Weber",
+        "Datum: 12. April 2027",
+        "Buchungsnummer: 48215"
+      ],
+      "paragraphs": [
+        "Guten Tag, Herr Weber,\nvielen Dank für Ihre Buchung! Wir bestätigen Ihr Zimmer im Hotel Seeblick in Konstanz.",
+        "Anreise: Freitag, 14. Mai, ab 15 Uhr\nAbreise: Sonntag, 16. Mai, bis 11 Uhr\nZimmer: ein Doppelzimmer mit Balkon für zwei Personen\nPreis: 240 Euro für zwei Nächte",
+        "Das Frühstück ist inklusive. Sie bekommen es jeden Morgen von 7 bis 10 Uhr. WLAN ist kostenlos. Ein Parkplatz kostet 12 Euro pro Nacht extra.",
+        "Sie haben andere Pläne? Sie können Ihre Buchung bis 18 Uhr am Vortag kostenlos stornieren, also bis Donnerstag, 13. Mai. Danach kostet die Stornierung 120 Euro.",
+        "Sie bezahlen erst im Hotel, bar oder mit Karte. Kommen Sie nach 20 Uhr an? Dann rufen Sie uns bitte vorher an.",
+        "Wir freuen uns auf Sie!\nIhr Team vom Hotel Seeblick"
+      ],
+      "highlights": [
+        { "keywordId": "anreise", "text": "Anreise" },
+        { "keywordId": "abreise", "text": "Abreise" },
+        { "keywordId": "inklusive", "text": "inklusive" },
+        { "keywordId": "kostenlos", "text": "kostenlos" },
+        { "keywordId": "stornieren", "text": "stornieren" },
+        { "keywordId": "vortag", "text": "Vortag" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Ihre Fahrkarte nach Hamburg",
+      "meta": ["Von: NordBahn Service", "An: Miriam Schulz", "Auftragsnummer: 7301"],
+      "paragraphs": [
+        "Guten Tag, Frau Schulz,\nwir bestätigen Ihre Buchung.",
+        "Hinfahrt: Samstag, 5. Juni, 9:20 Uhr ab Hannover\nRückfahrt: Montag, 7. Juni, 17:40 Uhr ab Hamburg\nPreis: 58 Euro für eine Person",
+        "Die Reservierung für den Sitzplatz ist inklusive. Ein Fahrrad kostet 9 Euro extra.",
+        "Sie können die Fahrkarte bis 18 Uhr am Vortag kostenlos stornieren. Danach bekommen Sie kein Geld zurück.\nGute Reise!"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["anreise", "abreise", "inklusive", "kostenlos", "stornieren", "vortag"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["anreise", "abreise", "inklusive", "kostenlos", "stornieren", "vortag"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 100
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum schreibt das Hotel an Herrn Weber?",
+              "options": [
+                { "optionId": "o1", "text": "Es hat im Mai kein Zimmer mehr frei." },
+                { "optionId": "o2", "text": "Es bestätigt seine Buchung." },
+                { "optionId": "o3", "text": "Es möchte wissen, wie ihm das Hotel gefallen hat." },
+                { "optionId": "o4", "text": "Es storniert sein Zimmer." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says Buchungsbestätigung, and the hotel writes: Wir bestätigen Ihr Zimmer. The stay is still to come.",
+                "fr": "Le titre dit Buchungsbestätigung, et l’hôtel écrit : Wir bestätigen Ihr Zimmer. Le séjour n’a pas encore eu lieu.",
+                "de": "Im Titel steht Buchungsbestätigung, und das Hotel schreibt: Wir bestätigen Ihr Zimmer. Die Reise kommt erst noch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-departure",
+              "question": "Wann ist die Abreise?",
+              "options": [
+                { "optionId": "o1", "text": "am Freitag ab 15 Uhr" },
+                { "optionId": "o2", "text": "am Donnerstag bis 18 Uhr" },
+                { "optionId": "o3", "text": "am Sonntag bis 11 Uhr" },
+                { "optionId": "o4", "text": "am Sonntag ab 15 Uhr" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Abreise: Sonntag, 16. Mai, bis 11 Uhr. Friday from 15:00 is the arrival (Anreise).",
+                "fr": "Abreise: Sonntag, 16. Mai, bis 11 Uhr. Vendredi à partir de 15 h, c’est l’arrivée (Anreise).",
+                "de": "Abreise: Sonntag, 16. Mai, bis 11 Uhr. Freitag ab 15 Uhr ist die Anreise."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-price",
+              "question": "Herr Weber braucht für beide Nächte einen Parkplatz im Hotel. Wie viel bezahlt er insgesamt?",
+              "options": [
+                { "optionId": "o1", "text": "264 Euro" },
+                { "optionId": "o2", "text": "240 Euro" },
+                { "optionId": "o3", "text": "252 Euro" },
+                { "optionId": "o4", "text": "120 Euro" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The room costs 240 euros for two nights. Parking is 12 euros pro Nacht extra, so 24 euros more: 264 euros.",
+                "fr": "La chambre coûte 240 euros pour deux nuits. Le parking coûte 12 euros pro Nacht extra, donc 24 euros de plus : 264 euros.",
+                "de": "Das Zimmer kostet 240 Euro für zwei Nächte. Der Parkplatz kostet 12 Euro pro Nacht extra, also noch 24 Euro: 264 Euro."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-breakfast",
+              "statement": "Für das Frühstück muss Herr Weber extra bezahlen.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Das Frühstück ist inklusive. It is already in the price; the parking space costs extra.",
+                "fr": "Faux : Das Frühstück ist inklusive. Il est déjà dans le prix ; c’est le parking qui est en supplément.",
+                "de": "Falsch: Das Frühstück ist inklusive. Es ist schon im Preis; der Parkplatz kostet extra."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-cancel",
+              "question": "Herr Weber möchte kostenlos stornieren. Bis wann geht das?",
+              "options": [
+                { "optionId": "o1", "text": "bis Freitag, 14. Mai, 15 Uhr" },
+                { "optionId": "o2", "text": "bis Freitag, 14. Mai, 18 Uhr" },
+                { "optionId": "o3", "text": "bis Donnerstag, 13. Mai, 20 Uhr" },
+                { "optionId": "o4", "text": "bis Donnerstag, 13. Mai, 18 Uhr" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Bis 18 Uhr am Vortag: he arrives on Friday, so the day before is Thursday. After that, cancelling costs 120 euros.",
+                "fr": "Bis 18 Uhr am Vortag : il arrive le vendredi, donc la veille est le jeudi. Après, l’annulation coûte 120 euros.",
+                "de": "Bis 18 Uhr am Vortag: Die Anreise ist am Freitag, der Vortag ist also Donnerstag. Danach kostet die Stornierung 120 Euro."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Bis wann man kostenlos stornieren kann" },
+                { "pieceId": "p2", "text": "Die Tage für Anreise und Abreise" },
+                { "pieceId": "p5", "text": "Wie man im Hotel bezahlen kann" },
+                { "pieceId": "p1", "text": "Der Dank für die Buchung" },
+                { "pieceId": "p3", "text": "Die Uhrzeiten für das Frühstück" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First the thanks (vielen Dank), then the dates (Anreise, Abreise), breakfast (von 7 bis 10 Uhr), cancelling (stornieren) and finally paying (bar oder mit Karte).",
+                "fr": "D’abord les remerciements (vielen Dank), puis les dates (Anreise, Abreise), le petit-déjeuner (von 7 bis 10 Uhr), l’annulation (stornieren) et enfin le paiement (bar oder mit Karte).",
+                "de": "Zuerst der Dank (vielen Dank), dann die Daten (Anreise, Abreise), das Frühstück (von 7 bis 10 Uhr), die Stornierung (stornieren) und zum Schluss das Bezahlen (bar oder mit Karte)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-return",
+              "question": "Wann fährt Frau Schulz von Hamburg zurück?",
+              "options": [
+                { "optionId": "o1", "text": "am Samstag um 17:40 Uhr" },
+                { "optionId": "o2", "text": "am Montag um 17:40 Uhr" },
+                { "optionId": "o3", "text": "am Montag um 9:20 Uhr" },
+                { "optionId": "o4", "text": "am Samstag um 9:20 Uhr" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Rückfahrt: Montag, 7. Juni, 17:40 Uhr ab Hamburg. Saturday at 9:20 is the outward journey (Hinfahrt).",
+                "fr": "Rückfahrt: Montag, 7. Juni, 17:40 Uhr ab Hamburg. Samedi à 9 h 20, c’est l’aller (Hinfahrt).",
+                "de": "Rückfahrt: Montag, 7. Juni, 17:40 Uhr ab Hamburg. Samstag um 9:20 Uhr ist die Hinfahrt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-price",
+              "question": "Frau Schulz bucht noch einen Platz für ihr Fahrrad. Wie viel kostet alles zusammen?",
+              "options": [
+                { "optionId": "o1", "text": "9 Euro" },
+                { "optionId": "o2", "text": "49 Euro" },
+                { "optionId": "o3", "text": "58 Euro" },
+                { "optionId": "o4", "text": "67 Euro" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The ticket costs 58 euros and the bicycle 9 euros extra: 67 euros.",
+                "fr": "Le billet coûte 58 euros et le vélo 9 euros de plus (extra) : 67 euros.",
+                "de": "Die Fahrkarte kostet 58 Euro und das Fahrrad 9 Euro extra: 67 Euro."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-seat",
+              "statement": "Für die Reservierung muss Frau Schulz nichts extra bezahlen.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Die Reservierung für den Sitzplatz ist inklusive. It is already in the price.",
+                "fr": "Vrai : Die Reservierung für den Sitzplatz ist inklusive. Elle est déjà dans le prix.",
+                "de": "Richtig: Die Reservierung für den Sitzplatz ist inklusive. Sie ist schon im Preis."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cancel",
+              "question": "Bis wann kann Frau Schulz die Fahrkarte kostenlos stornieren?",
+              "options": [
+                { "optionId": "o1", "text": "bis Freitag, 4. Juni, 18 Uhr" },
+                { "optionId": "o2", "text": "bis Samstag, 5. Juni, 9:20 Uhr" },
+                { "optionId": "o3", "text": "bis Samstag, 5. Juni, 18 Uhr" },
+                { "optionId": "o4", "text": "bis Sonntag, 6. Juni, 18 Uhr" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Bis 18 Uhr am Vortag: the journey starts on Saturday, so the day before is Friday, 4 June.",
+                "fr": "Bis 18 Uhr am Vortag : le voyage commence le samedi, donc la veille est le vendredi 4 juin.",
+                "de": "Bis 18 Uhr am Vortag: Die Reise beginnt am Samstag, der Vortag ist also Freitag, der 4. Juni."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-late",
+              "statement": "Frau Schulz storniert erst am Samstag um 8 Uhr. Sie bekommt 58 Euro zurück.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: on Saturday it is too late. Danach bekommen Sie kein Geld zurück.",
+                "fr": "Faux : le samedi, c’est trop tard. Danach bekommen Sie kein Geld zurück.",
+                "de": "Falsch: Am Samstag ist es zu spät. Danach bekommen Sie kein Geld zurück."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

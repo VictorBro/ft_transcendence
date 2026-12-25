@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-nominalisation",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "L'augmentation des prix : du verbe au nom",
+  "objective": {
+    "en": "Turn a sentence with a verb into a noun phrase for a headline or a concise text: les prix augmentent becomes l'augmentation des prix.",
+    "fr": "Transformer une phrase verbale en groupe nominal pour un titre ou un écrit concis : les prix augmentent devient l'augmentation des prix.",
+    "de": "Einen Satz mit Verb für eine Schlagzeile oder einen knappen Text in eine Nominalgruppe umwandeln: les prix augmentent wird zu l'augmentation des prix."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:48:52.996Z",
+    "inputHashes": { "outline": "f564416448ba0dc3c64e24fe3f00d6e65de6a3fdc46df9bddd7337eba23dabff" }
+  },
+  "kind": "grammar",
+  "topic": "information_structure_and_pragmatics",
+  "scopeBoundaries": {
+    "en": "Covers action nouns formed from common verbs, their complements with de and par, the change from adverb to adjective, and headlines without an article. Excludes nouns formed from adjectives and the stylistic choice between nominal and verbal style.",
+    "fr": "Couvre les noms d'action tirés de verbes courants, leurs compléments avec de et par, le passage de l'adverbe à l'adjectif et les titres sans article. Exclut les noms tirés d'adjectifs et le choix stylistique entre style nominal et style verbal.",
+    "de": "Behandelt Handlungsnomen zu häufigen Verben, ihre Ergänzungen mit de und par, den Wechsel vom Adverb zum Adjektiv und Schlagzeilen ohne Artikel. Nicht behandelt: Nomen aus Adjektiven und die Stilwahl zwischen Nominal- und Verbalstil."
+  },
+  "prerequisites": [
+    {
+      "en": "The contracted articles du and des",
+      "fr": "Les articles contractés du et des",
+      "de": "Die zusammengezogenen Artikel du und des"
+    },
+    {
+      "en": "Adverbs in -ment and adjective agreement",
+      "fr": "Les adverbes en -ment et l'accord de l'adjectif",
+      "de": "Adverbien auf -ment und die Angleichung des Adjektivs"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-suffixes",
+      "summary": {
+        "en": "Many action nouns have a suffix: -tion and -ure (feminine), -ment and -age (masculine).",
+        "fr": "Beaucoup de noms d'action ont un suffixe : -tion et -ure (féminin), -ment et -age (masculin).",
+        "de": "Viele Handlungsnomen haben ein Suffix: -tion und -ure (feminin), -ment und -age (maskulin)."
+      }
+    },
+    {
+      "id": "rule-short-nouns",
+      "summary": {
+        "en": "Other action nouns have none of these suffixes: la baisse, le départ, la découverte, la démission.",
+        "fr": "D'autres noms d'action n'ont aucun de ces suffixes : la baisse, le départ, la découverte, la démission.",
+        "de": "Andere Handlungsnomen haben keines dieser Suffixe: la baisse, le départ, la découverte, la démission."
+      }
+    },
+    {
+      "id": "rule-complement",
+      "summary": {
+        "en": "The subject or object becomes a complement with de; next to an object, the doer is introduced by par.",
+        "fr": "Le sujet ou l'objet devient un complément avec de ; à côté d'un objet, l'auteur de l'action est introduit par par.",
+        "de": "Subjekt oder Objekt wird zur Ergänzung mit de; neben einem Objekt steht der Handelnde mit par."
+      }
+    },
+    {
+      "id": "rule-adjective",
+      "summary": {
+        "en": "The adverb becomes an adjective that agrees with the noun: augmenter rapidement, une augmentation rapide.",
+        "fr": "L'adverbe devient un adjectif accordé avec le nom : augmenter rapidement, une augmentation rapide.",
+        "de": "Das Adverb wird zum Adjektiv, das sich nach dem Nomen richtet: augmenter rapidement, une augmentation rapide."
+      }
+    },
+    {
+      "id": "rule-headline",
+      "summary": {
+        "en": "A headline often drops the article before the first noun: Arrestation du suspect.",
+        "fr": "Un titre supprime souvent l'article devant le premier nom : Arrestation du suspect.",
+        "de": "In einer Schlagzeile entfällt oft der Artikel vor dem ersten Nomen: Arrestation du suspect."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-noms",
+      "title": { "en": "From verb to noun", "fr": "Du verbe au nom", "de": "Vom Verb zum Nomen" },
+      "ruleIds": ["rule-suffixes", "rule-short-nouns"],
+      "explanationPlan": {
+        "en": "Define nominalisation with les prix augmentent. Present the suffixes -tion, -ure, -ment and -age with their gender, then nouns without these suffixes. Contrast arrestation and arrêt.",
+        "fr": "Définir la nominalisation avec les prix augmentent. Présenter les suffixes -tion, -ure, -ment et -age avec leur genre, puis les noms sans ces suffixes. Opposer arrestation et arrêt.",
+        "de": "Die Nominalisierung an les prix augmentent erklären. Die Suffixe -tion, -ure, -ment und -age mit ihrem Genus vorstellen, dann Nomen ohne diese Suffixe. Arrestation und arrêt gegenüberstellen."
+      },
+      "explanationDurationS": 180,
+      "examples": [
+        {
+          "text": "L'augmentation des prix inquiète les ménages.",
+          "translation": {
+            "en": "The rise in prices is worrying households.",
+            "de": "Der Anstieg der Preise beunruhigt die Haushalte."
+          }
+        },
+        {
+          "text": "La police a annoncé l'arrestation du suspect.",
+          "translation": {
+            "en": "The police have announced the arrest of the suspect.",
+            "de": "Die Polizei hat die Festnahme des Verdächtigen bekannt gegeben."
+          }
+        },
+        {
+          "text": "Le départ du directeur est prévu en juin.",
+          "translation": {
+            "en": "The director's departure is planned for June.",
+            "de": "Der Weggang des Direktors ist für Juni geplant."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "For a suspect, say l'arrestation; l'arrêt is for a machine, a bus or an activity that stops.",
+          "fr": "Pour un suspect, on dit l'arrestation ; l'arrêt s'emploie pour une machine, un bus ou une activité qui s'arrête.",
+          "de": "Bei einem Verdächtigen sagt man l'arrestation; l'arrêt steht für eine Maschine, einen Bus oder eine Tätigkeit, die anhält."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-noms-choix",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-suffixes", "rule-short-nouns"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-noms-ecrire",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-suffixes", "rule-short-nouns"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-noms-erreurs",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-suffixes", "rule-short-nouns"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-groupe",
+      "title": {
+        "en": "Building the noun phrase",
+        "fr": "Construire le groupe nominal",
+        "de": "Die Nominalgruppe bilden"
+      },
+      "ruleIds": ["rule-complement", "rule-adjective", "rule-headline"],
+      "explanationPlan": {
+        "en": "Show how the subject or object becomes a complement with de, how the doer takes par next to an object, how the adverb becomes an adjective, and how a headline drops the first article.",
+        "fr": "Montrer comment le sujet ou l'objet devient un complément avec de, comment l'auteur de l'action prend par à côté d'un objet, comment l'adverbe devient un adjectif et comment un titre supprime le premier article.",
+        "de": "Zeigen, wie Subjekt oder Objekt zur Ergänzung mit de wird, wie der Handelnde neben einem Objekt mit par steht, wie das Adverb zum Adjektiv wird und wie in der Schlagzeile der erste Artikel entfällt."
+      },
+      "explanationDurationS": 180,
+      "examples": [
+        {
+          "text": "Augmentation rapide des prix",
+          "translation": { "en": "Rapid rise in prices", "de": "Rascher Anstieg der Preise" }
+        },
+        {
+          "text": "Fermeture de l'usine par la direction",
+          "translation": {
+            "en": "Closure of the factory by the management",
+            "de": "Schließung der Fabrik durch die Geschäftsleitung"
+          }
+        },
+        {
+          "text": "Arrestation du suspect à Marseille",
+          "translation": {
+            "en": "Arrest of the suspect in Marseille",
+            "de": "Festnahme des Verdächtigen in Marseille"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not keep the adverb: say une baisse légère, not une baisse légèrement.",
+          "fr": "Ne garde pas l'adverbe : on dit une baisse légère, et non une baisse légèrement.",
+          "de": "Behalte das Adverb nicht bei: Es heißt une baisse légère, nicht une baisse légèrement."
+        },
+        {
+          "en": "Remember the contractions: de + le = du, de + les = des.",
+          "fr": "Pense aux contractions : de + le = du, de + les = des.",
+          "de": "Denk an die Zusammenziehungen: de + le = du, de + les = des."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-groupe-choix",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-complement", "rule-adjective", "rule-headline"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-groupe-ordre",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-complement", "rule-adjective", "rule-headline"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-groupe-ecrire",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-complement", "rule-adjective"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-noms",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-suffixes", "rule-short-nouns"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-groupe",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-short-nouns", "rule-complement", "rule-adjective", "rule-headline"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-ordre",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-complement", "rule-adjective", "rule-headline"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

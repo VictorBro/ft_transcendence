@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 2,
+  "id": "de-questioning-the-evidence-behind-a-claim",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Die Belege für eine Behauptung hinterfragen",
+  "objective": {
+    "en": "Question the evidence behind a health claim critically but politely: ask about sources, sample size and control groups, and point out hasty conclusions.",
+    "fr": "Interroger de façon critique mais polie les preuves d’une affirmation sur la santé : sources, taille de l’échantillon, groupe témoin, conclusions hâtives.",
+    "de": "Die Belege für eine Gesundheitsbehauptung kritisch und höflich hinterfragen: nach Quellen, Stichprobe und Kontrollgruppe fragen und voreilige Schlüsse ansprechen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:52:13.980Z",
+    "inputHashes": { "outline": "6cbece50eea87e7d761cd91fda159abd7ba258835596c29ae1fcd2992b18e637" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "In a health podcast, the presenter politely questions the claims an author makes in his guidebook.",
+    "fr": "Dans un podcast sur la santé, la présentatrice interroge poliment un auteur sur les affirmations de son guide.",
+    "de": "In einem Gesundheitspodcast hinterfragt die Moderatorin höflich die Behauptungen eines Ratgeberautors."
+  },
+  "coverageNotes": {
+    "en": "The three expressions of the outline (basis of the claim, sample size, correlation and causation) are joined by a polite way in (Wenn ich da kurz nachhaken darf) and by questions about the control group, alternative explanations and replication. The words name typical weak points of a study.",
+    "fr": "Aux trois expressions du plan (fondement de l’affirmation, taille de l’échantillon, corrélation et causalité) s’ajoutent une entrée en matière polie (Wenn ich da kurz nachhaken darf) et des questions sur le groupe témoin, les autres explications et la réplication. Les mots nomment des points faibles typiques d’une étude.",
+    "de": "Zu den drei Ausdrücken der Vorgabe (Grundlage der Aussage, Größe der Stichprobe, Korrelation und Kausalität) kommen ein höflicher Einstieg (Wenn ich da kurz nachhaken darf) und Fragen nach Kontrollgruppe, anderen Erklärungen und Replikation. Die Wörter benennen typische Schwachstellen einer Studie."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "moderatorin",
+      "label": "die Moderatorin",
+      "translation": { "en": "the presenter", "fr": "la présentatrice" }
+    },
+    { "id": "autor", "label": "der Autor", "translation": { "en": "the author", "fr": "l’auteur" } }
+  ],
+  "expressions": [
+    {
+      "id": "nachhaken",
+      "text": "Wenn ich da kurz nachhaken darf:",
+      "openEnd": true,
+      "translations": {
+        "en": ["If I may just pick up on that:"],
+        "fr": ["Si je peux me permettre de revenir là-dessus :"]
+      },
+      "explanation": {
+        "en": "Politely announces a critical follow-up question. Nachhaken means to probe further because an answer was not enough.",
+        "fr": "Annonce poliment une question critique. Nachhaken signifie insister parce qu’une réponse ne suffit pas.",
+        "de": "Kündigt höflich eine kritische Rückfrage an. Nachhaken heißt, weiterzufragen, weil eine Antwort nicht genügt."
+      },
+      "example": {
+        "text": "Wenn ich da kurz nachhaken darf: Von welcher Studie sprechen Sie?",
+        "translation": {
+          "en": "If I may just pick up on that: which study are you talking about?",
+          "fr": "Si je peux me permettre de revenir là-dessus : de quelle étude parlez-vous ?"
+        }
+      }
+    },
+    {
+      "id": "stuetzt",
+      "text": "Worauf stützt sich diese Aussage?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What is this statement based on?"],
+        "fr": ["Sur quoi repose cette affirmation ?"]
+      },
+      "explanation": {
+        "en": "Asks for the evidence in a neutral, factual tone. It targets the statement, not the person. Sich stützen auf takes the accusative.",
+        "fr": "Demande les preuves sur un ton neutre et factuel. La question vise l’affirmation, pas la personne. Sich stützen auf est suivi de l’accusatif.",
+        "de": "Fragt sachlich und neutral nach den Belegen. Die Frage zielt auf die Aussage, nicht auf die Person. Sich stützen auf steht mit Akkusativ."
+      },
+      "example": {
+        "text": "Sie halten Zucker für einen Auslöser von Migräne. Worauf stützt sich diese Aussage?",
+        "translation": {
+          "en": "You consider sugar a trigger of migraine. What is this statement based on?",
+          "fr": "Vous considérez le sucre comme un déclencheur de la migraine. Sur quoi repose cette affirmation ?"
+        }
+      }
+    },
+    {
+      "id": "stichprobe",
+      "text": "Wie groß war die Stichprobe?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How large was the sample?"],
+        "fr": ["Quelle était la taille de l’échantillon ?"]
+      },
+      "explanation": {
+        "en": "Asks how many people were studied. In a small sample, chance can easily distort the result.",
+        "fr": "Demande combien de personnes ont été étudiées. Dans un petit échantillon, le hasard peut facilement fausser le résultat.",
+        "de": "Fragt, wie viele Personen untersucht wurden. Bei einer kleinen Stichprobe kann der Zufall das Ergebnis leicht verzerren."
+      },
+      "example": {
+        "text": "Das Ergebnis überrascht mich. Wie groß war die Stichprobe?",
+        "translation": {
+          "en": "The result surprises me. How large was the sample?",
+          "fr": "Le résultat me surprend. Quelle était la taille de l’échantillon ?"
+        }
+      }
+    },
+    {
+      "id": "kontrollgruppe",
+      "text": "Gab es eine Kontrollgruppe?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Was there a control group?"],
+        "fr": ["Y avait-il un groupe témoin ?"]
+      },
+      "explanation": {
+        "en": "Asks whether there was a group for comparison that did not receive the treatment being tested.",
+        "fr": "Demande s’il y avait un groupe de comparaison qui ne recevait pas le traitement testé.",
+        "de": "Fragt, ob es zum Vergleich eine Gruppe gab, die die geprüfte Behandlung nicht erhielt."
+      },
+      "example": {
+        "text": "Die Beschwerden gingen also zurück. Gab es eine Kontrollgruppe?",
+        "translation": {
+          "en": "So the symptoms eased. Was there a control group?",
+          "fr": "Les symptômes ont donc diminué. Y avait-il un groupe témoin ?"
+        }
+      }
+    },
+    {
+      "id": "ausschliessen",
+      "text": "Lässt sich ausschließen, dass",
+      "openEnd": true,
+      "translations": { "en": ["Can it be ruled out that"], "fr": ["Peut-on exclure que"] },
+      "explanation": {
+        "en": "Politely suggests another explanation without claiming it is true. The verb goes to the end of the dass clause.",
+        "fr": "Suggère poliment une autre explication sans affirmer qu’elle est vraie. Le verbe se place à la fin de la proposition avec dass.",
+        "de": "Bringt höflich eine andere Erklärung ins Spiel, ohne sie zu behaupten. Im dass-Satz steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Lässt sich ausschließen, dass es sich um einen Zufall handelt?",
+        "translation": {
+          "en": "Can it be ruled out that this is a coincidence?",
+          "fr": "Peut-on exclure qu’il s’agisse d’un hasard ?"
+        }
+      }
+    },
+    {
+      "id": "korrelation",
+      "text": "Korrelation ist nicht gleich Kausalität.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Correlation does not equal causation."],
+        "fr": ["Corrélation n’est pas causalité."]
+      },
+      "explanation": {
+        "en": "A set phrase: when two things occur together, this alone does not prove that one causes the other. Both nouns stand without an article.",
+        "fr": "Formule figée : quand deux choses apparaissent ensemble, cela ne prouve pas à soi seul que l’une cause l’autre. Les deux noms s’emploient sans article.",
+        "de": "Feste Formel: Wenn zwei Dinge zusammen auftreten, beweist das allein noch nicht, dass eines das andere verursacht. Beide Nomen stehen ohne Artikel."
+      },
+      "example": {
+        "text": "Der Zusammenhang ist auffällig, doch Korrelation ist nicht gleich Kausalität.",
+        "translation": {
+          "en": "The link is striking, but correlation does not equal causation.",
+          "fr": "Le lien est frappant, mais corrélation n’est pas causalité."
+        }
+      }
+    },
+    {
+      "id": "replizieren",
+      "text": "Ließ sich der Befund replizieren?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could the finding be replicated?"],
+        "fr": ["Le résultat a-t-il pu être répliqué ?"]
+      },
+      "explanation": {
+        "en": "Asks whether a repeat of the study led to the same result. Sich lassen + infinitive means that something can be done.",
+        "fr": "Demande si une répétition de l’étude a donné le même résultat. Sich lassen + infinitif signifie que quelque chose peut être fait.",
+        "de": "Fragt, ob eine Wiederholung der Studie zum selben Ergebnis führte. Sich lassen + Infinitiv heißt, dass etwas gemacht werden kann."
+      },
+      "example": {
+        "text": "Die Studie ist zehn Jahre alt. Ließ sich der Befund replizieren?",
+        "translation": {
+          "en": "The study is ten years old. Could the finding be replicated?",
+          "fr": "L’étude a dix ans. Le résultat a-t-il pu être répliqué ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "stoerfaktor",
+      "term": "Störfaktor",
+      "teachingForm": "der Störfaktor",
+      "translations": {
+        "en": ["confounding factor", "confounder"],
+        "fr": ["facteur de confusion"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Störfaktor. In a study, an influence that distorts the link being examined.",
+        "fr": "Nom masculin : der Störfaktor. Dans une étude, une influence qui fausse le lien examiné.",
+        "de": "Maskulines Nomen: der Störfaktor. In einer Studie ein Einfluss, der den untersuchten Zusammenhang verzerrt."
+      },
+      "example": {
+        "text": "Das Alter ist hier ein offensichtlicher Störfaktor.",
+        "translation": {
+          "en": "Age is an obvious confounding factor here.",
+          "fr": "L’âge est ici un facteur de confusion évident."
+        }
+      }
+    },
+    {
+      "id": "scheinkorrelation",
+      "term": "Scheinkorrelation",
+      "teachingForm": "die Scheinkorrelation",
+      "translations": { "en": ["spurious correlation"], "fr": ["corrélation fallacieuse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Scheinkorrelation. Two values move together without one causing the other.",
+        "fr": "Nom féminin : die Scheinkorrelation. Deux valeurs évoluent ensemble sans que l’une cause l’autre.",
+        "de": "Feminines Nomen: die Scheinkorrelation. Zwei Werte hängen statistisch zusammen, ohne dass einer den anderen verursacht."
+      },
+      "example": {
+        "text": "Dahinter könnte eine Scheinkorrelation stecken.",
+        "translation": {
+          "en": "A spurious correlation could be behind it.",
+          "fr": "Il pourrait s’agir d’une corrélation fallacieuse."
+        }
+      }
+    },
+    {
+      "id": "interessenkonflikt",
+      "term": "Interessenkonflikt",
+      "teachingForm": "der Interessenkonflikt",
+      "translations": { "en": ["conflict of interest"], "fr": ["conflit d’intérêts"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Interessenkonflikt. For example, when a manufacturer pays for the study of its own product.",
+        "fr": "Nom masculin : der Interessenkonflikt. Par exemple, quand un fabricant paie l’étude de son propre produit.",
+        "de": "Maskulines Nomen: der Interessenkonflikt. Zum Beispiel, wenn ein Hersteller die Studie zum eigenen Produkt bezahlt."
+      },
+      "example": {
+        "text": "Die Forscherin hat ihren Interessenkonflikt offengelegt.",
+        "translation": {
+          "en": "The researcher disclosed her conflict of interest.",
+          "fr": "La chercheuse a déclaré son conflit d’intérêts."
+        }
+      }
+    },
+    {
+      "id": "studiendesign",
+      "term": "Studiendesign",
+      "teachingForm": "das Studiendesign",
+      "translations": { "en": ["study design"], "fr": ["plan d’étude"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Studiendesign. The way a study is set up, for example with or without a control group.",
+        "fr": "Nom neutre : das Studiendesign. La manière dont une étude est conçue, par exemple avec ou sans groupe témoin.",
+        "de": "Neutrales Nomen: das Studiendesign. Die Art, wie eine Studie angelegt ist, zum Beispiel mit oder ohne Kontrollgruppe."
+      },
+      "example": {
+        "text": "Das Studiendesign lässt keine Aussage über Ursachen zu.",
+        "translation": {
+          "en": "The study design does not allow any statement about causes.",
+          "fr": "Le plan d’étude ne permet aucune affirmation sur les causes."
+        }
+      }
+    },
+    {
+      "id": "belastbar",
+      "term": "belastbar",
+      "teachingForm": "belastbar",
+      "translations": { "en": ["robust", "reliable"], "fr": ["solide", "fiable"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: belastbare Daten are data solid enough to support a conclusion. Of people, it means able to cope with pressure.",
+        "fr": "Adjectif : belastbare Daten désigne des données assez solides pour fonder une conclusion. Pour une personne : résistante au stress.",
+        "de": "Adjektiv: Belastbare Daten sind so solide, dass sie einen Schluss tragen. Bei Personen heißt es, dass sie Druck aushalten."
+      },
+      "example": {
+        "text": "Für eine Empfehlung sind die Zahlen nicht belastbar genug.",
+        "translation": {
+          "en": "The figures are not robust enough for a recommendation.",
+          "fr": "Les chiffres ne sont pas assez solides pour une recommandation."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

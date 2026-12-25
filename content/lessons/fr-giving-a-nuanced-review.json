@@ -1,0 +1,1533 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-giving-a-nuanced-review",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Malgré quelques longueurs : donner un avis nuancé",
+  "objective": {
+    "en": "Give a balanced opinion on a film or a book: acknowledge its strengths, point out its weaknesses and conclude.",
+    "fr": "Donner un avis équilibré sur un film ou un livre : reconnaître ses qualités, pointer ses faiblesses et conclure.",
+    "de": "Eine ausgewogene Meinung zu einem Film oder Buch äußern: Stärken anerkennen, Schwächen benennen und ein Fazit ziehen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:48:50.187Z",
+    "inputHashes": {
+      "outline": "b754830d250322e44625fda0d80dd7deada72161f875889594b79a0718bcd462",
+      "brief": "63e32612d6f3e5a1c702bef2cdc0f2c8ea217c54dc4d307682bbfed0a9a2a06e"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["mise-en-scene", "denouement", "invraisemblance", "bemol"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "grande-force",
+                "reconnaitre",
+                "regretter",
+                "sur-sa-faim",
+                "malgre-longueurs",
+                "dans-lensemble",
+                "le-detour"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "ines",
+                  "text": "Alors, tu as pensé quoi du film ?",
+                  "translation": {
+                    "en": "So, what did you think of the film?",
+                    "de": "Und, wie fandest du den Film?"
+                  },
+                  "note": {
+                    "en": "Putting quoi after the verb is typical of conversation between friends.",
+                    "fr": "Placer quoi après le verbe est typique d’une conversation entre amis.",
+                    "de": "Quoi nach dem Verb ist typisch für Gespräche unter Freunden."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "hugo",
+                  "text": "Dans l’ensemble, j’ai bien aimé. Sa grande force, c’est la mise en scène.",
+                  "translation": {
+                    "en": "On the whole, I liked it. Its great strength is the directing.",
+                    "de": "Insgesamt hat er mir gefallen. Seine große Stärke ist die Regie."
+                  },
+                  "note": {
+                    "en": "Hugo gives his overall view, then the main quality.",
+                    "fr": "Hugo donne son avis global, puis la qualité principale.",
+                    "de": "Hugo nennt sein Gesamturteil und dann die wichtigste Stärke."
+                  },
+                  "expressionIds": ["dans-lensemble", "grande-force"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "ines",
+                  "text": "C’est vrai que c’est superbe. Mais le scénario m’a semblé un peu mince.",
+                  "translation": {
+                    "en": "It’s true that it’s superb. But the script seemed a bit thin to me.",
+                    "de": "Stimmt, das ist großartig. Aber das Drehbuch kam mir etwas dünn vor."
+                  },
+                  "note": {
+                    "en": "She agrees first, then criticises: un peu softens the criticism.",
+                    "fr": "Elle approuve d’abord, puis critique : un peu adoucit la critique.",
+                    "de": "Sie stimmt erst zu und kritisiert dann: un peu mildert die Kritik."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "hugo",
+                  "text": "Oui, il y a des invraisemblances. Mais il faut reconnaître que les acteurs sauvent beaucoup de scènes.",
+                  "translation": {
+                    "en": "Yes, there are some implausible moments. But you have to admit that the actors save a lot of scenes.",
+                    "de": "Ja, es gibt Unglaubwürdigkeiten. Aber man muss zugeben, dass die Schauspieler viele Szenen retten."
+                  },
+                  "note": {
+                    "en": "Il faut reconnaître que + indicative: sauvent.",
+                    "fr": "Il faut reconnaître que + indicatif : sauvent.",
+                    "de": "Il faut reconnaître que + Indikativ: sauvent."
+                  },
+                  "expressionIds": ["reconnaitre"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "ines",
+                  "text": "Surtout l’actrice principale. On peut regretter que son personnage disparaisse si tôt.",
+                  "translation": {
+                    "en": "Especially the lead actress. It’s a pity that her character disappears so early.",
+                    "de": "Vor allem die Hauptdarstellerin. Es ist schade, dass ihre Figur so früh verschwindet."
+                  },
+                  "note": {
+                    "en": "On peut regretter que + subjunctive: disparaisse.",
+                    "fr": "On peut regretter que + subjonctif : disparaisse.",
+                    "de": "On peut regretter que + Subjonctif: disparaisse."
+                  },
+                  "expressionIds": ["regretter"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "hugo",
+                  "text": "C’est mon principal bémol, moi aussi. Et le dénouement, il t’a plu ?",
+                  "translation": {
+                    "en": "That’s my main reservation too. And the ending, did you like it?",
+                    "de": "Das ist auch mein größter Vorbehalt. Und der Ausgang, hat er dir gefallen?"
+                  },
+                  "note": {
+                    "en": "Un bémol is a reservation within a positive opinion.",
+                    "fr": "Un bémol est une réserve dans un avis positif.",
+                    "de": "Un bémol ist ein Vorbehalt in einer positiven Meinung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "ines",
+                  "text": "Pas vraiment. Tout se règle en deux minutes : on reste sur sa faim.",
+                  "translation": {
+                    "en": "Not really. Everything is sorted out in two minutes: it leaves you unsatisfied.",
+                    "de": "Nicht wirklich. Alles löst sich in zwei Minuten: Man bleibt unbefriedigt zurück."
+                  },
+                  "note": {
+                    "en": "She gives the reason first, then her disappointment.",
+                    "fr": "Elle donne d’abord la raison, puis sa déception.",
+                    "de": "Sie nennt erst den Grund und dann ihre Enttäuschung."
+                  },
+                  "expressionIds": ["sur-sa-faim"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "hugo",
+                  "text": "Moi, j’ai surtout trouvé le milieu trop lent.",
+                  "translation": {
+                    "en": "I mostly found the middle too slow.",
+                    "de": "Ich fand vor allem den Mittelteil zu langsam."
+                  },
+                  "note": {
+                    "en": "Moi, j’ai trouvé… marks a personal opinion.",
+                    "fr": "Moi, j’ai trouvé… signale un avis personnel.",
+                    "de": "Moi, j’ai trouvé… kennzeichnet eine persönliche Meinung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "ines",
+                  "text": "Et pourtant, malgré quelques longueurs, c’est un film qui ne ressemble à aucun autre.",
+                  "translation": {
+                    "en": "And yet, despite a few slow passages, it’s a film that is like no other.",
+                    "de": "Und doch ist es trotz einiger Längen ein Film, der keinem anderen gleicht."
+                  },
+                  "note": {
+                    "en": "The flaw comes first, the quality last: the conclusion is positive.",
+                    "fr": "Le défaut vient d’abord, la qualité à la fin : la conclusion est positive.",
+                    "de": "Erst der Mangel, dann die Stärke: Das Fazit ist positiv."
+                  },
+                  "expressionIds": ["malgre-longueurs"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "hugo",
+                  "text": "Tout à fait. Il n’est pas parfait, mais ça vaut quand même le détour.",
+                  "translation": {
+                    "en": "Absolutely. It isn’t perfect, but it’s still worth a look.",
+                    "de": "Genau. Er ist nicht perfekt, aber es lohnt sich trotzdem."
+                  },
+                  "note": {
+                    "en": "Quand même shows that the flaws do not change the recommendation.",
+                    "fr": "Quand même montre que les défauts ne changent pas la recommandation.",
+                    "de": "Quand même zeigt, dass die Schwächen nichts an der Empfehlung ändern."
+                  },
+                  "expressionIds": ["le-detour"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "grande-force",
+                  "answerExplanation": {
+                    "en": "Force means strength here: the main quality of the work.",
+                    "fr": "Force désigne ici la qualité principale de l’œuvre.",
+                    "de": "Force bedeutet hier Stärke: die wichtigste Qualität des Werks."
+                  }
+                },
+                {
+                  "id": "reconnaitre",
+                  "answerExplanation": {
+                    "en": "Reconnaître means to admit here: you concede a quality.",
+                    "fr": "Reconnaître veut dire ici admettre : on concède une qualité.",
+                    "de": "Reconnaître heißt hier zugeben: Man gesteht eine Qualität zu."
+                  }
+                },
+                {
+                  "id": "regretter",
+                  "answerExplanation": {
+                    "en": "Regretter introduces a tactful criticism, with the subjunctive.",
+                    "fr": "Regretter introduit une critique pleine de tact, avec le subjonctif.",
+                    "de": "Regretter leitet eine taktvolle Kritik ein, mit dem Subjonctif."
+                  }
+                },
+                {
+                  "id": "sur-sa-faim",
+                  "answerExplanation": {
+                    "en": "Faim is hunger: you expected more from the work.",
+                    "fr": "On a encore faim : on attendait plus de l’œuvre.",
+                    "de": "Faim ist Hunger: Man hat mehr vom Werk erwartet."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "malgre-longueurs",
+                  "answerExplanation": {
+                    "en": "Des longueurs are passages that drag.",
+                    "fr": "Des longueurs sont des passages trop lents.",
+                    "de": "Des longueurs sind Passagen, die sich ziehen."
+                  }
+                },
+                {
+                  "id": "dans-lensemble",
+                  "answerExplanation": {
+                    "en": "It introduces an overall judgement.",
+                    "fr": "L’expression introduit un jugement global.",
+                    "de": "Der Ausdruck leitet ein Gesamturteil ein."
+                  }
+                },
+                {
+                  "id": "le-detour",
+                  "answerExplanation": {
+                    "en": "Something that vaut le détour deserves your time.",
+                    "fr": "Une chose qui vaut le détour mérite qu’on lui consacre du temps.",
+                    "de": "Was le détour wert ist, verdient deine Zeit."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "mise-en-scene",
+                  "answerExplanation": {
+                    "en": "Feminine noun: the director’s work.",
+                    "fr": "Nom féminin : le travail du metteur en scène.",
+                    "de": "Feminines Nomen: die Arbeit des Regisseurs."
+                  }
+                },
+                {
+                  "id": "denouement",
+                  "answerExplanation": {
+                    "en": "Masculine noun: the plot is resolved.",
+                    "fr": "Nom masculin : l’histoire se résout.",
+                    "de": "Maskulines Nomen: Die Handlung löst sich auf."
+                  }
+                },
+                {
+                  "id": "invraisemblance",
+                  "answerExplanation": {
+                    "en": "Feminine noun: a detail that is hard to believe.",
+                    "fr": "Nom féminin : un détail difficile à croire.",
+                    "de": "Feminines Nomen: ein Detail, das schwer zu glauben ist."
+                  }
+                },
+                {
+                  "id": "bemol",
+                  "answerExplanation": {
+                    "en": "Masculine noun: a small criticism in a positive opinion.",
+                    "fr": "Nom masculin : une petite critique dans un avis positif.",
+                    "de": "Maskulines Nomen: eine kleine Kritik in einer positiven Meinung."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["mise-en-scene", "denouement", "invraisemblance", "bemol"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-page-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-1",
+              "expressionId": "grande-force",
+              "context": { "roleId": "ines", "text": "Qu’est-ce qui t’a plu dans ce roman ?" },
+              "roleId": "hugo",
+              "before": "",
+              "after": "le style, à la fois simple et précis.",
+              "choiceExpressionIds": [
+                "reconnaitre",
+                "grande-force",
+                "regretter",
+                "malgre-longueurs"
+              ],
+              "answerExplanation": {
+                "en": "Only a noun follows, le style, so c’est fits. After que you would need a verb.",
+                "fr": "Seul un nom suit, le style : c’est convient. Après que, il faudrait un verbe.",
+                "de": "Es folgt nur ein Nomen, le style, also passt c’est. Nach que bräuchte man ein Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-2",
+              "expressionId": "malgre-longueurs",
+              "context": {
+                "roleId": "hugo",
+                "text": "Le film dure presque trois heures. Tu ne t’es pas ennuyée ?"
+              },
+              "roleId": "ines",
+              "before": "",
+              "after": ", c’est un film qui tient en haleine.",
+              "choiceExpressionIds": [
+                "malgre-longueurs",
+                "regretter",
+                "grande-force",
+                "reconnaitre"
+              ],
+              "answerExplanation": {
+                "en": "A small flaw, a comma, then the positive conclusion.",
+                "fr": "Un petit défaut, une virgule, puis la conclusion positive.",
+                "de": "Ein kleiner Mangel, ein Komma, dann das positive Fazit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-3",
+              "expressionId": "reconnaitre",
+              "context": { "roleId": "hugo", "text": "Je n’ai pas du tout aimé cette comédie." },
+              "roleId": "ines",
+              "before": "Moi non plus.",
+              "after": "la musique est belle, malgré tout.",
+              "choiceExpressionIds": ["regretter", "sur-sa-faim", "reconnaitre", "grande-force"],
+              "answerExplanation": {
+                "en": "She concedes a quality, and est is indicative. Regretter que would need soit.",
+                "fr": "Elle concède une qualité, et est est à l’indicatif. Regretter que demanderait soit.",
+                "de": "Sie gesteht eine Qualität zu, und est ist Indikativ. Regretter que bräuchte soit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-4",
+              "expressionId": "regretter",
+              "context": { "roleId": "ines", "text": "Le livre t’a convaincu ?" },
+              "roleId": "hugo",
+              "before": "Presque.",
+              "after": "la fin soit aussi rapide.",
+              "choiceExpressionIds": ["reconnaitre", "grande-force", "le-detour", "regretter"],
+              "answerExplanation": {
+                "en": "The subjunctive soit shows that regretter que is needed.",
+                "fr": "Le subjonctif soit montre qu’il faut regretter que.",
+                "de": "Der Subjonctif soit zeigt, dass regretter que nötig ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-5",
+              "expressionId": "sur-sa-faim",
+              "context": { "roleId": "hugo", "text": "Et la fin du film, elle est réussie ?" },
+              "roleId": "ines",
+              "before": "Non, elle n’explique rien.",
+              "after": "et c’est frustrant.",
+              "choiceExpressionIds": ["le-detour", "sur-sa-faim", "dans-lensemble", "grande-force"],
+              "answerExplanation": {
+                "en": "The end explains nothing and is frustrating: she expected more.",
+                "fr": "La fin n’explique rien et frustre : elle attendait plus.",
+                "de": "Das Ende erklärt nichts und frustriert: Sie hat mehr erwartet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-6",
+              "expressionId": "dans-lensemble",
+              "context": {
+                "roleId": "ines",
+                "text": "Toi qui as lu les trois tomes, tu les conseilles ?"
+              },
+              "roleId": "hugo",
+              "before": "Oui.",
+              "after": ", ils sont réussis, même si le deuxième est plus faible.",
+              "choiceExpressionIds": ["dans-lensemble", "reconnaitre", "grande-force", "regretter"],
+              "answerExplanation": {
+                "en": "An overall judgement of the three volumes, with one exception.",
+                "fr": "Un jugement global sur les trois tomes, avec une exception.",
+                "de": "Ein Gesamturteil über die drei Bände, mit einer Ausnahme."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-7",
+              "expressionId": "le-detour",
+              "context": {
+                "roleId": "hugo",
+                "text": "Le scénario est banal, alors on laisse tomber ?"
+              },
+              "roleId": "ines",
+              "before": "Non, les images sont magnifiques.",
+              "after": ".",
+              "choiceExpressionIds": [
+                "sur-sa-faim",
+                "malgre-longueurs",
+                "le-detour",
+                "dans-lensemble"
+              ],
+              "answerExplanation": {
+                "en": "She says no to giving up: the film deserves to be seen anyway.",
+                "fr": "Elle refuse de laisser tomber : le film mérite quand même d’être vu.",
+                "de": "Sie will nicht verzichten: Der Film ist trotzdem sehenswert."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "grande-force",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sa" },
+                { "tokenId": "t2", "text": "grande force," },
+                { "tokenId": "t3", "text": "c’est" },
+                { "tokenId": "t4", "text": "le jeu" },
+                { "tokenId": "t5", "text": "des acteurs." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Announce the strength, then name it after c’est.",
+                "fr": "On annonce la force, puis on la nomme après c’est.",
+                "de": "Erst die Stärke ankündigen, dann nach c’est nennen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "reconnaitre",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "faut reconnaître" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "le sujet" },
+                { "tokenId": "t5", "text": "est" },
+                { "tokenId": "t6", "text": "original." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After que come the subject and a verb in the indicative.",
+                "fr": "Après que viennent le sujet et un verbe à l’indicatif.",
+                "de": "Nach que folgen das Subjekt und ein Verb im Indikativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "regretter",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On peut" },
+                { "tokenId": "t2", "text": "regretter" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "le rythme" },
+                { "tokenId": "t5", "text": "soit" },
+                { "tokenId": "t6", "text": "si lent." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After regretter que the verb is in the subjunctive: soit.",
+                "fr": "Après regretter que, le verbe est au subjonctif : soit.",
+                "de": "Nach regretter que steht das Verb im Subjonctif: soit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "sur-sa-faim",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le début" },
+                { "tokenId": "t2", "text": "est prometteur," },
+                { "tokenId": "t3", "text": "mais" },
+                { "tokenId": "t4", "text": "on" },
+                { "tokenId": "t5", "text": "reste" },
+                { "tokenId": "t6", "text": "sur sa faim." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The quality comes first, then mais introduces the disappointment.",
+                "fr": "La qualité vient d’abord, puis mais introduit la déception.",
+                "de": "Erst die Stärke, dann leitet mais die Enttäuschung ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "malgre-longueurs",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Malgré" },
+                { "tokenId": "t2", "text": "quelques longueurs," },
+                { "tokenId": "t3", "text": "c’est" },
+                { "tokenId": "t4", "text": "un roman" },
+                { "tokenId": "t5", "text": "qui" },
+                { "tokenId": "t6", "text": "se lit d’une traite." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The flaw before the comma, then c’est un roman qui + the quality.",
+                "fr": "Le défaut avant la virgule, puis c’est un roman qui + la qualité.",
+                "de": "Der Mangel vor dem Komma, dann c’est un roman qui + die Stärke."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "dans-lensemble",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dans" },
+                { "tokenId": "t2", "text": "l’ensemble," },
+                { "tokenId": "t3", "text": "la mise en scène" },
+                { "tokenId": "t4", "text": "est" },
+                { "tokenId": "t5", "text": "très" },
+                { "tokenId": "t6", "text": "réussie." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Dans l’ensemble opens the sentence; réussie agrees with la mise en scène.",
+                "fr": "Dans l’ensemble ouvre la phrase ; réussie s’accorde avec la mise en scène.",
+                "de": "Dans l’ensemble eröffnet den Satz; réussie richtet sich nach la mise en scène."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "le-detour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il y a" },
+                { "tokenId": "t2", "text": "des invraisemblances," },
+                { "tokenId": "t3", "text": "mais" },
+                { "tokenId": "t4", "text": "ça" },
+                { "tokenId": "t5", "text": "vaut quand même" },
+                { "tokenId": "t6", "text": "le détour." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The flaw first, then the recommendation after mais.",
+                "fr": "Le défaut d’abord, puis la recommandation après mais.",
+                "de": "Erst die Schwäche, dann nach mais die Empfehlung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "grande-force",
+              "context": {
+                "roleId": "ines",
+                "text": "À ton avis, pourquoi ce roman a-t-il autant de succès ?"
+              },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "On peut regretter que l’humour soit absent." },
+                { "optionId": "o2", "text": "Sa grande force, c’est l’humour." },
+                { "optionId": "o3", "text": "Je l’ai prêté à ma sœur hier." },
+                { "optionId": "o4", "text": "À la fin, on reste sur sa faim." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "A quality explains the success; the other replies give a weakness or an unrelated fact.",
+                "fr": "Une qualité explique le succès ; les autres réponses donnent une faiblesse ou un fait sans rapport.",
+                "de": "Eine Stärke erklärt den Erfolg; die anderen Antworten nennen eine Schwäche oder etwas ohne Bezug."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "reconnaitre",
+              "context": { "roleId": "hugo", "text": "Avoue que les dialogues sont brillants !" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "C’est vrai, les dialogues sont ratés." },
+                { "optionId": "o2", "text": "Non, ils sont brillants." },
+                { "optionId": "o3", "text": "D’accord, on se retrouve devant le cinéma." },
+                {
+                  "optionId": "o4",
+                  "text": "C’est vrai, il faut reconnaître que c’est très bien écrit."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She agrees and concedes the quality of the writing.",
+                "fr": "Elle approuve et concède la qualité de l’écriture.",
+                "de": "Sie stimmt zu und erkennt an, dass es gut geschrieben ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "regretter",
+              "context": { "roleId": "ines", "text": "Tu as un reproche à faire au film ?" },
+              "roleId": "hugo",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Oui, on peut regretter que la musique soit si présente."
+                },
+                { "optionId": "o2", "text": "Oui, la musique est parfaite." },
+                { "optionId": "o3", "text": "Non, le dénouement est complètement raté." },
+                { "optionId": "o4", "text": "Oui, les acteurs sont tous remarquables." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "After oui, a criticism is expected: there is too much music.",
+                "fr": "Après oui, on attend une critique : la musique est trop présente.",
+                "de": "Nach oui erwartet man eine Kritik: Die Musik ist zu präsent."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "sur-sa-faim",
+              "context": { "roleId": "hugo", "text": "Tu as aimé la fin du livre ?" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Pas trop : c’est la plus belle fin que j’aie lue." },
+                { "optionId": "o2", "text": "Oui, elle est complètement ratée." },
+                { "optionId": "o3", "text": "Pas trop : on reste sur sa faim." },
+                { "optionId": "o4", "text": "Oui, je commence le livre demain." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Pas trop announces a disappointment; the other replies contradict themselves.",
+                "fr": "Pas trop annonce une déception ; les autres réponses se contredisent.",
+                "de": "Pas trop kündigt eine Enttäuschung an; die anderen Antworten widersprechen sich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "malgre-longueurs",
+              "context": { "roleId": "hugo", "text": "Il est un peu long, ce film, non ?" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Oui, il ne dure qu’une heure." },
+                {
+                  "optionId": "o2",
+                  "text": "Oui, mais malgré quelques longueurs, c’est un film qui passionne."
+                },
+                { "optionId": "o3", "text": "Non, je n’ai pas encore acheté les billets." },
+                { "optionId": "o4", "text": "Oui, la salle était trop petite." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She admits the film is long in places but concludes positively.",
+                "fr": "Elle admet que le film est parfois long, mais conclut positivement.",
+                "de": "Sie gibt zu, dass der Film Längen hat, zieht aber ein positives Fazit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "dans-lensemble",
+              "context": { "roleId": "ines", "text": "Alors, ton avis général sur la série ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Elle passe le jeudi soir." },
+                { "optionId": "o2", "text": "Il y a huit épisodes en tout." },
+                { "optionId": "o3", "text": "Mon frère l’a vue aussi." },
+                {
+                  "optionId": "o4",
+                  "text": "Dans l’ensemble, elle est réussie, malgré un épisode plus faible."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for a general opinion; the other replies only give facts.",
+                "fr": "Elle demande un avis général ; les autres réponses ne donnent que des faits.",
+                "de": "Sie fragt nach einer allgemeinen Meinung; die anderen Antworten nennen nur Fakten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "le-detour",
+              "context": {
+                "roleId": "hugo",
+                "text": "Avec tous ces défauts, tu me le déconseilles, ce film ?"
+              },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Non, ça vaut quand même le détour." },
+                { "optionId": "o2", "text": "Non, n’y va surtout pas." },
+                { "optionId": "o3", "text": "Oui, il faut absolument que tu le voies." },
+                { "optionId": "o4", "text": "Oui, c’est mon film préféré." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Non means she does not advise against it: she recommends it despite its flaws.",
+                "fr": "Non veut dire qu’elle ne le déconseille pas : elle le recommande en dépit de ses défauts.",
+                "de": "Non heißt, dass sie nicht davon abrät: Sie empfiehlt ihn trotz seiner Schwächen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article. The first letters are given.",
+            "fr": "Traduis chaque mot en français, avec l’article. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Französische, mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mise-en-scene",
+              "wordId": "mise-en-scene",
+              "prompt": { "en": "directing, staging (mi…)", "de": "Regie, Inszenierung (mi…)" },
+              "accepted": { "answers": ["une mise en scène", "la mise en scène"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une mise en scène.",
+                "fr": "Nom féminin : une mise en scène.",
+                "de": "Feminines Nomen: une mise en scène."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-denouement",
+              "wordId": "denouement",
+              "prompt": { "en": "ending of a story (dé…)", "de": "Ausgang der Handlung (dé…)" },
+              "accepted": { "answers": ["un dénouement", "le dénouement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un dénouement.",
+                "fr": "Nom masculin : un dénouement.",
+                "de": "Maskulines Nomen: un dénouement."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-invraisemblance",
+              "wordId": "invraisemblance",
+              "prompt": { "en": "implausibility (inv…)", "de": "Unglaubwürdigkeit (inv…)" },
+              "accepted": { "answers": ["une invraisemblance", "l’invraisemblance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une invraisemblance.",
+                "fr": "Nom féminin : une invraisemblance.",
+                "de": "Feminines Nomen: une invraisemblance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bemol",
+              "wordId": "bemol",
+              "prompt": {
+                "en": "reservation, small criticism (bé…)",
+                "de": "Vorbehalt, kleine Kritik (bé…)"
+              },
+              "accepted": { "answers": ["un bémol", "le bémol"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un bémol.",
+                "fr": "Nom masculin : un bémol.",
+                "de": "Maskulines Nomen: un bémol."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "grande-force",
+              "context": {
+                "roleId": "ines",
+                "text": "Qu’est-ce qui distingue ce documentaire des autres ?"
+              },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sa grande" },
+                { "tokenId": "t2", "text": "force," },
+                { "tokenId": "t3", "text": "c’est" },
+                { "tokenId": "t4", "text": "la qualité des témoignages." },
+                { "tokenId": "t5", "text": "Son grand" },
+                { "tokenId": "t6", "text": "il est" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Force is feminine, so sa grande; c’est introduces the noun.",
+                "fr": "Force est féminin, donc sa grande ; c’est introduit le nom.",
+                "de": "Force ist feminin, also sa grande; c’est leitet das Nomen ein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "reconnaitre",
+              "context": { "roleId": "hugo", "text": "Tu n’as rien aimé dans ce roman ?" },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Il faut" },
+                { "tokenId": "t2", "text": "reconnaître" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "l’histoire" },
+                { "tokenId": "t5", "text": "est" },
+                { "tokenId": "t6", "text": "bien construite." },
+                { "tokenId": "t7", "text": "soit" },
+                { "tokenId": "t8", "text": "dont" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Il faut reconnaître que takes the indicative: est, not soit.",
+                "fr": "Il faut reconnaître que demande l’indicatif : est, pas soit.",
+                "de": "Il faut reconnaître que verlangt den Indikativ: est, nicht soit."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "regretter",
+              "context": { "roleId": "ines", "text": "Le film a-t-il un point faible ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "On peut" },
+                { "tokenId": "t2", "text": "regretter" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "la fin" },
+                { "tokenId": "t5", "text": "soit" },
+                { "tokenId": "t6", "text": "aussi prévisible." },
+                { "tokenId": "t7", "text": "est" },
+                { "tokenId": "t8", "text": "de" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Regretter que takes the subjunctive: soit, not est.",
+                "fr": "Regretter que demande le subjonctif : soit, pas est.",
+                "de": "Regretter que verlangt den Subjonctif: soit, nicht est."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "le-detour",
+              "context": {
+                "roleId": "hugo",
+                "text": "Le film a des défauts. Tu me le conseilles ?"
+              },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, ça" },
+                { "tokenId": "t2", "text": "vaut quand même" },
+                { "tokenId": "t3", "text": "le détour." },
+                { "tokenId": "t4", "text": "faut quand même" },
+                { "tokenId": "t5", "text": "au détour." }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "The verb is valoir, and le détour follows it directly: ça vaut le détour.",
+                "fr": "Le verbe est valoir, et le détour le suit directement : ça vaut le détour.",
+                "de": "Das Verb ist valoir, und le détour folgt direkt: ça vaut le détour."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "hugo",
+                  "before": "Tu as fini le roman que je t’ai prêté ?",
+                  "translation": {
+                    "en": "Have you finished the novel I lent you?",
+                    "de": "Hast du den Roman fertig gelesen, den ich dir geliehen habe?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "ines",
+                  "before": "Oui, hier soir.",
+                  "translation": {
+                    "en": "Yes, last night. On the whole, I liked it.",
+                    "de": "Ja, gestern Abend. Insgesamt hat er mir gefallen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "dans-lensemble",
+                    "accepted": { "answers": ["Dans l’ensemble", "Dans son ensemble"] },
+                    "answerExplanation": {
+                      "en": "Dans l’ensemble introduces her overall judgement.",
+                      "fr": "Dans l’ensemble introduit son jugement global.",
+                      "de": "Dans l’ensemble leitet ihr Gesamturteil ein."
+                    }
+                  },
+                  "after": ", il m’a plu. (ensemble)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "hugo",
+                  "before": "Qu’est-ce que tu as préféré ?",
+                  "translation": {
+                    "en": "What did you like best?",
+                    "de": "Was hat dir am besten gefallen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "ines",
+                  "before": "Le style et l’humour. Les dialogues sont très drôles.",
+                  "translation": {
+                    "en": "The style and the humour. The dialogue is very funny.",
+                    "de": "Der Stil und der Humor. Die Dialoge sind sehr witzig."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "hugo",
+                  "before": "Il fait tout de même six cents pages. Ce n’est pas trop long ?",
+                  "translation": {
+                    "en": "It is six hundred pages, though. Isn’t that too long?",
+                    "de": "Er hat immerhin sechshundert Seiten. Ist das nicht zu lang?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "ines",
+                  "before": "",
+                  "translation": {
+                    "en": "Despite a few slow passages, it’s a novel you devour.",
+                    "de": "Trotz einiger Längen ist es ein Roman, den man verschlingt."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "malgre-longueurs",
+                    "accepted": {
+                      "answers": [
+                        "Malgré quelques longueurs",
+                        "En dépit de quelques longueurs",
+                        "Malgré certaines longueurs",
+                        "En dépit de certaines longueurs",
+                        "Malgré des longueurs",
+                        "Malgré ses quelques longueurs"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Malgré quelques longueurs admits a flaw before the positive conclusion.",
+                      "fr": "Malgré quelques longueurs admet un défaut avant la conclusion positive.",
+                      "de": "Malgré quelques longueurs räumt vor dem positiven Fazit einen Mangel ein."
+                    }
+                  },
+                  "after": ", c’est un roman qui se dévore. (longueurs)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "hugo",
+                  "before": "Et la fin ? Moi, elle m’a déçu.",
+                  "translation": {
+                    "en": "And the end? It disappointed me.",
+                    "de": "Und das Ende? Mich hat es enttäuscht."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "ines",
+                  "before": "Moi aussi. Trop de questions restent sans réponse :",
+                  "translation": {
+                    "en": "Me too. Too many questions remain unanswered: it leaves you unsatisfied.",
+                    "de": "Mich auch. Zu viele Fragen bleiben offen: Man bleibt unbefriedigt zurück."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "sur-sa-faim",
+                    "accepted": {
+                      "answers": [
+                        "on reste sur sa faim",
+                        "on reste sur notre faim",
+                        "on reste un peu sur sa faim",
+                        "on reste un peu sur notre faim"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "On reste sur sa faim: the end does not give all she expected.",
+                      "fr": "On reste sur sa faim : la fin ne donne pas tout ce qu’elle attendait.",
+                      "de": "On reste sur sa faim: Das Ende bietet nicht alles, was sie erwartet hat."
+                    }
+                  },
+                  "after": ". (on, faim)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "hugo",
+                  "before": "Alors, tu ne le recommanderais pas à ton frère ?",
+                  "translation": {
+                    "en": "So you wouldn’t recommend it to your brother?",
+                    "de": "Dann würdest du ihn deinem Bruder nicht empfehlen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "ines",
+                  "before": "Si. Il a ses défauts, mais",
+                  "translation": {
+                    "en": "Yes, I would. It has its flaws, but it’s still worth a look.",
+                    "de": "Doch. Er hat seine Schwächen, aber es lohnt sich trotzdem."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "le-detour",
+                    "accepted": {
+                      "answers": [
+                        "ça vaut quand même le détour",
+                        "ça vaut tout de même le détour",
+                        "ça vaut malgré tout le détour",
+                        "ça vaut le détour quand même",
+                        "ça vaut le détour malgré tout",
+                        "ça vaut le détour tout de même",
+                        "ça vaut toujours le détour",
+                        "ça vaut le détour"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Ça vaut quand même le détour recommends the novel despite its flaws.",
+                      "fr": "Ça vaut quand même le détour recommande le roman en dépit de ses défauts.",
+                      "de": "Ça vaut quand même le détour empfiehlt den Roman trotz seiner Schwächen."
+                    }
+                  },
+                  "after": ". (ça, détour)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "hugo",
+                  "before": "Entièrement d’accord. Je te prête le suivant ?",
+                  "translation": {
+                    "en": "I completely agree. Shall I lend you the next one?",
+                    "de": "Ganz meine Meinung. Soll ich dir den nächsten leihen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "ines",
+                  "before": "Avec plaisir !",
+                  "translation": { "en": "I’d love that!", "de": "Sehr gern!" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

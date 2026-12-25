@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "id": "de-advice-sollte",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Sollte und könnte: Rat und Vorschlag",
+  "objective": {
+    "en": "Give advice with sollte, make suggestions with könnte, and tell advice apart from an obligation with müssen.",
+    "fr": "Donner un conseil avec sollte, faire une proposition avec könnte et distinguer le conseil de l’obligation avec müssen.",
+    "de": "Mit sollte einen Rat und mit könnte einen Vorschlag geben und den Rat von einer Pflicht mit müssen unterscheiden."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:06:24.202Z",
+    "inputHashes": { "outline": "00e28bff7f9c9e246931754750c1dbeb8eac6e7e64fb1b6722f2d2d6e3428a8e" }
+  },
+  "kind": "grammar",
+  "topic": "verb_usage",
+  "scopeBoundaries": {
+    "en": "Covers sollte for advice, könnte for suggestions and the contrast between sollte and müssen in the present. Leaves out müsste, past forms and assumptions with modal verbs.",
+    "fr": "Couvre sollte pour le conseil, könnte pour la proposition et le contraste entre sollte et müssen au présent. Exclut müsste, les formes du passé et les suppositions avec les verbes modaux.",
+    "de": "Behandelt sollte für den Rat, könnte für den Vorschlag und den Kontrast zwischen sollte und müssen im Präsens. Nicht behandelt werden müsste, Vergangenheitsformen und Vermutungen mit Modalverben."
+  },
+  "prerequisites": [
+    {
+      "en": "The present tense of müssen and sollen",
+      "fr": "Le présent de müssen et de sollen",
+      "de": "Das Präsens von müssen und sollen"
+    },
+    {
+      "en": "The forms of könnte in polite requests",
+      "fr": "Les formes de könnte dans les demandes polies",
+      "de": "Die Formen von könnte in höflichen Bitten"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-sollte-forms",
+      "summary": {
+        "en": "Forms of sollte: ich sollte, du solltest, er/sie/man sollte, wir sollten, ihr solltet, sie/Sie sollten.",
+        "fr": "Formes de sollte : ich sollte, du solltest, er/sie/man sollte, wir sollten, ihr solltet, sie/Sie sollten.",
+        "de": "Formen von sollte: ich sollte, du solltest, er/sie/man sollte, wir sollten, ihr solltet, sie/Sie sollten."
+      }
+    },
+    {
+      "id": "rule-sollte-advice",
+      "summary": {
+        "en": "sollte with an infinitive at the end of the sentence gives advice.",
+        "fr": "sollte avec un infinitif à la fin de la phrase donne un conseil.",
+        "de": "sollte mit einem Infinitiv am Satzende gibt einen Rat."
+      }
+    },
+    {
+      "id": "rule-koennte-suggestion",
+      "summary": {
+        "en": "könnte with an infinitive at the end of the sentence makes a suggestion.",
+        "fr": "könnte avec un infinitif à la fin de la phrase fait une proposition.",
+        "de": "könnte mit einem Infinitiv am Satzende macht einen Vorschlag."
+      }
+    },
+    {
+      "id": "rule-advice-obligation",
+      "summary": {
+        "en": "sollte is advice: the other person decides. müssen is an obligation or a necessity.",
+        "fr": "sollte est un conseil : l’autre personne décide. müssen exprime une obligation ou une nécessité.",
+        "de": "sollte ist ein Rat: Die andere Person entscheidet. müssen ist eine Pflicht oder eine Notwendigkeit."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-sollte",
+      "title": {
+        "en": "Giving advice with sollte",
+        "fr": "Donner un conseil avec sollte",
+        "de": "Einen Rat geben mit sollte"
+      },
+      "ruleIds": ["rule-sollte-forms", "rule-sollte-advice"],
+      "explanationPlan": {
+        "en": "Show the forms of sollte and the infinitive at the end. Contrast sollte (my advice) with soll (someone else's instruction).",
+        "fr": "Montrer les formes de sollte et l’infinitif à la fin. Opposer sollte (mon conseil) à soll (la consigne d’une autre personne).",
+        "de": "Die Formen von sollte und den Infinitiv am Ende zeigen. sollte (mein Rat) von soll (Anweisung einer anderen Person) abgrenzen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Du solltest früh ins Bett gehen.",
+          "translation": { "en": "You should go to bed early.", "fr": "Tu devrais te coucher tôt." }
+        },
+        {
+          "text": "Er sollte mehr Obst essen.",
+          "translation": {
+            "en": "He should eat more fruit.",
+            "fr": "Il devrait manger plus de fruits."
+          }
+        },
+        {
+          "text": "Sie sollten eine Jacke mitnehmen, Frau Berger.",
+          "translation": {
+            "en": "You should take a jacket with you, Ms Berger.",
+            "fr": "Vous devriez emporter une veste, Madame Berger."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "ich and er/sie have the same form: ich sollte, er sollte, without -t at the end.",
+          "fr": "ich et er/sie ont la même forme : ich sollte, er sollte, sans -t à la fin.",
+          "de": "ich und er/sie haben die gleiche Form: ich sollte, er sollte, ohne -t am Ende."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-sollte-forms",
+          "type": "grammar_pronoun_form_typing",
+          "itemCount": 2,
+          "ruleIds": ["rule-sollte-forms"],
+          "estimatedDurationS": 72
+        },
+        {
+          "id": "ex-sollte-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-sollte-forms", "rule-sollte-advice"],
+          "estimatedDurationS": 36
+        },
+        {
+          "id": "ex-sollte-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-sollte-advice"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-koennte",
+      "title": {
+        "en": "Making suggestions with könnte",
+        "fr": "Faire une proposition avec könnte",
+        "de": "Einen Vorschlag machen mit könnte"
+      },
+      "ruleIds": ["rule-koennte-suggestion"],
+      "explanationPlan": {
+        "en": "Present könnte, known from polite requests, as a way to offer an idea. Show the forms again and the infinitive at the end.",
+        "fr": "Présenter könnte, connu des demandes polies, comme un moyen de proposer une idée. Revoir les formes et l’infinitif à la fin.",
+        "de": "könnte, bekannt aus höflichen Bitten, als Mittel für eine Idee vorstellen. Die Formen und den Infinitiv am Ende wiederholen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Wir könnten am Sonntag wandern.",
+          "translation": {
+            "en": "We could go hiking on Sunday.",
+            "fr": "Nous pourrions faire une randonnée dimanche."
+          }
+        },
+        {
+          "text": "Du könntest Tim eine Nachricht schreiben.",
+          "translation": {
+            "en": "You could write Tim a message.",
+            "fr": "Tu pourrais écrire un message à Tim."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The second verb stays in the infinitive: wir könnten wandern.",
+          "fr": "Le deuxième verbe reste à l’infinitif : wir könnten wandern.",
+          "de": "Das zweite Verb bleibt im Infinitiv: wir könnten wandern."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-koennte-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-koennte-suggestion"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-koennte-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-koennte-suggestion"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-koennte-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-koennte-suggestion"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-muessen",
+      "title": {
+        "en": "Advice or obligation: sollte or müssen?",
+        "fr": "Conseil ou obligation : sollte ou müssen ?",
+        "de": "Rat oder Pflicht: sollte oder müssen?"
+      },
+      "ruleIds": ["rule-advice-obligation"],
+      "explanationPlan": {
+        "en": "Contrast sollte (advice, you decide) with müssen (obligation or necessity). Show that gehen can be left out in Sie müssen zum Arzt.",
+        "fr": "Opposer sollte (conseil, tu décides) à müssen (obligation ou nécessité). Montrer que gehen peut être omis dans Sie müssen zum Arzt.",
+        "de": "sollte (Rat, du entscheidest) und müssen (Pflicht oder Notwendigkeit) gegenüberstellen. Zeigen, dass gehen in Sie müssen zum Arzt fehlen kann."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "Du solltest einen Tee trinken.",
+          "translation": { "en": "You should drink some tea.", "fr": "Tu devrais boire un thé." }
+        },
+        {
+          "text": "Sie müssen zum Arzt.",
+          "translation": {
+            "en": "You must go to the doctor.",
+            "fr": "Vous devez aller chez le médecin."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Du solltest nicht kommen advises against it. Du musst nicht kommen means that it is not necessary.",
+          "fr": "Du solltest nicht kommen déconseille de venir. Du musst nicht kommen signifie que ce n’est pas nécessaire.",
+          "de": "Du solltest nicht kommen rät davon ab. Du musst nicht kommen heißt: Es ist nicht nötig."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-muessen-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-advice-obligation"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-muessen-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-advice-obligation"],
+          "estimatedDurationS": 54
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-sollte-forms", "rule-sollte-advice", "rule-koennte-suggestion"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-sollte-advice", "rule-koennte-suggestion"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-contrast",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-advice-obligation"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

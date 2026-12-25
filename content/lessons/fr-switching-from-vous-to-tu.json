@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-switching-from-vous-to-tu",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Passer du vous au tu",
+  "objective": {
+    "en": "Suggest switching to tu at the right moment, accept or decline politely, and recognise when vous is still expected.",
+    "fr": "Proposer de se tutoyer au bon moment, accepter ou refuser avec tact, et comprendre quand le vouvoiement reste de mise.",
+    "de": "Im richtigen Moment das Du anbieten, es annehmen oder höflich ablehnen und erkennen, wann das Sie angebracht bleibt."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:08:09.694Z",
+    "inputHashes": {
+      "outline": "ce3ee247a21dd6e5b274d9557acdb236f45c17ec36ba28a1674c8500dc3c2d02",
+      "brief": "fddb9649403654a6a2ab62811cd129a95fdf40f2604b8dd33b16ddc8935f78d0"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["interlocuteur", "superieur", "marque-de-respect", "maladresse"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "on-peut-se-tutoyer",
+                "on-se-dit-tu",
+                "vous-pouvez-me-tutoyer",
+                "je-nosais-pas",
+                "je-prefere-vous",
+                "jai-du-mal",
+                "reste-de-mise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "collegue",
+                  "text": "Bonjour, vous êtes la nouvelle graphiste ? Julien, du service commercial.",
+                  "translation": {
+                    "en": "Hello, are you the new graphic designer? I’m Julien, from the sales department.",
+                    "de": "Guten Tag, sind Sie die neue Grafikerin? Julien, aus der Vertriebsabteilung."
+                  },
+                  "note": {
+                    "en": "First meeting: he gives his first name but starts with vous.",
+                    "fr": "Première rencontre : il donne son prénom, mais commence par le vous.",
+                    "de": "Erste Begegnung: Er nennt seinen Vornamen, beginnt aber mit vous."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "nouvelle",
+                  "text": "Oui, bonjour ! Sophie. Vous travaillez ici depuis longtemps ?",
+                  "translation": {
+                    "en": "Yes, hello! I’m Sophie. Have you been working here long?",
+                    "de": "Ja, guten Tag! Sophie. Arbeiten Sie schon lange hier?"
+                  },
+                  "note": {
+                    "en": "She answers with vous too: first names and vous go together well.",
+                    "fr": "Elle répond aussi avec vous : le prénom et le vous vont bien ensemble.",
+                    "de": "Auch sie antwortet mit vous: Vorname und vous passen gut zusammen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "collegue",
+                  "text": "Depuis six ans. Vous savez, vous pouvez me tutoyer.",
+                  "translation": {
+                    "en": "For six years. You know, you can say tu to me.",
+                    "de": "Seit sechs Jahren. Wissen Sie, Sie können mich duzen."
+                  },
+                  "note": {
+                    "en": "He has been there longer, so it is natural for him to offer.",
+                    "fr": "Il est là depuis plus longtemps : il est naturel qu’il le propose.",
+                    "de": "Er ist schon länger da, also ist es natürlich, dass er es anbietet."
+                  },
+                  "expressionIds": ["vous-pouvez-me-tutoyer"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "nouvelle",
+                  "text": "C’est gentil, mais j’ai du mal à vous tutoyer dès le premier jour.",
+                  "translation": {
+                    "en": "That’s kind, but I find it hard to say tu to you on the very first day.",
+                    "de": "Das ist nett, aber es fällt mir schwer, Sie gleich am ersten Tag zu duzen."
+                  },
+                  "note": {
+                    "en": "She thanks him first, then explains: the refusal stays friendly.",
+                    "fr": "Elle remercie d’abord, puis explique : le refus reste aimable.",
+                    "de": "Sie bedankt sich zuerst und erklärt es dann: Die Ablehnung bleibt freundlich."
+                  },
+                  "expressionIds": ["jai-du-mal"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "collegue",
+                  "text": "Je comprends, rien ne presse. On y va ? La réunion commence.",
+                  "translation": {
+                    "en": "I understand, there’s no hurry. Shall we go? The meeting is starting.",
+                    "de": "Ich verstehe, es eilt nicht. Gehen wir? Die Besprechung fängt an."
+                  },
+                  "note": {
+                    "en": "He does not insist: that is the tactful reaction.",
+                    "fr": "Il n’insiste pas : c’est la réaction pleine de tact.",
+                    "de": "Er drängt nicht: Das ist die taktvolle Reaktion."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "nouvelle",
+                  "text": "Eh bien, quelle réunion ! Après ça, on se dit tu ?",
+                  "translation": {
+                    "en": "Well, what a meeting! After that, shall we say tu?",
+                    "de": "Na, das war eine Besprechung! Sagen wir danach Du zueinander?"
+                  },
+                  "note": {
+                    "en": "After the meeting: a shared experience is a good moment to switch.",
+                    "fr": "Après la réunion : une expérience partagée est un bon moment pour changer.",
+                    "de": "Nach der Besprechung: Ein gemeinsames Erlebnis ist ein guter Moment für den Wechsel."
+                  },
+                  "expressionIds": ["on-se-dit-tu"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "collegue",
+                  "text": "Avec plaisir ! Je n’osais pas vous le proposer une deuxième fois.",
+                  "translation": {
+                    "en": "With pleasure! I didn’t dare suggest it to you a second time.",
+                    "de": "Gern! Ich habe mich nicht getraut, es Ihnen ein zweites Mal vorzuschlagen."
+                  },
+                  "note": {
+                    "en": "One last vous. Once you say tu, it becomes te le proposer.",
+                    "fr": "Un dernier vous. Une fois passé au tu, on dit te le proposer.",
+                    "de": "Ein letztes vous. Nach dem Wechsel zum Du heißt es te le proposer."
+                  },
+                  "expressionIds": ["je-nosais-pas"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "nouvelle",
+                  "text": "Super ! Et dans l’équipe, on peut se tutoyer ?",
+                  "translation": {
+                    "en": "Great! And within the team, can we say tu to each other?",
+                    "de": "Super! Und im Team, können wir uns da duzen?"
+                  },
+                  "note": {
+                    "en": "Here she uses the expression to ask about the custom in the team.",
+                    "fr": "Ici, elle emploie l’expression pour se renseigner sur l’usage dans l’équipe.",
+                    "de": "Hier fragt sie mit dem Ausdruck nach dem Brauch im Team."
+                  },
+                  "expressionIds": ["on-peut-se-tutoyer"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "collegue",
+                  "text": "Oui, sans problème. Mais avec la directrice, le vouvoiement reste de mise.",
+                  "translation": {
+                    "en": "Yes, no problem. But with the director, vous is still expected.",
+                    "de": "Ja, kein Problem. Aber bei der Direktorin ist das Siezen weiterhin angebracht."
+                  },
+                  "note": {
+                    "en": "The same workplace can mix tu and vous, depending on the person.",
+                    "fr": "Dans une même entreprise, tu et vous peuvent coexister selon les personnes.",
+                    "de": "Im selben Betrieb können tu und vous je nach Person nebeneinander bestehen."
+                  },
+                  "expressionIds": ["reste-de-mise"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "nouvelle",
+                  "text": "D’accord. Et nous deux, devant les clients ?",
+                  "translation": {
+                    "en": "All right. And the two of us, in front of customers?",
+                    "de": "In Ordnung. Und wir zwei, vor den Kunden?"
+                  },
+                  "note": {
+                    "en": "A good question: the setting can change the choice.",
+                    "fr": "Bonne question : le contexte peut changer le choix.",
+                    "de": "Eine gute Frage: Der Rahmen kann die Wahl verändern."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "collegue",
+                  "text": "Là, je préfère qu’on se vouvoie, ça fait plus professionnel.",
+                  "translation": {
+                    "en": "In that case, I’d rather we said vous to each other, it looks more professional.",
+                    "de": "Da ist es mir lieber, wenn wir uns siezen, das wirkt professioneller."
+                  },
+                  "note": {
+                    "en": "Some colleagues say tu in private and vous in front of customers.",
+                    "fr": "Certains collègues se disent tu en privé et vous devant les clients.",
+                    "de": "Manche Kollegen duzen sich privat und siezen sich vor Kunden."
+                  },
+                  "expressionIds": ["je-prefere-vous"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "nouvelle",
+                  "text": "C’est noté. Merci, Julien, tu m’évites une maladresse !",
+                  "translation": {
+                    "en": "Got it. Thanks, Julien, you’re saving me from a blunder!",
+                    "de": "Alles klar. Danke, Julien, du ersparst mir eine Ungeschicklichkeit!"
+                  },
+                  "note": {
+                    "en": "Tu m’évites: the switch is made.",
+                    "fr": "Tu m’évites : le passage au tu est fait.",
+                    "de": "Tu m’évites: Der Wechsel zum Du ist vollzogen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "on-peut-se-tutoyer",
+                  "answerExplanation": {
+                    "en": "Se tutoyer means to say tu to each other; on peut asks if it is all right.",
+                    "fr": "Se tutoyer, c’est se dire tu ; on peut demande si l’autre est d’accord.",
+                    "de": "Se tutoyer heißt sich duzen; on peut fragt, ob es in Ordnung ist."
+                  }
+                },
+                {
+                  "id": "on-se-dit-tu",
+                  "answerExplanation": {
+                    "en": "Literally “we say tu to each other?”: a relaxed suggestion.",
+                    "fr": "Se dire tu, au présent, avec une intonation de question : une proposition décontractée.",
+                    "de": "Wörtlich „wir sagen uns Du?“: ein lockerer Vorschlag."
+                  }
+                },
+                {
+                  "id": "vous-pouvez-me-tutoyer",
+                  "answerExplanation": {
+                    "en": "Me shows who may be addressed with tu: the speaker.",
+                    "fr": "Me indique à qui l’on peut dire tu : à la personne qui parle.",
+                    "de": "Me zeigt, wen man duzen darf: die sprechende Person."
+                  }
+                },
+                {
+                  "id": "je-nosais-pas",
+                  "answerExplanation": {
+                    "en": "Oser means to dare; le stands for the suggestion.",
+                    "fr": "Oser, c’est avoir le courage de faire quelque chose ; le reprend la proposition.",
+                    "de": "Oser heißt sich trauen; le steht für den Vorschlag."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-prefere-vous",
+                  "answerExplanation": {
+                    "en": "Se vouvoyer means to say vous to each other: a polite refusal of tu.",
+                    "fr": "Se vouvoyer, c’est se dire vous : un refus poli du tu.",
+                    "de": "Se vouvoyer heißt sich siezen: eine höfliche Ablehnung des Du."
+                  }
+                },
+                {
+                  "id": "jai-du-mal",
+                  "answerExplanation": {
+                    "en": "Avoir du mal à + infinitive means to find something hard.",
+                    "fr": "Avoir du mal à + infinitif, c’est trouver quelque chose difficile.",
+                    "de": "Avoir du mal à + Infinitiv heißt, dass einem etwas schwerfällt."
+                  }
+                },
+                {
+                  "id": "reste-de-mise",
+                  "answerExplanation": {
+                    "en": "Être de mise means to be appropriate; reste says it has not changed.",
+                    "fr": "Être de mise, c’est être approprié ; reste indique que cela n’a pas changé.",
+                    "de": "Être de mise heißt angebracht sein; reste zeigt, dass sich daran nichts geändert hat."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "interlocuteur",
+                  "answerExplanation": {
+                    "en": "Un interlocuteur is the person you are speaking with.",
+                    "fr": "Un interlocuteur est la personne avec qui tu parles.",
+                    "de": "Un interlocuteur ist die Person, mit der du sprichst."
+                  }
+                },
+                {
+                  "id": "superieur",
+                  "answerExplanation": {
+                    "en": "Un supérieur is above you in the hierarchy.",
+                    "fr": "Un supérieur est au-dessus de toi dans la hiérarchie.",
+                    "de": "Un supérieur steht in der Hierarchie über dir."
+                  }
+                },
+                {
+                  "id": "marque-de-respect",
+                  "answerExplanation": {
+                    "en": "Une marque de respect is a sign that shows respect.",
+                    "fr": "Une marque de respect est un signe qui montre du respect.",
+                    "de": "Une marque de respect ist ein Zeichen, das Respekt ausdrückt."
+                  }
+                },
+                {
+                  "id": "maladresse",
+                  "answerExplanation": {
+                    "en": "Une maladresse is an act or remark lacking skill or tact.",
+                    "fr": "Une maladresse est un geste ou une parole sans adresse ou sans tact.",
+                    "de": "Une maladresse ist eine Handlung oder Bemerkung ohne Geschick oder Takt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["interlocuteur", "superieur", "marque-de-respect", "maladresse"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "on-peut-se-tutoyer",
+              "context": {
+                "roleId": "collegue",
+                "text": "Voilà deux semaines que nous travaillons ensemble, et nous nous entendons bien."
+              },
+              "roleId": "nouvelle",
+              "before": "C’est vrai !",
+              "after": "Le « vous » me paraît trop distant entre nous.",
+              "choiceExpressionIds": [
+                "on-peut-se-tutoyer",
+                "je-prefere-vous",
+                "jai-du-mal",
+                "reste-de-mise"
+              ],
+              "answerExplanation": {
+                "en": "She finds vous too distant, so she suggests tu. The other three all argue for keeping vous.",
+                "fr": "Elle trouve le vous trop distant, donc elle propose le tu. Les trois autres vont dans le sens du vous.",
+                "de": "Sie findet vous zu distanziert, also schlägt sie das Du vor. Die drei anderen sprechen für das Sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "on-se-dit-tu",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "On a presque le même âge et on déjeune ensemble tous les jours."
+              },
+              "roleId": "collegue",
+              "before": "Justement, ce « vous » devient ridicule.",
+              "after": "",
+              "choiceExpressionIds": [
+                "reste-de-mise",
+                "on-se-dit-tu",
+                "je-prefere-vous",
+                "jai-du-mal"
+              ],
+              "answerExplanation": {
+                "en": "If vous has become ridiculous, the logical next step is to suggest tu.",
+                "fr": "Si le vous devient ridicule, la suite logique est de proposer le tu.",
+                "de": "Wenn das Sie lächerlich wird, schlägt man logischerweise das Du vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "vous-pouvez-me-tutoyer",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "Excusez-moi, je ne sais pas si je dois vous dire « tu » ou « vous »."
+              },
+              "roleId": "collegue",
+              "before": "",
+              "after": "sans problème, le « vous » me vieillit.",
+              "choiceExpressionIds": [
+                "je-prefere-vous",
+                "jai-du-mal",
+                "vous-pouvez-me-tutoyer",
+                "reste-de-mise"
+              ],
+              "answerExplanation": {
+                "en": "Vous makes him feel old, so he allows her to say tu.",
+                "fr": "Le vous le vieillit, donc il l’autorise à lui dire tu.",
+                "de": "Das Sie lässt ihn alt wirken, also erlaubt er ihr, ihn zu duzen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "je-nosais-pas",
+              "context": { "roleId": "collegue", "text": "Et si on se tutoyait ?" },
+              "roleId": "nouvelle",
+              "before": "Oh oui, volontiers !",
+              "after": "moi-même.",
+              "choiceExpressionIds": [
+                "je-nosais-pas",
+                "je-prefere-vous",
+                "vous-pouvez-me-tutoyer",
+                "jai-du-mal"
+              ],
+              "answerExplanation": {
+                "en": "She accepts gladly and admits she had not dared to suggest it herself.",
+                "fr": "Elle accepte avec joie et avoue qu’elle n’osait pas le proposer elle-même.",
+                "de": "Sie nimmt gern an und gibt zu, dass sie sich nicht getraut hat, es selbst vorzuschlagen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "je-prefere-vous",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "On pourrait se tutoyer pendant la présentation ?"
+              },
+              "roleId": "collegue",
+              "before": "Franchement, non.",
+              "after": "devant les clients.",
+              "choiceExpressionIds": [
+                "on-peut-se-tutoyer",
+                "vous-pouvez-me-tutoyer",
+                "on-se-dit-tu",
+                "je-prefere-vous"
+              ],
+              "answerExplanation": {
+                "en": "After non, he asks to keep vous. The other three would all bring in tu.",
+                "fr": "Après non, il demande de garder le vous. Les trois autres introduiraient le tu.",
+                "de": "Nach non bittet er darum, beim Sie zu bleiben. Die drei anderen würden das Du einführen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "jai-du-mal",
+              "context": {
+                "roleId": "collegue",
+                "text": "Tu me dis encore « vous » ! On avait pourtant décidé de se tutoyer."
+              },
+              "roleId": "nouvelle",
+              "before": "Désolée, c’est l’habitude.",
+              "after": "après tant d’années de « vous ».",
+              "choiceExpressionIds": [
+                "on-se-dit-tu",
+                "jai-du-mal",
+                "on-peut-se-tutoyer",
+                "vous-pouvez-me-tutoyer"
+              ],
+              "answerExplanation": {
+                "en": "The switch is already agreed: she explains why it is hard for her.",
+                "fr": "Le tutoiement est déjà décidé : elle explique pourquoi c’est difficile pour elle.",
+                "de": "Das Du ist schon beschlossen: Sie erklärt, warum es ihr schwerfällt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "reste-de-mise",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "Je peux tutoyer la présidente du groupe quand elle viendra ?"
+              },
+              "roleId": "collegue",
+              "before": "Surtout pas !",
+              "after": "avec la direction.",
+              "choiceExpressionIds": [
+                "vous-pouvez-me-tutoyer",
+                "on-peut-se-tutoyer",
+                "reste-de-mise",
+                "je-nosais-pas"
+              ],
+              "answerExplanation": {
+                "en": "Surtout pas rules out tu: with senior management, vous is still expected here.",
+                "fr": "Surtout pas exclut le tu : ici, avec la direction, le vous reste la règle.",
+                "de": "Surtout pas schließt das Du aus: Bei der Geschäftsleitung bleibt hier das Sie angebracht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "on-peut-se-tutoyer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Après tous ces cafés," },
+                { "tokenId": "t2", "text": "on" },
+                { "tokenId": "t3", "text": "peut" },
+                { "tokenId": "t4", "text": "se" },
+                { "tokenId": "t5", "text": "tutoyer ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Se stands just before the infinitive: on peut se tutoyer.",
+                "fr": "Se se place juste devant l’infinitif : on peut se tutoyer.",
+                "de": "Se steht direkt vor dem Infinitiv: on peut se tutoyer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "on-se-dit-tu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entre voisins," },
+                { "tokenId": "t2", "text": "on" },
+                { "tokenId": "t3", "text": "se" },
+                { "tokenId": "t4", "text": "dit" },
+                { "tokenId": "t5", "text": "tu ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Se comes before the verb, and tu, the word that is said, comes after it.",
+                "fr": "Se vient avant le verbe, et tu, le mot que l’on dit, vient après.",
+                "de": "Se steht vor dem Verb, und tu, das gesagte Wort, danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "vous-pouvez-me-tutoyer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "pouvez" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "tutoyer," },
+                { "tokenId": "t5", "text": "je ne mords" },
+                { "tokenId": "t6", "text": "pas." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Me goes before the infinitive tutoyer. Je ne mords pas (I don’t bite) adds a touch of humour.",
+                "fr": "Me se place devant l’infinitif tutoyer. Je ne mords pas ajoute une touche d’humour.",
+                "de": "Me steht vor dem Infinitiv tutoyer. Je ne mords pas (ich beiße nicht) bringt etwas Humor hinein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "je-nosais-pas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Merci," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "n’osais" },
+                { "tokenId": "t4", "text": "pas" },
+                { "tokenId": "t5", "text": "vous" },
+                { "tokenId": "t6", "text": "le" },
+                { "tokenId": "t7", "text": "proposer." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Two pronouns before the infinitive: vous, then le.",
+                "fr": "Deux pronoms devant l’infinitif : vous, puis le.",
+                "de": "Zwei Pronomen vor dem Infinitiv: erst vous, dann le."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "je-prefere-vous",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pendant l’entretien," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "préfère" },
+                { "tokenId": "t4", "text": "qu’on" },
+                { "tokenId": "t5", "text": "se" },
+                { "tokenId": "t6", "text": "vouvoie." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Je préfère que opens a second clause with its own subject, on.",
+                "fr": "Je préfère que ouvre une deuxième proposition avec son propre sujet, on.",
+                "de": "Je préfère que leitet einen zweiten Satz mit eigenem Subjekt ein: on."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "jai-du-mal",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pardon," },
+                { "tokenId": "t2", "text": "j’ai" },
+                { "tokenId": "t3", "text": "du mal" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "vous" },
+                { "tokenId": "t6", "text": "tutoyer." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Avoir du mal à + infinitive, with vous just before the infinitive.",
+                "fr": "Avoir du mal à + infinitif, avec vous juste devant l’infinitif.",
+                "de": "Avoir du mal à + Infinitiv, mit vous direkt vor dem Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "reste-de-mise",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Avec les clients," },
+                { "tokenId": "t2", "text": "le" },
+                { "tokenId": "t3", "text": "vouvoiement" },
+                { "tokenId": "t4", "text": "reste" },
+                { "tokenId": "t5", "text": "de" },
+                { "tokenId": "t6", "text": "mise." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The setting comes first, then the subject and the fixed phrase rester de mise.",
+                "fr": "Le contexte d’abord, puis le sujet et la locution rester de mise.",
+                "de": "Zuerst der Rahmen, dann das Subjekt und die feste Wendung rester de mise."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "on-peut-se-tutoyer",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "Ça fait un mois qu’on se dit « vous », c’est un peu froid, non ?"
+              },
+              "roleId": "collegue",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Oui, je préfère qu’on se vouvoie, c’est plus chaleureux."
+                },
+                { "optionId": "o2", "text": "Vous avez raison. On peut se tutoyer ?" },
+                { "optionId": "o3", "text": "Tant mieux, nous ne nous sommes jamais parlé." },
+                { "optionId": "o4", "text": "Non, je ne tutoie pas ma boulangère." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He agrees that vous is cold and suggests tu.",
+                "fr": "Il reconnaît que le vous est froid et propose le tu.",
+                "de": "Er stimmt zu, dass das Sie kühl wirkt, und schlägt das Du vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "on-se-dit-tu",
+              "context": {
+                "roleId": "collegue",
+                "text": "On a le même âge et on partage le même bureau."
+              },
+              "roleId": "nouvelle",
+              "options": [
+                { "optionId": "o1", "text": "Alors, vous êtes bien plus âgé que moi." },
+                { "optionId": "o2", "text": "Alors, on ne se croise jamais." },
+                { "optionId": "o3", "text": "Alors, vous travaillez dans un autre bâtiment." },
+                { "optionId": "o4", "text": "Alors, on se dit tu ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Same age, same office: good reasons to suggest tu. The other replies contradict what he says.",
+                "fr": "Même âge, même bureau : de bonnes raisons de proposer le tu. Les autres réponses contredisent ce qu’il dit.",
+                "de": "Gleiches Alter, gleiches Büro: gute Gründe für das Du. Die anderen Antworten widersprechen dem, was er sagt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "vous-pouvez-me-tutoyer",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "Je dois vous dire « vous », puisque vous dirigez le projet ?"
+              },
+              "roleId": "collegue",
+              "options": [
+                { "optionId": "o1", "text": "Pas du tout, vous pouvez me tutoyer." },
+                { "optionId": "o2", "text": "Pas du tout, le vouvoiement est obligatoire." },
+                { "optionId": "o3", "text": "Oui, tutoyez-moi, c’est la règle." },
+                { "optionId": "o4", "text": "Pas du tout, je tiens à ce que vous me vouvoyiez." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Pas du tout means she need not say vous, so tu is allowed. The other replies contradict themselves.",
+                "fr": "Pas du tout veut dire que le vous n’est pas nécessaire, donc le tu est permis. Les autres réponses se contredisent.",
+                "de": "Pas du tout heißt, dass vous nicht nötig ist, also ist das Du erlaubt. Die anderen Antworten widersprechen sich selbst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "je-nosais-pas",
+              "context": { "roleId": "collegue", "text": "Ça vous dirait qu’on se tutoie ?" },
+              "roleId": "nouvelle",
+              "options": [
+                { "optionId": "o1", "text": "Avec plaisir ! Continuons à nous vouvoyer." },
+                { "optionId": "o2", "text": "Non merci, tutoyons-nous dès maintenant." },
+                { "optionId": "o3", "text": "Avec plaisir ! Je n’osais pas vous le proposer." },
+                { "optionId": "o4", "text": "Volontiers, je tiens à garder le « vous »." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She accepts and says she wanted it too. The other replies contradict themselves.",
+                "fr": "Elle accepte et dit qu’elle en avait envie aussi. Les autres réponses se contredisent.",
+                "de": "Sie nimmt an und sagt, dass sie es auch wollte. Die anderen Antworten widersprechen sich selbst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "je-prefere-vous",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "On peut se tutoyer pendant l’entretien avec le candidat ?"
+              },
+              "roleId": "collegue",
+              "options": [
+                { "optionId": "o1", "text": "Oui, le tutoiement est à éviter ce jour-là." },
+                {
+                  "optionId": "o2",
+                  "text": "Non, je préfère qu’on se vouvoie, c’est plus neutre."
+                },
+                { "optionId": "o3", "text": "Non, tutoyons-nous, c’est plus neutre." },
+                { "optionId": "o4", "text": "Oui, à condition de nous dire « vous »." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He says no and gives a reason for vous. In the other replies, yes or no does not match what follows.",
+                "fr": "Il dit non et justifie le vous. Dans les autres réponses, le oui ou le non ne va pas avec la suite.",
+                "de": "Er sagt nein und begründet das Sie. In den anderen Antworten passt das Ja oder Nein nicht zum Rest."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "jai-du-mal",
+              "context": {
+                "roleId": "collegue",
+                "text": "Tiens, vous ne me dites toujours pas « tu » ?"
+              },
+              "roleId": "nouvelle",
+              "options": [
+                { "optionId": "o1", "text": "C’est vrai, j’ai du mal à vous tutoyer." },
+                { "optionId": "o2", "text": "C’est vrai, je vous tutoie depuis le début." },
+                { "optionId": "o3", "text": "Non, le « tu » me vient tout seul." },
+                { "optionId": "o4", "text": "Si, je continue à vous vouvoyer." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She admits she still says vous and explains that tu is hard for her.",
+                "fr": "Elle reconnaît qu’elle dit encore vous et explique que le tu lui est difficile.",
+                "de": "Sie gibt zu, dass sie noch vous sagt, und erklärt, dass ihr das Du schwerfällt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "reste-de-mise",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "Dans un courrier à un client que je ne connais pas, je peux écrire « tu » ?"
+              },
+              "roleId": "collegue",
+              "options": [
+                { "optionId": "o1", "text": "Oui, un inconnu, on le vouvoie." },
+                { "optionId": "o2", "text": "Non, le « tu » est la règle avec un inconnu." },
+                { "optionId": "o3", "text": "Oui, à condition d’écrire « vous » partout." },
+                { "optionId": "o4", "text": "Non, là, le vouvoiement reste de mise." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "In a letter to an unknown customer, vous is expected. The other replies contradict themselves.",
+                "fr": "Dans un courrier à un client inconnu, le vous est attendu. Les autres réponses se contredisent.",
+                "de": "In einem Brief an einen unbekannten Kunden wird vous erwartet. Die anderen Antworten widersprechen sich selbst."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-interlocuteur",
+              "wordId": "interlocuteur",
+              "prompt": {
+                "en": "person you are talking to (int…)",
+                "de": "Gesprächspartner (int…)"
+              },
+              "accepted": { "answers": ["un interlocuteur", "une interlocutrice"] },
+              "answerExplanation": {
+                "en": "Un interlocuteur, or une interlocutrice for a woman.",
+                "fr": "Un interlocuteur, ou une interlocutrice pour une femme.",
+                "de": "Un interlocuteur oder, für eine Frau, une interlocutrice."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-superieur",
+              "wordId": "superieur",
+              "prompt": { "en": "superior at work (sup…)", "de": "Vorgesetzter (sup…)" },
+              "accepted": {
+                "answers": [
+                  "un supérieur",
+                  "une supérieure",
+                  "un supérieur hiérarchique",
+                  "une supérieure hiérarchique"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Un supérieur, or une supérieure for a woman.",
+                "fr": "Un supérieur, ou une supérieure pour une femme.",
+                "de": "Un supérieur oder, für eine Frau, une supérieure."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-marque-de-respect",
+              "wordId": "marque-de-respect",
+              "prompt": { "en": "mark of respect (mar…)", "de": "Zeichen des Respekts (mar…)" },
+              "accepted": { "answers": ["une marque de respect"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une marque de respect.",
+                "fr": "Nom féminin : une marque de respect.",
+                "de": "Feminines Nomen: une marque de respect."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-maladresse",
+              "wordId": "maladresse",
+              "prompt": {
+                "en": "blunder, tactless mistake (mal…)",
+                "de": "Ungeschicklichkeit (mal…)"
+              },
+              "accepted": { "answers": ["une maladresse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une maladresse.",
+                "fr": "Nom féminin : une maladresse.",
+                "de": "Feminines Nomen: une maladresse."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "on-peut-se-tutoyer",
+              "context": {
+                "roleId": "collegue",
+                "text": "Nous allons travailler ensemble tout l’été."
+              },
+              "roleId": "nouvelle",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dans ce cas, on" },
+                { "tokenId": "t2", "text": "peut" },
+                { "tokenId": "t3", "text": "se" },
+                { "tokenId": "t4", "text": "tutoyer ?" },
+                { "tokenId": "t5", "text": "peux" },
+                { "tokenId": "t6", "text": "tutoyez ?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "On takes peut, and pouvoir is followed by the infinitive tutoyer.",
+                "fr": "Avec on, on écrit peut, et pouvoir est suivi de l’infinitif tutoyer.",
+                "de": "Zu on gehört peut, und auf pouvoir folgt der Infinitiv tutoyer."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "je-nosais-pas",
+              "context": { "roleId": "collegue", "text": "On pourrait passer au « tu », non ?" },
+              "roleId": "nouvelle",
+              "tokens": [
+                { "tokenId": "t1", "text": "Volontiers, je" },
+                { "tokenId": "t2", "text": "n’osais pas" },
+                { "tokenId": "t3", "text": "vous le" },
+                { "tokenId": "t4", "text": "proposer !" },
+                { "tokenId": "t5", "text": "le vous" },
+                { "tokenId": "t6", "text": "proposé !" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Vous comes before le, and oser is followed by the infinitive proposer.",
+                "fr": "Vous se place avant le, et oser est suivi de l’infinitif proposer.",
+                "de": "Vous steht vor le, und auf oser folgt der Infinitiv proposer."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "jai-du-mal",
+              "context": {
+                "roleId": "collegue",
+                "text": "Pourquoi me dites-vous encore « vous » ?"
+              },
+              "roleId": "nouvelle",
+              "tokens": [
+                { "tokenId": "t1", "text": "Parce que j’ai" },
+                { "tokenId": "t2", "text": "du" },
+                { "tokenId": "t3", "text": "mal" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "vous tutoyer." },
+                { "tokenId": "t6", "text": "de" },
+                { "tokenId": "t7", "text": "le" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is avoir du mal à + infinitive.",
+                "fr": "La locution est avoir du mal à + infinitif.",
+                "de": "Die feste Wendung lautet avoir du mal à + Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "reste-de-mise",
+              "context": {
+                "roleId": "nouvelle",
+                "text": "Je peux tutoyer le maire pendant la cérémonie ?"
+              },
+              "roleId": "collegue",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non, le" },
+                { "tokenId": "t2", "text": "vouvoiement" },
+                { "tokenId": "t3", "text": "reste" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "mise." },
+                { "tokenId": "t6", "text": "tutoiement" },
+                { "tokenId": "t7", "text": "en" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Non rules out tu, so it is le vouvoiement; the fixed phrase is rester de mise.",
+                "fr": "Non exclut le tu, donc c’est le vouvoiement ; la locution est rester de mise.",
+                "de": "Non schließt das Du aus, also le vouvoiement; die feste Wendung lautet rester de mise."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 156,
+          "timeLimitS": 234,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets, in the present.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses, au présent.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern, im Präsens."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "nouvelle",
+                  "before": "Bonsoir ! Vous êtes bien du service juridique ?",
+                  "translation": {
+                    "en": "Good evening! You’re from the legal department, aren’t you?",
+                    "de": "Guten Abend! Sie sind doch aus der Rechtsabteilung, oder?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "collegue",
+                  "before": "Oui, bonsoir. Nous nous sommes croisés à la cantine.",
+                  "translation": {
+                    "en": "Yes, good evening. We bumped into each other in the canteen.",
+                    "de": "Ja, guten Abend. Wir sind uns in der Kantine begegnet."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "nouvelle",
+                  "before": "C’est vrai ! Je viens d’arriver, je ne connais pas encore les usages.",
+                  "translation": {
+                    "en": "That’s right! I’ve just started, I don’t know the customs yet.",
+                    "de": "Stimmt! Ich habe gerade erst angefangen, ich kenne die Gepflogenheiten noch nicht."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "collegue",
+                  "before": "C’est simple :",
+                  "translation": {
+                    "en": "It’s simple: you can say tu to me.",
+                    "de": "Es ist ganz einfach: Sie können mich duzen."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "vous-pouvez-me-tutoyer",
+                    "accepted": { "answers": ["vous pouvez me tutoyer"] },
+                    "answerExplanation": {
+                      "en": "He gives permission, still using vous: vous pouvez me tutoyer.",
+                      "fr": "Il donne la permission, encore avec vous : vous pouvez me tutoyer.",
+                      "de": "Er gibt die Erlaubnis, noch mit vous: vous pouvez me tutoyer."
+                    }
+                  },
+                  "after": ". (vous, pouvoir, tutoyer)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "nouvelle",
+                  "before": "Merci, mais j’attends toujours un peu avant de passer au « tu ».",
+                  "translation": {
+                    "en": "Thank you, but I always wait a little before switching to tu.",
+                    "de": "Danke, aber ich warte immer ein bisschen, bevor ich zum Du übergehe."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "collegue",
+                  "before": "Prenez votre temps. Vous restez pour le concert ?",
+                  "translation": {
+                    "en": "Take your time. Are you staying for the concert?",
+                    "de": "Lassen Sie sich Zeit. Bleiben Sie zum Konzert?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "nouvelle",
+                  "before": "Oui, j’adore ce groupe ! Allez,",
+                  "translation": {
+                    "en": "Yes, I love this band! Go on then, shall we say tu?",
+                    "de": "Ja, ich liebe diese Band! Na los, sagen wir Du zueinander?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "on-se-dit-tu",
+                    "accepted": {
+                      "answers": [
+                        "on se dit tu",
+                        "on se dit « tu »",
+                        "on se dit «tu»",
+                        "on se dit \"tu\"",
+                        "on se dit “tu”"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She changes her mind and suggests tu: on se dit tu ?",
+                      "fr": "Elle change d’avis et propose le tu : on se dit tu ?",
+                      "de": "Sie überlegt es sich anders und schlägt das Du vor: on se dit tu ?"
+                    }
+                  },
+                  "after": "? (on, se dire)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "collegue",
+                  "before": "Parfait ! Tu verras, toute l’équipe se tutoie.",
+                  "translation": {
+                    "en": "Perfect! You’ll see, the whole team says tu.",
+                    "de": "Perfekt! Du wirst sehen, das ganze Team duzt sich."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "nouvelle",
+                  "before": "Et nous deux, demain, devant la directrice ?",
+                  "translation": {
+                    "en": "And the two of us, tomorrow, in front of the director?",
+                    "de": "Und wir zwei, morgen, vor der Direktorin?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "collegue",
+                  "before": "Devant elle,",
+                  "translation": {
+                    "en": "In front of her, I’d rather we said vous to each other.",
+                    "de": "Vor ihr ist es mir lieber, wenn wir uns siezen."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "je-prefere-vous",
+                    "accepted": {
+                      "answers": ["je préfère qu’on se vouvoie", "je préfère que l’on se vouvoie"]
+                    },
+                    "answerExplanation": {
+                      "en": "Je préfère que + on + the subjunctive: je préfère qu’on se vouvoie.",
+                      "fr": "Je préfère que + on + subjonctif : je préfère qu’on se vouvoie.",
+                      "de": "Je préfère que + on + Subjonctif: je préfère qu’on se vouvoie."
+                    }
+                  },
+                  "after": ". (je, préférer que, on, se vouvoyer)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "nouvelle",
+                  "before": "Compris. Merci de m’avoir prévenue !",
+                  "translation": {
+                    "en": "Understood. Thanks for warning me!",
+                    "de": "Verstanden. Danke, dass du mich vorgewarnt hast!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "collegue",
+                  "before": "De rien. Tu viens ? Le concert commence.",
+                  "translation": {
+                    "en": "You’re welcome. Are you coming? The concert is starting.",
+                    "de": "Gern geschehen. Kommst du? Das Konzert fängt an."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

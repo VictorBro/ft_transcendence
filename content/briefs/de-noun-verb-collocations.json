@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 2,
+  "id": "de-noun-verb-collocations",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Keine Hilfe leisten, nicht zum Einsatz kommen",
+  "objective": {
+    "en": "Recognise noun-verb phrases as units in which the noun carries the meaning, and negate them correctly with kein or nicht.",
+    "fr": "Reconnaître les locutions nom-verbe comme des unités où le nom porte le sens, et les nier correctement avec kein ou nicht.",
+    "de": "Nomen-Verb-Verbindungen als Einheit erkennen, in der das Nomen die Bedeutung trägt, und sie mit kein oder nicht richtig verneinen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:47:50.763Z",
+    "inputHashes": { "outline": "596d324061437fb06cfac0a729e251287b776f4de77a47ed0ea0c0c9ecb1e79c" }
+  },
+  "kind": "grammar",
+  "topic": "verb_usage",
+  "scopeBoundaries": {
+    "en": "Covers the fixed verb, the meaning carried by the noun, kein with accusative nouns and nicht before a preposition. Leaves out passive alternatives, contrastive negation with sondern and a full list of phrases.",
+    "fr": "Couvre le verbe fixe, le sens porté par le nom, kein avec un nom à l’accusatif et nicht devant une préposition. Exclut les équivalents du passif, la négation contrastive avec sondern et une liste complète.",
+    "de": "Behandelt das feste Verb, die Bedeutung des Nomens, kein bei Nomen im Akkusativ und nicht vor einer Präposition. Ausgeschlossen sind Passiversatz, kontrastive Verneinung mit sondern und eine vollständige Liste."
+  },
+  "prerequisites": [
+    {
+      "en": "Negation with kein and nicht, and the position of nicht",
+      "fr": "La négation avec kein et nicht, et la place de nicht",
+      "de": "Verneinung mit kein und nicht und die Stellung von nicht"
+    },
+    {
+      "en": "Common noun-verb phrases such as eine Entscheidung treffen",
+      "fr": "Des locutions nom-verbe courantes comme eine Entscheidung treffen",
+      "de": "Häufige Nomen-Verb-Verbindungen wie eine Entscheidung treffen"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-unit",
+      "summary": {
+        "en": "Noun and verb form a unit: the noun carries the meaning, the verb is fixed (Hilfe leisten = helfen).",
+        "fr": "Le nom et le verbe forment une unité : le nom porte le sens, le verbe est fixe (Hilfe leisten = helfen).",
+        "de": "Nomen und Verb bilden eine Einheit: Das Nomen trägt die Bedeutung, das Verb ist fest (Hilfe leisten = helfen)."
+      }
+    },
+    {
+      "id": "rule-kein",
+      "summary": {
+        "en": "An accusative noun with no article or with ein is negated with kein: keine Hilfe leisten, keinen Antrag stellen.",
+        "fr": "Un nom à l’accusatif sans article ou avec ein se nie avec kein : keine Hilfe leisten, keinen Antrag stellen.",
+        "de": "Ein Nomen im Akkusativ ohne Artikel oder mit ein verneint man mit kein: keine Hilfe leisten, keinen Antrag stellen."
+      }
+    },
+    {
+      "id": "rule-nicht",
+      "summary": {
+        "en": "A phrase with a preposition is negated with nicht, directly before the preposition: nicht zum Einsatz kommen.",
+        "fr": "Une locution avec préposition se nie avec nicht, juste devant la préposition : nicht zum Einsatz kommen.",
+        "de": "Eine Verbindung mit Präposition verneint man mit nicht direkt vor der Präposition: nicht zum Einsatz kommen."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-unit",
+      "title": {
+        "en": "One unit: the noun carries the meaning",
+        "fr": "Une unité : le nom porte le sens",
+        "de": "Eine Einheit: Das Nomen trägt die Bedeutung"
+      },
+      "ruleIds": ["rule-unit"],
+      "explanationPlan": {
+        "en": "Show that the noun carries the meaning and the verb is fixed. Compare each phrase with a simple verb or short paraphrase. Mention the formal register.",
+        "fr": "Montrer que le nom porte le sens et que le verbe est fixe. Comparer chaque locution à un verbe simple ou à une courte paraphrase. Mentionner le registre soutenu.",
+        "de": "Zeigen, dass das Nomen die Bedeutung trägt und das Verb fest ist. Jede Verbindung mit einem einfachen Verb oder einer kurzen Umschreibung vergleichen. Den formellen Stil erwähnen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Die Feuerwehr leistet schnelle Hilfe.",
+          "translation": {
+            "en": "The fire brigade provides rapid help.",
+            "fr": "Les pompiers apportent une aide rapide."
+          }
+        },
+        {
+          "text": "Die Presse übt Kritik an dem Projekt.",
+          "translation": {
+            "en": "The press criticises the project.",
+            "fr": "La presse critique le projet."
+          }
+        },
+        {
+          "text": "Bei der Operation kommt ein Roboter zum Einsatz.",
+          "translation": {
+            "en": "A robot is used in the operation.",
+            "fr": "Un robot est utilisé pendant l’opération."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not translate the verb word for word: German says Kritik üben, not Kritik machen.",
+          "fr": "Ne traduis pas le verbe mot à mot : on dit Kritik üben, pas Kritik machen.",
+          "de": "Übersetze das Verb nicht wörtlich: Es heißt Kritik üben, nicht Kritik machen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-unit-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-unit"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-unit-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-unit"],
+          "estimatedDurationS": 72
+        }
+      ]
+    },
+    {
+      "id": "block-kein",
+      "title": {
+        "en": "Negation with kein: keine Hilfe leisten",
+        "fr": "La négation avec kein : keine Hilfe leisten",
+        "de": "Verneinung mit kein: keine Hilfe leisten"
+      },
+      "ruleIds": ["rule-kein"],
+      "explanationPlan": {
+        "en": "Accusative nouns with no article or with ein take kein, with the ending that fits the noun. Mention that Rücksicht nehmen allows both kein and nicht.",
+        "fr": "Les noms à l’accusatif sans article ou avec ein prennent kein, avec la terminaison qui convient au nom. Signaler que Rücksicht nehmen admet kein et nicht.",
+        "de": "Nomen im Akkusativ ohne Artikel oder mit ein bekommen kein mit der passenden Endung. Erwähnen, dass bei Rücksicht nehmen kein und nicht möglich sind."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Er konnte keine Hilfe leisten.",
+          "translation": {
+            "en": "He could not provide any help.",
+            "fr": "Il n’a pas pu apporter d’aide."
+          }
+        },
+        {
+          "text": "Wir haben noch keine Entscheidung getroffen.",
+          "translation": {
+            "en": "We have not made a decision yet.",
+            "fr": "Nous n’avons pas encore pris de décision."
+          }
+        },
+        {
+          "text": "Sie hat keinen Antrag gestellt.",
+          "translation": {
+            "en": "She has not made an application.",
+            "fr": "Elle n’a pas déposé de demande."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Say keine Hilfe leisten, not nicht Hilfe leisten.",
+          "fr": "On dit keine Hilfe leisten, pas nicht Hilfe leisten.",
+          "de": "Es heißt keine Hilfe leisten, nicht: nicht Hilfe leisten."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-kein-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-kein"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-kein-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-kein"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-nicht",
+      "title": {
+        "en": "Negation with nicht: nicht zum Einsatz kommen",
+        "fr": "La négation avec nicht : nicht zum Einsatz kommen",
+        "de": "Verneinung mit nicht: nicht zum Einsatz kommen"
+      },
+      "ruleIds": ["rule-nicht", "rule-kein"],
+      "explanationPlan": {
+        "en": "Phrases with a preposition take nicht directly before the preposition, in main and subordinate clauses. Contrast them with the kein group.",
+        "fr": "Les locutions avec préposition prennent nicht juste devant la préposition, dans la principale et la subordonnée. Les opposer au groupe avec kein.",
+        "de": "Verbindungen mit Präposition bekommen nicht direkt vor der Präposition, im Hauptsatz und im Nebensatz. Mit der kein-Gruppe vergleichen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Der Roboter kommt nicht zum Einsatz.",
+          "translation": { "en": "The robot is not used.", "fr": "Le robot n’est pas utilisé." }
+        },
+        {
+          "text": "Das Auto steht heute nicht zur Verfügung.",
+          "translation": {
+            "en": "The car is not available today.",
+            "fr": "La voiture n’est pas disponible aujourd’hui."
+          }
+        },
+        {
+          "text": "Es ist schade, dass das Thema nicht zur Sprache kam.",
+          "translation": {
+            "en": "It is a pity that the topic did not come up.",
+            "fr": "C’est dommage que le sujet n’ait pas été abordé."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not split the group: nicht stands before zum Einsatz, not between zum Einsatz and the verb.",
+          "fr": "Ne sépare pas le groupe : nicht se place devant zum Einsatz, pas entre zum Einsatz et le verbe.",
+          "de": "Trenne die Gruppe nicht: nicht steht vor zum Einsatz, nicht zwischen zum Einsatz und dem Verb."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-nicht-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-mix-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht", "rule-kein"],
+          "estimatedDurationS": 48
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    {
+      "infinitive": "leisten",
+      "translations": { "en": "to provide, to give (help)", "fr": "apporter, fournir (de l’aide)" }
+    },
+    {
+      "infinitive": "ergreifen",
+      "translations": { "en": "to take (measures)", "fr": "prendre (des mesures)" }
+    }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-unit",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-unit"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-negation",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-kein", "rule-nicht"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-kein", "rule-nicht"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

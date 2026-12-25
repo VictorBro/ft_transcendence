@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-regional-weather-report",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a regional weather report",
+  "objective": {
+    "en": "Read a short weather report and find the weather and the temperatures for each part of the country and each time of day.",
+    "fr": "Lire un court bulletin météo et retrouver le temps et les températures pour chaque région et chaque moment de la journée.",
+    "de": "Einen kurzen Wetterbericht lesen und Wetter und Temperaturen für jeden Landesteil und jede Tageszeit finden."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:50:03.971Z",
+    "inputHashes": {
+      "outline": "97127c284e370cb2cbec7e9f5be7e0294d5d177789915794dd2ecd2c1ef5b577",
+      "brief": "4d030e8d1aeed530202d6fb8aaefc34ef3bfc1ab89cd546770cef6beff8db9de"
+    }
+  },
+  "kind": "reading",
+  "theme": "weather",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Saturday’s weather around the country",
+      "meta": ["By Helen Ward", "Saturday 9 May"],
+      "paragraphs": [
+        "In Scotland and the north of England, the day will start cool and cloudy, with showers all morning. The rain will stop around lunchtime, and there will be sunny spells later. Highs of 14 degrees.",
+        "Wales and the west of England will have a dry, bright morning, but clouds will arrive in the afternoon. Heavy rain will reach the west coast by the evening, so take an umbrella if you are going out. Highs of 16 degrees.",
+        "The south and east will have the best weather. It will be dry and sunny all day, with light winds and highs of 18 degrees.",
+        "Tonight, the rain will move east and reach London by midnight. It will be cold in Scotland, with lows of 3 degrees."
+      ],
+      "highlights": [
+        { "keywordId": "showers", "text": "showers" },
+        { "keywordId": "sunny-spells", "text": "sunny spells" },
+        { "keywordId": "highs-of", "text": "highs of 18 degrees" },
+        { "keywordId": "the-coast", "text": "coast" },
+        { "keywordId": "reach", "text": "reach" },
+        { "keywordId": "by-the-evening", "text": "by the evening" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Ireland: weather for Sunday",
+      "meta": ["Sunday 13 September"],
+      "paragraphs": [
+        "The west will have a wet morning, with heavy rain on the coast. It will be dry by the afternoon, with highs of 14 degrees.",
+        "In Dublin and the east, the morning will be bright and dry. Showers will arrive at three o’clock, but there will be sunny spells in the evening. Highs of 17.",
+        "Tonight will be clear but cool, with lows of 6 degrees."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "showers",
+                "sunny-spells",
+                "highs-of",
+                "the-coast",
+                "reach",
+                "by-the-evening"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "showers",
+                "sunny-spells",
+                "highs-of",
+                "the-coast",
+                "reach",
+                "by-the-evening"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 110,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 90
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why did Helen Ward write this text?",
+              "options": [
+                { "optionId": "o1", "text": "To describe last week’s storm" },
+                { "optionId": "o2", "text": "To tell people about Saturday’s weather" },
+                { "optionId": "o3", "text": "To sell day trips to the coast" },
+                { "optionId": "o4", "text": "To say sorry for a wrong forecast" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says Saturday’s weather, and each paragraph says what the weather will be like.",
+                "fr": "Le titre dit Saturday’s weather, et chaque paragraphe annonce le temps avec will.",
+                "de": "Im Titel steht Saturday’s weather, und jeder Absatz sagt mit will, wie das Wetter wird."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-north",
+              "question": "What will the weather be like in Scotland on Saturday morning?",
+              "options": [
+                { "optionId": "o1", "text": "Dry and bright" },
+                { "optionId": "o2", "text": "Sunny with light winds" },
+                { "optionId": "o3", "text": "Cool with showers" },
+                { "optionId": "o4", "text": "Dry but cloudy" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The day will start cool and cloudy, with showers all morning. The sunny spells come later.",
+                "fr": "The day will start cool and cloudy, with showers all morning. Les éclaircies arrivent plus tard.",
+                "de": "The day will start cool and cloudy, with showers all morning. Die sonnigen Abschnitte kommen erst später."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-temperature",
+              "question": "What will the highest temperature be in the south and east?",
+              "options": [
+                { "optionId": "o1", "text": "3 degrees" },
+                { "optionId": "o2", "text": "14 degrees" },
+                { "optionId": "o3", "text": "16 degrees" },
+                { "optionId": "o4", "text": "18 degrees" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The south and east will have highs of 18 degrees. 14 is for the north, 16 for Wales and the west, and 3 for Scotland at night.",
+                "fr": "Le sud et l’est auront highs of 18 degrees. 14, c’est le nord, 16, le pays de Galles et l’ouest, et 3, l’Écosse la nuit.",
+                "de": "Im Süden und Osten gibt es highs of 18 degrees. 14 gilt für den Norden, 16 für Wales und den Westen und 3 für Schottland in der Nacht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-rain",
+              "question": "When will heavy rain reach the west coast?",
+              "options": [
+                { "optionId": "o1", "text": "By the evening" },
+                { "optionId": "o2", "text": "Early in the morning" },
+                { "optionId": "o3", "text": "Around lunchtime" },
+                { "optionId": "o4", "text": "After midnight" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Heavy rain will reach the west coast by the evening. Around lunchtime, the rain stops in the north.",
+                "fr": "Heavy rain will reach the west coast by the evening. Vers midi, c’est dans le nord que la pluie s’arrête.",
+                "de": "Heavy rain will reach the west coast by the evening. Gegen Mittag hört der Regen im Norden auf."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-london",
+              "statement": "It will rain in London on Saturday afternoon.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: London is in the south-east, where it will be dry and sunny all day. The rain comes at night.",
+                "fr": "Faux : Londres est dans le sud-est, où il fera dry and sunny all day. La pluie arrive la nuit.",
+                "de": "Falsch: London liegt im Südosten, und dort ist es dry and sunny all day. Der Regen kommt erst in der Nacht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "How will the weather change on Saturday? Put the events in order, from morning to night.",
+            "fr": "Comment le temps va-t-il changer samedi ? Remets les événements dans l’ordre, du matin à la nuit.",
+            "de": "Wie ändert sich das Wetter am Samstag? Bring die Ereignisse in die richtige Reihenfolge, vom Morgen bis zur Nacht."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Heavy rain will reach the west coast." },
+                { "pieceId": "p2", "text": "The rain will stop in the north." },
+                { "pieceId": "p5", "text": "The rain will reach London." },
+                { "pieceId": "p1", "text": "The day will start with showers in Scotland." },
+                { "pieceId": "p3", "text": "Clouds will arrive in Wales." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Follow the time words: all morning, around lunchtime, in the afternoon, by the evening, by midnight.",
+                "fr": "Suis les indications de temps : all morning, around lunchtime, in the afternoon, by the evening, by midnight.",
+                "de": "Achte auf die Zeitangaben: all morning, around lunchtime, in the afternoon, by the evening, by midnight."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-west",
+              "question": "What will the morning be like in the west?",
+              "options": [
+                { "optionId": "o1", "text": "Bright and dry" },
+                { "optionId": "o2", "text": "Wet, with heavy rain on the coast" },
+                { "optionId": "o3", "text": "Cloudy but dry" },
+                { "optionId": "o4", "text": "Clear but cool" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The west will have a wet morning, with heavy rain on the coast. Bright and dry is for Dublin and the east.",
+                "fr": "The west will have a wet morning, with heavy rain on the coast. Bright and dry, c’est pour Dublin et l’est.",
+                "de": "The west will have a wet morning, with heavy rain on the coast. Bright and dry gilt für Dublin und den Osten."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-afternoon",
+              "statement": "It will be dry in the west in the afternoon.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: after the wet morning, it will be dry by the afternoon.",
+                "fr": "Vrai : après la matinée humide, it will be dry by the afternoon.",
+                "de": "Richtig: Nach dem nassen Morgen gilt: it will be dry by the afternoon."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-showers",
+              "question": "When will showers arrive in Dublin?",
+              "options": [
+                { "optionId": "o1", "text": "At nine o’clock in the morning" },
+                { "optionId": "o2", "text": "At midday" },
+                { "optionId": "o3", "text": "At three o’clock in the afternoon" },
+                { "optionId": "o4", "text": "At midnight" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Showers will arrive at three o’clock, after a dry morning and before the evening.",
+                "fr": "Showers will arrive at three o’clock, après une matinée sèche et avant le soir.",
+                "de": "Showers will arrive at three o’clock, nach einem trockenen Morgen und vor dem Abend."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-temperature",
+              "question": "What will the highest temperature be in Dublin?",
+              "options": [
+                { "optionId": "o1", "text": "17 degrees" },
+                { "optionId": "o2", "text": "14 degrees" },
+                { "optionId": "o3", "text": "6 degrees" },
+                { "optionId": "o4", "text": "13 degrees" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Dublin and the east will have highs of 17. 14 is for the west, 6 is for the night, and 13 is the date.",
+                "fr": "Dublin et l’est auront highs of 17. 14, c’est l’ouest, 6, c’est la nuit, et 13, c’est la date.",
+                "de": "In Dublin und im Osten gibt es highs of 17. 14 gilt für den Westen, 6 für die Nacht, und 13 ist das Datum."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-evening",
+              "question": "What will the evening be like in Dublin?",
+              "options": [
+                { "optionId": "o1", "text": "It will be wet all evening." },
+                { "optionId": "o2", "text": "There will be heavy rain." },
+                { "optionId": "o3", "text": "It will be cloudy all evening." },
+                { "optionId": "o4", "text": "There will be sunny spells." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Showers come in the afternoon, but there will be sunny spells in the evening.",
+                "fr": "Les averses arrivent l’après-midi, but there will be sunny spells in the evening.",
+                "de": "Die Schauer kommen am Nachmittag, but there will be sunny spells in the evening."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

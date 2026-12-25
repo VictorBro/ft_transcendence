@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 2,
+  "id": "de-buying-a-train-ticket",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Fahrkarte kaufen",
+  "objective": {
+    "en": "Buy a train ticket at the counter, say whether you want a single or a return, and ask about the departure time and the platform.",
+    "fr": "Acheter un billet de train au guichet, dire si tu veux un aller simple ou un aller-retour, et demander l’heure de départ et la voie.",
+    "de": "Am Schalter eine Fahrkarte kaufen, einfach oder hin und zurück wählen und nach Abfahrt und Gleis fragen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:20:01.590Z",
+    "inputHashes": { "outline": "263a8dd4b87686caec182d914d3e68b10ceaa979a794ebdaf24da9cd14122b44" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A customer buys a train ticket at the station counter; the clerk serves him.",
+    "fr": "Un client achète un billet de train au guichet de la gare ; l’employée le sert.",
+    "de": "Ein Kunde kauft am Schalter im Bahnhof eine Fahrkarte; die Mitarbeiterin bedient ihn."
+  },
+  "coverageNotes": {
+    "en": "Asking for a ticket (Eine Fahrkarte nach …), the clerk’s question (Einfach oder hin und zurück?) and its answer (Hin und zurück), asking about the departure (Wann fährt der Zug?) and the platform (Von welchem Gleis?), and the clerk’s closing wish (Gute Reise!). Three words support the situation: Schalter, Hinfahrt, Rückfahrt.",
+    "fr": "Demander un billet (Eine Fahrkarte nach …), la question de l’employée (Einfach oder hin und zurück?) et sa réponse (Hin und zurück), demander le départ (Wann fährt der Zug?) et la voie (Von welchem Gleis?), et le souhait final de l’employée (Gute Reise!). Trois mots complètent la situation : Schalter, Hinfahrt, Rückfahrt.",
+    "de": "Eine Fahrkarte verlangen (Eine Fahrkarte nach …), die Frage der Mitarbeiterin (Einfach oder hin und zurück?) und die Antwort (Hin und zurück), nach der Abfahrt (Wann fährt der Zug?) und dem Gleis fragen (Von welchem Gleis?) und der Wunsch zum Schluss (Gute Reise!). Drei Wörter ergänzen die Situation: Schalter, Hinfahrt, Rückfahrt."
+  },
+  "prerequisites": [
+    {
+      "en": "Telling the time and prices.",
+      "fr": "Dire l’heure et les prix.",
+      "de": "Uhrzeit und Preise nennen."
+    },
+    { "en": "nach with cities.", "fr": "nach avec les villes.", "de": "nach bei Städten." }
+  ],
+  "roles": [
+    {
+      "id": "mitarbeiterin",
+      "label": "die Mitarbeiterin",
+      "translation": { "en": "the clerk", "fr": "l’employée" }
+    },
+    {
+      "id": "kunde",
+      "label": "der Kunde",
+      "translation": { "en": "the customer", "fr": "le client" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "eine-fahrkarte-nach",
+      "text": "Eine Fahrkarte nach",
+      "openEnd": true,
+      "translations": { "en": ["A ticket to"], "fr": ["Un billet pour"] },
+      "explanation": {
+        "en": "Asks for a ticket: Eine Fahrkarte nach + city. Add bitte to be polite.",
+        "fr": "Pour demander un billet : Eine Fahrkarte nach + ville. Ajoute bitte pour être poli.",
+        "de": "So verlangst du eine Fahrkarte: Eine Fahrkarte nach + Stadt. Mit bitte ist es höflich."
+      },
+      "example": {
+        "text": "Eine Fahrkarte nach Köln, bitte.",
+        "translation": {
+          "en": "A ticket to Cologne, please.",
+          "fr": "Un billet pour Cologne, s’il vous plaît."
+        }
+      }
+    },
+    {
+      "id": "einfach-oder",
+      "text": "Einfach oder hin und zurück?",
+      "openEnd": false,
+      "translations": { "en": ["Single or return?"], "fr": ["Aller simple ou aller-retour ?"] },
+      "explanation": {
+        "en": "The clerk’s question: einfach is one way, hin und zurück is there and back.",
+        "fr": "La question de l’employée : einfach, c’est l’aller simple ; hin und zurück, l’aller-retour.",
+        "de": "Die Frage am Schalter: einfach ist nur eine Fahrt, hin und zurück sind zwei Fahrten."
+      },
+      "example": {
+        "text": "Nach Hamburg? Einfach oder hin und zurück?",
+        "translation": {
+          "en": "To Hamburg? Single or return?",
+          "fr": "Pour Hambourg ? Aller simple ou aller-retour ?"
+        }
+      }
+    },
+    {
+      "id": "hin-und-zurueck",
+      "text": "Hin und zurück",
+      "openEnd": false,
+      "translations": {
+        "en": ["There and back", "Return"],
+        "fr": ["Aller-retour", "Un aller-retour"]
+      },
+      "explanation": {
+        "en": "Your answer when you want a return ticket. Add bitte to be polite.",
+        "fr": "Ta réponse quand tu veux un aller-retour. Ajoute bitte pour être poli.",
+        "de": "Deine Antwort, wenn du auch die Rückfahrt möchtest. Mit bitte ist es höflich."
+      },
+      "example": {
+        "text": "Hin und zurück, bitte. Ich fahre am Sonntag zurück.",
+        "translation": {
+          "en": "Return, please. I’m going back on Sunday.",
+          "fr": "Un aller-retour, s’il vous plaît. Je rentre dimanche."
+        }
+      }
+    },
+    {
+      "id": "wann-faehrt",
+      "text": "Wann fährt der Zug?",
+      "openEnd": false,
+      "translations": {
+        "en": ["When does the train leave?"],
+        "fr": ["Quand part le train ?", "À quelle heure part le train ?"]
+      },
+      "explanation": {
+        "en": "Asks for the departure time. The answer is often um + time.",
+        "fr": "Pour demander l’heure de départ. La réponse est souvent um + heure.",
+        "de": "Fragt nach der Abfahrtszeit. Die Antwort ist oft um + Uhrzeit."
+      },
+      "example": {
+        "text": "Entschuldigung, wann fährt der Zug?",
+        "translation": {
+          "en": "Excuse me, when does the train leave?",
+          "fr": "Excusez-moi, quand part le train ?"
+        }
+      }
+    },
+    {
+      "id": "von-welchem-gleis",
+      "text": "Von welchem Gleis?",
+      "openEnd": false,
+      "translations": {
+        "en": ["From which platform?"],
+        "fr": ["De quelle voie ?", "De quel quai ?"]
+      },
+      "explanation": {
+        "en": "Asks where the train leaves from. The answer: Von Gleis + number.",
+        "fr": "Pour demander d’où part le train. La réponse : Von Gleis + numéro.",
+        "de": "Fragt, wo der Zug abfährt. Die Antwort: Von Gleis + Zahl."
+      },
+      "example": {
+        "text": "Von welchem Gleis fährt der Zug nach Bonn?",
+        "translation": {
+          "en": "From which platform does the train to Bonn leave?",
+          "fr": "De quelle voie part le train pour Bonn ?"
+        }
+      }
+    },
+    {
+      "id": "gute-reise",
+      "text": "Gute Reise!",
+      "openEnd": false,
+      "translations": { "en": ["Have a good journey!"], "fr": ["Bon voyage !"] },
+      "explanation": {
+        "en": "A friendly wish to someone who is about to travel, formal or informal.",
+        "fr": "Un souhait aimable à quelqu’un qui part en voyage, formel ou non.",
+        "de": "Ein freundlicher Wunsch für jemanden, der eine Reise macht, formell oder informell."
+      },
+      "example": {
+        "text": "Hier ist Ihre Fahrkarte. Gute Reise!",
+        "translation": {
+          "en": "Here is your ticket. Have a good journey!",
+          "fr": "Voici votre billet. Bon voyage !"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "schalter",
+      "term": "Schalter",
+      "teachingForm": "der Schalter",
+      "translations": { "en": ["counter", "ticket counter"], "fr": ["guichet"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Schalter. At the counter is am Schalter.",
+        "fr": "Nom masculin : der Schalter. Au guichet se dit am Schalter.",
+        "de": "Maskulines Nomen: der Schalter. Man sagt: am Schalter."
+      },
+      "example": {
+        "text": "Der Schalter ist heute offen.",
+        "translation": {
+          "en": "The counter is open today.",
+          "fr": "Le guichet est ouvert aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "hinfahrt",
+      "term": "Hinfahrt",
+      "teachingForm": "die Hinfahrt",
+      "translations": { "en": ["outward journey"], "fr": ["trajet aller"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Hinfahrt, the journey there.",
+        "fr": "Nom féminin en allemand : die Hinfahrt, le trajet pour y aller.",
+        "de": "Feminines Nomen: die Hinfahrt, die Fahrt zum Ziel."
+      },
+      "example": {
+        "text": "Die Hinfahrt ist am Freitag.",
+        "translation": {
+          "en": "The outward journey is on Friday.",
+          "fr": "Le trajet aller est vendredi."
+        }
+      }
+    },
+    {
+      "id": "rueckfahrt",
+      "term": "Rückfahrt",
+      "teachingForm": "die Rückfahrt",
+      "translations": { "en": ["return journey"], "fr": ["trajet retour"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Rückfahrt, the journey back.",
+        "fr": "Nom féminin en allemand : die Rückfahrt, le trajet pour revenir.",
+        "de": "Feminines Nomen: die Rückfahrt, die Fahrt zurück."
+      },
+      "example": {
+        "text": "Die Rückfahrt ist am Sonntag.",
+        "translation": {
+          "en": "The return journey is on Sunday.",
+          "fr": "Le trajet retour est dimanche."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1781 @@
+{
+  "schemaVersion": 2,
+  "id": "en-explaining-a-complex-topic-to-a-lay-audience",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Where did I lose you? Explaining a complex topic to a lay audience",
+  "objective": {
+    "en": "Explain a complex subject live to non-specialists, notice when they lose the thread and change tack.",
+    "fr": "Expliquer en direct un sujet complexe à des non-spécialistes, remarquer quand ils perdent le fil et changer d’approche.",
+    "de": "Ein komplexes Thema live vor Laien erklären, merken, wenn sie den Faden verlieren, und den Ansatz wechseln."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:03:42.040Z",
+    "inputHashes": {
+      "outline": "5b5ed6829e123f6deb3d23a2f9fd9ecfd5e45a520afce894ca9696801557c219",
+      "brief": "24b8a61e236929441245644ec980d00a7da3d031ab267f637e83d76c65efe21e"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["layperson", "oversimplify", "misconception", "counterintuitive"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "lost-some",
+                "step-back",
+                "different-example",
+                "think-of-it",
+                "strip-jargon",
+                "breaks-down",
+                "with-you",
+                "where-lose"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "speaker",
+                  "text": "So the public key encrypts, the private key decrypts, and the whole scheme rests on that asymmetry. I can see I’ve lost some of you.",
+                  "translation": {
+                    "fr": "La clé publique chiffre donc, la clé privée déchiffre, et tout le système repose sur cette asymétrie. Je vois que j’ai perdu certains d’entre vous.",
+                    "de": "Der öffentliche Schlüssel verschlüsselt also, der private entschlüsselt, und das ganze Verfahren beruht auf dieser Asymmetrie. Ich sehe, dass ich einige von Ihnen abgehängt habe."
+                  },
+                  "note": {
+                    "en": "She reads the faces in the room and says what she sees.",
+                    "fr": "Elle lit les visages dans la salle et dit ce qu’elle voit.",
+                    "de": "Sie liest in den Gesichtern im Saal und spricht aus, was sie sieht."
+                  },
+                  "expressionIds": ["lost-some"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "listener",
+                  "text": "I’m afraid so. I was with you until you mentioned a second key.",
+                  "translation": {
+                    "fr": "J’en ai bien peur. Je vous suivais jusqu’à ce que vous parliez d’une deuxième clé.",
+                    "de": "Leider ja. Ich konnte Ihnen folgen, bis Sie einen zweiten Schlüssel erwähnten."
+                  },
+                  "note": {
+                    "en": "Here until introduces a clause: you mentioned …",
+                    "fr": "Ici, until introduit une proposition : you mentioned …",
+                    "de": "Hier leitet until einen Nebensatz ein: you mentioned …"
+                  },
+                  "expressionIds": ["with-you"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "speaker",
+                  "text": "That’s useful to know. Let me take a step back: all we want is to send a secret past a crowd of strangers.",
+                  "translation": {
+                    "fr": "C’est bon à savoir. Permettez-moi de prendre un peu de recul : nous voulons simplement faire passer un secret au milieu d’une foule d’inconnus.",
+                    "de": "Gut zu wissen. Lassen Sie mich etwas weiter ausholen: Wir wollen nur ein Geheimnis an einer Menge Fremder vorbeischicken."
+                  },
+                  "note": {
+                    "en": "She leaves the mechanism and returns to the purpose.",
+                    "fr": "Elle laisse le mécanisme et revient au but.",
+                    "de": "Sie verlässt die Technik und kehrt zum Zweck zurück."
+                  },
+                  "expressionIds": ["step-back"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "listener",
+                  "text": "So why not simply lock it in a box and post the key as well?",
+                  "translation": {
+                    "fr": "Alors pourquoi ne pas simplement l’enfermer dans une boîte et envoyer aussi la clé ?",
+                    "de": "Warum schließt man es dann nicht einfach in eine Kiste und schickt den Schlüssel mit?"
+                  },
+                  "note": {
+                    "en": "Why not + bare infinitive makes a suggestion.",
+                    "fr": "Why not + infinitif sans to sert à suggérer quelque chose.",
+                    "de": "Why not + Infinitiv ohne to macht einen Vorschlag."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "speaker",
+                  "text": "Because a thief could copy that key. Now take my public key. Think of it as an open padlock that I hand out to everybody.",
+                  "translation": {
+                    "fr": "Parce qu’un voleur pourrait copier cette clé. Prenez maintenant ma clé publique. Voyez cela comme un cadenas ouvert que je distribue à tout le monde.",
+                    "de": "Weil ein Dieb diesen Schlüssel kopieren könnte. Nehmen Sie nun meinen öffentlichen Schlüssel. Stellen Sie es sich vor wie ein offenes Vorhängeschloss, das ich an alle verteile."
+                  },
+                  "note": {
+                    "en": "The abstract key becomes an everyday object.",
+                    "fr": "La clé abstraite devient un objet du quotidien.",
+                    "de": "Aus dem abstrakten Schlüssel wird ein Alltagsgegenstand."
+                  },
+                  "expressionIds": ["think-of-it"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "listener",
+                  "text": "So anybody can snap it shut, but only you can open it. Couldn’t a locksmith study it and make a key, though?",
+                  "translation": {
+                    "fr": "Donc n’importe qui peut le fermer, mais vous seule pouvez l’ouvrir. Un serrurier ne pourrait-il pas l’étudier et fabriquer une clé ?",
+                    "de": "Also kann jeder es zuschnappen lassen, aber nur Sie können es öffnen. Könnte ein Schlosser es nicht untersuchen und einen Schlüssel anfertigen?"
+                  },
+                  "note": {
+                    "en": "He tests how far the comparison goes.",
+                    "fr": "Il teste jusqu’où va la comparaison.",
+                    "de": "Er prüft, wie weit der Vergleich trägt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "speaker",
+                  "text": "That’s where the analogy breaks down. With large enough numbers, working backwards would take today’s computers longer than the age of the universe.",
+                  "translation": {
+                    "fr": "C’est là que l’analogie atteint ses limites. Avec des nombres assez grands, faire le calcul à l’envers prendrait aux ordinateurs actuels plus de temps que l’âge de l’univers.",
+                    "de": "Hier stößt der Vergleich an seine Grenzen. Bei ausreichend großen Zahlen bräuchten heutige Computer für den Rückweg länger, als das Universum alt ist."
+                  },
+                  "note": {
+                    "en": "She admits the limit of her image, then says what is really true.",
+                    "fr": "Elle reconnaît la limite de son image, puis dit ce qu’il en est vraiment.",
+                    "de": "Sie räumt die Grenze ihres Bildes ein und sagt dann, wie es wirklich ist."
+                  },
+                  "expressionIds": ["breaks-down"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "listener",
+                  "text": "I’m sorry, now I’m confused again.",
+                  "translation": {
+                    "fr": "Je suis désolé, maintenant je suis de nouveau perdu.",
+                    "de": "Tut mir leid, jetzt bin ich wieder verwirrt."
+                  },
+                  "note": {
+                    "en": "An honest signal that helps the speaker.",
+                    "fr": "Un signal honnête qui aide la conférencière.",
+                    "de": "Ein ehrliches Signal, das der Referentin hilft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "speaker",
+                  "text": "No need to apologise. Where did I lose you?",
+                  "translation": {
+                    "fr": "Inutile de vous excuser. À quel moment vous ai-je perdu ?",
+                    "de": "Sie müssen sich nicht entschuldigen. An welcher Stelle habe ich Sie verloren?"
+                  },
+                  "note": {
+                    "en": "With I lose you, the speaker takes the blame, not the listener.",
+                    "fr": "Avec I lose you, c’est la conférencière qui prend la faute sur elle, pas l’auditeur.",
+                    "de": "Mit I lose you nimmt die Referentin die Schuld auf sich, nicht der Zuhörer."
+                  },
+                  "expressionIds": ["where-lose"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "listener",
+                  "text": "At the part about working backwards. Why is that so hard?",
+                  "translation": {
+                    "fr": "Au passage sur le calcul à l’envers. Pourquoi est-ce si difficile ?",
+                    "de": "Bei dem Teil mit dem Rückweg. Warum ist das so schwer?"
+                  },
+                  "note": {
+                    "en": "At answers where and names the exact point.",
+                    "fr": "At répond à where et nomme l’endroit précis.",
+                    "de": "At antwortet auf where und nennt die genaue Stelle."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "speaker",
+                  "text": "Let me try a different example. Mixing two paints takes seconds; separating them again is practically impossible.",
+                  "translation": {
+                    "fr": "Je vais essayer avec un autre exemple. Mélanger deux peintures prend quelques secondes ; les séparer ensuite est pratiquement impossible.",
+                    "de": "Ich versuche es mit einem anderen Beispiel. Zwei Farben zu mischen dauert Sekunden; sie wieder zu trennen ist praktisch unmöglich."
+                  },
+                  "note": {
+                    "en": "She does not repeat the old image: she changes it.",
+                    "fr": "Elle ne répète pas l’ancienne image : elle en change.",
+                    "de": "Sie wiederholt das alte Bild nicht, sondern wechselt es."
+                  },
+                  "expressionIds": ["different-example"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "listener",
+                  "text": "Ah, so it’s easy in one direction and hopeless in the other.",
+                  "translation": {
+                    "fr": "Ah, donc c’est facile dans un sens et sans espoir dans l’autre.",
+                    "de": "Ach so, in die eine Richtung ist es leicht und in die andere aussichtslos."
+                  },
+                  "note": {
+                    "en": "Restating the idea proves that he has understood.",
+                    "fr": "En reformulant l’idée, il montre qu’il a compris.",
+                    "de": "Indem er den Gedanken umformuliert, zeigt er, dass er ihn verstanden hat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "speaker",
+                  "text": "Exactly. Strip away the jargon and that’s the whole idea: a lock anyone can close and only one person can open.",
+                  "translation": {
+                    "fr": "Exactement. Si l’on met le jargon de côté, voilà toute l’idée : une serrure que tout le monde peut fermer et qu’une seule personne peut ouvrir.",
+                    "de": "Genau. Lässt man das Fachchinesisch weg, ist das die ganze Idee: ein Schloss, das jeder schließen und nur eine Person öffnen kann."
+                  },
+                  "note": {
+                    "en": "The imperative works like a condition: if you strip away …",
+                    "fr": "L’impératif fonctionne comme une condition : si l’on enlève …",
+                    "de": "Der Imperativ wirkt wie eine Bedingung: Wenn man … weglässt."
+                  },
+                  "expressionIds": ["strip-jargon"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "listener",
+                  "text": "Now that I could explain to my neighbours. Thank you!",
+                  "translation": {
+                    "fr": "Ça, je pourrais l’expliquer à mes voisins. Merci !",
+                    "de": "Das könnte ich nun sogar meinen Nachbarn erklären. Danke!"
+                  },
+                  "note": {
+                    "en": "That is the object of explain, moved forward for emphasis.",
+                    "fr": "That est le complément de explain, placé en tête pour insister.",
+                    "de": "That ist das Objekt von explain und steht zur Betonung vorn."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "lost-some",
+                  "answerExplanation": {
+                    "en": "To lose an audience is to stop being understood by it.",
+                    "fr": "To lose an audience, c’est ne plus être compris par son public.",
+                    "de": "To lose an audience heißt, vom Publikum nicht mehr verstanden zu werden."
+                  }
+                },
+                {
+                  "id": "step-back",
+                  "answerExplanation": {
+                    "en": "A step back gives a view of the whole picture.",
+                    "fr": "Un pas en arrière donne une vue d’ensemble.",
+                    "de": "Ein Schritt zurück gibt den Blick auf das Ganze frei."
+                  }
+                },
+                {
+                  "id": "different-example",
+                  "answerExplanation": {
+                    "en": "The first example has failed, so you offer a new one.",
+                    "fr": "Le premier exemple a échoué, tu en proposes donc un nouveau.",
+                    "de": "Das erste Beispiel hat nicht geholfen, also bietest du ein neues an."
+                  }
+                },
+                {
+                  "id": "think-of-it",
+                  "answerExplanation": {
+                    "en": "As introduces the familiar thing you compare it to.",
+                    "fr": "As introduit la chose familière à laquelle tu compares.",
+                    "de": "As leitet das Vertraute ein, mit dem du vergleichst."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "strip-jargon",
+                  "answerExplanation": {
+                    "en": "To strip away is to remove an outer layer: here, the technical words.",
+                    "fr": "To strip away, c’est enlever une couche extérieure : ici, les mots techniques.",
+                    "de": "To strip away heißt, eine äußere Schicht zu entfernen: hier die Fachwörter."
+                  }
+                },
+                {
+                  "id": "breaks-down",
+                  "answerExplanation": {
+                    "en": "To break down means to stop working, here of a comparison.",
+                    "fr": "To break down signifie cesser de fonctionner, ici pour une comparaison.",
+                    "de": "To break down heißt nicht mehr funktionieren, hier bei einem Vergleich."
+                  }
+                },
+                {
+                  "id": "with-you",
+                  "answerExplanation": {
+                    "en": "To be with someone can mean to follow what they are saying.",
+                    "fr": "To be with someone peut signifier suivre ce que quelqu’un dit.",
+                    "de": "To be with someone kann heißen, jemandes Worten zu folgen."
+                  }
+                },
+                {
+                  "id": "where-lose",
+                  "answerExplanation": {
+                    "en": "Where asks for the point in the explanation, not for a place.",
+                    "fr": "Where porte sur un moment de l’explication, pas sur un lieu.",
+                    "de": "Where fragt nach der Stelle in der Erklärung, nicht nach einem Ort."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "layperson",
+                  "answerExplanation": {
+                    "en": "Lay means without expert knowledge.",
+                    "fr": "Lay signifie sans connaissances d’expert.",
+                    "de": "Lay bedeutet ohne Fachwissen."
+                  }
+                },
+                {
+                  "id": "oversimplify",
+                  "answerExplanation": {
+                    "en": "Over- means too much.",
+                    "fr": "Over- signifie trop.",
+                    "de": "Over- bedeutet zu viel oder zu stark."
+                  }
+                },
+                {
+                  "id": "misconception",
+                  "answerExplanation": {
+                    "en": "Mis- means wrongly: a wrongly formed idea.",
+                    "fr": "Mis- signifie mal ou à tort : une idée mal formée.",
+                    "de": "Mis- bedeutet falsch: eine falsch gebildete Vorstellung."
+                  }
+                },
+                {
+                  "id": "counterintuitive",
+                  "answerExplanation": {
+                    "en": "Counter- means against: against intuition.",
+                    "fr": "Counter- signifie contre : contre l’intuition.",
+                    "de": "Counter- bedeutet gegen: gegen die Intuition."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "with-you",
+              "context": { "roleId": "speaker", "text": "Is everyone still following?" },
+              "roleId": "listener",
+              "before": "Not quite.",
+              "after": "you started talking about quantum spin.",
+              "choiceExpressionIds": ["think-of-it", "with-you", "different-example", "where-lose"],
+              "answerExplanation": {
+                "en": "The listener names the moment he stopped following: until + clause.",
+                "fr": "L’auditeur nomme le moment où il a décroché : until + proposition.",
+                "de": "Der Zuhörer nennt den Moment, ab dem er nicht mehr folgen konnte: until + Nebensatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "think-of-it",
+              "context": { "roleId": "listener", "text": "What does a cell membrane actually do?" },
+              "roleId": "speaker",
+              "before": "",
+              "after": "a nightclub bouncer: it decides who gets in and who stays out.",
+              "choiceExpressionIds": ["with-you", "where-lose", "think-of-it", "step-back"],
+              "answerExplanation": {
+                "en": "A familiar noun follows, so an analogy begins here.",
+                "fr": "Un nom familier suit : une analogie commence ici.",
+                "de": "Es folgt ein vertrautes Nomen, also beginnt hier eine Analogie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "lost-some",
+              "context": {
+                "roleId": "listener",
+                "text": "Excuse me, but half of us stopped taking notes ten minutes ago."
+              },
+              "roleId": "speaker",
+              "before": "Yes,",
+              "after": "and I blame that last slide.",
+              "choiceExpressionIds": ["lost-some", "think-of-it", "with-you", "where-lose"],
+              "answerExplanation": {
+                "en": "She acknowledges the confusion with a complete statement before and.",
+                "fr": "Elle reconnaît la confusion par une phrase complète avant and.",
+                "de": "Sie räumt die Verwirrung mit einer vollständigen Aussage vor and ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "where-lose",
+              "context": { "roleId": "listener", "text": "I’m completely lost, I’m afraid." },
+              "roleId": "speaker",
+              "before": "Thank you for saying so.",
+              "after": "Was it the graph or the formula?",
+              "choiceExpressionIds": ["strip-jargon", "think-of-it", "with-you", "where-lose"],
+              "answerExplanation": {
+                "en": "The next question offers two possible points, so she is asking where.",
+                "fr": "La question suivante propose deux endroits possibles : elle demande donc où.",
+                "de": "Die nächste Frage nennt zwei mögliche Stellen, sie fragt also nach dem Wo."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "step-back",
+              "context": {
+                "roleId": "listener",
+                "text": "You’ve explained how the vaccine is made, but I still don’t know what it’s for."
+              },
+              "roleId": "speaker",
+              "before": "Fair point.",
+              "after": "and start with the disease itself.",
+              "choiceExpressionIds": ["breaks-down", "step-back", "with-you", "think-of-it"],
+              "answerExplanation": {
+                "en": "She returns to the beginning: let me take … and start …",
+                "fr": "Elle revient au début : let me take … and start …",
+                "de": "Sie kehrt zum Anfang zurück: let me take … and start …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "different-example",
+              "context": {
+                "roleId": "listener",
+                "text": "Sorry, the chessboard did nothing for me. I’ve never played."
+              },
+              "roleId": "speaker",
+              "before": "Then forget chess.",
+              "after": "from everyday life.",
+              "choiceExpressionIds": ["where-lose", "with-you", "different-example", "breaks-down"],
+              "answerExplanation": {
+                "en": "She drops the chess image and offers a new example.",
+                "fr": "Elle abandonne l’image des échecs et propose un nouvel exemple.",
+                "de": "Sie lässt das Schachbild fallen und bietet ein neues Beispiel an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "breaks-down",
+              "context": {
+                "roleId": "listener",
+                "text": "So if DNA is a recipe, is there a cook who reads it?"
+              },
+              "roleId": "speaker",
+              "before": "Not really.",
+              "after": "because nobody is in charge of the kitchen.",
+              "choiceExpressionIds": ["breaks-down", "with-you", "where-lose", "think-of-it"],
+              "answerExplanation": {
+                "en": "The recipe image no longer fits, and she says why.",
+                "fr": "L’image de la recette ne convient plus, et elle dit pourquoi.",
+                "de": "Das Bild vom Rezept passt nicht mehr, und sie sagt, warum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "strip-jargon",
+              "context": {
+                "roleId": "listener",
+                "text": "Does ‘quantitative easing’ mean anything to ordinary people?"
+              },
+              "roleId": "speaker",
+              "before": "",
+              "after": "it means a central bank creating money to buy bonds.",
+              "choiceExpressionIds": ["with-you", "breaks-down", "where-lose", "strip-jargon"],
+              "answerExplanation": {
+                "en": "A technical term is put simply, in a full clause after and.",
+                "fr": "Un terme technique est expliqué simplement, dans une proposition complète après and.",
+                "de": "Ein Fachbegriff wird einfach erklärt, in einem ganzen Satz nach and."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "lost-some",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I can see" },
+                { "tokenId": "t2", "text": "I’ve lost" },
+                { "tokenId": "t3", "text": "some of you" },
+                { "tokenId": "t4", "text": "with that" },
+                { "tokenId": "t5", "text": "last diagram." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With + noun names what caused the confusion.",
+                "fr": "With + nom indique ce qui a causé la confusion.",
+                "de": "With + Nomen nennt, was die Verwirrung ausgelöst hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "step-back",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Let me take" },
+                { "tokenId": "t2", "text": "a step back" },
+                { "tokenId": "t3", "text": "and remind you" },
+                { "tokenId": "t4", "text": "what a gene" },
+                { "tokenId": "t5", "text": "actually is." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In the indirect question the verb comes last: what a gene actually is.",
+                "fr": "Dans la question indirecte, le verbe vient à la fin : what a gene actually is.",
+                "de": "In der indirekten Frage steht das Verb am Ende: what a gene actually is."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "different-example",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Let me try" },
+                { "tokenId": "t2", "text": "a different example," },
+                { "tokenId": "t3", "text": "one that needs" },
+                { "tokenId": "t4", "text": "no maths" },
+                { "tokenId": "t5", "text": "at all." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "One stands for example and adds a detail about it.",
+                "fr": "One remplace example et ajoute une précision.",
+                "de": "One steht für example und fügt eine Einzelheit hinzu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "think-of-it",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Think of it" },
+                { "tokenId": "t2", "text": "as a queue" },
+                { "tokenId": "t3", "text": "in which" },
+                { "tokenId": "t4", "text": "nobody can see" },
+                { "tokenId": "t5", "text": "the front." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the familiar image, then in which + the detail that matters.",
+                "fr": "D’abord l’image familière, puis in which + le détail important.",
+                "de": "Erst das vertraute Bild, dann in which + das entscheidende Detail."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "strip-jargon",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Strip away" },
+                { "tokenId": "t2", "text": "the jargon and" },
+                { "tokenId": "t3", "text": "the idea is" },
+                { "tokenId": "t4", "text": "older than" },
+                { "tokenId": "t5", "text": "the wheel." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Imperative + and + full clause: the result of removing the jargon.",
+                "fr": "Impératif + and + proposition complète : le résultat une fois le jargon enlevé.",
+                "de": "Imperativ + and + ganzer Satz: das Ergebnis, wenn der Jargon weg ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "breaks-down",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Real neurons" },
+                { "tokenId": "t2", "text": "get tired, and" },
+                { "tokenId": "t3", "text": "that’s where" },
+                { "tokenId": "t4", "text": "the analogy" },
+                { "tokenId": "t5", "text": "breaks down." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the fact that does not fit, then the limit of the analogy.",
+                "fr": "D’abord le fait qui ne colle pas, puis la limite de l’analogie.",
+                "de": "Erst die Tatsache, die nicht passt, dann die Grenze des Vergleichs."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "with-you",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I was with you" },
+                { "tokenId": "t2", "text": "until you" },
+                { "tokenId": "t3", "text": "brought in" },
+                { "tokenId": "t4", "text": "the fourth" },
+                { "tokenId": "t5", "text": "dimension." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Until + subject + verb gives the moment the thread was lost.",
+                "fr": "Until + sujet + verbe donne le moment où le fil s’est perdu.",
+                "de": "Until + Subjekt + Verb nennt den Moment, in dem der Faden verloren ging."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "where-lose",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Before I" },
+                { "tokenId": "t2", "text": "go on," },
+                { "tokenId": "t3", "text": "where did" },
+                { "tokenId": "t4", "text": "I lose" },
+                { "tokenId": "t5", "text": "you?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The question has did + subject + infinitive: did I lose.",
+                "fr": "La question se forme avec did + sujet + infinitif : did I lose.",
+                "de": "Die Frage hat did + Subjekt + Infinitiv: did I lose."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "with-you",
+              "context": {
+                "roleId": "speaker",
+                "text": "You look doubtful. How much of that made sense?"
+              },
+              "roleId": "listener",
+              "options": [
+                { "optionId": "o1", "text": "Much more than I paid for it." },
+                { "optionId": "o2", "text": "I doubt they’ll ever make it again." },
+                { "optionId": "o3", "text": "I was with you until the bit about entropy." },
+                { "optionId": "o4", "text": "Yes, I’d be happy to explain it to you." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He says how far he was able to follow.",
+                "fr": "Il dit jusqu’où il a pu suivre.",
+                "de": "Er sagt, wie weit er folgen konnte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "where-lose",
+              "context": {
+                "roleId": "listener",
+                "text": "I’m sorry, I can’t follow this any more."
+              },
+              "roleId": "speaker",
+              "options": [
+                { "optionId": "o1", "text": "Don’t worry. Where did I lose you?" },
+                { "optionId": "o2", "text": "Good, then I’ll move on to the harder part." },
+                { "optionId": "o3", "text": "Follow me, then: it’s the second door on the left." },
+                { "optionId": "o4", "text": "I’m glad it was all so clear." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She reassures him and looks for the point of confusion.",
+                "fr": "Elle le rassure et cherche le point qui bloque.",
+                "de": "Sie beruhigt ihn und sucht die Stelle, an der es hakt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "lost-some",
+              "context": {
+                "roleId": "listener",
+                "text": "There are quite a few blank faces back here, I’m afraid."
+              },
+              "roleId": "speaker",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Then please fill in the blanks and hand in the form."
+                },
+                { "optionId": "o2", "text": "Wonderful, so nobody needs a recap." },
+                { "optionId": "o3", "text": "I’m afraid I haven’t looked for them yet." },
+                { "optionId": "o4", "text": "You’re right, I can see I’ve lost some of you." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Blank faces show confusion, and she acknowledges it.",
+                "fr": "Les visages sans expression trahissent la confusion, et elle la reconnaît.",
+                "de": "Ratlose Gesichter zeigen Verwirrung, und sie räumt es ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "step-back",
+              "context": {
+                "roleId": "listener",
+                "text": "You’ve gone straight into the details, but what problem are you trying to solve?"
+              },
+              "roleId": "speaker",
+              "options": [
+                { "optionId": "o1", "text": "Certainly, let me add a few more details." },
+                { "optionId": "o2", "text": "Sorry, let me take a step back and set the scene." },
+                { "optionId": "o3", "text": "I’m glad the purpose is so clear to you." },
+                { "optionId": "o4", "text": "No, thank you, I’ve already solved it." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He needs the bigger picture, so she returns to the start.",
+                "fr": "Il a besoin d’une vue d’ensemble : elle revient donc au début.",
+                "de": "Er braucht das große Ganze, also kehrt sie zum Anfang zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "different-example",
+              "context": {
+                "roleId": "listener",
+                "text": "The football comparison doesn’t help me. I never watch it."
+              },
+              "roleId": "speaker",
+              "options": [
+                { "optionId": "o1", "text": "Great, then I’ll stick with football." },
+                { "optionId": "o2", "text": "It kicks off at three, so you’ve got time." },
+                { "optionId": "o3", "text": "Point taken. Let me try a different example." },
+                { "optionId": "o4", "text": "I’m pleased the comparison helped." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The comparison failed, so she replaces it.",
+                "fr": "La comparaison a échoué, elle la remplace donc.",
+                "de": "Der Vergleich hat nicht geholfen, also ersetzt sie ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "think-of-it",
+              "context": {
+                "roleId": "listener",
+                "text": "What is a computer’s cache, in everyday terms?"
+              },
+              "roleId": "speaker",
+              "options": [
+                { "optionId": "o1", "text": "We only take cards, I’m afraid." },
+                { "optionId": "o2", "text": "It’s a hierarchical, low-latency memory buffer." },
+                { "optionId": "o3", "text": "Every day, including Sundays." },
+                { "optionId": "o4", "text": "Think of it as a desk for the papers you use most." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asked for everyday terms: the desk is a familiar image, unlike the technical definition.",
+                "fr": "Il voulait des mots de tous les jours : le bureau est une image familière, contrairement à la définition technique.",
+                "de": "Er wollte Alltagssprache: Der Schreibtisch ist ein vertrautes Bild, anders als die technische Definition."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "breaks-down",
+              "context": {
+                "roleId": "listener",
+                "text": "If an atom is a tiny solar system, do electrons follow neat orbits like planets?"
+              },
+              "roleId": "speaker",
+              "options": [
+                { "optionId": "o1", "text": "No, that’s where the analogy breaks down." },
+                { "optionId": "o2", "text": "Yes, the comparison holds perfectly there." },
+                { "optionId": "o3", "text": "No, the solar system is much older than that." },
+                { "optionId": "o4", "text": "Yes, you can see two planets tonight." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Electrons have no neat orbits, so the comparison stops working here.",
+                "fr": "Les électrons n’ont pas d’orbites bien nettes : la comparaison ne marche plus ici.",
+                "de": "Elektronen haben keine sauberen Umlaufbahnen, also trägt der Vergleich hier nicht mehr."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "strip-jargon",
+              "context": {
+                "roleId": "listener",
+                "text": "‘Myocardial infarction’? Could you put that in words we all know?"
+              },
+              "roleId": "speaker",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Of course. It’s ischaemic necrosis of the myocardium."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Of course. Strip away the jargon and it’s a heart attack."
+                },
+                { "optionId": "o3", "text": "Of course. I’ll spell it for you." },
+                { "optionId": "o4", "text": "Of course. I’ll put it on the table." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Heart attack is the everyday name for the technical term.",
+                "fr": "Heart attack est le nom courant du terme technique.",
+                "de": "Heart attack ist der Alltagsname für den Fachbegriff."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English. Use the first letters where they are given.",
+            "fr": "Traduis chaque mot en anglais. Sers-toi des premières lettres quand elles sont données.",
+            "de": "Übersetze jedes Wort ins Englische. Nutze die Anfangsbuchstaben, wo sie angegeben sind."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-layperson",
+              "wordId": "layperson",
+              "prompt": { "fr": "profane, non-spécialiste (lay…)", "de": "Laie, Laiin (lay…)" },
+              "accepted": {
+                "answers": [
+                  "layperson",
+                  "lay person",
+                  "layman",
+                  "laywoman",
+                  "a layperson",
+                  "a lay person",
+                  "a layman",
+                  "a laywoman"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Lay + person: someone without expert knowledge.",
+                "fr": "Lay + person : quelqu’un sans connaissances d’expert.",
+                "de": "Lay + person: jemand ohne Fachwissen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-oversimplify",
+              "wordId": "oversimplify",
+              "prompt": { "fr": "trop simplifier (over…)", "de": "zu stark vereinfachen (over…)" },
+              "accepted": {
+                "answers": ["to oversimplify", "oversimplify", "to over-simplify", "over-simplify"]
+              },
+              "answerExplanation": {
+                "en": "Over- (too much) + simplify.",
+                "fr": "Over- (trop) + simplify.",
+                "de": "Over- (zu stark) + simplify."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-misconception",
+              "wordId": "misconception",
+              "prompt": { "fr": "idée fausse (misc…)", "de": "falsche Vorstellung (misc…)" },
+              "accepted": { "answers": ["misconception", "a misconception"] },
+              "answerExplanation": {
+                "en": "Mis- (wrongly) + conception.",
+                "fr": "Mis- (à tort) + conception.",
+                "de": "Mis- (falsch) + conception."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-counterintuitive",
+              "wordId": "counterintuitive",
+              "prompt": { "fr": "contre-intuitif", "de": "kontraintuitiv" },
+              "accepted": { "answers": ["counterintuitive", "counter-intuitive"] },
+              "answerExplanation": {
+                "en": "Counter- (against) + intuitive; a hyphen is also possible.",
+                "fr": "Counter- (contre) + intuitive ; le trait d’union est aussi possible.",
+                "de": "Counter- (gegen) + intuitive; auch mit Bindestrich möglich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "lost-some",
+              "context": {
+                "roleId": "listener",
+                "text": "Could you go over that again? A few of us are struggling."
+              },
+              "roleId": "speaker",
+              "tokens": [
+                { "tokenId": "t1", "text": "I can see I’ve" },
+                { "tokenId": "t2", "text": "lost some" },
+                { "tokenId": "t3", "text": "of you with" },
+                { "tokenId": "t4", "text": "that last chart." },
+                { "tokenId": "t5", "text": "missed some" },
+                { "tokenId": "t6", "text": "of yours with" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "You lose an audience, you do not miss it; after some of comes you.",
+                "fr": "On dit lose an audience, pas miss ; après some of vient you.",
+                "de": "Man sagt lose an audience, nicht miss; nach some of steht you."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "different-example",
+              "context": {
+                "roleId": "listener",
+                "text": "I know nothing about cars, so the engine comparison is wasted on me."
+              },
+              "roleId": "speaker",
+              "tokens": [
+                { "tokenId": "t1", "text": "Let me try a" },
+                { "tokenId": "t2", "text": "different" },
+                { "tokenId": "t3", "text": "example from" },
+                { "tokenId": "t4", "text": "your own kitchen." },
+                { "tokenId": "t5", "text": "Let me to try a" },
+                { "tokenId": "t6", "text": "examples from" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Let me takes the infinitive without to; a needs the singular example.",
+                "fr": "Let me est suivi de l’infinitif sans to ; a demande le singulier example.",
+                "de": "Nach let me steht der Infinitiv ohne to; a verlangt den Singular example."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "strip-jargon",
+              "context": {
+                "roleId": "listener",
+                "text": "What on earth is a ‘non-performing loan’?"
+              },
+              "roleId": "speaker",
+              "tokens": [
+                { "tokenId": "t1", "text": "Strip away" },
+                { "tokenId": "t2", "text": "the jargon and" },
+                { "tokenId": "t3", "text": "it’s a debt" },
+                { "tokenId": "t4", "text": "nobody is repaying." },
+                { "tokenId": "t5", "text": "Strips away" },
+                { "tokenId": "t6", "text": "the jargon than" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The imperative strip has no -s, and and links it to its result.",
+                "fr": "L’impératif strip n’a pas de -s, et and le relie à son résultat.",
+                "de": "Der Imperativ strip hat kein -s, und and verbindet ihn mit dem Ergebnis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "breaks-down",
+              "context": {
+                "roleId": "listener",
+                "text": "So if the brain is a computer, where is the delete key?"
+              },
+              "roleId": "speaker",
+              "tokens": [
+                { "tokenId": "t1", "text": "That’s" },
+                { "tokenId": "t2", "text": "where the" },
+                { "tokenId": "t3", "text": "analogy" },
+                { "tokenId": "t4", "text": "breaks down, I’m afraid." },
+                { "tokenId": "t5", "text": "breaks up, I’m afraid." },
+                { "tokenId": "t6", "text": "which the" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "An analogy breaks down; a couple breaks up. Where marks the point.",
+                "fr": "Une analogie breaks down ; un couple breaks up. Where indique le point précis.",
+                "de": "Ein Vergleich breaks down, ein Paar breaks up. Where nennt die Stelle."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "step-back",
+              "context": {
+                "roleId": "listener",
+                "text": "Hold on. Why would anyone want to edit a gene in the first place?"
+              },
+              "roleId": "speaker",
+              "tokens": [
+                { "tokenId": "t1", "text": "Let me take" },
+                { "tokenId": "t2", "text": "a step back" },
+                { "tokenId": "t3", "text": "and explain" },
+                { "tokenId": "t4", "text": "what can go wrong." },
+                { "tokenId": "t5", "text": "a step behind" },
+                { "tokenId": "t6", "text": "and explaining" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "You take a step back; explain is an infinitive like take.",
+                "fr": "On dit take a step back ; explain est à l’infinitif comme take.",
+                "de": "Man sagt take a step back; explain steht wie take im Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "think-of-it",
+              "context": {
+                "roleId": "listener",
+                "text": "What does a firewall do, for those of us who aren’t technical?"
+              },
+              "roleId": "speaker",
+              "tokens": [
+                { "tokenId": "t1", "text": "Think of" },
+                { "tokenId": "t2", "text": "it as a guard" },
+                { "tokenId": "t3", "text": "who checks every" },
+                { "tokenId": "t4", "text": "visitor’s pass." },
+                { "tokenId": "t5", "text": "it is a guard" },
+                { "tokenId": "t6", "text": "who check every" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Think of it as + noun; a guard is singular, so who checks.",
+                "fr": "Think of it as + nom ; a guard est singulier, donc who checks.",
+                "de": "Think of it as + Nomen; a guard ist Singular, also who checks."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 192,
+          "timeLimitS": 288,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "speaker",
+                  "before": "So the antibiotic favours resistant strains, which then pass on their genes horizontally.",
+                  "translation": {
+                    "fr": "L’antibiotique favorise donc les souches résistantes, qui transmettent ensuite leurs gènes horizontalement.",
+                    "de": "Das Antibiotikum begünstigt also resistente Stämme, die ihre Gene dann horizontal weitergeben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "listener",
+                  "before": "Could you stop there?",
+                  "translation": {
+                    "fr": "Pourriez-vous vous arrêter là ? Je vous suivais jusqu’au mot « horizontalement ».",
+                    "de": "Könnten Sie kurz anhalten? Ich konnte Ihnen bis zu dem Wort „horizontal“ folgen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "with-you",
+                    "accepted": {
+                      "answers": [
+                        "I was with you until",
+                        "I was with you up until",
+                        "I was with you up to",
+                        "I was with you till",
+                        "I was with you right up to",
+                        "I was with you right up until",
+                        "I was with you as far as"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "I was with you until + the word where he lost the thread.",
+                      "fr": "I was with you until + le mot où il a perdu le fil.",
+                      "de": "I was with you until + das Wort, bei dem er den Faden verlor."
+                    }
+                  },
+                  "after": "the word ‘horizontally’. (with you)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "speaker",
+                  "before": "Of course. It just means that bacteria can hand genes to their neighbours, not only to their offspring.",
+                  "translation": {
+                    "fr": "Bien sûr. Cela veut simplement dire que les bactéries peuvent donner des gènes à leurs voisines, et pas seulement à leur descendance.",
+                    "de": "Natürlich. Es heißt nur, dass Bakterien Gene an ihre Nachbarn weitergeben können, nicht nur an ihre Nachkommen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "listener",
+                  "before": "Right. And what has that got to do with my tablets?",
+                  "translation": {
+                    "fr": "D’accord. Et quel est le rapport avec mes comprimés ?",
+                    "de": "Gut. Und was hat das mit meinen Tabletten zu tun?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "speaker",
+                  "before": "Imagine a garden. A weedkiller destroys nearly every weed, but a few survive and spread.",
+                  "translation": {
+                    "fr": "Imaginez un jardin. Un désherbant détruit presque toutes les mauvaises herbes, mais quelques-unes survivent et se répandent.",
+                    "de": "Denken Sie an einen Garten. Ein Unkrautvernichter zerstört fast alles Unkraut, aber ein paar Pflanzen überleben und breiten sich aus."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "listener",
+                  "before": "I’ve never had a garden, so that means nothing to me.",
+                  "translation": {
+                    "fr": "Je n’ai jamais eu de jardin, alors cela ne me dit rien.",
+                    "de": "Ich hatte nie einen Garten, deshalb sagt mir das nichts."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "speaker",
+                  "before": "Fair enough.",
+                  "translation": {
+                    "fr": "Je comprends. Je vais essayer avec un autre exemple.",
+                    "de": "Verständlich. Ich versuche es mit einem anderen Beispiel."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "different-example",
+                    "accepted": {
+                      "answers": [
+                        "Let me try a different example",
+                        "Let me try with a different example",
+                        "Let me try using a different example",
+                        "Let me try giving you a different example",
+                        "Let’s try a different example",
+                        "Let’s try with a different example"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The garden did not help, so: Let me try a different example.",
+                      "fr": "Le jardin n’a pas aidé, donc : Let me try a different example.",
+                      "de": "Der Garten hat nicht geholfen, also: Let me try a different example."
+                    }
+                  },
+                  "after": ". (let, try, different)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "listener",
+                  "before": "Please do, and keep it simple.",
+                  "translation": {
+                    "fr": "Je vous en prie, et restez simple.",
+                    "de": "Bitte, und halten Sie es einfach."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "speaker",
+                  "before": "Take a course of antibiotics.",
+                  "translation": {
+                    "fr": "Prenez un traitement antibiotique. Voyez cela comme un examen que seules les bactéries les plus coriaces réussissent.",
+                    "de": "Nehmen Sie eine Antibiotikakur. Stellen Sie es sich vor wie eine Prüfung, die nur die zähesten Bakterien bestehen."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "think-of-it",
+                    "accepted": {
+                      "answers": [
+                        "Think of it as",
+                        "Think of it as being",
+                        "Think of it like",
+                        "Just think of it as",
+                        "Try to think of it as",
+                        "You can think of it as",
+                        "You could think of it as",
+                        "Think of this as"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Think of it as + the familiar image, an exam.",
+                      "fr": "Think of it as + l’image familière, un examen.",
+                      "de": "Think of it as + das vertraute Bild, eine Prüfung."
+                    }
+                  },
+                  "after": "an exam that only the toughest bacteria pass. (think)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "listener",
+                  "before": "And those that pass then multiply? Sorry, I’m puzzled again.",
+                  "translation": {
+                    "fr": "Et celles qui réussissent se multiplient ensuite ? Désolé, je suis de nouveau perplexe.",
+                    "de": "Und die, die bestehen, vermehren sich dann? Entschuldigung, ich bin wieder ratlos."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "speaker",
+                  "before": "Not to worry.",
+                  "translation": {
+                    "fr": "Ce n’est pas grave. À quel moment vous ai-je perdu ?",
+                    "de": "Das macht nichts. An welcher Stelle habe ich Sie verloren?"
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "where-lose",
+                    "accepted": {
+                      "answers": [
+                        "Where did I lose you",
+                        "Where exactly did I lose you",
+                        "At what point did I lose you",
+                        "At which point did I lose you",
+                        "When did I lose you",
+                        "Where was it that I lost you",
+                        "Whereabouts did I lose you"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the exact point: Where did I lose you?",
+                      "fr": "Elle demande le point précis : Where did I lose you?",
+                      "de": "Sie fragt nach der genauen Stelle: Where did I lose you?"
+                    }
+                  },
+                  "after": "? (lose)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "listener",
+                  "before": "At the exam. Does the drug itself make them resistant?",
+                  "translation": {
+                    "fr": "À l’examen. Est-ce le médicament lui-même qui les rend résistantes ?",
+                    "de": "Bei der Prüfung. Macht das Medikament selbst sie resistent?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "speaker",
+                  "before": "No, in my example a few were resistant already. The drug merely removes their rivals.",
+                  "translation": {
+                    "fr": "Non, dans mon exemple, quelques-unes étaient déjà résistantes. Le médicament ne fait qu’éliminer leurs rivales.",
+                    "de": "Nein, in meinem Beispiel waren einige schon vorher resistent. Das Medikament beseitigt nur ihre Rivalen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "listener",
+                  "before": "Now it makes sense. Thank you!",
+                  "translation": {
+                    "fr": "Maintenant, c’est clair. Merci !",
+                    "de": "Jetzt ergibt es Sinn. Danke!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

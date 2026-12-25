@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-flatmate-wanted-ad",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading an ad for a flatmate",
+  "objective": {
+    "en": "Read an ad from someone looking for a flatmate and find what the room and flat are like, what you pay, and what kind of person they want.",
+    "fr": "Lire l’annonce d’une personne qui cherche un colocataire et trouver comment sont la chambre et l’appartement, ce qu’on paie et le type de personne recherché.",
+    "de": "Eine Anzeige für eine WG lesen und herausfinden, wie Zimmer und Wohnung sind, was man bezahlt und was für eine Person gesucht wird."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:31:04.610Z",
+    "inputHashes": {
+      "outline": "2903fa550e9b0f1a48531d7da67b0fef9594b14c6e1d1b15f2b03172bccfd42c",
+      "brief": "d9e896e1cb10efae75c1b6d0cc5a8234e18ebeed1c91f315a3789c743e915bd2"
+    }
+  },
+  "kind": "reading",
+  "theme": "house_and_home",
+  "genre": "classified_ad",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Flatmate wanted in Leeds",
+      "meta": ["Posted by Hannah", "Tuesday 3 March"],
+      "paragraphs": [
+        "Hi! I’m Hannah, I’m 27 and I’m a nurse. My flatmate is moving out, so I’m looking for a new one from 1 April.",
+        "The flat is on the second floor, ten minutes on foot from the station. Your room isn’t very big, but it’s bright and it’s furnished: there’s a double bed, a desk and a wardrobe. We share the kitchen and the bathroom.",
+        "The rent is £450 a month. Water and internet are included, but we share the electricity bill. It’s usually about £30 each.",
+        "I often work at night and sleep during the day, so I need someone quiet. I’d also like a tidy person who cleans the kitchen after cooking. Non-smokers only, please. Sorry, no pets!",
+        "Interested? Send me a message and tell me a little about yourself."
+      ],
+      "highlights": [
+        { "keywordId": "flatmate", "text": "flatmate" },
+        { "keywordId": "furnished", "text": "furnished" },
+        { "keywordId": "rent", "text": "rent" },
+        { "keywordId": "bill", "text": "bill" },
+        { "keywordId": "tidy", "text": "tidy" },
+        { "keywordId": "non-smoker", "text": "Non-smokers" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Room free in Bristol",
+      "meta": ["Posted by Omar", "Friday 12 June"],
+      "paragraphs": [
+        "We’re Omar and Julia, and we need a third flatmate from July.",
+        "The room is large but unfurnished, so bring your own bed. There’s a garden too.",
+        "The rent is £520 a month and all bills are included.",
+        "We often invite friends for dinner, so it isn’t a quiet flat. We’d like someone tidy. You can smoke in the garden, but not inside."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["flatmate", "rent", "bill", "furnished", "tidy", "non-smoker"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["flatmate", "rent", "bill", "furnished", "tidy", "non-smoker"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 115,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 95
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why did Hannah write this ad?",
+              "options": [
+                { "optionId": "o1", "text": "To sell her flat" },
+                { "optionId": "o2", "text": "To find someone to share her flat" },
+                { "optionId": "o3", "text": "To find a new flat for herself" },
+                { "optionId": "o4", "text": "To find a job as a nurse" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says Flatmate wanted, and Hannah writes: I’m looking for a new one. She is staying in the flat.",
+                "fr": "Le titre dit Flatmate wanted, et Hannah écrit : I’m looking for a new one. Elle reste dans l’appartement.",
+                "de": "Im Titel steht Flatmate wanted, und Hannah schreibt: I’m looking for a new one. Sie bleibt in der Wohnung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-room",
+              "question": "What is the room like?",
+              "options": [
+                { "optionId": "o1", "text": "It’s very big, but it has no furniture." },
+                { "optionId": "o2", "text": "It’s dark, but it has a desk." },
+                { "optionId": "o3", "text": "It’s bright and it has furniture." },
+                { "optionId": "o4", "text": "It’s bright and it has its own bathroom." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "It’s bright and it’s furnished: there’s a bed, a desk and a wardrobe. The bathroom is shared.",
+                "fr": "It’s bright and it’s furnished : il y a un lit, un bureau et une armoire. La salle de bains est partagée.",
+                "de": "It’s bright and it’s furnished: Es gibt ein Bett, einen Schreibtisch und einen Kleiderschrank. Das Bad wird geteilt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bills",
+              "question": "What does the new flatmate pay on top of the rent?",
+              "options": [
+                { "optionId": "o1", "text": "Part of the electricity bill" },
+                { "optionId": "o2", "text": "Part of the water bill" },
+                { "optionId": "o3", "text": "The internet bill" },
+                { "optionId": "o4", "text": "Nothing" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Water and internet are included, but we share the electricity bill: about £30 each.",
+                "fr": "L’eau et internet sont compris (included), mais on partage l’électricité : we share the electricity bill, environ 30 £ chacun.",
+                "de": "Wasser und Internet sind inklusive (included), aber der Strom wird geteilt: we share the electricity bill, etwa 30 £ pro Person."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-quiet",
+              "question": "Why does Hannah want a quiet flatmate?",
+              "options": [
+                { "optionId": "o1", "text": "She studies at home." },
+                { "optionId": "o2", "text": "She has a small child." },
+                { "optionId": "o3", "text": "Her neighbours don’t like noise." },
+                { "optionId": "o4", "text": "She often sleeps during the day." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "I often work at night and sleep during the day, so I need someone quiet. So gives the result.",
+                "fr": "I often work at night and sleep during the day, so I need someone quiet. So introduit la conséquence.",
+                "de": "I often work at night and sleep during the day, so I need someone quiet. So nennt die Folge."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-smoker",
+              "statement": "Hannah is happy to live with a smoker.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Non-smokers only means that she doesn’t want a smoker.",
+                "fr": "Faux : Non-smokers only veut dire qu’elle ne veut pas de fumeur.",
+                "de": "Falsch: Non-smokers only heißt, dass sie keinen Raucher möchte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "She explains the rent and the bills." },
+                { "pieceId": "p5", "text": "She asks people to write to her." },
+                { "pieceId": "p1", "text": "Hannah says who she is." },
+                { "pieceId": "p4", "text": "She describes the person she wants." },
+                { "pieceId": "p2", "text": "She describes the flat and the room." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Each paragraph has one job: I’m Hannah, then The flat is…, The rent is…, I need someone quiet, and last Send me a message.",
+                "fr": "Chaque paragraphe a son rôle : I’m Hannah, puis The flat is…, The rent is…, I need someone quiet, et enfin Send me a message.",
+                "de": "Jeder Absatz hat seine Aufgabe: I’m Hannah, dann The flat is…, The rent is…, I need someone quiet und zuletzt Send me a message."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-people",
+              "question": "How many people will live in the flat from July?",
+              "options": [
+                { "optionId": "o1", "text": "Two" },
+                { "optionId": "o2", "text": "Three" },
+                { "optionId": "o3", "text": "Four" },
+                { "optionId": "o4", "text": "Five" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Omar and Julia need a third flatmate: two people now, three from July.",
+                "fr": "Omar et Julia cherchent a third flatmate : deux personnes maintenant, trois à partir de juillet.",
+                "de": "Omar und Julia suchen a third flatmate: jetzt zwei Personen, ab Juli drei."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-bring",
+              "question": "What does the new flatmate need to bring?",
+              "options": [
+                { "optionId": "o1", "text": "A washing machine" },
+                { "optionId": "o2", "text": "A fridge" },
+                { "optionId": "o3", "text": "Some garden chairs" },
+                { "optionId": "o4", "text": "A bed" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The room is unfurnished, so bring your own bed.",
+                "fr": "La chambre n’est pas meublée (unfurnished) : bring your own bed.",
+                "de": "Das Zimmer ist nicht möbliert (unfurnished): bring your own bed."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cost",
+              "question": "What does the new flatmate pay each month?",
+              "options": [
+                { "optionId": "o1", "text": "£520 for the rent and all the bills" },
+                { "optionId": "o2", "text": "£520 for the rent, and the bills are extra" },
+                { "optionId": "o3", "text": "£520 for the rent, and only electricity is extra" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "All bills are included: they are already in the £520.",
+                "fr": "All bills are included : elles sont déjà comprises dans les 520 £.",
+                "de": "All bills are included: Sie sind in den 520 £ schon enthalten."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-quiet",
+              "statement": "This flat is a good choice for someone who needs a quiet home.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: they often invite friends for dinner, so it isn’t a quiet flat.",
+                "fr": "Faux : ils invitent souvent des amis à dîner, so it isn’t a quiet flat.",
+                "de": "Falsch: Sie laden oft Freunde zum Abendessen ein, so it isn’t a quiet flat."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-smoke",
+              "question": "Where can the new flatmate smoke?",
+              "options": [
+                { "optionId": "o1", "text": "In the bedroom" },
+                { "optionId": "o2", "text": "In the kitchen" },
+                { "optionId": "o3", "text": "In the garden" },
+                { "optionId": "o4", "text": "Nowhere" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "You can smoke in the garden, but not inside.",
+                "fr": "You can smoke in the garden, but not inside : dans le jardin, mais pas à l’intérieur.",
+                "de": "You can smoke in the garden, but not inside: im Garten, aber nicht drinnen."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

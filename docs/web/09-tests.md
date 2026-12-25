@@ -538,7 +538,7 @@ Main rules from [playwright.config.ts](../../e2e/playwright.config.ts):
   `https://localhost`).
 - `retries: 0`: a test that passes only the second time means a flaky **app**, so it must fail.
 - `forbidOnly` in CI: a forgotten `test.only` would silently run one test and still look green.
-- Every spec runs on the three projects (chromium, firefox, webkit). A few tests skip themselves outside Chromium with a `test.skip` that gives the reason: `restart.spec.ts`, five places in `lesson.spec.ts` (the test of the time that ran out while away, and four `describe` blocks: the three "every French A1 … lesson" ones, which loop over many lessons, and the vocabulary lesson with a voice) and one in `level-complete.spec.ts`. The two `discussion.spec.ts` tests that read the fixture tutor's answer skip on a stack that runs another `LLM_PROVIDER` (CI runs the fixture).
+- Every spec runs on the three projects (chromium, firefox, webkit). A few tests skip themselves outside Chromium with a `test.skip` that gives the reason: `restart.spec.ts`, five places in `lesson.spec.ts` (the test of the time that ran out while away, and four `describe` blocks: the three "French A1 … lessons" ones, which loop over 12 lessons at most, and the vocabulary lesson with a voice) and one in `level-complete.spec.ts`. The two `discussion.spec.ts` tests that read the fixture tutor's answer skip on a stack that runs another `LLM_PROVIDER` (CI runs the fixture).
 - `restart.spec.ts` (tagged `@restart`) restarts the API under an open page, so it runs alone afterwards, on Chromium only (`test:e2e:restart`).
 
 Two specs are special gates:
@@ -561,7 +561,7 @@ How to run them:
 | Local, on the fixture tutor, then back on the provider `.env` names | `make test-e2e` (Chromium) or `make playwright-all` (three browsers) |
 | Local, stack already up | `make playwright` (Chromium); it refuses an api on a real LLM provider unless `E2E_REAL_LLM=1` |
 | Last report | `make report` (serves `e2e/playwright-report` on port 9323) |
-| GitHub | [e2e.yml](../../.github/workflows/e2e.yml): 3 browsers x 2 parts (the specs that play lessons, and the rest), plus `content` on chromium (every French A1 lesson), webkit's rest in two shards, each on its own stack; the chromium "rest" job also runs `restart.spec.ts`; a final `playwright (production stack)` gate job |
+| GitHub | [e2e.yml](../../.github/workflows/e2e.yml): 3 browsers x 2 parts (the specs that play lessons, and the rest), plus `content` on chromium (up to 12 French A1 lessons of each kind), webkit's rest in two shards, each on its own stack; the chromium "rest" job also runs `restart.spec.ts`; a final `playwright (production stack)` gate job |
 
 On failure, CI uploads `e2e/playwright-report` and `e2e/test-results` (traces and screenshots).
 

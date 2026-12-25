@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-newspaper-weather-report",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Den Wetterbericht in der Zeitung lesen",
+  "objective": {
+    "en": "Read a newspaper weather report and find tomorrow’s weather for a region: temperatures, rain, wind and the outlook for the next days.",
+    "fr": "Lire le bulletin météo du journal et trouver le temps de demain dans une région : températures, pluie, vent et tendance pour les jours suivants.",
+    "de": "Den Wetterbericht in der Zeitung lesen und das Wetter für morgen in einer Region finden: Temperaturen, Regen, Wind und Aussichten."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:36:09.739Z",
+    "inputHashes": {
+      "outline": "b73488bdec586c0fc31d2ea1bdf57c5a9304efdda48ad6947ff6e254a7ce93af",
+      "brief": "b8091e1fbf98d584b2656de49aca22d9c49f87c4cc522809931215adaa338be3"
+    }
+  },
+  "kind": "reading",
+  "theme": "weather",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Das Wetter morgen: Im Norden nass, im Süden warm",
+      "meta": ["Donnerstag, 21. Mai"],
+      "paragraphs": [
+        "Norden: Am Freitag ist es an der Nordsee und in Hamburg meist bewölkt. Am Vormittag gibt es Schauer, am Nachmittag bleibt es trocken. Der Wind weht stark aus Westen. Die Temperaturen liegen zwischen 13 und 16 Grad.",
+        "Mitte: In Köln und Frankfurt beginnt der Tag mit Nebel. Später wird es heiter. Die Höchstwerte liegen bei 20 Grad.",
+        "Süden: In Bayern und Baden-Württemberg scheint den ganzen Tag die Sonne. Es wird bis zu 25 Grad warm, und der Wind ist nur schwach. In der Nacht kühlt es auf 11 Grad ab.",
+        "Aussichten: Am Samstag kommen die Wolken auch in den Süden. Am Abend sind dort Gewitter möglich. Am Sonntag wird es in ganz Deutschland kühler. Im Norden ist es dann wieder sonnig."
+      ],
+      "highlights": [
+        { "keywordId": "schauer", "text": "Schauer" },
+        { "keywordId": "trocken", "text": "trocken" },
+        { "keywordId": "wehen", "text": "weht" },
+        { "keywordId": "heiter", "text": "heiter" },
+        { "keywordId": "hoechstwerte", "text": "Höchstwerte" },
+        { "keywordId": "aussichten", "text": "Aussichten" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Das Wetter in Österreich",
+      "meta": ["Samstag, 10. Oktober"],
+      "paragraphs": [
+        "Morgen ist es in Wien sonnig und trocken. Am Nachmittag sind es 18 Grad. Der Wind weht schwach aus Osten.",
+        "In Tirol ist es am Vormittag noch heiter. Am Nachmittag kommen Wolken, und am Abend gibt es Schauer. Die Höchstwerte liegen hier bei 14 Grad.",
+        "Aussichten: Am Montag regnet es in ganz Österreich. Ab Dienstag wird es wieder schöner, aber es bleibt kühl."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["aussichten", "schauer", "hoechstwerte", "heiter", "wehen", "trocken"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["aussichten", "schauer", "hoechstwerte", "heiter", "wehen", "trocken"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 110,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 90
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Was möchte der Text?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Er möchte erzählen, wie das Wetter letzte Woche war."
+                },
+                { "optionId": "o2", "text": "Er möchte informieren, wie das Wetter morgen wird." },
+                {
+                  "optionId": "o3",
+                  "text": "Er möchte Werbung für einen Urlaub an der Nordsee machen."
+                },
+                { "optionId": "o4", "text": "Er möchte erklären, wie ein Gewitter entsteht." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says it: Das Wetter morgen. The text then gives the weather region by region.",
+                "fr": "Le titre le dit : Das Wetter morgen. Le texte donne ensuite le temps région par région.",
+                "de": "Der Titel sagt es: Das Wetter morgen. Dann beschreibt der Text das Wetter in jeder Region."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-temperature",
+              "question": "Wie warm wird es am Freitag in Bayern höchstens?",
+              "options": [
+                { "optionId": "o1", "text": "11 Grad" },
+                { "optionId": "o2", "text": "16 Grad" },
+                { "optionId": "o3", "text": "20 Grad" },
+                { "optionId": "o4", "text": "25 Grad" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Bayern is under Süden: Es wird bis zu 25 Grad warm. 11 degrees is the temperature at night, 16 is for the north and 20 for the middle.",
+                "fr": "Bayern se trouve sous Süden : Es wird bis zu 25 Grad warm. 11 degrés, c’est la nuit ; 16, c’est le nord et 20, le centre.",
+                "de": "Bayern steht bei Süden: Es wird bis zu 25 Grad warm. 11 Grad sind es in der Nacht, 16 Grad im Norden und 20 Grad in der Mitte."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-rain",
+              "question": "Wann regnet es am Freitag in Hamburg?",
+              "options": [
+                { "optionId": "o1", "text": "Am Vormittag" },
+                { "optionId": "o2", "text": "Am Nachmittag" },
+                { "optionId": "o3", "text": "Den ganzen Tag" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Am Vormittag gibt es Schauer. In the afternoon it stays dry: am Nachmittag bleibt es trocken.",
+                "fr": "Am Vormittag gibt es Schauer. L’après-midi, le temps reste sec : am Nachmittag bleibt es trocken.",
+                "de": "Am Vormittag gibt es Schauer. Danach regnet es nicht mehr: am Nachmittag bleibt es trocken."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-wind",
+              "question": "Wo weht am Freitag starker Wind?",
+              "options": [
+                { "optionId": "o1", "text": "In Bayern" },
+                { "optionId": "o2", "text": "In Baden-Württemberg" },
+                { "optionId": "o3", "text": "An der Nordsee" },
+                { "optionId": "o4", "text": "In ganz Deutschland" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The north has strong wind: Der Wind weht stark aus Westen. In Bayern and Baden-Württemberg the wind is light (schwach).",
+                "fr": "Le vent est fort dans le nord : Der Wind weht stark aus Westen. En Bavière et dans le Bade-Wurtemberg, il est faible (schwach).",
+                "de": "Im Norden ist der Wind stark: Der Wind weht stark aus Westen. In Bayern und Baden-Württemberg ist er nur schwach."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-outlook",
+              "statement": "Am Samstag kann es im Süden Gewitter geben.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the Aussichten say Am Abend sind dort Gewitter möglich. Dort means in the south.",
+                "fr": "Vrai : les Aussichten disent Am Abend sind dort Gewitter möglich. Dort veut dire dans le sud.",
+                "de": "Richtig: Bei den Aussichten steht: Am Abend sind dort Gewitter möglich. Dort heißt: im Süden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "In Bayern scheint den ganzen Tag die Sonne." },
+                { "pieceId": "p5", "text": "In ganz Deutschland wird es kühler." },
+                { "pieceId": "p1", "text": "In Hamburg gibt es Schauer." },
+                { "pieceId": "p4", "text": "Im Süden sind Gewitter möglich." },
+                { "pieceId": "p2", "text": "In Köln beginnt der Tag mit Nebel." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The report goes from north to south for Friday (Norden, Mitte, Süden). Then come the Aussichten: first Saturday, then Sunday.",
+                "fr": "Le bulletin va du nord au sud pour vendredi (Norden, Mitte, Süden). Ensuite viennent les Aussichten : d’abord samedi, puis dimanche.",
+                "de": "Der Bericht geht für Freitag von Norden nach Süden (Norden, Mitte, Süden). Dann kommen die Aussichten: zuerst Samstag, dann Sonntag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 147,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-day",
+              "question": "An welchem Tag ist es in Wien sonnig und trocken?",
+              "options": [
+                { "optionId": "o1", "text": "Am Freitag" },
+                { "optionId": "o2", "text": "Am Sonntag" },
+                { "optionId": "o3", "text": "Am Montag" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The newspaper is from Saturday (Samstag, 10. Oktober), so morgen is Sunday. On Monday it rains.",
+                "fr": "Le journal date de samedi (Samstag, 10. Oktober), donc morgen est dimanche. Lundi, il pleut.",
+                "de": "Die Zeitung ist von Samstag (Samstag, 10. Oktober), also ist morgen Sonntag. Am Montag regnet es."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-temperature",
+              "question": "Wie hoch sind morgen die Höchstwerte in Tirol?",
+              "options": [
+                { "optionId": "o1", "text": "10 Grad" },
+                { "optionId": "o2", "text": "18 Grad" },
+                { "optionId": "o3", "text": "14 Grad" },
+                { "optionId": "o4", "text": "20 Grad" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Die Höchstwerte liegen hier bei 14 Grad. 18 degrees is for Vienna.",
+                "fr": "Die Höchstwerte liegen hier bei 14 Grad. 18 degrés, c’est pour Vienne.",
+                "de": "Die Höchstwerte liegen hier bei 14 Grad. 18 Grad sind es in Wien."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-rain",
+              "question": "Wann gibt es morgen in Tirol Regen?",
+              "options": [
+                { "optionId": "o1", "text": "Am Vormittag" },
+                { "optionId": "o2", "text": "Am Nachmittag" },
+                { "optionId": "o3", "text": "Den ganzen Tag" },
+                { "optionId": "o4", "text": "Am Abend" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Am Abend gibt es Schauer. In the morning it is fair (heiter), and in the afternoon only clouds come.",
+                "fr": "Am Abend gibt es Schauer. Le matin, il fait plutôt beau (heiter), et l’après-midi, il y a seulement des nuages.",
+                "de": "Am Abend gibt es Schauer. Am Vormittag ist es heiter, und am Nachmittag kommen nur Wolken."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-wind",
+              "statement": "In Wien ist der Wind morgen stark.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Der Wind weht schwach aus Osten. Schwach is the opposite of stark.",
+                "fr": "Faux : Der Wind weht schwach aus Osten. Schwach est le contraire de stark.",
+                "de": "Falsch: Der Wind weht schwach aus Osten. Schwach ist das Gegenteil von stark."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-outlook",
+              "question": "Wie wird das Wetter ab Dienstag?",
+              "options": [
+                { "optionId": "o1", "text": "Schöner, aber kühl" },
+                { "optionId": "o2", "text": "Schöner und sehr warm" },
+                { "optionId": "o3", "text": "Schlechter und sehr kalt" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The Aussichten say: Ab Dienstag wird es wieder schöner, aber es bleibt kühl.",
+                "fr": "Les Aussichten disent : Ab Dienstag wird es wieder schöner, aber es bleibt kühl.",
+                "de": "Bei den Aussichten steht: Ab Dienstag wird es wieder schöner, aber es bleibt kühl."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

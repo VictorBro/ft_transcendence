@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-tips-for-learning-words",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading an article on how to learn words",
+  "objective": {
+    "en": "Read a short article with tips for learning English words, and find each tip and the reason for it.",
+    "fr": "Lire un court article avec des conseils pour apprendre des mots anglais, et retrouver chaque conseil et sa raison.",
+    "de": "Einen kurzen Artikel mit Tipps zum Lernen englischer Wörter lesen und jeden Tipp und seinen Grund finden."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:45:41.044Z",
+    "inputHashes": {
+      "outline": "5e99ad79f94302ffebd902973ce94ec42a5126b5591118721a2fc4503c3d903d",
+      "brief": "84c477064b671be5aa143eb6801171155ad9d90cc9e3b470ad70b1d3aad64f64"
+    }
+  },
+  "kind": "reading",
+  "theme": "language",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Three ways to remember new words",
+      "meta": ["By Emma Clarke"],
+      "paragraphs": [
+        "Do you learn a new word on Monday and forget it by Friday? Don’t worry, it happens to everyone. Here are three simple tips.",
+        "First, keep a notebook. Write down each new word with an example sentence, because the sentence shows you how to use the word.",
+        "Next, make flashcards. Write the English word on one side and a picture or a translation on the other. Flashcards are small, so you can carry them in your bag and test yourself on the bus.",
+        "Finally, learn words in groups. Don’t study a long list from A to Z. Put words about one topic together, for example the kitchen or the weather. It is easier to remember words when they have a link.",
+        "Ten minutes every day is better than two hours on Sunday!"
+      ],
+      "highlights": [
+        { "keywordId": "tip", "text": "tips" },
+        { "keywordId": "forget", "text": "forget" },
+        { "keywordId": "notebook", "text": "notebook" },
+        { "keywordId": "write-down", "text": "Write down" },
+        { "keywordId": "flashcard", "text": "flashcards" },
+        { "keywordId": "remember", "text": "remember" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Learn words at home",
+      "meta": ["By Daniel Reed"],
+      "paragraphs": [
+        "Do you want to learn more English words? Here are two ideas.",
+        "First, write English words on small pieces of paper. Put them on things at home, like the door, the fridge or the mirror. You see the words every day, so you remember them.",
+        "Then listen to songs in English and sing too. Singing is good for your pronunciation. Don’t translate every word, because that is slow!"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["tip", "forget", "notebook", "write-down", "flashcard", "remember"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["tip", "forget", "notebook", "write-down", "flashcard", "remember"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 115,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 95
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why did Emma Clarke write this article?",
+              "options": [
+                { "optionId": "o1", "text": "To sell an English dictionary" },
+                { "optionId": "o2", "text": "To help people remember new words" },
+                { "optionId": "o3", "text": "To invite people to an English class" },
+                { "optionId": "o4", "text": "To tell a story about her teacher" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says Three ways to remember new words, and Emma gives three simple tips.",
+                "fr": "Le titre dit Three ways to remember new words, et Emma donne trois conseils simples (three simple tips).",
+                "de": "Der Titel sagt Three ways to remember new words, und Emma gibt drei einfache Tipps (three simple tips)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-sentence",
+              "question": "Why does Emma say to write an example sentence?",
+              "options": [
+                { "optionId": "o1", "text": "It shows you how to use the word." },
+                { "optionId": "o2", "text": "It shows you how to say the word." },
+                { "optionId": "o3", "text": "It is quicker than a translation." },
+                { "optionId": "o4", "text": "It makes your notebook look nice." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The reason comes after because: the sentence shows you how to use the word.",
+                "fr": "La raison vient après because : the sentence shows you how to use the word (la phrase te montre comment utiliser le mot).",
+                "de": "Der Grund steht nach because: the sentence shows you how to use the word (der Satz zeigt dir, wie du das Wort benutzt)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-flashcards",
+              "question": "Why is it easy to use flashcards on the bus?",
+              "options": [
+                { "optionId": "o1", "text": "They are on your phone." },
+                { "optionId": "o2", "text": "They are cheap." },
+                { "optionId": "o3", "text": "They are small." },
+                { "optionId": "o4", "text": "They only have pictures." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Flashcards are small, so you can carry them in your bag. The word so introduces the result.",
+                "fr": "Flashcards are small, so you can carry them in your bag : elles sont petites, donc faciles à emporter. So introduit la conséquence.",
+                "de": "Flashcards are small, so you can carry them in your bag: Sie sind klein und passen in die Tasche. So leitet die Folge ein."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-groups",
+              "question": "Why does Emma say to learn words in groups?",
+              "options": [
+                { "optionId": "o1", "text": "It is more fun to study with friends." },
+                { "optionId": "o2", "text": "A list from A to Z is too short." },
+                { "optionId": "o3", "text": "You don’t need a notebook for this." },
+                { "optionId": "o4", "text": "Words with a link are easier to remember." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "It is easier to remember words when they have a link. The groups are groups of words, not of people.",
+                "fr": "It is easier to remember words when they have a link : un lien aide à retenir. Ce sont des groupes de mots, pas de personnes.",
+                "de": "It is easier to remember words when they have a link: Eine Verbindung hilft beim Merken. Es geht um Gruppen von Wörtern, nicht von Menschen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-time",
+              "statement": "Emma says it is best to study for two hours on Sunday.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: ten minutes every day is better than two hours on Sunday.",
+                "fr": "Faux : ten minutes every day is better than two hours on Sunday. Dix minutes par jour, c’est mieux.",
+                "de": "Falsch: ten minutes every day is better than two hours on Sunday. Zehn Minuten jeden Tag sind besser."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Put words about one topic together." },
+                { "pieceId": "p2", "text": "Write each word with an example sentence." },
+                { "pieceId": "p5", "text": "Study for a few minutes every day." },
+                { "pieceId": "p1", "text": "It is normal to forget new words." },
+                { "pieceId": "p3", "text": "Make small cards and test yourself." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Emma starts with the problem (it happens to everyone). Then First, Next and Finally introduce the three tips. The advice about ten minutes every day closes the article.",
+                "fr": "Emma commence par le problème (it happens to everyone). Puis First, Next et Finally introduisent les trois conseils. Le conseil des dix minutes par jour termine l’article.",
+                "de": "Emma beginnt mit dem Problem (it happens to everyone). Dann leiten First, Next und Finally die drei Tipps ein. Der Rat mit den zehn Minuten jeden Tag beendet den Artikel."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 150,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-reader",
+              "question": "Who is this article for?",
+              "options": [
+                { "optionId": "o1", "text": "People who want to write songs" },
+                { "optionId": "o2", "text": "People who are looking for a new home" },
+                { "optionId": "o3", "text": "People who want to learn more English words" },
+                { "optionId": "o4", "text": "People who want to work as translators" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Daniel begins with the question Do you want to learn more English words?",
+                "fr": "Daniel commence par la question Do you want to learn more English words?",
+                "de": "Daniel beginnt mit der Frage Do you want to learn more English words?"
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-paper",
+              "question": "Where does Daniel say to put the pieces of paper?",
+              "options": [
+                { "optionId": "o1", "text": "On things at home" },
+                { "optionId": "o2", "text": "In a notebook" },
+                { "optionId": "o3", "text": "In your bag" },
+                { "optionId": "o4", "text": "On your desk at school" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Put them on things at home, like the door, the fridge or the mirror.",
+                "fr": "Put them on things at home : sur des objets de la maison, comme la porte, le frigo ou le miroir.",
+                "de": "Put them on things at home: an Dinge zu Hause, zum Beispiel die Tür, den Kühlschrank oder den Spiegel."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-why",
+              "question": "How do the pieces of paper help you?",
+              "options": [
+                { "optionId": "o1", "text": "They show you example sentences." },
+                { "optionId": "o2", "text": "You see the words every day." },
+                { "optionId": "o3", "text": "You can read them on the bus." },
+                { "optionId": "o4", "text": "They have pictures on them." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "You see the words every day, so you remember them.",
+                "fr": "You see the words every day, so you remember them : tu vois les mots tous les jours, donc tu les retiens.",
+                "de": "You see the words every day, so you remember them: Du siehst die Wörter jeden Tag und merkst sie dir deshalb."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-singing",
+              "question": "Why does Daniel say that singing is a good idea?",
+              "options": [
+                { "optionId": "o1", "text": "It helps you with your spelling." },
+                { "optionId": "o2", "text": "It is quicker than reading." },
+                { "optionId": "o3", "text": "It helps you make new friends." },
+                { "optionId": "o4", "text": "It helps you with your pronunciation." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Singing is good for your pronunciation. Daniel says nothing about spelling, reading or friends.",
+                "fr": "Singing is good for your pronunciation. Daniel ne parle ni d’orthographe, ni de lecture, ni d’amis.",
+                "de": "Singing is good for your pronunciation. Daniel sagt nichts über Rechtschreibung, Lesen oder Freunde."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-translate",
+              "statement": "Daniel says you should translate every word of the songs.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Don’t translate every word, because that is slow!",
+                "fr": "Faux : Don’t translate every word, because that is slow! Traduire chaque mot prend trop de temps.",
+                "de": "Falsch: Don’t translate every word, because that is slow! Jedes Wort zu übersetzen dauert zu lange."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

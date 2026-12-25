@@ -1,0 +1,1626 @@
+{
+  "schemaVersion": 2,
+  "id": "de-synthesising-several-sources",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Mehrere Quellen zusammenführen",
+  "objective": {
+    "en": "Compare what several texts say, name contrasts and common ground, and combine them into a short overview.",
+    "fr": "Comparer ce que disent plusieurs textes, nommer les oppositions et les points communs, et en tirer une courte synthèse.",
+    "de": "Aussagen mehrerer Texte vergleichen, Gegensätze und Gemeinsamkeiten benennen und alles zu einem kurzen Überblick verbinden."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:42:44.450Z",
+    "inputHashes": {
+      "outline": "79f09499fc7506ea571add0de95ce84feb2a7edc738493327e11cffe2e550188",
+      "brief": "e63a6ac417a48e114a69d45b8255de1e0b90417e304b4cce028c40c1b9214157"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["befund", "schnittmenge", "gewichtung", "forschungsstand", "fazit"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "waehrend-der-erste",
+                "stellt-nutzen-heraus",
+                "in-einem-punkt",
+                "beide-gehen-davon-aus",
+                "befund-deckt-sich",
+                "umstritten-bleibt",
+                "folgendes-bild"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "dozentin",
+                  "text": "Herr Brandt, Sie haben zwei Texte über Tablets im Unterricht gelesen. Wie verhalten sie sich zueinander?",
+                  "translation": {
+                    "en": "Mr Brandt, you have read two texts about tablets in the classroom. How do they relate to each other?",
+                    "fr": "Monsieur Brandt, vous avez lu deux textes sur les tablettes en classe. Quel est leur rapport ?"
+                  },
+                  "note": {
+                    "en": "Sich zueinander verhalten asks about the relation between the texts, not about behaviour.",
+                    "fr": "Sich zueinander verhalten interroge sur le rapport entre les textes, pas sur un comportement.",
+                    "de": "Sich zueinander verhalten fragt hier nach der Beziehung zwischen den Texten, nicht nach dem Benehmen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "student",
+                  "text": "Während der erste Text die Kosten betont, stellt der zweite die Vorteile für die Lernenden heraus.",
+                  "translation": {
+                    "en": "While the first text emphasises the costs, the second highlights the advantages for learners.",
+                    "fr": "Alors que le premier texte insiste sur les coûts, le second met en avant les avantages pour les élèves."
+                  },
+                  "note": {
+                    "en": "Der zweite stands for der zweite Text: the noun need not be repeated.",
+                    "fr": "Der zweite remplace der zweite Text : inutile de répéter le nom.",
+                    "de": "Der zweite steht für der zweite Text: Das Nomen muss nicht wiederholt werden."
+                  },
+                  "expressionIds": ["waehrend-der-erste"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "dozentin",
+                  "text": "Das ist ein klarer Gegensatz. Gibt es auch eine Schnittmenge?",
+                  "translation": {
+                    "en": "That is a clear contrast. Is there any common ground too?",
+                    "fr": "L’opposition est nette. Y a-t-il aussi des points communs ?"
+                  },
+                  "note": {
+                    "en": "After the contrast, she asks what the texts share.",
+                    "fr": "Après l’opposition, elle demande ce que les textes partagent.",
+                    "de": "Nach dem Gegensatz fragt sie nach dem, was die Texte gemeinsam haben."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "student",
+                  "text": "Ja. In einem Punkt stimmen beide überein: Ohne Fortbildungen für die Lehrkräfte bringt die Technik wenig.",
+                  "translation": {
+                    "en": "Yes. On one point, both agree: without training for teachers, the technology achieves little.",
+                    "fr": "Oui. Sur un point, les deux sont d’accord : sans formation des enseignants, la technique n’apporte pas grand-chose."
+                  },
+                  "note": {
+                    "en": "The colon introduces the point the texts share.",
+                    "fr": "Les deux-points introduisent ce que les textes ont en commun.",
+                    "de": "Der Doppelpunkt führt zu dem Punkt, den die Texte teilen."
+                  },
+                  "expressionIds": ["in-einem-punkt"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "dozentin",
+                  "text": "Dieser Befund deckt sich mit vielen anderen Studien. Worauf stützen sich die Texte?",
+                  "translation": {
+                    "en": "This finding is consistent with many other studies. What are the texts based on?",
+                    "fr": "Ce constat concorde avec beaucoup d’autres études. Sur quoi les textes s’appuient-ils ?"
+                  },
+                  "note": {
+                    "en": "Mit takes the dative: mit vielen anderen Studien.",
+                    "fr": "Mit est suivi du datif : mit vielen anderen Studien.",
+                    "de": "Nach mit steht der Dativ: mit vielen anderen Studien."
+                  },
+                  "expressionIds": ["befund-deckt-sich"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "student",
+                  "text": "Der erste wertet Haushaltspläne aus. Der zweite stützt sich auf Interviews: Er stellt den Nutzen heraus, nennt aber kaum Zahlen.",
+                  "translation": {
+                    "en": "The first analyses budgets. The second is based on interviews: it highlights the benefits but gives hardly any figures.",
+                    "fr": "Le premier analyse des budgets. Le second s’appuie sur des entretiens : il met en avant l’utilité, mais donne à peine quelques chiffres."
+                  },
+                  "note": {
+                    "en": "A good overview also says what kind of evidence each source uses.",
+                    "fr": "Une bonne synthèse précise aussi sur quel type de données repose chaque source.",
+                    "de": "Ein guter Überblick sagt auch, auf welche Daten sich jede Quelle stützt."
+                  },
+                  "expressionIds": ["stellt-nutzen-heraus"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "dozentin",
+                  "text": "Und welche Annahme liegt beiden Texten zugrunde?",
+                  "translation": {
+                    "en": "And what assumption underlies both texts?",
+                    "fr": "Et quelle hypothèse est à la base des deux textes ?"
+                  },
+                  "note": {
+                    "en": "Zugrunde liegen takes the dative: beiden Texten.",
+                    "fr": "Zugrunde liegen se construit avec le datif : beiden Texten.",
+                    "de": "Zugrunde liegen steht mit Dativ: beiden Texten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "student",
+                  "text": "Beide Texte gehen davon aus, dass digitale Geräte im Unterricht bleiben werden. Umstritten bleibt, ob sie die Leistungen verbessern.",
+                  "translation": {
+                    "en": "Both texts assume that digital devices are in the classroom to stay. It remains disputed whether they improve performance.",
+                    "fr": "Les deux textes partent du principe que les appareils numériques resteront en classe. La question reste controversée de savoir s’ils améliorent les résultats."
+                  },
+                  "note": {
+                    "en": "First the shared assumption, then the open question.",
+                    "fr": "D’abord l’hypothèse commune, puis la question ouverte.",
+                    "de": "Erst die gemeinsame Annahme, dann die offene Frage."
+                  },
+                  "expressionIds": ["beide-gehen-davon-aus", "umstritten-bleibt"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "dozentin",
+                  "text": "Sehr gut. Und wie lautet Ihr Fazit?",
+                  "translation": {
+                    "en": "Very good. And what is your conclusion?",
+                    "fr": "Très bien. Et quelle est votre conclusion ?"
+                  },
+                  "note": {
+                    "en": "Lauten introduces the exact wording of a conclusion, a question or a name.",
+                    "fr": "Lauten introduit la formulation exacte d’une conclusion, d’une question ou d’un nom.",
+                    "de": "Lauten fragt nach dem genauen Wortlaut, etwa eines Fazits, einer Frage oder eines Namens."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "student",
+                  "text": "Insgesamt ergibt sich folgendes Bild: Tablets können nützen, aber der Erfolg hängt stark von den Lehrkräften ab.",
+                  "translation": {
+                    "en": "Overall, the following picture emerges: tablets can be useful, but success depends heavily on the teachers.",
+                    "fr": "Dans l’ensemble, le tableau suivant se dessine : les tablettes peuvent être utiles, mais le succès dépend beaucoup des enseignants."
+                  },
+                  "note": {
+                    "en": "The overview combines both texts instead of retelling them one after the other.",
+                    "fr": "La synthèse relie les deux textes au lieu de les résumer l’un après l’autre.",
+                    "de": "Der Überblick verbindet beide Texte, statt sie nacheinander nachzuerzählen."
+                  },
+                  "expressionIds": ["folgendes-bild"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "waehrend-der-erste",
+                  "answerExplanation": {
+                    "en": "Während marks a contrast here, not a time.",
+                    "fr": "Während marque ici une opposition, pas un moment.",
+                    "de": "Während drückt hier einen Gegensatz aus, keine Zeit."
+                  }
+                },
+                {
+                  "id": "stellt-nutzen-heraus",
+                  "answerExplanation": {
+                    "en": "Etwas herausstellen means to emphasise something; der Nutzen is the benefit.",
+                    "fr": "Etwas herausstellen signifie souligner quelque chose ; der Nutzen est l’utilité.",
+                    "de": "Etwas herausstellen heißt etwas betonen; der Nutzen ist der Vorteil, den etwas bringt."
+                  }
+                },
+                {
+                  "id": "in-einem-punkt",
+                  "answerExplanation": {
+                    "en": "Übereinstimmen means to agree; it is separable: stimmen … überein.",
+                    "fr": "Übereinstimmen signifie être d’accord ; il est séparable : stimmen … überein.",
+                    "de": "Übereinstimmen heißt derselben Meinung sein; es ist trennbar: stimmen … überein."
+                  }
+                },
+                {
+                  "id": "beide-gehen-davon-aus",
+                  "answerExplanation": {
+                    "en": "Davon ausgehen, dass … means to take something as given.",
+                    "fr": "Davon ausgehen, dass … signifie tenir quelque chose pour acquis.",
+                    "de": "Davon ausgehen, dass … heißt etwas als gegeben annehmen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "befund-deckt-sich",
+                  "answerExplanation": {
+                    "en": "Sich decken mit means that two results match.",
+                    "fr": "Sich decken mit signifie que deux résultats concordent.",
+                    "de": "Sich decken mit heißt, dass zwei Ergebnisse übereinstimmen."
+                  }
+                },
+                {
+                  "id": "umstritten-bleibt",
+                  "answerExplanation": {
+                    "en": "Umstritten describes something on which opinions differ.",
+                    "fr": "Umstritten qualifie ce sur quoi les avis divergent.",
+                    "de": "Umstritten ist etwas, worüber die Meinungen auseinandergehen."
+                  }
+                },
+                {
+                  "id": "folgendes-bild",
+                  "answerExplanation": {
+                    "en": "Sich ergeben means to result; das Bild is the overall impression here.",
+                    "fr": "Sich ergeben signifie résulter ; das Bild est ici l’impression d’ensemble.",
+                    "de": "Sich ergeben heißt als Ergebnis entstehen; das Bild ist hier der Gesamteindruck."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "befund",
+                  "answerExplanation": {
+                    "en": "Der Befund is a result established by a study.",
+                    "fr": "Der Befund est un résultat établi par une étude.",
+                    "de": "Der Befund ist ein Ergebnis, das eine Untersuchung feststellt."
+                  }
+                },
+                {
+                  "id": "schnittmenge",
+                  "answerExplanation": {
+                    "en": "Die Schnittmenge is what two positions share.",
+                    "fr": "Die Schnittmenge est ce que deux positions partagent.",
+                    "de": "Die Schnittmenge ist das, was zwei Positionen gemeinsam haben."
+                  }
+                },
+                {
+                  "id": "gewichtung",
+                  "answerExplanation": {
+                    "en": "Die Gewichtung comes from das Gewicht (weight).",
+                    "fr": "Die Gewichtung vient de das Gewicht (le poids).",
+                    "de": "Die Gewichtung kommt von das Gewicht."
+                  }
+                },
+                {
+                  "id": "forschungsstand",
+                  "answerExplanation": {
+                    "en": "Der Forschungsstand combines die Forschung (research) and der Stand (state).",
+                    "fr": "Der Forschungsstand réunit die Forschung (la recherche) et der Stand (l’état).",
+                    "de": "Der Forschungsstand ist der aktuelle Stand der Forschung."
+                  }
+                },
+                {
+                  "id": "fazit",
+                  "answerExplanation": {
+                    "en": "Das Fazit is the conclusion drawn at the end.",
+                    "fr": "Das Fazit est le bilan tiré à la fin.",
+                    "de": "Das Fazit ist das Ergebnis, das man am Ende zieht."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["befund", "schnittmenge", "gewichtung", "forschungsstand", "fazit"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "waehrend-der-erste",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Worin unterscheiden sich die beiden Texte?"
+              },
+              "roleId": "student",
+              "before": "",
+              "after": "nur die Anschaffung berechnet, berücksichtigt der zweite auch die Wartung.",
+              "choiceExpressionIds": [
+                "beide-gehen-davon-aus",
+                "waehrend-der-erste",
+                "umstritten-bleibt",
+                "folgendes-bild"
+              ],
+              "answerExplanation": {
+                "en": "The clause needs a subject for berechnet, and der zweite completes the contrast.",
+                "fr": "Il faut un sujet à berechnet, et der zweite complète l’opposition.",
+                "de": "Zu berechnet fehlt ein Subjekt, und der zweite vervollständigt den Gegensatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "stellt-nutzen-heraus",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Welche Haltung vertritt die zweite Autorin?"
+              },
+              "roleId": "student",
+              "before": "Sie",
+              "after": "und verweist auf motivierte Klassen.",
+              "choiceExpressionIds": [
+                "befund-deckt-sich",
+                "in-einem-punkt",
+                "stellt-nutzen-heraus",
+                "umstritten-bleibt"
+              ],
+              "answerExplanation": {
+                "en": "After the subject sie comes the verb: sie stellt … heraus.",
+                "fr": "Après le sujet sie vient le verbe : sie stellt … heraus.",
+                "de": "Nach dem Subjekt sie folgt das Verb: sie stellt … heraus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "in-einem-punkt",
+              "context": {
+                "roleId": "student",
+                "text": "Die beiden Studien widersprechen sich überall."
+              },
+              "roleId": "dozentin",
+              "before": "Nicht ganz.",
+              "after": ": Sie fordern kleinere Klassen.",
+              "choiceExpressionIds": [
+                "in-einem-punkt",
+                "waehrend-der-erste",
+                "beide-gehen-davon-aus",
+                "befund-deckt-sich"
+              ],
+              "answerExplanation": {
+                "en": "She corrects him with one shared point, named after the colon.",
+                "fr": "Elle le corrige en citant un point commun, nommé après les deux-points.",
+                "de": "Sie korrigiert ihn mit einer Gemeinsamkeit, die nach dem Doppelpunkt steht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "beide-gehen-davon-aus",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Welche Annahme teilen die beiden Texte?"
+              },
+              "roleId": "student",
+              "before": "",
+              "after": "Kinder früh an digitale Medien herangeführt werden sollten.",
+              "choiceExpressionIds": [
+                "waehrend-der-erste",
+                "folgendes-bild",
+                "befund-deckt-sich",
+                "beide-gehen-davon-aus"
+              ],
+              "answerExplanation": {
+                "en": "The verb at the end (sollten) shows a dass clause that gives the shared assumption.",
+                "fr": "Le verbe final (sollten) signale une proposition avec dass qui donne l’hypothèse commune.",
+                "de": "Das Verb am Ende (sollten) zeigt einen dass-Satz, der die gemeinsame Annahme nennt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "befund-deckt-sich",
+              "context": {
+                "roleId": "student",
+                "text": "Laut der ersten Studie lesen Kinder auf Papier gründlicher."
+              },
+              "roleId": "dozentin",
+              "before": "",
+              "after": "den Ergebnissen einer älteren Untersuchung.",
+              "choiceExpressionIds": [
+                "umstritten-bleibt",
+                "befund-deckt-sich",
+                "beide-gehen-davon-aus",
+                "in-einem-punkt"
+              ],
+              "answerExplanation": {
+                "en": "Den Ergebnissen is dative after mit.",
+                "fr": "Den Ergebnissen est au datif après mit.",
+                "de": "Den Ergebnissen ist Dativ nach mit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "umstritten-bleibt",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Ist die Frage nach der Wirkung damit geklärt?"
+              },
+              "roleId": "student",
+              "before": "Nein.",
+              "after": "die Geräte das Lernen wirklich fördern.",
+              "choiceExpressionIds": [
+                "befund-deckt-sich",
+                "waehrend-der-erste",
+                "umstritten-bleibt",
+                "folgendes-bild"
+              ],
+              "answerExplanation": {
+                "en": "The question is still open, and ob introduces it with the verb at the end.",
+                "fr": "La question reste ouverte, et ob l’introduit avec le verbe à la fin.",
+                "de": "Die Frage ist noch offen, und ob leitet sie mit dem Verb am Ende ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "folgendes-bild",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Was lässt sich aus beiden Texten schließen?"
+              },
+              "roleId": "student",
+              "before": "",
+              "after": ": Die Technik hilft vor allem dort, wo das pädagogische Konzept stimmt.",
+              "choiceExpressionIds": [
+                "folgendes-bild",
+                "umstritten-bleibt",
+                "waehrend-der-erste",
+                "beide-gehen-davon-aus"
+              ],
+              "answerExplanation": {
+                "en": "Before the colon stands a complete clause that announces the overview.",
+                "fr": "Avant les deux-points, il faut une phrase complète qui annonce la synthèse.",
+                "de": "Vor dem Doppelpunkt steht ein vollständiger Satz, der den Überblick ankündigt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "waehrend-der-erste",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Während" },
+                { "tokenId": "t2", "text": "der erste Text nur Zahlen" },
+                { "tokenId": "t4", "text": "liefert," },
+                { "tokenId": "t5", "text": "schildert" },
+                { "tokenId": "t6", "text": "der zweite" },
+                { "tokenId": "t7", "text": "persönliche Erfahrungen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Verb at the end of the während clause, then the main clause starts with its verb: liefert, schildert.",
+                "fr": "Verbe à la fin de la proposition avec während, puis la principale commence par son verbe : liefert, schildert.",
+                "de": "Im während-Satz steht das Verb am Ende, der Hauptsatz beginnt mit dem Verb: liefert, schildert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "stellt-nutzen-heraus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Der zweite Artikel" },
+                { "tokenId": "t2", "text": "stellt" },
+                { "tokenId": "t3", "text": "den Nutzen" },
+                { "tokenId": "t4", "text": "heraus," },
+                { "tokenId": "t5", "text": "geht" },
+                { "tokenId": "t6", "text": "aber auch auf Risiken" },
+                { "tokenId": "t7", "text": "ein." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Two separable verbs: stellt … heraus and geht … ein.",
+                "fr": "Deux verbes séparables : stellt … heraus et geht … ein.",
+                "de": "Zwei trennbare Verben: stellt … heraus und geht … ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "in-einem-punkt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "In einem Punkt" },
+                { "tokenId": "t2", "text": "stimmen" },
+                { "tokenId": "t3", "text": "beide" },
+                { "tokenId": "t4", "text": "überein:" },
+                { "tokenId": "t5", "text": "Die Schulen" },
+                { "tokenId": "t6", "text": "brauchen" },
+                { "tokenId": "t7", "text": "mehr Personal." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The verb is in second position, überein closes the clause before the colon.",
+                "fr": "Le verbe est en deuxième position, überein ferme la phrase avant les deux-points.",
+                "de": "Das Verb steht auf Position 2, überein schließt den Satz vor dem Doppelpunkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "beide-gehen-davon-aus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Beide Texte" },
+                { "tokenId": "t2", "text": "gehen" },
+                { "tokenId": "t3", "text": "davon aus," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Unterricht" },
+                { "tokenId": "t6", "text": "digitaler" },
+                { "tokenId": "t7", "text": "wird." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Davon points ahead to the dass clause, which ends with its verb.",
+                "fr": "Davon annonce la proposition avec dass, qui se termine par son verbe.",
+                "de": "Davon weist auf den dass-Satz voraus, der mit dem Verb endet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "befund-deckt-sich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dieser Befund" },
+                { "tokenId": "t2", "text": "deckt" },
+                { "tokenId": "t3", "text": "sich" },
+                { "tokenId": "t4", "text": "mit" },
+                { "tokenId": "t5", "text": "den Erfahrungen" },
+                { "tokenId": "t6", "text": "vieler Schulen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Sich follows the verb directly, then comes mit + dative.",
+                "fr": "Sich suit directement le verbe, puis vient mit + datif.",
+                "de": "Sich folgt direkt auf das Verb, danach kommt mit + Dativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "umstritten-bleibt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Umstritten" },
+                { "tokenId": "t2", "text": "bleibt," },
+                { "tokenId": "t3", "text": "ob" },
+                { "tokenId": "t4", "text": "die Geräte" },
+                { "tokenId": "t5", "text": "wirklich nötig" },
+                { "tokenId": "t6", "text": "sind." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Umstritten opens the sentence; the ob clause ends with sind.",
+                "fr": "Umstritten ouvre la phrase ; la proposition avec ob se termine par sind.",
+                "de": "Umstritten eröffnet den Satz; der ob-Satz endet mit sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "folgendes-bild",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Insgesamt" },
+                { "tokenId": "t2", "text": "ergibt sich" },
+                { "tokenId": "t3", "text": "folgendes Bild:" },
+                { "tokenId": "t4", "text": "Die Meinungen" },
+                { "tokenId": "t5", "text": "gehen" },
+                { "tokenId": "t6", "text": "weit" },
+                { "tokenId": "t7", "text": "auseinander." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The announcement comes first, the overview follows after the colon.",
+                "fr": "L’annonce vient d’abord, la synthèse suit après les deux-points.",
+                "de": "Zuerst kommt die Ankündigung, nach dem Doppelpunkt folgt der Überblick."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "waehrend-der-erste",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Worin unterscheiden sich die beiden Texte über Handys?"
+              },
+              "roleId": "student",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Beide Texte gehen davon aus, dass Medien den Alltag prägen."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Während der erste Text Verbote fordert, setzt der zweite auf Aufklärung."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "In einem Punkt stimmen beide überein: Eltern tragen Verantwortung."
+                },
+                { "optionId": "o4", "text": "Dieser Befund deckt sich mit meinen Erwartungen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks for a difference; only the während sentence gives one.",
+                "fr": "Elle demande une différence ; seule la phrase avec während en donne une.",
+                "de": "Sie fragt nach einem Unterschied; nur der Satz mit während nennt einen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "stellt-nutzen-heraus",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Äußert sich der zweite Artikel eher kritisch oder eher positiv?"
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "Umstritten bleibt, ob die Schulen genug Geld haben." },
+                { "optionId": "o2", "text": "Der erste Artikel warnt vor hohen Kosten." },
+                { "optionId": "o3", "text": "Beide Artikel sind letztes Jahr erschienen." },
+                {
+                  "optionId": "o4",
+                  "text": "Eher positiv: Er stellt den Nutzen heraus und nennt kaum Nachteile."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Only this reply describes the attitude of the second article.",
+                "fr": "Seule cette réponse décrit la position du second article.",
+                "de": "Nur diese Antwort beschreibt die Haltung des zweiten Artikels."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "in-einem-punkt",
+              "context": {
+                "roleId": "student",
+                "text": "Die beiden Autoren sind sich völlig uneinig."
+              },
+              "roleId": "dozentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nicht völlig. In einem Punkt stimmen beide überein: Handys gehören nicht in die Prüfung."
+                },
+                { "optionId": "o2", "text": "Stimmt, beide kommen zum selben Ergebnis." },
+                { "optionId": "o3", "text": "Ja, denn sie vertreten dieselbe Meinung." },
+                { "optionId": "o4", "text": "Doch, sie widersprechen sich in jedem Punkt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She limits his claim with one shared point. The other replies contradict themselves or do not fit his statement.",
+                "fr": "Elle nuance son affirmation par un point commun. Les autres réponses se contredisent ou ne vont pas avec sa phrase.",
+                "de": "Sie schränkt seine Aussage mit einer Gemeinsamkeit ein. Die anderen Antworten sind widersprüchlich oder passen nicht zu seiner Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "beide-gehen-davon-aus",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Welche Annahme ist den Texten gemeinsam?"
+              },
+              "roleId": "student",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Während der erste Text Regeln verlangt, lehnt der zweite sie ab."
+                },
+                { "optionId": "o2", "text": "Umstritten bleibt, ob Kinder davon profitieren." },
+                {
+                  "optionId": "o3",
+                  "text": "Beide Texte gehen davon aus, dass Kinder ohnehin digitale Medien nutzen."
+                },
+                { "optionId": "o4", "text": "Nur der zweite Text stellt den Nutzen heraus." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "A shared assumption is introduced by beide Texte gehen davon aus, dass.",
+                "fr": "Une hypothèse commune s’introduit par beide Texte gehen davon aus, dass.",
+                "de": "Eine gemeinsame Annahme leitest du mit beide Texte gehen davon aus, dass ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "befund-deckt-sich",
+              "context": {
+                "roleId": "student",
+                "text": "In der ersten Studie lernen Kinder in kleinen Gruppen besser."
+              },
+              "roleId": "dozentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dem widerspricht die zweite Studie: Auch dort schneiden kleine Gruppen besser ab."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Dieser Befund deckt sich mit der zweiten Studie: Auch dort schneiden kleine Gruppen besser ab."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Das bestätigt die zweite Studie: Dort schneiden große Gruppen besser ab."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Da sind sich beide einig: In der zweiten Studie spielt die Gruppengröße keine Rolle."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Same result, so the findings match. In the other replies, the link does not fit the result.",
+                "fr": "Même résultat, donc les constats concordent. Dans les autres réponses, le lien ne va pas avec le résultat.",
+                "de": "Gleiches Ergebnis, also decken sich die Befunde. In den anderen Antworten passt die Verknüpfung nicht zum Ergebnis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "umstritten-bleibt",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Welche Frage können die Texte nicht klären?"
+              },
+              "roleId": "student",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "In einem Punkt stimmen beide überein: Tablets sind teuer."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Beide Texte gehen davon aus, dass Tablets motivieren."
+                },
+                { "optionId": "o3", "text": "Beide belegen eindeutig, dass Fortbildungen helfen." },
+                {
+                  "optionId": "o4",
+                  "text": "Umstritten bleibt, ob Tablets die Konzentration stören."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for an open question; the other replies name points of agreement.",
+                "fr": "Elle demande une question ouverte ; les autres réponses citent des points d’accord.",
+                "de": "Sie fragt nach einer offenen Frage; die anderen Antworten nennen Gemeinsamkeiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "folgendes-bild",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Fassen Sie bitte beide Texte in einem Satz zusammen."
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "Der erste Text ist deutlich länger als der zweite." },
+                { "optionId": "o2", "text": "Der erste Text nennt vor allem die Kosten." },
+                {
+                  "optionId": "o3",
+                  "text": "Insgesamt ergibt sich folgendes Bild: Tablets sind teuer, können das Lernen aber bereichern."
+                },
+                { "optionId": "o4", "text": "Den zweiten Text habe ich noch nicht gelesen." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Only this reply sums up the content of both texts.",
+                "fr": "Seule cette réponse résume le contenu des deux textes.",
+                "de": "Nur diese Antwort fasst den Inhalt beider Texte zusammen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-befund",
+              "wordId": "befund",
+              "prompt": { "en": "finding (Bef…)", "fr": "constat (Bef…)" },
+              "accepted": { "answers": ["der Befund", "Der Befund"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Befund.",
+                "fr": "Nom masculin : der Befund.",
+                "de": "Maskulines Nomen: der Befund."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schnittmenge",
+              "wordId": "schnittmenge",
+              "prompt": {
+                "en": "overlap, common ground (Schn…)",
+                "fr": "points communs, intersection (Schn…)"
+              },
+              "accepted": { "answers": ["die Schnittmenge", "Die Schnittmenge"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Schnittmenge, like die Menge.",
+                "fr": "Nom féminin : die Schnittmenge, comme die Menge.",
+                "de": "Feminines Nomen: die Schnittmenge, wie die Menge."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gewichtung",
+              "wordId": "gewichtung",
+              "prompt": { "en": "weighting (Gew…)", "fr": "pondération (Gew…)" },
+              "accepted": { "answers": ["die Gewichtung", "Die Gewichtung"] },
+              "answerExplanation": {
+                "en": "Feminine noun with the suffix -ung: die Gewichtung.",
+                "fr": "Nom féminin avec le suffixe -ung : die Gewichtung.",
+                "de": "Feminines Nomen mit der Endung -ung: die Gewichtung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-forschungsstand",
+              "wordId": "forschungsstand",
+              "prompt": {
+                "en": "state of research (Forschungsst…)",
+                "fr": "état de la recherche (Forschungsst…)"
+              },
+              "accepted": { "answers": ["der Forschungsstand", "Der Forschungsstand"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Forschungsstand, like der Stand.",
+                "fr": "Nom masculin : der Forschungsstand, comme der Stand.",
+                "de": "Maskulines Nomen: der Forschungsstand, wie der Stand."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fazit",
+              "wordId": "fazit",
+              "prompt": { "en": "conclusion (Faz…)", "fr": "conclusion (Faz…)" },
+              "accepted": { "answers": ["das Fazit", "Das Fazit"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Fazit.",
+                "fr": "Nom neutre : das Fazit.",
+                "de": "Neutrales Nomen: das Fazit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "waehrend-der-erste",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Wie stehen die beiden Texte zur Ganztagsschule?"
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "Während" },
+                { "tokenId": "t2", "text": "der erste Text hohe Kosten" },
+                { "tokenId": "t4", "text": "beklagt," },
+                { "tokenId": "t5", "text": "lobt" },
+                { "tokenId": "t6", "text": "der zweite" },
+                { "tokenId": "t7", "text": "das Angebot." },
+                { "tokenId": "t8", "text": "den zweiten" },
+                { "tokenId": "t9", "text": "Trotz" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Während opens the contrast; der zweite is the subject of lobt, so it is nominative.",
+                "fr": "Während ouvre l’opposition ; der zweite est le sujet de lobt, donc au nominatif.",
+                "de": "Während leitet den Gegensatz ein; der zweite ist das Subjekt von lobt und steht im Nominativ."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "stellt-nutzen-heraus",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Wie bewertet die zweite Autorin die Ganztagsschule?"
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie" },
+                { "tokenId": "t2", "text": "stellt" },
+                { "tokenId": "t3", "text": "den Nutzen" },
+                { "tokenId": "t4", "text": "heraus," },
+                { "tokenId": "t5", "text": "weil" },
+                { "tokenId": "t6", "text": "berufstätige Eltern" },
+                { "tokenId": "t7", "text": "entlastet werden." },
+                { "tokenId": "t8", "text": "hervor," },
+                { "tokenId": "t9", "text": "deshalb" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Stellen goes with heraus (hervor goes with heben). Weil sends the verb to the end; deshalb does not.",
+                "fr": "Stellen va avec heraus (hervor va avec heben). Weil renvoie le verbe à la fin, deshalb non.",
+                "de": "Zu stellen gehört heraus (hervor gehört zu heben). Nach weil steht das Verb am Ende, nach deshalb nicht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "befund-deckt-sich",
+              "context": {
+                "roleId": "student",
+                "text": "Laut der Studie sind Kinder in der Ganztagsschule nachmittags seltener allein."
+              },
+              "roleId": "dozentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dieser Befund" },
+                { "tokenId": "t2", "text": "deckt" },
+                { "tokenId": "t3", "text": "sich" },
+                { "tokenId": "t4", "text": "mit" },
+                { "tokenId": "t5", "text": "den Angaben" },
+                { "tokenId": "t6", "text": "der Eltern." },
+                { "tokenId": "t7", "text": "die Angaben" },
+                { "tokenId": "t8", "text": "überein" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Mit takes the dative: den Angaben. Überein belongs to stimmen, not to sich decken.",
+                "fr": "Mit demande le datif : den Angaben. Überein va avec stimmen, pas avec sich decken.",
+                "de": "Nach mit steht der Dativ: den Angaben. Überein gehört zu stimmen, nicht zu sich decken."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "umstritten-bleibt",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Sind damit alle Fragen zur Ganztagsschule beantwortet?"
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein. Umstritten" },
+                { "tokenId": "t2", "text": "bleibt," },
+                { "tokenId": "t3", "text": "ob" },
+                { "tokenId": "t4", "text": "sich" },
+                { "tokenId": "t5", "text": "die Noten" },
+                { "tokenId": "t6", "text": "verbessern." },
+                { "tokenId": "t7", "text": "wenn" },
+                { "tokenId": "t8", "text": "wird," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t3", "t5", "t4", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "An open yes-or-no question is introduced by ob, not wenn; the fixed phrase uses bleibt.",
+                "fr": "Une question ouverte à réponse oui ou non s’introduit par ob, pas par wenn ; la tournure se forme avec bleibt.",
+                "de": "Eine offene Ja-Nein-Frage leitest du mit ob ein, nicht mit wenn; die Wendung steht mit bleibt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson, in the present tense. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon, au présent. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion, im Präsens. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "dozentin",
+                  "before": "Herr Brandt, was sagen Ihre beiden Quellen zu Noten in der Grundschule?",
+                  "translation": {
+                    "en": "Mr Brandt, what do your two sources say about marks in primary school?",
+                    "fr": "Monsieur Brandt, que disent vos deux sources sur les notes à l’école primaire ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "student",
+                  "before": "Der erste Text will die Noten abschaffen, der zweite will sie behalten.",
+                  "translation": {
+                    "en": "The first text wants to abolish marks, the second wants to keep them.",
+                    "fr": "Le premier texte veut supprimer les notes, le second veut les garder."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "dozentin",
+                  "before": "Gibt es trotzdem eine Gemeinsamkeit?",
+                  "translation": {
+                    "en": "Do they have anything in common all the same?",
+                    "fr": "Ont-ils malgré tout quelque chose en commun ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "student",
+                  "before": "",
+                  "translation": {
+                    "en": "On one point, both agree: children learn more from honest feedback.",
+                    "fr": "Sur un point, les deux sont d’accord : les enfants apprennent davantage grâce à des retours honnêtes."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "in-einem-punkt",
+                    "accepted": {
+                      "answers": [
+                        "In einem Punkt stimmen beide überein",
+                        "Beide stimmen in einem Punkt überein"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Übereinstimmen is separable: In einem Punkt stimmen beide überein.",
+                      "fr": "Übereinstimmen est séparable : In einem Punkt stimmen beide überein.",
+                      "de": "Übereinstimmen ist trennbar: In einem Punkt stimmen beide überein."
+                    }
+                  },
+                  "after": ": Kinder lernen durch ehrliche Rückmeldungen mehr. (in einem Punkt, beide, übereinstimmen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "dozentin",
+                  "before": "",
+                  "translation": {
+                    "en": "This finding is consistent with my own observations.",
+                    "fr": "Ce constat concorde avec mes propres observations."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "befund-deckt-sich",
+                    "accepted": { "answers": ["Dieser Befund deckt sich mit"] },
+                    "answerExplanation": {
+                      "en": "Sich decken takes mit + dative: mit meinen eigenen Beobachtungen.",
+                      "fr": "Sich decken se construit avec mit + datif : mit meinen eigenen Beobachtungen.",
+                      "de": "Sich decken steht mit mit + Dativ: mit meinen eigenen Beobachtungen."
+                    }
+                  },
+                  "after": "meinen eigenen Beobachtungen. (dieser Befund, sich decken)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "student",
+                  "before": "Es gibt noch eine Gemeinsamkeit:",
+                  "translation": {
+                    "en": "There is one more thing they share: both texts assume that marks create pressure.",
+                    "fr": "Il y a encore un point commun : les deux textes partent du principe que les notes créent de la pression."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "beide-gehen-davon-aus",
+                    "accepted": {
+                      "answers": [
+                        "Beide Texte gehen davon aus, dass",
+                        "beide Texte gehen davon aus, dass"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A comma stands before dass: Beide Texte gehen davon aus, dass …",
+                      "fr": "Il faut une virgule avant dass : Beide Texte gehen davon aus, dass …",
+                      "de": "Vor dass steht ein Komma: Beide Texte gehen davon aus, dass …"
+                    }
+                  },
+                  "after": "Noten Druck erzeugen. (beide Texte, davon ausgehen, dass)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "dozentin",
+                  "before": "Und wie verbinden Sie die Quellen zu einem Überblick?",
+                  "translation": {
+                    "en": "And how do you combine the sources into an overview?",
+                    "fr": "Et comment reliez-vous les sources en une synthèse ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "student",
+                  "before": "",
+                  "translation": {
+                    "en": "Overall, the following picture emerges: marks are disputed, but feedback is indispensable.",
+                    "fr": "Dans l’ensemble, le tableau suivant se dessine : les notes sont controversées, mais les retours sont indispensables."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "folgendes-bild",
+                    "accepted": {
+                      "answers": [
+                        "Insgesamt ergibt sich folgendes Bild",
+                        "Folgendes Bild ergibt sich insgesamt",
+                        "Es ergibt sich insgesamt folgendes Bild"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "After insgesamt the verb comes second: Insgesamt ergibt sich folgendes Bild.",
+                      "fr": "Après insgesamt, le verbe est en deuxième position : Insgesamt ergibt sich folgendes Bild.",
+                      "de": "Nach insgesamt steht das Verb auf Position 2: Insgesamt ergibt sich folgendes Bild."
+                    }
+                  },
+                  "after": ": Noten sind umstritten, Rückmeldungen aber unverzichtbar. (insgesamt, sich ergeben, folgendes Bild)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "dozentin",
+                  "before": "Überzeugend. Schreiben Sie das genau so in Ihre Hausarbeit.",
+                  "translation": {
+                    "en": "Convincing. Write it exactly like that in your paper.",
+                    "fr": "Convaincant. Écrivez-le exactement ainsi dans votre travail."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "student",
+                  "before": "Das mache ich. Vielen Dank für Ihre Hilfe!",
+                  "translation": {
+                    "en": "I will. Thank you very much for your help!",
+                    "fr": "Je le ferai. Merci beaucoup pour votre aide !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1769 @@
+{
+  "schemaVersion": 2,
+  "id": "en-calling-a-company",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Calling a company",
+  "objective": {
+    "en": "Phone a company, ask for the right person, wait on the line and leave a clear message with a number to call back.",
+    "fr": "Téléphoner à une entreprise, demander la bonne personne, patienter et laisser un message clair avec un numéro de rappel.",
+    "de": "Bei einer Firma anrufen, nach der richtigen Person fragen, in der Leitung bleiben und eine klare Nachricht mit Rückrufnummer hinterlassen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:44:59.834Z",
+    "inputHashes": {
+      "outline": "ff86e28e54073d8405c0b988d122cf53a2f3d0468097ee2772cf4bf3a206ba5a",
+      "brief": "740be33f090c95000d1f7e1ca14c6ee105527bfbdef6b61d6553fe1ce250952a"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["extension", "switchboard", "voicemail", "reference-number"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "put-me-through",
+                "whos-calling",
+                "calling-about",
+                "ill-hold",
+                "take-a-message",
+                "tell-her-that",
+                "call-me-back",
+                "read-that-back"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "receptionist",
+                  "text": "Good morning, Brightwell Furniture. How can I help?",
+                  "translation": {
+                    "fr": "Brightwell Furniture, bonjour. Que puis-je faire pour vous ?",
+                    "de": "Guten Morgen, Brightwell Furniture. Wie kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "Companies often answer with a greeting, their name and an offer of help.",
+                    "fr": "Les entreprises répondent souvent par une salutation, leur nom et une offre d’aide.",
+                    "de": "Firmen melden sich oft mit einem Gruß, ihrem Namen und einem Hilfsangebot."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "caller",
+                  "text": "Hello. Could you put me through to Ms Shah in customer services, please?",
+                  "translation": {
+                    "fr": "Bonjour. Pourriez-vous me passer Mme Shah, du service clients, s’il vous plaît ?",
+                    "de": "Guten Morgen. Könnten Sie mich bitte mit Frau Shah vom Kundendienst verbinden?"
+                  },
+                  "note": {
+                    "en": "Put someone through means connect them by phone. Me goes between put and through.",
+                    "fr": "Put someone through veut dire mettre en relation par téléphone. Me se place entre put et through.",
+                    "de": "Put someone through heißt jemanden telefonisch verbinden. Me steht zwischen put und through."
+                  },
+                  "expressionIds": ["put-me-through"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "receptionist",
+                  "text": "Of course. Who’s calling, please?",
+                  "translation": {
+                    "fr": "Bien sûr. C’est de la part de qui, s’il vous plaît ?",
+                    "de": "Natürlich. Wer spricht, bitte?"
+                  },
+                  "note": {
+                    "en": "More polite on the phone than Who are you?",
+                    "fr": "Plus poli au téléphone que Who are you?",
+                    "de": "Am Telefon höflicher als Who are you?"
+                  },
+                  "expressionIds": ["whos-calling"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "caller",
+                  "text": "It’s Tom Hadley. I’m calling about my order, a desk that arrived damaged.",
+                  "translation": {
+                    "fr": "Tom Hadley. J’appelle au sujet de ma commande, un bureau qui est arrivé abîmé.",
+                    "de": "Hier ist Tom Hadley. Ich rufe wegen meiner Bestellung an, einem Schreibtisch, der beschädigt angekommen ist."
+                  },
+                  "note": {
+                    "en": "On the phone, give your name with It’s or This is, then the reason for your call.",
+                    "fr": "Au téléphone, donne ton nom avec It’s ou This is, puis la raison de ton appel.",
+                    "de": "Nenne am Telefon deinen Namen mit It’s oder This is und dann den Grund deines Anrufs."
+                  },
+                  "expressionIds": ["calling-about"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "receptionist",
+                  "text": "Thank you, Mr Hadley. Her line’s busy at the moment. Would you like to wait?",
+                  "translation": {
+                    "fr": "Merci, M. Hadley. Sa ligne est occupée pour le moment. Souhaitez-vous patienter ?",
+                    "de": "Danke, Herr Hadley. Bei ihr ist gerade besetzt. Möchten Sie warten?"
+                  },
+                  "note": {
+                    "en": "The line’s busy means that the person is already on the phone.",
+                    "fr": "The line’s busy veut dire que la personne est déjà au téléphone.",
+                    "de": "The line’s busy heißt, dass die Person schon telefoniert."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "caller",
+                  "text": "Yes, that’s fine. I’ll hold.",
+                  "translation": {
+                    "fr": "Oui, pas de problème. Je patiente.",
+                    "de": "Ja, kein Problem. Ich bleibe dran."
+                  },
+                  "note": {
+                    "en": "Short for I’ll hold the line.",
+                    "fr": "Forme courte de I’ll hold the line.",
+                    "de": "Kurz für I’ll hold the line."
+                  },
+                  "expressionIds": ["ill-hold"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "receptionist",
+                  "text": "Thanks for holding. I’m afraid she’s not answering. Can I take a message?",
+                  "translation": {
+                    "fr": "Merci d’avoir patienté. Je regrette, elle ne répond pas. Je peux prendre un message ?",
+                    "de": "Danke fürs Warten. Leider geht sie nicht ran. Kann ich etwas ausrichten?"
+                  },
+                  "note": {
+                    "en": "I’m afraid introduces bad news politely.",
+                    "fr": "I’m afraid introduit poliment une mauvaise nouvelle.",
+                    "de": "I’m afraid leitet höflich eine schlechte Nachricht ein."
+                  },
+                  "expressionIds": ["take-a-message"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "caller",
+                  "text": "Yes, please. Could you tell her that one of the legs is broken?",
+                  "translation": {
+                    "fr": "Oui, s’il vous plaît. Pourriez-vous lui dire que l’un des pieds est cassé ?",
+                    "de": "Ja, bitte. Könnten Sie ihr ausrichten, dass eines der Beine kaputt ist?"
+                  },
+                  "note": {
+                    "en": "After that, use the normal word order of a statement.",
+                    "fr": "Après that, garde l’ordre des mots d’une phrase affirmative.",
+                    "de": "Nach that folgt die normale Wortstellung eines Aussagesatzes."
+                  },
+                  "expressionIds": ["tell-her-that"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "receptionist",
+                  "text": "Certainly. Do you have a reference number?",
+                  "translation": {
+                    "fr": "Certainement. Avez-vous un numéro de référence ?",
+                    "de": "Gern. Haben Sie eine Referenznummer?"
+                  },
+                  "note": {
+                    "en": "Keep this number ready before you call.",
+                    "fr": "Prépare ce numéro avant d’appeler.",
+                    "de": "Halte diese Nummer bereit, bevor du anrufst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "caller",
+                  "text": "Yes, it’s BF 4072. Could she call me back on 07700 900142?",
+                  "translation": {
+                    "fr": "Oui, c’est BF 4072. Pourrait-elle me rappeler au 07700 900142 ?",
+                    "de": "Ja, BF 4072. Könnte sie mich unter 07700 900142 zurückrufen?"
+                  },
+                  "note": {
+                    "en": "Say phone numbers digit by digit. Many British speakers say oh for 0.",
+                    "fr": "Dis les numéros de téléphone chiffre par chiffre. Beaucoup de Britanniques disent oh pour 0.",
+                    "de": "Sag Telefonnummern Ziffer für Ziffer. Viele Briten sagen oh für 0."
+                  },
+                  "expressionIds": ["call-me-back"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "receptionist",
+                  "text": "Let me read that back to you: BF 4072, and your number is 07700 900142.",
+                  "translation": {
+                    "fr": "Je vous relis ce que j’ai noté : BF 4072, et votre numéro est le 07700 900142.",
+                    "de": "Ich lese Ihnen das noch einmal vor: BF 4072, und Ihre Nummer ist 07700 900142."
+                  },
+                  "note": {
+                    "en": "Listen carefully here: this is your chance to correct a mistake.",
+                    "fr": "Écoute bien à ce moment : c’est l’occasion de corriger une erreur.",
+                    "de": "Hör hier genau zu: Jetzt kannst du einen Fehler korrigieren."
+                  },
+                  "expressionIds": ["read-that-back"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "caller",
+                  "text": "That’s right. I’ll be at home all afternoon.",
+                  "translation": {
+                    "fr": "C’est exact. Je serai chez moi tout l’après-midi.",
+                    "de": "Das stimmt. Ich bin den ganzen Nachmittag zu Hause."
+                  },
+                  "note": {
+                    "en": "Saying when you are free makes the message more useful.",
+                    "fr": "Dire quand tu es disponible rend le message plus utile.",
+                    "de": "Wenn du sagst, wann du erreichbar bist, ist die Nachricht nützlicher."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "receptionist",
+                  "text": "Thank you. I’ll make sure she gets the message.",
+                  "translation": {
+                    "fr": "Merci. Je veillerai à ce qu’elle reçoive le message.",
+                    "de": "Danke. Ich sorge dafür, dass sie die Nachricht bekommt."
+                  },
+                  "note": {
+                    "en": "Make sure means check that something really happens.",
+                    "fr": "Make sure veut dire veiller à ce que quelque chose se fasse vraiment.",
+                    "de": "Make sure heißt dafür sorgen, dass etwas wirklich geschieht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "caller",
+                  "text": "Thank you very much. Goodbye.",
+                  "translation": {
+                    "fr": "Merci beaucoup. Au revoir.",
+                    "de": "Vielen Dank. Auf Wiederhören."
+                  },
+                  "note": {
+                    "en": "Thank the person before you hang up.",
+                    "fr": "Remercie la personne avant de raccrocher.",
+                    "de": "Bedanke dich, bevor du auflegst."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "put-me-through",
+                  "answerExplanation": {
+                    "en": "Put someone through means connect them by phone.",
+                    "fr": "Put someone through veut dire mettre quelqu’un en relation par téléphone.",
+                    "de": "Put someone through heißt jemanden telefonisch verbinden."
+                  }
+                },
+                {
+                  "id": "whos-calling",
+                  "answerExplanation": {
+                    "en": "The receptionist asks for your name.",
+                    "fr": "La réceptionniste demande ton nom.",
+                    "de": "Die Rezeptionistin fragt nach deinem Namen."
+                  }
+                },
+                {
+                  "id": "calling-about",
+                  "answerExplanation": {
+                    "en": "About introduces the reason for the call.",
+                    "fr": "About introduit la raison de l’appel.",
+                    "de": "About leitet den Grund des Anrufs ein."
+                  }
+                },
+                {
+                  "id": "ill-hold",
+                  "answerExplanation": {
+                    "en": "Hold means wait on the line here.",
+                    "fr": "Ici, hold veut dire rester en ligne.",
+                    "de": "Hold heißt hier in der Leitung bleiben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "take-a-message",
+                  "answerExplanation": {
+                    "en": "The receptionist offers to write down a message.",
+                    "fr": "La réceptionniste propose de noter un message.",
+                    "de": "Die Rezeptionistin bietet an, eine Nachricht zu notieren."
+                  }
+                },
+                {
+                  "id": "tell-her-that",
+                  "answerExplanation": {
+                    "en": "Introduces the message you want to leave for a woman.",
+                    "fr": "Introduit le message que tu veux laisser à une femme.",
+                    "de": "Leitet die Nachricht ein, die du einer Frau hinterlassen möchtest."
+                  }
+                },
+                {
+                  "id": "call-me-back",
+                  "answerExplanation": {
+                    "en": "Call back means return a call; the number follows on.",
+                    "fr": "Call back veut dire rappeler ; le numéro vient après on.",
+                    "de": "Call back heißt zurückrufen; die Nummer steht nach on."
+                  }
+                },
+                {
+                  "id": "read-that-back",
+                  "answerExplanation": {
+                    "en": "Read back means read something aloud to check it.",
+                    "fr": "Read back veut dire relire à voix haute pour vérifier.",
+                    "de": "Read back heißt etwas zur Kontrolle laut vorlesen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "extension",
+                  "answerExplanation": {
+                    "en": "The short number of one phone inside a company.",
+                    "fr": "Le numéro court d’un téléphone à l’intérieur d’une entreprise.",
+                    "de": "Die kurze Nummer eines Telefons innerhalb einer Firma."
+                  }
+                },
+                {
+                  "id": "switchboard",
+                  "answerExplanation": {
+                    "en": "Calls to a company arrive here and are passed on.",
+                    "fr": "Les appels à une entreprise arrivent là et sont transférés.",
+                    "de": "Hier kommen Anrufe in einer Firma an und werden weitergeleitet."
+                  }
+                },
+                {
+                  "id": "voicemail",
+                  "answerExplanation": {
+                    "en": "It records a spoken message when nobody answers.",
+                    "fr": "Elle enregistre un message vocal quand personne ne répond.",
+                    "de": "Sie nimmt eine gesprochene Nachricht auf, wenn niemand abnimmt."
+                  }
+                },
+                {
+                  "id": "reference-number",
+                  "answerExplanation": {
+                    "en": "It helps a company find your order or file.",
+                    "fr": "Il aide une entreprise à retrouver ta commande ou ton dossier.",
+                    "de": "Damit findet eine Firma deine Bestellung oder Akte."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "put-me-through",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Good afternoon, Harlow Insurance. How can I help you?"
+              },
+              "roleId": "caller",
+              "before": "",
+              "after": "the claims department, please?",
+              "choiceExpressionIds": [
+                "calling-about",
+                "put-me-through",
+                "call-me-back",
+                "tell-her-that"
+              ],
+              "answerExplanation": {
+                "en": "He asks to be connected to a department.",
+                "fr": "Il demande à être mis en relation avec un service.",
+                "de": "Er möchte mit einer Abteilung verbunden werden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "whos-calling",
+              "context": {
+                "roleId": "caller",
+                "text": "Good morning. I’d like to speak to Mr Lee, please."
+              },
+              "roleId": "receptionist",
+              "before": "Certainly.",
+              "after": "I’ll see if he’s in his office.",
+              "choiceExpressionIds": ["whos-calling", "ill-hold", "read-that-back", "call-me-back"],
+              "answerExplanation": {
+                "en": "The caller has not given his name, so she asks for it.",
+                "fr": "L’appelant n’a pas donné son nom, alors elle le demande.",
+                "de": "Der Anrufer hat seinen Namen nicht genannt, also fragt sie danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "calling-about",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Customer services, Karen speaking. How can I help?"
+              },
+              "roleId": "caller",
+              "before": "Hello.",
+              "after": "a parcel that never arrived.",
+              "choiceExpressionIds": [
+                "put-me-through",
+                "tell-her-that",
+                "calling-about",
+                "call-me-back"
+              ],
+              "answerExplanation": {
+                "en": "He gives the reason for his call: a missing parcel.",
+                "fr": "Il donne la raison de son appel : un colis perdu.",
+                "de": "Er nennt den Grund seines Anrufs: ein fehlendes Paket."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "ill-hold",
+              "context": {
+                "roleId": "receptionist",
+                "text": "He’s on another call, but he won’t be long."
+              },
+              "roleId": "caller",
+              "before": "That’s all right.",
+              "after": "",
+              "choiceExpressionIds": [
+                "take-a-message",
+                "whos-calling",
+                "read-that-back",
+                "ill-hold"
+              ],
+              "answerExplanation": {
+                "en": "The wait is short, so he stays on the line.",
+                "fr": "L’attente est courte, alors il reste en ligne.",
+                "de": "Es dauert nicht lange, also bleibt er in der Leitung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "take-a-message",
+              "context": { "roleId": "caller", "text": "Oh, she’s out all day? That’s a pity." },
+              "roleId": "receptionist",
+              "before": "I’m afraid so.",
+              "after": "",
+              "choiceExpressionIds": [
+                "ill-hold",
+                "take-a-message",
+                "call-me-back",
+                "read-that-back"
+              ],
+              "answerExplanation": {
+                "en": "The person is out, so the receptionist offers to note a message.",
+                "fr": "La personne est absente, alors la réceptionniste propose de noter un message.",
+                "de": "Die Person ist nicht da, also bietet die Rezeptionistin an, eine Nachricht zu notieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "tell-her-that",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Would you like to leave a message for Ms Grant?"
+              },
+              "roleId": "caller",
+              "before": "Yes, please.",
+              "after": "the meeting has been moved to Friday?",
+              "choiceExpressionIds": [
+                "tell-her-that",
+                "calling-about",
+                "put-me-through",
+                "call-me-back"
+              ],
+              "answerExplanation": {
+                "en": "A full sentence follows, so you need Could you tell her that.",
+                "fr": "Une phrase complète suit, il faut donc Could you tell her that.",
+                "de": "Es folgt ein ganzer Satz, also brauchst du Could you tell her that."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "call-me-back",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Ms Grant won’t be back until three, I’m afraid."
+              },
+              "roleId": "caller",
+              "before": "",
+              "after": "my mobile after three?",
+              "choiceExpressionIds": [
+                "put-me-through",
+                "calling-about",
+                "call-me-back",
+                "tell-her-that"
+              ],
+              "answerExplanation": {
+                "en": "He asks for a return call: call me back on my mobile.",
+                "fr": "Il demande qu’on le rappelle : call me back on my mobile.",
+                "de": "Er bittet um einen Rückruf: call me back on my mobile."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "read-that-back",
+              "context": {
+                "roleId": "caller",
+                "text": "So that’s Flat 6, 14 Mill Lane, and my surname is Byrne, B-Y-R-N-E."
+              },
+              "roleId": "receptionist",
+              "before": "Thank you.",
+              "after": "",
+              "choiceExpressionIds": [
+                "whos-calling",
+                "ill-hold",
+                "put-me-through",
+                "read-that-back"
+              ],
+              "answerExplanation": {
+                "en": "She has noted the details and wants to check them.",
+                "fr": "Elle a noté les informations et veut les vérifier.",
+                "de": "Sie hat die Angaben notiert und möchte sie überprüfen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "put-me-through",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "put" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "through" },
+                { "tokenId": "t6", "text": "to" },
+                { "tokenId": "t7", "text": "the sales team?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The pronoun me goes between put and through.",
+                "fr": "Le pronom me se place entre put et through.",
+                "de": "Das Pronomen me steht zwischen put und through."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "whos-calling",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry," },
+                { "tokenId": "t2", "text": "who’s" },
+                { "tokenId": "t3", "text": "calling," },
+                { "tokenId": "t4", "text": "please?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Please comes at the end of this question.",
+                "fr": "Please vient à la fin de cette question.",
+                "de": "Please steht am Ende dieser Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "calling-about",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "calling" },
+                { "tokenId": "t3", "text": "about" },
+                { "tokenId": "t4", "text": "the invoice" },
+                { "tokenId": "t5", "text": "you sent" },
+                { "tokenId": "t6", "text": "last week." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First I’m calling about, then the thing, then the details.",
+                "fr": "D’abord I’m calling about, puis la chose, puis les détails.",
+                "de": "Erst I’m calling about, dann die Sache, dann die Einzelheiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "ill-hold",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "No problem," },
+                { "tokenId": "t2", "text": "I’ll" },
+                { "tokenId": "t3", "text": "hold" },
+                { "tokenId": "t4", "text": "until" },
+                { "tokenId": "t5", "text": "she’s" },
+                { "tokenId": "t6", "text": "free." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "I’ll hold comes first, then how long: until she’s free.",
+                "fr": "I’ll hold vient d’abord, puis la durée : until she’s free.",
+                "de": "Zuerst I’ll hold, dann wie lange: until she’s free."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "take-a-message",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "He’s" },
+                { "tokenId": "t2", "text": "just gone" },
+                { "tokenId": "t3", "text": "out," },
+                { "tokenId": "t4", "text": "so" },
+                { "tokenId": "t5", "text": "can I" },
+                { "tokenId": "t6", "text": "take" },
+                { "tokenId": "t7", "text": "a message?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Say why he can’t talk, then offer to take a message: so can I …?",
+                "fr": "On dit pourquoi il ne peut pas parler, puis on propose de prendre un message : so can I …?",
+                "de": "Erst der Grund, warum er nicht sprechen kann, dann das Angebot: so can I …?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "tell-her-that",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "tell" },
+                { "tokenId": "t4", "text": "her" },
+                { "tokenId": "t5", "text": "that" },
+                { "tokenId": "t6", "text": "the delivery" },
+                { "tokenId": "t7", "text": "is late?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Tell + person + that + a full sentence.",
+                "fr": "Tell + personne + that + une phrase complète.",
+                "de": "Tell + Person + that + ein ganzer Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "call-me-back",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "she" },
+                { "tokenId": "t3", "text": "call" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "back" },
+                { "tokenId": "t6", "text": "on" },
+                { "tokenId": "t7", "text": "this number?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The pronoun me goes between call and back.",
+                "fr": "Le pronom me se place entre call et back.",
+                "de": "Das Pronomen me steht zwischen call und back."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "read-that-back",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Right," },
+                { "tokenId": "t2", "text": "let" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "read" },
+                { "tokenId": "t5", "text": "that back" },
+                { "tokenId": "t6", "text": "to you." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Let me + verb without to: let me read.",
+                "fr": "Let me + verbe sans to : let me read.",
+                "de": "Let me + Verb ohne to: let me read."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "put-me-through",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Good morning, Weston Motors. How can I help?"
+              },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "Yes, that’s right. Thank you." },
+                { "optionId": "o2", "text": "Could you put me through to the repairs department?" },
+                { "optionId": "o3", "text": "No, thanks. I’ll try again later." },
+                { "optionId": "o4", "text": "Yes, it’s S-H-A-W." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She offers help, so he says which department he needs.",
+                "fr": "Elle propose son aide, alors il dit quel service il cherche.",
+                "de": "Sie bietet Hilfe an, also sagt er, welche Abteilung er braucht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "whos-calling",
+              "context": { "roleId": "caller", "text": "Hello. Is Mr Novak available, please?" },
+              "roleId": "receptionist",
+              "options": [
+                { "optionId": "o1", "text": "I’ll just check. Who’s calling, please?" },
+                { "optionId": "o2", "text": "You’re welcome. Goodbye." },
+                { "optionId": "o3", "text": "I’ve passed your message on to him." },
+                { "optionId": "o4", "text": "Thanks for calling back, Mr Novak." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She checks if he is free and asks for the caller’s name.",
+                "fr": "Elle vérifie s’il est disponible et demande le nom de l’appelant.",
+                "de": "Sie sieht nach, ob er Zeit hat, und fragt nach dem Namen des Anrufers."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "calling-about",
+              "context": { "roleId": "receptionist", "text": "And what’s it about, please?" },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "It’s 07700 900356." },
+                { "optionId": "o2", "text": "Yes, I’ll wait, thank you." },
+                { "optionId": "o3", "text": "This is Luke Finch." },
+                { "optionId": "o4", "text": "I’m calling about a mistake on my bill." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for the reason for the call, not a name or a number.",
+                "fr": "Elle demande la raison de l’appel, pas un nom ni un numéro.",
+                "de": "Sie fragt nach dem Grund des Anrufs, nicht nach Name oder Nummer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ill-hold",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Her line’s busy. Would you like to hold or leave a message?"
+              },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "It’s about my booking." },
+                { "optionId": "o2", "text": "Yes, speaking." },
+                { "optionId": "o3", "text": "I’ll hold, thank you." },
+                { "optionId": "o4", "text": "Yes, that’s the right number." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She gives two choices, and he chooses to wait.",
+                "fr": "Elle propose deux possibilités, et il choisit de patienter.",
+                "de": "Sie nennt zwei Möglichkeiten, und er entscheidet sich zu warten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "take-a-message",
+              "context": { "roleId": "caller", "text": "Could I speak to Ms Doyle, please?" },
+              "roleId": "receptionist",
+              "options": [
+                { "optionId": "o1", "text": "No, I didn’t leave a message." },
+                { "optionId": "o2", "text": "I’m afraid she’s on holiday. Can I take a message?" },
+                { "optionId": "o3", "text": "Yes, she wrote your number down." },
+                { "optionId": "o4", "text": "You’re welcome. Have a nice day." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ms Doyle is away, so the receptionist offers to note a message.",
+                "fr": "Mme Doyle est absente, alors la réceptionniste propose de noter un message.",
+                "de": "Frau Doyle ist nicht da, also bietet die Rezeptionistin an, eine Nachricht zu notieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "tell-her-that",
+              "context": {
+                "roleId": "receptionist",
+                "text": "What would you like me to tell Ms Doyle?"
+              },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "Could you tell her that I’ve signed the contract?" },
+                { "optionId": "o2", "text": "No, she didn’t tell me." },
+                { "optionId": "o3", "text": "Could you tell me her name?" },
+                { "optionId": "o4", "text": "I’ll hold, thanks." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks for the message, and he gives it.",
+                "fr": "Elle demande le message, et il le donne.",
+                "de": "Sie fragt nach der Nachricht, und er nennt sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "call-me-back",
+              "context": {
+                "roleId": "receptionist",
+                "text": "What’s the best number for her to reach you on?"
+              },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "My reference number is 5518." },
+                { "optionId": "o2", "text": "Her extension is 212." },
+                { "optionId": "o3", "text": "Could she call me back on 07700 900481?" },
+                { "optionId": "o4", "text": "Yes, I’ll give her a ring." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She needs his phone number, not a reference number or an extension.",
+                "fr": "Elle a besoin de son numéro de téléphone, pas d’un numéro de référence ni de poste.",
+                "de": "Sie braucht seine Telefonnummer, keine Referenznummer oder Durchwahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "read-that-back",
+              "context": {
+                "roleId": "caller",
+                "text": "My number’s 07700 900263. Have you got that?"
+              },
+              "roleId": "receptionist",
+              "options": [
+                { "optionId": "o1", "text": "No, she hasn’t got a phone." },
+                { "optionId": "o2", "text": "Yes, I’ll hold." },
+                { "optionId": "o3", "text": "Who would you like to speak to?" },
+                { "optionId": "o4", "text": "Yes. Let me read that back to you: 07700 900263." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She repeats the number to check it.",
+                "fr": "Elle répète le numéro pour le vérifier.",
+                "de": "Sie wiederholt die Nummer, um sie zu überprüfen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-extension",
+              "wordId": "extension",
+              "prompt": {
+                "fr": "numéro de poste (téléphone)",
+                "de": "Durchwahl (interne Telefonnummer in einer Firma; e…)"
+              },
+              "accepted": {
+                "answers": [
+                  "extension",
+                  "extension number",
+                  "an extension",
+                  "an extension number",
+                  "phone extension",
+                  "telephone extension"
+                ]
+              },
+              "answerExplanation": {
+                "en": "The short number of one phone inside a company: extension.",
+                "fr": "Le numéro court d’un téléphone dans une entreprise : extension.",
+                "de": "Die kurze Nummer eines Telefons in einer Firma: extension."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-switchboard",
+              "wordId": "switchboard",
+              "prompt": {
+                "fr": "standard téléphonique (d’une entreprise)",
+                "de": "Telefonzentrale (in einer Firma)"
+              },
+              "accepted": {
+                "answers": [
+                  "switchboard",
+                  "a switchboard",
+                  "the switchboard",
+                  "telephone switchboard",
+                  "phone switchboard"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Calls to a company arrive at the switchboard.",
+                "fr": "Les appels à une entreprise arrivent au standard : switchboard.",
+                "de": "Anrufe in einer Firma kommen in der Telefonzentrale an: switchboard."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-voicemail",
+              "wordId": "voicemail",
+              "prompt": { "fr": "messagerie vocale", "de": "Mailbox (Telefon)" },
+              "accepted": {
+                "answers": [
+                  "voicemail",
+                  "voice mail",
+                  "voicemail box",
+                  "a voicemail",
+                  "voice mailbox"
+                ]
+              },
+              "answerExplanation": {
+                "en": "The system that records spoken messages: voicemail.",
+                "fr": "Le système qui enregistre les messages vocaux : voicemail.",
+                "de": "Das System, das gesprochene Nachrichten aufnimmt: voicemail."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-reference-number",
+              "wordId": "reference-number",
+              "prompt": { "fr": "numéro de référence", "de": "Referenznummer" },
+              "accepted": {
+                "answers": ["reference number", "a reference number", "ref number", "ref. number"]
+              },
+              "answerExplanation": {
+                "en": "The number that identifies your order or file: reference number.",
+                "fr": "Le numéro qui identifie ta commande ou ton dossier : reference number.",
+                "de": "Die Nummer, die deine Bestellung oder Akte kennzeichnet: reference number."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "put-me-through",
+              "context": { "roleId": "receptionist", "text": "Fenwick Travel, good morning." },
+              "roleId": "caller",
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "put" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "through" },
+                { "tokenId": "t6", "text": "to" },
+                { "tokenId": "t7", "text": "extension 214?" },
+                { "tokenId": "t8", "text": "with" },
+                { "tokenId": "t9", "text": "putting" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The verb is put through, and it is followed by to.",
+                "fr": "Le verbe est put through, et il est suivi de to.",
+                "de": "Das Verb heißt put through, und danach steht to."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "call-me-back",
+              "context": {
+                "roleId": "receptionist",
+                "text": "She’s with a client until noon, I’m afraid."
+              },
+              "roleId": "caller",
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "she" },
+                { "tokenId": "t3", "text": "call me" },
+                { "tokenId": "t4", "text": "back on" },
+                { "tokenId": "t5", "text": "my work number?" },
+                { "tokenId": "t6", "text": "calls me" },
+                { "tokenId": "t7", "text": "back by" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After could the verb has no -s, and on comes before the number.",
+                "fr": "Après could, le verbe ne prend pas de -s, et on se place devant le numéro.",
+                "de": "Nach could hat das Verb kein -s, und vor der Nummer steht on."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "read-that-back",
+              "context": { "roleId": "caller", "text": "That’s all. Have you got everything?" },
+              "roleId": "receptionist",
+              "tokens": [
+                { "tokenId": "t1", "text": "I think so, but let" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "read" },
+                { "tokenId": "t4", "text": "that back to you." },
+                { "tokenId": "t5", "text": "reading" },
+                { "tokenId": "t6", "text": "to read" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Let me is followed by the base form: let me read.",
+                "fr": "Let me est suivi de la base verbale : let me read.",
+                "de": "Nach let me steht die Grundform: let me read."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "take-a-message",
+              "context": { "roleId": "caller", "text": "Is Ms Ferrara there, please?" },
+              "roleId": "receptionist",
+              "tokens": [
+                { "tokenId": "t1", "text": "No, she’s at lunch. Can" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "take" },
+                { "tokenId": "t4", "text": "a message?" },
+                { "tokenId": "t5", "text": "leave" },
+                { "tokenId": "t6", "text": "bring" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The receptionist takes a message; the caller leaves one.",
+                "fr": "La réceptionniste prend un message (take) ; l’appelant en laisse un (leave).",
+                "de": "Die Rezeptionistin nimmt eine Nachricht auf (take), der Anrufer hinterlässt sie (leave)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "receptionist",
+                  "before": "Good afternoon, Northgate Energy. How can I help?",
+                  "translation": {
+                    "fr": "Northgate Energy, bonjour. Que puis-je faire pour vous ?",
+                    "de": "Guten Tag, Northgate Energy. Wie kann ich Ihnen helfen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "caller",
+                  "before": "Hello. Could I speak to Ms Brandt, please?",
+                  "translation": {
+                    "fr": "Bonjour. Pourrais-je parler à Mme Brandt, s’il vous plaît ?",
+                    "de": "Guten Tag. Könnte ich bitte mit Frau Brandt sprechen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "receptionist",
+                  "before": "Yes, of course.",
+                  "translation": {
+                    "fr": "Oui, bien sûr. C’est de la part de qui, s’il vous plaît ?",
+                    "de": "Ja, natürlich. Wer spricht, bitte?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "whos-calling",
+                    "accepted": {
+                      "answers": [
+                        "Who’s calling",
+                        "Who is calling",
+                        "May I ask who’s calling",
+                        "May I ask who is calling",
+                        "Can I ask who’s calling",
+                        "Who’s speaking",
+                        "Who is speaking",
+                        "Who’s calling, please"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for his name: Who’s calling, please?",
+                      "fr": "Elle demande son nom : Who’s calling, please?",
+                      "de": "Sie fragt nach seinem Namen: Who’s calling, please?"
+                    }
+                  },
+                  "after": ", please?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "caller",
+                  "before": "It’s Adam Novak.",
+                  "translation": {
+                    "fr": "Adam Novak. J’appelle au sujet de ma dernière facture.",
+                    "de": "Hier ist Adam Novak. Ich rufe wegen meiner letzten Rechnung an."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "calling-about",
+                    "accepted": {
+                      "answers": [
+                        "I’m calling about",
+                        "I am calling about",
+                        "I’m phoning about",
+                        "I am phoning about",
+                        "I’m ringing about",
+                        "I am ringing about",
+                        "I’m calling regarding",
+                        "I’m calling because of"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives the reason for his call: I’m calling about + noun.",
+                      "fr": "Il donne la raison de son appel : I’m calling about + nom.",
+                      "de": "Er nennt den Grund seines Anrufs: I’m calling about + Nomen."
+                    }
+                  },
+                  "after": "my last bill."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "receptionist",
+                  "before": "Her line’s busy, I’m afraid. Would you like to wait?",
+                  "translation": {
+                    "fr": "Sa ligne est occupée, je regrette. Souhaitez-vous patienter ?",
+                    "de": "Bei ihr ist leider besetzt. Möchten Sie warten?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "caller",
+                  "before": "Yes, please.",
+                  "translation": {
+                    "fr": "Oui, s’il vous plaît. Je patiente.",
+                    "de": "Ja, bitte. Ich bleibe dran."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "ill-hold",
+                    "accepted": {
+                      "answers": [
+                        "I’ll hold",
+                        "I will hold",
+                        "I’ll hold on",
+                        "I’ll stay on the line",
+                        "I’ll hold the line",
+                        "I will hold the line",
+                        "I’ll wait",
+                        "I will wait"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He decides to stay on the line: I’ll hold.",
+                      "fr": "Il décide de rester en ligne : I’ll hold.",
+                      "de": "Er entscheidet sich, in der Leitung zu bleiben: I’ll hold."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "receptionist",
+                  "before": "I’m sorry, she’s still on the phone. Would you like to leave a message?",
+                  "translation": {
+                    "fr": "Je suis désolée, elle est toujours au téléphone. Voulez-vous laisser un message ?",
+                    "de": "Es tut mir leid, sie telefoniert immer noch. Möchten Sie eine Nachricht hinterlassen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "caller",
+                  "before": "Yes.",
+                  "translation": {
+                    "fr": "Oui. Pourriez-vous lui dire que le total est faux ?",
+                    "de": "Ja. Könnten Sie ihr ausrichten, dass der Gesamtbetrag falsch ist?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "tell-her-that",
+                    "accepted": {
+                      "answers": [
+                        "Could you tell her that",
+                        "Could you tell her",
+                        "Can you tell her that",
+                        "Can you tell her",
+                        "Could you let her know that",
+                        "Could you let her know",
+                        "Could you please tell her that",
+                        "Would you tell her that"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives his message for Ms Brandt: Could you tell her that …?",
+                      "fr": "Il donne son message pour Mme Brandt : Could you tell her that …?",
+                      "de": "Er nennt seine Nachricht für Frau Brandt: Could you tell her that …?"
+                    }
+                  },
+                  "after": "the total is wrong?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "receptionist",
+                  "before": "Certainly. And how can she reach you?",
+                  "translation": {
+                    "fr": "Certainement. Et comment peut-elle vous joindre ?",
+                    "de": "Gern. Und wie kann sie Sie erreichen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "caller",
+                  "before": "",
+                  "translation": {
+                    "fr": "Pourrait-elle me rappeler au 07700 900615 ?",
+                    "de": "Könnte sie mich unter 07700 900615 zurückrufen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "call-me-back",
+                    "accepted": {
+                      "answers": [
+                        "Could she call me back on",
+                        "Could she call me back at",
+                        "Can she call me back on",
+                        "Could she ring me back on",
+                        "Can she ring me back on",
+                        "Could she phone me back on",
+                        "Could she please call me back on",
+                        "Could she call me on"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for a return call: call me back on + number.",
+                      "fr": "Il demande qu’on le rappelle : call me back on + numéro.",
+                      "de": "Er bittet um einen Rückruf: call me back on + Nummer."
+                    }
+                  },
+                  "after": "07700 900615?"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "receptionist",
+                  "before": "Of course. I’ll give her the message this afternoon.",
+                  "translation": {
+                    "fr": "Bien sûr. Je lui transmettrai le message cet après-midi.",
+                    "de": "Natürlich. Ich gebe ihr die Nachricht heute Nachmittag weiter."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "caller",
+                  "before": "Thank you for your help. Goodbye.",
+                  "translation": {
+                    "fr": "Merci pour votre aide. Au revoir.",
+                    "de": "Danke für Ihre Hilfe. Auf Wiederhören."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

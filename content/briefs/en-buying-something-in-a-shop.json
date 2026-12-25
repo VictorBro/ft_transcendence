@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "id": "en-buying-something-in-a-shop",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Buying something in a shop",
+  "objective": {
+    "en": "Ask for something in a shop, ask the price, say how many you want, pay and say goodbye.",
+    "fr": "Demander un article dans un magasin, demander le prix, dire combien tu en veux, payer et dire au revoir.",
+    "de": "In einem Geschäft nach etwas fragen, den Preis erfragen, sagen, wie viele du möchtest, bezahlen und dich verabschieden."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:36:02.944Z",
+    "inputHashes": { "outline": "5fa5cdf263b9d888d7ca607ad44bb6d3e5bae044d549cbe63084380d7b6bb7c2" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer buys postcards in a small shop; the shop assistant serves her.",
+    "fr": "Une cliente achète des cartes postales dans un petit magasin ; le vendeur la sert.",
+    "de": "Eine Kundin kauft Postkarten in einem kleinen Geschäft; der Verkäufer bedient sie."
+  },
+  "coverageNotes": {
+    "en": "The five expressions follow the order of a purchase: asking for something (Have you got any …), asking the price (How much is this?), giving the number (Two, please.), paying or handing over (Here you are.) and leaving (Thanks, bye.). Four words name things sold in a small shop.",
+    "fr": "Les cinq expressions suivent l’ordre d’un achat : demander un article (Have you got any …), demander le prix (How much is this?), donner le nombre (Two, please.), payer ou tendre quelque chose (Here you are.) et partir (Thanks, bye.). Quatre mots nomment des articles d’un petit magasin.",
+    "de": "Die fünf Ausdrücke folgen dem Ablauf eines Einkaufs: nach etwas fragen (Have you got any …), den Preis erfragen (How much is this?), die Anzahl nennen (Two, please.), bezahlen oder etwas überreichen (Here you are.) und gehen (Thanks, bye.). Vier Wörter benennen Dinge aus einem kleinen Geschäft."
+  },
+  "prerequisites": [
+    {
+      "en": "Have got in questions",
+      "fr": "Have got dans les questions",
+      "de": "Have got in Fragen"
+    },
+    {
+      "en": "This, that, these, those",
+      "fr": "This, that, these, those",
+      "de": "This, that, these, those"
+    },
+    { "en": "Numbers and prices", "fr": "Les nombres et les prix", "de": "Zahlen und Preise" }
+  ],
+  "roles": [
+    {
+      "id": "assistant",
+      "label": "the shop assistant",
+      "translation": { "fr": "le vendeur", "de": "der Verkäufer" }
+    },
+    {
+      "id": "customer",
+      "label": "the customer",
+      "translation": { "fr": "la cliente", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "have-you-got-any",
+      "text": "Have you got any",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Vous avez des", "Est-ce que vous avez des", "Avez-vous des"],
+        "de": ["Haben Sie"]
+      },
+      "explanation": {
+        "en": "Asks if the shop sells something: Have you got any + a plural noun. It is polite enough for any shop.",
+        "fr": "Pour demander si le magasin vend quelque chose : Have you got any + un nom au pluriel. C’est assez poli pour tous les magasins.",
+        "de": "Fragt, ob das Geschäft etwas verkauft: Have you got any + Nomen im Plural. Das ist höflich genug für jedes Geschäft."
+      },
+      "example": {
+        "text": "Have you got any stamps?",
+        "translation": { "fr": "Vous avez des timbres ?", "de": "Haben Sie Briefmarken?" }
+      }
+    },
+    {
+      "id": "how-much-is-this",
+      "text": "How much is this?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Combien ça coûte ?", "C’est combien ?"],
+        "de": ["Wie viel kostet das?", "Was kostet das?"]
+      },
+      "explanation": {
+        "en": "Asks the price of one thing near you. You can add the noun: How much is this map?",
+        "fr": "Pour demander le prix d’une chose près de toi. Tu peux ajouter le nom : How much is this map?",
+        "de": "Fragt nach dem Preis einer Sache in deiner Nähe. Du kannst das Nomen ergänzen: How much is this map?"
+      },
+      "example": {
+        "text": "Excuse me, how much is this?",
+        "translation": {
+          "fr": "Excusez-moi, combien ça coûte ?",
+          "de": "Entschuldigung, wie viel kostet das?"
+        }
+      }
+    },
+    {
+      "id": "two-please",
+      "text": "Two, please.",
+      "openEnd": false,
+      "translations": { "fr": ["Deux, s’il vous plaît."], "de": ["Zwei, bitte."] },
+      "explanation": {
+        "en": "Says how many you want: the number, then please. Change the number as you need: Three, please.",
+        "fr": "Pour dire combien tu en veux : le nombre, puis please. Change le nombre selon tes besoins : Three, please.",
+        "de": "Sagt, wie viele du möchtest: die Zahl, dann please. Ändere die Zahl nach Bedarf: Three, please."
+      },
+      "example": {
+        "text": "Two, please. One for me and one for Anna.",
+        "translation": {
+          "fr": "Deux, s’il vous plaît. Un pour moi et un pour Anna.",
+          "de": "Zwei, bitte. Einen für mich und einen für Anna."
+        }
+      }
+    },
+    {
+      "id": "here-you-are",
+      "text": "Here you are.",
+      "openEnd": false,
+      "translations": { "fr": ["Voilà.", "Tenez."], "de": ["Bitte schön.", "Hier, bitte."] },
+      "explanation": {
+        "en": "Said when you give something to someone: the customer gives the money, or the shop assistant gives the postcards.",
+        "fr": "Se dit quand on donne quelque chose à quelqu’un : la cliente donne l’argent, ou le vendeur donne les cartes postales.",
+        "de": "Das sagt man, wenn man jemandem etwas gibt: Die Kundin gibt das Geld oder der Verkäufer gibt die Postkarten."
+      },
+      "example": {
+        "text": "Five pounds? Here you are.",
+        "translation": { "fr": "Cinq livres ? Voilà.", "de": "Fünf Pfund? Bitte schön." }
+      }
+    },
+    {
+      "id": "thanks-bye",
+      "text": "Thanks, bye.",
+      "openEnd": false,
+      "translations": { "fr": ["Merci, au revoir."], "de": ["Danke, tschüss."] },
+      "explanation": {
+        "en": "A short, friendly way to leave a shop. Thank you, goodbye is more formal.",
+        "fr": "Une façon courte et sympathique de quitter un magasin. Thank you, goodbye est plus formel.",
+        "de": "Eine kurze, freundliche Art, ein Geschäft zu verlassen. Thank you, goodbye ist formeller."
+      },
+      "example": {
+        "text": "That’s all. Thanks, bye.",
+        "translation": {
+          "fr": "C’est tout. Merci, au revoir.",
+          "de": "Das ist alles. Danke, tschüss."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "postcard",
+      "term": "postcard",
+      "teachingForm": "postcard",
+      "translations": { "fr": ["carte postale"], "de": ["Postkarte", "Ansichtskarte"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A card with a picture that you write on and send. Plural: postcards.",
+        "fr": "Une carte avec une image, que tu écris et que tu envoies. Pluriel : postcards.",
+        "de": "Eine Karte mit einem Bild, die du schreibst und verschickst. Plural: postcards."
+      },
+      "example": {
+        "text": "This postcard is from London.",
+        "translation": {
+          "fr": "Cette carte postale vient de Londres.",
+          "de": "Diese Postkarte ist aus London."
+        }
+      }
+    },
+    {
+      "id": "stamp",
+      "term": "stamp",
+      "teachingForm": "stamp",
+      "translations": { "fr": ["timbre"], "de": ["Briefmarke"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "You put it on a postcard or a letter before you send it. Plural: stamps.",
+        "fr": "Tu le colles sur une carte postale ou une lettre avant de l’envoyer. Pluriel : stamps.",
+        "de": "Du klebst sie auf eine Postkarte oder einen Brief, bevor du sie verschickst. Plural: stamps."
+      },
+      "example": {
+        "text": "I need a stamp for this postcard.",
+        "translation": {
+          "fr": "J’ai besoin d’un timbre pour cette carte postale.",
+          "de": "Ich brauche eine Briefmarke für diese Postkarte."
+        }
+      }
+    },
+    {
+      "id": "map",
+      "term": "map",
+      "teachingForm": "map",
+      "translations": { "fr": ["plan", "carte"], "de": ["Stadtplan", "Karte"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "It shows the streets of a town or the places in a country. Plural: maps.",
+        "fr": "Il montre les rues d’une ville ou les lieux d’un pays. Pluriel : maps.",
+        "de": "Zeigt die Straßen einer Stadt oder die Orte eines Landes. Plural: maps."
+      },
+      "example": {
+        "text": "The map is in my bag.",
+        "translation": {
+          "fr": "Le plan est dans mon sac.",
+          "de": "Der Stadtplan ist in meiner Tasche."
+        }
+      }
+    },
+    {
+      "id": "newspaper",
+      "term": "newspaper",
+      "teachingForm": "newspaper",
+      "translations": { "fr": ["journal"], "de": ["Zeitung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "You read the news in it. Plural: newspapers.",
+        "fr": "Tu y lis les nouvelles. Pluriel : newspapers.",
+        "de": "Darin liest du die Nachrichten. Plural: newspapers."
+      },
+      "example": {
+        "text": "The newspaper is two pounds.",
+        "translation": {
+          "fr": "Le journal coûte deux livres.",
+          "de": "Die Zeitung kostet zwei Pfund."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

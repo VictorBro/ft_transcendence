@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-using-irony",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Manier l’ironie",
+  "objective": {
+    "en": "Recognise irony in a conversation, use it wisely, and react when it hurts.",
+    "fr": "Reconnaître l’ironie dans une conversation, l’employer à bon escient et réagir quand elle blesse.",
+    "de": "Ironie im Gespräch erkennen, sie passend einsetzen und reagieren, wenn sie verletzt."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:08:43.236Z",
+    "inputHashes": { "outline": "04beb7c859c69cee834f9fcb5a46677e3755ced5f605c198e8e5f7b6843ad7b5" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Two flatmates, Inès and Hugo, tease each other at home, until one remark goes too far.",
+    "fr": "Deux colocataires, Inès et Hugo, se taquinent à la maison, jusqu’à la remarque de trop.",
+    "de": "Zwei Mitbewohner, Inès und Hugo, necken sich zu Hause, bis eine Bemerkung zu weit geht."
+  },
+  "coverageNotes": {
+    "en": "Using irony: false praise (Bravo, quelle ponctualité !), false delight (Génial, il ne manquait plus que ça !), false consideration (Surtout ne te dérange pas !), understatement (On ne peut pas dire que + subjunctive). Recognising it: Je dois prendre ça comme un compliment ? When it hurts: Épargne-moi tes sarcasmes, Ne le prends pas mal.",
+    "fr": "Employer l’ironie : le faux éloge (Bravo, quelle ponctualité !), la fausse joie (Génial, il ne manquait plus que ça !), la fausse prévenance (Surtout ne te dérange pas !), la litote (On ne peut pas dire que + subjonctif). La reconnaître : Je dois prendre ça comme un compliment ? Quand elle blesse : Épargne-moi tes sarcasmes, Ne le prends pas mal.",
+    "de": "Ironie einsetzen: falsches Lob (Bravo, quelle ponctualité !), falsche Freude (Génial, il ne manquait plus que ça !), falsche Rücksicht (Surtout ne te dérange pas !), Untertreibung (On ne peut pas dire que + Subjonctif). Sie erkennen: Je dois prendre ça comme un compliment ? Wenn sie verletzt: Épargne-moi tes sarcasmes, Ne le prends pas mal."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "ines",
+      "label": "Inès",
+      "translation": { "en": "Inès, the flatmate", "de": "Inès, die Mitbewohnerin" }
+    },
+    {
+      "id": "hugo",
+      "label": "Hugo",
+      "translation": { "en": "Hugo, the flatmate", "de": "Hugo, der Mitbewohner" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "bravo",
+      "text": "Bravo, quelle ponctualité !",
+      "openEnd": false,
+      "translations": {
+        "en": ["Well done, how punctual!", "Bravo, how punctual!"],
+        "de": ["Bravo, wie pünktlich!"]
+      },
+      "explanation": {
+        "en": "False praise: said to someone who is late, it means the opposite. It teases a close friend, but can humiliate in front of others.",
+        "fr": "Un faux éloge : dit à quelqu’un qui est en retard, il signifie le contraire. Il taquine un proche, mais peut humilier devant d’autres personnes.",
+        "de": "Falsches Lob: Zu jemandem gesagt, der zu spät kommt, bedeutet es das Gegenteil. Es neckt enge Freunde, kann aber vor anderen demütigen."
+      },
+      "example": {
+        "text": "Une heure de retard ? Bravo, quelle ponctualité !",
+        "translation": {
+          "en": "An hour late? Well done, how punctual!",
+          "de": "Eine Stunde Verspätung? Bravo, wie pünktlich!"
+        }
+      }
+    },
+    {
+      "id": "genial",
+      "text": "Génial, il ne manquait plus que ça !",
+      "openEnd": false,
+      "translations": {
+        "en": ["Great, that’s all we needed!", "Great, that’s all I needed!"],
+        "de": ["Na toll, das hat gerade noch gefehlt!"]
+      },
+      "explanation": {
+        "en": "False delight at one more problem. The irony targets the situation, so it carries little risk of hurting anyone.",
+        "fr": "Une fausse joie devant un problème de plus. L’ironie vise la situation : elle risque peu de blesser quelqu’un.",
+        "de": "Falsche Freude über ein weiteres Problem. Die Ironie zielt auf die Situation und verletzt daher kaum jemanden."
+      },
+      "example": {
+        "text": "La voiture est en panne. Génial, il ne manquait plus que ça !",
+        "translation": {
+          "en": "The car has broken down. Great, that’s all we needed!",
+          "de": "Das Auto ist kaputt. Na toll, das hat gerade noch gefehlt!"
+        }
+      }
+    },
+    {
+      "id": "derange",
+      "text": "Surtout ne te dérange pas !",
+      "openEnd": false,
+      "translations": {
+        "en": ["Oh, don’t put yourself out!"],
+        "de": ["Lass dich bloß nicht stören!"]
+      },
+      "explanation": {
+        "en": "False consideration for someone who watches you work without helping. It is a reproach, used with someone you call tu.",
+        "fr": "Une fausse prévenance envers quelqu’un qui te regarde travailler sans t’aider. C’est un reproche, adressé à une personne que tu tutoies.",
+        "de": "Falsche Rücksicht gegenüber jemandem, der dir beim Arbeiten zusieht, ohne zu helfen. Es ist ein Vorwurf an jemanden, den du duzt."
+      },
+      "example": {
+        "text": "Je porte tous les cartons, mais surtout ne te dérange pas !",
+        "translation": {
+          "en": "I’m carrying all the boxes, but oh, don’t put yourself out!",
+          "de": "Ich trage alle Kartons, aber lass dich bloß nicht stören!"
+        }
+      }
+    },
+    {
+      "id": "dire-que",
+      "text": "On ne peut pas dire que",
+      "openEnd": true,
+      "translations": {
+        "en": ["You can’t exactly say that"],
+        "de": ["Man kann nicht gerade sagen, dass", "Man kann nicht gerade behaupten, dass"]
+      },
+      "explanation": {
+        "en": "Ironic understatement: you deny a quality to suggest the fault. It is followed by the subjunctive.",
+        "fr": "Une litote ironique : tu nies une qualité pour suggérer le défaut. Elle est suivie du subjonctif.",
+        "de": "Ironische Untertreibung: Du verneinst eine Eigenschaft und deutest so den Mangel an. Danach steht der Subjonctif."
+      },
+      "example": {
+        "text": "On ne peut pas dire que tu te sois tué à la tâche.",
+        "translation": {
+          "en": "You can’t exactly say that you worked yourself to death.",
+          "de": "Man kann nicht gerade sagen, dass du dich totgearbeitet hast."
+        }
+      }
+    },
+    {
+      "id": "compliment",
+      "text": "Je dois prendre ça comme un compliment ?",
+      "openEnd": false,
+      "translations": {
+        "en": [
+          "Should I take that as a compliment?",
+          "Am I supposed to take that as a compliment?"
+        ],
+        "de": ["Soll ich das als Kompliment auffassen?", "Soll ich das als Kompliment verstehen?"]
+      },
+      "explanation": {
+        "en": "Shows that you have noticed possible irony in an ambiguous remark, without getting angry.",
+        "fr": "Montre que tu as repéré une possible ironie dans une remarque ambiguë, sans te fâcher.",
+        "de": "Zeigt, dass du in einer zweideutigen Bemerkung mögliche Ironie bemerkt hast, ohne dich zu ärgern."
+      },
+      "example": {
+        "text": "Original, mon manteau ? Je dois prendre ça comme un compliment ?",
+        "translation": {
+          "en": "My coat is original? Should I take that as a compliment?",
+          "de": "Originell, mein Mantel? Soll ich das als Kompliment auffassen?"
+        }
+      }
+    },
+    {
+      "id": "pas-mal",
+      "text": "Ne le prends pas mal.",
+      "openEnd": false,
+      "translations": { "en": ["Don’t take it the wrong way."], "de": ["Nimm es mir nicht übel."] },
+      "explanation": {
+        "en": "Softens a remark that has hurt or might hurt. If the person is really wounded, add an apology.",
+        "fr": "Adoucit une remarque qui a blessé ou qui risque de blesser. Si la personne est vraiment atteinte, ajoute des excuses.",
+        "de": "Mildert eine Bemerkung, die verletzt hat oder verletzen könnte. Ist die Person wirklich getroffen, entschuldige dich auch."
+      },
+      "example": {
+        "text": "Ne le prends pas mal, c’était une plaisanterie.",
+        "translation": {
+          "en": "Don’t take it the wrong way, it was a joke.",
+          "de": "Nimm es mir nicht übel, das war ein Scherz."
+        }
+      }
+    },
+    {
+      "id": "sarcasmes",
+      "text": "Épargne-moi tes sarcasmes.",
+      "openEnd": false,
+      "translations": { "en": ["Spare me your sarcasm."], "de": ["Erspar mir deinen Sarkasmus."] },
+      "explanation": {
+        "en": "A firm way to say that the irony hurts or comes at a bad time. The tone is sharp.",
+        "fr": "Une façon ferme de dire que l’ironie blesse ou tombe mal. Le ton est sec.",
+        "de": "Eine deutliche Art zu sagen, dass die Ironie verletzt oder ungelegen kommt. Der Ton ist scharf."
+      },
+      "example": {
+        "text": "Épargne-moi tes sarcasmes, j’ai eu une dure journée.",
+        "translation": {
+          "en": "Spare me your sarcasm, I’ve had a hard day.",
+          "de": "Erspar mir deinen Sarkasmus, ich hatte einen harten Tag."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

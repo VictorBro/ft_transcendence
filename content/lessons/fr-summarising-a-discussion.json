@@ -1,0 +1,1671 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-summarising-a-discussion",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Résumer une discussion sans la déformer",
+  "objective": {
+    "en": "Sum up a discussion or a document in a few sentences while staying faithful to each person’s position.",
+    "fr": "Résumer une discussion ou un document en quelques phrases, en restant fidèle aux positions de chacun.",
+    "de": "Eine Diskussion oder ein Dokument in wenigen Sätzen zusammenfassen und dabei jede Position getreu wiedergeben."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:53:38.647Z",
+    "inputHashes": {
+      "outline": "fcd96031ec315912877c498714e3bb3dd4a57cf7d7ab29f3fc33582e35e49d1c",
+      "brief": "dcb5ea1f9aeb78eef6b6426d76ae7400579e451ce14f99b8c01389d01d487850"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["synthese", "compte-rendu", "divergence", "ordre-du-jour"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "saccordent",
+                "dun-cote",
+                "point-desaccord",
+                "reprendre-termes",
+                "il-en-ressort",
+                "question-suspens",
+                "en-resume"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "directrice",
+                  "text": "Je n’ai pas pu assister à la réunion sur l’ouverture du dimanche. Comment ça s’est passé ?",
+                  "translation": {
+                    "en": "I couldn’t attend the meeting on Sunday opening. How did it go?",
+                    "de": "Ich konnte nicht an der Sitzung über die Sonntagsöffnung teilnehmen. Wie ist es gelaufen?"
+                  },
+                  "note": {
+                    "en": "The director asks for a report of a meeting she missed.",
+                    "fr": "La directrice demande le récit d’une réunion qu’elle a manquée.",
+                    "de": "Die Leiterin bittet um einen Bericht über eine verpasste Sitzung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "adjoint",
+                  "text": "Dans le calme. Tout le monde s’accorde à dire que les horaires actuels ne conviennent plus.",
+                  "translation": {
+                    "en": "Calmly. Everyone agrees that the current opening hours are no longer suitable.",
+                    "de": "Ruhig. Alle sind sich einig, dass die derzeitigen Öffnungszeiten nicht mehr passen."
+                  },
+                  "note": {
+                    "en": "Starting with the common ground gives a balanced picture.",
+                    "fr": "Commencer par le terrain d’entente donne une image équilibrée.",
+                    "de": "Mit der Gemeinsamkeit zu beginnen, ergibt ein ausgewogenes Bild."
+                  },
+                  "expressionIds": ["saccordent"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "directrice",
+                  "text": "Et sur la solution, les avis sont partagés ?",
+                  "translation": {
+                    "en": "And on the solution, are opinions divided?",
+                    "de": "Und bei der Lösung gehen die Meinungen auseinander?"
+                  },
+                  "note": {
+                    "en": "Des avis partagés are divided opinions, not shared ones.",
+                    "fr": "Des avis partagés sont des avis différents, qui divisent le groupe.",
+                    "de": "Des avis partagés sind geteilte, also unterschiedliche Meinungen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "adjoint",
+                  "text": "Oui. D’un côté, les usagers réclament une ouverture le dimanche ; de l’autre, les agents demandent des garanties.",
+                  "translation": {
+                    "en": "Yes. On the one hand, the users are calling for Sunday opening; on the other, the staff are asking for guarantees.",
+                    "de": "Ja. Auf der einen Seite fordern die Nutzer eine Öffnung am Sonntag, auf der anderen verlangen die Beschäftigten Garantien."
+                  },
+                  "note": {
+                    "en": "D’un côté … de l’autre … gives each side one clause.",
+                    "fr": "D’un côté … de l’autre … accorde une proposition à chaque camp.",
+                    "de": "D’un côté … de l’autre … gibt jeder Seite einen Teilsatz."
+                  },
+                  "expressionIds": ["dun-cote"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "directrice",
+                  "text": "Les agents refusent donc de travailler le dimanche ?",
+                  "translation": {
+                    "en": "So the staff are refusing to work on Sundays?",
+                    "de": "Die Beschäftigten weigern sich also, sonntags zu arbeiten?"
+                  },
+                  "note": {
+                    "en": "She draws too quick a conclusion: asking for guarantees is not refusing.",
+                    "fr": "Elle conclut trop vite : demander des garanties, ce n’est pas refuser.",
+                    "de": "Sie zieht einen voreiligen Schluss: Garantien zu verlangen heißt nicht, sich zu weigern."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "adjoint",
+                  "text": "Non, ce serait déformer leur position. Le point de désaccord porte sur les compensations, pas sur le principe.",
+                  "translation": {
+                    "en": "No, that would be distorting their position. The point of disagreement is the compensation, not the principle.",
+                    "de": "Nein, das würde ihre Position verzerren. Der strittige Punkt betrifft den Ausgleich, nicht das Prinzip."
+                  },
+                  "note": {
+                    "en": "He corrects the summary by naming exactly what divides them.",
+                    "fr": "Il corrige le résumé en nommant précisément ce qui divise.",
+                    "de": "Er berichtigt die Zusammenfassung, indem er den Streitpunkt genau benennt."
+                  },
+                  "expressionIds": ["point-desaccord"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "directrice",
+                  "text": "Et la représentante du personnel, qu’a-t-elle dit exactement ?",
+                  "translation": {
+                    "en": "And the staff representative, what did she say exactly?",
+                    "de": "Und die Personalvertreterin, was hat sie genau gesagt?"
+                  },
+                  "note": {
+                    "en": "Exactement asks for the actual words, not an interpretation.",
+                    "fr": "Exactement demande les mots employés, pas une interprétation.",
+                    "de": "Exactement fragt nach dem Wortlaut, nicht nach einer Deutung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "adjoint",
+                  "text": "Pour reprendre ses termes, elle n’acceptera pas « un dimanche au rabais ».",
+                  "translation": {
+                    "en": "To use her own words, she will not accept “a cut-price Sunday”.",
+                    "de": "Um es mit ihren Worten zu sagen: Sie wird keinen „Sonntag zum Billigtarif“ akzeptieren."
+                  },
+                  "note": {
+                    "en": "The quotation is hers: the deputy does not take it as his own.",
+                    "fr": "La formule est d’elle : l’adjoint ne la reprend pas à son compte.",
+                    "de": "Die Formulierung stammt von ihr: Der Stellvertreter macht sie sich nicht zu eigen."
+                  },
+                  "expressionIds": ["reprendre-termes"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "directrice",
+                  "text": "Avez-vous lu le compte rendu de la mairie ?",
+                  "translation": {
+                    "en": "Have you read the town hall’s report?",
+                    "de": "Haben Sie den Bericht des Rathauses gelesen?"
+                  },
+                  "note": {
+                    "en": "The question moves from the discussion to a document.",
+                    "fr": "La question passe de la discussion à un document.",
+                    "de": "Die Frage geht von der Diskussion zu einem Dokument über."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "adjoint",
+                  "text": "Oui. Il en ressort que le budget est déjà très serré.",
+                  "translation": {
+                    "en": "Yes. What emerges from it is that the budget is already very tight.",
+                    "de": "Ja. Daraus geht hervor, dass das Budget schon sehr knapp ist."
+                  },
+                  "note": {
+                    "en": "En stands for the report: this is its main finding.",
+                    "fr": "En reprend le compte rendu : voici son idée principale.",
+                    "de": "En steht für den Bericht: Das ist sein Hauptergebnis."
+                  },
+                  "expressionIds": ["il-en-ressort"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "directrice",
+                  "text": "Une décision a-t-elle été prise ?",
+                  "translation": {
+                    "en": "Has a decision been made?",
+                    "de": "Wurde eine Entscheidung getroffen?"
+                  },
+                  "note": {
+                    "en": "Prendre une décision is used here in the passive, with inversion.",
+                    "fr": "Prendre une décision est ici au passif, avec l’inversion.",
+                    "de": "Prendre une décision steht hier im Passiv, mit Inversion."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "adjoint",
+                  "text": "Pas encore. La question reste en suspens jusqu’au prochain conseil municipal.",
+                  "translation": {
+                    "en": "Not yet. The question remains unresolved until the next town council meeting.",
+                    "de": "Noch nicht. Die Frage bleibt bis zur nächsten Gemeinderatssitzung offen."
+                  },
+                  "note": {
+                    "en": "A faithful summary also says what has not been decided.",
+                    "fr": "Un résumé fidèle dit aussi ce qui n’est pas décidé.",
+                    "de": "Eine getreue Zusammenfassung nennt auch, was noch nicht entschieden ist."
+                  },
+                  "expressionIds": ["question-suspens"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "directrice",
+                  "text": "Que dois-je retenir pour mon rendez-vous avec le maire ?",
+                  "translation": {
+                    "en": "What should I remember for my appointment with the mayor?",
+                    "de": "Was muss ich mir für meinen Termin mit dem Bürgermeister merken?"
+                  },
+                  "note": {
+                    "en": "Retenir means here to keep the essential points in mind.",
+                    "fr": "Retenir signifie ici garder l’essentiel en tête.",
+                    "de": "Retenir heißt hier, das Wesentliche im Kopf zu behalten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "adjoint",
+                  "text": "En résumé, tous veulent changer les horaires, mais les conditions restent à négocier.",
+                  "translation": {
+                    "en": "In short, everyone wants to change the opening hours, but the conditions are still to be negotiated.",
+                    "de": "Kurz zusammengefasst: Alle wollen die Öffnungszeiten ändern, aber die Bedingungen müssen noch ausgehandelt werden."
+                  },
+                  "note": {
+                    "en": "One sentence gives the agreement and what is still open.",
+                    "fr": "Une seule phrase donne l’accord et ce qui reste ouvert.",
+                    "de": "Ein einziger Satz nennt die Einigkeit und das, was noch offen ist."
+                  },
+                  "expressionIds": ["en-resume"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "saccordent",
+                  "answerExplanation": {
+                    "en": "S’accorder à dire que states what everyone accepts.",
+                    "fr": "S’accorder à dire que présente ce que tous admettent.",
+                    "de": "S’accorder à dire que nennt, was alle anerkennen."
+                  }
+                },
+                {
+                  "id": "dun-cote",
+                  "answerExplanation": {
+                    "en": "It opens the first of two positions; de l’autre follows.",
+                    "fr": "L’expression ouvre la première de deux positions ; de l’autre suit.",
+                    "de": "Der Ausdruck eröffnet die erste von zwei Positionen; de l’autre folgt."
+                  }
+                },
+                {
+                  "id": "point-desaccord",
+                  "answerExplanation": {
+                    "en": "Porter sur introduces the subject of the disagreement.",
+                    "fr": "Porter sur introduit l’objet du désaccord.",
+                    "de": "Porter sur leitet den Gegenstand der Uneinigkeit ein."
+                  }
+                },
+                {
+                  "id": "reprendre-termes",
+                  "answerExplanation": {
+                    "en": "Ses termes are the words the person used.",
+                    "fr": "Ses termes sont les mots que la personne a employés.",
+                    "de": "Ses termes sind die Worte, die die Person benutzt hat."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "il-en-ressort",
+                  "answerExplanation": {
+                    "en": "En refers to the document or debate; que introduces its main finding.",
+                    "fr": "En renvoie au document ou au débat ; que introduit l’idée principale.",
+                    "de": "En bezieht sich auf das Dokument oder die Debatte; que leitet das Hauptergebnis ein."
+                  }
+                },
+                {
+                  "id": "question-suspens",
+                  "answerExplanation": {
+                    "en": "En suspens means not yet decided.",
+                    "fr": "En suspens signifie pas encore décidé.",
+                    "de": "En suspens bedeutet noch nicht entschieden."
+                  }
+                },
+                {
+                  "id": "en-resume",
+                  "answerExplanation": {
+                    "en": "It announces the essential points in a few words.",
+                    "fr": "L’expression annonce l’essentiel en peu de mots.",
+                    "de": "Der Ausdruck kündigt das Wesentliche in wenigen Worten an."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "synthese",
+                  "answerExplanation": {
+                    "en": "Une synthèse brings several ideas or sources together.",
+                    "fr": "Une synthèse réunit plusieurs idées ou sources.",
+                    "de": "Une synthèse führt mehrere Ideen oder Quellen zusammen."
+                  }
+                },
+                {
+                  "id": "compte-rendu",
+                  "answerExplanation": {
+                    "en": "Un compte rendu reports what was said or done.",
+                    "fr": "Un compte rendu rapporte ce qui a été dit ou fait.",
+                    "de": "Un compte rendu berichtet, was gesagt oder getan wurde."
+                  }
+                },
+                {
+                  "id": "divergence",
+                  "answerExplanation": {
+                    "en": "Une divergence is a gap between two positions.",
+                    "fr": "Une divergence est un écart entre deux positions.",
+                    "de": "Une divergence ist ein Abstand zwischen zwei Positionen."
+                  }
+                },
+                {
+                  "id": "ordre-du-jour",
+                  "answerExplanation": {
+                    "en": "Un ordre du jour lists the topics of a meeting.",
+                    "fr": "Un ordre du jour liste les sujets d’une réunion.",
+                    "de": "Un ordre du jour listet die Themen einer Sitzung auf."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["synthese", "compte-rendu", "divergence", "ordre-du-jour"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "dun-cote",
+              "context": {
+                "roleId": "directrice",
+                "text": "Les habitants sont-ils tous du même avis au sujet de la piscine ?"
+              },
+              "roleId": "adjoint",
+              "before": "Non.",
+              "after": ", les familles veulent garder le bassin ; de l’autre, les clubs préfèrent un nouveau complexe.",
+              "choiceExpressionIds": [
+                "point-desaccord",
+                "dun-cote",
+                "il-en-ressort",
+                "question-suspens"
+              ],
+              "answerExplanation": {
+                "en": "De l’autre, later in the sentence, calls for D’un côté at the start.",
+                "fr": "De l’autre, plus loin dans la phrase, appelle D’un côté au début.",
+                "de": "De l’autre weiter hinten im Satz verlangt D’un côté am Anfang."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "saccordent",
+              "context": {
+                "roleId": "directrice",
+                "text": "Y a-t-il au moins un point commun entre les deux camps ?"
+              },
+              "roleId": "adjoint",
+              "before": "Oui.",
+              "after": "les guichets ferment trop tôt.",
+              "choiceExpressionIds": [
+                "saccordent",
+                "point-desaccord",
+                "question-suspens",
+                "reprendre-termes"
+              ],
+              "answerExplanation": {
+                "en": "She asks about common ground, and a full clause follows que.",
+                "fr": "Elle demande un point commun, et une proposition complète suit que.",
+                "de": "Sie fragt nach einer Gemeinsamkeit, und auf que folgt ein ganzer Teilsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "point-desaccord",
+              "context": {
+                "roleId": "directrice",
+                "text": "Sur quoi les élus et les commerçants s’opposent-ils ?"
+              },
+              "roleId": "adjoint",
+              "before": "",
+              "after": "le prix du stationnement.",
+              "choiceExpressionIds": [
+                "il-en-ressort",
+                "question-suspens",
+                "point-desaccord",
+                "saccordent"
+              ],
+              "answerExplanation": {
+                "en": "A noun alone follows the gap: porter sur + noun.",
+                "fr": "Un nom seul suit le trou : porter sur + nom.",
+                "de": "Nach der Lücke steht nur ein Nomen: porter sur + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "reprendre-termes",
+              "context": {
+                "roleId": "directrice",
+                "text": "Qu’a répondu le maire, mot pour mot ?"
+              },
+              "roleId": "adjoint",
+              "before": "",
+              "after": ", ce projet est « une folie ».",
+              "choiceExpressionIds": [
+                "saccordent",
+                "point-desaccord",
+                "il-en-ressort",
+                "reprendre-termes"
+              ],
+              "answerExplanation": {
+                "en": "She wants the mayor’s exact words, and the quotation marks show them.",
+                "fr": "Elle veut les mots exacts du maire, et les guillemets les signalent.",
+                "de": "Sie will den genauen Wortlaut des Bürgermeisters, und die Anführungszeichen zeigen ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "il-en-ressort",
+              "context": { "roleId": "directrice", "text": "Que dit l’enquête de satisfaction ?" },
+              "roleId": "adjoint",
+              "before": "Je l’ai lue hier.",
+              "after": "les délais d’attente découragent les usagers.",
+              "choiceExpressionIds": [
+                "dun-cote",
+                "il-en-ressort",
+                "point-desaccord",
+                "question-suspens"
+              ],
+              "answerExplanation": {
+                "en": "En stands for the survey, and a single finding follows: there is no second side for D’un côté.",
+                "fr": "En reprend l’enquête, et une seule conclusion suit : il n’y a pas de second camp pour D’un côté.",
+                "de": "En steht für die Umfrage, und es folgt ein einziges Ergebnis: Für D’un côté fehlt die zweite Seite."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "question-suspens",
+              "context": {
+                "roleId": "directrice",
+                "text": "Le conseil a-t-il fini par choisir un prestataire ?"
+              },
+              "roleId": "adjoint",
+              "before": "Non.",
+              "after": "jusqu’en mars.",
+              "choiceExpressionIds": [
+                "question-suspens",
+                "saccordent",
+                "reprendre-termes",
+                "il-en-ressort"
+              ],
+              "answerExplanation": {
+                "en": "No choice has been made, and only a date follows: the gap needs a complete sentence.",
+                "fr": "Aucun choix n’est fait, et seule une date suit : il faut une phrase complète dans le trou.",
+                "de": "Es wurde nichts gewählt, und es folgt nur ein Datum: In die Lücke gehört ein vollständiger Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "en-resume",
+              "context": {
+                "roleId": "directrice",
+                "text": "Je n’ai qu’une minute : que faut-il retenir de ces deux heures de débat ?"
+              },
+              "roleId": "adjoint",
+              "before": "",
+              "after": ", le principe est accepté, mais le calendrier divise encore.",
+              "choiceExpressionIds": [
+                "point-desaccord",
+                "il-en-ressort",
+                "en-resume",
+                "saccordent"
+              ],
+              "answerExplanation": {
+                "en": "She wants the essential points quickly, and the comma follows En résumé.",
+                "fr": "Elle veut l’essentiel rapidement, et la virgule suit En résumé.",
+                "de": "Sie will schnell das Wesentliche, und das Komma folgt auf En résumé."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "saccordent",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tout le monde" },
+                { "tokenId": "t2", "text": "s’accorde" },
+                { "tokenId": "t3", "text": "à dire" },
+                { "tokenId": "t4", "text": "que l’accueil" },
+                { "tokenId": "t5", "text": "est excellent." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "S’accorder à dire comes first, then que and the shared opinion.",
+                "fr": "S’accorder à dire vient d’abord, puis que et l’avis commun.",
+                "de": "Zuerst s’accorder à dire, dann que und die gemeinsame Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "dun-cote",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "D’un côté," },
+                { "tokenId": "t2", "text": "on veut agrandir la crèche ;" },
+                { "tokenId": "t3", "text": "de l’autre," },
+                { "tokenId": "t4", "text": "on veut réduire les dépenses." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The semicolon closes the first position; the full stop closes the second.",
+                "fr": "Le point-virgule ferme la première position ; le point ferme la seconde.",
+                "de": "Das Semikolon schließt die erste Position ab, der Punkt die zweite."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "point-desaccord",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le point" },
+                { "tokenId": "t2", "text": "de désaccord" },
+                { "tokenId": "t3", "text": "porte sur" },
+                { "tokenId": "t4", "text": "le coût" },
+                { "tokenId": "t5", "text": "des travaux." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Porte sur links the point of disagreement to its subject.",
+                "fr": "Porte sur relie le point de désaccord à son objet.",
+                "de": "Porte sur verbindet den Streitpunkt mit seinem Gegenstand."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "reprendre-termes",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour" },
+                { "tokenId": "t2", "text": "reprendre" },
+                { "tokenId": "t3", "text": "ses termes," },
+                { "tokenId": "t4", "text": "le service est" },
+                { "tokenId": "t5", "text": "« à bout de souffle »." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Pour is followed by the infinitive; the quotation comes last.",
+                "fr": "Pour est suivi de l’infinitif ; la citation vient à la fin.",
+                "de": "Auf pour folgt der Infinitiv; das Zitat steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "il-en-ressort",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il en ressort" },
+                { "tokenId": "t2", "text": "que les usagers" },
+                { "tokenId": "t3", "text": "attendent" },
+                { "tokenId": "t4", "text": "trop longtemps" },
+                { "tokenId": "t5", "text": "au guichet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Il en ressort is followed by que, then subject and verb.",
+                "fr": "Il en ressort est suivi de que, puis du sujet et du verbe.",
+                "de": "Auf Il en ressort folgt que, dann Subjekt und Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "question-suspens",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La question" },
+                { "tokenId": "t2", "text": "reste" },
+                { "tokenId": "t3", "text": "en suspens" },
+                { "tokenId": "t4", "text": "faute de" },
+                { "tokenId": "t5", "text": "budget suffisant." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the situation, then its reason, introduced by faute de.",
+                "fr": "D’abord la situation, puis sa raison, introduite par faute de.",
+                "de": "Erst die Lage, dann ihr Grund, eingeleitet durch faute de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "en-resume",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "En résumé," },
+                { "tokenId": "t2", "text": "personne ne s’oppose" },
+                { "tokenId": "t3", "text": "au projet," },
+                { "tokenId": "t4", "text": "mais" },
+                { "tokenId": "t5", "text": "le calendrier inquiète." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "En résumé opens the sentence; mais introduces the reservation.",
+                "fr": "En résumé ouvre la phrase ; mais introduit la réserve.",
+                "de": "En résumé eröffnet den Satz; mais leitet den Vorbehalt ein."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "dun-cote",
+              "context": {
+                "roleId": "directrice",
+                "text": "Quelles sont les deux positions sur la fermeture du bureau de poste ?"
+              },
+              "roleId": "adjoint",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Tout le monde s’accorde à dire que le bureau est bien situé."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "D’un côté, la direction parle d’économies ; de l’autre, les habitants défendent un service de proximité."
+                },
+                { "optionId": "o3", "text": "La fermeture sera inscrite à l’ordre du jour." },
+                { "optionId": "o4", "text": "La réunion a duré plus de deux heures." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks for two positions: this reply is the one that sets out both.",
+                "fr": "Elle demande deux positions : cette réponse est celle qui présente les deux.",
+                "de": "Sie fragt nach zwei Positionen: Diese Antwort stellt beide dar."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "point-desaccord",
+              "context": {
+                "roleId": "directrice",
+                "text": "Ils sont d’accord sur l’essentiel. Alors, qu’est-ce qui bloque ?"
+              },
+              "roleId": "adjoint",
+              "options": [
+                { "optionId": "o1", "text": "En résumé, rien ne les oppose." },
+                {
+                  "optionId": "o2",
+                  "text": "Tout le monde s’accorde à dire que la date est idéale."
+                },
+                { "optionId": "o3", "text": "Le compte rendu fait trois pages." },
+                { "optionId": "o4", "text": "Le point de désaccord porte sur la date d’ouverture." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Qu’est-ce qui bloque ? asks what divides them: the opening date.",
+                "fr": "Qu’est-ce qui bloque ? demande ce qui les divise : la date d’ouverture.",
+                "de": "Qu’est-ce qui bloque ? fragt, was sie trennt: das Eröffnungsdatum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "saccordent",
+              "context": {
+                "roleId": "directrice",
+                "text": "Y a-t-il un constat que personne ne conteste ?"
+              },
+              "roleId": "adjoint",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Oui, tout le monde s’accorde à dire que le site internet est dépassé."
+                },
+                { "optionId": "o2", "text": "Oui, les avis sont très partagés sur ce point." },
+                {
+                  "optionId": "o3",
+                  "text": "Oui, la moitié de la salle a protesté contre ce constat."
+                },
+                { "optionId": "o4", "text": "Non, la réunion commence à dix heures." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "An observation nobody disputes is one on which everyone agrees.",
+                "fr": "Un constat que personne ne conteste est un constat sur lequel tous s’accordent.",
+                "de": "Eine Feststellung, die niemand bestreitet, ist eine, bei der sich alle einig sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "reprendre-termes",
+              "context": {
+                "roleId": "directrice",
+                "text": "Qu’a dit exactement la présidente de l’association ?"
+              },
+              "roleId": "adjoint",
+              "options": [
+                { "optionId": "o1", "text": "Elle est arrivée avec dix minutes de retard." },
+                { "optionId": "o2", "text": "Le maire, lui, n’a pas souhaité s’exprimer." },
+                {
+                  "optionId": "o3",
+                  "text": "Pour reprendre ses termes, la mairie « fait la sourde oreille »."
+                },
+                { "optionId": "o4", "text": "Je vous enverrai l’ordre du jour demain." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She wants the actual words: the deputy quotes the president.",
+                "fr": "Elle veut les mots employés : l’adjoint cite la présidente.",
+                "de": "Sie will den Wortlaut: Der Stellvertreter zitiert die Vorsitzende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "il-en-ressort",
+              "context": {
+                "roleId": "directrice",
+                "text": "Vous avez lu le rapport sur les transports ? Qu’en retenez-vous ?"
+              },
+              "roleId": "adjoint",
+              "options": [
+                { "optionId": "o1", "text": "Le rapport est posé sur votre bureau." },
+                {
+                  "optionId": "o2",
+                  "text": "Il en ressort que les bus de nuit sont presque vides."
+                },
+                { "optionId": "o3", "text": "Non, je ne retiens jamais les horaires." },
+                { "optionId": "o4", "text": "J’ai pris le bus pour venir ce matin." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks for the main point of the report, which en stands for.",
+                "fr": "Elle demande l’idée principale du rapport, que en reprend.",
+                "de": "Sie fragt nach dem Hauptergebnis des Berichts, für den en steht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "question-suspens",
+              "context": {
+                "roleId": "directrice",
+                "text": "Alors, la cantine change-t-elle de fournisseur ou non ?"
+              },
+              "roleId": "adjoint",
+              "options": [
+                { "optionId": "o1", "text": "Oui, les élus n’ont encore rien décidé." },
+                { "optionId": "o2", "text": "Non, le nouveau fournisseur commence lundi." },
+                { "optionId": "o3", "text": "Les enfants mangent à midi." },
+                {
+                  "optionId": "o4",
+                  "text": "On ne sait pas encore : la question reste en suspens."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Neither yes nor no: nothing has been decided. The other replies contradict themselves or miss the question.",
+                "fr": "Ni oui ni non : rien n’est décidé. Les autres réponses se contredisent ou passent à côté de la question.",
+                "de": "Weder ja noch nein: Nichts ist entschieden. Die anderen Antworten widersprechen sich oder gehen an der Frage vorbei."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "en-resume",
+              "context": {
+                "roleId": "directrice",
+                "text": "Pouvez-vous me rappeler l’essentiel en une phrase ?"
+              },
+              "roleId": "adjoint",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "En résumé, le projet plaît, mais son coût fait peur."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Oui, je vais vous relire les vingt pages du compte rendu."
+                },
+                { "optionId": "o3", "text": "Oui, la salle était trop petite ce soir-là." },
+                { "optionId": "o4", "text": "Non, je n’ai oublié aucun détail." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She wants one sentence with the essential points: En résumé announces it.",
+                "fr": "Elle veut l’essentiel en une phrase : En résumé l’annonce.",
+                "de": "Sie will das Wesentliche in einem Satz: En résumé kündigt ihn an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-synthese",
+              "wordId": "synthese",
+              "prompt": {
+                "en": "synthesis, overall summary (syn…)",
+                "de": "zusammenfassende Darstellung (syn…)"
+              },
+              "accepted": { "answers": ["une synthèse", "la synthèse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une synthèse, with an accent grave.",
+                "fr": "Nom féminin : une synthèse, avec un accent grave.",
+                "de": "Feminines Nomen: une synthèse, mit Accent grave."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-compte-rendu",
+              "wordId": "compte-rendu",
+              "prompt": {
+                "en": "minutes, report of a meeting (com…)",
+                "de": "Sitzungsbericht (com…)"
+              },
+              "accepted": {
+                "answers": [
+                  "un compte rendu",
+                  "un compte-rendu",
+                  "le compte rendu",
+                  "le compte-rendu"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: un compte rendu, with or without a hyphen.",
+                "fr": "Nom masculin : un compte rendu, avec ou sans trait d’union.",
+                "de": "Maskulines Nomen: un compte rendu, mit oder ohne Bindestrich."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-divergence",
+              "wordId": "divergence",
+              "prompt": {
+                "en": "difference of opinion (div…)",
+                "de": "Meinungsverschiedenheit (div…)"
+              },
+              "accepted": {
+                "answers": [
+                  "une divergence",
+                  "la divergence",
+                  "une divergence d’opinion",
+                  "une divergence d’opinions",
+                  "une divergence de vues",
+                  "une divergence de vue"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: une divergence.",
+                "fr": "Nom féminin : une divergence.",
+                "de": "Feminines Nomen: une divergence."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ordre-du-jour",
+              "wordId": "ordre-du-jour",
+              "prompt": { "en": "agenda (of a meeting)", "de": "Tagesordnung" },
+              "accepted": { "answers": ["un ordre du jour", "l’ordre du jour"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un ordre du jour. In French, un agenda is a diary.",
+                "fr": "Nom masculin : un ordre du jour. Un agenda sert à noter ses rendez-vous.",
+                "de": "Maskulines Nomen: un ordre du jour. Un agenda ist ein Terminkalender."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "dun-cote",
+              "context": {
+                "roleId": "directrice",
+                "text": "Quelles sont les positions sur les horaires du gymnase ?"
+              },
+              "roleId": "adjoint",
+              "tokens": [
+                { "tokenId": "t1", "text": "de l’autre," },
+                { "tokenId": "t2", "text": "D’une côté," },
+                { "tokenId": "t3", "text": "les sportifs veulent ouvrir plus tôt ;" },
+                { "tokenId": "t4", "text": "le personnel s’y oppose." },
+                { "tokenId": "t5", "text": "D’un côté," },
+                { "tokenId": "t6", "text": "par l’autre," }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t5", "t3", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "Côté is masculine: D’un côté. The second position starts with de l’autre.",
+                "fr": "Côté est masculin : D’un côté. La seconde position commence par de l’autre.",
+                "de": "Côté ist maskulin: D’un côté. Die zweite Position beginnt mit de l’autre."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "saccordent",
+              "context": {
+                "roleId": "directrice",
+                "text": "Y a-t-il un point sur lequel les élus se rejoignent ?"
+              },
+              "roleId": "adjoint",
+              "tokens": [
+                { "tokenId": "t1", "text": "que la gare" },
+                { "tokenId": "t2", "text": "s’accordent" },
+                { "tokenId": "t3", "text": "Tout le monde" },
+                { "tokenId": "t4", "text": "est mal desservie." },
+                { "tokenId": "t5", "text": "à dire" },
+                { "tokenId": "t6", "text": "s’accorde" },
+                { "tokenId": "t7", "text": "soit mal desservie." }
+              ],
+              "distractorTokenIds": ["t2", "t7"],
+              "acceptedOrders": [["t3", "t6", "t5", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "Tout le monde takes a singular verb, and s’accorder à dire que takes the indicative.",
+                "fr": "Tout le monde demande un verbe au singulier, et s’accorder à dire que demande l’indicatif.",
+                "de": "Tout le monde verlangt ein Verb im Singular, s’accorder à dire que den Indikativ."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "il-en-ressort",
+              "context": {
+                "roleId": "directrice",
+                "text": "Que nous apprend le rapport sur les urgences ?"
+              },
+              "roleId": "adjoint",
+              "tokens": [
+                { "tokenId": "t1", "text": "attendent" },
+                { "tokenId": "t2", "text": "Il en ressort" },
+                { "tokenId": "t3", "text": "dont les patients" },
+                { "tokenId": "t4", "text": "plus de cinq heures." },
+                { "tokenId": "t5", "text": "Il y ressort" },
+                { "tokenId": "t6", "text": "que les patients" }
+              ],
+              "distractorTokenIds": ["t3", "t5"],
+              "acceptedOrders": [["t2", "t6", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "Ressortir de quelque chose gives en; que introduces the finding.",
+                "fr": "Ressortir de quelque chose donne en ; que introduit la conclusion.",
+                "de": "Aus ressortir de quelque chose wird en; que leitet das Ergebnis ein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "reprendre-termes",
+              "context": {
+                "roleId": "directrice",
+                "text": "Comment le syndicat a-t-il qualifié cette réforme ?"
+              },
+              "roleId": "adjoint",
+              "tokens": [
+                { "tokenId": "t1", "text": "reprenant" },
+                { "tokenId": "t2", "text": "ses termes," },
+                { "tokenId": "t3", "text": "Pour" },
+                { "tokenId": "t4", "text": "c’est « un recul historique »." },
+                { "tokenId": "t5", "text": "reprendre" },
+                { "tokenId": "t6", "text": "son termes," }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t3", "t5", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "Pour is followed by the infinitive, and termes is plural: ses termes.",
+                "fr": "Pour est suivi de l’infinitif, et termes est au pluriel : ses termes.",
+                "de": "Auf pour folgt der Infinitiv, und termes steht im Plural: ses termes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Sers-toi des mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "directrice",
+                  "before": "Vous étiez à la réunion sur la mairie annexe. Va-t-elle fermer ?",
+                  "translation": {
+                    "en": "You were at the meeting about the local branch of the town hall. Is it going to close?",
+                    "de": "Sie waren bei der Sitzung über die Außenstelle des Rathauses. Wird sie schließen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "adjoint",
+                  "before": "Rien n’est décidé :",
+                  "translation": {
+                    "en": "Nothing has been decided: the question remains unresolved until the June vote.",
+                    "de": "Nichts ist entschieden: Die Frage bleibt bis zur Abstimmung im Juni offen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "question-suspens",
+                    "accepted": {
+                      "answers": [
+                        "la question reste en suspens",
+                        "la question demeure en suspens",
+                        "la question est en suspens",
+                        "la question est toujours en suspens",
+                        "la question reste donc en suspens"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "No decision before the vote: la question reste en suspens.",
+                      "fr": "Pas de décision avant le vote : la question reste en suspens.",
+                      "de": "Keine Entscheidung vor der Abstimmung: la question reste en suspens."
+                    }
+                  },
+                  "after": "jusqu’au vote de juin. (question, suspens)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "directrice",
+                  "before": "Pourtant, les élus et les habitants semblaient proches.",
+                  "translation": {
+                    "en": "And yet the councillors and the residents seemed close.",
+                    "de": "Dabei schienen sich die Ratsmitglieder und die Einwohner nahe zu sein."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "adjoint",
+                  "before": "Oui, sur le constat.",
+                  "translation": {
+                    "en": "Yes, on the assessment. The point of disagreement is the future of the staff.",
+                    "de": "Ja, bei der Bestandsaufnahme. Der strittige Punkt betrifft die Zukunft der Beschäftigten."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "point-desaccord",
+                    "accepted": {
+                      "answers": [
+                        "Le point de désaccord porte sur",
+                        "Leur point de désaccord porte sur"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Porter sur + noun names what divides them: l’avenir des agents.",
+                      "fr": "Porter sur + nom indique ce qui les divise : l’avenir des agents.",
+                      "de": "Porter sur + Nomen benennt, was sie trennt: l’avenir des agents."
+                    }
+                  },
+                  "after": "l’avenir des agents. (point, désaccord, porter)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "directrice",
+                  "before": "Et la porte-parole des habitants, qu’a-t-elle dit ?",
+                  "translation": {
+                    "en": "And the residents’ spokeswoman, what did she say?",
+                    "de": "Und die Sprecherin der Einwohner, was hat sie gesagt?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "adjoint",
+                  "before": "",
+                  "translation": {
+                    "en": "To use her own words, this closure would be “an abandonment”.",
+                    "de": "Um es mit ihren Worten zu sagen: Diese Schließung wäre „ein Im-Stich-Lassen“."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "reprendre-termes",
+                    "accepted": {
+                      "answers": [
+                        "Pour reprendre ses termes",
+                        "Pour reprendre ses propres termes",
+                        "Si je reprends ses termes",
+                        "Si je reprends ses propres termes",
+                        "En reprenant ses termes"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The deputy quotes her without judging: Pour reprendre ses termes.",
+                      "fr": "L’adjoint la cite sans juger : Pour reprendre ses termes.",
+                      "de": "Der Stellvertreter zitiert sie, ohne zu urteilen: Pour reprendre ses termes."
+                    }
+                  },
+                  "after": ", cette fermeture serait « un abandon ». (reprendre, termes)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "directrice",
+                  "before": "Que recommande le rapport de la préfecture ?",
+                  "translation": {
+                    "en": "What does the prefecture’s report recommend?",
+                    "de": "Was empfiehlt der Bericht der Präfektur?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "adjoint",
+                  "before": "Il conseille de garder au moins un guichet.",
+                  "translation": {
+                    "en": "It advises keeping at least one counter.",
+                    "de": "Er rät, mindestens einen Schalter zu behalten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "directrice",
+                  "before": "Je vois le maire dans cinq minutes. Donnez-moi l’essentiel.",
+                  "translation": {
+                    "en": "I’m seeing the mayor in five minutes. Give me the essentials.",
+                    "de": "Ich treffe den Bürgermeister in fünf Minuten. Nennen Sie mir das Wesentliche."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "adjoint",
+                  "before": "",
+                  "translation": {
+                    "en": "In short, the assessment is shared, but the future of the staff is still divisive.",
+                    "de": "Kurz zusammengefasst: Die Bestandsaufnahme teilen alle, aber die Zukunft der Beschäftigten sorgt weiter für Uneinigkeit."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "en-resume",
+                    "accepted": { "answers": ["En résumé", "Pour résumer"] },
+                    "answerExplanation": {
+                      "en": "En résumé (or Pour résumer) announces the essential points.",
+                      "fr": "En résumé (ou Pour résumer) annonce l’essentiel.",
+                      "de": "En résumé (oder Pour résumer) kündigt das Wesentliche an."
+                    }
+                  },
+                  "after": ", le constat est partagé par tous, mais l’avenir des agents divise encore. (rés…)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "directrice",
+                  "before": "Parfait, c’est clair et équilibré.",
+                  "translation": {
+                    "en": "Perfect, that’s clear and balanced.",
+                    "de": "Perfekt, das ist klar und ausgewogen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "adjoint",
+                  "before": "Je vous envoie une synthèse écrite ce soir.",
+                  "translation": {
+                    "en": "I’ll send you a written summary this evening.",
+                    "de": "Ich schicke Ihnen heute Abend eine schriftliche Zusammenfassung."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

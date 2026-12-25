@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 2,
+  "id": "en-escalating-a-complaint",
+  "lang": "en",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "This is the third time I’ve raised it: escalating a complaint",
+  "objective": {
+    "en": "Take a complaint to a rail company or an airline further: reject a weak answer, say what you want, set a deadline and ask for a manager.",
+    "fr": "Faire avancer une réclamation auprès d’une compagnie ferroviaire ou aérienne : refuser une réponse insuffisante, dire ce que tu veux, fixer un délai et demander un responsable.",
+    "de": "Eine Beschwerde bei einer Bahn- oder Fluggesellschaft weiterverfolgen: eine schwache Antwort ablehnen, sagen, was du willst, eine Frist setzen und eine höhere Stelle verlangen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:54:00.799Z",
+    "inputHashes": { "outline": "381f40a6fd4c74579c18d784f7864b33d1a8a42949bb7f71e6e57ce288a8c37a" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A passenger phones customer relations again because the first answer to her complaint was not good enough.",
+    "fr": "Une voyageuse rappelle le service client, car la première réponse à sa réclamation était insuffisante.",
+    "de": "Eine Reisende ruft erneut beim Kundenservice an, weil die erste Antwort auf ihre Beschwerde nicht ausreichte."
+  },
+  "coverageNotes": {
+    "en": "The three phrases of the outline (escalating, saying the complaint is not new, giving an ultimatum with unless), plus what surrounds them: rejecting an answer or an offer, stating the remedy, announcing the next step and asking for written confirmation.",
+    "fr": "Les trois formules du plan (faire remonter, rappeler que la réclamation n’est pas nouvelle, poser un ultimatum avec unless) et ce qui les entoure : refuser une réponse ou une offre, dire ce que l’on demande, annoncer l’étape suivante et demander une confirmation écrite.",
+    "de": "Die drei Wendungen aus dem Plan (eskalieren, auf frühere Beschwerden hinweisen, ein Ultimatum mit unless stellen) und was dazugehört: eine Antwort oder ein Angebot ablehnen, die Forderung nennen, den nächsten Schritt ankündigen und eine schriftliche Bestätigung verlangen."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "agent",
+      "label": "the agent",
+      "translation": { "fr": "le conseiller", "de": "der Kundenberater" }
+    },
+    {
+      "id": "passenger",
+      "label": "the passenger",
+      "translation": { "fr": "la voyageuse", "de": "die Reisende" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "third-time",
+      "text": "This is the third time I’ve raised",
+      "openEnd": true,
+      "translations": {
+        "fr": ["C’est la troisième fois que je signale"],
+        "de": ["Das ist das dritte Mal, dass ich … anspreche"]
+      },
+      "explanation": {
+        "en": "Shows that the company has already had its chance. After This is the third time, use the present perfect: I’ve raised. To raise an issue is to bring it up formally.",
+        "fr": "Montre que l’entreprise a déjà eu sa chance. Après This is the third time, on emploie le present perfect : I’ve raised. To raise an issue, c’est signaler un problème de façon assez formelle.",
+        "de": "Zeigt, dass die Firma ihre Chance schon hatte. Nach This is the third time steht das Present Perfect: I’ve raised. To raise an issue heißt, ein Problem förmlich anzusprechen."
+      },
+      "example": {
+        "text": "This is the third time I’ve raised it, and nothing has changed.",
+        "translation": {
+          "fr": "C’est la troisième fois que je le signale, et rien n’a changé.",
+          "de": "Das ist das dritte Mal, dass ich es anspreche, und nichts hat sich geändert."
+        }
+      }
+    },
+    {
+      "id": "doesnt-address",
+      "text": "That doesn’t address",
+      "openEnd": true,
+      "translations": { "fr": ["Cela ne répond pas à"], "de": ["Das ist keine Antwort auf"] },
+      "explanation": {
+        "en": "Says firmly but politely that the answer misses the point. Address takes a direct object: address the problem.",
+        "fr": "Dit fermement mais poliment que la réponse passe à côté du problème. Address se construit sans préposition : address the problem.",
+        "de": "Sagt bestimmt, aber höflich, dass die Antwort am Problem vorbeigeht. Address steht ohne Präposition: address the problem."
+      },
+      "example": {
+        "text": "That doesn’t address the main issue, which is the six-hour delay.",
+        "translation": {
+          "fr": "Cela ne répond pas au problème principal, à savoir les six heures de retard.",
+          "de": "Das ist keine Antwort auf das Hauptproblem, nämlich die sechs Stunden Verspätung."
+        }
+      }
+    },
+    {
+      "id": "not-prepared",
+      "text": "I’m not prepared to accept",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je ne suis pas disposé(e) à accepter", "Je ne suis pas prêt(e) à accepter"],
+        "de": ["Ich bin nicht bereit, … zu akzeptieren"]
+      },
+      "explanation": {
+        "en": "A formal, firm refusal of an offer. Prepared to means willing to here.",
+        "fr": "Un refus formel et ferme d’une offre. Ici, prepared to signifie « disposé à ».",
+        "de": "Eine förmliche, bestimmte Ablehnung eines Angebots. Prepared to heißt hier „bereit zu“."
+      },
+      "example": {
+        "text": "I’m not prepared to accept a standard letter as an answer.",
+        "translation": {
+          "fr": "Je ne suis pas disposée à accepter une lettre type comme réponse.",
+          "de": "Ich bin nicht bereit, ein Standardschreiben als Antwort zu akzeptieren."
+        }
+      }
+    },
+    {
+      "id": "asking-for",
+      "text": "What I’m asking for is",
+      "openEnd": true,
+      "translations": { "fr": ["Ce que je demande, c’est"], "de": ["Was ich verlange, ist"] },
+      "explanation": {
+        "en": "Puts the spotlight on the exact solution you want: a refund, an apology, a new ticket.",
+        "fr": "Met en avant la solution précise que tu veux : un remboursement, des excuses, un nouveau billet.",
+        "de": "Hebt genau die Lösung hervor, die du willst: eine Erstattung, eine Entschuldigung, ein neues Ticket."
+      },
+      "example": {
+        "text": "What I’m asking for is a clear explanation.",
+        "translation": {
+          "fr": "Ce que je demande, c’est une explication claire.",
+          "de": "Was ich verlange, ist eine klare Erklärung."
+        }
+      }
+    },
+    {
+      "id": "escalate",
+      "text": "I’d like to escalate this",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je voudrais faire remonter ce problème"],
+        "de": ["Ich möchte mich damit an eine höhere Stelle wenden"]
+      },
+      "explanation": {
+        "en": "Asks for the complaint to go to someone with more authority: escalate this to a manager. Formal and firm, without being rude.",
+        "fr": "Demande que la réclamation soit transmise à quelqu’un qui a plus de pouvoir : escalate this to a manager. Formel et ferme, sans être impoli.",
+        "de": "Verlangt, dass die Beschwerde an jemanden mit mehr Befugnissen geht: escalate this to a manager. Förmlich und bestimmt, ohne unhöflich zu sein."
+      },
+      "example": {
+        "text": "I’d like to escalate this to a supervisor, please.",
+        "translation": {
+          "fr": "Je voudrais faire remonter ce problème à un superviseur, s’il vous plaît.",
+          "de": "Ich möchte mich damit bitte an einen Vorgesetzten wenden."
+        }
+      }
+    },
+    {
+      "id": "unless",
+      "text": "Unless this is resolved",
+      "openEnd": true,
+      "translations": { "fr": ["Si ce n’est pas réglé"], "de": ["Wenn das nicht geklärt wird"] },
+      "explanation": {
+        "en": "Starts an ultimatum: Unless this is resolved + a deadline, I’ll + the next step. Unless means if not, so the verb after it stays positive here.",
+        "fr": "Introduit un ultimatum : Unless this is resolved + un délai, I’ll + l’étape suivante. Unless signifie « si… ne… pas » : ici, le verbe qui suit reste donc affirmatif.",
+        "de": "Leitet ein Ultimatum ein: Unless this is resolved + Frist, I’ll + nächster Schritt. Unless heißt „wenn nicht“, deshalb bleibt das Verb danach hier positiv."
+      },
+      "example": {
+        "text": "Unless this is resolved by Friday, I’ll contact my lawyer.",
+        "translation": {
+          "fr": "Si ce n’est pas réglé d’ici vendredi, je contacterai mon avocat.",
+          "de": "Wenn das nicht bis Freitag geklärt wird, wende ich mich an meinen Anwalt."
+        }
+      }
+    },
+    {
+      "id": "no-choice",
+      "text": "I’ll have no choice but to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je n’aurai pas d’autre choix que de"],
+        "de": ["Mir bleibt nichts anderes übrig, als"]
+      },
+      "explanation": {
+        "en": "Announces a serious step and presents it as the company’s fault. It is followed by the base form: but to take, but to go.",
+        "fr": "Annonce une mesure sérieuse en laissant entendre que l’entreprise en est responsable. On met ensuite la base verbale : but to take, but to go.",
+        "de": "Kündigt einen ernsten Schritt an und gibt der Firma die Verantwortung dafür. Danach steht die Grundform: but to take, but to go."
+      },
+      "example": {
+        "text": "I’ll have no choice but to cancel my season ticket.",
+        "translation": {
+          "fr": "Je n’aurai pas d’autre choix que de résilier mon abonnement.",
+          "de": "Mir bleibt nichts anderes übrig, als mein Abo zu kündigen."
+        }
+      }
+    },
+    {
+      "id": "in-writing",
+      "text": "Could you put that in writing?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Pourriez-vous me le confirmer par écrit ?"],
+        "de": ["Könnten Sie mir das schriftlich geben?"]
+      },
+      "explanation": {
+        "en": "Asks for written proof of a promise made on the phone. Polite, and very useful if you have to complain again.",
+        "fr": "Demande une preuve écrite d’une promesse faite au téléphone. Poli, et très utile si tu dois te plaindre à nouveau.",
+        "de": "Bittet um einen schriftlichen Beleg für eine Zusage am Telefon. Höflich und sehr nützlich, falls du dich noch einmal beschweren musst."
+      },
+      "example": {
+        "text": "You say the refund is on its way. Could you put that in writing?",
+        "translation": {
+          "fr": "Vous dites que le remboursement est en route. Pourriez-vous me le confirmer par écrit ?",
+          "de": "Sie sagen, die Erstattung sei unterwegs. Könnten Sie mir das schriftlich geben?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "ombudsman",
+      "term": "ombudsman",
+      "teachingForm": "ombudsman",
+      "translations": {
+        "fr": ["médiateur"],
+        "de": ["Ombudsmann", "Ombudsstelle", "Schlichtungsstelle"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "An independent official or body that settles disputes between customers and companies.",
+        "fr": "Une personne ou un organisme indépendant qui règle les litiges entre clients et entreprises.",
+        "de": "Eine unabhängige Person oder Stelle, die Streit zwischen Kunden und Firmen schlichtet."
+      },
+      "example": {
+        "text": "The ombudsman decided in the passenger’s favour.",
+        "translation": {
+          "fr": "Le médiateur a tranché en faveur de la voyageuse.",
+          "de": "Der Ombudsmann entschied zugunsten der Reisenden."
+        }
+      }
+    },
+    {
+      "id": "goodwill-gesture",
+      "term": "goodwill gesture",
+      "teachingForm": "goodwill gesture",
+      "translations": {
+        "fr": ["geste commercial"],
+        "de": ["Kulanzleistung", "Geste des guten Willens"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Something a company offers to keep a customer happy, usually without admitting that it was at fault.",
+        "fr": "Ce qu’une entreprise offre pour satisfaire un client, en général sans reconnaître sa faute.",
+        "de": "Etwas, das eine Firma anbietet, um Kunden zufriedenzustellen, meist ohne eine Schuld einzugestehen."
+      },
+      "example": {
+        "text": "They offered me a free upgrade as a goodwill gesture.",
+        "translation": {
+          "fr": "Ils m’ont offert un surclassement gratuit à titre de geste commercial.",
+          "de": "Sie boten mir aus Kulanz ein kostenloses Upgrade an."
+        }
+      }
+    },
+    {
+      "id": "backlog",
+      "term": "backlog",
+      "teachingForm": "backlog",
+      "translations": {
+        "fr": ["retard accumulé", "dossiers en attente"],
+        "de": ["Rückstand", "Bearbeitungsrückstand"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Work that has piled up and still has to be done. Companies often mention one to explain a slow reply.",
+        "fr": "Du travail qui s’est accumulé et qui reste à faire. Les entreprises l’évoquent souvent pour expliquer une réponse tardive.",
+        "de": "Arbeit, die sich angesammelt hat und noch erledigt werden muss. Firmen erklären damit oft eine späte Antwort."
+      },
+      "example": {
+        "text": "The strike has left us with a huge backlog of complaints.",
+        "translation": {
+          "fr": "À cause de la grève, nous avons énormément de réclamations en attente.",
+          "de": "Durch den Streik hat sich bei uns ein riesiger Rückstand an Beschwerden gebildet."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

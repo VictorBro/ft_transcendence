@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 2,
+  "id": "en-conducting-a-tough-interview",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "How do you square that? Pressing a minister on air",
+  "objective": {
+    "en": "Interview a minister on air about flood defences: cut in politely, press for an answer, expose a contradiction and close on time.",
+    "fr": "Interviewer une ministre à l’antenne sur la protection contre les inondations : couper la parole poliment, insister pour obtenir une réponse, relever une contradiction et conclure à temps.",
+    "de": "Eine Ministerin live zum Hochwasserschutz befragen: höflich unterbrechen, auf einer Antwort bestehen, Widersprüche aufzeigen und pünktlich schließen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:06:54.272Z",
+    "inputHashes": { "outline": "48febfe96ec75dd6b14a4e6fb3997f5084d643e302c97fb04a0d2b5062c00b39" }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "situation": {
+    "en": "A radio presenter interviews a government minister live about delays to flood defences.",
+    "fr": "Un présentateur de radio interroge en direct une ministre sur les retards de la protection contre les inondations.",
+    "de": "Ein Radiomoderator befragt eine Ministerin live zu Verzögerungen beim Hochwasserschutz."
+  },
+  "coverageNotes": {
+    "en": "Cutting in politely (If I could stop you there), pressing for answers (You haven’t answered the question, Let me put that to you again), challenging the reply (How do you square that with, What do you say to, So you’re not ruling out) and closing the interview (We’ll have to leave it there).",
+    "fr": "Couper la parole poliment (If I could stop you there), insister (You haven’t answered the question, Let me put that to you again), contester la réponse (How do you square that with, What do you say to, So you’re not ruling out) et conclure l’interview (We’ll have to leave it there).",
+    "de": "Höflich unterbrechen (If I could stop you there), nachhaken (You haven’t answered the question, Let me put that to you again), die Antwort hinterfragen (How do you square that with, What do you say to, So you’re not ruling out) und das Interview beenden (We’ll have to leave it there)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "presenter",
+      "label": "the presenter",
+      "translation": { "fr": "le présentateur", "de": "der Moderator" }
+    },
+    {
+      "id": "minister",
+      "label": "the minister",
+      "translation": { "fr": "la ministre", "de": "die Ministerin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "stop-you-there",
+      "text": "If I could stop you there",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Si je peux vous arrêter un instant"],
+        "de": ["Wenn ich Sie da kurz unterbrechen darf"]
+      },
+      "explanation": {
+        "en": "A polite but firm way to cut in on a long answer. It can stand alone or lead into your next point.",
+        "fr": "Une façon polie mais ferme d’interrompre une longue réponse. La formule peut rester seule ou introduire la suite.",
+        "de": "Eine höfliche, aber bestimmte Art, eine lange Antwort zu unterbrechen. Die Wendung kann allein stehen oder zum nächsten Punkt überleiten."
+      },
+      "example": {
+        "text": "If I could stop you there, I’d like to go back to the figures.",
+        "translation": {
+          "fr": "Si je peux vous arrêter un instant, j’aimerais revenir aux chiffres.",
+          "de": "Wenn ich Sie da kurz unterbrechen darf, würde ich gern auf die Zahlen zurückkommen."
+        }
+      }
+    },
+    {
+      "id": "havent-answered",
+      "text": "You haven’t answered the question",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous n’avez pas répondu à la question"],
+        "de": ["Sie haben die Frage nicht beantwortet"]
+      },
+      "explanation": {
+        "en": "Points out openly that the reply was evasive. It is direct, so keep your tone calm.",
+        "fr": "Signale ouvertement que la réponse était évasive. C’est direct : garde donc un ton calme.",
+        "de": "Weist offen darauf hin, dass die Antwort ausweichend war. Das ist direkt, also bleib im Ton ruhig."
+      },
+      "example": {
+        "text": "I’m sorry, Minister, but you haven’t answered the question.",
+        "translation": {
+          "fr": "Je suis désolé, Madame la ministre, mais vous n’avez pas répondu à la question.",
+          "de": "Es tut mir leid, Frau Ministerin, aber Sie haben die Frage nicht beantwortet."
+        }
+      }
+    },
+    {
+      "id": "put-that-again",
+      "text": "Let me put that to you again",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Permettez-moi de vous reposer la question"],
+        "de": ["Lassen Sie mich Ihnen die Frage noch einmal stellen"]
+      },
+      "explanation": {
+        "en": "Announces that you are repeating a question. To put something to someone is to ask them to respond to it.",
+        "fr": "Annonce que tu répètes une question. To put something to someone, c’est demander à quelqu’un d’y réagir.",
+        "de": "Kündigt an, dass du eine Frage wiederholst. To put something to someone heißt, jemanden um eine Stellungnahme dazu zu bitten."
+      },
+      "example": {
+        "text": "Let me put that to you again: did you see the report or not?",
+        "translation": {
+          "fr": "Permettez-moi de vous reposer la question : avez-vous vu le rapport, oui ou non ?",
+          "de": "Lassen Sie mich Ihnen die Frage noch einmal stellen: Haben Sie den Bericht gesehen oder nicht?"
+        }
+      }
+    },
+    {
+      "id": "square-that-with",
+      "text": "How do you square that with",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Comment conciliez-vous cela avec"],
+        "de": ["Wie vereinbaren Sie das mit"]
+      },
+      "explanation": {
+        "en": "Confronts someone with a fact that seems to contradict their words. A noun or an -ing form follows with.",
+        "fr": "Confronte quelqu’un à un fait qui semble contredire ses propos. Après with, on met un nom ou une forme en -ing.",
+        "de": "Konfrontiert jemanden mit einer Tatsache, die seinen Worten zu widersprechen scheint. Nach with steht ein Nomen oder eine -ing-Form."
+      },
+      "example": {
+        "text": "How do you square that with the findings of your own advisers?",
+        "translation": {
+          "fr": "Comment conciliez-vous cela avec les conclusions de vos propres conseillers ?",
+          "de": "Wie vereinbaren Sie das mit den Erkenntnissen Ihrer eigenen Berater?"
+        }
+      }
+    },
+    {
+      "id": "what-do-you-say-to",
+      "text": "What do you say to",
+      "openEnd": true,
+      "translations": { "fr": ["Que répondez-vous à"], "de": ["Was antworten Sie"] },
+      "explanation": {
+        "en": "Here it brings in the people affected and asks for a reply to them: What do you say to + the people concerned.",
+        "fr": "Ici, la formule évoque les personnes touchées et demande une réponse à leur intention : What do you say to + les personnes concernées.",
+        "de": "Hier bringt die Wendung die Betroffenen ins Spiel und verlangt eine Antwort an sie: What do you say to + die betroffenen Menschen."
+      },
+      "example": {
+        "text": "What do you say to farmers who have lost their entire crop?",
+        "translation": {
+          "fr": "Que répondez-vous aux agriculteurs qui ont perdu toute leur récolte ?",
+          "de": "Was antworten Sie Landwirten, die ihre gesamte Ernte verloren haben?"
+        }
+      }
+    },
+    {
+      "id": "not-ruling-out",
+      "text": "So you’re not ruling out",
+      "openEnd": true,
+      "translations": { "fr": ["Vous n’excluez donc pas"], "de": ["Sie schließen also nicht aus"] },
+      "explanation": {
+        "en": "Spells out what a vague answer leaves open and invites a denial. A noun or an -ing form follows.",
+        "fr": "Formule clairement ce qu’une réponse vague laisse ouvert et invite à démentir. On met ensuite un nom ou une forme en -ing.",
+        "de": "Spricht aus, was eine vage Antwort offenlässt, und fordert zum Dementi auf. Danach steht ein Nomen oder eine -ing-Form."
+      },
+      "example": {
+        "text": "So you’re not ruling out a rise in council tax?",
+        "translation": {
+          "fr": "Vous n’excluez donc pas une hausse des impôts locaux ?",
+          "de": "Sie schließen also eine Erhöhung der Gemeindesteuer nicht aus?"
+        }
+      }
+    },
+    {
+      "id": "leave-it-there",
+      "text": "We’ll have to leave it there",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Nous allons devoir en rester là"],
+        "de": ["Wir müssen es dabei belassen"]
+      },
+      "explanation": {
+        "en": "The standard broadcaster’s way to end an interview when time is up. A thank-you usually follows.",
+        "fr": "La formule classique des journalistes à l’antenne pour conclure une interview quand le temps est écoulé. Un remerciement suit en général.",
+        "de": "Die klassische Formel in Radio und Fernsehen, um ein Interview zu beenden, wenn die Zeit um ist. Meist folgt ein Dank."
+      },
+      "example": {
+        "text": "We’ll have to leave it there, but thank you both for coming in.",
+        "translation": {
+          "fr": "Nous allons devoir en rester là, mais merci à vous deux d’être venus.",
+          "de": "Wir müssen es dabei belassen, aber danke Ihnen beiden fürs Kommen."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

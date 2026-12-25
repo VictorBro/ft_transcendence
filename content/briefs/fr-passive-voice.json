@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-passive-voice",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Le dossier a été envoyé : la voix passive",
+  "objective": {
+    "en": "Form the passive with être and a past participle that agrees with the subject, in several tenses, and say who does the action with par.",
+    "fr": "Former le passif avec être et un participe passé accordé avec le sujet, à plusieurs temps, et dire qui fait l'action avec par.",
+    "de": "Das Passiv mit être und einem an das Subjekt angeglichenen Partizip in mehreren Zeiten bilden und mit par sagen, wer etwas tut."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:29:50.104Z",
+    "inputHashes": { "outline": "f54c94b834bba711ec73e989ea5ccf60e1b18cbc6bda77778e88c5dbdd1aa8d6" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers the passive in the present, passé composé, imparfait and futur simple, agreement of the participle, and the agent with par. Leaves out the agent with de, the pronominal passive (se vendre) and the passive in the subjunctive.",
+    "fr": "Couvre le passif au présent, au passé composé, à l'imparfait et au futur simple, l'accord du participe et l'agent avec par. Exclut l'agent avec de, le passif pronominal (se vendre) et le passif au subjonctif.",
+    "de": "Behandelt das Passiv in Präsens, Passé composé, Imparfait und Futur simple, die Angleichung des Partizips und den Urheber mit par. Nicht behandelt: Urheber mit de, reflexives Passiv (se vendre), Passiv im Subjonctif."
+  },
+  "prerequisites": [
+    {
+      "en": "être in the present, passé composé, imparfait and futur simple",
+      "fr": "être au présent, au passé composé, à l'imparfait et au futur simple",
+      "de": "être in Präsens, Passé composé, Imparfait und Futur simple"
+    },
+    {
+      "en": "Regular and irregular past participles",
+      "fr": "Les participes passés réguliers et irréguliers",
+      "de": "Regelmäßige und unregelmäßige Partizipien"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-etre-participle",
+      "summary": {
+        "en": "The passive is formed with être + past participle: le dossier est examiné.",
+        "fr": "Le passif se forme avec être + participe passé : le dossier est examiné.",
+        "de": "Das Passiv bildet man mit être + Partizip: le dossier est examiné."
+      }
+    },
+    {
+      "id": "rule-agreement",
+      "summary": {
+        "en": "In the passive, the participle agrees with the subject: les demandes sont examinées.",
+        "fr": "Au passif, le participe s'accorde avec le sujet : les demandes sont examinées.",
+        "de": "Im Passiv richtet sich das Partizip nach dem Subjekt: les demandes sont examinées."
+      }
+    },
+    {
+      "id": "rule-tense",
+      "summary": {
+        "en": "être carries the tense: est envoyé, a été envoyé, était envoyé, sera envoyé.",
+        "fr": "C'est être qui porte le temps : est envoyé, a été envoyé, était envoyé, sera envoyé.",
+        "de": "être zeigt die Zeit an: est envoyé, a été envoyé, était envoyé, sera envoyé."
+      }
+    },
+    {
+      "id": "rule-agent-par",
+      "summary": {
+        "en": "par introduces the person or thing that does the action: signé par le directeur.",
+        "fr": "par introduit la personne ou la chose qui fait l'action : signé par le directeur.",
+        "de": "par nennt die Person oder Sache, die etwas tut: signé par le directeur."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-form",
+      "title": {
+        "en": "être + past participle",
+        "fr": "être + participe passé",
+        "de": "être + Partizip"
+      },
+      "ruleIds": ["rule-etre-participle", "rule-agreement"],
+      "explanationPlan": {
+        "en": "Contrast an active sentence with on and its passive version. Show être + participle and the four agreements. Warn about verbs like arriver, which take être without being passive.",
+        "fr": "Opposer une phrase active avec on et sa version passive. Montrer être + participe et les quatre accords. Mettre en garde contre les verbes comme arriver, qui prennent être sans être au passif.",
+        "de": "Einen aktiven Satz mit on und seine Passivform gegenüberstellen. être + Partizip und die vier Angleichungen zeigen. Vor Verben wie arriver warnen, die être haben, ohne Passiv zu sein."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Le dossier est examiné.",
+          "translation": { "en": "The file is examined.", "de": "Die Akte wird geprüft." }
+        },
+        {
+          "text": "Les demandes sont examinées.",
+          "translation": {
+            "en": "The applications are examined.",
+            "de": "Die Anträge werden geprüft."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Elle est arrivée is not a passive: it is the passé composé of arriver.",
+          "fr": "Elle est arrivée n'est pas un passif : c'est le passé composé d'arriver.",
+          "de": "Elle est arrivée ist kein Passiv, sondern das Passé composé von arriver."
+        },
+        {
+          "en": "Do not forget the agreement: la demande est examinée.",
+          "fr": "N'oublie pas l'accord : la demande est examinée.",
+          "de": "Vergiss die Angleichung nicht: la demande est examinée."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-form-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-etre-participle", "rule-agreement"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-form-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-etre-participle", "rule-agreement"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-form-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-etre-participle", "rule-agreement"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-tense",
+      "title": {
+        "en": "The passive in the past and the future",
+        "fr": "Le passif au passé et au futur",
+        "de": "Das Passiv in Vergangenheit und Zukunft"
+      },
+      "ruleIds": ["rule-tense"],
+      "explanationPlan": {
+        "en": "Show that only être changes tense: present, passé composé, imparfait, futur simple. Insist on a été / ont été, where été stays the same and the participle agrees.",
+        "fr": "Montrer que seul être change de temps : présent, passé composé, imparfait, futur simple. Insister sur a été / ont été, où été reste invariable et où le participe s'accorde.",
+        "de": "Zeigen, dass nur être die Zeit wechselt: Präsens, Passé composé, Imparfait, Futur simple. a été / ont été betonen: été bleibt gleich, das Partizip wird angeglichen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Le dossier a été envoyé hier.",
+          "translation": {
+            "en": "The file was sent yesterday.",
+            "de": "Die Akte wurde gestern verschickt."
+          }
+        },
+        {
+          "text": "Les résultats seront publiés demain.",
+          "translation": {
+            "en": "The results will be published tomorrow.",
+            "de": "Die Ergebnisse werden morgen veröffentlicht."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "être forms its passé composé with avoir: a été envoyé, not est été envoyé.",
+          "fr": "être forme son passé composé avec avoir : a été envoyé, et non est été envoyé.",
+          "de": "être bildet das Passé composé mit avoir: a été envoyé, nicht est été envoyé."
+        },
+        {
+          "en": "été never takes an -s or an -e: elles ont été envoyées.",
+          "fr": "été ne prend jamais de -s ni de -e : elles ont été envoyées.",
+          "de": "été bekommt nie ein -s oder -e: elles ont été envoyées."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-tense-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-tense"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-tense-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-tense"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-agent",
+      "title": {
+        "en": "Saying who does it: par",
+        "fr": "Dire qui fait l'action : par",
+        "de": "Sagen, wer es tut: par"
+      },
+      "ruleIds": ["rule-agent-par"],
+      "explanationPlan": {
+        "en": "Turn an active sentence into a passive one with par. Show that par does not contract with the article, and that the agent is left out when it is unknown or unimportant, as with on.",
+        "fr": "Transformer une phrase active en phrase passive avec par. Montrer que par ne se contracte pas avec l'article et qu'on ne nomme pas l'agent s'il est inconnu ou sans importance, comme avec on.",
+        "de": "Einen aktiven Satz mit par ins Passiv setzen. Zeigen, dass par nicht mit dem Artikel verschmilzt und dass der Urheber wegfällt, wenn er unbekannt oder unwichtig ist, wie bei on."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Cette étude a été écrite par un chercheur français.",
+          "translation": {
+            "en": "This study was written by a French researcher.",
+            "de": "Diese Studie wurde von einem französischen Forscher geschrieben."
+          }
+        },
+        {
+          "text": "Mon vélo a été volé.",
+          "translation": {
+            "en": "My bike has been stolen.",
+            "de": "Mein Fahrrad ist gestohlen worden."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "par and le stay separate: par le directeur.",
+          "fr": "par et le restent séparés : par le directeur.",
+          "de": "par und le bleiben getrennt: par le directeur."
+        },
+        {
+          "en": "on disappears in the passive: on a volé mon vélo becomes mon vélo a été volé.",
+          "fr": "on disparaît au passif : on a volé mon vélo devient mon vélo a été volé.",
+          "de": "on fällt im Passiv weg: on a volé mon vélo wird zu mon vélo a été volé."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-agent-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-agent-par"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-agent-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-agent-par"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-agent-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-agent-par"],
+          "estimatedDurationS": 90
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "publier", "translations": { "en": "to publish", "de": "veröffentlichen" } },
+    {
+      "infinitive": "examiner",
+      "translations": { "en": "to examine", "de": "prüfen, untersuchen" }
+    },
+    { "infinitive": "valider", "translations": { "en": "to approve", "de": "bestätigen" } },
+    { "infinitive": "remplacer", "translations": { "en": "to replace", "de": "ersetzen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-tenses",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-etre-participle", "rule-agreement", "rule-tense"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-transform",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-tense", "rule-agent-par"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-agent-par"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

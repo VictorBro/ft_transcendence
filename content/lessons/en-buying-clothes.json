@@ -1,0 +1,1490 @@
+{
+  "schemaVersion": 2,
+  "id": "en-buying-clothes",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Buying clothes",
+  "objective": {
+    "en": "Buy clothes in a shop: ask for a size or a colour, try things on, say how they fit and decide.",
+    "fr": "Acheter des vêtements dans un magasin : demander une taille ou une couleur, essayer, dire si ça va et se décider.",
+    "de": "Kleidung im Geschäft kaufen: nach Größe oder Farbe fragen, anprobieren, sagen, wie etwas passt, und sich entscheiden."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:54:39.959Z",
+    "inputHashes": {
+      "outline": "3f5b515910eb839cca8e440fba759a4442da2cdeb648a33875c54814ffa6ceaa",
+      "brief": "69dbee6cc8cfbd19cbf5ba1bc7255018fd608efbbac2a98b7e2c271340f1bb07"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["size", "mirror", "discount"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "have-you-got",
+                "what-size",
+                "try-on",
+                "how-fit",
+                "too-tight",
+                "fits-perfectly",
+                "take-it"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "assistant",
+                  "text": "Hello! Do you need any help?",
+                  "translation": {
+                    "fr": "Bonjour ! Vous avez besoin d’aide ?",
+                    "de": "Guten Tag! Brauchen Sie Hilfe?"
+                  },
+                  "note": {
+                    "en": "The shop assistant offers to help.",
+                    "fr": "Le vendeur propose son aide.",
+                    "de": "Der Verkäufer bietet seine Hilfe an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "customer",
+                  "text": "Yes, please. I love this jumper. Have you got this in blue?",
+                  "translation": {
+                    "fr": "Oui, s’il vous plaît. J’adore ce pull. Vous avez ça en bleu ?",
+                    "de": "Ja, bitte. Ich finde diesen Pullover toll. Haben Sie das in Blau?"
+                  },
+                  "note": {
+                    "en": "Use in before a colour or a size: in blue, in a medium.",
+                    "fr": "Mets in devant une couleur ou une taille : in blue, in a medium.",
+                    "de": "Vor einer Farbe oder Größe steht in: in blue, in a medium."
+                  },
+                  "expressionIds": ["have-you-got"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "assistant",
+                  "text": "Yes, we have. What size are you?",
+                  "translation": {
+                    "fr": "Oui, nous l’avons. Quelle taille faites-vous ?",
+                    "de": "Ja, haben wir. Welche Größe haben Sie?"
+                  },
+                  "note": {
+                    "en": "The question uses are, not have.",
+                    "fr": "La question utilise are, pas have.",
+                    "de": "Die Frage hat are, nicht have."
+                  },
+                  "expressionIds": ["what-size"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "customer",
+                  "text": "I’m a medium.",
+                  "translation": { "fr": "Je fais du M.", "de": "Ich habe Größe M." },
+                  "note": {
+                    "en": "I’m a + size gives your size.",
+                    "fr": "I’m a + taille : tu donnes ta taille.",
+                    "de": "Mit I’m a + Größe nennst du deine Größe."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "assistant",
+                  "text": "Here’s a medium in blue.",
+                  "translation": { "fr": "Voici un M en bleu.", "de": "Hier ist Größe M in Blau." },
+                  "note": {
+                    "en": "Here’s … is used when you give something to someone.",
+                    "fr": "On dit Here’s … quand on donne quelque chose à quelqu’un.",
+                    "de": "Here’s … sagt man, wenn man jemandem etwas gibt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "customer",
+                  "text": "Great. Can I try it on?",
+                  "translation": {
+                    "fr": "Super. Je peux l’essayer ?",
+                    "de": "Super. Kann ich ihn anprobieren?"
+                  },
+                  "note": {
+                    "en": "It stands between try and on.",
+                    "fr": "It se place entre try et on.",
+                    "de": "It steht zwischen try und on."
+                  },
+                  "expressionIds": ["try-on"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "assistant",
+                  "text": "Of course. The changing rooms are next to the big mirror.",
+                  "translation": {
+                    "fr": "Bien sûr. Les cabines d’essayage sont à côté du grand miroir.",
+                    "de": "Natürlich. Die Umkleidekabinen sind neben dem großen Spiegel."
+                  },
+                  "note": {
+                    "en": "You try clothes on in a changing room.",
+                    "fr": "On essaie les vêtements dans une cabine d’essayage (changing room).",
+                    "de": "In einer Umkleidekabine (changing room) probiert man Kleidung an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "customer",
+                  "text": "Thank you. I’ll be quick.",
+                  "translation": { "fr": "Merci. Je fais vite.", "de": "Danke. Ich beeile mich." },
+                  "note": {
+                    "en": "She goes to the changing room.",
+                    "fr": "Elle va dans la cabine d’essayage.",
+                    "de": "Sie geht in die Umkleidekabine."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "assistant",
+                  "text": "How does it fit?",
+                  "translation": { "fr": "Ça va, la taille ?", "de": "Wie passt er?" },
+                  "note": {
+                    "en": "The shop assistant asks about the size.",
+                    "fr": "Le vendeur demande si la taille va.",
+                    "de": "Der Verkäufer fragt, ob die Größe stimmt."
+                  },
+                  "expressionIds": ["how-fit"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "customer",
+                  "text": "It’s too tight. Have you got a large?",
+                  "translation": {
+                    "fr": "Il est trop serré. Vous avez un L ?",
+                    "de": "Er ist zu eng. Haben Sie Größe L?"
+                  },
+                  "note": {
+                    "en": "Say the problem, then ask for another size.",
+                    "fr": "Dis le problème, puis demande une autre taille.",
+                    "de": "Nenne das Problem und frag dann nach einer anderen Größe."
+                  },
+                  "expressionIds": ["too-tight"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "assistant",
+                  "text": "Yes, here you are. And there’s a 10% discount today.",
+                  "translation": {
+                    "fr": "Oui, voilà. Et il y a une réduction de 10 % aujourd’hui.",
+                    "de": "Ja, bitte schön. Und heute gibt es 10 % Rabatt."
+                  },
+                  "note": {
+                    "en": "10% is said “ten per cent”.",
+                    "fr": "10% se dit « ten per cent ».",
+                    "de": "10% spricht man „ten per cent“."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "customer",
+                  "text": "Oh yes, the large is better. It fits perfectly.",
+                  "translation": {
+                    "fr": "Ah oui, le L est mieux. Il me va parfaitement.",
+                    "de": "Oh ja, Größe L ist besser. Er passt perfekt."
+                  },
+                  "note": {
+                    "en": "After it, the verb takes -s: it fits.",
+                    "fr": "Après it, le verbe prend un -s : it fits.",
+                    "de": "Nach it bekommt das Verb ein -s: it fits."
+                  },
+                  "expressionIds": ["fits-perfectly"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "assistant",
+                  "text": "It looks great on you!",
+                  "translation": {
+                    "fr": "Il vous va très bien !",
+                    "de": "Er steht Ihnen sehr gut!"
+                  },
+                  "note": {
+                    "en": "A friendly comment about how the clothes look.",
+                    "fr": "Un compliment sur l’allure du vêtement.",
+                    "de": "Ein Kompliment dazu, wie die Kleidung aussieht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "customer",
+                  "text": "Thank you. I’ll take it.",
+                  "translation": { "fr": "Merci. Je le prends.", "de": "Danke. Ich nehme ihn." },
+                  "note": {
+                    "en": "She decides to buy the jumper.",
+                    "fr": "Elle décide d’acheter le pull.",
+                    "de": "Sie entscheidet sich, den Pullover zu kaufen."
+                  },
+                  "expressionIds": ["take-it"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "have-you-got",
+                  "answerExplanation": {
+                    "en": "Asks for another size or colour.",
+                    "fr": "Pour demander une autre taille ou une autre couleur.",
+                    "de": "Fragt nach einer anderen Größe oder Farbe."
+                  }
+                },
+                {
+                  "id": "what-size",
+                  "answerExplanation": {
+                    "en": "The shop assistant asks for your size.",
+                    "fr": "Le vendeur demande ta taille.",
+                    "de": "Der Verkäufer fragt nach deiner Größe."
+                  }
+                },
+                {
+                  "id": "try-on",
+                  "answerExplanation": {
+                    "en": "Try on means put clothes on to see if they are right.",
+                    "fr": "Try on veut dire essayer un vêtement.",
+                    "de": "Try on heißt anprobieren."
+                  }
+                },
+                {
+                  "id": "how-fit",
+                  "answerExplanation": {
+                    "en": "The shop assistant asks if the size is right.",
+                    "fr": "Le vendeur demande si la taille est bonne.",
+                    "de": "Der Verkäufer fragt, ob die Größe stimmt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "too-tight",
+                  "answerExplanation": {
+                    "en": "You need a bigger size.",
+                    "fr": "Il te faut une taille plus grande.",
+                    "de": "Du brauchst eine größere Größe."
+                  }
+                },
+                {
+                  "id": "fits-perfectly",
+                  "answerExplanation": {
+                    "en": "The size is just right.",
+                    "fr": "La taille est parfaite.",
+                    "de": "Die Größe stimmt genau."
+                  }
+                },
+                {
+                  "id": "take-it",
+                  "answerExplanation": {
+                    "en": "You decide to buy it.",
+                    "fr": "Tu décides de l’acheter.",
+                    "de": "Du entscheidest dich, es zu kaufen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "size",
+                  "answerExplanation": {
+                    "en": "Small, medium and large are sizes.",
+                    "fr": "Small, medium et large sont des tailles.",
+                    "de": "Small, medium und large sind Größen."
+                  }
+                },
+                {
+                  "id": "mirror",
+                  "answerExplanation": {
+                    "en": "You look at yourself in a mirror.",
+                    "fr": "On se regarde dans un miroir.",
+                    "de": "In einem Spiegel sieht man sich selbst."
+                  }
+                },
+                {
+                  "id": "discount",
+                  "answerExplanation": {
+                    "en": "With a discount, the price is lower.",
+                    "fr": "Avec une réduction, le prix est plus bas.",
+                    "de": "Mit einem Rabatt ist der Preis niedriger."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "have-you-got",
+              "context": { "roleId": "assistant", "text": "Good morning. Do you need any help?" },
+              "roleId": "customer",
+              "before": "Yes, please.",
+              "after": "green?",
+              "choiceExpressionIds": ["how-fit", "have-you-got", "too-tight", "take-it"],
+              "answerExplanation": {
+                "en": "She asks for another colour: Have you got this in + colour.",
+                "fr": "Elle demande une autre couleur : Have you got this in + couleur.",
+                "de": "Sie fragt nach einer anderen Farbe: Have you got this in + Farbe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "what-size",
+              "context": { "roleId": "customer", "text": "I’d like this shirt, please." },
+              "roleId": "assistant",
+              "before": "Of course.",
+              "after": "We’ve got small, medium and large.",
+              "choiceExpressionIds": ["what-size", "try-on", "take-it", "have-you-got"],
+              "answerExplanation": {
+                "en": "Small, medium and large are sizes, so he asks for her size.",
+                "fr": "Small, medium et large sont des tailles : il demande donc sa taille.",
+                "de": "Small, medium und large sind Größen, also fragt er nach ihrer Größe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "try-on",
+              "context": { "roleId": "assistant", "text": "Here’s the dress in a medium." },
+              "roleId": "customer",
+              "before": "Thank you.",
+              "after": "Where are the changing rooms?",
+              "choiceExpressionIds": ["what-size", "how-fit", "have-you-got", "try-on"],
+              "answerExplanation": {
+                "en": "She asks for the changing rooms because she wants to try the dress on.",
+                "fr": "Elle demande où sont les cabines parce qu’elle veut essayer la robe.",
+                "de": "Sie fragt nach den Umkleidekabinen, weil sie das Kleid anprobieren möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "how-fit",
+              "context": { "roleId": "customer", "text": "OK, I’m wearing the jacket now." },
+              "roleId": "assistant",
+              "before": "",
+              "after": "Is it too big?",
+              "choiceExpressionIds": ["try-on", "too-tight", "how-fit", "take-it"],
+              "answerExplanation": {
+                "en": "She has the jacket on, so he asks if the size is right.",
+                "fr": "Elle porte la veste : il demande donc si la taille va.",
+                "de": "Sie hat die Jacke an, also fragt er, ob die Größe stimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "too-tight",
+              "context": { "roleId": "assistant", "text": "How does the skirt fit?" },
+              "roleId": "customer",
+              "before": "Not very well.",
+              "after": "I need a bigger size.",
+              "choiceExpressionIds": ["fits-perfectly", "too-tight", "take-it", "try-on"],
+              "answerExplanation": {
+                "en": "She needs a bigger size, so the skirt is too tight.",
+                "fr": "Il lui faut une taille plus grande : la jupe est donc trop serrée.",
+                "de": "Sie braucht eine größere Größe, also ist der Rock zu eng."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "fits-perfectly",
+              "context": { "roleId": "assistant", "text": "How does the coat fit?" },
+              "roleId": "customer",
+              "before": "Very well, thanks.",
+              "after": "",
+              "choiceExpressionIds": ["fits-perfectly", "too-tight", "what-size", "have-you-got"],
+              "answerExplanation": {
+                "en": "Very well shows that the size is right.",
+                "fr": "Very well montre que la taille est bonne.",
+                "de": "Very well zeigt, dass die Größe stimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "take-it",
+              "context": {
+                "roleId": "assistant",
+                "text": "The T-shirt is £12. Would you like it?"
+              },
+              "roleId": "customer",
+              "before": "Yes, please.",
+              "after": "Can I pay by card?",
+              "choiceExpressionIds": ["too-tight", "how-fit", "take-it", "what-size"],
+              "answerExplanation": {
+                "en": "She wants to pay, so she has decided to buy it.",
+                "fr": "Elle veut payer : elle a donc décidé de l’acheter.",
+                "de": "Sie möchte bezahlen, also hat sie sich für den Kauf entschieden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "have-you-got",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Have" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "got" },
+                { "tokenId": "t4", "text": "this" },
+                { "tokenId": "t5", "text": "in" },
+                { "tokenId": "t6", "text": "a smaller size?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In the question, have comes before you; the size comes after in.",
+                "fr": "Dans la question, have vient avant you ; la taille vient après in.",
+                "de": "In der Frage steht have vor you; die Größe steht nach in."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "what-size",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Excuse me," },
+                { "tokenId": "t2", "text": "what" },
+                { "tokenId": "t3", "text": "size" },
+                { "tokenId": "t4", "text": "are" },
+                { "tokenId": "t5", "text": "you?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "What size stays together, then are you.",
+                "fr": "What size reste ensemble, puis vient are you.",
+                "de": "What size bleibt zusammen, dann folgt are you."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "try-on",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Can" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "try" },
+                { "tokenId": "t4", "text": "it" },
+                { "tokenId": "t5", "text": "on" },
+                { "tokenId": "t6", "text": "here?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "It goes between try and on.",
+                "fr": "It se place entre try et on.",
+                "de": "It steht zwischen try und on."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "how-fit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "So, how" },
+                { "tokenId": "t2", "text": "does" },
+                { "tokenId": "t3", "text": "it" },
+                { "tokenId": "t4", "text": "fit?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Question word, does, it, then the verb without -s.",
+                "fr": "Mot interrogatif, does, it, puis le verbe sans -s.",
+                "de": "Fragewort, does, it, dann das Verb ohne -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "too-tight",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "too" },
+                { "tokenId": "t3", "text": "tight" },
+                { "tokenId": "t4", "text": "for" },
+                { "tokenId": "t5", "text": "me." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Too comes before the adjective; for me comes at the end.",
+                "fr": "Too vient avant l’adjectif ; for me vient à la fin.",
+                "de": "Too steht vor dem Adjektiv, for me am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "fits-perfectly",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Thanks," },
+                { "tokenId": "t2", "text": "it" },
+                { "tokenId": "t3", "text": "fits" },
+                { "tokenId": "t4", "text": "perfectly." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Perfectly comes after the verb fits here.",
+                "fr": "Ici, perfectly vient après le verbe fits.",
+                "de": "Perfectly steht hier nach dem Verb fits."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "take-it",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "lovely," },
+                { "tokenId": "t3", "text": "so" },
+                { "tokenId": "t4", "text": "I’ll" },
+                { "tokenId": "t5", "text": "take" },
+                { "tokenId": "t6", "text": "it." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the reason, then so and the decision: I’ll take it.",
+                "fr": "D’abord la raison, puis so et la décision : I’ll take it.",
+                "de": "Erst der Grund, dann so und die Entscheidung: I’ll take it."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "have-you-got",
+              "context": { "roleId": "assistant", "text": "Good morning. Do you need any help?" },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "What size are you?" },
+                { "optionId": "o2", "text": "Yes. Have you got this in black?" },
+                { "optionId": "o3", "text": "How does it fit?" },
+                { "optionId": "o4", "text": "No, it’s too tight." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He offers help, so she asks for the colour she wants.",
+                "fr": "Il propose son aide : elle demande donc la couleur qu’elle veut.",
+                "de": "Er bietet Hilfe an, also fragt sie nach der gewünschten Farbe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "what-size",
+              "context": { "roleId": "customer", "text": "Hello. I’m looking for some jeans." },
+              "roleId": "assistant",
+              "options": [
+                { "optionId": "o1", "text": "Can I try them on?" },
+                { "optionId": "o2", "text": "I’ll take them." },
+                { "optionId": "o3", "text": "They’re too tight." },
+                { "optionId": "o4", "text": "Sure. What size are you?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "To find the right jeans, he asks for her size.",
+                "fr": "Pour trouver le bon jean, il demande sa taille.",
+                "de": "Um die richtige Jeans zu finden, fragt er nach ihrer Größe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "try-on",
+              "context": { "roleId": "assistant", "text": "Here’s the shirt in a large." },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "Thanks. Can I try it on?" },
+                { "optionId": "o2", "text": "Thanks. How does it fit?" },
+                { "optionId": "o3", "text": "Yes. What size are you?" },
+                { "optionId": "o4", "text": "I’m fine. And you?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She has the shirt now and wants to try it on.",
+                "fr": "Elle a la chemise et veut maintenant l’essayer.",
+                "de": "Sie hat jetzt das Hemd und möchte es anprobieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "how-fit",
+              "context": { "roleId": "customer", "text": "I’m wearing the blue dress now." },
+              "roleId": "assistant",
+              "options": [
+                { "optionId": "o1", "text": "Can I try it on?" },
+                { "optionId": "o2", "text": "I’ll take it." },
+                { "optionId": "o3", "text": "And how does it fit?" },
+                { "optionId": "o4", "text": "Have you got this in red?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The shop assistant asks if the dress is the right size.",
+                "fr": "Le vendeur demande si la robe est à la bonne taille.",
+                "de": "Der Verkäufer fragt, ob das Kleid die richtige Größe hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "too-tight",
+              "context": { "roleId": "assistant", "text": "Is the jacket OK?" },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "No, it fits perfectly." },
+                { "optionId": "o2", "text": "No, it’s too tight." },
+                { "optionId": "o3", "text": "Yes, it’s too small." },
+                { "optionId": "o4", "text": "What size are you?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "No goes with a problem: the jacket is too tight.",
+                "fr": "No va avec un problème : la veste est trop serrée.",
+                "de": "Zu No passt ein Problem: Die Jacke ist zu eng."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "fits-perfectly",
+              "context": { "roleId": "assistant", "text": "Is the large better?" },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it fits perfectly." },
+                { "optionId": "o2", "text": "Yes, it’s too tight." },
+                { "optionId": "o3", "text": "No, how does it fit?" },
+                { "optionId": "o4", "text": "Do you need any help?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Yes goes with good news: the size is right.",
+                "fr": "Yes va avec une bonne nouvelle : la taille est bonne.",
+                "de": "Zu Yes passt etwas Gutes: Die Größe stimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "take-it",
+              "context": { "roleId": "assistant", "text": "So, would you like the jumper?" },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it’s too tight." },
+                { "optionId": "o2", "text": "No, it fits perfectly." },
+                { "optionId": "o3", "text": "Yes, what size are you?" },
+                { "optionId": "o4", "text": "Yes, I’ll take it." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She says yes and decides to buy it.",
+                "fr": "Elle dit oui et décide de l’acheter.",
+                "de": "Sie sagt Ja und entscheidet sich für den Kauf."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-size",
+              "wordId": "size",
+              "prompt": { "fr": "taille (d’un vêtement)", "de": "Größe (bei Kleidung)" },
+              "accepted": { "answers": ["size", "a size", "the size"] },
+              "answerExplanation": {
+                "en": "Small, medium and large are sizes.",
+                "fr": "Small, medium et large sont des tailles : size.",
+                "de": "Small, medium und large sind Größen: size."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mirror",
+              "wordId": "mirror",
+              "prompt": { "fr": "miroir", "de": "Spiegel" },
+              "accepted": { "answers": ["mirror", "a mirror", "the mirror"] },
+              "answerExplanation": {
+                "en": "You look at yourself in a mirror.",
+                "fr": "On se regarde dans un miroir : mirror.",
+                "de": "In einem Spiegel sieht man sich selbst: mirror."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-discount",
+              "wordId": "discount",
+              "prompt": { "fr": "réduction (sur un prix) : d…", "de": "Rabatt: d…" },
+              "accepted": { "answers": ["discount", "a discount", "the discount"] },
+              "answerExplanation": {
+                "en": "With a discount, you pay less.",
+                "fr": "Avec une réduction, tu paies moins : discount.",
+                "de": "Mit einem Rabatt zahlst du weniger: discount."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "have-you-got",
+              "context": {
+                "roleId": "assistant",
+                "text": "Hello. Can I help you with that jacket?"
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes, have" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "got" },
+                { "tokenId": "t4", "text": "this" },
+                { "tokenId": "t5", "text": "in brown?" },
+                { "tokenId": "t6", "text": "does" },
+                { "tokenId": "t7", "text": "has" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With you, the question is Have you got …?; has and does do not go with you.",
+                "fr": "Avec you, la question est Have you got … ? ; has et does ne vont pas avec you.",
+                "de": "Mit you heißt die Frage Have you got …?; has und does passen nicht zu you."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "what-size",
+              "context": { "roleId": "customer", "text": "I need some new trousers for work." },
+              "roleId": "assistant",
+              "tokens": [
+                { "tokenId": "t1", "text": "OK, what size" },
+                { "tokenId": "t2", "text": "are" },
+                { "tokenId": "t3", "text": "you?" },
+                { "tokenId": "t4", "text": "is" },
+                { "tokenId": "t5", "text": "have" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "English asks for a size with be, and you takes are.",
+                "fr": "L’anglais demande la taille avec be, et you prend are.",
+                "de": "Im Englischen fragt man mit be nach der Größe, und zu you gehört are."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "how-fit",
+              "context": { "roleId": "customer", "text": "I’m wearing the grey coat now." },
+              "roleId": "assistant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Great, how" },
+                { "tokenId": "t2", "text": "does" },
+                { "tokenId": "t3", "text": "it" },
+                { "tokenId": "t4", "text": "fit?" },
+                { "tokenId": "t5", "text": "do" },
+                { "tokenId": "t6", "text": "fits?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "It takes does, and the verb after it has no -s: fit.",
+                "fr": "It prend does, et le verbe qui suit n’a pas de -s : fit.",
+                "de": "Zu it gehört does, und das Verb danach hat kein -s: fit."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "try-on",
+              "context": { "roleId": "assistant", "text": "That shirt is new, and it’s only £15." },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nice, can" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "try" },
+                { "tokenId": "t4", "text": "it" },
+                { "tokenId": "t5", "text": "on?" },
+                { "tokenId": "t6", "text": "in?" },
+                { "tokenId": "t7", "text": "am" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb is try on, with it in the middle: try it on.",
+                "fr": "Le verbe est try on, avec it au milieu : try it on.",
+                "de": "Das Verb heißt try on, mit it in der Mitte: try it on."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "assistant",
+                  "before": "Good afternoon. Do you need any help?",
+                  "translation": {
+                    "fr": "Bonjour. Vous avez besoin d’aide ?",
+                    "de": "Guten Tag. Brauchen Sie Hilfe?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "customer",
+                  "before": "Yes, please. I like this skirt.",
+                  "translation": {
+                    "fr": "Oui, s’il vous plaît. J’aime bien cette jupe. Vous avez ça en rouge ?",
+                    "de": "Ja, bitte. Mir gefällt dieser Rock. Haben Sie das in Rot?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "have-you-got",
+                    "accepted": {
+                      "answers": [
+                        "Have you got this in",
+                        "Do you have this in",
+                        "Have you got it in",
+                        "Do you have it in",
+                        "Have you got this one in",
+                        "Do you have this one in"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for another colour: Have you got this in red?",
+                      "fr": "Elle demande une autre couleur : Have you got this in red?",
+                      "de": "Sie fragt nach einer anderen Farbe: Have you got this in red?"
+                    }
+                  },
+                  "after": "red?"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "assistant",
+                  "before": "Yes, here’s a small in red.",
+                  "translation": {
+                    "fr": "Oui, voici un S en rouge.",
+                    "de": "Ja, hier ist Größe S in Rot."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "customer",
+                  "before": "Oh, thank you.",
+                  "translation": {
+                    "fr": "Oh, merci. Je peux l’essayer ?",
+                    "de": "Oh, danke. Kann ich ihn anprobieren?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "try-on",
+                    "accepted": {
+                      "answers": ["Can I try it on", "Could I try it on", "May I try it on"]
+                    },
+                    "answerExplanation": {
+                      "en": "She wants to put the skirt on first: Can I try it on?",
+                      "fr": "Elle veut d’abord essayer la jupe : Can I try it on?",
+                      "de": "Sie möchte den Rock erst anprobieren: Can I try it on?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "assistant",
+                  "before": "Of course. The changing rooms are over there.",
+                  "translation": {
+                    "fr": "Bien sûr. Les cabines d’essayage sont là-bas.",
+                    "de": "Natürlich. Die Umkleidekabinen sind dort drüben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "customer",
+                  "before": "Hmm, the small isn’t right.",
+                  "translation": {
+                    "fr": "Hum, le S ne va pas. Elle est trop serrée. Il me faut un M.",
+                    "de": "Hm, Größe S ist nicht richtig. Er ist zu eng. Ich brauche Größe M."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "too-tight",
+                    "accepted": { "answers": ["It’s too tight", "It is too tight"] },
+                    "answerExplanation": {
+                      "en": "She needs a bigger size: It’s too tight.",
+                      "fr": "Il lui faut une taille plus grande : It’s too tight.",
+                      "de": "Sie braucht eine größere Größe: It’s too tight."
+                    }
+                  },
+                  "after": ". I need a medium."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "assistant",
+                  "before": "No problem. Here’s the medium.",
+                  "translation": {
+                    "fr": "Pas de problème. Voici le M.",
+                    "de": "Kein Problem. Hier ist Größe M."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "customer",
+                  "before": "Much better, thanks.",
+                  "translation": {
+                    "fr": "Bien mieux, merci. Elle est parfaitement à ma taille.",
+                    "de": "Viel besser, danke. Er passt perfekt."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "fits-perfectly",
+                    "accepted": {
+                      "answers": [
+                        "It fits perfectly",
+                        "It fits me perfectly",
+                        "It’s a perfect fit",
+                        "It is a perfect fit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The medium is the right size: It fits perfectly.",
+                      "fr": "Le M est la bonne taille : It fits perfectly.",
+                      "de": "M ist die richtige Größe: It fits perfectly."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "assistant",
+                  "before": "Great. It’s £20. Would you like it?",
+                  "translation": {
+                    "fr": "Super. Elle coûte 20 livres. Vous la voulez ?",
+                    "de": "Super. Er kostet 20 Pfund. Möchten Sie ihn?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "customer",
+                  "before": "Yes, it’s lovely.",
+                  "translation": {
+                    "fr": "Oui, elle est très jolie. Je la prends.",
+                    "de": "Ja, er ist sehr schön. Ich nehme ihn."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "take-it",
+                    "accepted": {
+                      "answers": [
+                        "I’ll take it",
+                        "I will take it",
+                        "I’ll have it",
+                        "I will have it",
+                        "I’ll buy it",
+                        "I will buy it"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She decides to buy the skirt: I’ll take it.",
+                      "fr": "Elle décide d’acheter la jupe : I’ll take it.",
+                      "de": "Sie entscheidet sich, den Rock zu kaufen: I’ll take it."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "assistant",
+                  "before": "Lovely. You can pay over here.",
+                  "translation": {
+                    "fr": "Très bien. Vous pouvez payer ici.",
+                    "de": "Sehr schön. Sie können hier bezahlen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "customer",
+                  "before": "Thank you for your help!",
+                  "translation": { "fr": "Merci pour votre aide !", "de": "Danke für Ihre Hilfe!" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

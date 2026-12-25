@@ -1,0 +1,1676 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-for-and-giving-advice",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Um Rat bitten und Ratschläge geben",
+  "objective": {
+    "en": "Describe a problem, ask a friend for advice, and give or accept advice politely.",
+    "fr": "Décrire un problème, demander conseil à un ami, et donner ou accepter un conseil.",
+    "de": "Ein Problem schildern, um Rat bitten und Ratschläge geben oder annehmen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:19:45.676Z",
+    "inputHashes": {
+      "outline": "6f6a91abb327ec0bd822cbc0c0cff581758e12e1d50a7e01af7b06f0712822a4",
+      "brief": "6a78f5225a24b3767d705949bb1796e4ebf0c66ca830d6e12d7c86ac909e2a2b"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["ratschlag", "streit", "missverstaendnis", "loesung", "entscheidung"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "problem-mit",
+                "rat-geben",
+                "an-meiner-stelle",
+                "an-deiner-stelle",
+                "wuerde-zuerst",
+                "wie-waere-es",
+                "probiere-ich-aus"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "tobias",
+                  "text": "Hallo, Jana. Du siehst traurig aus. Was ist denn los?",
+                  "translation": {
+                    "en": "Hi, Jana. You look sad. What’s the matter?",
+                    "fr": "Salut, Jana. Tu as l’air triste. Qu’est-ce qui se passe ?"
+                  },
+                  "note": {
+                    "en": "Was ist denn los? shows interest; denn makes the question friendlier.",
+                    "fr": "Was ist denn los? montre de l’intérêt ; denn rend la question plus amicale.",
+                    "de": "Was ist denn los? zeigt Interesse; denn macht die Frage freundlicher."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "jana",
+                  "text": "Ich habe ein Problem mit meiner besten Freundin Carla. Wir hatten letzte Woche einen Streit.",
+                  "translation": {
+                    "en": "I have a problem with my best friend Carla. We had an argument last week.",
+                    "fr": "J’ai un problème avec ma meilleure amie Carla. Nous avons eu une dispute la semaine dernière."
+                  },
+                  "note": {
+                    "en": "Jana names the problem first, then says what happened. mit takes the dative.",
+                    "fr": "Jana nomme d’abord le problème, puis dit ce qui s’est passé. mit demande le datif.",
+                    "de": "Jana nennt erst das Problem und sagt dann, was passiert ist. Nach mit steht der Dativ."
+                  },
+                  "expressionIds": ["problem-mit"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "tobias",
+                  "text": "Das tut mir leid. Worum ging es denn?",
+                  "translation": {
+                    "en": "I’m sorry to hear that. What was it about?",
+                    "fr": "Je suis désolé pour toi. C’était à quel sujet ?"
+                  },
+                  "note": {
+                    "en": "Tobias shows sympathy and asks for details before he gives advice.",
+                    "fr": "Tobias montre de la compassion et demande des détails avant de donner un conseil.",
+                    "de": "Tobias zeigt Mitgefühl und fragt nach, bevor er einen Rat gibt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "jana",
+                  "text": "Sie hat meinen Geburtstag vergessen, und ich war sehr sauer. Kannst du mir einen Rat geben?",
+                  "translation": {
+                    "en": "She forgot my birthday and I was very cross. Can you give me some advice?",
+                    "fr": "Elle a oublié mon anniversaire et j’étais très fâchée. Tu peux me donner un conseil ?"
+                  },
+                  "note": {
+                    "en": "einen Rat geben means to give advice. sauer is informal for angry.",
+                    "fr": "einen Rat geben veut dire donner un conseil. sauer est familier pour fâché.",
+                    "de": "Jana bittet direkt um Rat. sauer ist umgangssprachlich für verärgert."
+                  },
+                  "expressionIds": ["rat-geben"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "tobias",
+                  "text": "Vielleicht war es nur ein Missverständnis. Ich würde zuerst in Ruhe mit ihr reden.",
+                  "translation": {
+                    "en": "Perhaps it was just a misunderstanding. First, I would talk to her calmly.",
+                    "fr": "C’était peut-être juste un malentendu. Je commencerais par lui parler calmement."
+                  },
+                  "note": {
+                    "en": "With Ich würde zuerst, Tobias suggests a first step.",
+                    "fr": "Avec Ich würde zuerst, Tobias propose une première étape.",
+                    "de": "Mit Ich würde zuerst schlägt Tobias einen ersten Schritt vor."
+                  },
+                  "expressionIds": ["wuerde-zuerst"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "jana",
+                  "text": "Aber sie geht nicht ans Telefon. Was würdest du an meiner Stelle tun?",
+                  "translation": {
+                    "en": "But she isn’t answering her phone. What would you do in my place?",
+                    "fr": "Mais elle ne répond pas au téléphone. Qu’est-ce que tu ferais à ma place ?"
+                  },
+                  "note": {
+                    "en": "Jana asks about an imagined situation, so she uses würdest.",
+                    "fr": "Jana parle d’une situation imaginée, elle emploie donc würdest.",
+                    "de": "Jana fragt nach einer vorgestellten Situation, deshalb sagt sie würdest."
+                  },
+                  "expressionIds": ["an-meiner-stelle"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "tobias",
+                  "text": "An deiner Stelle würde ich ihr eine kurze Nachricht schreiben.",
+                  "translation": {
+                    "en": "If I were you, I would write her a short message.",
+                    "fr": "À ta place, je lui écrirais un petit message."
+                  },
+                  "note": {
+                    "en": "Jana says an meiner Stelle, Tobias answers with an deiner Stelle.",
+                    "fr": "Jana dit an meiner Stelle, Tobias répond avec an deiner Stelle.",
+                    "de": "Jana sagt an meiner Stelle, Tobias antwortet mit an deiner Stelle."
+                  },
+                  "expressionIds": ["an-deiner-stelle"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "jana",
+                  "text": "Das habe ich schon versucht. Sie hat die Nachricht nicht einmal gelesen.",
+                  "translation": {
+                    "en": "I’ve already tried that. She hasn’t even read the message.",
+                    "fr": "J’ai déjà essayé. Elle n’a même pas lu le message."
+                  },
+                  "note": {
+                    "en": "Jana explains politely why this advice does not help her.",
+                    "fr": "Jana explique poliment pourquoi ce conseil ne l’aide pas.",
+                    "de": "Jana erklärt höflich, warum ihr dieser Rat nicht hilft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "tobias",
+                  "text": "Wie wäre es, wenn du sie am Wochenende besuchen würdest?",
+                  "translation": {
+                    "en": "How about if you visited her at the weekend?",
+                    "fr": "Et si tu allais la voir ce week-end ?"
+                  },
+                  "note": {
+                    "en": "A careful suggestion. In the wenn clause, würdest stands at the end.",
+                    "fr": "Une proposition prudente. Dans la subordonnée avec wenn, würdest est à la fin.",
+                    "de": "Ein vorsichtiger Vorschlag. Im wenn-Satz steht würdest am Ende."
+                  },
+                  "expressionIds": ["wie-waere-es"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "jana",
+                  "text": "Das ist eine gute Idee. Danke, das probiere ich aus.",
+                  "translation": {
+                    "en": "That’s a good idea. Thanks, I’ll try that.",
+                    "fr": "C’est une bonne idée. Merci, je vais essayer."
+                  },
+                  "note": {
+                    "en": "Jana praises the idea and accepts the advice.",
+                    "fr": "Jana trouve l’idée bonne et accepte le conseil.",
+                    "de": "Jana lobt die Idee und nimmt den Rat an."
+                  },
+                  "expressionIds": ["probiere-ich-aus"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "tobias",
+                  "text": "Gern. Erzähl mir dann, wie es war!",
+                  "translation": {
+                    "en": "You’re welcome. Tell me how it went!",
+                    "fr": "De rien. Tu me raconteras comment ça s’est passé !"
+                  },
+                  "note": {
+                    "en": "Gern is a short, friendly answer to Danke.",
+                    "fr": "Gern est une réponse courte et amicale à Danke.",
+                    "de": "Gern ist eine kurze, freundliche Antwort auf Danke."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "jana",
+                  "text": "Mache ich. Bis bald!",
+                  "translation": { "en": "I will. See you soon!", "fr": "Promis. À bientôt !" },
+                  "note": {
+                    "en": "Mache ich is short for Das mache ich.",
+                    "fr": "Mache ich est la forme courte de Das mache ich.",
+                    "de": "Mache ich ist die Kurzform von Das mache ich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "problem-mit",
+                  "answerExplanation": {
+                    "en": "Introduces your problem; mit takes the dative.",
+                    "fr": "Pour présenter ton problème ; mit demande le datif.",
+                    "de": "Damit nennst du dein Problem; nach mit steht der Dativ."
+                  }
+                },
+                {
+                  "id": "rat-geben",
+                  "answerExplanation": {
+                    "en": "einen Rat geben means to give advice.",
+                    "fr": "einen Rat geben veut dire donner un conseil.",
+                    "de": "Mit dieser Frage bittest du direkt um Rat."
+                  }
+                },
+                {
+                  "id": "an-meiner-stelle",
+                  "answerExplanation": {
+                    "en": "an meiner Stelle means in my place: you are asking for advice.",
+                    "fr": "an meiner Stelle veut dire à ma place : tu demandes conseil.",
+                    "de": "an meiner Stelle heißt: in meiner Situation. Du bittest um Rat."
+                  }
+                },
+                {
+                  "id": "an-deiner-stelle",
+                  "answerExplanation": {
+                    "en": "an deiner Stelle means in your place: you are giving advice.",
+                    "fr": "an deiner Stelle veut dire à ta place : tu donnes un conseil.",
+                    "de": "an deiner Stelle heißt: in deiner Situation. Du gibst einen Rat."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "wuerde-zuerst",
+                  "answerExplanation": {
+                    "en": "zuerst means first: you suggest the first step.",
+                    "fr": "zuerst veut dire d’abord : tu proposes la première étape.",
+                    "de": "Mit zuerst schlägst du den ersten Schritt vor."
+                  }
+                },
+                {
+                  "id": "wie-waere-es",
+                  "answerExplanation": {
+                    "en": "A careful suggestion, made as a question.",
+                    "fr": "Une proposition prudente, sous forme de question.",
+                    "de": "Ein vorsichtiger Vorschlag in Form einer Frage."
+                  }
+                },
+                {
+                  "id": "probiere-ich-aus",
+                  "answerExplanation": {
+                    "en": "ausprobieren means to try out: you accept the advice.",
+                    "fr": "ausprobieren veut dire essayer : tu acceptes le conseil.",
+                    "de": "Mit ausprobieren sagst du, dass du den Rat annimmst."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "ratschlag",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Ratschlag, plural die Ratschläge.",
+                    "fr": "Nom masculin : der Ratschlag, pluriel die Ratschläge.",
+                    "de": "Maskulines Nomen: der Ratschlag, Plural die Ratschläge."
+                  }
+                },
+                {
+                  "id": "streit",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Streit.",
+                    "fr": "Nom masculin : der Streit.",
+                    "de": "Maskulines Nomen: der Streit."
+                  }
+                },
+                {
+                  "id": "missverstaendnis",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Missverständnis.",
+                    "fr": "Nom neutre : das Missverständnis.",
+                    "de": "Neutrales Nomen: das Missverständnis."
+                  }
+                },
+                {
+                  "id": "loesung",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Lösung, from lösen (to solve).",
+                    "fr": "Nom féminin : die Lösung, de lösen (résoudre).",
+                    "de": "Feminines Nomen: die Lösung, vom Verb lösen."
+                  }
+                },
+                {
+                  "id": "entscheidung",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Entscheidung, from entscheiden (to decide).",
+                    "fr": "Nom féminin : die Entscheidung, de entscheiden (décider).",
+                    "de": "Feminines Nomen: die Entscheidung, vom Verb entscheiden."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["ratschlag", "streit", "missverstaendnis", "loesung", "entscheidung"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "problem-mit",
+              "context": { "roleId": "tobias", "text": "Was ist denn los, Jana?" },
+              "roleId": "jana",
+              "before": "",
+              "after": "meiner Schwester: Sie nimmt ständig mein Fahrrad.",
+              "choiceExpressionIds": [
+                "an-deiner-stelle",
+                "problem-mit",
+                "wuerde-zuerst",
+                "wie-waere-es"
+              ],
+              "answerExplanation": {
+                "en": "Jana says what is wrong. The other expressions would need a verb at the end.",
+                "fr": "Jana dit ce qui ne va pas. Les autres expressions demanderaient un verbe à la fin.",
+                "de": "Jana sagt, was los ist. Bei den anderen Ausdrücken fehlt ein Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "rat-geben",
+              "context": { "roleId": "tobias", "text": "Du siehst müde aus. Kann ich dir helfen?" },
+              "roleId": "jana",
+              "before": "Ja, gern.",
+              "after": "",
+              "choiceExpressionIds": [
+                "probiere-ich-aus",
+                "problem-mit",
+                "rat-geben",
+                "wie-waere-es"
+              ],
+              "answerExplanation": {
+                "en": "Tobias offers help, so Jana asks for advice. He has not suggested anything to try yet.",
+                "fr": "Tobias propose son aide, Jana demande donc conseil. Il n’a encore rien proposé à essayer.",
+                "de": "Tobias bietet Hilfe an, also bittet Jana um Rat. Er hat noch nichts vorgeschlagen, was sie ausprobieren kann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "an-meiner-stelle",
+              "context": {
+                "roleId": "tobias",
+                "text": "Du kannst also eine Wohnung in Bonn oder eine in Köln haben?"
+              },
+              "roleId": "jana",
+              "before": "Ja, aber die Entscheidung ist schwer.",
+              "after": "",
+              "choiceExpressionIds": [
+                "an-meiner-stelle",
+                "probiere-ich-aus",
+                "wuerde-zuerst",
+                "an-deiner-stelle"
+              ],
+              "answerExplanation": {
+                "en": "Jana cannot decide and asks what Tobias would do.",
+                "fr": "Jana n’arrive pas à se décider et demande ce que Tobias ferait.",
+                "de": "Jana kann sich nicht entscheiden und fragt, was Tobias tun würde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "an-deiner-stelle",
+              "context": {
+                "roleId": "jana",
+                "text": "Mein Kollege hört im Büro laut Musik. Was würdest du tun?"
+              },
+              "roleId": "tobias",
+              "before": "",
+              "after": "ihn freundlich um Ruhe bitten.",
+              "choiceExpressionIds": [
+                "wie-waere-es",
+                "an-meiner-stelle",
+                "problem-mit",
+                "an-deiner-stelle"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive bitten at the end goes with würde ich. After wenn du you would need bitten würdest.",
+                "fr": "L’infinitif bitten à la fin va avec würde ich. Après wenn du, il faudrait bitten würdest.",
+                "de": "Der Infinitiv bitten am Ende passt zu würde ich. Nach wenn du müsste dort bitten würdest stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "wuerde-zuerst",
+              "context": {
+                "roleId": "jana",
+                "text": "Mein Mitbewohner zahlt keine Miete. Soll ich sofort zum Vermieter gehen?"
+              },
+              "roleId": "tobias",
+              "before": "Nein.",
+              "after": "mit ihm sprechen und erst danach zum Vermieter gehen.",
+              "choiceExpressionIds": [
+                "wuerde-zuerst",
+                "wie-waere-es",
+                "probiere-ich-aus",
+                "problem-mit"
+              ],
+              "answerExplanation": {
+                "en": "Tobias names two steps: zuerst … und erst danach …",
+                "fr": "Tobias donne deux étapes : zuerst … und erst danach …",
+                "de": "Tobias nennt zwei Schritte: zuerst … und erst danach …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "wie-waere-es",
+              "context": {
+                "roleId": "jana",
+                "text": "Ich lerne jeden Abend allein, aber ich verstehe die Grammatik nicht."
+              },
+              "roleId": "tobias",
+              "before": "",
+              "after": "mit anderen zusammen lernen würdest?",
+              "choiceExpressionIds": [
+                "an-deiner-stelle",
+                "wuerde-zuerst",
+                "wie-waere-es",
+                "an-meiner-stelle"
+              ],
+              "answerExplanation": {
+                "en": "würdest at the end shows a subordinate clause with wenn du.",
+                "fr": "würdest à la fin indique une subordonnée avec wenn du.",
+                "de": "würdest am Ende zeigt einen Nebensatz mit wenn du."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "probiere-ich-aus",
+              "context": {
+                "roleId": "tobias",
+                "text": "Leg dein Handy beim Lernen einfach in ein anderes Zimmer."
+              },
+              "roleId": "jana",
+              "before": "Gute Idee!",
+              "after": "",
+              "choiceExpressionIds": [
+                "rat-geben",
+                "probiere-ich-aus",
+                "an-meiner-stelle",
+                "problem-mit"
+              ],
+              "answerExplanation": {
+                "en": "Jana likes the advice and accepts it.",
+                "fr": "Le conseil plaît à Jana et elle l’accepte.",
+                "de": "Jana gefällt der Rat, und sie nimmt ihn an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "problem-mit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "habe" },
+                { "tokenId": "t3", "text": "ein Problem" },
+                { "tokenId": "t4", "text": "mit" },
+                { "tokenId": "t5", "text": "meinem Bruder." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "mit stands before the person: mit meinem Bruder.",
+                "fr": "mit se place devant la personne : mit meinem Bruder.",
+                "de": "mit steht vor der Person: mit meinem Bruder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "rat-geben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tobias," },
+                { "tokenId": "t2", "text": "kannst" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "mir" },
+                { "tokenId": "t5", "text": "einen Rat" },
+                { "tokenId": "t6", "text": "geben?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The dative pronoun mir comes before einen Rat; the infinitive is at the end.",
+                "fr": "Le pronom au datif mir vient avant einen Rat ; l’infinitif est à la fin.",
+                "de": "Das Dativpronomen mir steht vor einen Rat, der Infinitiv am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "an-meiner-stelle",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sag mal," },
+                { "tokenId": "t2", "text": "was" },
+                { "tokenId": "t3", "text": "würdest" },
+                { "tokenId": "t4", "text": "du" },
+                { "tokenId": "t5", "text": "an meiner Stelle" },
+                { "tokenId": "t6", "text": "tun?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The question word comes first, then würdest du; tun stands at the end.",
+                "fr": "D’abord le mot interrogatif, puis würdest du ; tun est à la fin.",
+                "de": "Erst das Fragewort, dann würdest du; tun steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "an-deiner-stelle",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "An" },
+                { "tokenId": "t2", "text": "deiner" },
+                { "tokenId": "t3", "text": "Stelle" },
+                { "tokenId": "t4", "text": "würde" },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "einen Arzt fragen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "An deiner Stelle takes the first position, so würde comes before ich.",
+                "fr": "An deiner Stelle occupe la première position, würde vient donc avant ich.",
+                "de": "An deiner Stelle steht auf Position 1, deshalb kommt würde vor ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "wuerde-zuerst",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "würde" },
+                { "tokenId": "t3", "text": "zuerst" },
+                { "tokenId": "t4", "text": "mit ihm" },
+                { "tokenId": "t5", "text": "sprechen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t1", "t2", "t4", "t3", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "würde is in second position and the infinitive at the end. zuerst usually comes before mit ihm.",
+                "fr": "würde est en deuxième position et l’infinitif à la fin. zuerst se place en général avant mit ihm.",
+                "de": "würde steht auf Position 2, der Infinitiv am Ende. zuerst steht meistens vor mit ihm."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "wie-waere-es",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "wäre es," },
+                { "tokenId": "t3", "text": "wenn" },
+                { "tokenId": "t4", "text": "du" },
+                { "tokenId": "t5", "text": "eine Pause" },
+                { "tokenId": "t6", "text": "machen" },
+                { "tokenId": "t7", "text": "würdest?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "In the wenn clause, würdest comes after the infinitive machen.",
+                "fr": "Dans la subordonnée avec wenn, würdest vient après l’infinitif machen.",
+                "de": "Im wenn-Satz steht würdest nach dem Infinitiv machen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "probiere-ich-aus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh, danke," },
+                { "tokenId": "t2", "text": "das" },
+                { "tokenId": "t3", "text": "probiere" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "aus." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t1", "t4", "t3", "t2", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "probiere is in second position and aus at the end. You can start with das or with ich.",
+                "fr": "probiere est en deuxième position et aus à la fin. Tu peux commencer par das ou par ich.",
+                "de": "probiere steht auf Position 2, aus am Ende. Du kannst mit das oder mit ich beginnen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "problem-mit",
+              "context": { "roleId": "tobias", "text": "Du bist heute so still. Was ist los?" },
+              "roleId": "jana",
+              "options": [
+                { "optionId": "o1", "text": "Danke, das probiere ich aus." },
+                { "optionId": "o2", "text": "Ich habe ein Problem mit meinem Freund Paul." },
+                { "optionId": "o3", "text": "An deiner Stelle würde ich zum Arzt gehen." },
+                { "optionId": "o4", "text": "Wie wäre es, wenn du mit ihm reden würdest?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Tobias asks what is wrong, so Jana names her problem.",
+                "fr": "Tobias demande ce qui ne va pas, Jana nomme donc son problème.",
+                "de": "Tobias fragt, was los ist, also nennt Jana ihr Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "rat-geben",
+              "context": { "roleId": "tobias", "text": "Kann ich etwas für dich tun?" },
+              "roleId": "jana",
+              "options": [
+                { "optionId": "o1", "text": "Ja, an deiner Stelle würde ich warten." },
+                { "optionId": "o2", "text": "Ich würde zuerst den Chef fragen." },
+                { "optionId": "o3", "text": "Nein, wie wäre es, wenn du ihn anrufen würdest?" },
+                { "optionId": "o4", "text": "Ja, bitte. Kannst du mir einen Rat geben?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Tobias offers help and Jana asks for advice. The other replies give advice.",
+                "fr": "Tobias propose son aide et Jana demande conseil. Les autres réponses donnent un conseil.",
+                "de": "Tobias bietet Hilfe an, und Jana bittet um Rat. Die anderen Antworten geben einen Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "an-meiner-stelle",
+              "context": {
+                "roleId": "tobias",
+                "text": "Und deine Chefin hat gar nichts dazu gesagt?"
+              },
+              "roleId": "jana",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nein, gar nichts. Was würdest du an meiner Stelle tun?"
+                },
+                { "optionId": "o2", "text": "An deiner Stelle würde ich sie fragen." },
+                { "optionId": "o3", "text": "Danke, das probiere ich aus." },
+                { "optionId": "o4", "text": "Wie wäre es, wenn du ihr schreiben würdest?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Jana answers the question about her boss and then asks for advice.",
+                "fr": "Jana répond à la question sur sa cheffe, puis demande conseil.",
+                "de": "Jana beantwortet die Frage zu ihrer Chefin und bittet dann um Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "an-deiner-stelle",
+              "context": {
+                "roleId": "jana",
+                "text": "Ich bin krank, aber morgen habe ich eine Prüfung. Was würdest du tun?"
+              },
+              "roleId": "tobias",
+              "options": [
+                { "optionId": "o1", "text": "Kannst du mir einen Rat geben?" },
+                { "optionId": "o2", "text": "Danke, das probiere ich aus." },
+                { "optionId": "o3", "text": "An deiner Stelle würde ich zu Hause bleiben." },
+                { "optionId": "o4", "text": "Ich habe ein Problem mit der Prüfung." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Jana asks for advice and Tobias gives it with An deiner Stelle würde ich.",
+                "fr": "Jana demande conseil et Tobias répond avec An deiner Stelle würde ich.",
+                "de": "Jana bittet um Rat, und Tobias gibt ihn mit An deiner Stelle würde ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "wuerde-zuerst",
+              "context": {
+                "roleId": "jana",
+                "text": "Mein Handy ist weg! Soll ich gleich ein neues kaufen?"
+              },
+              "roleId": "tobias",
+              "options": [
+                { "optionId": "o1", "text": "Was würdest du an meiner Stelle tun?" },
+                { "optionId": "o2", "text": "Nein, ich würde zuerst im Büro suchen." },
+                { "optionId": "o3", "text": "Danke, das probiere ich aus." },
+                { "optionId": "o4", "text": "Nein, ich habe ein Problem mit meinem Handy." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Tobias advises a first step before she buys anything.",
+                "fr": "Tobias conseille une première étape avant d’acheter quoi que ce soit.",
+                "de": "Tobias rät zu einem ersten Schritt, bevor sie etwas kauft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "wie-waere-es",
+              "context": {
+                "roleId": "jana",
+                "text": "Ich kenne hier in der Stadt noch niemanden."
+              },
+              "roleId": "tobias",
+              "options": [
+                { "optionId": "o1", "text": "Danke, das probiere ich aus." },
+                { "optionId": "o2", "text": "Was würdest du an meiner Stelle tun?" },
+                { "optionId": "o3", "text": "Ich würde zuerst mit ihm reden." },
+                { "optionId": "o4", "text": "Wie wäre es, wenn du einen Tanzkurs machen würdest?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "A dance class is a good way to meet people, so this suggestion fits.",
+                "fr": "Un cours de danse permet de rencontrer des gens : cette proposition convient.",
+                "de": "In einem Tanzkurs lernt man Leute kennen, deshalb passt dieser Vorschlag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "probiere-ich-aus",
+              "context": {
+                "roleId": "tobias",
+                "text": "Geh doch abends eine halbe Stunde spazieren, dann schläfst du besser."
+              },
+              "roleId": "jana",
+              "options": [
+                { "optionId": "o1", "text": "Ich würde zuerst mit ihr reden." },
+                { "optionId": "o2", "text": "Wie wäre es, wenn du ihn einladen würdest?" },
+                { "optionId": "o3", "text": "Stimmt. Danke, das probiere ich aus." },
+                { "optionId": "o4", "text": "An deiner Stelle würde ich ihr schreiben." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Tobias gives advice about sleeping and Jana accepts it.",
+                "fr": "Tobias donne un conseil pour mieux dormir et Jana l’accepte.",
+                "de": "Tobias gibt einen Rat zum Schlafen, und Jana nimmt ihn an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ratschlag",
+              "wordId": "ratschlag",
+              "prompt": { "en": "piece of advice (Rats…)", "fr": "conseil (Rats…)" },
+              "accepted": { "answers": ["der Ratschlag"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Ratschlag.",
+                "fr": "Nom masculin : der Ratschlag.",
+                "de": "Maskulines Nomen: der Ratschlag."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-streit",
+              "wordId": "streit",
+              "prompt": { "en": "argument, quarrel (Str…)", "fr": "dispute (Str…)" },
+              "accepted": { "answers": ["der Streit"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Streit.",
+                "fr": "Nom masculin : der Streit.",
+                "de": "Maskulines Nomen: der Streit."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-missverstaendnis",
+              "wordId": "missverstaendnis",
+              "prompt": { "en": "misunderstanding", "fr": "malentendu" },
+              "accepted": { "answers": ["das Missverständnis"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Missverständnis.",
+                "fr": "Nom neutre : das Missverständnis.",
+                "de": "Neutrales Nomen: das Missverständnis."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-loesung",
+              "wordId": "loesung",
+              "prompt": { "en": "solution (to a problem)", "fr": "solution (à un problème)" },
+              "accepted": { "answers": ["die Lösung"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Lösung.",
+                "fr": "Nom féminin : die Lösung.",
+                "de": "Feminines Nomen: die Lösung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-entscheidung",
+              "wordId": "entscheidung",
+              "prompt": { "en": "decision (Entsche…)", "fr": "décision (Entsche…)" },
+              "accepted": { "answers": ["die Entscheidung"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Entscheidung.",
+                "fr": "Nom féminin : die Entscheidung.",
+                "de": "Feminines Nomen: die Entscheidung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "problem-mit",
+              "context": { "roleId": "tobias", "text": "Warum bist du so wütend, Jana?" },
+              "roleId": "jana",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "habe" },
+                { "tokenId": "t3", "text": "ein Problem" },
+                { "tokenId": "t4", "text": "mit" },
+                { "tokenId": "t5", "text": "meiner Nachbarin." },
+                { "tokenId": "t6", "text": "meine Nachbarin." },
+                { "tokenId": "t7", "text": "hat" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "mit takes the dative: mit meiner Nachbarin. With ich the verb is habe.",
+                "fr": "mit demande le datif : mit meiner Nachbarin. Avec ich, le verbe est habe.",
+                "de": "Nach mit steht der Dativ: mit meiner Nachbarin. Zu ich gehört habe."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "an-deiner-stelle",
+              "context": {
+                "roleId": "jana",
+                "text": "Meine Freunde haben mich nicht eingeladen. Was soll ich tun?"
+              },
+              "roleId": "tobias",
+              "tokens": [
+                { "tokenId": "t1", "text": "An" },
+                { "tokenId": "t2", "text": "deiner" },
+                { "tokenId": "t3", "text": "Stelle" },
+                { "tokenId": "t4", "text": "würde" },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "mit ihnen reden." },
+                { "tokenId": "t7", "text": "deine" },
+                { "tokenId": "t8", "text": "wäre" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is an deiner Stelle (dative). The infinitive reden goes with würde, not with wäre.",
+                "fr": "L’expression figée est an deiner Stelle (datif). L’infinitif reden va avec würde, pas avec wäre.",
+                "de": "Die feste Wendung heißt an deiner Stelle (Dativ). Zum Infinitiv reden passt würde, nicht wäre."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "wie-waere-es",
+              "context": {
+                "roleId": "jana",
+                "text": "Mein Mann und ich streiten ständig über die Hausarbeit."
+              },
+              "roleId": "tobias",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "wäre es," },
+                { "tokenId": "t3", "text": "wenn" },
+                { "tokenId": "t4", "text": "du" },
+                { "tokenId": "t5", "text": "einen Plan" },
+                { "tokenId": "t6", "text": "machen würdest?" },
+                { "tokenId": "t7", "text": "würdest machen?" },
+                { "tokenId": "t8", "text": "dass" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Wie wäre es is followed by wenn, and würdest stands at the very end.",
+                "fr": "Wie wäre es est suivi de wenn, et würdest est tout à la fin.",
+                "de": "Auf Wie wäre es folgt wenn, und würdest steht ganz am Ende."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "probiere-ich-aus",
+              "context": {
+                "roleId": "tobias",
+                "text": "Sprich doch mal in Ruhe mit deiner Chefin."
+              },
+              "roleId": "jana",
+              "tokens": [
+                { "tokenId": "t1", "text": "Gut, danke," },
+                { "tokenId": "t2", "text": "das" },
+                { "tokenId": "t3", "text": "probiere" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "aus." },
+                { "tokenId": "t6", "text": "an." },
+                { "tokenId": "t7", "text": "probierst" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t1", "t4", "t3", "t2", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "You try out advice: ausprobieren. anprobieren is for clothes, and probierst goes with du.",
+                "fr": "On essaie un conseil : ausprobieren. anprobieren s’emploie pour les vêtements, et probierst va avec du.",
+                "de": "Einen Rat probiert man aus. Kleidung probiert man an, und probierst gehört zu du."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 236,
+          "timeLimitS": 354,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "tobias",
+                  "before": "Jana, du wirkst so nervös. Ist etwas passiert?",
+                  "translation": {
+                    "en": "Jana, you seem so nervous. Has something happened?",
+                    "fr": "Jana, tu as l’air si nerveuse. Il s’est passé quelque chose ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "jana",
+                  "before": "Ja.",
+                  "translation": {
+                    "en": "Yes. I have a problem with my colleague: he is always late.",
+                    "fr": "Oui. J’ai un problème avec mon collègue : il est toujours en retard."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "problem-mit",
+                    "accepted": {
+                      "answers": [
+                        "Ich habe ein Problem mit",
+                        "Ich hab ein Problem mit",
+                        "Ich habe Probleme mit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jana names her problem: Ich habe ein Problem mit + dative.",
+                      "fr": "Jana nomme son problème : Ich habe ein Problem mit + datif.",
+                      "de": "Jana nennt ihr Problem: Ich habe ein Problem mit + Dativ."
+                    }
+                  },
+                  "after": "meinem Kollegen: Er kommt immer zu spät. (Problem)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "tobias",
+                  "before": "Das ist nicht fair. Hast du schon mit ihm geredet?",
+                  "translation": {
+                    "en": "That’s not fair. Have you talked to him yet?",
+                    "fr": "Ce n’est pas juste. Tu lui as déjà parlé ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "jana",
+                  "before": "Nein, ich möchte keinen Streit.",
+                  "translation": {
+                    "en": "No, I don’t want an argument. Can you give me some advice?",
+                    "fr": "Non, je ne veux pas de dispute. Tu peux me donner un conseil ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "rat-geben",
+                    "accepted": {
+                      "answers": [
+                        "Kannst du mir einen Rat geben",
+                        "Könntest du mir einen Rat geben",
+                        "Kannst du mir Rat geben"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jana asks for advice: Kannst du mir einen Rat geben?",
+                      "fr": "Jana demande conseil : Kannst du mir einen Rat geben?",
+                      "de": "Jana bittet um Rat: Kannst du mir einen Rat geben?"
+                    }
+                  },
+                  "after": "? (Rat, geben)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "tobias",
+                  "before": "Klar.",
+                  "translation": {
+                    "en": "Sure. First, I would talk to him alone.",
+                    "fr": "Bien sûr. Je commencerais par lui parler seul à seul."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "wuerde-zuerst",
+                    "accepted": {
+                      "answers": [
+                        "Ich würde zuerst",
+                        "Zuerst würde ich",
+                        "Ich würde zuerst einmal",
+                        "Ich würde zuerst mal",
+                        "Zuerst einmal würde ich",
+                        "Zuerst mal würde ich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Tobias suggests the first step: Ich würde zuerst …",
+                      "fr": "Tobias propose la première étape : Ich würde zuerst …",
+                      "de": "Tobias schlägt den ersten Schritt vor: Ich würde zuerst …"
+                    }
+                  },
+                  "after": "allein mit ihm sprechen. (zuerst)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "jana",
+                  "before": "Und wenn er sich nicht ändert?",
+                  "translation": {
+                    "en": "And if he doesn’t change? What would you do in my place?",
+                    "fr": "Et s’il ne change pas ? Qu’est-ce que tu ferais à ma place ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "an-meiner-stelle",
+                    "accepted": {
+                      "answers": [
+                        "Was würdest du an meiner Stelle tun",
+                        "Was tätest du an meiner Stelle",
+                        "Was würdest du tun, wenn du an meiner Stelle wärst",
+                        "Was würdest du tun, wenn du an meiner Stelle wärest"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jana asks Tobias to imagine her situation: an meiner Stelle.",
+                      "fr": "Jana demande à Tobias de s’imaginer dans sa situation : an meiner Stelle.",
+                      "de": "Tobias soll sich Janas Situation vorstellen: an meiner Stelle."
+                    }
+                  },
+                  "after": "? (Stelle, tun)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "tobias",
+                  "before": "Das ist schwierig.",
+                  "translation": {
+                    "en": "That’s difficult. If I were you, I would then inform the boss.",
+                    "fr": "C’est difficile. À ta place, j’informerais alors la cheffe."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-5",
+                    "expressionId": "an-deiner-stelle",
+                    "accepted": {
+                      "answers": [
+                        "An deiner Stelle würde ich",
+                        "Ich würde an deiner Stelle",
+                        "Wenn ich an deiner Stelle wäre, würde ich",
+                        "Wäre ich an deiner Stelle, würde ich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Tobias gives advice: An deiner Stelle würde ich … informieren.",
+                      "fr": "Tobias donne un conseil : An deiner Stelle würde ich … informieren.",
+                      "de": "Tobias gibt einen Rat: An deiner Stelle würde ich … informieren."
+                    }
+                  },
+                  "after": "dann die Chefin informieren. (Stelle)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "jana",
+                  "before": "Hoffentlich finden wir vorher eine Lösung. Ich habe Angst vor dem Gespräch.",
+                  "translation": {
+                    "en": "I hope we’ll find a solution before that. I’m afraid of the conversation.",
+                    "fr": "J’espère que nous trouverons une solution avant. J’ai peur de cette conversation."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "tobias",
+                  "before": "",
+                  "translation": {
+                    "en": "How about if you wrote everything down first?",
+                    "fr": "Et si tu notais tout avant ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-6",
+                    "expressionId": "wie-waere-es",
+                    "accepted": {
+                      "answers": [
+                        "Wie wäre es, wenn du",
+                        "Wie wär es, wenn du",
+                        "Wie wär’s, wenn du",
+                        "Wie wär's, wenn du",
+                        "Wie wäre es denn, wenn du",
+                        "Wie wär’s denn, wenn du",
+                        "Wie wär's denn, wenn du"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A careful suggestion: Wie wäre es, wenn du … würdest?",
+                      "fr": "Une proposition prudente : Wie wäre es, wenn du … würdest?",
+                      "de": "Ein vorsichtiger Vorschlag: Wie wäre es, wenn du … würdest?"
+                    }
+                  },
+                  "after": "vorher alles aufschreiben würdest? (wie, wenn)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "jana",
+                  "before": "Das ist ein guter Ratschlag.",
+                  "translation": {
+                    "en": "That’s good advice. Thanks, I’ll try that.",
+                    "fr": "C’est un bon conseil. Merci, je vais essayer."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-7",
+                    "expressionId": "probiere-ich-aus",
+                    "accepted": {
+                      "answers": [
+                        "Danke, das probiere ich aus",
+                        "Danke, ich probiere das aus",
+                        "Danke, das werde ich ausprobieren",
+                        "Danke, ich werde das ausprobieren",
+                        "Danke, das probier ich aus",
+                        "Danke, ich probier das aus",
+                        "Danke, ich probiere es aus",
+                        "Danke, ich werde es ausprobieren"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jana accepts the advice: Danke, das probiere ich aus.",
+                      "fr": "Jana accepte le conseil : Danke, das probiere ich aus.",
+                      "de": "Jana nimmt den Rat an: Danke, das probiere ich aus."
+                    }
+                  },
+                  "after": ". (danke, ausprobieren)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "tobias",
+                  "before": "Viel Glück! Du schaffst das.",
+                  "translation": {
+                    "en": "Good luck! You can do it.",
+                    "fr": "Bonne chance ! Tu vas y arriver."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "jana",
+                  "before": "Das hoffe ich. Du hast mir sehr geholfen.",
+                  "translation": {
+                    "en": "I hope so. You’ve been a great help.",
+                    "fr": "Je l’espère. Tu m’as beaucoup aidée."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

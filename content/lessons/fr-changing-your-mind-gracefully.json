@@ -1,0 +1,1458 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-changing-your-mind-gracefully",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "« J’avais sous-estimé… » : changer d’avis sans perdre la face",
+  "objective": {
+    "en": "Acknowledge in public that you have changed your mind or were wrong, giving your reasons and keeping your credibility.",
+    "fr": "Reconnaître publiquement que tu as changé d’avis ou que tu avais tort, en donnant tes raisons et sans perdre la face.",
+    "de": "Öffentlich einräumen, dass du deine Meinung geändert hast oder im Unrecht warst, mit Begründung und ohne das Gesicht zu verlieren."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T13:02:49.819Z",
+    "inputHashes": {
+      "outline": "1e87441da8f4cf764b81f71d036ba5bbf0541abbaeaec7a6a01e7993c3b18435",
+      "brief": "86e56d3392d5672ba56bac8beb505df1e509db866f58edd872fb2ac42836178c"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["revirement", "girouette", "entetement"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "reviens-position",
+                "arguments-reflechir",
+                "sous-estime",
+                "eu-tort",
+                "force-reconnaitre",
+                "pas-de-honte"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "habitant",
+                  "text": "Madame, en mars, vous défendiez ici même la fermeture de la bibliothèque. Qu’en est-il aujourd’hui ?",
+                  "translation": {
+                    "en": "Madam, in March, in this very room, you were defending the closure of the library. Where do you stand today?",
+                    "de": "Im März haben Sie genau hier die Schließung der Bibliothek verteidigt. Wie stehen Sie heute dazu?"
+                  },
+                  "note": {
+                    "en": "He recalls the earlier position in public: the councillor cannot dodge it.",
+                    "fr": "Il rappelle en public la position passée : l’élue ne peut pas l’esquiver.",
+                    "de": "Er erinnert öffentlich an die frühere Position: Die Stadträtin kann nicht ausweichen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "elue",
+                  "text": "La question est légitime. Je reviens sur ma position : je ne voterai pas la fermeture.",
+                  "translation": {
+                    "en": "It is a fair question. I am reversing my position: I will not vote for the closure.",
+                    "de": "Die Frage ist berechtigt. Ich rücke von meiner Position ab: Ich werde nicht für die Schließung stimmen."
+                  },
+                  "note": {
+                    "en": "She accepts the question, then announces the change at once, with its practical consequence.",
+                    "fr": "Elle accueille la question, puis annonce aussitôt le changement et sa conséquence concrète.",
+                    "de": "Sie lässt die Frage gelten und nennt dann sofort den Sinneswandel und seine konkrete Folge."
+                  },
+                  "expressionIds": ["reviens-position"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "habitant",
+                  "text": "Voilà un revirement pour le moins spectaculaire ! Qu’est-ce qui vous a décidée ?",
+                  "translation": {
+                    "en": "That is a spectacular about-turn, to say the least! What made up your mind?",
+                    "de": "Das ist eine Kehrtwende, die gelinde gesagt spektakulär ist! Was hat den Ausschlag gegeben?"
+                  },
+                  "note": {
+                    "en": "Pour le moins underlines the irony. Décidée agrees with vous, a woman here.",
+                    "fr": "Pour le moins souligne l’ironie. Décidée s’accorde avec vous, ici une femme.",
+                    "de": "Pour le moins unterstreicht die Ironie. Décidée richtet sich nach vous, hier einer Frau."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "elue",
+                  "text": "Vous, en grande partie. Vos arguments m’ont fait réfléchir, et je suis retournée sur place.",
+                  "translation": {
+                    "en": "You did, to a large extent. Your arguments made me think, and I went back to see for myself.",
+                    "de": "Zum großen Teil Sie. Ihre Argumente haben mich zum Nachdenken gebracht, und ich bin noch einmal hingegangen."
+                  },
+                  "note": {
+                    "en": "She credits her opponent, then shows that she checked for herself.",
+                    "fr": "Elle rend hommage à son contradicteur, puis montre qu’elle a vérifié par elle-même.",
+                    "de": "Sie würdigt ihren Kritiker und zeigt dann, dass sie selbst nachgeprüft hat."
+                  },
+                  "expressionIds": ["arguments-reflechir"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "habitant",
+                  "text": "Et qu’y avez-vous vu que nous ne vous avions pas déjà dit ?",
+                  "translation": {
+                    "en": "And what did you see there that we had not already told you?",
+                    "de": "Und was haben Sie dort gesehen, das wir Ihnen nicht schon gesagt hatten?"
+                  },
+                  "note": {
+                    "en": "A pointed question: he suggests that she should have listened earlier.",
+                    "fr": "Une question piquante : il laisse entendre qu’elle aurait dû écouter plus tôt.",
+                    "de": "Eine spitze Frage: Er deutet an, dass sie früher hätte zuhören sollen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "elue",
+                  "text": "Rien, justement. J’avais sous-estimé le rôle de ce lieu pour les familles du quartier.",
+                  "translation": {
+                    "en": "Nothing, and that is the point. I had underestimated the role of this place for local families.",
+                    "de": "Nichts, das ist es ja gerade. Ich hatte unterschätzt, welche Rolle dieser Ort für die Familien im Viertel spielt."
+                  },
+                  "note": {
+                    "en": "She names exactly what she had misjudged: a precise admission is more credible than a vague one.",
+                    "fr": "Elle nomme ce qu’elle avait mal évalué : un aveu précis est plus crédible qu’un aveu vague.",
+                    "de": "Sie benennt genau, was sie falsch eingeschätzt hatte: Ein genaues Eingeständnis ist glaubwürdiger als ein vages."
+                  },
+                  "expressionIds": ["sous-estime"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "habitant",
+                  "text": "Nos chiffres, pourtant, vous les aviez balayés d’un revers de main.",
+                  "translation": {
+                    "en": "And yet you had brushed our figures aside.",
+                    "de": "Unsere Zahlen hatten Sie allerdings einfach vom Tisch gewischt."
+                  },
+                  "note": {
+                    "en": "Balayer d’un revers de main: to dismiss something without examining it.",
+                    "fr": "Balayer d’un revers de main : écarter quelque chose sans l’examiner.",
+                    "de": "Balayer d’un revers de main: etwas ohne Prüfung abtun."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "elue",
+                  "text": "J’ai eu tort de les écarter si vite. Force m’est de reconnaître que vos calculs étaient justes.",
+                  "translation": {
+                    "en": "I was wrong to dismiss them so quickly. I am forced to admit that your calculations were correct.",
+                    "de": "Es war falsch von mir, sie so schnell abzutun. Ich muss wohl oder übel einräumen, dass Ihre Berechnungen stimmten."
+                  },
+                  "note": {
+                    "en": "First her own act (J’ai eu tort de), then the fact that compels her (Force m’est de…).",
+                    "fr": "D’abord son acte (J’ai eu tort de), puis le fait qui s’impose à elle (Force m’est de…).",
+                    "de": "Zuerst ihre eigene Handlung (J’ai eu tort de), dann die Tatsache, die sie dazu zwingt (Force m’est de…)."
+                  },
+                  "expressionIds": ["eu-tort", "force-reconnaitre"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "habitant",
+                  "text": "Certains vous traiteront de girouette, vous le savez.",
+                  "translation": {
+                    "en": "Some people will call you a weathercock, you know.",
+                    "de": "Manche werden Sie einen Wendehals nennen, das wissen Sie."
+                  },
+                  "note": {
+                    "en": "Traiter quelqu’un de + noun: to call someone something insulting.",
+                    "fr": "Traiter quelqu’un de + nom : lui donner un nom blessant.",
+                    "de": "Traiter quelqu’un de + Nomen: jemanden abwertend als etwas bezeichnen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "elue",
+                  "text": "Qu’ils le fassent. Il n’y a pas de honte à changer d’avis quand les faits vous donnent tort.",
+                  "translation": {
+                    "en": "Let them. There is no shame in changing your mind when the facts prove you wrong.",
+                    "de": "Sollen sie doch. Es ist keine Schande, seine Meinung zu ändern, wenn die Fakten einen widerlegen."
+                  },
+                  "note": {
+                    "en": "She moves from her own case to a principle: this is how she keeps face.",
+                    "fr": "Elle passe de son cas à un principe : c’est ainsi qu’elle garde la face.",
+                    "de": "Sie geht von ihrem Fall zu einem Grundsatz über: So wahrt sie das Gesicht."
+                  },
+                  "expressionIds": ["pas-de-honte"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "habitant",
+                  "text": "Je préfère, moi aussi, un revirement assumé à un entêtement de façade.",
+                  "translation": {
+                    "en": "I too prefer an about-turn you stand by to stubbornness for show.",
+                    "de": "Auch mir ist eine Kehrtwende, zu der man steht, lieber als Sturheit zum Schein."
+                  },
+                  "note": {
+                    "en": "Assumé: openly accepted. De façade: only for appearances.",
+                    "fr": "Assumé : que l’on revendique ouvertement. De façade : pour les apparences.",
+                    "de": "Assumé: wozu man offen steht. De façade: nur zum Schein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "elue",
+                  "text": "Alors travaillons ensemble : le budget, lui, reste à trouver.",
+                  "translation": {
+                    "en": "Then let us work together: the budget still has to be found.",
+                    "de": "Dann arbeiten wir zusammen: Das Geld dafür muss noch gefunden werden."
+                  },
+                  "note": {
+                    "en": "She closes the subject of her error by turning to what comes next.",
+                    "fr": "Elle clôt le chapitre de l’erreur en se tournant vers la suite.",
+                    "de": "Sie schließt das Thema Irrtum ab, indem sie nach vorn blickt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "reviens-position",
+                  "answerExplanation": {
+                    "en": "Revenir sur une position: to go back on it.",
+                    "fr": "Revenir sur une position : y renoncer.",
+                    "de": "Revenir sur une position: von ihr abrücken."
+                  }
+                },
+                {
+                  "id": "arguments-reflechir",
+                  "answerExplanation": {
+                    "en": "Faire réfléchir quelqu’un: to make someone think.",
+                    "fr": "Faire réfléchir quelqu’un : l’amener à penser autrement ou plus loin.",
+                    "de": "Faire réfléchir quelqu’un: jemanden zum Nachdenken bringen."
+                  }
+                },
+                {
+                  "id": "sous-estime",
+                  "answerExplanation": {
+                    "en": "Sous-estimer: to judge something less important than it is.",
+                    "fr": "Sous-estimer : juger une chose moins importante qu’elle ne l’est.",
+                    "de": "Sous-estimer: etwas für weniger wichtig halten, als es ist."
+                  }
+                },
+                {
+                  "id": "eu-tort",
+                  "answerExplanation": {
+                    "en": "Avoir tort de + infinitive: to be wrong to do something.",
+                    "fr": "Avoir tort de + infinitif : mal agir en faisant quelque chose.",
+                    "de": "Avoir tort de + Infinitiv: etwas zu Unrecht tun."
+                  }
+                },
+                {
+                  "id": "force-reconnaitre",
+                  "answerExplanation": {
+                    "en": "Force m’est de + infinitive: I have no choice but to.",
+                    "fr": "Force m’est de + infinitif : je suis obligé de.",
+                    "de": "Force m’est de + Infinitiv: Mir bleibt nichts anderes übrig, als zu."
+                  }
+                },
+                {
+                  "id": "pas-de-honte",
+                  "answerExplanation": {
+                    "en": "Il n’y a pas de honte à + infinitive: it is nothing to be ashamed of.",
+                    "fr": "Il n’y a pas de honte à + infinitif : on n’a pas à en rougir.",
+                    "de": "Il n’y a pas de honte à + Infinitiv: Man muss sich dafür nicht schämen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "revirement",
+                  "answerExplanation": {
+                    "en": "A sudden, complete change of position.",
+                    "fr": "Un changement de position brusque et complet.",
+                    "de": "Ein plötzlicher, völliger Positionswechsel."
+                  }
+                },
+                {
+                  "id": "girouette",
+                  "answerExplanation": {
+                    "en": "The object turns with the wind; the person changes their mind just as easily.",
+                    "fr": "L’objet tourne avec le vent ; la personne change d’avis aussi facilement.",
+                    "de": "Der Gegenstand dreht sich mit dem Wind; die Person wechselt ebenso leicht die Meinung."
+                  }
+                },
+                {
+                  "id": "entetement",
+                  "answerExplanation": {
+                    "en": "From s’entêter: to persist in spite of everything.",
+                    "fr": "De s’entêter : persister malgré tout.",
+                    "de": "Von s’entêter: trotz allem auf etwas beharren."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["revirement", "girouette", "entetement"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "reviens-position",
+              "context": {
+                "roleId": "habitant",
+                "text": "Vous soutenez donc toujours la fermeture ?"
+              },
+              "roleId": "elue",
+              "before": "Non.",
+              "after": "et voterai contre la fermeture.",
+              "choiceExpressionIds": [
+                "arguments-reflechir",
+                "reviens-position",
+                "sous-estime",
+                "eu-tort"
+              ],
+              "answerExplanation": {
+                "en": "Voterai needs the subject je, which only Je reviens sur ma position supplies in a complete sentence.",
+                "fr": "Voterai a besoin du sujet je : ici, seul Je reviens sur ma position le fournit dans une phrase complète.",
+                "de": "Voterai braucht das Subjekt je: Hier liefert es nur Je reviens sur ma position in einem vollständigen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "arguments-reflechir",
+              "context": { "roleId": "habitant", "text": "Avez-vous au moins lu notre dossier ?" },
+              "roleId": "elue",
+              "before": "Oui, deux fois.",
+              "after": "et m’ont amenée à revoir mon vote.",
+              "choiceExpressionIds": [
+                "reviens-position",
+                "force-reconnaitre",
+                "arguments-reflechir",
+                "sous-estime"
+              ],
+              "answerExplanation": {
+                "en": "M’ont amenée is plural: its subject is vos arguments.",
+                "fr": "M’ont amenée est au pluriel : son sujet est vos arguments.",
+                "de": "M’ont amenée steht im Plural: Das Subjekt ist vos arguments."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "sous-estime",
+              "context": {
+                "roleId": "habitant",
+                "text": "Pourquoi parliez-vous d’un lieu désert ?"
+              },
+              "roleId": "elue",
+              "before": "",
+              "after": "la fréquentation du mercredi et du samedi.",
+              "choiceExpressionIds": [
+                "sous-estime",
+                "eu-tort",
+                "force-reconnaitre",
+                "pas-de-honte"
+              ],
+              "answerExplanation": {
+                "en": "A noun phrase follows: it is the direct object of sous-estimer.",
+                "fr": "Un groupe nominal suit : c’est le complément direct de sous-estimer.",
+                "de": "Es folgt eine Nominalgruppe: Sie ist das direkte Objekt von sous-estimer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "force-reconnaitre",
+              "context": {
+                "roleId": "habitant",
+                "text": "Nos prévisions de budget étaient-elles si fantaisistes ?"
+              },
+              "roleId": "elue",
+              "before": "Non.",
+              "after": "vos calculs étaient plus solides que les nôtres.",
+              "choiceExpressionIds": [
+                "eu-tort",
+                "sous-estime",
+                "arguments-reflechir",
+                "force-reconnaitre"
+              ],
+              "answerExplanation": {
+                "en": "A full clause follows, so the expression must end in que.",
+                "fr": "Une proposition complète suit : il faut donc l’expression qui se termine par que.",
+                "de": "Es folgt ein ganzer Satz, also braucht es den Ausdruck, der auf que endet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "eu-tort",
+              "context": {
+                "roleId": "habitant",
+                "text": "En mars, vous nous avez traités de nostalgiques."
+              },
+              "roleId": "elue",
+              "before": "",
+              "after": "vous juger aussi vite, et je vous prie de m’en excuser.",
+              "choiceExpressionIds": [
+                "pas-de-honte",
+                "eu-tort",
+                "force-reconnaitre",
+                "sous-estime"
+              ],
+              "answerExplanation": {
+                "en": "She apologises, so she admits a fault: Il n’y a pas de honte à would justify it instead.",
+                "fr": "Elle s’excuse, donc elle avoue une faute : Il n’y a pas de honte à la justifierait au contraire.",
+                "de": "Sie entschuldigt sich, gesteht also einen Fehler ein: Il n’y a pas de honte à würde ihn dagegen rechtfertigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "pas-de-honte",
+              "context": {
+                "roleId": "elue",
+                "text": "Mes adversaires vont se moquer de mon revirement."
+              },
+              "roleId": "habitant",
+              "before": "Laissez-les dire.",
+              "after": "corriger une erreur.",
+              "choiceExpressionIds": ["eu-tort", "reviens-position", "pas-de-honte", "sous-estime"],
+              "answerExplanation": {
+                "en": "He reassures her with a principle. J’ai eu tort de would be about a mistake of his own.",
+                "fr": "Il la rassure par un principe. J’ai eu tort de parlerait d’une faute à lui.",
+                "de": "Er beruhigt sie mit einem Grundsatz. J’ai eu tort de beträfe einen eigenen Fehler von ihm."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "reviens-position",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À la lumière" },
+                { "tokenId": "t2", "text": "de ce rapport," },
+                { "tokenId": "t3", "text": "je reviens" },
+                { "tokenId": "t4", "text": "sur" },
+                { "tokenId": "t5", "text": "ma position." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The reason comes first (À la lumière de…), then the announcement.",
+                "fr": "La raison vient d’abord (À la lumière de…), puis l’annonce.",
+                "de": "Zuerst kommt der Grund (À la lumière de…), dann die Ankündigung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "arguments-reflechir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vos arguments" },
+                { "tokenId": "t2", "text": "m’ont fait" },
+                { "tokenId": "t3", "text": "réfléchir" },
+                { "tokenId": "t4", "text": "bien plus" },
+                { "tokenId": "t5", "text": "que vous" },
+                { "tokenId": "t6", "text": "ne le pensez." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t4", "t3", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "Bien plus can stand after or before réfléchir; que introduces the comparison, with an expletive ne.",
+                "fr": "Bien plus se place après ou avant réfléchir ; que introduit la comparaison, avec un ne explétif.",
+                "de": "Bien plus kann nach oder vor réfléchir stehen; que leitet den Vergleich ein, mit einem expletiven ne."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "sous-estime",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’avais" },
+                { "tokenId": "t2", "text": "sous-estimé" },
+                { "tokenId": "t3", "text": "l’ampleur" },
+                { "tokenId": "t4", "text": "des conséquences" },
+                { "tokenId": "t5", "text": "pour les familles." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The object follows the verb: l’ampleur, then what it is the extent of.",
+                "fr": "Le complément suit le verbe : l’ampleur, puis ce dont on mesure l’ampleur.",
+                "de": "Das Objekt folgt dem Verb: l’ampleur, dann das, wovon das Ausmaß gemeint ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "eu-tort",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai eu" },
+                { "tokenId": "t2", "text": "tort" },
+                { "tokenId": "t3", "text": "de promettre" },
+                { "tokenId": "t4", "text": "ce que" },
+                { "tokenId": "t5", "text": "je ne pouvais" },
+                { "tokenId": "t6", "text": "pas tenir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Tort de + infinitive, then the object of promettre: ce que…",
+                "fr": "Tort de + infinitif, puis le complément de promettre : ce que…",
+                "de": "Tort de + Infinitiv, dann das Objekt von promettre: ce que…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "force-reconnaitre",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Force" },
+                { "tokenId": "t2", "text": "m’est" },
+                { "tokenId": "t3", "text": "de reconnaître" },
+                { "tokenId": "t4", "text": "que mon projet" },
+                { "tokenId": "t5", "text": "n’était pas" },
+                { "tokenId": "t6", "text": "financé." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Force opens the sentence without an article, and m’ stands before est.",
+                "fr": "Force ouvre la phrase sans article, et m’ se place devant est.",
+                "de": "Force eröffnet den Satz ohne Artikel, und m’ steht vor est."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "pas-de-honte",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il n’y a" },
+                { "tokenId": "t2", "text": "pas de honte" },
+                { "tokenId": "t3", "text": "à reconnaître" },
+                { "tokenId": "t4", "text": "qu’on s’est" },
+                { "tokenId": "t5", "text": "trompé." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Honte à + infinitive, then the clause that says what is admitted.",
+                "fr": "Honte à + infinitif, puis la proposition qui dit ce que l’on reconnaît.",
+                "de": "Honte à + Infinitiv, dann der Satz, der sagt, was man eingesteht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "reviens-position",
+              "context": {
+                "roleId": "habitant",
+                "text": "Au bout du compte, voterez-vous cette fermeture, oui ou non ?"
+              },
+              "roleId": "elue",
+              "options": [
+                { "optionId": "o1", "text": "Oui, et c’est pourquoi je voterai contre." },
+                { "optionId": "o2", "text": "Non : je reviens sur ma position, et je l’assume." },
+                { "optionId": "o3", "text": "Non, la séance est ouverte au public." },
+                { "optionId": "o4", "text": "Oui, j’avais sous-estimé la longueur du trajet." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She answers the question and owns the change. The other replies contradict themselves or miss the point.",
+                "fr": "Elle répond à la question et assume le changement. Les autres réponses se contredisent ou sont hors sujet.",
+                "de": "Sie beantwortet die Frage und steht zu ihrem Sinneswandel. Die anderen Antworten widersprechen sich oder gehen am Thema vorbei."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "arguments-reflechir",
+              "context": {
+                "roleId": "habitant",
+                "text": "Nos courriers ont-ils seulement servi à quelque chose ?"
+              },
+              "roleId": "elue",
+              "options": [
+                { "optionId": "o1", "text": "Oui, je ne les ai jamais ouverts." },
+                { "optionId": "o2", "text": "Non, et ils m’ont convaincue." },
+                { "optionId": "o3", "text": "J’ai eu tort de vous écrire si souvent." },
+                {
+                  "optionId": "o4",
+                  "text": "Oui. Vos arguments m’ont fait réfléchir, plus que je ne l’aurais cru."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The letters were useful: their arguments made her think. The other replies do not match the question or themselves.",
+                "fr": "Les courriers ont été utiles : leurs arguments l’ont fait réfléchir. Les autres réponses sont incohérentes.",
+                "de": "Die Briefe waren nützlich: Ihre Argumente haben sie zum Nachdenken gebracht. Die anderen Antworten sind nicht schlüssig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "sous-estime",
+              "context": {
+                "roleId": "habitant",
+                "text": "Comment avez-vous pu croire que personne ne protesterait ?"
+              },
+              "roleId": "elue",
+              "options": [
+                { "optionId": "o1", "text": "J’avais sous-estimé votre attachement à ce lieu." },
+                { "optionId": "o2", "text": "J’avais surestimé votre colère." },
+                {
+                  "optionId": "o3",
+                  "text": "Personne n’a protesté, vous faites bien de le rappeler."
+                },
+                { "optionId": "o4", "text": "Force m’est de reconnaître que vous étiez d’accord." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She expected no protest because she had judged their attachment too weak. Surestimer would say the opposite.",
+                "fr": "Elle n’attendait aucune protestation parce qu’elle jugeait leur attachement trop faible. Surestimer dirait le contraire.",
+                "de": "Sie erwartete keinen Protest, weil sie die Verbundenheit für zu schwach hielt. Surestimer würde das Gegenteil sagen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "eu-tort",
+              "context": {
+                "roleId": "habitant",
+                "text": "Vous aviez tout de même qualifié notre pétition de caprice."
+              },
+              "roleId": "elue",
+              "options": [
+                { "optionId": "o1", "text": "Je vous remercie de l’avoir qualifiée ainsi." },
+                { "optionId": "o2", "text": "Vous avez eu tort de m’en féliciter." },
+                { "optionId": "o3", "text": "J’ai eu tort de le dire, et je retire le mot." },
+                { "optionId": "o4", "text": "Il n’y a pas de honte à signer deux fois." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He reproaches her with a word; she admits the fault and withdraws it.",
+                "fr": "Il lui reproche un mot ; elle reconnaît sa faute et le retire.",
+                "de": "Er wirft ihr ein Wort vor; sie gesteht den Fehler ein und nimmt es zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "force-reconnaitre",
+              "context": {
+                "roleId": "habitant",
+                "text": "Alors, nos chiffres étaient-ils exacts ?"
+              },
+              "roleId": "elue",
+              "options": [
+                { "optionId": "o1", "text": "J’ai eu tort de vous croire : ils étaient exacts." },
+                { "optionId": "o2", "text": "Force m’est de reconnaître que vous aviez vu juste." },
+                { "optionId": "o3", "text": "Oui, vous vous étiez trompés du tout au tout." },
+                { "optionId": "o4", "text": "Vos chiffres seront imprimés en trois exemplaires." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Voir juste means to be right: she concedes the point.",
+                "fr": "Voir juste veut dire avoir raison : elle concède le point.",
+                "de": "Voir juste heißt richtigliegen: Sie räumt den Punkt ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "pas-de-honte",
+              "context": {
+                "roleId": "elue",
+                "text": "J’hésite à l’annoncer : on va dire que je capitule."
+              },
+              "roleId": "habitant",
+              "options": [
+                { "optionId": "o1", "text": "Alors annoncez-le, puisque vous n’hésitez pas." },
+                { "optionId": "o2", "text": "J’ai eu tort de capituler à votre place." },
+                {
+                  "optionId": "o3",
+                  "text": "Force m’est de reconnaître que vous l’avez déjà annoncé."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Il n’y a pas de honte à se rendre à de bons arguments."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He answers her fear: se rendre à de bons arguments is to accept them, not to capitulate.",
+                "fr": "Il répond à sa crainte : se rendre à de bons arguments, c’est les admettre, non capituler.",
+                "de": "Er geht auf ihre Sorge ein: Se rendre à de bons arguments heißt, sie anzuerkennen, nicht zu kapitulieren."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-revirement",
+              "wordId": "revirement",
+              "prompt": {
+                "en": "about-turn, sudden change of position (revi…)",
+                "de": "Kehrtwende, plötzlicher Sinneswandel (revi…)"
+              },
+              "accepted": { "answers": ["un revirement", "le revirement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un revirement.",
+                "fr": "Nom masculin : un revirement.",
+                "de": "Maskulines Nomen: un revirement."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-girouette",
+              "wordId": "girouette",
+              "prompt": {
+                "en": "weathercock, also a person who keeps changing their mind (gir…)",
+                "de": "Wetterfahne, auch jemand, der ständig die Meinung wechselt (gir…)"
+              },
+              "accepted": { "answers": ["une girouette", "la girouette"] },
+              "answerExplanation": {
+                "en": "Feminine noun, even for a man: une girouette.",
+                "fr": "Nom féminin, même pour un homme : une girouette.",
+                "de": "Feminines Nomen, auch für einen Mann: une girouette."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-entetement",
+              "wordId": "entetement",
+              "prompt": { "en": "stubbornness (ent…)", "de": "Sturheit (ent…)" },
+              "accepted": { "answers": ["un entêtement", "l’entêtement"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with an accent circonflexe on the second e: un entêtement.",
+                "fr": "Nom masculin, avec un accent circonflexe sur le deuxième e : un entêtement.",
+                "de": "Maskulines Nomen, mit accent circonflexe auf dem zweiten e: un entêtement."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "sous-estime",
+              "context": { "roleId": "habitant", "text": "Pourquoi avoir changé d’avis si tard ?" },
+              "roleId": "elue",
+              "tokens": [
+                { "tokenId": "t1", "text": "sous-estimée" },
+                { "tokenId": "t2", "text": "J’avais" },
+                { "tokenId": "t3", "text": "la portée" },
+                { "tokenId": "t4", "text": "sous-estimé" },
+                { "tokenId": "t5", "text": "à la portée" },
+                { "tokenId": "t6", "text": "de cette décision." }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t2", "t4", "t3", "t6"]],
+              "answerExplanation": {
+                "en": "The direct object follows the verb: no preposition, and no agreement of the participle.",
+                "fr": "Le complément direct suit le verbe : pas de préposition, et pas d’accord du participe.",
+                "de": "Das direkte Objekt folgt dem Verb: keine Präposition und keine Angleichung des Partizips."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "eu-tort",
+              "context": {
+                "roleId": "habitant",
+                "text": "Vous nous aviez pourtant assuré que tout était décidé."
+              },
+              "roleId": "elue",
+              "tokens": [
+                { "tokenId": "t1", "text": "à vous" },
+                { "tokenId": "t2", "text": "tort" },
+                { "tokenId": "t3", "text": "présenter la chose ainsi." },
+                { "tokenId": "t4", "text": "J’ai eu" },
+                { "tokenId": "t5", "text": "présentée ainsi." },
+                { "tokenId": "t6", "text": "de vous" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t4", "t2", "t6", "t3"]],
+              "answerExplanation": {
+                "en": "Avoir tort takes de + infinitive: neither à nor a participle.",
+                "fr": "Avoir tort se construit avec de + infinitif : ni à, ni participe.",
+                "de": "Avoir tort steht mit de + Infinitiv: weder à noch ein Partizip."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "force-reconnaitre",
+              "context": {
+                "roleId": "habitant",
+                "text": "Admettez-vous enfin que l’étude était bâclée ?"
+              },
+              "roleId": "elue",
+              "tokens": [
+                { "tokenId": "t1", "text": "m’a" },
+                { "tokenId": "t2", "text": "que vos critiques" },
+                { "tokenId": "t3", "text": "Force" },
+                { "tokenId": "t4", "text": "à reconnaître" },
+                { "tokenId": "t5", "text": "étaient fondées." },
+                { "tokenId": "t6", "text": "m’est" },
+                { "tokenId": "t7", "text": "de reconnaître" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t3", "t6", "t7", "t2", "t5"]],
+              "answerExplanation": {
+                "en": "The set phrase uses être and de: Force m’est de reconnaître que…",
+                "fr": "La tournure figée emploie être et de : Force m’est de reconnaître que…",
+                "de": "Die feste Wendung verwendet être und de: Force m’est de reconnaître que…"
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "pas-de-honte",
+              "context": { "roleId": "elue", "text": "On me reprochera d’avoir cédé." },
+              "roleId": "habitant",
+              "tokens": [
+                { "tokenId": "t1", "text": "pour écouter" },
+                { "tokenId": "t2", "text": "pas de honte" },
+                { "tokenId": "t3", "text": "ses électeurs." },
+                { "tokenId": "t4", "text": "Il n’y a" },
+                { "tokenId": "t5", "text": "en écoutant" },
+                { "tokenId": "t6", "text": "à écouter" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t4", "t2", "t6", "t3"]],
+              "answerExplanation": {
+                "en": "Il n’y a pas de honte is followed by à + infinitive.",
+                "fr": "Il n’y a pas de honte se construit avec à + infinitif.",
+                "de": "Auf Il n’y a pas de honte folgt à + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "habitant",
+                  "before": "Madame, il y a un an, vous étiez hostile à la place piétonne. Et ce soir ?",
+                  "translation": {
+                    "en": "Madam, a year ago you were against pedestrianising the square. And tonight?",
+                    "de": "Vor einem Jahr waren Sie gegen den autofreien Platz. Und heute Abend?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "elue",
+                  "before": "Ce soir,",
+                  "translation": {
+                    "en": "Tonight, I am reversing my position and I support the project.",
+                    "de": "Heute Abend rücke ich von meiner Position ab und unterstütze das Projekt."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "reviens-position",
+                    "accepted": {
+                      "answers": ["je reviens sur ma position", "je reviens sur mes positions"]
+                    },
+                    "answerExplanation": {
+                      "en": "Revenir sur + the position given up, in the present: je reviens sur ma position.",
+                      "fr": "Revenir sur + la position abandonnée, au présent : je reviens sur ma position.",
+                      "de": "Revenir sur + die aufgegebene Position, im Präsens: je reviens sur ma position."
+                    }
+                  },
+                  "after": "et je soutiens le projet. (revenir, position, présent)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "habitant",
+                  "before": "Qu’est-ce qui vous a fait évoluer ?",
+                  "translation": {
+                    "en": "What brought you round?",
+                    "de": "Was hat Sie umgestimmt?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "elue",
+                  "before": "L’honnêteté m’oblige à vous le dire :",
+                  "translation": {
+                    "en": "Honesty compels me to tell you: your arguments made me think all winter.",
+                    "de": "Die Ehrlichkeit gebietet es mir, Ihnen das zu sagen: Ihre Argumente haben mich den ganzen Winter lang zum Nachdenken gebracht."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "arguments-reflechir",
+                    "accepted": { "answers": ["vos arguments m’ont fait réfléchir"] },
+                    "answerExplanation": {
+                      "en": "Faire + infinitive in the passé composé: vos arguments m’ont fait réfléchir.",
+                      "fr": "Faire + infinitif au passé composé : vos arguments m’ont fait réfléchir.",
+                      "de": "Faire + Infinitiv im passé composé: vos arguments m’ont fait réfléchir."
+                    }
+                  },
+                  "after": "tout l’hiver. (arguments, faire réfléchir, passé composé)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "habitant",
+                  "before": "Les commerçants, eux, prédisaient une catastrophe.",
+                  "translation": {
+                    "en": "The shopkeepers, for their part, were predicting a disaster.",
+                    "de": "Die Geschäftsleute sagten ja eine Katastrophe voraus."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "elue",
+                  "before": "Et je les ai crus.",
+                  "translation": {
+                    "en": "And I believed them. I had underestimated the neighbourhood’s ability to adapt.",
+                    "de": "Und ich habe ihnen geglaubt. Ich hatte die Anpassungsfähigkeit des Viertels unterschätzt."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "sous-estime",
+                    "accepted": { "answers": ["J’avais sous-estimé"] },
+                    "answerExplanation": {
+                      "en": "The pluperfect puts the misjudgement before the change of mind: J’avais sous-estimé.",
+                      "fr": "Le plus-que-parfait place l’erreur de jugement avant le changement d’avis : J’avais sous-estimé.",
+                      "de": "Das Plusquamperfekt stellt die Fehleinschätzung vor den Sinneswandel: J’avais sous-estimé."
+                    }
+                  },
+                  "after": "la capacité du quartier à s’adapter. (sous-estimer, plus-que-parfait)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "habitant",
+                  "before": "Vous parliez même d’une lubie de citadins oisifs.",
+                  "translation": {
+                    "en": "You even spoke of a whim of idle city dwellers.",
+                    "de": "Sie sprachen sogar von einer Marotte müßiger Städter."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "elue",
+                  "before": "",
+                  "translation": {
+                    "en": "I was wrong to make those remarks, and I take them back.",
+                    "de": "Es war falsch von mir, das zu sagen, und ich nehme es zurück."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "eu-tort",
+                    "accepted": { "answers": ["J’ai eu tort de"] },
+                    "answerExplanation": {
+                      "en": "Avoir tort de + infinitive, for one precise past act: J’ai eu tort de.",
+                      "fr": "Avoir tort de + infinitif, pour un acte passé précis : J’ai eu tort de.",
+                      "de": "Avoir tort de + Infinitiv, für eine bestimmte vergangene Handlung: J’ai eu tort de."
+                    }
+                  },
+                  "after": "tenir ces propos, et je les retire. (avoir tort, passé composé)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "habitant",
+                  "before": "Et les résultats de l’essai de cet été, qu’en dites-vous ?",
+                  "translation": {
+                    "en": "And what do you say about the results of this summer’s trial?",
+                    "de": "Und was sagen Sie zu den Ergebnissen des Versuchs in diesem Sommer?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "elue",
+                  "before": "",
+                  "translation": {
+                    "en": "I am forced to admit that sales have gone up.",
+                    "de": "Ich muss wohl oder übel einräumen, dass die Umsätze gestiegen sind."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "force-reconnaitre",
+                    "accepted": {
+                      "answers": ["Force m’est de reconnaître que", "Force est de reconnaître que"]
+                    },
+                    "answerExplanation": {
+                      "en": "Force m’est de reconnaître que; without m’, the phrase is impersonal but also correct.",
+                      "fr": "Force m’est de reconnaître que ; sans m’, la tournure est impersonnelle mais correcte aussi.",
+                      "de": "Force m’est de reconnaître que; ohne m’ ist die Wendung unpersönlich, aber ebenfalls richtig."
+                    }
+                  },
+                  "after": "les ventes ont progressé. (force, reconnaître)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "habitant",
+                  "before": "Votre franchise vous honore.",
+                  "translation": {
+                    "en": "Your frankness does you credit. There is no shame in changing your mind in public.",
+                    "de": "Ihre Offenheit ehrt Sie. Es ist keine Schande, öffentlich seine Meinung zu ändern."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "pas-de-honte",
+                    "accepted": {
+                      "answers": [
+                        "Il n’y a pas de honte à",
+                        "Il n’y a aucune honte à",
+                        "Il n’y a nulle honte à",
+                        "Il n’y a pas honte à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Il n’y a pas de honte à + infinitive; aucune honte is a little stronger.",
+                      "fr": "Il n’y a pas de honte à + infinitif ; aucune honte est un peu plus fort.",
+                      "de": "Il n’y a pas de honte à + Infinitiv; aucune honte ist etwas stärker."
+                    }
+                  },
+                  "after": "changer d’avis en public. (il y a, honte)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "elue",
+                  "before": "Merci. Reste à convaincre ceux que j’avais moi-même persuadés du contraire !",
+                  "translation": {
+                    "en": "Thank you. Now I just have to convince the people I had myself persuaded of the opposite!",
+                    "de": "Danke. Jetzt muss ich nur noch die überzeugen, denen ich selbst das Gegenteil eingeredet hatte!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

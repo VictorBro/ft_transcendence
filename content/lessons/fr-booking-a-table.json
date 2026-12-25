@@ -1,0 +1,1726 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-booking-a-table",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Réserver une table au restaurant",
+  "objective": {
+    "en": "Book a table by phone: say the day, the time and how many people, give your name, and understand when the restaurant is full.",
+    "fr": "Réserver une table par téléphone : dire le jour, l’heure et le nombre de personnes, donner son nom et comprendre que c’est complet.",
+    "de": "Telefonisch einen Tisch reservieren: Tag, Uhrzeit und Personenzahl sagen, den Namen nennen und verstehen, dass alles ausgebucht ist."
+  },
+  "estimatedMinutes": 25,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:03:17.557Z",
+    "inputHashes": {
+      "outline": "a759c27df71f7b561cbf95a67b636af04eeb60905f6d39671696574d34e394f6",
+      "brief": "cf87ee9f76c4d67c771953ad6a9a4ba66d826e37dad6e5a71d323f395fff10da"
+    }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["personne", "nom", "numero-de-telephone", "terrasse"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "je-voudrais-reserver",
+                "quel-jour",
+                "quelle-heure",
+                "combien-de-personnes",
+                "nous-sommes",
+                "quel-nom",
+                "au-nom-de",
+                "complet"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "serveur",
+                  "text": "Restaurant Le Jardin, bonjour !",
+                  "translation": {
+                    "en": "Le Jardin restaurant, hello!",
+                    "de": "Restaurant Le Jardin, guten Tag!"
+                  },
+                  "note": {
+                    "en": "On the phone, the restaurant says its name first.",
+                    "fr": "Au téléphone, le restaurant dit d’abord son nom.",
+                    "de": "Am Telefon nennt das Restaurant zuerst seinen Namen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "cliente",
+                  "text": "Bonjour, monsieur. Je voudrais réserver une table, s’il vous plaît.",
+                  "translation": {
+                    "en": "Hello. I would like to book a table, please.",
+                    "de": "Guten Tag. Ich möchte bitte einen Tisch reservieren."
+                  },
+                  "note": {
+                    "en": "Greet first, then say why you are calling.",
+                    "fr": "Salue d’abord, puis dis pourquoi tu appelles.",
+                    "de": "Grüß zuerst und sag dann, warum du anrufst."
+                  },
+                  "expressionIds": ["je-voudrais-reserver"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "serveur",
+                  "text": "Oui, madame. C’est pour quel jour ?",
+                  "translation": {
+                    "en": "Yes, madam. What day is it for?",
+                    "de": "Ja, gern. Für welchen Tag?"
+                  },
+                  "note": {
+                    "en": "Jour is masculine, so the question word is quel.",
+                    "fr": "Jour est masculin, donc on dit quel.",
+                    "de": "Jour ist maskulin, deshalb heißt es quel."
+                  },
+                  "expressionIds": ["quel-jour"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "cliente",
+                  "text": "Pour vendredi soir.",
+                  "translation": { "en": "For Friday evening.", "de": "Für Freitagabend." },
+                  "note": {
+                    "en": "Pour + the day + soir: the day and the part of the day.",
+                    "fr": "Pour + le jour + soir : le jour et le moment de la journée.",
+                    "de": "Pour + Tag + soir: der Tag und die Tageszeit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "serveur",
+                  "text": "Vendredi ? Désolé, c’est complet.",
+                  "translation": {
+                    "en": "Friday? Sorry, we’re full.",
+                    "de": "Freitag? Tut mir leid, wir sind ausgebucht."
+                  },
+                  "note": {
+                    "en": "There is no free table on Friday.",
+                    "fr": "Il n’y a pas de table libre vendredi.",
+                    "de": "Am Freitag ist kein Tisch frei."
+                  },
+                  "expressionIds": ["complet"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "cliente",
+                  "text": "Et samedi soir ?",
+                  "translation": { "en": "And Saturday evening?", "de": "Und Samstagabend?" },
+                  "note": {
+                    "en": "Et + another day: a simple way to suggest something else.",
+                    "fr": "Et + un autre jour : une façon simple de proposer autre chose.",
+                    "de": "Et + ein anderer Tag: So schlägst du einfach etwas anderes vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "serveur",
+                  "text": "Samedi, c’est possible. À quelle heure ?",
+                  "translation": {
+                    "en": "Saturday is possible. At what time?",
+                    "de": "Samstag ist möglich. Um wie viel Uhr?"
+                  },
+                  "note": {
+                    "en": "Heure is feminine, so the question word is quelle.",
+                    "fr": "Heure est féminin, donc on dit quelle.",
+                    "de": "Heure ist feminin, deshalb heißt es quelle."
+                  },
+                  "expressionIds": ["quelle-heure"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "cliente",
+                  "text": "À vingt heures, s’il vous plaît.",
+                  "translation": {
+                    "en": "At eight in the evening, please.",
+                    "de": "Um zwanzig Uhr, bitte."
+                  },
+                  "note": {
+                    "en": "Bookings often use the 24-hour clock: vingt heures is 8 p.m.",
+                    "fr": "Pour réserver, on compte souvent sur 24 heures : vingt heures, c’est huit heures du soir.",
+                    "de": "Beim Reservieren zählt man oft bis 24: vingt heures ist acht Uhr abends."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "serveur",
+                  "text": "Très bien. Pour combien de personnes ?",
+                  "translation": {
+                    "en": "Very good. For how many people?",
+                    "de": "Sehr gut. Für wie viele Personen?"
+                  },
+                  "note": {
+                    "en": "Combien takes de before a noun: combien de personnes.",
+                    "fr": "Combien prend de devant un nom : combien de personnes.",
+                    "de": "Vor einem Nomen steht combien mit de: combien de personnes."
+                  },
+                  "expressionIds": ["combien-de-personnes"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "cliente",
+                  "text": "Nous sommes quatre. Une table en terrasse, c’est possible ?",
+                  "translation": {
+                    "en": "There are four of us. Is a table on the terrace possible?",
+                    "de": "Wir sind vier. Ist ein Tisch auf der Terrasse möglich?"
+                  },
+                  "note": {
+                    "en": "C’est possible ? asks politely for something extra.",
+                    "fr": "C’est possible ? sert à demander poliment quelque chose en plus.",
+                    "de": "Mit C’est possible ? bittest du höflich um etwas Zusätzliches."
+                  },
+                  "expressionIds": ["nous-sommes"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "serveur",
+                  "text": "Oui, bien sûr. C’est à quel nom ?",
+                  "translation": {
+                    "en": "Yes, of course. What name is it under?",
+                    "de": "Ja, natürlich. Auf welchen Namen?"
+                  },
+                  "note": {
+                    "en": "The waiter writes down the name for the booking.",
+                    "fr": "Le serveur note le nom pour la réservation.",
+                    "de": "Der Kellner notiert den Namen für die Reservierung."
+                  },
+                  "expressionIds": ["quel-nom"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "cliente",
+                  "text": "Au nom de Martin.",
+                  "translation": { "en": "In the name of Martin.", "de": "Auf den Namen Martin." },
+                  "note": {
+                    "en": "Martin is her surname here.",
+                    "fr": "Ici, Martin est son nom de famille.",
+                    "de": "Martin ist hier ihr Nachname."
+                  },
+                  "expressionIds": ["au-nom-de"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "serveur",
+                  "text": "Merci, madame Martin. À samedi !",
+                  "translation": {
+                    "en": "Thank you, Mrs Martin. See you on Saturday!",
+                    "de": "Danke, Frau Martin. Bis Samstag!"
+                  },
+                  "note": {
+                    "en": "À + a day means “see you on” that day.",
+                    "fr": "À + un jour : on dit au revoir jusqu’à ce jour.",
+                    "de": "À + Tag heißt „bis“ zu diesem Tag."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "cliente",
+                  "text": "Merci, monsieur. Au revoir !",
+                  "translation": { "en": "Thank you. Goodbye!", "de": "Danke. Auf Wiederhören!" },
+                  "note": {
+                    "en": "Au revoir also works on the phone.",
+                    "fr": "On dit aussi au revoir au téléphone.",
+                    "de": "Au revoir sagt man auch am Telefon."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-voudrais-reserver",
+                  "answerExplanation": {
+                    "en": "Réserver means to book: you start the call with this.",
+                    "fr": "Réserver, c’est demander une table à l’avance : tu commences l’appel comme ça.",
+                    "de": "Réserver heißt reservieren: So beginnst du den Anruf."
+                  }
+                },
+                {
+                  "id": "quel-jour",
+                  "answerExplanation": {
+                    "en": "Jour is the day.",
+                    "fr": "Jour : samedi ou dimanche, par exemple.",
+                    "de": "Jour ist der Tag."
+                  }
+                },
+                {
+                  "id": "quelle-heure",
+                  "answerExplanation": {
+                    "en": "Heure is the time on the clock.",
+                    "fr": "Heure : vingt heures, par exemple.",
+                    "de": "Heure ist hier die Uhrzeit."
+                  }
+                },
+                {
+                  "id": "combien-de-personnes",
+                  "answerExplanation": {
+                    "en": "Combien de asks for a number.",
+                    "fr": "Combien de demande un nombre.",
+                    "de": "Combien de fragt nach einer Zahl."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "nous-sommes",
+                  "answerExplanation": {
+                    "en": "Nous sommes + a number says how many you are.",
+                    "fr": "Nous sommes + un nombre dit combien vous êtes.",
+                    "de": "Nous sommes + Zahl sagt, wie viele ihr seid."
+                  }
+                },
+                {
+                  "id": "quel-nom",
+                  "answerExplanation": {
+                    "en": "The waiter’s question about the name.",
+                    "fr": "La question du serveur sur le nom.",
+                    "de": "Die Frage des Kellners nach dem Namen."
+                  }
+                },
+                {
+                  "id": "au-nom-de",
+                  "answerExplanation": {
+                    "en": "The customer’s answer: Au nom de + her name.",
+                    "fr": "La réponse de la cliente : Au nom de + son nom.",
+                    "de": "Die Antwort der Kundin: Au nom de + ihr Name."
+                  }
+                },
+                {
+                  "id": "complet",
+                  "answerExplanation": {
+                    "en": "Complet means that there is no free table.",
+                    "fr": "Complet veut dire qu’il n’y a pas de table libre.",
+                    "de": "Complet heißt, dass kein Tisch frei ist."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "personne",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une personne.",
+                    "fr": "Nom féminin : une personne.",
+                    "de": "Feminines Nomen: une personne."
+                  }
+                },
+                {
+                  "id": "nom",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un nom.",
+                    "fr": "Nom masculin : un nom.",
+                    "de": "Maskulines Nomen: un nom."
+                  }
+                },
+                {
+                  "id": "numero-de-telephone",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un numéro de téléphone.",
+                    "fr": "Nom masculin : un numéro de téléphone.",
+                    "de": "Maskulines Nomen: un numéro de téléphone."
+                  }
+                },
+                {
+                  "id": "terrasse",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une terrasse.",
+                    "fr": "Nom féminin : une terrasse.",
+                    "de": "Feminines Nomen: une terrasse."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["personne", "nom", "numero-de-telephone", "terrasse"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "je-voudrais-reserver",
+              "context": { "roleId": "serveur", "text": "Restaurant La Fontaine, bonsoir !" },
+              "roleId": "cliente",
+              "before": "Bonsoir, monsieur.",
+              "after": "pour dimanche midi.",
+              "choiceExpressionIds": [
+                "nous-sommes",
+                "je-voudrais-reserver",
+                "au-nom-de",
+                "quelle-heure"
+              ],
+              "answerExplanation": {
+                "en": "She says why she is calling: she wants to book a table.",
+                "fr": "Elle dit pourquoi elle appelle : elle veut réserver une table.",
+                "de": "Sie sagt, warum sie anruft: Sie möchte einen Tisch reservieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "quel-jour",
+              "context": {
+                "roleId": "cliente",
+                "text": "Bonjour, je voudrais une table, s’il vous plaît."
+              },
+              "roleId": "serveur",
+              "before": "Bien sûr, madame.",
+              "after": "Samedi ou dimanche ?",
+              "choiceExpressionIds": [
+                "quelle-heure",
+                "combien-de-personnes",
+                "quel-jour",
+                "quel-nom"
+              ],
+              "answerExplanation": {
+                "en": "Samedi and dimanche are days, so he asks for the day.",
+                "fr": "Samedi et dimanche sont des jours : il demande donc le jour.",
+                "de": "Samedi und dimanche sind Tage, also fragt er nach dem Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "quelle-heure",
+              "context": {
+                "roleId": "cliente",
+                "text": "C’est pour samedi soir, pour deux personnes."
+              },
+              "roleId": "serveur",
+              "before": "D’accord.",
+              "after": "Dix-neuf heures ou vingt heures ?",
+              "choiceExpressionIds": [
+                "quelle-heure",
+                "quel-jour",
+                "quel-nom",
+                "combien-de-personnes"
+              ],
+              "answerExplanation": {
+                "en": "He offers two times, so he asks for the time.",
+                "fr": "Il propose deux heures différentes : il demande donc l’heure.",
+                "de": "Er nennt zwei Uhrzeiten, also fragt er nach der Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "combien-de-personnes",
+              "context": {
+                "roleId": "cliente",
+                "text": "Une table pour demain à midi, s’il vous plaît."
+              },
+              "roleId": "serveur",
+              "before": "Oui, madame.",
+              "after": "Deux ou trois ?",
+              "choiceExpressionIds": [
+                "quel-jour",
+                "quel-nom",
+                "quelle-heure",
+                "combien-de-personnes"
+              ],
+              "answerExplanation": {
+                "en": "He already knows the day and the time; deux ou trois is the number of people.",
+                "fr": "Il connaît déjà le jour et l’heure ; deux ou trois, c’est le nombre de personnes.",
+                "de": "Tag und Uhrzeit kennt er schon; deux ou trois ist die Personenzahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nous-sommes",
+              "context": { "roleId": "serveur", "text": "Pour combien de personnes ?" },
+              "roleId": "cliente",
+              "before": "",
+              "after": "huit, monsieur.",
+              "choiceExpressionIds": [
+                "au-nom-de",
+                "nous-sommes",
+                "je-voudrais-reserver",
+                "quel-jour"
+              ],
+              "answerExplanation": {
+                "en": "Nous sommes + a number answers the question combien.",
+                "fr": "Nous sommes + un nombre répond à la question combien.",
+                "de": "Nous sommes + Zahl beantwortet die Frage combien."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "quel-nom",
+              "context": {
+                "roleId": "cliente",
+                "text": "C’est pour samedi à vingt heures. Nous sommes trois."
+              },
+              "roleId": "serveur",
+              "before": "Très bien, madame.",
+              "after": "",
+              "choiceExpressionIds": [
+                "quel-nom",
+                "combien-de-personnes",
+                "quelle-heure",
+                "quel-jour"
+              ],
+              "answerExplanation": {
+                "en": "He has the day, the time and the number; only the name is missing.",
+                "fr": "Il a le jour, l’heure et le nombre ; il manque seulement le nom.",
+                "de": "Tag, Uhrzeit und Anzahl hat er; es fehlt nur noch der Name."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "au-nom-de",
+              "context": { "roleId": "serveur", "text": "C’est à quel nom ?" },
+              "roleId": "cliente",
+              "before": "",
+              "after": "Bernard.",
+              "choiceExpressionIds": [
+                "je-voudrais-reserver",
+                "quel-nom",
+                "au-nom-de",
+                "quelle-heure"
+              ],
+              "answerExplanation": {
+                "en": "She gives her name: Au nom de + the name.",
+                "fr": "Elle donne son nom : Au nom de + le nom.",
+                "de": "Sie nennt ihren Namen: Au nom de + Name."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "complet",
+              "context": {
+                "roleId": "cliente",
+                "text": "Une table pour ce soir, c’est possible ?"
+              },
+              "roleId": "serveur",
+              "before": "Ah non, madame.",
+              "after": "",
+              "choiceExpressionIds": [
+                "quel-jour",
+                "combien-de-personnes",
+                "quelle-heure",
+                "complet"
+              ],
+              "answerExplanation": {
+                "en": "He says no: there is no free table this evening.",
+                "fr": "Il dit non : il n’y a pas de table libre ce soir.",
+                "de": "Er sagt nein: Heute Abend ist kein Tisch frei."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "je-voudrais-reserver",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "voudrais" },
+                { "tokenId": "t3", "text": "réserver" },
+                { "tokenId": "t4", "text": "une table" },
+                { "tokenId": "t5", "text": "pour mardi soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Je voudrais + réserver + the table, then the day.",
+                "fr": "Je voudrais + réserver + la table, puis le jour.",
+                "de": "Je voudrais + réserver + der Tisch, dann der Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "quel-jour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "pour" },
+                { "tokenId": "t3", "text": "quel" },
+                { "tokenId": "t4", "text": "jour," },
+                { "tokenId": "t5", "text": "madame ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Pour comes before quel jour.",
+                "fr": "Pour se place devant quel jour.",
+                "de": "Pour steht vor quel jour."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "quelle-heure",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À" },
+                { "tokenId": "t2", "text": "quelle" },
+                { "tokenId": "t3", "text": "heure," },
+                { "tokenId": "t4", "text": "s’il vous plaît ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "À comes first, then quelle heure.",
+                "fr": "À vient d’abord, puis quelle heure.",
+                "de": "Zuerst kommt À, dann quelle heure."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "combien-de-personnes",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour" },
+                { "tokenId": "t2", "text": "combien" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "personnes," },
+                { "tokenId": "t5", "text": "madame ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Combien + de + noun: combien de personnes.",
+                "fr": "Combien + de + nom : combien de personnes.",
+                "de": "Combien + de + Nomen: combien de personnes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "nous-sommes",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "sommes" },
+                { "tokenId": "t3", "text": "sept" },
+                { "tokenId": "t4", "text": "ce soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The number comes right after Nous sommes.",
+                "fr": "Le nombre vient juste après Nous sommes.",
+                "de": "Die Zahl steht direkt nach Nous sommes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "quel-nom",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "à" },
+                { "tokenId": "t3", "text": "quel" },
+                { "tokenId": "t4", "text": "nom," },
+                { "tokenId": "t5", "text": "madame ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "À comes before quel nom.",
+                "fr": "À se place devant quel nom.",
+                "de": "À steht vor quel nom."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "au-nom-de",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La table" },
+                { "tokenId": "t2", "text": "est" },
+                { "tokenId": "t3", "text": "au nom" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "Laurent." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The name comes last, after au nom de.",
+                "fr": "Le nom vient à la fin, après au nom de.",
+                "de": "Der Name steht am Ende, nach au nom de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "complet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Désolé," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "complet" },
+                { "tokenId": "t4", "text": "ce soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The apology comes first, then c’est complet.",
+                "fr": "On s’excuse d’abord, puis on dit c’est complet.",
+                "de": "Zuerst die Entschuldigung, dann c’est complet."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "je-voudrais-reserver",
+              "context": { "roleId": "serveur", "text": "Restaurant Le Jardin, bonsoir !" },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "C’est à quel nom ?" },
+                { "optionId": "o2", "text": "Bonsoir. Je voudrais réserver une table pour jeudi." },
+                { "optionId": "o3", "text": "Désolé, c’est complet." },
+                { "optionId": "o4", "text": "Pour combien de personnes ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She greets him and says why she is calling. The other lines are the waiter’s.",
+                "fr": "Elle salue et dit pourquoi elle appelle. Les autres phrases sont celles du serveur.",
+                "de": "Sie grüßt und sagt, warum sie anruft. Die anderen Sätze sagt der Kellner."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "quel-jour",
+              "context": {
+                "roleId": "cliente",
+                "text": "Bonjour, je voudrais réserver une table pour deux personnes."
+              },
+              "roleId": "serveur",
+              "options": [
+                { "optionId": "o1", "text": "Nous sommes deux." },
+                { "optionId": "o2", "text": "Pour combien de personnes ?" },
+                { "optionId": "o3", "text": "Bonjour, madame. C’est pour quel jour ?" },
+                { "optionId": "o4", "text": "Au nom de Martin." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She has already said how many people; the waiter now asks for the day.",
+                "fr": "Elle a déjà dit le nombre de personnes ; le serveur demande maintenant le jour.",
+                "de": "Die Personenzahl hat sie schon gesagt; der Kellner fragt jetzt nach dem Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "quelle-heure",
+              "context": {
+                "roleId": "cliente",
+                "text": "Je voudrais une table pour ce soir. Nous sommes quatre."
+              },
+              "roleId": "serveur",
+              "options": [
+                { "optionId": "o1", "text": "Très bien. À quelle heure ?" },
+                { "optionId": "o2", "text": "C’est pour quel jour ?" },
+                { "optionId": "o3", "text": "Pour combien de personnes ?" },
+                { "optionId": "o4", "text": "À vingt heures, s’il vous plaît." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He knows the day and the number of people; he needs the time.",
+                "fr": "Il connaît le jour et le nombre de personnes ; il lui faut l’heure.",
+                "de": "Tag und Personenzahl kennt er; er braucht die Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "combien-de-personnes",
+              "context": {
+                "roleId": "cliente",
+                "text": "Une table pour demain, à vingt heures, s’il vous plaît."
+              },
+              "roleId": "serveur",
+              "options": [
+                { "optionId": "o1", "text": "À quelle heure ?" },
+                { "optionId": "o2", "text": "C’est pour quel jour ?" },
+                { "optionId": "o3", "text": "Nous sommes six." },
+                { "optionId": "o4", "text": "Bien sûr. Pour combien de personnes ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She has given the day and the time; he asks how many people are coming.",
+                "fr": "Elle a donné le jour et l’heure ; il demande le nombre de personnes.",
+                "de": "Tag und Uhrzeit hat sie genannt; er fragt nach der Personenzahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "nous-sommes",
+              "context": { "roleId": "serveur", "text": "C’est pour combien de personnes ?" },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Au nom de Petit." },
+                { "optionId": "o2", "text": "Nous sommes cinq, monsieur." },
+                { "optionId": "o3", "text": "À dix-neuf heures." },
+                { "optionId": "o4", "text": "Pour samedi soir." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Combien de personnes asks for a number: cinq.",
+                "fr": "Combien de personnes demande un nombre : cinq.",
+                "de": "Combien de personnes fragt nach einer Zahl: cinq."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "quel-nom",
+              "context": {
+                "roleId": "cliente",
+                "text": "À vingt heures, c’est parfait. Nous sommes deux."
+              },
+              "roleId": "serveur",
+              "options": [
+                { "optionId": "o1", "text": "À quelle heure ?" },
+                { "optionId": "o2", "text": "Pour combien de personnes ?" },
+                { "optionId": "o3", "text": "Très bien. C’est à quel nom ?" },
+                { "optionId": "o4", "text": "Au nom de Dubois." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The time and the number are clear; he asks for the name.",
+                "fr": "L’heure et le nombre sont clairs ; il demande le nom.",
+                "de": "Uhrzeit und Anzahl sind klar; er fragt nach dem Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "au-nom-de",
+              "context": { "roleId": "serveur", "text": "Votre nom, s’il vous plaît ?" },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Au nom de Moreau." },
+                { "optionId": "o2", "text": "Nous sommes trois." },
+                { "optionId": "o3", "text": "À midi." },
+                { "optionId": "o4", "text": "Pour dimanche." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks for the name; Moreau is a surname.",
+                "fr": "Il demande le nom ; Moreau est un nom de famille.",
+                "de": "Er fragt nach dem Namen; Moreau ist ein Nachname."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "complet",
+              "context": { "roleId": "cliente", "text": "Vous avez une table pour ce soir ?" },
+              "roleId": "serveur",
+              "options": [
+                { "optionId": "o1", "text": "Au nom de Martin." },
+                { "optionId": "o2", "text": "Nous sommes quatre." },
+                { "optionId": "o3", "text": "Je voudrais réserver une table." },
+                { "optionId": "o4", "text": "Non, madame. Désolé, c’est complet." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for a table and he has none left. The other lines are the customer’s.",
+                "fr": "Elle demande une table et il n’a plus de place. Les autres phrases sont celles de la cliente.",
+                "de": "Sie fragt nach einem Tisch, und er hat keinen mehr. Die anderen Sätze sagt die Kundin."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-personne",
+              "wordId": "personne",
+              "prompt": { "en": "person", "de": "Person" },
+              "accepted": { "answers": ["une personne"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une personne.",
+                "fr": "Nom féminin : une personne.",
+                "de": "Feminines Nomen: une personne."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nom",
+              "wordId": "nom",
+              "prompt": { "en": "name", "de": "Name" },
+              "accepted": { "answers": ["un nom"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un nom.",
+                "fr": "Nom masculin : un nom.",
+                "de": "Maskulines Nomen: un nom."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-numero",
+              "wordId": "numero-de-telephone",
+              "prompt": { "en": "phone number", "de": "Telefonnummer" },
+              "accepted": { "answers": ["un numéro de téléphone"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un numéro de téléphone.",
+                "fr": "Nom masculin : un numéro de téléphone.",
+                "de": "Maskulines Nomen: un numéro de téléphone."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-terrasse",
+              "wordId": "terrasse",
+              "prompt": { "en": "terrace", "de": "Terrasse" },
+              "accepted": { "answers": ["une terrasse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une terrasse.",
+                "fr": "Nom féminin : une terrasse.",
+                "de": "Feminines Nomen: une terrasse."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "je-voudrais-reserver",
+              "context": { "roleId": "serveur", "text": "Restaurant La Fontaine, bonjour !" },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "Bonjour, je" },
+                { "tokenId": "t2", "text": "voudrais" },
+                { "tokenId": "t3", "text": "réserver une" },
+                { "tokenId": "t5", "text": "table pour lundi soir." },
+                { "tokenId": "t6", "text": "réservez une" },
+                { "tokenId": "t7", "text": "réserver un" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t5"]],
+              "answerExplanation": {
+                "en": "After je voudrais the verb stays in the infinitive, réserver; table is feminine: une table.",
+                "fr": "Après je voudrais, le verbe reste à l’infinitif, réserver ; table est féminin : une table.",
+                "de": "Nach je voudrais steht der Infinitiv réserver; table ist feminin: une table."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "nous-sommes",
+              "context": { "roleId": "serveur", "text": "Pour combien de personnes, madame ?" },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "sommes" },
+                { "tokenId": "t3", "text": "neuf, monsieur." },
+                { "tokenId": "t4", "text": "avons" },
+                { "tokenId": "t5", "text": "êtes" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "French uses être here, and with nous it is sommes. Êtes goes with vous.",
+                "fr": "On utilise ici le verbe être, et avec nous c’est sommes. Êtes va avec vous.",
+                "de": "Hier steht das Verb être, und mit nous heißt es sommes. Êtes gehört zu vous."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "au-nom-de",
+              "context": { "roleId": "serveur", "text": "C’est à quel nom, madame ?" },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est au" },
+                { "tokenId": "t3", "text": "nom" },
+                { "tokenId": "t4", "text": "de Garnier." },
+                { "tokenId": "t5", "text": "C’est à" },
+                { "tokenId": "t6", "text": "du" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The question has à quel nom, but the answer is au nom de.",
+                "fr": "La question dit à quel nom, mais la réponse est au nom de.",
+                "de": "In der Frage steht à quel nom, die Antwort heißt aber au nom de."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "complet",
+              "context": {
+                "roleId": "cliente",
+                "text": "Bonsoir, une table pour deux ce soir, c’est possible ?"
+              },
+              "roleId": "serveur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce soir ? Désolé," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "complet." },
+                { "tokenId": "t4", "text": "est" },
+                { "tokenId": "t5", "text": "complète." }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "After c’est, the adjective is masculine here: c’est complet.",
+                "fr": "Après c’est, l’adjectif est ici au masculin : c’est complet.",
+                "de": "Nach c’est steht das Adjektiv hier im Maskulinum: c’est complet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 236,
+          "timeLimitS": 354,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "serveur",
+                  "before": "Restaurant Chez Paul, bonsoir !",
+                  "translation": {
+                    "en": "Chez Paul restaurant, good evening!",
+                    "de": "Restaurant Chez Paul, guten Abend!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "cliente",
+                  "before": "Bonsoir, monsieur.",
+                  "translation": {
+                    "en": "Good evening. I would like to book a table on the terrace.",
+                    "de": "Guten Abend. Ich möchte einen Tisch auf der Terrasse reservieren."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "je-voudrais-reserver",
+                    "accepted": {
+                      "answers": [
+                        "Je voudrais réserver une table",
+                        "J’aimerais réserver une table",
+                        "Je voudrais bien réserver une table",
+                        "J’aimerais bien réserver une table",
+                        "Je souhaite réserver une table",
+                        "Je souhaiterais réserver une table"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She says why she is calling: Je voudrais réserver une table.",
+                      "fr": "Elle dit pourquoi elle appelle : Je voudrais réserver une table.",
+                      "de": "Sie sagt, warum sie anruft: Je voudrais réserver une table."
+                    }
+                  },
+                  "after": "en terrasse."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "serveur",
+                  "before": "En terrasse, très bien.",
+                  "translation": {
+                    "en": "On the terrace, very good. What day is it for?",
+                    "de": "Auf der Terrasse, sehr gut. Für welchen Tag?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "quel-jour",
+                    "accepted": {
+                      "answers": [
+                        "C’est pour quel jour",
+                        "Pour quel jour",
+                        "C’est quel jour",
+                        "Quel jour",
+                        "Pour quel jour est-ce"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The answer is a day, mercredi: C’est pour quel jour ?",
+                      "fr": "La réponse est un jour, mercredi : C’est pour quel jour ?",
+                      "de": "Die Antwort ist ein Tag, mercredi: C’est pour quel jour ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "cliente",
+                  "before": "Pour mercredi soir.",
+                  "translation": { "en": "For Wednesday evening.", "de": "Für Mittwochabend." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "serveur",
+                  "before": "Mercredi soir, oui.",
+                  "translation": {
+                    "en": "Wednesday evening, yes. At what time?",
+                    "de": "Mittwochabend, ja. Um wie viel Uhr?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "quelle-heure",
+                    "accepted": {
+                      "answers": [
+                        "À quelle heure",
+                        "C’est à quelle heure",
+                        "Pour quelle heure",
+                        "C’est pour quelle heure"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The answer is a time: À quelle heure ?",
+                      "fr": "La réponse est une heure : À quelle heure ?",
+                      "de": "Die Antwort ist eine Uhrzeit: À quelle heure ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "cliente",
+                  "before": "À dix-neuf heures trente.",
+                  "translation": { "en": "At half past seven.", "de": "Um neunzehn Uhr dreißig." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "serveur",
+                  "before": "D’accord.",
+                  "translation": {
+                    "en": "All right. For how many people?",
+                    "de": "In Ordnung. Für wie viele Personen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "combien-de-personnes",
+                    "accepted": {
+                      "answers": [
+                        "Pour combien de personnes",
+                        "C’est pour combien de personnes",
+                        "Pour combien",
+                        "C’est pour combien"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The answer is a number of people: Pour combien de personnes ?",
+                      "fr": "La réponse est un nombre de personnes : Pour combien de personnes ?",
+                      "de": "Die Antwort ist eine Personenzahl: Pour combien de personnes ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "cliente",
+                  "before": "",
+                  "translation": { "en": "There are three of us.", "de": "Wir sind drei." },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "nous-sommes",
+                    "accepted": { "answers": ["Nous sommes", "On est", "Nous serons", "On sera"] },
+                    "answerExplanation": {
+                      "en": "Nous sommes + the number of people.",
+                      "fr": "Nous sommes + le nombre de personnes.",
+                      "de": "Nous sommes + die Personenzahl."
+                    }
+                  },
+                  "after": "trois."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "serveur",
+                  "before": "Parfait.",
+                  "translation": {
+                    "en": "Perfect. What name is it under?",
+                    "de": "Perfekt. Auf welchen Namen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "quel-nom",
+                    "accepted": {
+                      "answers": [
+                        "C’est à quel nom",
+                        "À quel nom",
+                        "C’est au nom de qui",
+                        "Au nom de qui",
+                        "C’est sous quel nom",
+                        "Sous quel nom"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The answer is a name, Lambert: C’est à quel nom ?",
+                      "fr": "La réponse est un nom, Lambert : C’est à quel nom ?",
+                      "de": "Die Antwort ist ein Name, Lambert: C’est à quel nom ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "cliente",
+                  "before": "",
+                  "translation": {
+                    "en": "In the name of Lambert.",
+                    "de": "Auf den Namen Lambert."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "au-nom-de",
+                    "accepted": {
+                      "answers": [
+                        "Au nom de",
+                        "C’est au nom de",
+                        "Sous le nom de",
+                        "C’est sous le nom de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Au nom de + the name for the booking.",
+                      "fr": "Au nom de + le nom de la réservation.",
+                      "de": "Au nom de + der Name für die Reservierung."
+                    }
+                  },
+                  "after": "Lambert."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "serveur",
+                  "before": "Merci, madame Lambert. À mercredi !",
+                  "translation": {
+                    "en": "Thank you, Mrs Lambert. See you on Wednesday!",
+                    "de": "Danke, Frau Lambert. Bis Mittwoch!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "cliente",
+                  "before": "Merci, monsieur. Bonne soirée !",
+                  "translation": {
+                    "en": "Thank you. Have a nice evening!",
+                    "de": "Danke. Einen schönen Abend!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

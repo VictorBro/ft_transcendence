@@ -1,0 +1,1513 @@
+{
+  "schemaVersion": 2,
+  "id": "de-passing-on-a-message",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Nachricht weitergeben",
+  "objective": {
+    "en": "Take a message for someone and pass it on correctly: say who called, what the person said and what they asked.",
+    "fr": "Prendre un message pour quelqu’un et le transmettre correctement : dire qui a appelé, ce que la personne a dit et ce qu’elle a demandé.",
+    "de": "Eine Nachricht für jemanden entgegennehmen und richtig weitergeben: wer angerufen hat, was die Person gesagt und was sie gefragt hat."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:27:03.077Z",
+    "inputHashes": {
+      "outline": "b97891f5ce895cfc6b614aca112540a596f94c0abe006f78a57a3d56a5f49623",
+      "brief": "becd3afdb50ce882933814c8c61d772417a7f566399afcbbfa4f56985e42c3cb"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["nachricht", "treffen", "rueckruf", "ausfallen", "zurueckrufen"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "hat-angerufen",
+                "worum-ging-es",
+                "laesst-ausrichten",
+                "hat-gefragt-ob",
+                "soll-ich-ihr",
+                "kannst-du-ihr",
+                "ich-richte-es-aus"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "kollegin",
+                  "text": "Hallo Tom, gut, dass du da bist. Frau Lang hat angerufen.",
+                  "translation": {
+                    "en": "Hi Tom, good that you’re here. Ms Lang called.",
+                    "fr": "Salut Tom, c’est bien que tu sois là. Mme Lang a appelé."
+                  },
+                  "note": {
+                    "en": "Jana first says who called.",
+                    "fr": "Jana dit d’abord qui a appelé.",
+                    "de": "Jana sagt zuerst, wer angerufen hat."
+                  },
+                  "expressionIds": ["hat-angerufen"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kollege",
+                  "text": "Frau Lang? Worum ging es?",
+                  "translation": {
+                    "en": "Ms Lang? What was it about?",
+                    "fr": "Mme Lang ? C’était à quel sujet ?"
+                  },
+                  "note": {
+                    "en": "Tom asks for the topic of the call.",
+                    "fr": "Tom demande le sujet de l’appel.",
+                    "de": "Tom fragt nach dem Thema des Anrufs."
+                  },
+                  "expressionIds": ["worum-ging-es"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "kollegin",
+                  "text": "Um das Treffen am Donnerstag. Sie lässt ausrichten, dass es ausfällt.",
+                  "translation": {
+                    "en": "The meeting on Thursday. She asked me to tell you that it’s cancelled.",
+                    "fr": "La réunion de jeudi. Elle te fait dire qu’elle est annulée."
+                  },
+                  "note": {
+                    "en": "After dass, the separable verb is written as one word at the end: ausfällt.",
+                    "fr": "Après dass, le verbe séparable s’écrit en un mot à la fin : ausfällt.",
+                    "de": "Nach dass steht das trennbare Verb als ein Wort am Ende: ausfällt."
+                  },
+                  "expressionIds": ["laesst-ausrichten"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kollege",
+                  "text": "Schade. Gibt es schon einen neuen Termin?",
+                  "translation": {
+                    "en": "What a pity. Is there a new date yet?",
+                    "fr": "Dommage. Y a-t-il déjà une nouvelle date ?"
+                  },
+                  "note": {
+                    "en": "Schade shows that you are a little disappointed.",
+                    "fr": "Schade montre que tu es un peu déçu.",
+                    "de": "Schade zeigt, dass man ein bisschen enttäuscht ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "kollegin",
+                  "text": "Nein, noch nicht. Sie hat gefragt, ob du sie zurückrufen kannst.",
+                  "translation": {
+                    "en": "No, not yet. She asked if you can call her back.",
+                    "fr": "Non, pas encore. Elle a demandé si tu peux la rappeler."
+                  },
+                  "note": {
+                    "en": "Frau Lang’s question was: Kann er mich zurückrufen? Er becomes du, mich becomes sie.",
+                    "fr": "La question de Frau Lang était : Kann er mich zurückrufen? Er devient du, mich devient sie.",
+                    "de": "Frau Langs Frage war: Kann er mich zurückrufen? Aus er wird du, aus mich wird sie."
+                  },
+                  "expressionIds": ["hat-gefragt-ob"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kollege",
+                  "text": "Heute schaffe ich das nicht. Ich muss gleich zum Zahnarzt.",
+                  "translation": {
+                    "en": "I can’t manage that today. I have to go to the dentist in a moment.",
+                    "fr": "Je n’y arriverai pas aujourd’hui. Je dois aller tout de suite chez le dentiste."
+                  },
+                  "note": {
+                    "en": "Etwas schaffen means to manage to do something.",
+                    "fr": "Etwas schaffen veut dire réussir à faire quelque chose.",
+                    "de": "Etwas schaffen heißt: Man hat genug Zeit oder Kraft dafür."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "kollegin",
+                  "text": "Ich spreche heute Nachmittag noch mit ihr. Soll ich ihr etwas ausrichten?",
+                  "translation": {
+                    "en": "I’m talking to her again this afternoon. Shall I give her a message?",
+                    "fr": "Je lui parle encore cet après-midi. Tu veux que je lui transmette un message ?"
+                  },
+                  "note": {
+                    "en": "Jana offers to take a message. Ihr is the dative: Frau Lang receives it.",
+                    "fr": "Jana propose de prendre un message. Ihr est au datif : c’est Frau Lang qui le reçoit.",
+                    "de": "Jana bietet an, eine Nachricht mitzunehmen. Ihr ist Dativ: Frau Lang bekommt sie."
+                  },
+                  "expressionIds": ["soll-ich-ihr"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kollege",
+                  "text": "Ja, gern. Kannst du ihr ausrichten, dass ich sie morgen früh anrufe?",
+                  "translation": {
+                    "en": "Yes, please. Can you tell her that I’ll call her tomorrow morning?",
+                    "fr": "Oui, volontiers. Peux-tu lui dire que je l’appellerai demain matin ?"
+                  },
+                  "note": {
+                    "en": "Tom gives his message in the dass clause.",
+                    "fr": "Tom donne son message dans la subordonnée avec dass.",
+                    "de": "Tom sagt seine Nachricht im dass-Satz."
+                  },
+                  "expressionIds": ["kannst-du-ihr"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "kollegin",
+                  "text": "Klar. Ich richte es ihr aus.",
+                  "translation": {
+                    "en": "Sure. I’ll pass it on to her.",
+                    "fr": "Bien sûr. Je le lui transmettrai."
+                  },
+                  "note": {
+                    "en": "The pronoun es comes before ihr.",
+                    "fr": "Le pronom es se place avant ihr.",
+                    "de": "Das Pronomen es steht vor ihr."
+                  },
+                  "expressionIds": ["ich-richte-es-aus"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kollege",
+                  "text": "Vielen Dank, Jana! Bis morgen.",
+                  "translation": {
+                    "en": "Many thanks, Jana! See you tomorrow.",
+                    "fr": "Merci beaucoup, Jana ! À demain."
+                  },
+                  "note": {
+                    "en": "Tom thanks her and says goodbye.",
+                    "fr": "Tom la remercie et prend congé.",
+                    "de": "Tom bedankt sich und verabschiedet sich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "hat-angerufen",
+                  "answerExplanation": {
+                    "en": "Says who phoned: Frau Lang hat angerufen.",
+                    "fr": "Dit qui a téléphoné : Frau Lang hat angerufen.",
+                    "de": "Sagt, wer am Telefon war: Frau Lang hat angerufen."
+                  }
+                },
+                {
+                  "id": "worum-ging-es",
+                  "answerExplanation": {
+                    "en": "Asks for the topic of a call or conversation.",
+                    "fr": "Demande le sujet d’un appel ou d’une conversation.",
+                    "de": "Fragt nach dem Thema eines Anrufs oder Gesprächs."
+                  }
+                },
+                {
+                  "id": "laesst-ausrichten",
+                  "answerExplanation": {
+                    "en": "Passes on what another person wants you to know.",
+                    "fr": "Transmet ce qu’une autre personne veut te faire savoir.",
+                    "de": "Gibt weiter, was eine andere Person mitteilen will."
+                  }
+                },
+                {
+                  "id": "hat-gefragt-ob",
+                  "answerExplanation": {
+                    "en": "Passes on a yes/no question.",
+                    "fr": "Transmet une question à laquelle on répond par oui ou non.",
+                    "de": "Gibt eine Ja-Nein-Frage weiter."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "soll-ich-ihr",
+                  "answerExplanation": {
+                    "en": "Offers to pass on a message to a woman.",
+                    "fr": "Propose de transmettre un message à une femme.",
+                    "de": "Bietet an, einer Frau eine Nachricht weiterzugeben."
+                  }
+                },
+                {
+                  "id": "kannst-du-ihr",
+                  "answerExplanation": {
+                    "en": "Asks someone to pass on your message to a woman.",
+                    "fr": "Demande à quelqu’un de transmettre ton message à une femme.",
+                    "de": "Bittet jemanden, einer Frau deine Nachricht weiterzugeben."
+                  }
+                },
+                {
+                  "id": "ich-richte-es-aus",
+                  "answerExplanation": {
+                    "en": "Promises to pass on the message.",
+                    "fr": "Promet de transmettre le message.",
+                    "de": "Verspricht, die Nachricht weiterzugeben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "nachricht",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Nachricht.",
+                    "fr": "Nom féminin : die Nachricht.",
+                    "de": "Feminines Nomen: die Nachricht."
+                  }
+                },
+                {
+                  "id": "treffen",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Treffen.",
+                    "fr": "Nom neutre : das Treffen.",
+                    "de": "Neutrales Nomen: das Treffen."
+                  }
+                },
+                {
+                  "id": "rueckruf",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Rückruf.",
+                    "fr": "Nom masculin : der Rückruf.",
+                    "de": "Maskulines Nomen: der Rückruf."
+                  }
+                },
+                {
+                  "id": "ausfallen",
+                  "answerExplanation": {
+                    "en": "Said of an event that does not take place: Das Treffen fällt aus.",
+                    "fr": "Se dit d’un événement qui n’a pas lieu : Das Treffen fällt aus.",
+                    "de": "Sagt man, wenn etwas nicht stattfindet: Das Treffen fällt aus."
+                  }
+                },
+                {
+                  "id": "zurueckrufen",
+                  "answerExplanation": {
+                    "en": "Separable verb: Ich rufe dich zurück.",
+                    "fr": "Verbe séparable : Ich rufe dich zurück.",
+                    "de": "Trennbares Verb: Ich rufe dich zurück."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["nachricht", "treffen", "rueckruf"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "hat-angerufen",
+              "context": { "roleId": "kollege", "text": "War heute Morgen etwas los?" },
+              "roleId": "kollegin",
+              "before": "Ja, Frau Schulz",
+              "after": ".",
+              "choiceExpressionIds": [
+                "hat-angerufen",
+                "laesst-ausrichten",
+                "hat-gefragt-ob",
+                "worum-ging-es"
+              ],
+              "answerExplanation": {
+                "en": "The sentence ends after the gap, so nothing with dass or ob fits: Frau Schulz hat angerufen.",
+                "fr": "La phrase s’arrête après le trou, donc rien avec dass ou ob ne convient : Frau Schulz hat angerufen.",
+                "de": "Der Satz endet nach der Lücke, deshalb passt nichts mit dass oder ob: Frau Schulz hat angerufen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "worum-ging-es",
+              "context": { "roleId": "kollegin", "text": "Herr Weber war am Telefon." },
+              "roleId": "kollege",
+              "before": "Ach ja?",
+              "after": "",
+              "choiceExpressionIds": [
+                "ich-richte-es-aus",
+                "worum-ging-es",
+                "hat-angerufen",
+                "hat-gefragt-ob"
+              ],
+              "answerExplanation": {
+                "en": "Tom wants to know the topic of the call.",
+                "fr": "Tom veut connaître le sujet de l’appel.",
+                "de": "Tom möchte das Thema des Anrufs wissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "laesst-ausrichten",
+              "context": { "roleId": "kollege", "text": "Was hat Frau Lang gesagt?" },
+              "roleId": "kollegin",
+              "before": "Sie",
+              "after": "sie leider krank ist und nicht kommt.",
+              "choiceExpressionIds": [
+                "hat-gefragt-ob",
+                "kannst-du-ihr",
+                "laesst-ausrichten",
+                "hat-angerufen"
+              ],
+              "answerExplanation": {
+                "en": "Frau Lang gives a piece of news and asks nothing: lässt ausrichten, dass.",
+                "fr": "Frau Lang donne une information et ne pose pas de question : lässt ausrichten, dass.",
+                "de": "Frau Lang teilt etwas mit und fragt nichts: lässt ausrichten, dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "hat-gefragt-ob",
+              "context": { "roleId": "kollege", "text": "Was wollte Frau Lang wissen?" },
+              "roleId": "kollegin",
+              "before": "Sie",
+              "after": "du am Freitag Zeit hast.",
+              "choiceExpressionIds": [
+                "laesst-ausrichten",
+                "hat-gefragt-ob",
+                "hat-angerufen",
+                "kannst-du-ihr"
+              ],
+              "answerExplanation": {
+                "en": "She wanted to know something, so it is a question: hat gefragt, ob.",
+                "fr": "Elle voulait savoir quelque chose, c’est donc une question : hat gefragt, ob.",
+                "de": "Sie wollte etwas wissen, es ist also eine Frage: hat gefragt, ob."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "soll-ich-ihr",
+              "context": {
+                "roleId": "kollege",
+                "text": "Ich kann Frau Lang heute leider nicht anrufen."
+              },
+              "roleId": "kollegin",
+              "before": "Ich treffe sie gleich.",
+              "after": "",
+              "choiceExpressionIds": [
+                "kannst-du-ihr",
+                "hat-angerufen",
+                "laesst-ausrichten",
+                "soll-ich-ihr"
+              ],
+              "answerExplanation": {
+                "en": "Jana is about to see Frau Lang and offers to pass on a message.",
+                "fr": "Jana va voir Frau Lang et propose de transmettre un message.",
+                "de": "Jana sieht Frau Lang gleich und bietet an, eine Nachricht weiterzugeben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "kannst-du-ihr",
+              "context": { "roleId": "kollegin", "text": "Soll ich Frau Lang etwas ausrichten?" },
+              "roleId": "kollege",
+              "before": "Ja, bitte.",
+              "after": "ich etwas später komme?",
+              "choiceExpressionIds": [
+                "kannst-du-ihr",
+                "laesst-ausrichten",
+                "soll-ich-ihr",
+                "hat-gefragt-ob"
+              ],
+              "answerExplanation": {
+                "en": "Tom asks Jana to pass on his message: Kannst du ihr ausrichten, dass …?",
+                "fr": "Tom demande à Jana de transmettre son message : Kannst du ihr ausrichten, dass …?",
+                "de": "Tom bittet Jana, seine Nachricht weiterzugeben: Kannst du ihr ausrichten, dass …?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "ich-richte-es-aus",
+              "context": {
+                "roleId": "kollege",
+                "text": "Sag Frau Lang bitte, dass ich am Montag komme."
+              },
+              "roleId": "kollegin",
+              "before": "In Ordnung.",
+              "after": "",
+              "choiceExpressionIds": [
+                "worum-ging-es",
+                "soll-ich-ihr",
+                "ich-richte-es-aus",
+                "hat-angerufen"
+              ],
+              "answerExplanation": {
+                "en": "Tom has already given his message, so Jana promises to pass it on.",
+                "fr": "Tom a déjà donné son message, donc Jana promet de le transmettre.",
+                "de": "Tom hat seine Nachricht schon gesagt, also verspricht Jana, sie weiterzugeben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "hat-angerufen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Jemand" },
+                { "tokenId": "t2", "text": "aus" },
+                { "tokenId": "t3", "text": "der Schule" },
+                { "tokenId": "t4", "text": "hat" },
+                { "tokenId": "t5", "text": "angerufen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First who it was, then hat, and the participle angerufen at the end.",
+                "fr": "D’abord la personne, puis hat, et le participe angerufen à la fin.",
+                "de": "Zuerst die Person, dann hat und am Ende das Partizip angerufen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "worum-ging-es",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und" },
+                { "tokenId": "t2", "text": "worum" },
+                { "tokenId": "t3", "text": "ging" },
+                { "tokenId": "t4", "text": "es" },
+                { "tokenId": "t5", "text": "bei dem Anruf?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After the question word worum come the verb ging and then es.",
+                "fr": "Après le mot interrogatif worum viennent le verbe ging, puis es.",
+                "de": "Nach dem Fragewort worum kommen das Verb ging und dann es."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "laesst-ausrichten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Frau Lang" },
+                { "tokenId": "t2", "text": "lässt" },
+                { "tokenId": "t3", "text": "ausrichten," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "sie" },
+                { "tokenId": "t6", "text": "im Stau" },
+                { "tokenId": "t7", "text": "steht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After dass, the verb steht goes to the end.",
+                "fr": "Après dass, le verbe steht va à la fin.",
+                "de": "Nach dass steht das Verb steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "hat-gefragt-ob",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Frau Lang" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "gefragt," },
+                { "tokenId": "t4", "text": "ob" },
+                { "tokenId": "t5", "text": "du" },
+                { "tokenId": "t6", "text": "im Büro" },
+                { "tokenId": "t7", "text": "bist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After ob, the verb bist goes to the end.",
+                "fr": "Après ob, le verbe bist va à la fin.",
+                "de": "Nach ob steht das Verb bist am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "soll-ich-ihr",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Soll" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "ihr" },
+                { "tokenId": "t4", "text": "etwas" },
+                { "tokenId": "t5", "text": "ausrichten?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The question starts with soll; the infinitive ausrichten is at the end.",
+                "fr": "La question commence par soll ; l’infinitif ausrichten est à la fin.",
+                "de": "Die Frage beginnt mit soll, der Infinitiv ausrichten steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "kannst-du-ihr",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Kannst" },
+                { "tokenId": "t2", "text": "du" },
+                { "tokenId": "t3", "text": "ihr" },
+                { "tokenId": "t4", "text": "ausrichten," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "der Termin" },
+                { "tokenId": "t7", "text": "passt?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the request, then the message in the dass clause with the verb at the end.",
+                "fr": "D’abord la demande, puis le message dans la subordonnée avec dass, le verbe à la fin.",
+                "de": "Zuerst die Bitte, dann die Nachricht im dass-Satz mit dem Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "ich-richte-es-aus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "richte" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "ihr" },
+                { "tokenId": "t5", "text": "aus." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Es comes before ihr, and the prefix aus goes to the end.",
+                "fr": "Es se place avant ihr, et la particule aus va à la fin.",
+                "de": "Es steht vor ihr, und die Vorsilbe aus steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "hat-angerufen",
+              "context": { "roleId": "kollege", "text": "Gibt es etwas Neues?" },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Worum ging es?" },
+                { "optionId": "o2", "text": "Ja, dein Vermieter hat angerufen." },
+                { "optionId": "o3", "text": "Soll ich ihr etwas ausrichten?" },
+                { "optionId": "o4", "text": "Ich richte es ihr aus." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Tom asks for news, so Jana tells him who called.",
+                "fr": "Tom demande s’il y a du nouveau, donc Jana lui dit qui a appelé.",
+                "de": "Tom fragt nach Neuigkeiten, also sagt Jana, wer angerufen hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "worum-ging-es",
+              "context": { "roleId": "kollegin", "text": "Frau Lang hat vorhin angerufen." },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Sie lässt ausrichten, dass sie krank ist." },
+                { "optionId": "o2", "text": "Ja, ich richte es ihr aus." },
+                { "optionId": "o3", "text": "Ach so. Worum ging es?" },
+                { "optionId": "o4", "text": "Soll ich ihr etwas ausrichten?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Tom hears about the call and asks for its topic.",
+                "fr": "Tom apprend qu’il y a eu un appel et en demande le sujet.",
+                "de": "Tom hört von dem Anruf und fragt nach dem Thema."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "laesst-ausrichten",
+              "context": { "roleId": "kollege", "text": "Kommt Frau Lang heute zum Treffen?" },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Nein. Sie lässt ausrichten, dass sie krank ist." },
+                { "optionId": "o2", "text": "Worum ging es?" },
+                { "optionId": "o3", "text": "Ich richte es ihr aus." },
+                { "optionId": "o4", "text": "Kannst du ihr ausrichten, dass ich komme?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Jana answers the question and passes on Frau Lang’s message.",
+                "fr": "Jana répond à la question et transmet le message de Frau Lang.",
+                "de": "Jana beantwortet die Frage und gibt Frau Langs Nachricht weiter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "hat-gefragt-ob",
+              "context": { "roleId": "kollege", "text": "Welche Frage hatte Frau Lang?" },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Sie lässt ausrichten, dass sie morgen kommt." },
+                { "optionId": "o2", "text": "Ich richte es ihr aus." },
+                { "optionId": "o3", "text": "Soll ich ihr etwas ausrichten?" },
+                { "optionId": "o4", "text": "Sie hat gefragt, ob du ihre E-Mail bekommen hast." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Tom asks about her question, so Jana reports it with hat gefragt, ob.",
+                "fr": "Tom veut connaître sa question, donc Jana la rapporte avec hat gefragt, ob.",
+                "de": "Tom will ihre Frage wissen, also gibt Jana sie mit hat gefragt, ob weiter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "soll-ich-ihr",
+              "context": { "roleId": "kollege", "text": "Ich erreiche Frau Lang einfach nicht." },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Worum ging es?" },
+                {
+                  "optionId": "o2",
+                  "text": "Ich sehe sie heute Abend. Soll ich ihr etwas ausrichten?"
+                },
+                { "optionId": "o3", "text": "Kannst du ihr ausrichten, dass ich krank bin?" },
+                { "optionId": "o4", "text": "Ich richte es ihr aus." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Tom cannot reach Frau Lang, so Jana offers to pass on a message.",
+                "fr": "Tom n’arrive pas à joindre Frau Lang, donc Jana propose de transmettre un message.",
+                "de": "Tom kann Frau Lang nicht erreichen, also bietet Jana an, etwas auszurichten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "kannst-du-ihr",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Ich treffe Frau Lang um drei. Soll ich ihr etwas ausrichten?"
+              },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Ja. Worum ging es?" },
+                { "optionId": "o2", "text": "Nein. Ich richte es ihr aus." },
+                {
+                  "optionId": "o3",
+                  "text": "Ja. Kannst du ihr ausrichten, dass ich den Brief habe?"
+                },
+                { "optionId": "o4", "text": "Ja. Sie hat angerufen." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Tom accepts the offer and gives his message.",
+                "fr": "Tom accepte la proposition et donne son message.",
+                "de": "Tom nimmt das Angebot an und sagt seine Nachricht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "ich-richte-es-aus",
+              "context": {
+                "roleId": "kollege",
+                "text": "Kannst du Frau Lang ausrichten, dass ich morgen anrufe?"
+              },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, gern. Ich richte es ihr aus." },
+                { "optionId": "o2", "text": "Worum ging es?" },
+                { "optionId": "o3", "text": "Sie hat gefragt, ob du anrufst." },
+                { "optionId": "o4", "text": "Soll ich ihr etwas ausrichten?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Tom asks a favour and Jana promises to do it.",
+                "fr": "Tom demande un service et Jana promet de le rendre.",
+                "de": "Tom bittet um einen Gefallen, und Jana verspricht ihn."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nachricht",
+              "wordId": "nachricht",
+              "prompt": { "en": "message (N…)", "fr": "message (N…)" },
+              "accepted": { "answers": ["die Nachricht"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Nachricht.",
+                "fr": "Nom féminin : die Nachricht.",
+                "de": "Feminines Nomen: die Nachricht."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-treffen",
+              "wordId": "treffen",
+              "prompt": { "en": "meeting (Tr…)", "fr": "réunion, rencontre (Tr…)" },
+              "accepted": { "answers": ["das Treffen"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Treffen.",
+                "fr": "Nom neutre : das Treffen.",
+                "de": "Neutrales Nomen: das Treffen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rueckruf",
+              "wordId": "rueckruf",
+              "prompt": { "en": "return call (R…)", "fr": "rappel téléphonique (R…)" },
+              "accepted": { "answers": ["der Rückruf", "der Rückanruf"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Rückruf.",
+                "fr": "Nom masculin : der Rückruf.",
+                "de": "Maskulines Nomen: der Rückruf."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ausfallen",
+              "wordId": "ausfallen",
+              "prompt": {
+                "en": "to be cancelled, not to take place (au…)",
+                "fr": "être annulé, ne pas avoir lieu (au…)"
+              },
+              "accepted": { "answers": ["ausfallen"] },
+              "answerExplanation": {
+                "en": "Separable verb: Das Treffen fällt aus.",
+                "fr": "Verbe séparable : Das Treffen fällt aus.",
+                "de": "Trennbares Verb: Das Treffen fällt aus."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zurueckrufen",
+              "wordId": "zurueckrufen",
+              "prompt": {
+                "en": "to call (someone) back (z…)",
+                "fr": "rappeler (quelqu’un au téléphone) (z…)"
+              },
+              "accepted": { "answers": ["zurückrufen"] },
+              "answerExplanation": {
+                "en": "Separable verb: Ich rufe dich zurück.",
+                "fr": "Verbe séparable : Ich rufe dich zurück.",
+                "de": "Trennbares Verb: Ich rufe dich zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "laesst-ausrichten",
+              "context": { "roleId": "kollege", "text": "Was hat Frau Lang am Telefon gesagt?" },
+              "roleId": "kollegin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie" },
+                { "tokenId": "t2", "text": "lässt" },
+                { "tokenId": "t3", "text": "ausrichten," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "das Treffen" },
+                { "tokenId": "t6", "text": "ausfällt." },
+                { "tokenId": "t7", "text": "lasst" },
+                { "tokenId": "t8", "text": "ausgefallen." }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "With sie (she), the form is lässt. After dass, the conjugated verb ausfällt is at the end.",
+                "fr": "Avec sie (elle), la forme est lässt. Après dass, le verbe conjugué ausfällt est à la fin.",
+                "de": "Zu sie (Singular) gehört lässt. Nach dass steht das konjugierte Verb ausfällt am Ende."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "hat-gefragt-ob",
+              "context": { "roleId": "kollege", "text": "Was wollte Frau Lang von mir wissen?" },
+              "roleId": "kollegin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "gefragt," },
+                { "tokenId": "t4", "text": "ob" },
+                { "tokenId": "t5", "text": "du" },
+                { "tokenId": "t6", "text": "sie morgen" },
+                { "tokenId": "t7", "text": "abholen" },
+                { "tokenId": "t8", "text": "kannst." },
+                { "tokenId": "t9", "text": "wenn" },
+                { "tokenId": "t10", "text": "könnt." }
+              ],
+              "distractorTokenIds": ["t9", "t10"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "A reported yes/no question starts with ob, not wenn. With du, the form is kannst.",
+                "fr": "Une question rapportée à réponse oui/non commence par ob, pas par wenn. Avec du, la forme est kannst.",
+                "de": "Eine indirekte Ja-Nein-Frage beginnt mit ob, nicht mit wenn. Zu du gehört kannst."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "soll-ich-ihr",
+              "context": {
+                "roleId": "kollege",
+                "text": "Ich muss los und sehe Frau Lang heute nicht mehr."
+              },
+              "roleId": "kollegin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Soll" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "ihr" },
+                { "tokenId": "t4", "text": "etwas" },
+                { "tokenId": "t5", "text": "ausrichten, wenn sie kommt?" },
+                { "tokenId": "t6", "text": "sie" },
+                { "tokenId": "t7", "text": "Sollst" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With ich, the form is soll. The person who receives the message is in the dative: ihr.",
+                "fr": "Avec ich, la forme est soll. La personne qui reçoit le message est au datif : ihr.",
+                "de": "Zu ich gehört soll. Die Person, die die Nachricht bekommt, steht im Dativ: ihr."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "kannst-du-ihr",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Frau Lang kommt gleich. Was soll ich ihr sagen?"
+              },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "Kannst" },
+                { "tokenId": "t2", "text": "du" },
+                { "tokenId": "t3", "text": "ihr" },
+                { "tokenId": "t4", "text": "ausrichten," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "ich den Vertrag" },
+                { "tokenId": "t7", "text": "unterschrieben habe?" },
+                { "tokenId": "t8", "text": "sie" },
+                { "tokenId": "t9", "text": "habe unterschrieben?" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ausrichten takes the dative ihr. After dass, habe comes last: unterschrieben habe.",
+                "fr": "Ausrichten demande le datif ihr. Après dass, habe vient en dernier : unterschrieben habe.",
+                "de": "Ausrichten braucht den Dativ ihr. Nach dass steht habe ganz am Ende: unterschrieben habe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 124,
+          "timeLimitS": 186,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "kollegin",
+                  "before": "Hallo Tom! Frau Becker",
+                  "translation": {
+                    "en": "Hi Tom! Ms Becker called.",
+                    "fr": "Salut Tom ! Mme Becker a appelé."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "hat-angerufen",
+                    "accepted": { "answers": ["hat angerufen"] },
+                    "answerExplanation": {
+                      "en": "The perfect of anrufen: hat angerufen.",
+                      "fr": "Le parfait de anrufen : hat angerufen.",
+                      "de": "Das Perfekt von anrufen: hat angerufen."
+                    }
+                  },
+                  "after": ". (anrufen, Perfekt)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kollege",
+                  "before": "Frau Becker von der Hausverwaltung?",
+                  "translation": {
+                    "en": "Ms Becker from the property management? What was it about?",
+                    "fr": "Mme Becker, du syndic ? C’était à quel sujet ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "worum-ging-es",
+                    "accepted": {
+                      "answers": [
+                        "Worum ging es",
+                        "Worum ging es denn",
+                        "Um was ging es",
+                        "Um was ging es denn",
+                        "Worum ging’s",
+                        "Worum ging's",
+                        "Worum ging es da"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Tom asks for the topic of the call: Worum ging es?",
+                      "fr": "Tom demande le sujet de l’appel : Worum ging es?",
+                      "de": "Tom fragt nach dem Thema des Anrufs: Worum ging es?"
+                    }
+                  },
+                  "after": "? (gehen, Präteritum)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "kollegin",
+                  "before": "Um den Termin am Montag. Sie kann erst um zehn Uhr kommen.",
+                  "translation": {
+                    "en": "The appointment on Monday. She can’t come until ten o’clock.",
+                    "fr": "Le rendez-vous de lundi. Elle ne peut venir qu’à dix heures."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kollege",
+                  "before": "Zehn Uhr passt mir gut. Sagst du ihr das bitte?",
+                  "translation": {
+                    "en": "Ten o’clock suits me fine. Will you tell her that, please?",
+                    "fr": "Dix heures, ça me va bien. Tu le lui dis, s’il te plaît ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "kollegin",
+                  "before": "Klar, ich spreche nachher mit ihr.",
+                  "translation": {
+                    "en": "Sure, I’m talking to her later. I’ll pass it on to her.",
+                    "fr": "Bien sûr, je lui parle tout à l’heure. Je le lui transmettrai."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "ich-richte-es-aus",
+                    "accepted": {
+                      "answers": [
+                        "Ich richte es ihr aus",
+                        "Ich werde es ihr ausrichten",
+                        "Ich richte es ihr dann aus",
+                        "Dann richte ich es ihr aus",
+                        "Ich richte es ihr gern aus",
+                        "Ich richte es ihr gerne aus"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jana promises to pass it on: Ich richte es ihr aus.",
+                      "fr": "Jana promet de transmettre le message : Ich richte es ihr aus.",
+                      "de": "Jana verspricht, es weiterzugeben: Ich richte es ihr aus."
+                    }
+                  },
+                  "after": ". (ich, es, ausrichten)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kollege",
+                  "before": "Super, danke! Hat sie sonst noch etwas gesagt?",
+                  "translation": {
+                    "en": "Great, thanks! Did she say anything else?",
+                    "fr": "Super, merci ! Est-ce qu’elle a dit autre chose ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "kollegin",
+                  "before": "Nein, das war alles.",
+                  "translation": { "en": "No, that was all.", "fr": "Non, c’était tout." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kollege",
+                  "before": "Gut, dann bis morgen!",
+                  "translation": {
+                    "en": "Good, see you tomorrow then!",
+                    "fr": "Bon, alors à demain !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

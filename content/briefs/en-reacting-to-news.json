@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reacting-to-news",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reacting to news",
+  "objective": {
+    "en": "React to a friend’s news with surprise, delight, disappointment or indifference.",
+    "fr": "Réagir aux nouvelles d’un ami avec surprise, joie, déception ou indifférence.",
+    "de": "Auf Neuigkeiten von Freunden überrascht, erfreut, enttäuscht oder gleichgültig reagieren."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:22:44.437Z",
+    "inputHashes": { "outline": "093b257cde0843f1ef58fcf59fe60c1c6b3faf837f71d55d38cf7062f3b2d77d" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Two friends, Grace and Ben, meet and tell each other their latest news.",
+    "fr": "Deux amis, Grace et Ben, se retrouvent et se racontent leurs dernières nouvelles.",
+    "de": "Grace und Ben sind befreundet, treffen sich und erzählen sich ihre Neuigkeiten."
+  },
+  "coverageNotes": {
+    "en": "Surprise (You’re joking!, I had no idea), delight (That’s fantastic news!, I’m really pleased for you!), approval (Good for you!), disappointment (What a pity!) and indifference (I’m not that bothered.).",
+    "fr": "La surprise (You’re joking!, I had no idea), la joie (That’s fantastic news!, I’m really pleased for you!), l’approbation (Good for you!), la déception (What a pity!) et l’indifférence (I’m not that bothered.).",
+    "de": "Überraschung (You’re joking!, I had no idea), Freude (That’s fantastic news!, I’m really pleased for you!), Anerkennung (Good for you!), Enttäuschung (What a pity!) und Gleichgültigkeit (I’m not that bothered.)."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "grace", "label": "Grace", "translation": { "fr": "Grace", "de": "Grace" } },
+    { "id": "ben", "label": "Ben", "translation": { "fr": "Ben", "de": "Ben" } }
+  ],
+  "expressions": [
+    {
+      "id": "youre-joking",
+      "text": "You’re joking!",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Tu plaisantes !", "Tu rigoles !"],
+        "de": ["Du machst Witze!", "Das ist nicht dein Ernst!"]
+      },
+      "explanation": {
+        "en": "Shows great surprise at good or bad news. Informal.",
+        "fr": "Exprime une grande surprise, pour une bonne ou une mauvaise nouvelle. Familier.",
+        "de": "Drückt große Überraschung aus, bei guten oder schlechten Neuigkeiten. Umgangssprachlich."
+      },
+      "example": {
+        "text": "You’re joking! You met the King?",
+        "translation": {
+          "fr": "Tu plaisantes ! Tu as rencontré le roi ?",
+          "de": "Du machst Witze! Du hast den König getroffen?"
+        }
+      }
+    },
+    {
+      "id": "no-idea",
+      "text": "I had no idea",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je ne savais pas du tout", "Je n’avais aucune idée"],
+        "de": ["Ich hatte keine Ahnung"]
+      },
+      "explanation": {
+        "en": "Says that the news is completely new to you. Add a sentence: I had no idea you spoke Italian.",
+        "fr": "Dit que tu ne savais rien de cette nouvelle. Ajoute une phrase : I had no idea you spoke Italian.",
+        "de": "Sagt, dass du davon gar nichts wusstest. Häng einen Satz an: I had no idea you spoke Italian."
+      },
+      "example": {
+        "text": "I had no idea you spoke Italian.",
+        "translation": {
+          "fr": "Je ne savais pas du tout que tu parlais italien.",
+          "de": "Ich hatte keine Ahnung, dass du Italienisch sprichst."
+        }
+      }
+    },
+    {
+      "id": "fantastic-news",
+      "text": "That’s fantastic news!",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est une nouvelle fantastique !"],
+        "de": ["Das sind ja fantastische Neuigkeiten!", "Das ist eine fantastische Nachricht!"]
+      },
+      "explanation": {
+        "en": "Shows delight at good news. News is uncountable: no a before it.",
+        "fr": "Exprime la joie devant une bonne nouvelle. News est indénombrable : pas de a devant.",
+        "de": "Drückt Freude über gute Neuigkeiten aus. News ist nicht zählbar: kein a davor."
+      },
+      "example": {
+        "text": "You passed? That’s fantastic news!",
+        "translation": {
+          "fr": "Tu as réussi ? C’est une nouvelle fantastique !",
+          "de": "Du hast bestanden? Das sind ja fantastische Neuigkeiten!"
+        }
+      }
+    },
+    {
+      "id": "pleased-for-you",
+      "text": "I’m really pleased for you!",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je suis vraiment content pour toi !", "Je suis vraiment contente pour toi !"],
+        "de": ["Ich freue mich wirklich für dich!"]
+      },
+      "explanation": {
+        "en": "Says you are happy because something good has happened to the other person.",
+        "fr": "Dit que tu es heureux parce qu’il arrive quelque chose de bien à l’autre.",
+        "de": "Sagt, dass du dich freust, weil der anderen Person etwas Gutes passiert ist."
+      },
+      "example": {
+        "text": "Congratulations on the baby! I’m really pleased for you!",
+        "translation": {
+          "fr": "Félicitations pour le bébé ! Je suis vraiment content pour toi !",
+          "de": "Glückwunsch zum Baby! Ich freue mich wirklich für dich!"
+        }
+      }
+    },
+    {
+      "id": "good-for-you",
+      "text": "Good for you!",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Bravo à toi !", "Tant mieux pour toi !"],
+        "de": ["Gut gemacht!", "Schön für dich!"]
+      },
+      "explanation": {
+        "en": "Praises a success or a good decision. Say it warmly: in a flat voice it can sound sarcastic.",
+        "fr": "Félicite pour un succès ou une bonne décision. Dis-le avec chaleur : d’un ton plat, cela peut sembler ironique.",
+        "de": "Lobt einen Erfolg oder eine gute Entscheidung. Sag es herzlich: Ohne Betonung kann es ironisch klingen."
+      },
+      "example": {
+        "text": "You’ve stopped smoking? Good for you!",
+        "translation": {
+          "fr": "Tu as arrêté de fumer ? Bravo à toi !",
+          "de": "Du hast mit dem Rauchen aufgehört? Gut gemacht!"
+        }
+      }
+    },
+    {
+      "id": "what-a-pity",
+      "text": "What a pity!",
+      "openEnd": false,
+      "translations": { "fr": ["Quel dommage !"], "de": ["Wie schade!"] },
+      "explanation": {
+        "en": "Shows disappointment. It suits a cancelled plan, but it is too weak for a tragedy.",
+        "fr": "Exprime la déception. Convient pour un projet annulé, mais c’est trop faible pour un drame.",
+        "de": "Drückt Enttäuschung aus. Passt zu einem geplatzten Plan, ist aber zu schwach für eine Tragödie."
+      },
+      "example": {
+        "text": "The concert is cancelled? What a pity!",
+        "translation": {
+          "fr": "Le concert est annulé ? Quel dommage !",
+          "de": "Das Konzert ist abgesagt? Wie schade!"
+        }
+      }
+    },
+    {
+      "id": "not-bothered",
+      "text": "I’m not that bothered.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Ça m’est plutôt égal.", "Je m’en fiche un peu."],
+        "de": ["Das ist mir ziemlich egal.", "Das macht mir nicht viel aus."]
+      },
+      "explanation": {
+        "en": "Says that something is not very important to you. Informal British English; use about + noun or -ing.",
+        "fr": "Dit que quelque chose n’a pas beaucoup d’importance pour toi. Anglais britannique familier ; ajoute about + nom ou -ing.",
+        "de": "Sagt, dass dir etwas nicht sehr wichtig ist. Umgangssprachliches britisches Englisch; mit about + Nomen oder -ing."
+      },
+      "example": {
+        "text": "We didn’t win, but I’m not that bothered.",
+        "translation": {
+          "fr": "Nous n’avons pas gagné, mais ça m’est plutôt égal.",
+          "de": "Wir haben nicht gewonnen, aber das ist mir ziemlich egal."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

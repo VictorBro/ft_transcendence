@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 2,
+  "id": "de-calling-in-sick",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Sich krankmelden",
+  "objective": {
+    "en": "Phone work or school, say who you are, and report that you or your child is ill and staying at home.",
+    "fr": "Appeler le travail ou l’école, dire qui tu es et signaler que toi ou ton enfant êtes malades et restez à la maison.",
+    "de": "Bei der Arbeit oder in der Schule anrufen, deinen Namen sagen und dich oder dein Kind krankmelden."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:04:47.730Z",
+    "inputHashes": { "outline": "3b9954b5541300dd2f74dd3ff2418d7392f9af7020533da0617bacfc2c0c8c5a" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "Mr Nowak phones the office at work or at his son’s school; the secretary answers.",
+    "fr": "M. Nowak appelle le secrétariat de son travail ou de l’école de son fils ; la secrétaire répond.",
+    "de": "Herr Nowak ruft im Sekretariat seiner Firma oder der Schule seines Sohnes an; die Sekretärin antwortet."
+  },
+  "coverageNotes": {
+    "en": "Giving your name on the phone (Hier ist), saying why you are calling (Ich möchte mich krankmelden), reporting your own illness (Ich bin krank und kann heute nicht kommen) and your child’s (Mein Sohn hat Fieber, Er bleibt zu Hause), and understanding the reply Gute Besserung! The model dialogue is a call to work, the exam dialogue a call to school.",
+    "fr": "Se présenter au téléphone (Hier ist), dire pourquoi on appelle (Ich möchte mich krankmelden), signaler sa propre maladie (Ich bin krank und kann heute nicht kommen) et celle de son enfant (Mein Sohn hat Fieber, Er bleibt zu Hause), comprendre la réponse Gute Besserung ! Le dialogue modèle est un appel au travail, celui de l’examen un appel à l’école.",
+    "de": "Sich am Telefon melden (Hier ist), den Grund des Anrufs nennen (Ich möchte mich krankmelden), die eigene Krankheit melden (Ich bin krank und kann heute nicht kommen) und die des Kindes (Mein Sohn hat Fieber, Er bleibt zu Hause), die Antwort Gute Besserung! verstehen. Der Modelldialog ist ein Anruf bei der Arbeit, der Prüfungsdialog ein Anruf in der Schule."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "anrufer",
+      "label": "der Anrufer",
+      "translation": { "en": "the caller", "fr": "l’homme qui appelle" }
+    },
+    {
+      "id": "sekretaerin",
+      "label": "die Sekretärin",
+      "translation": { "en": "the secretary", "fr": "la secrétaire" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "hier-ist",
+      "text": "Hier ist",
+      "openEnd": true,
+      "translations": { "en": ["This is"], "fr": ["Ici", "C’est"] },
+      "explanation": {
+        "en": "Says who is calling: Hier ist + your name. On the phone, the surname alone is common.",
+        "fr": "Pour dire qui appelle : Hier ist + ton nom. Au téléphone, le nom de famille seul est courant.",
+        "de": "So sagst du, wer anruft: Hier ist + dein Name. Am Telefon reicht oft der Nachname."
+      },
+      "example": {
+        "text": "Guten Tag, hier ist Nowak.",
+        "translation": { "en": "Hello, this is Nowak.", "fr": "Bonjour, ici Nowak." }
+      }
+    },
+    {
+      "id": "krankmelden",
+      "text": "Ich möchte mich krankmelden.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d like to call in sick."],
+        "fr": ["Je voudrais signaler que je suis malade."]
+      },
+      "explanation": {
+        "en": "Gives the reason for your call, politely. For a child, say: Ich möchte meinen Sohn krankmelden.",
+        "fr": "Donne poliment la raison de ton appel. Pour un enfant, dis : Ich möchte meinen Sohn krankmelden.",
+        "de": "So nennst du höflich den Grund für deinen Anruf. Für ein Kind sagst du: Ich möchte meinen Sohn krankmelden."
+      },
+      "example": {
+        "text": "Guten Morgen. Ich möchte mich krankmelden.",
+        "translation": {
+          "en": "Good morning. I’d like to call in sick.",
+          "fr": "Bonjour. Je voudrais signaler que je suis malade."
+        }
+      }
+    },
+    {
+      "id": "bin-krank",
+      "text": "Ich bin krank und kann heute nicht kommen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m ill and can’t come in today."],
+        "fr": ["Je suis malade et je ne peux pas venir aujourd’hui."]
+      },
+      "explanation": {
+        "en": "The key sentence of the call: the reason, then the result. After kann, the verb kommen goes to the end.",
+        "fr": "La phrase clé de l’appel : la raison, puis la conséquence. Après kann, le verbe kommen va à la fin.",
+        "de": "Der wichtigste Satz im Gespräch: erst der Grund, dann die Folge. Nach kann steht kommen am Ende."
+      },
+      "example": {
+        "text": "Guten Morgen, Frau Lange. Ich bin krank und kann heute nicht kommen.",
+        "translation": {
+          "en": "Good morning, Ms Lange. I’m ill and can’t come in today.",
+          "fr": "Bonjour, madame Lange. Je suis malade et je ne peux pas venir aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "mein-sohn",
+      "text": "Mein Sohn hat Fieber.",
+      "openEnd": false,
+      "translations": { "en": ["My son has a fever."], "fr": ["Mon fils a de la fièvre."] },
+      "explanation": {
+        "en": "Says what is wrong with your child. Fieber has no article here. For a daughter: Meine Tochter hat Fieber.",
+        "fr": "Dit ce qu’a ton enfant. Fieber est ici sans article. Pour une fille : Meine Tochter hat Fieber.",
+        "de": "So sagst du, was dein Kind hat. Fieber steht hier ohne Artikel. Bei einer Tochter: Meine Tochter hat Fieber."
+      },
+      "example": {
+        "text": "Mein Sohn hat Fieber. Er schläft noch.",
+        "translation": {
+          "en": "My son has a fever. He is still asleep.",
+          "fr": "Mon fils a de la fièvre. Il dort encore."
+        }
+      }
+    },
+    {
+      "id": "er-bleibt",
+      "text": "Er bleibt zu Hause.",
+      "openEnd": false,
+      "translations": { "en": ["He is staying at home."], "fr": ["Il reste à la maison."] },
+      "explanation": {
+        "en": "Says that your child is not coming. With bleiben, use zu Hause, not nach Hause.",
+        "fr": "Dit que ton enfant ne vient pas. Avec bleiben, on emploie zu Hause, pas nach Hause.",
+        "de": "So sagst du, dass dein Kind nicht kommt. Bei bleiben steht zu Hause, nicht nach Hause."
+      },
+      "example": {
+        "text": "Paul ist krank. Er bleibt zu Hause.",
+        "translation": {
+          "en": "Paul is ill. He is staying at home.",
+          "fr": "Paul est malade. Il reste à la maison."
+        }
+      }
+    },
+    {
+      "id": "gute-besserung",
+      "text": "Gute Besserung!",
+      "openEnd": false,
+      "translations": { "en": ["Get well soon!"], "fr": ["Bon rétablissement !"] },
+      "explanation": {
+        "en": "A kind wish to someone who is ill. It works in formal and informal situations.",
+        "fr": "Un souhait aimable pour une personne malade. Il convient avec du comme avec Sie.",
+        "de": "Ein freundlicher Wunsch für kranke Menschen. Er passt bei du und bei Sie."
+      },
+      "example": {
+        "text": "Auf Wiederhören, Herr Nowak. Gute Besserung!",
+        "translation": {
+          "en": "Goodbye, Mr Nowak. Get well soon!",
+          "fr": "Au revoir, monsieur Nowak. Bon rétablissement !"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "anruf",
+      "term": "Anruf",
+      "teachingForm": "der Anruf",
+      "translations": { "en": ["phone call"], "fr": ["appel téléphonique"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Anruf. The verb is anrufen.",
+        "fr": "Nom masculin : der Anruf. Le verbe est anrufen.",
+        "de": "Maskulines Nomen: der Anruf. Das Verb heißt anrufen."
+      },
+      "example": {
+        "text": "Danke für Ihren Anruf.",
+        "translation": { "en": "Thank you for your call.", "fr": "Merci pour votre appel." }
+      }
+    },
+    {
+      "id": "sekretariat",
+      "term": "Sekretariat",
+      "teachingForm": "das Sekretariat",
+      "translations": { "en": ["school office"], "fr": ["secrétariat"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Sekretariat. It is the office you phone at a school; some companies have one too.",
+        "fr": "Nom neutre : das Sekretariat. C’est le bureau que tu appelles dans une école ; certaines entreprises en ont un aussi.",
+        "de": "Neutrales Nomen: das Sekretariat. Dort rufst du in einer Schule an; auch manche Firmen haben eins."
+      },
+      "example": {
+        "text": "Das Sekretariat ist ab acht Uhr offen.",
+        "translation": {
+          "en": "The school office is open from eight o’clock.",
+          "fr": "Le secrétariat est ouvert à partir de huit heures."
+        }
+      }
+    },
+    {
+      "id": "klassenlehrerin",
+      "term": "Klassenlehrerin",
+      "teachingForm": "die Klassenlehrerin",
+      "translations": { "en": ["class teacher (woman)"], "fr": ["professeure principale"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Klassenlehrerin. A man is der Klassenlehrer.",
+        "fr": "Nom féminin : die Klassenlehrerin. Pour un homme : der Klassenlehrer.",
+        "de": "Feminines Nomen: die Klassenlehrerin. Ein Mann ist der Klassenlehrer."
+      },
+      "example": {
+        "text": "Die Klassenlehrerin von Paul heißt Frau Wolf.",
+        "translation": {
+          "en": "Paul’s class teacher is called Ms Wolf.",
+          "fr": "La professeure principale de Paul s’appelle Mme Wolf."
+        }
+      }
+    },
+    {
+      "id": "attest",
+      "term": "Attest",
+      "teachingForm": "das Attest",
+      "translations": { "en": ["doctor’s note"], "fr": ["certificat médical"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Attest. A doctor writes it to confirm that you are ill.",
+        "fr": "Nom neutre : das Attest. Le médecin l’écrit pour confirmer que tu es malade.",
+        "de": "Neutrales Nomen: das Attest. Der Arzt schreibt darin, dass du krank bist."
+      },
+      "example": {
+        "text": "Ich brauche ein Attest vom Arzt.",
+        "translation": {
+          "en": "I need a note from the doctor.",
+          "fr": "J’ai besoin d’un certificat du médecin."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

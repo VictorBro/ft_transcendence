@@ -1,0 +1,1431 @@
+{
+  "schemaVersion": 2,
+  "id": "de-describing-a-missing-word",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein fehlendes Wort umschreiben",
+  "objective": {
+    "en": "Say that you can’t think of a word, describe the thing and what it is for, and confirm the right word.",
+    "fr": "Dire qu’un mot t’échappe, décrire l’objet et son usage, et confirmer le bon mot.",
+    "de": "Sagen, dass dir ein Wort fehlt, das Ding und seine Funktion beschreiben und das richtige Wort bestätigen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:59:49.956Z",
+    "inputHashes": {
+      "outline": "28691be4fa681ccc5eb8340f0452bb0b7a43f5bf78c9459374e2548f87cf6c69",
+      "brief": "6725b5577d86ddf0fe5d6e46e936aed9d7fa63348a46d1ce0c00d1e23469046b"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["dose", "dosenoeffner", "korkenzieher", "sieb", "aufmachen"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "mir-faellt",
+                "wie-heisst-das",
+                "so-ein-ding",
+                "damit-macht-man",
+                "meinen-sie",
+                "genau-das"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "verkaeufer",
+                  "text": "Guten Tag. Kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Hello. Can I help you?",
+                    "fr": "Bonjour. Je peux vous aider ?"
+                  },
+                  "note": {
+                    "en": "A typical question in a shop, with the formal Ihnen.",
+                    "fr": "Une question typique dans un magasin, avec la forme polie Ihnen.",
+                    "de": "Eine typische Frage im Geschäft, mit dem formellen Ihnen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kundin",
+                  "text": "Ja, bitte. Ich suche etwas, aber mir fällt das Wort nicht ein.",
+                  "translation": {
+                    "en": "Yes, please. I’m looking for something, but I can’t think of the word.",
+                    "fr": "Oui, s’il vous plaît. Je cherche quelque chose, mais le mot ne me revient pas."
+                  },
+                  "note": {
+                    "en": "The verb is einfallen: ein goes to the end.",
+                    "fr": "Le verbe est einfallen : ein va à la fin.",
+                    "de": "Das Verb ist einfallen: ein steht am Ende."
+                  },
+                  "expressionIds": ["mir-faellt"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "verkaeufer",
+                  "text": "Kein Problem. Ist es für die Küche oder für das Bad?",
+                  "translation": {
+                    "en": "No problem. Is it for the kitchen or for the bathroom?",
+                    "fr": "Pas de problème. C’est pour la cuisine ou pour la salle de bains ?"
+                  },
+                  "note": {
+                    "en": "The shop assistant helps with a simple question.",
+                    "fr": "Le vendeur aide avec une question simple.",
+                    "de": "Der Verkäufer hilft mit einer einfachen Frage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kundin",
+                  "text": "Für die Küche. Das ist so ein Ding aus Metall.",
+                  "translation": {
+                    "en": "For the kitchen. It’s a sort of thing made of metal.",
+                    "fr": "Pour la cuisine. C’est une sorte de truc en métal."
+                  },
+                  "note": {
+                    "en": "So ein Ding replaces the missing word; aus Metall gives the material.",
+                    "fr": "So ein Ding remplace le mot qui manque ; aus Metall indique la matière.",
+                    "de": "So ein Ding ersetzt das fehlende Wort; aus Metall nennt das Material."
+                  },
+                  "expressionIds": ["so-ein-ding"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "verkaeufer",
+                  "text": "Und was macht man damit?",
+                  "translation": {
+                    "en": "And what do you do with it?",
+                    "fr": "Et qu’est-ce qu’on fait avec ?"
+                  },
+                  "note": {
+                    "en": "Damit means “with it”.",
+                    "fr": "Damit veut dire « avec ça ».",
+                    "de": "Damit heißt hier: mit dem Ding."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kundin",
+                  "text": "Damit macht man Dosen auf. Wie heißt das noch mal?",
+                  "translation": {
+                    "en": "You use it to open tins. What’s that called again?",
+                    "fr": "Ça sert à ouvrir les boîtes de conserve. Comment ça s’appelle, déjà ?"
+                  },
+                  "note": {
+                    "en": "First she says what it is for, then she asks for the word.",
+                    "fr": "Elle dit d’abord à quoi ça sert, puis elle demande le mot.",
+                    "de": "Erst sagt sie, was man damit macht, dann fragt sie nach dem Wort."
+                  },
+                  "expressionIds": ["damit-macht-man", "wie-heisst-das"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "verkaeufer",
+                  "text": "Meinen Sie einen Dosenöffner?",
+                  "translation": {
+                    "en": "Do you mean a tin opener?",
+                    "fr": "Vous voulez dire un ouvre-boîte ?"
+                  },
+                  "note": {
+                    "en": "Meinen takes the accusative: einen Dosenöffner.",
+                    "fr": "Meinen est suivi de l’accusatif : einen Dosenöffner.",
+                    "de": "Nach meinen steht der Akkusativ: einen Dosenöffner."
+                  },
+                  "expressionIds": ["meinen-sie"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kundin",
+                  "text": "Genau, das meine ich! Ein Dosenöffner!",
+                  "translation": {
+                    "en": "Exactly, that’s what I mean! A tin opener!",
+                    "fr": "Exactement, c’est ce que je veux dire ! Un ouvre-boîte !"
+                  },
+                  "note": {
+                    "en": "She confirms the word and repeats it: a good way to remember it.",
+                    "fr": "Elle confirme le mot et le répète : un bon moyen de le retenir.",
+                    "de": "Sie bestätigt das Wort und wiederholt es: So merkt man es sich gut."
+                  },
+                  "expressionIds": ["genau-das"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "verkaeufer",
+                  "text": "Die Dosenöffner liegen dort links, neben den Korkenziehern.",
+                  "translation": {
+                    "en": "The tin openers are over there on the left, next to the corkscrews.",
+                    "fr": "Les ouvre-boîtes sont là-bas à gauche, à côté des tire-bouchons."
+                  },
+                  "note": {
+                    "en": "The plural is die Dosenöffner, without an extra ending.",
+                    "fr": "Le pluriel est die Dosenöffner, sans terminaison en plus.",
+                    "de": "Der Plural ist die Dosenöffner, ohne extra Endung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kundin",
+                  "text": "Vielen Dank für Ihre Hilfe!",
+                  "translation": {
+                    "en": "Thank you very much for your help!",
+                    "fr": "Merci beaucoup pour votre aide !"
+                  },
+                  "note": {
+                    "en": "A polite way to thank someone, with the formal Ihre.",
+                    "fr": "Une façon polie de remercier, avec la forme polie Ihre.",
+                    "de": "So bedankt man sich höflich, mit dem formellen Ihre."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "mir-faellt",
+                  "answerExplanation": {
+                    "en": "Einfallen with mir: the word does not come to mind.",
+                    "fr": "Einfallen avec mir : le mot ne vient pas à l’esprit.",
+                    "de": "Einfallen mit mir: Das Wort kommt dir nicht in den Sinn."
+                  }
+                },
+                {
+                  "id": "wie-heisst-das",
+                  "answerExplanation": {
+                    "en": "A question about a name you used to know: noch mal means “again”.",
+                    "fr": "Une question sur un nom que tu connaissais : noch mal correspond à « déjà ».",
+                    "de": "Eine Frage nach einem Namen, den du eigentlich kennst."
+                  }
+                },
+                {
+                  "id": "so-ein-ding",
+                  "answerExplanation": {
+                    "en": "Ding means “thing”; so ein makes it vague.",
+                    "fr": "Ding veut dire « truc » ; so ein le rend vague.",
+                    "de": "Ding steht für das fehlende Wort; so ein macht es ungenau."
+                  }
+                },
+                {
+                  "id": "damit-macht-man",
+                  "answerExplanation": {
+                    "en": "Damit (with it) + macht man: what people use the thing for.",
+                    "fr": "Damit (avec ça) + macht man : à quoi sert l’objet.",
+                    "de": "Damit + macht man: Das ist die Funktion des Dings."
+                  }
+                },
+                {
+                  "id": "meinen-sie",
+                  "answerExplanation": {
+                    "en": "A formal question to suggest a word (Sie).",
+                    "fr": "Une question formelle pour proposer un mot (Sie).",
+                    "de": "Eine formelle Frage, um ein Wort vorzuschlagen (Sie)."
+                  }
+                },
+                {
+                  "id": "genau-das",
+                  "answerExplanation": {
+                    "en": "Genau means “exactly”: the word is right.",
+                    "fr": "Genau veut dire « exactement » : le mot est le bon.",
+                    "de": "Genau heißt: Das Wort ist richtig."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "dose",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Dose, plural die Dosen.",
+                    "fr": "Nom féminin : die Dose, pluriel die Dosen.",
+                    "de": "Feminines Nomen: die Dose, Plural die Dosen."
+                  }
+                },
+                {
+                  "id": "dosenoeffner",
+                  "answerExplanation": {
+                    "en": "Dosen + Öffner: it opens tins.",
+                    "fr": "Dosen + Öffner : il ouvre les boîtes de conserve.",
+                    "de": "Dosen + Öffner: Er öffnet Dosen."
+                  }
+                },
+                {
+                  "id": "korkenzieher",
+                  "answerExplanation": {
+                    "en": "Korken + Zieher: it pulls out the cork.",
+                    "fr": "Korken + Zieher : il tire le bouchon.",
+                    "de": "Korken + Zieher: Er zieht den Korken aus der Flasche."
+                  }
+                },
+                {
+                  "id": "sieb",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Sieb. It has holes for the water.",
+                    "fr": "Nom neutre : das Sieb. Elle a des trous pour l’eau.",
+                    "de": "Neutrales Nomen: das Sieb. Es hat Löcher für das Wasser."
+                  }
+                },
+                {
+                  "id": "aufmachen",
+                  "answerExplanation": {
+                    "en": "Separable verb: Ich mache die Dose auf.",
+                    "fr": "Verbe séparable : Ich mache die Dose auf.",
+                    "de": "Trennbares Verb: Ich mache die Dose auf."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["dose", "dosenoeffner", "korkenzieher", "sieb"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "mir-faellt",
+              "context": { "roleId": "verkaeufer", "text": "Guten Tag. Was suchen Sie?" },
+              "roleId": "kundin",
+              "before": "Hm, einen Moment.",
+              "after": "",
+              "choiceExpressionIds": ["genau-das", "mir-faellt", "so-ein-ding", "meinen-sie"],
+              "answerExplanation": {
+                "en": "She can’t name the thing, so she says that the word is missing.",
+                "fr": "Elle ne peut pas nommer l’objet, alors elle dit que le mot lui échappe.",
+                "de": "Sie kann das Ding nicht nennen, also sagt sie, dass ihr das Wort fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "so-ein-ding",
+              "context": { "roleId": "verkaeufer", "text": "Wie sieht es aus?" },
+              "roleId": "kundin",
+              "before": "",
+              "after": "mit vielen Löchern, für Nudeln.",
+              "choiceExpressionIds": ["damit-macht-man", "meinen-sie", "so-ein-ding", "mir-faellt"],
+              "answerExplanation": {
+                "en": "She describes the thing: so ein Ding + mit vielen Löchern.",
+                "fr": "Elle décrit l’objet : so ein Ding + mit vielen Löchern.",
+                "de": "Sie beschreibt das Ding: so ein Ding + mit vielen Löchern."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "damit-macht-man",
+              "context": { "roleId": "verkaeufer", "text": "Was macht man mit dem Ding?" },
+              "roleId": "kundin",
+              "before": "",
+              "after": "die Töpfe sauber.",
+              "choiceExpressionIds": ["damit-macht-man", "so-ein-ding", "genau-das", "meinen-sie"],
+              "answerExplanation": {
+                "en": "She says what it is for: Damit macht man … sauber.",
+                "fr": "Elle dit à quoi ça sert : Damit macht man … sauber.",
+                "de": "Sie nennt die Funktion: Damit macht man … sauber."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "meinen-sie",
+              "context": {
+                "roleId": "kundin",
+                "text": "Ich brauche so ein Ding für Weinflaschen."
+              },
+              "roleId": "verkaeufer",
+              "before": "Ach so!",
+              "after": "einen Korkenzieher?",
+              "choiceExpressionIds": ["so-ein-ding", "mir-faellt", "wie-heisst-das", "meinen-sie"],
+              "answerExplanation": {
+                "en": "The shop assistant suggests a word: Meinen Sie + accusative.",
+                "fr": "Le vendeur propose un mot : Meinen Sie + accusatif.",
+                "de": "Der Verkäufer schlägt ein Wort vor: Meinen Sie + Akkusativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "genau-das",
+              "context": { "roleId": "verkaeufer", "text": "Meinen Sie vielleicht ein Sieb?" },
+              "roleId": "kundin",
+              "before": "Ja!",
+              "after": "",
+              "choiceExpressionIds": ["mir-faellt", "genau-das", "meinen-sie", "wie-heisst-das"],
+              "answerExplanation": {
+                "en": "After Ja! she confirms that Sieb is the right word.",
+                "fr": "Après Ja!, elle confirme que Sieb est le bon mot.",
+                "de": "Nach Ja! bestätigt sie, dass Sieb das richtige Wort ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "wie-heisst-das",
+              "context": { "roleId": "verkaeufer", "text": "Suchen Sie ein Messer?" },
+              "roleId": "kundin",
+              "before": "Nein, kein Messer.",
+              "after": "",
+              "choiceExpressionIds": [
+                "genau-das",
+                "damit-macht-man",
+                "wie-heisst-das",
+                "meinen-sie"
+              ],
+              "answerExplanation": {
+                "en": "Messer is the wrong word, so she is still looking for the name.",
+                "fr": "Messer n’est pas le bon mot, elle cherche donc encore le nom.",
+                "de": "Messer ist das falsche Wort, sie sucht also noch den Namen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "mir-faellt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tut mir leid," },
+                { "tokenId": "t2", "text": "mir" },
+                { "tokenId": "t3", "text": "fällt" },
+                { "tokenId": "t4", "text": "das Wort nicht" },
+                { "tokenId": "t5", "text": "ein." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb fällt is in second position after mir, and ein goes to the end.",
+                "fr": "Le verbe fällt est en deuxième position après mir, et ein va à la fin.",
+                "de": "Das Verb fällt steht nach mir auf Position 2, und ein steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "wie-heisst-das",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung," },
+                { "tokenId": "t2", "text": "wie" },
+                { "tokenId": "t3", "text": "heißt" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "noch" },
+                { "tokenId": "t6", "text": "mal?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Question word, verb, subject, then noch mal at the end.",
+                "fr": "Mot interrogatif, verbe, sujet, puis noch mal à la fin.",
+                "de": "Fragewort, Verb, Subjekt, dann noch mal am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "so-ein-ding",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "so" },
+                { "tokenId": "t4", "text": "ein" },
+                { "tokenId": "t5", "text": "Ding" },
+                { "tokenId": "t6", "text": "für" },
+                { "tokenId": "t7", "text": "den Garten." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "So stands before ein Ding; the description für den Garten follows.",
+                "fr": "So se place avant ein Ding ; la description für den Garten suit.",
+                "de": "So steht vor ein Ding; danach kommt die Beschreibung für den Garten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "damit-macht-man",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Damit" },
+                { "tokenId": "t2", "text": "macht" },
+                { "tokenId": "t3", "text": "man" },
+                { "tokenId": "t4", "text": "die Fenster" },
+                { "tokenId": "t5", "text": "sauber." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After Damit comes the verb, then man; sauber goes to the end.",
+                "fr": "Après Damit vient le verbe, puis man ; sauber va à la fin.",
+                "de": "Nach Damit kommt das Verb, dann man; sauber steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "meinen-sie",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Meinen" },
+                { "tokenId": "t2", "text": "Sie vielleicht" },
+                { "tokenId": "t3", "text": "eine" },
+                { "tokenId": "t4", "text": "große" },
+                { "tokenId": "t5", "text": "Schere?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In this yes/no question the verb Meinen comes first.",
+                "fr": "Dans cette question fermée, le verbe Meinen vient en premier.",
+                "de": "In dieser Ja-Nein-Frage steht das Verb Meinen am Anfang."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "genau-das",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja," },
+                { "tokenId": "t2", "text": "genau," },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "meine" },
+                { "tokenId": "t5", "text": "ich!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Das comes first, so ich stands after the verb meine.",
+                "fr": "Das vient en premier, donc ich se place après le verbe meine.",
+                "de": "Das steht vorn, deshalb steht ich nach dem Verb meine."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "mir-faellt",
+              "context": { "roleId": "verkaeufer", "text": "Guten Tag. Was möchten Sie kaufen?" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Genau, das meine ich!" },
+                { "optionId": "o2", "text": "Oje, mir fällt das Wort nicht ein." },
+                { "optionId": "o3", "text": "Meinen Sie einen Korkenzieher?" },
+                { "optionId": "o4", "text": "Die Dosen stehen dort rechts." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She wants to buy something but can’t think of its name.",
+                "fr": "Elle veut acheter quelque chose, mais le nom ne lui revient pas.",
+                "de": "Sie möchte etwas kaufen, aber ihr fehlt das Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "wie-heisst-das",
+              "context": { "roleId": "verkaeufer", "text": "Suchen Sie eine Schere?" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Nein, genau, das meine ich!" },
+                { "optionId": "o2", "text": "Ja, damit macht man Suppe." },
+                { "optionId": "o3", "text": "Nein, meinen Sie eine Schere?" },
+                { "optionId": "o4", "text": "Nein, keine Schere. Wie heißt das noch mal?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Schere is not the right word, so she asks for the name.",
+                "fr": "Schere n’est pas le bon mot, alors elle demande le nom.",
+                "de": "Schere ist nicht das richtige Wort, also fragt sie nach dem Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "so-ein-ding",
+              "context": { "roleId": "verkaeufer", "text": "Können Sie es beschreiben?" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Ja. Das ist so ein Ding aus Holz." },
+                { "optionId": "o2", "text": "Ja. Meinen Sie ein Sieb?" },
+                { "optionId": "o3", "text": "Ja, ich helfe Ihnen gern." },
+                { "optionId": "o4", "text": "Ja, genau, das meine ich!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks for a description: she says what the thing is made of.",
+                "fr": "Il demande une description : elle dit en quelle matière est l’objet.",
+                "de": "Er bittet um eine Beschreibung: Sie nennt das Material."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "damit-macht-man",
+              "context": { "roleId": "verkaeufer", "text": "Wofür braucht man das?" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Das liegt dort links." },
+                { "optionId": "o2", "text": "Genau, das meine ich!" },
+                { "optionId": "o3", "text": "Damit macht man Flaschen auf." },
+                { "optionId": "o4", "text": "Das kostet acht Euro." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Wofür asks about the use: Damit macht man … answers it.",
+                "fr": "Wofür demande l’usage : Damit macht man … y répond.",
+                "de": "Wofür fragt nach der Funktion: Damit macht man … ist die Antwort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "meinen-sie",
+              "context": {
+                "roleId": "kundin",
+                "text": "Damit macht man Dosen auf. Wie heißt das?"
+              },
+              "roleId": "verkaeufer",
+              "options": [
+                { "optionId": "o1", "text": "Meinen Sie vielleicht ein Sieb?" },
+                { "optionId": "o2", "text": "Meinen Sie vielleicht einen Dosenöffner?" },
+                { "optionId": "o3", "text": "Das ist so ein Ding für den Garten." },
+                { "optionId": "o4", "text": "Meinen Sie vielleicht einen Korkenzieher?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "You open tins with a tin opener, not with a sieve or a corkscrew.",
+                "fr": "On ouvre une boîte de conserve avec un ouvre-boîte, pas avec une passoire ou un tire-bouchon.",
+                "de": "Dosen macht man mit einem Dosenöffner auf, nicht mit einem Sieb oder einem Korkenzieher."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "genau-das",
+              "context": { "roleId": "verkaeufer", "text": "Ach, Sie suchen einen Korkenzieher!" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Mir fällt das Wort nicht ein." },
+                { "optionId": "o2", "text": "Meinen Sie einen Korkenzieher?" },
+                { "optionId": "o3", "text": "Damit macht man Kaffee." },
+                { "optionId": "o4", "text": "Genau, das meine ich! Vielen Dank." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He has found the word: she confirms it and thanks him.",
+                "fr": "Il a trouvé le mot : elle le confirme et le remercie.",
+                "de": "Er hat das Wort gefunden: Sie bestätigt es und bedankt sich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-dose",
+              "wordId": "dose",
+              "prompt": { "en": "tin (of food)", "fr": "boîte de conserve" },
+              "accepted": {
+                "answers": [
+                  "die Dose",
+                  "die Konservendose",
+                  "die Büchse",
+                  "die Konservenbüchse",
+                  "die Konserve",
+                  "die Blechdose"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: die Dose.",
+                "fr": "Nom féminin : die Dose.",
+                "de": "Feminines Nomen: die Dose."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-dosenoeffner",
+              "wordId": "dosenoeffner",
+              "prompt": { "en": "tin opener", "fr": "ouvre-boîte" },
+              "accepted": { "answers": ["der Dosenöffner", "der Büchsenöffner"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Dosenöffner.",
+                "fr": "Nom masculin : der Dosenöffner.",
+                "de": "Maskulines Nomen: der Dosenöffner."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-korkenzieher",
+              "wordId": "korkenzieher",
+              "prompt": { "en": "corkscrew", "fr": "tire-bouchon" },
+              "accepted": { "answers": ["der Korkenzieher"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Korkenzieher.",
+                "fr": "Nom masculin : der Korkenzieher.",
+                "de": "Maskulines Nomen: der Korkenzieher."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sieb",
+              "wordId": "sieb",
+              "prompt": { "en": "sieve", "fr": "passoire" },
+              "accepted": { "answers": ["das Sieb", "das Küchensieb", "das Nudelsieb"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Sieb.",
+                "fr": "Nom neutre : das Sieb.",
+                "de": "Neutrales Nomen: das Sieb."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-aufmachen",
+              "wordId": "aufmachen",
+              "prompt": { "en": "to open", "fr": "ouvrir" },
+              "accepted": { "answers": ["aufmachen", "öffnen"] },
+              "answerExplanation": {
+                "en": "Aufmachen is the everyday verb; öffnen is also correct.",
+                "fr": "Aufmachen est le verbe courant ; öffnen est correct aussi.",
+                "de": "Aufmachen ist das Verb im Alltag; öffnen ist auch richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "mir-faellt",
+              "context": { "roleId": "verkaeufer", "text": "Was suchen Sie denn?" },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh nein, mir" },
+                { "tokenId": "t2", "text": "fällt" },
+                { "tokenId": "t3", "text": "das Wort nicht" },
+                { "tokenId": "t4", "text": "ein." },
+                { "tokenId": "t5", "text": "Oh nein, ich" },
+                { "tokenId": "t6", "text": "das Wort kein" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Einfallen takes the dative mir, and the negation here is nicht.",
+                "fr": "Einfallen demande le datif mir, et la négation est ici nicht.",
+                "de": "Einfallen steht mit dem Dativ mir, und die Verneinung ist hier nicht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "damit-macht-man",
+              "context": { "roleId": "verkaeufer", "text": "Und wofür brauchen Sie das Ding?" },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Damit" },
+                { "tokenId": "t2", "text": "macht" },
+                { "tokenId": "t3", "text": "man" },
+                { "tokenId": "t4", "text": "Gläser" },
+                { "tokenId": "t5", "text": "auf." },
+                { "tokenId": "t6", "text": "machen" },
+                { "tokenId": "t7", "text": "aus." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With man the verb is macht; aufmachen means “to open”, ausmachen “to switch off”.",
+                "fr": "Avec man, le verbe est macht ; aufmachen veut dire « ouvrir », ausmachen « éteindre ».",
+                "de": "Mit man heißt das Verb macht; aufmachen heißt öffnen, ausmachen heißt ausschalten."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "meinen-sie",
+              "context": {
+                "roleId": "kundin",
+                "text": "Das ist so ein Ding mit Löchern, für Spaghetti."
+              },
+              "roleId": "verkaeufer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Meinen" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "ein" },
+                { "tokenId": "t4", "text": "Sieb?" },
+                { "tokenId": "t5", "text": "einen" },
+                { "tokenId": "t6", "text": "Dose?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Sieb is neuter: ein Sieb in the accusative. Einen is masculine, and Dose would need eine.",
+                "fr": "Sieb est neutre : ein Sieb à l’accusatif. Einen est masculin, et Dose demanderait eine.",
+                "de": "Sieb ist neutral: ein Sieb im Akkusativ. Einen ist maskulin, und Dose braucht eine."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "genau-das",
+              "context": { "roleId": "verkaeufer", "text": "Ein Korkenzieher vielleicht?" },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Genau," },
+                { "tokenId": "t2", "text": "das" },
+                { "tokenId": "t3", "text": "meine" },
+                { "tokenId": "t4", "text": "ich!" },
+                { "tokenId": "t5", "text": "meinen" },
+                { "tokenId": "t6", "text": "mich!" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The subject is ich, so the verb is meine.",
+                "fr": "Le sujet est ich, donc le verbe est meine.",
+                "de": "Das Subjekt ist ich, deshalb heißt das Verb meine."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "verkaeufer",
+                  "before": "Guten Morgen! Was suchen Sie?",
+                  "translation": {
+                    "en": "Good morning! What are you looking for?",
+                    "fr": "Bonjour ! Qu’est-ce que vous cherchez ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kundin",
+                  "before": "Guten Morgen!",
+                  "translation": {
+                    "en": "Good morning! I can’t think of the word.",
+                    "fr": "Bonjour ! Le mot ne me revient pas."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "mir-faellt",
+                    "accepted": {
+                      "answers": [
+                        "Mir fällt das Wort nicht ein",
+                        "Das Wort fällt mir nicht ein",
+                        "Mir fällt das Wort gerade nicht ein",
+                        "Das Wort fällt mir gerade nicht ein",
+                        "Ich komme nicht auf das Wort",
+                        "Ich komme gerade nicht auf das Wort",
+                        "Mir fehlt das Wort",
+                        "Ich weiß das Wort nicht mehr"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The word is missing: Mir fällt das Wort nicht ein.",
+                      "fr": "Le mot manque : Mir fällt das Wort nicht ein.",
+                      "de": "Das Wort fehlt ihr: Mir fällt das Wort nicht ein."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "verkaeufer",
+                  "before": "Kein Problem. Ist es groß oder klein?",
+                  "translation": {
+                    "en": "No problem. Is it big or small?",
+                    "fr": "Pas de problème. C’est grand ou petit ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kundin",
+                  "before": "Klein.",
+                  "translation": {
+                    "en": "Small. It’s a sort of thing made of wood and metal.",
+                    "fr": "Petit. C’est une sorte de truc en bois et en métal."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "so-ein-ding",
+                    "accepted": {
+                      "answers": [
+                        "Das ist so ein Ding",
+                        "Es ist so ein Ding",
+                        "Das ist so eine Art Ding",
+                        "Es ist so eine Art Ding",
+                        "Das ist eine Art Ding",
+                        "Es ist eine Art Ding"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She describes the thing: Das ist so ein Ding + aus …",
+                      "fr": "Elle décrit l’objet : Das ist so ein Ding + aus …",
+                      "de": "Sie beschreibt das Ding: Das ist so ein Ding + aus …"
+                    }
+                  },
+                  "after": "aus Holz und Metall."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "verkaeufer",
+                  "before": "Und was kann man damit machen?",
+                  "translation": {
+                    "en": "And what can you do with it?",
+                    "fr": "Et qu’est-ce qu’on peut faire avec ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kundin",
+                  "before": "",
+                  "translation": {
+                    "en": "You use it to open wine bottles.",
+                    "fr": "Ça sert à ouvrir les bouteilles de vin."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "damit-macht-man",
+                    "accepted": {
+                      "answers": [
+                        "Damit macht man",
+                        "Man macht damit",
+                        "Mit dem Ding macht man",
+                        "Damit bekommt man",
+                        "Damit kriegt man"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She says what it is for: Damit macht man … auf.",
+                      "fr": "Elle dit à quoi ça sert : Damit macht man … auf.",
+                      "de": "Sie nennt die Funktion: Damit macht man … auf."
+                    }
+                  },
+                  "after": "Weinflaschen auf."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "verkaeufer",
+                  "before": "Aha!",
+                  "translation": {
+                    "en": "Aha! Do you mean this one here?",
+                    "fr": "Ah ! Vous voulez dire ça, là ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "meinen-sie",
+                    "accepted": { "answers": ["Meinen Sie", "Sie meinen"] },
+                    "answerExplanation": {
+                      "en": "He shows her the thing and checks: Meinen Sie …?",
+                      "fr": "Il lui montre l’objet et vérifie : Meinen Sie …?",
+                      "de": "Er zeigt ihr das Ding und fragt nach: Meinen Sie …?"
+                    }
+                  },
+                  "after": "das hier?"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kundin",
+                  "before": "Ja, super!",
+                  "translation": {
+                    "en": "Yes, great! Exactly, that’s what I mean!",
+                    "fr": "Oui, super ! Exactement, c’est ce que je veux dire !"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "genau-das",
+                    "accepted": { "answers": ["Genau, das meine ich", "Genau das meine ich"] },
+                    "answerExplanation": {
+                      "en": "She confirms: Genau, das meine ich!",
+                      "fr": "Elle confirme : Genau, das meine ich!",
+                      "de": "Sie bestätigt: Genau, das meine ich!"
+                    }
+                  },
+                  "after": "!"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "verkaeufer",
+                  "before": "Das kostet zwölf Euro.",
+                  "translation": {
+                    "en": "That costs twelve euros.",
+                    "fr": "Ça coûte douze euros."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kundin",
+                  "before": "Gut. Und",
+                  "translation": {
+                    "en": "Good. And what’s that called again?",
+                    "fr": "Bien. Et comment ça s’appelle, déjà ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "wie-heisst-das",
+                    "accepted": {
+                      "answers": [
+                        "wie heißt das noch mal",
+                        "wie heißt das nochmal",
+                        "wie heißt das noch einmal",
+                        "wie heißt das noch",
+                        "wie heißt das Ding noch mal",
+                        "wie hieß das noch mal",
+                        "wie nennt man das noch mal",
+                        "wie heißt es noch mal"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She still wants to know the word: wie heißt das noch mal?",
+                      "fr": "Elle veut encore savoir le mot : wie heißt das noch mal?",
+                      "de": "Sie möchte das Wort noch wissen: wie heißt das noch mal?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "verkaeufer",
+                  "before": "Das ist ein Korkenzieher.",
+                  "translation": { "en": "That’s a corkscrew.", "fr": "C’est un tire-bouchon." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "kundin",
+                  "before": "Danke, jetzt vergesse ich das Wort nicht mehr!",
+                  "translation": {
+                    "en": "Thank you, now I won’t forget the word again!",
+                    "fr": "Merci, maintenant je n’oublierai plus le mot !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "id": "de-focus-particles",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Sogar, selbst, ausgerechnet: Fokuspartikeln",
+  "objective": {
+    "en": "Place focus particles such as nur, auch, sogar, selbst and ausgerechnet before the part of the sentence they highlight, and see how their position changes the meaning.",
+    "fr": "Placer les particules de focalisation nur, auch, sogar, selbst et ausgerechnet devant l’élément visé et voir comment leur place change le sens.",
+    "de": "Fokuspartikeln wie nur, auch, sogar, selbst und ausgerechnet vor das gemeinte Satzglied stellen und erkennen, wie die Stellung die Bedeutung ändert."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:08:23.746Z",
+    "inputHashes": { "outline": "5124de14a98cf840deddf25cfd7374ea3c048f10dd0652e59e18e840faf44e1b" }
+  },
+  "kind": "grammar",
+  "topic": "adverbs",
+  "scopeBoundaries": {
+    "en": "Covers the position and meaning of nur, auch, sogar, selbst and ausgerechnet. Excludes modal particles, selbst wenn, and nicht einmal.",
+    "fr": "Couvre la place et le sens de nur, auch, sogar, selbst et ausgerechnet. Exclut les particules modales, selbst wenn et nicht einmal.",
+    "de": "Behandelt Stellung und Bedeutung von nur, auch, sogar, selbst und ausgerechnet. Ausgeschlossen sind Modalpartikeln, selbst wenn und nicht einmal."
+  },
+  "prerequisites": [
+    {
+      "en": "Verb in second position and inversion",
+      "fr": "Le verbe en deuxième position et l’inversion",
+      "de": "Verb auf Position 2 und Inversion"
+    },
+    {
+      "en": "Order of elements in the middle field",
+      "fr": "L’ordre des éléments dans le champ central",
+      "de": "Reihenfolge der Satzglieder im Mittelfeld"
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-stellung",
+      "summary": {
+        "en": "A focus particle normally stands directly before the element it highlights; moving it changes the meaning.",
+        "fr": "La particule se place normalement juste devant l’élément qu’elle met en relief ; la déplacer change le sens.",
+        "de": "Die Fokuspartikel steht in der Regel direkt vor dem Satzglied, das sie hervorhebt; eine andere Stellung ändert die Bedeutung."
+      }
+    },
+    {
+      "id": "r-nur-auch",
+      "summary": {
+        "en": "nur excludes everything else; auch adds something.",
+        "fr": "nur exclut tout le reste ; auch ajoute quelque chose.",
+        "de": "nur schließt alles andere aus; auch fügt etwas hinzu."
+      }
+    },
+    {
+      "id": "r-sogar-selbst",
+      "summary": {
+        "en": "sogar and selbst before an element mark a surprising case; selbst after a noun or pronoun means in person or without help.",
+        "fr": "sogar et selbst devant un élément marquent un cas surprenant ; selbst après un nom ou un pronom signifie en personne ou sans aide.",
+        "de": "sogar und selbst vor einem Satzglied markieren einen überraschenden Fall; selbst hinter Nomen oder Pronomen heißt persönlich oder ohne Hilfe."
+      }
+    },
+    {
+      "id": "r-ausgerechnet",
+      "summary": {
+        "en": "ausgerechnet singles out the person, thing or time that is least expected or least suitable.",
+        "fr": "ausgerechnet désigne précisément la personne, la chose ou le moment le plus inattendu ou le plus mal choisi.",
+        "de": "ausgerechnet greift genau die Person, die Sache oder den Zeitpunkt heraus, der am wenigsten erwartet wird oder passt."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "b-stellung",
+      "title": {
+        "en": "Position changes meaning: nur and auch",
+        "fr": "La place change le sens : nur et auch",
+        "de": "Stellung ändert Bedeutung: nur und auch"
+      },
+      "ruleIds": ["r-stellung", "r-nur-auch"],
+      "explanationPlan": {
+        "en": "Contrast three positions of nur in the same sentence. Then show auch, the particle and its element together in position 1, and the particle before a preposition.",
+        "fr": "Comparer trois places de nur dans la même phrase. Montrer ensuite auch, la particule et son élément ensemble en position 1, et la particule devant une préposition.",
+        "de": "Drei Stellungen von nur im selben Satz vergleichen. Dann auch zeigen, Partikel und Satzglied zusammen auf Position 1 sowie die Partikel vor einer Präposition."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Nur ich habe ihn gesehen.",
+          "translation": {
+            "en": "I was the only one who saw him.",
+            "fr": "Il n’y a que moi qui l’aie vu."
+          }
+        },
+        {
+          "text": "Ich habe nur ihn gesehen.",
+          "translation": { "en": "He was the only one I saw.", "fr": "Je n’ai vu que lui." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The particle and its element count as one unit: the verb follows them directly.",
+          "fr": "La particule et son élément forment un tout : le verbe les suit directement.",
+          "de": "Partikel und Satzglied zählen als eine Einheit: Das Verb folgt direkt danach."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-stellung-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["r-stellung", "r-nur-auch"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-stellung-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["r-stellung", "r-nur-auch"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "b-sogar-selbst",
+      "title": {
+        "en": "The surprising case: sogar and selbst",
+        "fr": "Le cas surprenant : sogar et selbst",
+        "de": "Der überraschende Fall: sogar und selbst"
+      },
+      "ruleIds": ["r-sogar-selbst"],
+      "explanationPlan": {
+        "en": "Show that sogar and selbst mean the same before a noun phrase, and that selbst after a noun or pronoun means in person or without help. Point out sogar before a verb.",
+        "fr": "Montrer que sogar et selbst ont le même sens devant un groupe nominal et que selbst placé après signifie en personne ou sans aide. Signaler sogar devant un verbe.",
+        "de": "Zeigen, dass sogar und selbst vor einer Nominalgruppe gleichbedeutend sind und nachgestelltes selbst persönlich oder ohne Hilfe heißt. Auf sogar vor dem Verb hinweisen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Selbst der Chef hat gelacht.",
+          "translation": { "en": "Even the boss laughed.", "fr": "Même le chef a ri." }
+        },
+        {
+          "text": "Der Chef selbst hat gekocht.",
+          "translation": { "en": "The boss himself cooked.", "fr": "Le chef lui-même a cuisiné." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not confuse selbst der Chef (even the boss) with der Chef selbst (the boss himself).",
+          "fr": "Ne confonds pas selbst der Chef (même le chef) et der Chef selbst (le chef lui-même).",
+          "de": "Verwechsle nicht selbst der Chef (sogar der Chef) mit der Chef selbst (der Chef persönlich)."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-selbst-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["r-sogar-selbst"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-selbst-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["r-sogar-selbst"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "b-ausgerechnet",
+      "title": {
+        "en": "Of all things: ausgerechnet",
+        "fr": "Justement celui-là : ausgerechnet",
+        "de": "Genau das Unpassende: ausgerechnet"
+      },
+      "ruleIds": ["r-ausgerechnet", "r-sogar-selbst"],
+      "explanationPlan": {
+        "en": "Explain ausgerechnet as singling out the least expected or least suitable case, often annoyed or ironic. Contrast it with sogar, which adds a surprising case to others.",
+        "fr": "Expliquer qu’ausgerechnet désigne le cas le plus inattendu ou le plus mal choisi, souvent avec agacement ou ironie. L’opposer à sogar, qui ajoute un cas surprenant à d’autres.",
+        "de": "ausgerechnet als Herausgreifen des unerwartetsten oder unpassendsten Falls erklären, oft verärgert oder ironisch. Mit sogar vergleichen, das einen überraschenden Fall zu anderen hinzufügt."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ausgerechnet heute streikt die Bahn.",
+          "translation": {
+            "en": "Today of all days the trains are on strike.",
+            "fr": "Il faut que les trains soient en grève justement aujourd’hui."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Sogar Ben implies that others did it too; ausgerechnet Ben says nothing about others.",
+          "fr": "Sogar Ben laisse entendre que d’autres l’ont fait aussi ; ausgerechnet Ben ne dit rien des autres.",
+          "de": "Sogar Ben setzt voraus, dass es auch andere taten; ausgerechnet Ben sagt nichts über andere."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-ausg-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["r-ausgerechnet"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-ausg-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["r-ausgerechnet", "r-sogar-selbst"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-partikel",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["r-nur-auch", "r-sogar-selbst", "r-ausgerechnet"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-bezug",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["r-stellung", "r-sogar-selbst"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-satz",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["r-stellung", "r-nur-auch", "r-sogar-selbst", "r-ausgerechnet"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

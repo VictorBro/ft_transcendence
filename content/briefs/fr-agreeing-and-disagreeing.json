@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-agreeing-and-disagreeing",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Être d’accord ou pas",
+  "objective": {
+    "en": "Say whether you agree or disagree with a friend, and react to their opinion.",
+    "fr": "Dire à un ami si tu es d’accord ou non, et réagir à son avis.",
+    "de": "Einem Freund sagen, ob du seiner Meinung bist oder nicht, und auf seine Meinung reagieren."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:54:52.773Z",
+    "inputHashes": { "outline": "ed34b44bea29a1d8a7e2e43cd20a631ab5331fdfd347e1bb55a8f77543f4ab3e" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Two friends, Léa and Hugo, leave a concert and compare their opinions.",
+    "fr": "Deux amis, Léa et Hugo, sortent d’un concert et comparent leurs avis.",
+    "de": "Zwei Freunde, Léa und Hugo, kommen aus einem Konzert und vergleichen ihre Meinungen."
+  },
+  "coverageNotes": {
+    "en": "Agreeing (Je suis d’accord avec toi, Tu as raison), agreeing in part (C’est vrai, mais…, Ça dépend), disagreeing (Moi, je ne trouve pas, Je ne suis pas d’accord, Pas du tout !). The topics are concerts, films, books and outings.",
+    "fr": "Être d’accord (Je suis d’accord avec toi, Tu as raison), être d’accord en partie (C’est vrai, mais…, Ça dépend), ne pas être d’accord (Moi, je ne trouve pas, Je ne suis pas d’accord, Pas du tout !). Les sujets sont les concerts, les films, les livres et les sorties.",
+    "de": "Zustimmen (Je suis d’accord avec toi, Tu as raison), teilweise zustimmen (C’est vrai, mais…, Ça dépend), widersprechen (Moi, je ne trouve pas, Je ne suis pas d’accord, Pas du tout !). Die Themen sind Konzerte, Filme, Bücher und Freizeit."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "lea", "label": "Léa", "translation": { "en": "Léa", "de": "Léa" } },
+    { "id": "hugo", "label": "Hugo", "translation": { "en": "Hugo", "de": "Hugo" } }
+  ],
+  "expressions": [
+    {
+      "id": "je-suis-daccord",
+      "text": "Je suis d’accord avec toi.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I agree with you."],
+        "de": ["Ich bin deiner Meinung.", "Ich stimme dir zu."]
+      },
+      "explanation": {
+        "en": "Says you share the other person’s opinion. With a friend: avec toi; formal: avec vous.",
+        "fr": "Pour dire que tu as le même avis que l’autre. Avec un ami : avec toi ; formel : avec vous.",
+        "de": "Damit sagst du, dass du die Meinung des anderen teilst. Unter Freunden: avec toi; formell: avec vous."
+      },
+      "example": {
+        "text": "Je suis d’accord avec toi, ce livre est super.",
+        "translation": {
+          "en": "I agree with you, this book is great.",
+          "de": "Ich bin deiner Meinung, dieses Buch ist super."
+        }
+      }
+    },
+    {
+      "id": "tu-as-raison",
+      "text": "Tu as raison.",
+      "openEnd": false,
+      "translations": { "en": ["You’re right."], "de": ["Du hast recht."] },
+      "explanation": {
+        "en": "Accepts what a friend has just said. French uses avoir here: tu as raison. Formal: vous avez raison.",
+        "fr": "Pour accepter ce qu’un ami vient de dire. On emploie avoir : tu as raison. Formel : vous avez raison.",
+        "de": "Damit gibst du einem Freund recht. Wie im Deutschen steht hier avoir (haben): tu as raison. Formell: vous avez raison."
+      },
+      "example": {
+        "text": "Tu as raison, il fait trop froid pour sortir.",
+        "translation": {
+          "en": "You’re right, it’s too cold to go out.",
+          "de": "Du hast recht, es ist zu kalt, um rauszugehen."
+        }
+      }
+    },
+    {
+      "id": "cest-vrai-mais",
+      "text": "C’est vrai, mais",
+      "openEnd": true,
+      "translations": { "en": ["That’s true, but"], "de": ["Das stimmt, aber"] },
+      "explanation": {
+        "en": "You accept one point, then add a different idea after mais.",
+        "fr": "Tu acceptes une idée, puis tu en ajoutes une autre, différente, après mais.",
+        "de": "Du stimmst in einem Punkt zu und nennst nach mais einen anderen Gedanken."
+      },
+      "example": {
+        "text": "C’est vrai, mais c’est loin.",
+        "translation": {
+          "en": "That’s true, but it’s far away.",
+          "de": "Das stimmt, aber es ist weit weg."
+        }
+      }
+    },
+    {
+      "id": "ca-depend",
+      "text": "Ça dépend.",
+      "openEnd": false,
+      "translations": { "en": ["It depends."], "de": ["Das kommt darauf an."] },
+      "explanation": {
+        "en": "Neither yes nor no. To say what it depends on, add de + noun: Ça dépend du prix.",
+        "fr": "Ni oui ni non. Pour préciser, ajoute de + nom : Ça dépend du prix.",
+        "de": "Weder ja noch nein. Wovon es abhängt, sagst du mit de + Nomen: Ça dépend du prix."
+      },
+      "example": {
+        "text": "Ça dépend du temps.",
+        "translation": { "en": "It depends on the weather.", "de": "Das kommt auf das Wetter an." }
+      }
+    },
+    {
+      "id": "je-ne-trouve-pas",
+      "text": "Moi, je ne trouve pas.",
+      "openEnd": false,
+      "translations": { "en": ["I don’t think so."], "de": ["Das finde ich nicht."] },
+      "explanation": {
+        "en": "Gives the opposite opinion gently. Moi shows the contrast. You can add ça + adjective: je ne trouve pas ça beau.",
+        "fr": "Pour donner un avis contraire sans être dur. Moi marque le contraste. Tu peux ajouter ça + adjectif : je ne trouve pas ça beau.",
+        "de": "Damit widersprichst du freundlich. Moi betont den Gegensatz. Du kannst ça + Adjektiv ergänzen: je ne trouve pas ça beau."
+      },
+      "example": {
+        "text": "C’est beau ? Moi, je ne trouve pas.",
+        "translation": {
+          "en": "It’s beautiful? I don’t think so.",
+          "de": "Das ist schön? Das finde ich nicht."
+        }
+      }
+    },
+    {
+      "id": "je-ne-suis-pas-daccord",
+      "text": "Je ne suis pas d’accord.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I don’t agree.", "I disagree."],
+        "de": ["Ich bin anderer Meinung.", "Ich bin nicht einverstanden."]
+      },
+      "explanation": {
+        "en": "Says clearly that you disagree. It is polite to give your reason afterwards.",
+        "fr": "Pour dire clairement que tu as un autre avis. Il est poli de donner ensuite ta raison.",
+        "de": "Damit sagst du klar, dass du anderer Meinung bist. Es ist höflich, danach den Grund zu nennen."
+      },
+      "example": {
+        "text": "Je ne suis pas d’accord, ce film est très bien.",
+        "translation": {
+          "en": "I don’t agree, this film is very good.",
+          "de": "Ich bin anderer Meinung, dieser Film ist sehr gut."
+        }
+      }
+    },
+    {
+      "id": "pas-du-tout",
+      "text": "Pas du tout !",
+      "openEnd": false,
+      "translations": { "en": ["Not at all!"], "de": ["Überhaupt nicht!", "Gar nicht!"] },
+      "explanation": {
+        "en": "A strong no. It is direct, so it suits a conversation between friends.",
+        "fr": "Un non très fort. C’est direct, donc bien adapté à une conversation entre amis.",
+        "de": "Ein starkes Nein. Es ist direkt und passt deshalb gut zu einem Gespräch unter Freunden."
+      },
+      "example": {
+        "text": "Difficile ? Pas du tout !",
+        "translation": { "en": "Difficult? Not at all!", "de": "Schwierig? Überhaupt nicht!" }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

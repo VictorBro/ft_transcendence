@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 2,
+  "id": "de-responding-to-regional-speech",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Semmel, heuer, Sackerl: auf regionale Sprache reagieren",
+  "objective": {
+    "en": "Understand regional expressions, ask about them in a friendly way and reply appropriately in standard German.",
+    "fr": "Comprendre des expressions régionales, demander des précisions avec amabilité et répondre de façon adaptée en allemand standard.",
+    "de": "Regionale Ausdrücke verstehen, freundlich nachfragen und passend auf Hochdeutsch antworten."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:25:42.530Z",
+    "inputHashes": { "outline": "d7b63da1f63431af59810061768a04b722d31d330b0bbc7d9ea416abe7d4e36f" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "A holidaymaker from Hamburg chats with the innkeeper of her guesthouse in Austria, who uses many regional expressions.",
+    "fr": "Une vacancière de Hambourg discute avec l’aubergiste de sa pension en Autriche, qui emploie beaucoup d’expressions régionales.",
+    "de": "Eine Urlauberin aus Hamburg unterhält sich mit dem Wirt ihrer Pension in Österreich, der viele regionale Ausdrücke verwendet."
+  },
+  "coverageNotes": {
+    "en": "Checking a meaning (Meinen Sie mit …, heißt also …), admitting that a word is unknown (ist mir neu), asking further (Darf ich da kurz nachhaken?), comparing usage (Bei uns sagt man dazu …), and settling which variety each person speaks (einhören, weiter Dialekt, lieber auf Hochdeutsch). The words are common in Austria, some also in Bavaria.",
+    "fr": "Vérifier un sens (Meinen Sie mit …, heißt also …), avouer qu’un mot est inconnu (ist mir neu), demander des précisions (Darf ich da kurz nachhaken?), comparer les usages (Bei uns sagt man dazu …) et convenir de la variété que chacun parle (einhören, weiter Dialekt, lieber auf Hochdeutsch). Les mots sont courants en Autriche, certains aussi en Bavière.",
+    "de": "Eine Bedeutung prüfen (Meinen Sie mit …, heißt also …), zugeben, dass ein Wort unbekannt ist (ist mir neu), nachfragen (Darf ich da kurz nachhaken?), den Gebrauch vergleichen (Bei uns sagt man dazu …) und klären, wer wie spricht (einhören, weiter Dialekt, lieber auf Hochdeutsch). Die Wörter sind in Österreich üblich, einige auch in Bayern."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "wirt",
+      "label": "der Wirt",
+      "translation": { "en": "the innkeeper", "fr": "l’aubergiste" }
+    },
+    {
+      "id": "urlauberin",
+      "label": "die Urlauberin",
+      "translation": { "en": "the holidaymaker", "fr": "la vacancière" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "meinen-sie-mit",
+      "text": "Meinen Sie mit",
+      "openEnd": true,
+      "translations": { "en": ["By … do you mean"], "fr": ["Par …, voulez-vous dire"] },
+      "explanation": {
+        "en": "Checks a regional word politely (Sie): Meinen Sie mit + the regional word + the word you know.",
+        "fr": "Pour vérifier poliment un mot régional (Sie) : Meinen Sie mit + le mot régional + le mot que tu connais.",
+        "de": "Damit prüfst du höflich ein regionales Wort (Sie): Meinen Sie mit + regionales Wort + das Wort, das du kennst."
+      },
+      "example": {
+        "text": "Meinen Sie mit Semmel ein Brötchen?",
+        "translation": {
+          "en": "By Semmel, do you mean a bread roll?",
+          "fr": "Par Semmel, voulez-vous dire un petit pain ?"
+        }
+      }
+    },
+    {
+      "id": "heisst-also",
+      "text": "heißt also",
+      "openEnd": true,
+      "translations": { "en": ["so … means"], "fr": ["… veut donc dire"] },
+      "explanation": {
+        "en": "States your conclusion and invites confirmation. The regional word comes first; oder? or nicht wahr? often follows at the end.",
+        "fr": "Pour énoncer ta conclusion et la faire confirmer. Le mot régional vient en premier ; oder? ou nicht wahr? suit souvent à la fin.",
+        "de": "Damit nennst du deine Schlussfolgerung und lässt sie bestätigen. Das regionale Wort steht vorn; am Ende folgt oft oder? oder nicht wahr?"
+      },
+      "example": {
+        "text": "Heuer heißt also dieses Jahr, oder?",
+        "translation": {
+          "en": "So heuer means this year, right?",
+          "fr": "Heuer veut donc dire cette année, non ?"
+        }
+      }
+    },
+    {
+      "id": "ist-mir-neu",
+      "text": "ist mir neu",
+      "openEnd": false,
+      "translations": { "en": ["is new to me"], "fr": ["est nouveau pour moi"] },
+      "explanation": {
+        "en": "Admits without embarrassment that you do not know a word. It sounds interested rather than critical.",
+        "fr": "Pour avouer sans gêne que tu ne connais pas un mot. Le ton est curieux plutôt que critique.",
+        "de": "Damit gibst du ohne Verlegenheit zu, dass du ein Wort nicht kennst. Das klingt eher interessiert als kritisch."
+      },
+      "example": {
+        "text": "Das Wort Marille ist mir neu.",
+        "translation": {
+          "en": "The word Marille is new to me.",
+          "fr": "Le mot Marille est nouveau pour moi."
+        }
+      }
+    },
+    {
+      "id": "bei-uns",
+      "text": "Bei uns sagt man dazu",
+      "openEnd": true,
+      "translations": {
+        "en": ["Where I come from, we call it"],
+        "fr": ["Chez nous, on appelle ça"]
+      },
+      "explanation": {
+        "en": "Offers the word from your own region as an equal alternative, without correcting the other person.",
+        "fr": "Pour proposer le mot de ta région comme une variante équivalente, sans corriger l’autre personne.",
+        "de": "Damit nennst du das Wort aus deiner Region als gleichwertige Variante, ohne dein Gegenüber zu verbessern."
+      },
+      "example": {
+        "text": "Sie sagen Semmel? Bei uns sagt man dazu Brötchen.",
+        "translation": {
+          "en": "You say Semmel? Where I come from, we call it a Brötchen.",
+          "fr": "Vous dites Semmel ? Chez nous, on appelle ça un Brötchen."
+        }
+      }
+    },
+    {
+      "id": "nachhaken",
+      "text": "Darf ich da kurz nachhaken?",
+      "openEnd": false,
+      "translations": {
+        "en": ["May I just ask about that?"],
+        "fr": ["Puis-je vous demander une petite précision ?"]
+      },
+      "explanation": {
+        "en": "Interrupts politely to ask for more detail. Nachhaken means to follow up on a point.",
+        "fr": "Pour interrompre poliment et demander une précision. Nachhaken signifie revenir sur un point.",
+        "de": "Damit unterbrichst du höflich und bittest um Genaueres. Nachhaken bedeutet, bei einem Punkt noch einmal nachzufragen."
+      },
+      "example": {
+        "text": "Darf ich da kurz nachhaken? Was ist ein Sackerl?",
+        "translation": {
+          "en": "May I just ask about that? What is a Sackerl?",
+          "fr": "Puis-je vous demander une petite précision ? Qu’est-ce qu’un Sackerl ?"
+        }
+      }
+    },
+    {
+      "id": "einhoeren",
+      "text": "Ich muss mich erst einhören.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I need to get my ear in first."],
+        "fr": ["Il faut d’abord que mon oreille s’habitue."]
+      },
+      "explanation": {
+        "en": "Explains that you need time to get used to the sound. Sich einhören is reflexive and separable.",
+        "fr": "Pour expliquer qu’il te faut du temps pour t’habituer aux sonorités. Sich einhören est réfléchi et séparable.",
+        "de": "Damit erklärst du, dass du Zeit brauchst, um dich an den Klang zu gewöhnen. Sich einhören ist reflexiv und trennbar."
+      },
+      "example": {
+        "text": "Ich muss mich erst einhören, ich bin gerade angekommen.",
+        "translation": {
+          "en": "I need to get my ear in first, I’ve just arrived.",
+          "fr": "Il faut d’abord que mon oreille s’habitue, je viens d’arriver."
+        }
+      }
+    },
+    {
+      "id": "hochdeutsch",
+      "text": "Ich antworte lieber auf Hochdeutsch.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d rather answer in standard German."],
+        "fr": ["Je préfère répondre en allemand standard."]
+      },
+      "explanation": {
+        "en": "Says which variety you will use yourself. A short reason keeps it friendly, because imitated dialect can sound like mockery.",
+        "fr": "Pour dire quelle variété tu emploies toi-même. Une brève raison garde un ton aimable, car un dialecte imité peut passer pour une moquerie.",
+        "de": "Damit sagst du, wie du selbst sprichst. Eine kurze Begründung hält den Ton freundlich, denn nachgeahmter Dialekt kann wie Spott wirken."
+      },
+      "example": {
+        "text": "Ich verstehe Sie gut, aber ich antworte lieber auf Hochdeutsch.",
+        "translation": {
+          "en": "I understand you well, but I’d rather answer in standard German.",
+          "fr": "Je vous comprends bien, mais je préfère répondre en allemand standard."
+        }
+      }
+    },
+    {
+      "id": "weiter-dialekt",
+      "text": "Sprechen Sie ruhig weiter Dialekt.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Do carry on speaking dialect."],
+        "fr": ["Continuez donc à parler en dialecte."]
+      },
+      "explanation": {
+        "en": "Encourages the other person to keep their own way of speaking (Sie). Here ruhig means feel free, not quietly.",
+        "fr": "Pour encourager l’autre à garder sa façon de parler (Sie). Ici, ruhig signifie sans hésiter, et non calmement.",
+        "de": "Damit ermunterst du dein Gegenüber, bei seiner Sprechweise zu bleiben (Sie). Ruhig heißt hier ohne Bedenken, nicht leise."
+      },
+      "example": {
+        "text": "Sprechen Sie ruhig weiter Dialekt, ich verstehe Sie gut.",
+        "translation": {
+          "en": "Do carry on speaking dialect, I understand you well.",
+          "fr": "Continuez donc à parler en dialecte, je vous comprends bien."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "semmel",
+      "term": "Semmel",
+      "teachingForm": "die Semmel",
+      "translations": { "en": ["bread roll"], "fr": ["petit pain"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, usual in Austria and Bavaria. In northern Germany people say das Brötchen.",
+        "fr": "Nom féminin, courant en Autriche et en Bavière. Dans le nord de l’Allemagne, on dit das Brötchen.",
+        "de": "Feminines Nomen, üblich in Österreich und Bayern. In Norddeutschland sagt man das Brötchen."
+      },
+      "example": {
+        "text": "Zum Frühstück esse ich eine Semmel mit Butter.",
+        "translation": {
+          "en": "For breakfast I have a bread roll with butter.",
+          "fr": "Au petit-déjeuner, je mange un petit pain avec du beurre."
+        }
+      }
+    },
+    {
+      "id": "heuer",
+      "term": "heuer",
+      "teachingForm": "heuer",
+      "translations": { "en": ["this year"], "fr": ["cette année"] },
+      "wordClass": "adverb",
+      "genders": [],
+      "explanation": {
+        "en": "Adverb, usual in Austria and southern Germany. It means dieses Jahr, not heute.",
+        "fr": "Adverbe, courant en Autriche et dans le sud de l’Allemagne. Il signifie dieses Jahr, et non heute.",
+        "de": "Adverb, üblich in Österreich und Süddeutschland. Es bedeutet dieses Jahr, nicht heute."
+      },
+      "example": {
+        "text": "Heuer war der Sommer sehr trocken.",
+        "translation": {
+          "en": "This year the summer was very dry.",
+          "fr": "Cette année, l’été a été très sec."
+        }
+      }
+    },
+    {
+      "id": "sackerl",
+      "term": "Sackerl",
+      "teachingForm": "das Sackerl",
+      "translations": { "en": ["(paper or plastic) bag"], "fr": ["sachet"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, Austrian. The diminutive ending -erl makes it neuter; in Germany die Tüte is common.",
+        "fr": "Nom neutre, autrichien. Le diminutif -erl le rend neutre ; en Allemagne, on dit couramment die Tüte.",
+        "de": "Neutrales Nomen, österreichisch. Die Verkleinerungsendung -erl macht es neutral; in Deutschland ist die Tüte üblich."
+      },
+      "example": {
+        "text": "Möchten Sie ein Sackerl für die Äpfel?",
+        "translation": {
+          "en": "Would you like a bag for the apples?",
+          "fr": "Voulez-vous un sachet pour les pommes ?"
+        }
+      }
+    },
+    {
+      "id": "marille",
+      "term": "Marille",
+      "teachingForm": "die Marille",
+      "translations": { "en": ["apricot"], "fr": ["abricot"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, usual in Austria. The common word in Germany is die Aprikose.",
+        "fr": "Nom féminin, courant en Autriche. Le mot courant en Allemagne est die Aprikose.",
+        "de": "Feminines Nomen, üblich in Österreich. In Deutschland ist die Aprikose das gängige Wort."
+      },
+      "example": {
+        "text": "Diese Marille ist noch nicht reif.",
+        "translation": {
+          "en": "This apricot isn’t ripe yet.",
+          "fr": "Cet abricot n’est pas encore mûr."
+        }
+      }
+    },
+    {
+      "id": "topfen",
+      "term": "Topfen",
+      "teachingForm": "der Topfen",
+      "translations": { "en": ["quark (soft curd cheese)"], "fr": ["fromage blanc (quark)"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, usual in Austria and Bavaria. The common word in much of Germany is der Quark.",
+        "fr": "Nom masculin, courant en Autriche et en Bavière. Dans une grande partie de l’Allemagne, on dit der Quark.",
+        "de": "Maskulines Nomen, üblich in Österreich und Bayern. In weiten Teilen Deutschlands sagt man der Quark."
+      },
+      "example": {
+        "text": "Für den Strudel brauchen wir frischen Topfen.",
+        "translation": {
+          "en": "For the strudel we need fresh quark.",
+          "fr": "Pour le strudel, il nous faut du fromage blanc frais."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

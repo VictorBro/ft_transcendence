@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-town-hall-notice",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire un avis de la mairie",
+  "objective": {
+    "en": "Read a notice from the town hall and say what changes, when and where, and what residents have to do.",
+    "fr": "Lire un avis de la mairie et dire ce qui change, quand et où, et ce que les habitants doivent faire.",
+    "de": "Eine Mitteilung des Rathauses lesen und sagen, was sich ändert, wann und wo, und was die Bewohner tun müssen."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:41:08.230Z",
+    "inputHashes": {
+      "outline": "47e3ed5eae00309f6fe4fc3a2a48b7a793fa0fdf7f78e833f167482cefe4dedc",
+      "brief": "691dfd67d1d2bd22456ac1335ee08d95cca6ca0f466a0cd08400a15138af3454"
+    }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "notice",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Avis aux habitants : travaux rue des Tilleuls",
+      "meta": ["Mairie de Valbourg", "Le 22 février"],
+      "paragraphs": [
+        "La rue des Tilleuls sera fermée aux voitures du lundi 8 au vendredi 12 mars, de 8 h à 17 h, en raison de travaux. Les piétons pourront passer sur le trottoir.",
+        "Stationnement : il sera interdit dans la rue pendant toute la semaine, jour et nuit. Les habitants doivent déplacer leur voiture avant le dimanche 7 mars à 20 h. Le parking de la piscine sera gratuit pendant les travaux.",
+        "Collecte des déchets : le camion ne pourra pas entrer dans la rue. Le mardi 9 mars, déposez vos poubelles avant 7 h au coin de la place du Marché.",
+        "Pour toute question, adressez-vous à l’accueil de la mairie, du lundi au vendredi, de 9 h à 12 h."
+      ],
+      "highlights": [
+        { "keywordId": "en-raison-de", "text": "en raison de" },
+        { "keywordId": "les-travaux", "text": "travaux" },
+        { "keywordId": "le-stationnement", "text": "Stationnement" },
+        { "keywordId": "un-habitant", "text": "habitants" },
+        { "keywordId": "deplacer", "text": "déplacer" },
+        { "keywordId": "la-collecte", "text": "Collecte" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Avis : fermeture de la bibliothèque",
+      "meta": ["Mairie de Valbourg", "Le 2 avril"],
+      "paragraphs": [
+        "La bibliothèque sera fermée du mardi 13 au samedi 24 avril, en raison de travaux de peinture.",
+        "Pendant cette période, vous pourrez emprunter des livres à l’école Jules-Ferry, le mercredi, de 14 h à 18 h.",
+        "Ne déposez pas vos livres devant la porte : gardez-les chez vous et rapportez-les à partir du mardi 27 avril, jour de la réouverture."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "les-travaux",
+                "en-raison-de",
+                "le-stationnement",
+                "deplacer",
+                "la-collecte",
+                "un-habitant"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "les-travaux",
+                "en-raison-de",
+                "le-stationnement",
+                "deplacer",
+                "la-collecte",
+                "un-habitant"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 110,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 90
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi la mairie écrit-elle cet avis ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour inviter les habitants à une fête de quartier" },
+                { "optionId": "o2", "text": "Pour informer les habitants avant des travaux" },
+                { "optionId": "o3", "text": "Pour annoncer l’ouverture d’une nouvelle piscine" },
+                { "optionId": "o4", "text": "Pour demander aux habitants leur avis sur le marché" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says it: Avis aux habitants : travaux rue des Tilleuls. Here, un avis is a notice, not an opinion.",
+                "fr": "Le titre le dit : Avis aux habitants : travaux rue des Tilleuls. Ici, un avis est une information officielle, pas une opinion.",
+                "de": "Der Titel sagt es: Avis aux habitants : travaux rue des Tilleuls. Hier ist un avis eine Mitteilung, keine Meinung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-change",
+              "question": "Qu’est-ce qui change dans la rue des Tilleuls du 8 au 12 mars ?",
+              "options": [
+                { "optionId": "o1", "text": "Les piétons ne peuvent plus passer." },
+                { "optionId": "o2", "text": "Le stationnement devient gratuit." },
+                {
+                  "optionId": "o3",
+                  "text": "Les voitures ne peuvent pas passer pendant la journée."
+                },
+                { "optionId": "o4", "text": "Le camion des déchets passe plus tôt dans la rue." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The street is fermée aux voitures from 8 h to 17 h. Pedestrians can use the pavement, and the lorry cannot enter the street.",
+                "fr": "La rue est fermée aux voitures de 8 h à 17 h. Les piétons peuvent passer sur le trottoir, et le camion ne peut pas entrer dans la rue.",
+                "de": "Die Straße ist von 8 bis 17 Uhr fermée aux voitures. Fußgänger können den Gehweg benutzen, und der Müllwagen kann nicht in die Straße fahren."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-deadline",
+              "question": "Quand faut-il déplacer sa voiture, au plus tard ?",
+              "options": [
+                { "optionId": "o1", "text": "Le dimanche 7 mars, avant 20 h" },
+                { "optionId": "o2", "text": "Le lundi 8 mars, avant 8 h" },
+                { "optionId": "o3", "text": "Le mardi 9 mars, avant 7 h" },
+                { "optionId": "o4", "text": "Le vendredi 12 mars, avant 17 h" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Residents must move their car avant le dimanche 7 mars à 20 h, the evening before the work starts. Tuesday 9 March is for the bins.",
+                "fr": "Il faut déplacer sa voiture avant le dimanche 7 mars à 20 h, la veille des travaux. Le mardi 9 mars, c’est pour les poubelles.",
+                "de": "Man muss das Auto avant le dimanche 7 mars à 20 h umparken, am Abend vor den Bauarbeiten. Am Dienstag, 9. März, geht es um die Mülltonnen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bins",
+              "question": "Où les habitants doivent-ils déposer leurs poubelles le 9 mars ?",
+              "options": [
+                { "optionId": "o1", "text": "Devant leur porte" },
+                { "optionId": "o2", "text": "Sur le parking de la piscine" },
+                { "optionId": "o3", "text": "Devant la mairie" },
+                { "optionId": "o4", "text": "Au coin de la place du Marché" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The lorry cannot enter the street, so the bins go au coin de la place du Marché. The swimming pool car park is for cars.",
+                "fr": "Le camion ne peut pas entrer dans la rue : on dépose les poubelles au coin de la place du Marché. Le parking de la piscine est pour les voitures.",
+                "de": "Der Müllwagen kann nicht in die Straße fahren, also kommen die Tonnen au coin de la place du Marché. Der Parkplatz am Schwimmbad ist für die Autos."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-night",
+              "statement": "Le mercredi 10 mars à 22 h, on peut se garer dans la rue des Tilleuls.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: parking is interdit jour et nuit all week, even when the street is open to cars in the evening.",
+                "fr": "Faux : le stationnement est interdit jour et nuit toute la semaine, même le soir, quand les voitures peuvent passer.",
+                "de": "Falsch: Das Parken ist die ganze Woche interdit jour et nuit, auch abends, wenn Autos durchfahren dürfen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Où déposer ses poubelles" },
+                { "pieceId": "p2", "text": "Quand déplacer sa voiture" },
+                { "pieceId": "p5", "text": "Où poser ses questions" },
+                { "pieceId": "p1", "text": "Les dates de fermeture de la rue" },
+                { "pieceId": "p3", "text": "Où se garer gratuitement" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The notice starts with the closure and its dates, then parking (move the car, free car park), then the bins, and ends with the town hall reception.",
+                "fr": "L’avis commence par la fermeture et ses dates, puis le stationnement (déplacer la voiture, parking gratuit), puis les poubelles, et finit par l’accueil de la mairie.",
+                "de": "Die Mitteilung beginnt mit der Sperrung und den Daten, dann kommt das Parken (Auto umparken, kostenloser Parkplatz), dann die Mülltonnen und am Ende der Empfang des Rathauses."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 147,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-why",
+              "question": "Pourquoi la bibliothèque est-elle fermée ?",
+              "options": [
+                { "optionId": "o1", "text": "À cause des vacances" },
+                { "optionId": "o2", "text": "À cause d’une fête à l’école" },
+                { "optionId": "o3", "text": "À cause de travaux de peinture" },
+                { "optionId": "o4", "text": "À cause d’une panne de chauffage" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The notice gives the reason: en raison de travaux de peinture.",
+                "fr": "L’avis donne la raison : en raison de travaux de peinture.",
+                "de": "Die Mitteilung nennt den Grund: en raison de travaux de peinture."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "Quel jour la bibliothèque ouvre-t-elle de nouveau ?",
+              "options": [
+                { "optionId": "o1", "text": "Le mardi 13 avril" },
+                { "optionId": "o2", "text": "Le mardi 27 avril" },
+                { "optionId": "o3", "text": "Le samedi 24 avril" },
+                { "optionId": "o4", "text": "Le vendredi 2 avril" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Mardi 27 avril is the jour de la réouverture. Saturday 24 April is the last day of the closure.",
+                "fr": "Le mardi 27 avril est le jour de la réouverture. Le samedi 24 avril est le dernier jour de fermeture.",
+                "de": "Mardi 27 avril ist der jour de la réouverture. Samstag, der 24. April, ist der letzte Tag der Schließung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-where",
+              "question": "Où peut-on emprunter des livres pendant la fermeture ?",
+              "options": [
+                { "optionId": "o1", "text": "À l’école Jules-Ferry" },
+                { "optionId": "o2", "text": "À l’accueil de la mairie" },
+                { "optionId": "o3", "text": "Devant la porte de la bibliothèque" },
+                { "optionId": "o4", "text": "À la piscine" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Vous pourrez emprunter des livres à l’école Jules-Ferry: the school replaces the library for a short time.",
+                "fr": "Vous pourrez emprunter des livres à l’école Jules-Ferry : l’école remplace la bibliothèque pendant quelques jours.",
+                "de": "Vous pourrez emprunter des livres à l’école Jules-Ferry: Die Schule ersetzt für kurze Zeit die Bibliothek."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-wednesday",
+              "statement": "Pendant la fermeture, on peut emprunter des livres le mercredi après-midi.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: le mercredi, de 14 h à 18 h, so in the afternoon.",
+                "fr": "Vrai : le mercredi, de 14 h à 18 h, donc l’après-midi.",
+                "de": "Richtig: le mercredi, de 14 h à 18 h, also am Nachmittag."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-do",
+              "question": "Que doivent faire les habitants qui ont des livres de la bibliothèque chez eux ?",
+              "options": [
+                { "optionId": "o1", "text": "Les déposer devant la porte" },
+                { "optionId": "o2", "text": "Les rapporter avant le 13 avril" },
+                { "optionId": "o3", "text": "Les donner à l’école" },
+                { "optionId": "o4", "text": "Les garder jusqu’à la réouverture" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Gardez-les chez vous et rapportez-les à partir du mardi 27 avril: keep them, then bring them back when the library reopens.",
+                "fr": "Gardez-les chez vous et rapportez-les à partir du mardi 27 avril : on les garde, puis on les rapporte après la fermeture.",
+                "de": "Gardez-les chez vous et rapportez-les à partir du mardi 27 avril: Man behält sie und bringt sie nach der Wiedereröffnung zurück."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

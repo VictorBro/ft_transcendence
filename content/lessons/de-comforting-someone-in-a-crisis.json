@@ -1,0 +1,1476 @@
+{
+  "schemaVersion": 2,
+  "id": "de-comforting-someone-in-a-crisis",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Jemandem nach einer schweren Diagnose beistehen",
+  "objective": {
+    "en": "Support someone after a serious diagnosis: be honest, allow every feeling, take away pressure and offer concrete help without empty phrases.",
+    "fr": "Soutenir quelqu’un après un diagnostic grave : être honnête, accueillir toutes les émotions, enlever la pression et proposer une aide concrète, sans formules creuses.",
+    "de": "Jemandem nach einer schweren Diagnose beistehen: ehrlich sein, alle Gefühle zulassen, Druck nehmen und konkrete Hilfe anbieten, ohne leere Floskeln."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:57:04.929Z",
+    "inputHashes": {
+      "outline": "db8ea3ab146da799169e6a86b78e5ad8c7eeb3f3ca0af20c9edfc2eceadd0d9f",
+      "brief": "e3ea74b2eefc31956f1b47facc395aa1455aed8f77a7790bcfa99dd88409ca00"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["floskel", "beistand", "schweigen", "behutsam"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "fehlen-worte",
+                "schoenreden",
+                "in-ordnung",
+                "nichts-entscheiden",
+                "waere-recht",
+                "fuer-dich-da"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "erkrankte",
+                  "text": "Jonas, der Befund ist da. Es ist Krebs.",
+                  "translation": {
+                    "en": "Jonas, the results are in. It’s cancer.",
+                    "fr": "Jonas, les résultats sont arrivés. C’est un cancer."
+                  },
+                  "note": {
+                    "en": "Miriam says it plainly; der Befund is the medical finding.",
+                    "fr": "Miriam le dit sans détour ; der Befund est le résultat médical.",
+                    "de": "Miriam sagt es ohne Umschweife; der Befund ist das medizinische Ergebnis."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "freund",
+                  "text": "Ach, Miriam. Mir fehlen die Worte. Magst du erzählen, was die Ärztin gesagt hat?",
+                  "translation": {
+                    "en": "Oh, Miriam. I’m lost for words. Do you feel like telling me what the doctor said?",
+                    "fr": "Oh, Miriam. Les mots me manquent. Tu as envie de me raconter ce que la médecin a dit ?"
+                  },
+                  "note": {
+                    "en": "Jonas admits he is speechless, then invites her to talk. Magst du …? leaves her free to refuse.",
+                    "fr": "Jonas avoue qu’il est sans voix, puis l’invite à parler. Magst du … ? la laisse libre de refuser.",
+                    "de": "Jonas gibt seine Sprachlosigkeit zu und lädt sie dann zum Reden ein. Magst du …? lässt ihr die Freiheit, Nein zu sagen."
+                  },
+                  "expressionIds": ["fehlen-worte"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "erkrankte",
+                  "text": "Ich habe kaum etwas behalten. Und sag jetzt bloß nicht, das wird schon wieder.",
+                  "translation": {
+                    "en": "I hardly took anything in. And don’t you dare tell me it’ll all be fine.",
+                    "fr": "Je n’ai presque rien retenu. Et surtout, ne me dis pas que ça va s’arranger."
+                  },
+                  "note": {
+                    "en": "Das wird schon wieder is a typical platitude; bloß makes the warning stronger.",
+                    "fr": "Das wird schon wieder est une formule creuse typique ; bloß renforce la mise en garde.",
+                    "de": "Das wird schon wieder ist eine typische Floskel; bloß verstärkt die Warnung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "freund",
+                  "text": "Nein. Ich will dir nichts schönreden. Das ist eine furchtbare Nachricht.",
+                  "translation": {
+                    "en": "No. I’m not going to sugar-coat anything for you. This is terrible news.",
+                    "fr": "Non. Je ne veux pas te dorer la pilule. C’est une nouvelle terrible."
+                  },
+                  "note": {
+                    "en": "He names how bad it is instead of playing it down.",
+                    "fr": "Il dit la gravité de la situation au lieu de la minimiser.",
+                    "de": "Er benennt, wie schlimm es ist, statt es herunterzuspielen."
+                  },
+                  "expressionIds": ["schoenreden"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "erkrankte",
+                  "text": "Weißt du, ich bin nicht nur traurig. Ich bin stinkwütend.",
+                  "translation": {
+                    "en": "You know, I’m not just sad. I’m absolutely furious.",
+                    "fr": "Tu sais, je ne suis pas seulement triste. Je suis folle de rage."
+                  },
+                  "note": {
+                    "en": "Stinkwütend is colloquial and much stronger than wütend.",
+                    "fr": "Stinkwütend est familier et bien plus fort que wütend.",
+                    "de": "Stinkwütend ist umgangssprachlich und viel stärker als wütend."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "freund",
+                  "text": "Es ist völlig in Ordnung, traurig und wütend zu sein. Vor mir musst du dich nicht zusammenreißen.",
+                  "translation": {
+                    "en": "It’s completely all right to be sad and angry. You don’t have to hold yourself together in front of me.",
+                    "fr": "C’est tout à fait légitime d’être triste et en colère. Devant moi, tu n’as pas besoin de te contenir."
+                  },
+                  "note": {
+                    "en": "He takes up her own feelings and does not judge them.",
+                    "fr": "Il reprend les émotions qu’elle a nommées, sans les juger.",
+                    "de": "Er greift ihre eigenen Gefühle auf, ohne sie zu bewerten."
+                  },
+                  "expressionIds": ["in-ordnung"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "erkrankte",
+                  "text": "Und dann soll ich auch noch zwischen zwei Therapien wählen.",
+                  "translation": {
+                    "en": "And on top of that I’m supposed to choose between two treatments.",
+                    "fr": "Et en plus, il faudrait que je choisisse entre deux traitements."
+                  },
+                  "note": {
+                    "en": "Auch noch shows that this is one burden too many.",
+                    "fr": "Auch noch montre que c’est un poids de trop.",
+                    "de": "Auch noch zeigt, dass ihr das zu viel wird."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "freund",
+                  "text": "Du musst jetzt gar nichts entscheiden. Heute Abend jedenfalls nicht.",
+                  "translation": {
+                    "en": "You don’t have to decide anything at all right now. Not this evening, anyway.",
+                    "fr": "Tu n’as absolument rien à décider maintenant. En tout cas pas ce soir."
+                  },
+                  "note": {
+                    "en": "He limits the promise to this evening, so it stays true.",
+                    "fr": "Il limite sa promesse à ce soir : elle reste ainsi vraie.",
+                    "de": "Er begrenzt die Aussage auf heute Abend, so bleibt sie wahr."
+                  },
+                  "expressionIds": ["nichts-entscheiden"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "erkrankte",
+                  "text": "Am Montag sitze ich dann wieder allein in diesem Sprechzimmer.",
+                  "translation": {
+                    "en": "Then on Monday I’ll be sitting alone in that consulting room again.",
+                    "fr": "Et lundi, je serai de nouveau seule dans ce cabinet."
+                  },
+                  "note": {
+                    "en": "She does not ask for help directly, but the hint is clear.",
+                    "fr": "Elle ne demande pas d’aide directement, mais l’allusion est claire.",
+                    "de": "Sie bittet nicht direkt um Hilfe, aber die Andeutung ist klar."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "freund",
+                  "text": "Wäre es dir recht, wenn ich mitkomme? Ich könnte mitschreiben.",
+                  "translation": {
+                    "en": "Would you be happy for me to come along? I could take notes.",
+                    "fr": "Est-ce que ça t’irait si je venais avec toi ? Je pourrais prendre des notes."
+                  },
+                  "note": {
+                    "en": "A concrete offer, put as a question: she decides.",
+                    "fr": "Une proposition concrète, sous forme de question : c’est elle qui décide.",
+                    "de": "Ein konkretes Angebot als Frage: Sie entscheidet."
+                  },
+                  "expressionIds": ["waere-recht"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "erkrankte",
+                  "text": "Das wäre eine Erleichterung. Aber heute will ich einfach nur hier sitzen und schweigen.",
+                  "translation": {
+                    "en": "That would be a relief. But today I just want to sit here and say nothing.",
+                    "fr": "Ce serait un soulagement. Mais aujourd’hui, je veux juste rester assise ici, sans parler."
+                  },
+                  "note": {
+                    "en": "She accepts the offer and says what she needs now.",
+                    "fr": "Elle accepte la proposition et dit ce dont elle a besoin maintenant.",
+                    "de": "Sie nimmt das Angebot an und sagt, was sie jetzt braucht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "freund",
+                  "text": "Dann schweigen wir. Ich bin für dich da.",
+                  "translation": {
+                    "en": "Then we’ll say nothing. I’m here for you.",
+                    "fr": "Alors ne disons rien. Je suis là pour toi."
+                  },
+                  "note": {
+                    "en": "He respects her wish and stays: this gives the sentence its weight.",
+                    "fr": "Il respecte son souhait et reste : c’est ce qui donne son poids à la phrase.",
+                    "de": "Er achtet ihren Wunsch und bleibt: Das gibt dem Satz Gewicht."
+                  },
+                  "expressionIds": ["fuer-dich-da"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "fehlen-worte",
+                  "answerExplanation": {
+                    "en": "Literally: the words are missing to me. The person is in the dative (mir).",
+                    "fr": "Même construction qu’en français : la personne est au datif (mir).",
+                    "de": "Die Person steht im Dativ (mir), die Worte sind das Subjekt."
+                  }
+                },
+                {
+                  "id": "schoenreden",
+                  "answerExplanation": {
+                    "en": "Schönreden: to make something bad sound better than it is.",
+                    "fr": "Schönreden : présenter une chose grave comme meilleure qu’elle ne l’est.",
+                    "de": "Schönreden: etwas Schlimmes besser darstellen, als es ist."
+                  }
+                },
+                {
+                  "id": "in-ordnung",
+                  "answerExplanation": {
+                    "en": "In Ordnung means all right; völlig strengthens it.",
+                    "fr": "In Ordnung exprime qu’une chose est acceptable ; völlig renforce.",
+                    "de": "In Ordnung heißt, dass etwas so sein darf; völlig verstärkt es."
+                  }
+                },
+                {
+                  "id": "nichts-entscheiden",
+                  "answerExplanation": {
+                    "en": "Gar nichts means nothing at all; entscheiden means to decide.",
+                    "fr": "Gar nichts signifie absolument rien ; entscheiden signifie décider.",
+                    "de": "Gar nichts ist stärker als nichts; es geht um Entscheidungen."
+                  }
+                },
+                {
+                  "id": "waere-recht",
+                  "answerExplanation": {
+                    "en": "Jemandem recht sein: to suit someone, to be fine with someone.",
+                    "fr": "Jemandem recht sein : convenir à quelqu’un.",
+                    "de": "Jemandem recht sein: für jemanden passend und angenehm sein."
+                  }
+                },
+                {
+                  "id": "fuer-dich-da",
+                  "answerExplanation": {
+                    "en": "Für jemanden da sein: to be there for someone.",
+                    "fr": "Für jemanden da sein : être là pour quelqu’un.",
+                    "de": "Für jemanden da sein: jemandem zur Seite stehen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "floskel",
+                  "answerExplanation": {
+                    "en": "Feminine noun: a set phrase that says little.",
+                    "fr": "Nom féminin : une formule figée qui ne dit pas grand-chose.",
+                    "de": "Feminines Nomen: eine feste Wendung, die wenig sagt."
+                  }
+                },
+                {
+                  "id": "beistand",
+                  "answerExplanation": {
+                    "en": "Masculine noun, related to jemandem beistehen.",
+                    "fr": "Nom masculin, de la famille de jemandem beistehen.",
+                    "de": "Maskulines Nomen, verwandt mit jemandem beistehen."
+                  }
+                },
+                {
+                  "id": "schweigen",
+                  "answerExplanation": {
+                    "en": "Neuter noun: the infinitive schweigen used as a noun.",
+                    "fr": "Nom neutre : l’infinitif schweigen employé comme nom.",
+                    "de": "Neutrales Nomen: der Infinitiv schweigen als Nomen."
+                  }
+                },
+                {
+                  "id": "behutsam",
+                  "answerExplanation": {
+                    "en": "Adjective: careful and considerate.",
+                    "fr": "Adjectif : prudent et plein d’égards.",
+                    "de": "Adjektiv: vorsichtig und rücksichtsvoll."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["floskel", "beistand", "schweigen"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "fehlen-worte",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Der Tumor ist bösartig. Ich weiß es selbst erst seit einer Stunde."
+              },
+              "roleId": "freund",
+              "before": "Ich suche nach einem passenden Satz und finde keinen.",
+              "after": "",
+              "choiceExpressionIds": [
+                "nichts-entscheiden",
+                "fehlen-worte",
+                "waere-recht",
+                "in-ordnung"
+              ],
+              "answerExplanation": {
+                "en": "He finds no fitting sentence: the words fail him.",
+                "fr": "Il ne trouve aucune phrase juste : les mots lui manquent.",
+                "de": "Er findet keinen passenden Satz: Ihm fehlen die Worte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "schoenreden",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Alle tun so, als hätte ich nur einen Schnupfen."
+              },
+              "roleId": "freund",
+              "before": "Von mir hörst du kein „Halb so wild“.",
+              "after": "",
+              "choiceExpressionIds": [
+                "in-ordnung",
+                "waere-recht",
+                "nichts-entscheiden",
+                "schoenreden"
+              ],
+              "answerExplanation": {
+                "en": "He refuses to play the illness down, so he won’t sugar-coat anything.",
+                "fr": "Il refuse de minimiser la maladie : il ne veut rien enjoliver.",
+                "de": "Er will die Krankheit nicht verharmlosen, also redet er nichts schön."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "in-ordnung",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Ich schäme mich, dass ich vorhin so geschrien habe."
+              },
+              "roleId": "freund",
+              "before": "",
+              "after": ", auch einmal laut zu werden.",
+              "choiceExpressionIds": ["in-ordnung", "fuer-dich-da", "schoenreden", "waere-recht"],
+              "answerExplanation": {
+                "en": "Of the four, this one can be followed by an infinitive with zu: laut zu werden.",
+                "fr": "Des quatre, c’est celle qui peut être suivie d’un infinitif avec zu : laut zu werden.",
+                "de": "Von den vier Ausdrücken passt dieser zum Infinitiv mit zu: laut zu werden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "nichts-entscheiden",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Operation oder Bestrahlung? Alle warten auf meine Antwort."
+              },
+              "roleId": "freund",
+              "before": "Lass sie ruhig warten.",
+              "after": "",
+              "choiceExpressionIds": [
+                "fehlen-worte",
+                "schoenreden",
+                "nichts-entscheiden",
+                "waere-recht"
+              ],
+              "answerExplanation": {
+                "en": "The others can wait: she has nothing to decide now.",
+                "fr": "Les autres peuvent attendre : elle n’a rien à décider maintenant.",
+                "de": "Die anderen können warten: Sie muss jetzt nichts entscheiden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "waere-recht",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Mir graut schon vor der Fahrt in die Klinik."
+              },
+              "roleId": "freund",
+              "before": "",
+              "after": "dich hinfahre?",
+              "choiceExpressionIds": [
+                "fuer-dich-da",
+                "waere-recht",
+                "in-ordnung",
+                "nichts-entscheiden"
+              ],
+              "answerExplanation": {
+                "en": "The verb hinfahre at the end needs a clause with wenn ich.",
+                "fr": "Le verbe hinfahre à la fin demande une subordonnée avec wenn ich.",
+                "de": "Das Verb hinfahre am Ende verlangt einen Nebensatz mit wenn ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "fuer-dich-da",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Und wenn ich nachts wach liege und Panik bekomme?"
+              },
+              "roleId": "freund",
+              "before": "Dann rufst du mich an, egal wie spät es ist.",
+              "after": "",
+              "choiceExpressionIds": ["waere-recht", "schoenreden", "fehlen-worte", "fuer-dich-da"],
+              "answerExplanation": {
+                "en": "She may call at any hour: he is there for her.",
+                "fr": "Elle peut appeler à toute heure : il est là pour elle.",
+                "de": "Sie darf jederzeit anrufen: Er ist für sie da."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "fehlen-worte",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mir" },
+                { "tokenId": "t2", "text": "fehlen" },
+                { "tokenId": "t3", "text": "die Worte," },
+                { "tokenId": "t4", "text": "seit du" },
+                { "tokenId": "t5", "text": "angerufen hast." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Mir opens the sentence, the verb comes second; after seit the verb goes to the end.",
+                "fr": "Mir ouvre la phrase, le verbe vient en deuxième position ; après seit, le verbe va à la fin.",
+                "de": "Mir steht am Anfang, das Verb an zweiter Stelle; nach seit steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "schoenreden",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich will" },
+                { "tokenId": "t2", "text": "dir" },
+                { "tokenId": "t3", "text": "nichts" },
+                { "tokenId": "t4", "text": "schönreden," },
+                { "tokenId": "t5", "text": "dafür" },
+                { "tokenId": "t6", "text": "kenne ich dich" },
+                { "tokenId": "t7", "text": "zu gut." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The dative dir comes before nichts; the infinitive closes the first clause.",
+                "fr": "Le datif dir précède nichts ; l’infinitif ferme la première proposition.",
+                "de": "Der Dativ dir steht vor nichts; der Infinitiv schließt den ersten Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "in-ordnung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Es ist" },
+                { "tokenId": "t2", "text": "völlig" },
+                { "tokenId": "t3", "text": "in Ordnung," },
+                { "tokenId": "t4", "text": "niemanden" },
+                { "tokenId": "t5", "text": "sehen" },
+                { "tokenId": "t6", "text": "zu wollen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After the comma comes the infinitive group; zu wollen stands last.",
+                "fr": "Après la virgule vient le groupe infinitif ; zu wollen est à la fin.",
+                "de": "Nach dem Komma folgt die Infinitivgruppe; zu wollen steht am Schluss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "nichts-entscheiden",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Du musst" },
+                { "tokenId": "t2", "text": "jetzt gar" },
+                { "tokenId": "t3", "text": "nichts" },
+                { "tokenId": "t4", "text": "entscheiden," },
+                { "tokenId": "t5", "text": "schon gar nicht" },
+                { "tokenId": "t6", "text": "heute Nacht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Gar stands directly before nichts; schon gar nicht adds the strongest case.",
+                "fr": "Gar se place juste avant nichts ; schon gar nicht ajoute le cas le plus fort.",
+                "de": "Gar steht direkt vor nichts; schon gar nicht fügt den stärksten Fall hinzu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "waere-recht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wäre" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "dir recht," },
+                { "tokenId": "t4", "text": "wenn ich" },
+                { "tokenId": "t5", "text": "morgen für euch" },
+                { "tokenId": "t6", "text": "koche?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The question starts with the verb; in the wenn clause the verb comes last.",
+                "fr": "La question commence par le verbe ; dans la subordonnée avec wenn, le verbe est à la fin.",
+                "de": "Die Frage beginnt mit dem Verb; im wenn-Satz steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "fuer-dich-da",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich bin" },
+                { "tokenId": "t2", "text": "für dich" },
+                { "tokenId": "t3", "text": "da," },
+                { "tokenId": "t4", "text": "solange" },
+                { "tokenId": "t5", "text": "du mich" },
+                { "tokenId": "t6", "text": "brauchst." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Da closes the main clause; solange sends its verb to the end.",
+                "fr": "Da ferme la principale ; solange renvoie son verbe à la fin.",
+                "de": "Da schließt den Hauptsatz; nach solange steht das Verb am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "fehlen-worte",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Der Krebs hat gestreut. Bitte sag jetzt nicht, dass alles gut wird."
+              },
+              "roleId": "freund",
+              "options": [
+                { "optionId": "o1", "text": "Kopf hoch, das wird schon wieder." },
+                { "optionId": "o2", "text": "Das ist furchtbar. Mir fehlen die Worte." },
+                { "optionId": "o3", "text": "Zum Glück ist ja noch einmal alles gut gegangen." },
+                { "optionId": "o4", "text": "Andere hat es viel schlimmer getroffen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks for no false comfort. Admitting that words fail you respects this; the other replies ignore or belittle her news.",
+                "fr": "Elle ne veut pas de fausse consolation. Avouer que les mots manquent respecte ce souhait ; les autres réponses ignorent ou minimisent la nouvelle.",
+                "de": "Sie will keinen falschen Trost. Wer zugibt, dass ihm die Worte fehlen, achtet das; die anderen Antworten übergehen oder verharmlosen die Nachricht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "schoenreden",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Du machst dir doch auch Sorgen. Sei bitte offen zu mir."
+              },
+              "roleId": "freund",
+              "options": [
+                { "optionId": "o1", "text": "Ach was, du bildest dir das alles nur ein." },
+                { "optionId": "o2", "text": "Darüber reden wir lieber gar nicht erst." },
+                { "optionId": "o3", "text": "Wer positiv denkt, wird auch gesund." },
+                { "optionId": "o4", "text": "Ja, große sogar. Ich will dir nichts schönreden." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for openness, and this reply gives it; the others dodge the subject or deny the problem.",
+                "fr": "Elle demande de la franchise, et cette réponse en offre ; les autres esquivent le sujet ou nient le problème.",
+                "de": "Sie bittet um Offenheit, und diese Antwort ist offen; die anderen weichen aus oder leugnen das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "in-ordnung",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Alle wollen, dass ich tapfer bin. Darf ich nicht einfach verzweifelt sein?"
+              },
+              "roleId": "freund",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Doch. Es ist völlig in Ordnung, nicht tapfer zu sein."
+                },
+                { "optionId": "o2", "text": "Reiß dich zusammen, den anderen zuliebe." },
+                { "optionId": "o3", "text": "Verzweiflung bringt dich jetzt auch nicht weiter." },
+                { "optionId": "o4", "text": "Sei doch froh, dass alle an dich glauben." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "This reply allows her despair; the others tell her how she ought to feel or behave.",
+                "fr": "Cette réponse accueille son désespoir ; les autres lui dictent ce qu’elle devrait ressentir ou faire.",
+                "de": "Diese Antwort lässt ihre Verzweiflung zu; die anderen schreiben ihr vor, wie sie fühlen oder sich verhalten soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "nichts-entscheiden",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Mein Kopf ist leer, und alle wollen wissen, welche Therapie ich nehme."
+              },
+              "roleId": "freund",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dann nimm eben irgendeine, Hauptsache, es geht schnell."
+                },
+                { "optionId": "o2", "text": "Ich an deiner Stelle hätte mich längst entschieden." },
+                {
+                  "optionId": "o3",
+                  "text": "Lass dich nicht drängen. Du musst jetzt gar nichts entscheiden."
+                },
+                { "optionId": "o4", "text": "So schwer kann die Wahl doch nicht sein." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She is overwhelmed: this reply takes away pressure, the others add to it.",
+                "fr": "Elle est dépassée : cette réponse enlève la pression, les autres en ajoutent.",
+                "de": "Sie ist überfordert: Diese Antwort nimmt Druck weg, die anderen erhöhen ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "waere-recht",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Ich schaffe es gerade nicht einmal, einkaufen zu gehen."
+              },
+              "roleId": "freund",
+              "options": [
+                { "optionId": "o1", "text": "Du musst nur wollen, dann geht das schon." },
+                { "optionId": "o2", "text": "Wäre es dir recht, wenn ich das übernehme?" },
+                { "optionId": "o3", "text": "Könntest du mir dann bitte Brot mitbringen?" },
+                { "optionId": "o4", "text": "Ein bisschen Bewegung hat noch niemandem geschadet." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He offers to do the shopping and lets her decide; the other replies ask something of her or blame her.",
+                "fr": "Il propose de faire les courses et la laisse décider ; les autres réponses exigent quelque chose d’elle ou la culpabilisent.",
+                "de": "Er bietet an, den Einkauf zu übernehmen, und lässt sie entscheiden; die anderen Antworten fordern etwas von ihr oder machen ihr Vorwürfe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "fuer-dich-da",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Viele melden sich nicht mehr, seit sie es wissen. Bleibst wenigstens du?"
+              },
+              "roleId": "freund",
+              "options": [
+                { "optionId": "o1", "text": "Die Zeit heilt alle Wunden." },
+                { "optionId": "o2", "text": "Das kommt dir bestimmt nur so vor." },
+                { "optionId": "o3", "text": "Ja, ich bleibe. Ich bin für dich da." },
+                { "optionId": "o4", "text": "Jeder ist seines Glückes Schmied." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks whether he will stay, and this reply answers her; the others leave her question open.",
+                "fr": "Elle demande s’il va rester, et cette réponse le lui dit ; les autres laissent sa question sans réponse.",
+                "de": "Sie fragt, ob er bleibt, und diese Antwort sagt es ihr; die anderen lassen ihre Frage offen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-floskel",
+              "wordId": "floskel",
+              "prompt": {
+                "en": "platitude, empty phrase (Fl…)",
+                "fr": "formule creuse, toute faite (Fl…)"
+              },
+              "accepted": { "answers": ["die Floskel"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Floskel.",
+                "fr": "Nom féminin : die Floskel.",
+                "de": "Feminines Nomen: die Floskel."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beistand",
+              "wordId": "beistand",
+              "prompt": {
+                "en": "support in hard times (Beis…)",
+                "fr": "soutien dans l’épreuve (Beis…)"
+              },
+              "accepted": { "answers": ["der Beistand"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Beistand.",
+                "fr": "Nom masculin : der Beistand.",
+                "de": "Maskulines Nomen: der Beistand."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schweigen",
+              "wordId": "schweigen",
+              "prompt": {
+                "en": "silence, when nobody speaks (Schw…)",
+                "fr": "silence, quand personne ne parle (Schw…)"
+              },
+              "accepted": { "answers": ["das Schweigen"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Schweigen.",
+                "fr": "Nom neutre : das Schweigen.",
+                "de": "Neutrales Nomen: das Schweigen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-behutsam",
+              "wordId": "behutsam",
+              "prompt": {
+                "en": "gentle and careful (adjective, beh…)",
+                "fr": "délicat, plein d’égards (adjectif, beh…)"
+              },
+              "accepted": { "answers": ["behutsam"] },
+              "answerExplanation": {
+                "en": "Adjective: behutsam.",
+                "fr": "Adjectif : behutsam.",
+                "de": "Adjektiv: behutsam."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "waere-recht",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Am Donnerstag muss ich zur nächsten Untersuchung."
+              },
+              "roleId": "freund",
+              "tokens": [
+                { "tokenId": "t1", "text": "dir begleite?" },
+                { "tokenId": "t2", "text": "Wäre" },
+                { "tokenId": "t3", "text": "wenn ich" },
+                { "tokenId": "t4", "text": "es" },
+                { "tokenId": "t5", "text": "ob ich" },
+                { "tokenId": "t6", "text": "dir recht," },
+                { "tokenId": "t7", "text": "dich begleite?" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t2", "t4", "t6", "t3", "t7"]],
+              "answerExplanation": {
+                "en": "Wäre es dir recht takes a clause with wenn; begleiten takes the accusative dich.",
+                "fr": "Wäre es dir recht se construit avec wenn ; begleiten demande l’accusatif dich.",
+                "de": "Auf Wäre es dir recht folgt ein Satz mit wenn; begleiten steht mit dem Akkusativ dich."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "in-ordnung",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Heute könnte ich alles kurz und klein schlagen."
+              },
+              "roleId": "freund",
+              "tokens": [
+                { "tokenId": "t1", "text": "wütend" },
+                { "tokenId": "t2", "text": "völlig in" },
+                { "tokenId": "t3", "text": "sein." },
+                { "tokenId": "t4", "text": "Es ist" },
+                { "tokenId": "t5", "text": "zu sein." },
+                { "tokenId": "t6", "text": "Ordnung," },
+                { "tokenId": "t7", "text": "völlig zur" }
+              ],
+              "distractorTokenIds": ["t3", "t7"],
+              "acceptedOrders": [["t4", "t2", "t6", "t1", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is in Ordnung, and the infinitive after it needs zu.",
+                "fr": "La locution figée est in Ordnung, et l’infinitif qui suit demande zu.",
+                "de": "Die feste Wendung heißt in Ordnung, und der Infinitiv danach braucht zu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "nichts-entscheiden",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Die Klinik hat schon zweimal angerufen, sie wollen eine Antwort."
+              },
+              "roleId": "freund",
+              "tokens": [
+                { "tokenId": "t1", "text": "nichts" },
+                { "tokenId": "t2", "text": "zu entscheiden," },
+                { "tokenId": "t3", "text": "Du musst jetzt gar" },
+                { "tokenId": "t4", "text": "auch wenn alle" },
+                { "tokenId": "t5", "text": "kein" },
+                { "tokenId": "t7", "text": "drängen." },
+                { "tokenId": "t8", "text": "entscheiden," }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t3", "t1", "t8", "t4", "t7"]],
+              "answerExplanation": {
+                "en": "After müssen the infinitive has no zu; without a noun, kein is not possible, so it is gar nichts.",
+                "fr": "Après müssen, l’infinitif est sans zu ; sans nom, kein est impossible, d’où gar nichts.",
+                "de": "Nach müssen steht der Infinitiv ohne zu; ohne Nomen ist kein nicht möglich, also gar nichts."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "schoenreden",
+              "context": {
+                "roleId": "erkrankte",
+                "text": "Sag mir ehrlich, wie es dir damit geht."
+              },
+              "roleId": "freund",
+              "tokens": [
+                { "tokenId": "t1", "text": "schönreden," },
+                { "tokenId": "t2", "text": "auch mich Angst." },
+                { "tokenId": "t3", "text": "dir nichts" },
+                { "tokenId": "t4", "text": "die Diagnose macht" },
+                { "tokenId": "t5", "text": "Ich will" },
+                { "tokenId": "t6", "text": "dich nichts" },
+                { "tokenId": "t7", "text": "auch mir Angst." }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t5", "t3", "t1", "t4", "t7"]],
+              "answerExplanation": {
+                "en": "Both verbs take the dative of the person: dir schönreden, mir Angst machen.",
+                "fr": "Les deux verbes demandent le datif de la personne : dir schönreden, mir Angst machen.",
+                "de": "Bei beiden Verben steht die Person im Dativ: dir schönreden, mir Angst machen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "erkrankte",
+                  "before": "Jetzt steht es fest: Ich habe multiple Sklerose.",
+                  "translation": {
+                    "en": "Now it’s certain: I have multiple sclerosis.",
+                    "fr": "Maintenant c’est sûr : j’ai une sclérose en plaques."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "freund",
+                  "before": "Das trifft mich sehr.",
+                  "translation": {
+                    "en": "That hits me hard. I’m lost for words.",
+                    "fr": "Ça me touche beaucoup. Les mots me manquent."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "fehlen-worte",
+                    "accepted": {
+                      "answers": [
+                        "Mir fehlen die Worte",
+                        "Es fehlen mir die Worte",
+                        "Die Worte fehlen mir",
+                        "Mir fehlen Worte",
+                        "Da fehlen mir die Worte"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Fehlen takes the dative of the person: Mir fehlen die Worte.",
+                      "fr": "Fehlen demande le datif de la personne : Mir fehlen die Worte.",
+                      "de": "Bei fehlen steht die Person im Dativ: Mir fehlen die Worte."
+                    }
+                  },
+                  "after": ". (fehlen, Worte)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "erkrankte",
+                  "before": "Meine Schwester meint, das sei alles halb so schlimm. Siehst du das auch so?",
+                  "translation": {
+                    "en": "My sister thinks it’s not as bad as all that. Do you see it that way too?",
+                    "fr": "Ma sœur trouve que ce n’est pas si grave. Tu vois ça comme elle ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "freund",
+                  "before": "Nein.",
+                  "translation": {
+                    "en": "No. I’m not going to sugar-coat anything for you, it’s too serious for that.",
+                    "fr": "Non. Je ne veux pas te dorer la pilule, c’est trop grave pour ça."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "schoenreden",
+                    "accepted": {
+                      "answers": [
+                        "Ich will dir nichts schönreden",
+                        "Ich will nichts schönreden",
+                        "Schönreden will ich dir nichts",
+                        "Dir will ich nichts schönreden"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He refuses to make it sound better than it is: Ich will dir nichts schönreden.",
+                      "fr": "Il refuse d’enjoliver la situation : Ich will dir nichts schönreden.",
+                      "de": "Er will die Lage nicht beschönigen: Ich will dir nichts schönreden."
+                    }
+                  },
+                  "after": ", dafür ist es zu ernst. (wollen, nichts, schönreden)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "erkrankte",
+                  "before": "Seit gestern weine ich ununterbrochen. Ist das nicht peinlich?",
+                  "translation": {
+                    "en": "I’ve been crying non-stop since yesterday. Isn’t that embarrassing?",
+                    "fr": "Je pleure sans arrêt depuis hier. Ce n’est pas gênant ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "freund",
+                  "before": "Überhaupt nicht.",
+                  "translation": {
+                    "en": "Not at all. It’s completely all right to cry so much.",
+                    "fr": "Pas du tout. C’est tout à fait légitime de pleurer autant."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "in-ordnung",
+                    "accepted": {
+                      "answers": ["Es ist völlig in Ordnung", "Das ist völlig in Ordnung"]
+                    },
+                    "answerExplanation": {
+                      "en": "He allows her tears: Es ist völlig in Ordnung + infinitive with zu.",
+                      "fr": "Il accueille ses larmes : Es ist völlig in Ordnung + infinitif avec zu.",
+                      "de": "Er lässt ihre Tränen zu: Es ist völlig in Ordnung + Infinitiv mit zu."
+                    }
+                  },
+                  "after": ", so viel zu weinen. (völlig, Ordnung)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "erkrankte",
+                  "before": "Mein Chef fragt schon, ob ich künftig weniger arbeiten will.",
+                  "translation": {
+                    "en": "My boss is already asking whether I want to work less in future.",
+                    "fr": "Mon chef demande déjà si je veux travailler moins à l’avenir."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "freund",
+                  "before": "Das hat Zeit.",
+                  "translation": {
+                    "en": "That can wait. You don’t have to decide anything at all right now.",
+                    "fr": "Ça peut attendre. Tu n’as absolument rien à décider maintenant."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "nichts-entscheiden",
+                    "accepted": {
+                      "answers": [
+                        "Du musst jetzt gar nichts entscheiden",
+                        "Jetzt musst du gar nichts entscheiden",
+                        "Gar nichts musst du jetzt entscheiden",
+                        "Entscheiden musst du jetzt gar nichts"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He takes the pressure off: Du musst jetzt gar nichts entscheiden.",
+                      "fr": "Il enlève la pression : Du musst jetzt gar nichts entscheiden.",
+                      "de": "Er nimmt den Druck weg: Du musst jetzt gar nichts entscheiden."
+                    }
+                  },
+                  "after": ". (müssen, jetzt, gar, entscheiden)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "erkrankte",
+                  "before": "Ich habe solche Angst, allen zur Last zu fallen.",
+                  "translation": {
+                    "en": "I’m so afraid of being a burden to everyone.",
+                    "fr": "J’ai tellement peur d’être un poids pour tout le monde."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "freund",
+                  "before": "Mir fällst du nicht zur Last.",
+                  "translation": {
+                    "en": "You’re not a burden to me. I’m here for you, even on bad days.",
+                    "fr": "Pour moi, tu n’es pas un poids. Je suis là pour toi, même les mauvais jours."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "fuer-dich-da",
+                    "accepted": {
+                      "answers": [
+                        "Ich bin für dich da",
+                        "Ich bin da für dich",
+                        "Für dich bin ich da"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He promises to stay by her side: Ich bin für dich da.",
+                      "fr": "Il promet de rester à ses côtés : Ich bin für dich da.",
+                      "de": "Er verspricht, ihr zur Seite zu stehen: Ich bin für dich da."
+                    }
+                  },
+                  "after": ", auch an schlechten Tagen. (für, da)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1580 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-debating-at-a-high-level",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Si je vous suis bien… : porter la contradiction à un spécialiste",
+  "objective": {
+    "en": "Discuss a scholarly thesis with a specialist: restate it, draw out its consequences, show its limits and put forward a counter-example.",
+    "fr": "Discuter une thèse savante avec un spécialiste : la reformuler, en tirer les conséquences, en montrer les limites et proposer un contre-exemple.",
+    "de": "Mit einem Fachmann über eine wissenschaftliche These diskutieren: sie umformulieren, Folgerungen ziehen, Grenzen aufzeigen und ein Gegenbeispiel anführen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:22:59.214Z",
+    "inputHashes": {
+      "outline": "d59d782f2ff52adce8fd02e4faf12c3103bb533c9560dc3ddd28c83227021206",
+      "brief": "a2053c84bc7e6cc64089c0b447bf6e04adf5b43d2b60436b3c98d2b91c3f85d1"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["contre-exemple", "cas-limite", "lacune", "presuppose"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "si-je-vous-suis",
+                "cela-revient",
+                "rend-il-compte",
+                "opposerais-le-cas",
+                "bat-blesse",
+                "ne-vaut-que-si"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "conferencier",
+                  "text": "En somme, plus une langue gagne de locuteurs, plus sa grammaire se simplifie.",
+                  "translation": {
+                    "en": "In short, the more speakers a language gains, the simpler its grammar becomes.",
+                    "de": "Kurz gesagt: Je mehr Sprecher eine Sprache gewinnt, desto einfacher wird ihre Grammatik."
+                  },
+                  "note": {
+                    "en": "The speaker sums up his thesis as a general law, which invites counter-examples.",
+                    "fr": "Le conférencier résume sa thèse sous forme de loi générale, ce qui appelle les contre-exemples.",
+                    "de": "Der Referent fasst seine These als allgemeines Gesetz zusammen, was Gegenbeispiele herausfordert."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "discutante",
+                  "text": "Si je vous suis bien, la taille d’une communauté façonne sa grammaire.",
+                  "translation": {
+                    "en": "If I follow you correctly, the size of a community shapes its grammar.",
+                    "de": "Wenn ich Sie richtig verstehe, prägt die Größe einer Gemeinschaft ihre Grammatik."
+                  },
+                  "note": {
+                    "en": "She restates before she objects: the speaker can confirm or correct.",
+                    "fr": "Elle reformule avant d’objecter : le conférencier peut confirmer ou corriger.",
+                    "de": "Sie formuliert um, bevor sie widerspricht: Der Referent kann bestätigen oder korrigieren."
+                  },
+                  "expressionIds": ["si-je-vous-suis"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "conferencier",
+                  "text": "C’est bien cela : les adultes qui apprennent une langue en rabotent les irrégularités.",
+                  "translation": {
+                    "en": "That’s right: adults who learn a language smooth away its irregularities.",
+                    "de": "Genau: Erwachsene, die eine Sprache lernen, schleifen ihre Unregelmäßigkeiten ab."
+                  },
+                  "note": {
+                    "en": "Raboter means to plane wood; here it is an image for smoothing out.",
+                    "fr": "Raboter, c’est aplanir le bois ; ici, c’est une image pour dire qu’on lisse.",
+                    "de": "Raboter heißt Holz hobeln; hier ist es ein Bild für das Glätten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "discutante",
+                  "text": "Cela revient à dire que le nombre prime sur l’histoire. Or le russe, malgré ses millions de locuteurs, a gardé six cas.",
+                  "translation": {
+                    "en": "That amounts to saying that numbers outweigh history. Yet Russian, despite its millions of speakers, has kept six cases.",
+                    "de": "Das läuft auf die Aussage hinaus, dass die Zahl schwerer wiegt als die Geschichte. Nun hat aber das Russische trotz seiner Millionen Sprecher sechs Fälle bewahrt."
+                  },
+                  "note": {
+                    "en": "She draws out the consequence, then or introduces the fact that challenges it.",
+                    "fr": "Elle tire la conséquence, puis or introduit le fait qui la met en cause.",
+                    "de": "Sie zieht die Folgerung, dann leitet or die Tatsache ein, die sie infrage stellt."
+                  },
+                  "expressionIds": ["cela-revient"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "conferencier",
+                  "text": "Certes, mais un cas isolé n’infirme pas une tendance.",
+                  "translation": {
+                    "en": "Granted, but an isolated case does not disprove a trend.",
+                    "de": "Gewiss, aber ein Einzelfall widerlegt noch keine Tendenz."
+                  },
+                  "note": {
+                    "en": "Infirmer is the opposite of confirmer.",
+                    "fr": "Infirmer est le contraire de confirmer.",
+                    "de": "Infirmer ist das Gegenteil von confirmer."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "discutante",
+                  "text": "Est-il si isolé ? Votre modèle rend-il compte de l’allemand, qui conserve quatre cas ?",
+                  "translation": {
+                    "en": "Is it so isolated? Does your model account for German, which retains four cases?",
+                    "de": "Ist er so isoliert? Erklärt Ihr Modell das Deutsche, das vier Fälle bewahrt?"
+                  },
+                  "note": {
+                    "en": "A question is less blunt than a statement, yet it demands an answer.",
+                    "fr": "Une question est moins brutale qu’une affirmation, mais elle exige une réponse.",
+                    "de": "Eine Frage ist weniger schroff als eine Behauptung, verlangt aber eine Antwort."
+                  },
+                  "expressionIds": ["rend-il-compte"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "conferencier",
+                  "text": "L’allemand s’est tout de même simplifié depuis le Moyen Âge.",
+                  "translation": {
+                    "en": "German has nevertheless become simpler since the Middle Ages.",
+                    "de": "Das Deutsche hat sich seit dem Mittelalter immerhin vereinfacht."
+                  },
+                  "note": {
+                    "en": "Tout de même holds on to the thesis in spite of the objection.",
+                    "fr": "Tout de même maintient la thèse malgré l’objection.",
+                    "de": "Tout de même hält trotz des Einwands an der These fest."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "discutante",
+                  "text": "Je vous opposerais le cas du swahili : appris par des millions d’adultes, il conserve ses classes nominales.",
+                  "translation": {
+                    "en": "I would counter with the case of Swahili: learnt by millions of adults, it retains its noun classes.",
+                    "de": "Dem würde ich den Fall des Swahili entgegenhalten: Es wird von Millionen Erwachsener gelernt und bewahrt seine Nominalklassen."
+                  },
+                  "note": {
+                    "en": "The counter-example targets the mechanism itself: learning by adults.",
+                    "fr": "Le contre-exemple vise le mécanisme même : l’apprentissage par des adultes.",
+                    "de": "Das Gegenbeispiel zielt auf den Mechanismus selbst: das Lernen durch Erwachsene."
+                  },
+                  "expressionIds": ["opposerais-le-cas"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "conferencier",
+                  "text": "Il a pourtant perdu les tons, que la plupart des langues bantoues ont gardés.",
+                  "translation": {
+                    "en": "Yet it has lost tones, which most Bantu languages have kept.",
+                    "de": "Es hat jedoch die Töne verloren, die die meisten Bantusprachen bewahrt haben."
+                  },
+                  "note": {
+                    "en": "The specialist answers with another fact about the same language.",
+                    "fr": "Le spécialiste répond par un autre fait tiré de la même langue.",
+                    "de": "Der Fachmann antwortet mit einer anderen Tatsache aus derselben Sprache."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "discutante",
+                  "text": "C’est là que le bât blesse : vous retenez ce qui disparaît et passez sous silence ce qui demeure.",
+                  "translation": {
+                    "en": "That is where the problem lies: you keep what disappears and say nothing of what remains.",
+                    "de": "Genau da liegt der Haken: Sie berücksichtigen, was verschwindet, und verschweigen, was bleibt."
+                  },
+                  "note": {
+                    "en": "She names the weak spot, then explains it at once after the colon.",
+                    "fr": "Elle désigne le point faible, puis l’explique aussitôt après les deux-points.",
+                    "de": "Sie benennt die Schwachstelle und erklärt sie gleich nach dem Doppelpunkt."
+                  },
+                  "expressionIds": ["bat-blesse"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "conferencier",
+                  "text": "Je vous l’accorde : il faudrait peser les pertes et les gains.",
+                  "translation": {
+                    "en": "I grant you that: we ought to weigh up losses and gains.",
+                    "de": "Das gestehe ich Ihnen zu: Man müsste Verluste und Gewinne abwägen."
+                  },
+                  "note": {
+                    "en": "Je vous l’accorde concedes one point without giving up the whole thesis.",
+                    "fr": "Je vous l’accorde concède un point sans abandonner toute la thèse.",
+                    "de": "Je vous l’accorde räumt einen Punkt ein, ohne die ganze These aufzugeben."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "discutante",
+                  "text": "Autrement dit, votre thèse ne vaut que si l’on mesure les deux.",
+                  "translation": {
+                    "en": "In other words, your thesis only holds if we measure both.",
+                    "de": "Anders gesagt: Ihre These gilt nur, wenn man beides misst."
+                  },
+                  "note": {
+                    "en": "She closes by setting a condition, not by rejecting the thesis.",
+                    "fr": "Elle conclut en posant une condition, non en rejetant la thèse.",
+                    "de": "Sie schließt mit einer Bedingung, nicht mit einer Ablehnung der These."
+                  },
+                  "expressionIds": ["ne-vaut-que-si"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "si-je-vous-suis",
+                  "answerExplanation": {
+                    "en": "Suis is from suivre: you check that you have followed the reasoning.",
+                    "fr": "Suis vient de suivre : tu vérifies que tu as suivi le raisonnement.",
+                    "de": "Suis kommt von suivre: Du prüfst, ob du dem Gedankengang gefolgt bist."
+                  }
+                },
+                {
+                  "id": "cela-revient",
+                  "answerExplanation": {
+                    "en": "Revenir à means to amount to: you spell out what the claim implies.",
+                    "fr": "Revenir à signifie équivaloir à : tu explicites ce que l’affirmation implique.",
+                    "de": "Revenir à heißt hier auf etwas hinauslaufen: Du machst deutlich, was die Behauptung bedeutet."
+                  }
+                },
+                {
+                  "id": "rend-il-compte",
+                  "answerExplanation": {
+                    "en": "Rendre compte de means to explain, to account for.",
+                    "fr": "Rendre compte de signifie ici expliquer.",
+                    "de": "Rendre compte de bedeutet hier erklären."
+                  }
+                },
+                {
+                  "id": "opposerais-le-cas",
+                  "answerExplanation": {
+                    "en": "Opposer un cas à quelqu’un is to put forward a case against their claim.",
+                    "fr": "Opposer un cas à quelqu’un, c’est l’avancer contre ce qu’il affirme.",
+                    "de": "Opposer un cas à quelqu’un heißt, jemandem einen Fall entgegenzuhalten."
+                  }
+                },
+                {
+                  "id": "bat-blesse",
+                  "answerExplanation": {
+                    "en": "The image of the pack saddle points to the weak spot.",
+                    "fr": "L’image de la selle de charge désigne le point faible.",
+                    "de": "Das Bild des Packsattels zeigt auf die Schwachstelle."
+                  }
+                },
+                {
+                  "id": "ne-vaut-que-si",
+                  "answerExplanation": {
+                    "en": "Ne… que restricts: the thesis holds under one condition.",
+                    "fr": "Ne… que restreint : la thèse tient à une condition.",
+                    "de": "Ne… que schränkt ein: Die These gilt unter einer Bedingung."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "contre-exemple",
+                  "answerExplanation": {
+                    "en": "A case that contradicts a general claim.",
+                    "fr": "Un cas qui contredit une affirmation générale.",
+                    "de": "Ein Fall, der einer allgemeinen Behauptung widerspricht."
+                  }
+                },
+                {
+                  "id": "cas-limite",
+                  "answerExplanation": {
+                    "en": "A case at the edge of a category.",
+                    "fr": "Un cas au bord d’une catégorie.",
+                    "de": "Ein Fall am Rand einer Kategorie."
+                  }
+                },
+                {
+                  "id": "lacune",
+                  "answerExplanation": {
+                    "en": "Something that is missing, in an argument for instance.",
+                    "fr": "Ce qui manque, par exemple à un raisonnement.",
+                    "de": "Etwas, das fehlt, zum Beispiel in einer Argumentation."
+                  }
+                },
+                {
+                  "id": "presuppose",
+                  "answerExplanation": {
+                    "en": "An idea taken for granted without being stated.",
+                    "fr": "Une idée tenue pour acquise sans être énoncée.",
+                    "de": "Ein Gedanke, der als gegeben gilt, ohne ausgesprochen zu werden."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["contre-exemple", "cas-limite", "lacune", "presuppose"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "si-je-vous-suis",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Sans écriture, pas de pensée abstraite : telle est ma conclusion."
+              },
+              "roleId": "discutante",
+              "before": "",
+              "after": ", une société orale ignorerait l’abstraction.",
+              "choiceExpressionIds": [
+                "cela-revient",
+                "si-je-vous-suis",
+                "ne-vaut-que-si",
+                "rend-il-compte"
+              ],
+              "answerExplanation": {
+                "en": "The comma closes the opening clause; the restatement follows. The other three cannot stop at a comma here.",
+                "fr": "La virgule ferme la proposition d’ouverture, puis vient la reformulation. Les trois autres ne peuvent pas s’arrêter ici à une virgule.",
+                "de": "Das Komma schließt den einleitenden Nebensatz, dann folgt die Umformulierung. Die drei anderen können hier nicht vor einem Komma enden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "cela-revient",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Un enfant ne pense qu’à partir du moment où il parle."
+              },
+              "roleId": "discutante",
+              "before": "",
+              "after": "le nourrisson ne pense pas.",
+              "choiceExpressionIds": [
+                "opposerais-le-cas",
+                "bat-blesse",
+                "cela-revient",
+                "rend-il-compte"
+              ],
+              "answerExplanation": {
+                "en": "A full clause follows, so you need que; she spells out the consequence of the claim.",
+                "fr": "Une proposition complète suit, il faut donc que ; elle explicite la conséquence de l’affirmation.",
+                "de": "Es folgt ein ganzer Satz, also braucht man que; sie macht die Folge der Behauptung deutlich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "rend-il-compte",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Toutes les langues, selon moi, séparent nettement le nom du verbe."
+              },
+              "roleId": "discutante",
+              "before": "",
+              "after": "des langues où cette frontière se brouille ?",
+              "choiceExpressionIds": [
+                "rend-il-compte",
+                "si-je-vous-suis",
+                "cela-revient",
+                "ne-vaut-que-si"
+              ],
+              "answerExplanation": {
+                "en": "Rendre compte is followed by de (here des), and the line is a question.",
+                "fr": "Rendre compte se construit avec de (ici des), et la réplique est une question.",
+                "de": "Nach rendre compte steht de (hier des), und die Zeile ist eine Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "opposerais-le-cas",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Toute langue de grande diffusion perd ses déclinaisons."
+              },
+              "roleId": "discutante",
+              "before": "",
+              "after": "du russe, qui en a gardé six.",
+              "choiceExpressionIds": [
+                "ne-vaut-que-si",
+                "cela-revient",
+                "si-je-vous-suis",
+                "opposerais-le-cas"
+              ],
+              "answerExplanation": {
+                "en": "Russian contradicts the claim: it is a counter-example, introduced by le cas du.",
+                "fr": "Le russe contredit l’affirmation : c’est un contre-exemple, introduit par le cas du.",
+                "de": "Das Russische widerspricht der Behauptung: Es ist ein Gegenbeispiel, eingeleitet mit le cas du."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "bat-blesse",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Mon corpus ne réunit, il est vrai, que des textes écrits."
+              },
+              "roleId": "discutante",
+              "before": "",
+              "after": ": vous en tirez des conclusions sur l’oral.",
+              "choiceExpressionIds": [
+                "opposerais-le-cas",
+                "bat-blesse",
+                "ne-vaut-que-si",
+                "cela-revient"
+              ],
+              "answerExplanation": {
+                "en": "This is a complete sentence, so a colon can follow; it points to the flaw in the method.",
+                "fr": "C’est une phrase complète, que les deux-points peuvent suivre ; elle désigne la faille de la méthode.",
+                "de": "Das ist ein vollständiger Satz, nach dem ein Doppelpunkt stehen kann; er zeigt auf die Schwäche der Methode."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "ne-vaut-que-si",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Le vocabulaire d’une langue révèle les préoccupations d’un peuple."
+              },
+              "roleId": "discutante",
+              "before": "",
+              "after": "l’on dispose de dictionnaires fiables.",
+              "choiceExpressionIds": [
+                "bat-blesse",
+                "rend-il-compte",
+                "ne-vaut-que-si",
+                "opposerais-le-cas"
+              ],
+              "answerExplanation": {
+                "en": "She sets a condition: si l’on + present indicative.",
+                "fr": "Elle pose une condition : si l’on + présent de l’indicatif.",
+                "de": "Sie stellt eine Bedingung: si l’on + Indikativ Präsens."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "si-je-vous-suis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si" },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "vous" },
+                { "tokenId": "t4", "text": "suis" },
+                { "tokenId": "t5", "text": "bien," },
+                { "tokenId": "t6", "text": "tout récit" },
+                { "tokenId": "t7", "text": "serait" },
+                { "tokenId": "t8", "text": "une fiction." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Vous stands before the verb. The conditional serait attributes the idea to the other person.",
+                "fr": "Vous se place devant le verbe. Le conditionnel serait attribue l’idée à l’autre.",
+                "de": "Vous steht vor dem Verb. Der Konditional serait schreibt den Gedanken dem anderen zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "cela-revient",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Cela" },
+                { "tokenId": "t2", "text": "revient" },
+                { "tokenId": "t3", "text": "à dire" },
+                { "tokenId": "t4", "text": "que" },
+                { "tokenId": "t5", "text": "toute traduction" },
+                { "tokenId": "t6", "text": "trahit" },
+                { "tokenId": "t7", "text": "l’original." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Revenir à + infinitive, then que and the full clause.",
+                "fr": "Revenir à + infinitif, puis que et la proposition complète.",
+                "de": "Revenir à + Infinitiv, dann que und der ganze Nebensatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "rend-il-compte",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Votre modèle" },
+                { "tokenId": "t2", "text": "rend-il" },
+                { "tokenId": "t3", "text": "compte" },
+                { "tokenId": "t4", "text": "des langues" },
+                { "tokenId": "t5", "text": "sans écriture" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The noun subject comes first and il repeats it after the verb.",
+                "fr": "Le sujet nominal vient d’abord, et il le reprend après le verbe.",
+                "de": "Das Subjekt steht vorn, und il nimmt es nach dem Verb wieder auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "opposerais-le-cas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "opposerais" },
+                { "tokenId": "t4", "text": "le cas" },
+                { "tokenId": "t5", "text": "du basque," },
+                { "tokenId": "t6", "text": "langue" },
+                { "tokenId": "t7", "text": "sans parenté connue." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Name the case first; the detail after the comma shows why it matters.",
+                "fr": "On nomme d’abord le cas ; la précision après la virgule montre son intérêt.",
+                "de": "Zuerst nennt man den Fall; der Zusatz nach dem Komma zeigt, warum er wichtig ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "bat-blesse",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "là que" },
+                { "tokenId": "t3", "text": "le bât" },
+                { "tokenId": "t4", "text": "blesse :" },
+                { "tokenId": "t5", "text": "votre corpus" },
+                { "tokenId": "t6", "text": "est" },
+                { "tokenId": "t7", "text": "trop mince." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The fixed phrase comes first; the colon introduces the flaw.",
+                "fr": "L’expression figée vient d’abord ; les deux-points introduisent la faille.",
+                "de": "Zuerst kommt die feste Wendung; der Doppelpunkt leitet die Schwäche ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "ne-vaut-que-si",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Votre thèse" },
+                { "tokenId": "t2", "text": "ne vaut" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "si" },
+                { "tokenId": "t5", "text": "les données" },
+                { "tokenId": "t6", "text": "sont" },
+                { "tokenId": "t7", "text": "comparables." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Que stands just before what it restricts: the condition with si.",
+                "fr": "Que se place juste avant ce qu’il restreint : la condition avec si.",
+                "de": "Que steht direkt vor dem, was es einschränkt: der Bedingung mit si."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "si-je-vous-suis",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Les mots ne décrivent pas le monde : ils le découpent, et chaque langue le fait à sa façon."
+              },
+              "roleId": "discutante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Si je vous suis bien, les mots se bornent à refléter le réel."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Cela revient à dire que toutes les langues découpent le réel à l’identique."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Si je vous suis bien, chaque langue trace ses propres frontières."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Si je vous suis bien, le découpage ne doit rien aux langues."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "This is the faithful restatement; the other three say the opposite of his idea.",
+                "fr": "C’est la reformulation fidèle ; les trois autres disent le contraire de son idée.",
+                "de": "Das ist die getreue Umformulierung; die drei anderen sagen das Gegenteil seines Gedankens."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "cela-revient",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Aucune traduction ne restitue pleinement un poème."
+              },
+              "roleId": "discutante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Cela revient à dire que tout poème traduit perd quelque chose."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Cela revient à dire que le poème passe intact d’une langue à l’autre."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Si je vous suis bien, la traduction n’ôte rien au poème."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Je vous opposerais le cas des poèmes qu’on n’a jamais traduits."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "If no translation is complete, each one loses something. Untranslated poems prove nothing here.",
+                "fr": "Si aucune traduction n’est complète, chacune perd quelque chose. Les poèmes non traduits ne prouvent rien ici.",
+                "de": "Wenn keine Übersetzung vollständig ist, geht in jeder etwas verloren. Unübersetzte Gedichte beweisen hier nichts."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "rend-il-compte",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Mon modèle explique tout changement linguistique par le contact entre les peuples."
+              },
+              "roleId": "discutante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Si je vous suis bien, le contact ne joue aucun rôle."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Je vous opposerais le cas de l’anglais, transformé par le contact avec le français."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Cela revient à dire que les langues changent sans influence extérieure."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Votre modèle rend-il compte des langues longtemps isolées, qui changent elles aussi ?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Isolated languages are the real test for a model based on contact. English would support it, not contradict it.",
+                "fr": "Les langues isolées sont la vraie épreuve d’un modèle fondé sur le contact. L’anglais le confirmerait au lieu de le contredire.",
+                "de": "Isolierte Sprachen sind die eigentliche Probe für ein Modell, das auf Kontakt beruht. Das Englische würde es stützen, nicht widerlegen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "opposerais-le-cas",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Une langue qui n’a plus de locuteurs natifs ne peut pas renaître."
+              },
+              "roleId": "discutante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je vous opposerais le cas du gaulois, disparu sans retour."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Je vous opposerais le cas de l’hébreu, redevenu langue maternelle."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Si je vous suis bien, toute langue éteinte peut revivre."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Cela revient à dire que les langues mortes renaissent d’elles-mêmes."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Hebrew has native speakers again: a true counter-example. Gaulish would confirm the claim.",
+                "fr": "L’hébreu a de nouveau des locuteurs natifs : c’est un vrai contre-exemple. Le gaulois confirmerait l’affirmation.",
+                "de": "Das Hebräische hat wieder Muttersprachler: ein echtes Gegenbeispiel. Das Gallische würde die Behauptung bestätigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "bat-blesse",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Pour décrire le français parlé dans le monde, j’ai interrogé vingt étudiants parisiens."
+              },
+              "roleId": "discutante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "C’est là que le bât blesse : votre échantillon est trop varié."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Si je vous suis bien, vous avez enquêté sur tous les continents."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "C’est là que le bât blesse : vingt Parisiens ne représentent pas la francophonie."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Cela revient à dire que vous n’avez interrogé personne."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The weak spot is a sample that is too small and too uniform.",
+                "fr": "Le point faible est un échantillon trop réduit et trop homogène.",
+                "de": "Die Schwachstelle ist eine zu kleine und zu einheitliche Stichprobe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "ne-vaut-que-si",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Les jeunes écrivent moins bien qu’il y a trente ans : les SMS en sont la cause."
+              },
+              "roleId": "discutante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Votre thèse ne vaut que si les jeunes n’envoient aucun SMS."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Votre thèse ne vaut que si aucun autre facteur n’a changé entre-temps."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Si je vous suis bien, les SMS ont amélioré l’orthographe."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Cela revient à dire que les jeunes écrivent mieux qu’avant."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "To blame text messages alone, you must rule out the other causes. The other replies contradict what he says.",
+                "fr": "Pour accuser les seuls SMS, il faut écarter les autres causes. Les autres réponses contredisent ce qu’il dit.",
+                "de": "Um allein die SMS verantwortlich zu machen, muss man andere Ursachen ausschließen. Die anderen Antworten widersprechen dem, was er sagt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-contre-exemple",
+              "wordId": "contre-exemple",
+              "prompt": { "en": "counter-example", "de": "Gegenbeispiel" },
+              "accepted": { "answers": ["un contre-exemple", "un contrexemple"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like exemple: un contre-exemple.",
+                "fr": "Nom masculin, comme exemple : un contre-exemple.",
+                "de": "Maskulines Nomen, wie exemple: un contre-exemple."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-cas-limite",
+              "wordId": "cas-limite",
+              "prompt": { "en": "borderline case (cas…)", "de": "Grenzfall (cas…)" },
+              "accepted": { "answers": ["un cas limite", "un cas-limite"] },
+              "answerExplanation": {
+                "en": "The gender is that of cas, masculine: un cas limite.",
+                "fr": "Le genre est celui de cas, masculin : un cas limite.",
+                "de": "Das Genus richtet sich nach cas, maskulin: un cas limite."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-lacune",
+              "wordId": "lacune",
+              "prompt": {
+                "en": "gap in an argument (lac…)",
+                "de": "Lücke in einer Argumentation (lac…)"
+              },
+              "accepted": { "answers": ["une lacune"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une lacune.",
+                "fr": "Nom féminin : une lacune.",
+                "de": "Feminines Nomen: une lacune."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-presuppose",
+              "wordId": "presuppose",
+              "prompt": {
+                "en": "unstated assumption (présu…)",
+                "de": "stillschweigende Voraussetzung (présu…)"
+              },
+              "accepted": { "answers": ["un présupposé", "une présupposition"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un présupposé. Une présupposition is also correct.",
+                "fr": "Nom masculin : un présupposé. Une présupposition est également juste.",
+                "de": "Maskulines Nomen: un présupposé. Une présupposition ist ebenfalls richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "si-je-vous-suis",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Le purisme freine l’évolution d’une langue sans jamais l’arrêter."
+              },
+              "roleId": "discutante",
+              "tokens": [
+                { "tokenId": "t1", "text": "retarde" },
+                { "tokenId": "t2", "text": "vous suis bien," },
+                { "tokenId": "t3", "text": "l’inéluctable." },
+                { "tokenId": "t4", "text": "Si je" },
+                { "tokenId": "t5", "text": "vous suive bien," },
+                { "tokenId": "t6", "text": "les puristes" },
+                { "tokenId": "t7", "text": "retardent" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t4", "t2", "t6", "t7", "t3"]],
+              "answerExplanation": {
+                "en": "Si takes the indicative here (suis, not suive), and les puristes takes a plural verb.",
+                "fr": "Si est suivi ici de l’indicatif (suis, et non suive), et les puristes demande un verbe au pluriel.",
+                "de": "Nach si steht hier der Indikativ (suis, nicht suive), und les puristes verlangt ein Verb im Plural."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "opposerais-le-cas",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Une langue dépourvue d’État finit toujours par s’éteindre."
+              },
+              "roleId": "discutante",
+              "tokens": [
+                { "tokenId": "t1", "text": "le cas" },
+                { "tokenId": "t2", "text": "opposerait" },
+                { "tokenId": "t3", "text": "du romani," },
+                { "tokenId": "t4", "text": "Je vous" },
+                { "tokenId": "t5", "text": "de romani," },
+                { "tokenId": "t6", "text": "parlé depuis des siècles." },
+                { "tokenId": "t7", "text": "opposerais" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t4", "t7", "t1", "t3", "t6"]],
+              "answerExplanation": {
+                "en": "With je the conditional ends in -ais; the name of a language takes its article: de + le = du.",
+                "fr": "Avec je, le conditionnel finit en -ais ; le nom de la langue garde son article : de + le = du.",
+                "de": "Mit je endet der Konditional auf -ais; der Name der Sprache behält den Artikel: de + le = du."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "bat-blesse",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Faute d’enregistrements, j’ai reconstitué l’oral à partir des romans."
+              },
+              "roleId": "discutante",
+              "tokens": [
+                { "tokenId": "t1", "text": "blesse :" },
+                { "tokenId": "t2", "text": "que le bas" },
+                { "tokenId": "t3", "text": "n’est pas" },
+                { "tokenId": "t4", "text": "C’est là" },
+                { "tokenId": "t5", "text": "blessent :" },
+                { "tokenId": "t6", "text": "de l’oral." },
+                { "tokenId": "t7", "text": "que le bât" },
+                { "tokenId": "t8", "text": "un dialogue écrit" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t4", "t7", "t1", "t8", "t3", "t6"]],
+              "answerExplanation": {
+                "en": "Le bât, with a circumflex, is the pack saddle; le bas is the bottom or a stocking. The subject is singular: blesse.",
+                "fr": "Le bât, avec un accent circonflexe, est la selle de charge ; le bas est la partie inférieure ou un vêtement. Le sujet est au singulier : blesse.",
+                "de": "Le bât, mit Zirkumflex, ist der Packsattel; le bas ist der untere Teil oder ein Strumpf. Das Subjekt steht im Singular: blesse."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "ne-vaut-que-si",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Les langues minoritaires déclinent parce que l’école les ignore."
+              },
+              "roleId": "discutante",
+              "tokens": [
+                { "tokenId": "t1", "text": "pèserait plus" },
+                { "tokenId": "t2", "text": "que si" },
+                { "tokenId": "t3", "text": "l’école" },
+                { "tokenId": "t4", "text": "ne veut" },
+                { "tokenId": "t5", "text": "Votre thèse" },
+                { "tokenId": "t6", "text": "pèse plus" },
+                { "tokenId": "t7", "text": "que la famille." },
+                { "tokenId": "t8", "text": "ne vaut" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t5", "t8", "t2", "t3", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Vaut is from valoir, veut from vouloir. The condition after si is in the present, not the conditional.",
+                "fr": "Vaut vient de valoir, veut de vouloir. La condition après si est au présent, et non au conditionnel.",
+                "de": "Vaut kommt von valoir, veut von vouloir. Die Bedingung nach si steht im Präsens, nicht im Konditional."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Emploie les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "conferencier",
+                  "before": "Là où la grammaire n’impose pas de futur, on épargne davantage : mes données le montrent.",
+                  "translation": {
+                    "en": "Where grammar does not require a future tense, people save more: my data show it.",
+                    "de": "Wo die Grammatik kein Futur vorschreibt, spart man mehr: Das zeigen meine Daten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "discutante",
+                  "before": "",
+                  "translation": {
+                    "en": "If I follow you correctly, grammar influences saving.",
+                    "de": "Wenn ich Sie richtig verstehe, beeinflusst die Grammatik das Sparen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "si-je-vous-suis",
+                    "accepted": {
+                      "answers": [
+                        "Si je vous suis bien",
+                        "Si je vous suis",
+                        "Si je vous ai bien suivi",
+                        "Si je vous ai suivi"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She restates the thesis before discussing it: Si je vous suis bien.",
+                      "fr": "Elle reformule la thèse avant de la discuter : Si je vous suis bien.",
+                      "de": "Sie formuliert die These um, bevor sie sie diskutiert: Si je vous suis bien."
+                    }
+                  },
+                  "after": ", la grammaire influence l’épargne. (suivre)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "conferencier",
+                  "before": "Exactement : marquer l’avenir par un temps à part le fait paraître plus lointain.",
+                  "translation": {
+                    "en": "Exactly: marking the future with a separate tense makes it seem further away.",
+                    "de": "Genau: Wenn man die Zukunft mit einer eigenen Zeitform markiert, wirkt sie ferner."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "discutante",
+                  "before": "",
+                  "translation": {
+                    "en": "That amounts to saying that conjugation matters more than wages.",
+                    "de": "Das läuft auf die Aussage hinaus, dass die Konjugation mehr zählt als die Löhne."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "cela-revient",
+                    "accepted": {
+                      "answers": [
+                        "Cela revient à dire que",
+                        "Ça revient à dire que",
+                        "Ce qui revient à dire que",
+                        "Cela reviendrait à dire que",
+                        "Ça reviendrait à dire que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She spells out an awkward consequence: Cela revient à dire que + clause.",
+                      "fr": "Elle explicite une conséquence gênante : Cela revient à dire que + proposition.",
+                      "de": "Sie macht eine unbequeme Folge deutlich: Cela revient à dire que + Nebensatz."
+                    }
+                  },
+                  "after": "la conjugaison compte plus que les salaires. (revenir, dire)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "conferencier",
+                  "before": "Non, car j’ai comparé des foyers aux revenus semblables.",
+                  "translation": {
+                    "en": "No, because I compared households with similar incomes.",
+                    "de": "Nein, denn ich habe Haushalte mit ähnlichem Einkommen verglichen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "discutante",
+                  "before": "",
+                  "translation": {
+                    "en": "Does your model account for the behaviour of bilingual families?",
+                    "de": "Erklärt Ihr Modell das Verhalten zweisprachiger Familien?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "rend-il-compte",
+                    "accepted": {
+                      "answers": [
+                        "Votre modèle rend-il compte",
+                        "Est-ce que votre modèle rend compte",
+                        "Votre modèle rend compte"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She tests the theory on a difficult case: Votre modèle rend-il compte de…",
+                      "fr": "Elle éprouve la théorie sur un cas difficile : Votre modèle rend-il compte de…",
+                      "de": "Sie prüft die Theorie an einem schwierigen Fall: Votre modèle rend-il compte de…"
+                    }
+                  },
+                  "after": "du comportement des familles bilingues ? (modèle, rendre)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "conferencier",
+                  "before": "Pas encore : je les ai écartées de l’échantillon.",
+                  "translation": {
+                    "en": "Not yet: I left them out of the sample.",
+                    "de": "Noch nicht: Ich habe sie aus der Stichprobe ausgeschlossen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "discutante",
+                  "before": "",
+                  "translation": {
+                    "en": "That is where the problem lies: they would help to isolate the effect of language.",
+                    "de": "Genau da liegt der Haken: Sie würden helfen, die Wirkung der Sprache zu isolieren."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "bat-blesse",
+                    "accepted": {
+                      "answers": [
+                        "C’est là que le bât blesse",
+                        "C’est là où le bât blesse",
+                        "Voilà où le bât blesse",
+                        "C’est bien là que le bât blesse",
+                        "C’est justement là que le bât blesse",
+                        "C’est précisément là que le bât blesse",
+                        "C’est exactement là que le bât blesse"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She points to the weak spot in the method: C’est là que le bât blesse.",
+                      "fr": "Elle désigne le point faible de la méthode : C’est là que le bât blesse.",
+                      "de": "Sie zeigt auf die Schwachstelle der Methode: C’est là que le bât blesse."
+                    }
+                  },
+                  "after": ": elles aideraient à isoler l’effet de la langue. (bât)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "conferencier",
+                  "before": "Je vous l’accorde, mais la corrélation demeure solide.",
+                  "translation": {
+                    "en": "I grant you that, but the correlation remains strong.",
+                    "de": "Das gestehe ich Ihnen zu, aber die Korrelation bleibt stark."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "discutante",
+                  "before": "",
+                  "translation": {
+                    "en": "Your thesis only holds if we rule out any cultural explanation.",
+                    "de": "Ihre These gilt nur, wenn man jede kulturelle Erklärung ausschließt."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "ne-vaut-que-si",
+                    "accepted": {
+                      "answers": [
+                        "Votre thèse ne vaut que si",
+                        "Votre thèse vaut seulement si",
+                        "Votre thèse vaut uniquement si"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She sets a condition: Votre thèse ne vaut que si + indicative.",
+                      "fr": "Elle pose une condition : Votre thèse ne vaut que si + indicatif.",
+                      "de": "Sie stellt eine Bedingung: Votre thèse ne vaut que si + Indikativ."
+                    }
+                  },
+                  "after": "l’on écarte toute explication culturelle. (thèse, valoir, si)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "conferencier",
+                  "before": "C’est précisément l’objet de ma prochaine enquête.",
+                  "translation": {
+                    "en": "That is precisely the subject of my next study.",
+                    "de": "Genau das ist der Gegenstand meiner nächsten Untersuchung."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "discutante",
+                  "before": "J’en lirai les résultats avec grand intérêt.",
+                  "translation": {
+                    "en": "I shall read the results with great interest.",
+                    "de": "Ich werde die Ergebnisse mit großem Interesse lesen."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

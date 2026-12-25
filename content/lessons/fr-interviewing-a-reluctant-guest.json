@@ -1,0 +1,1594 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-interviewing-a-reluctant-guest",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "C’est-à-dire ? Faire parler un invité réticent",
+  "objective": {
+    "en": "Draw out a reluctant guest with open questions, well-placed silences and follow-ups that pick up their own words.",
+    "fr": "Faire parler un invité réticent grâce à des questions ouvertes, à des silences bien placés et à des relances qui reprennent ses propres mots.",
+    "de": "Einen zurückhaltenden Gast mit offenen Fragen, gut gesetzten Pausen und Nachfragen, die seine eigenen Worte aufgreifen, zum Reden bringen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:37:13.810Z",
+    "inputHashes": {
+      "outline": "0a91435436949e791e3e06ae0e9aa9dcf8de636710fc3bacd528da86487e2231",
+      "brief": "92fba6c78dae98ea9ce8902ab3743e6fa10bcbc81f2300ec47e1e698f42c2f16"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["relance", "confidence", "faux-fuyant", "mutisme"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["marque", "disiez", "cest-a-dire", "vecu", "temps", "oblige", "revenir"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "journaliste",
+                  "text": "Vous avez passé quatre-vingts jours seul en mer. Qu’est-ce qui vous a le plus marqué ?",
+                  "translation": {
+                    "en": "You spent eighty days alone at sea. What struck you most?",
+                    "de": "Sie haben achtzig Tage allein auf See verbracht. Was hat Sie am meisten beeindruckt?"
+                  },
+                  "note": {
+                    "en": "She opens with a fact, then a question that cannot be answered with yes or no.",
+                    "fr": "Elle part d’un fait, puis pose une question à laquelle on ne peut répondre ni par oui ni par non.",
+                    "de": "Sie beginnt mit einer Tatsache und stellt dann eine Frage, die sich nicht mit Ja oder Nein beantworten lässt."
+                  },
+                  "expressionIds": ["marque"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "invite",
+                  "text": "Oh, vous savez… Rien de spécial. La mer, quoi.",
+                  "translation": {
+                    "en": "Oh, you know… Nothing special. Just the sea.",
+                    "de": "Ach, wissen Sie… Nichts Besonderes. Das Meer eben."
+                  },
+                  "note": {
+                    "en": "The final quoi closes the subject: “that’s all there is to say”.",
+                    "fr": "Le quoi final clôt le sujet : « il n’y a rien à ajouter ».",
+                    "de": "Das quoi am Ende schließt das Thema ab: „mehr gibt es nicht zu sagen“."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "journaliste",
+                  "text": "La mer… Prenez votre temps.",
+                  "translation": {
+                    "en": "The sea… Take your time.",
+                    "de": "Das Meer… Lassen Sie sich Zeit."
+                  },
+                  "note": {
+                    "en": "She echoes his word, then lets the silence do its work.",
+                    "fr": "Elle reprend son mot en écho, puis laisse le silence agir.",
+                    "de": "Sie wiederholt sein Wort wie ein Echo und lässt dann die Stille wirken."
+                  },
+                  "expressionIds": ["temps"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "invite",
+                  "text": "Disons que les nuits étaient… particulières.",
+                  "translation": {
+                    "en": "Let’s say the nights were… peculiar.",
+                    "de": "Sagen wir, die Nächte waren… eigenartig."
+                  },
+                  "note": {
+                    "en": "Disons que and a vague adjective: he is hinting at something without saying it.",
+                    "fr": "Disons que et un adjectif vague : il laisse entendre quelque chose sans le dire.",
+                    "de": "Disons que und ein vages Adjektiv: Er deutet etwas an, ohne es auszusprechen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "journaliste",
+                  "text": "Particulières… C’est-à-dire ?",
+                  "translation": { "en": "Peculiar… Meaning?", "de": "Eigenartig… Das heißt?" },
+                  "note": {
+                    "en": "The follow-up targets the vague word itself.",
+                    "fr": "La relance vise le mot vague lui-même.",
+                    "de": "Die Nachfrage zielt genau auf das vage Wort."
+                  },
+                  "expressionIds": ["cest-a-dire"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "invite",
+                  "text": "On finit par entendre des voix. Enfin, passons.",
+                  "translation": {
+                    "en": "You end up hearing voices. Anyway, let’s move on.",
+                    "de": "Irgendwann hört man Stimmen. Na ja, lassen wir das."
+                  },
+                  "note": {
+                    "en": "On keeps him at a distance from his own story; passons tries to end the topic.",
+                    "fr": "Le on le tient à distance de son propre récit ; passons cherche à clore le sujet.",
+                    "de": "Mit on hält er Abstand zu seiner eigenen Geschichte; passons soll das Thema beenden."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "journaliste",
+                  "text": "Comment avez-vous vécu ces nuits-là ?",
+                  "translation": {
+                    "en": "How did you experience those nights?",
+                    "de": "Wie haben Sie diese Nächte erlebt?"
+                  },
+                  "note": {
+                    "en": "She moves from facts to feelings, and from on back to vous.",
+                    "fr": "Elle passe des faits au ressenti, et du on au vous.",
+                    "de": "Sie wechselt von den Fakten zum Empfinden und vom on zurück zum vous."
+                  },
+                  "expressionIds": ["vecu"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "invite",
+                  "text": "On fait avec. Le bateau avançait, c’était l’essentiel.",
+                  "translation": {
+                    "en": "You cope. The boat was moving forward, that was the main thing.",
+                    "de": "Man kommt damit zurecht. Das Boot kam voran, das war das Wichtigste."
+                  },
+                  "note": {
+                    "en": "A faux-fuyant: he talks about the boat to avoid talking about himself.",
+                    "fr": "Un faux-fuyant : il parle du bateau pour ne pas parler de lui.",
+                    "de": "Un faux-fuyant: Er spricht vom Boot, um nicht von sich zu sprechen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "journaliste",
+                  "text": "Ces voix, je me permets d’y revenir : que vous disaient-elles ?",
+                  "translation": {
+                    "en": "Those voices, if I may, I’ll come back to that: what did they say to you?",
+                    "de": "Diese Stimmen, wenn Sie erlauben, komme ich darauf zurück: Was sagten sie Ihnen?"
+                  },
+                  "note": {
+                    "en": "Courteous in form, firm in substance: the question does not go away.",
+                    "fr": "Courtoise dans la forme, ferme sur le fond : la question demeure.",
+                    "de": "Höflich in der Form, bestimmt in der Sache: Die Frage bleibt bestehen."
+                  },
+                  "expressionIds": ["revenir"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "invite",
+                  "text": "C’est assez personnel, figurez-vous.",
+                  "translation": {
+                    "en": "That’s rather personal, as it happens.",
+                    "de": "Das ist ziemlich persönlich, stellen Sie sich vor."
+                  },
+                  "note": {
+                    "en": "Figurez-vous adds a touch of irritation here.",
+                    "fr": "Figurez-vous ajoute ici une pointe d’agacement.",
+                    "de": "Figurez-vous klingt hier leicht gereizt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "journaliste",
+                  "text": "Je l’entends bien. Rien ne vous oblige à répondre.",
+                  "translation": {
+                    "en": "I quite understand. Nothing obliges you to answer.",
+                    "de": "Das verstehe ich gut. Nichts zwingt Sie zu antworten."
+                  },
+                  "note": {
+                    "en": "She gives him back his freedom, then waits.",
+                    "fr": "Elle lui rend sa liberté, puis elle attend.",
+                    "de": "Sie gibt ihm seine Freiheit zurück und wartet dann."
+                  },
+                  "expressionIds": ["oblige"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "invite",
+                  "text": "Non, autant le dire. C’était mon père. Il me demandait de rentrer.",
+                  "translation": {
+                    "en": "No, I may as well say it. It was my father. He was asking me to come home.",
+                    "de": "Nein, ich kann es ebenso gut sagen. Es war mein Vater. Er bat mich, nach Hause zu kommen."
+                  },
+                  "note": {
+                    "en": "Autant + infinitive: “might as well”. The confidence comes once the pressure is off.",
+                    "fr": "Autant + infinitif : c’est aussi bien de le faire. La confidence vient quand la pression retombe.",
+                    "de": "Autant + Infinitiv: „ebenso gut können“. Die confidence kommt, sobald der Druck nachlässt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "journaliste",
+                  "text": "Vous disiez tout à l’heure que l’essentiel, c’était d’avancer. Et aujourd’hui ?",
+                  "translation": {
+                    "en": "You were saying earlier that the main thing was to move forward. And today?",
+                    "de": "Sie sagten vorhin, das Wichtigste sei gewesen voranzukommen. Und heute?"
+                  },
+                  "note": {
+                    "en": "She uses his own words to take him further.",
+                    "fr": "Elle s’appuie sur ses propres mots pour l’emmener plus loin.",
+                    "de": "Sie stützt sich auf seine eigenen Worte, um ihn weiterzuführen."
+                  },
+                  "expressionIds": ["disiez"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "invite",
+                  "text": "Aujourd’hui, je crois surtout que je fuyais.",
+                  "translation": {
+                    "en": "Today, I think that above all I was running away.",
+                    "de": "Heute glaube ich vor allem, dass ich auf der Flucht war."
+                  },
+                  "note": {
+                    "en": "He has moved from on to je: the interview has succeeded.",
+                    "fr": "Il est passé du on au je : l’entretien a réussi.",
+                    "de": "Er ist vom on zum je übergegangen: Das Interview ist gelungen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "marque",
+                  "answerExplanation": {
+                    "en": "Marquer here means to leave a lasting impression.",
+                    "fr": "Marquer signifie ici laisser une impression durable.",
+                    "de": "Marquer bedeutet hier, einen bleibenden Eindruck zu hinterlassen."
+                  }
+                },
+                {
+                  "id": "disiez",
+                  "answerExplanation": {
+                    "en": "With a past tense, tout à l’heure means a little earlier.",
+                    "fr": "Avec un temps du passé, tout à l’heure signifie un peu plus tôt.",
+                    "de": "Mit einer Vergangenheitsform bedeutet tout à l’heure „vorhin“."
+                  }
+                },
+                {
+                  "id": "cest-a-dire",
+                  "answerExplanation": {
+                    "en": "As a question on its own, it asks someone to be more precise.",
+                    "fr": "Employée seule, sous forme de question, l’expression demande une précision.",
+                    "de": "Allein als Frage gebraucht, bittet der Ausdruck um Präzisierung."
+                  }
+                },
+                {
+                  "id": "vecu",
+                  "answerExplanation": {
+                    "en": "Vécu is the past participle of vivre: the question is about lived experience.",
+                    "fr": "Vécu est le participe passé de vivre : la question porte sur l’expérience intime.",
+                    "de": "Vécu ist das Partizip von vivre: Die Frage gilt dem persönlichen Erleben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "temps",
+                  "answerExplanation": {
+                    "en": "It allows the guest a pause.",
+                    "fr": "La formule autorise une pause.",
+                    "de": "Der Satz gesteht dem Gast eine Pause zu."
+                  }
+                },
+                {
+                  "id": "oblige",
+                  "answerExplanation": {
+                    "en": "Obliger quelqu’un à + infinitive: the guest stays free to say nothing.",
+                    "fr": "Obliger quelqu’un à + infinitif : l’invité reste libre de se taire.",
+                    "de": "Obliger quelqu’un à + Infinitiv: Der Gast darf auch schweigen."
+                  }
+                },
+                {
+                  "id": "revenir",
+                  "answerExplanation": {
+                    "en": "Revenir à un sujet becomes y revenir.",
+                    "fr": "Revenir à un sujet devient y revenir.",
+                    "de": "Aus revenir à un sujet wird y revenir."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "relance",
+                  "answerExplanation": {
+                    "en": "From relancer: to get something going again, here the conversation.",
+                    "fr": "De relancer : faire repartir, ici la conversation.",
+                    "de": "Von relancer: wieder in Gang bringen, hier das Gespräch."
+                  }
+                },
+                {
+                  "id": "confidence",
+                  "answerExplanation": {
+                    "en": "From the same family as confier, to confide.",
+                    "fr": "De la même famille que confier.",
+                    "de": "Aus derselben Wortfamilie wie confier, anvertrauen."
+                  }
+                },
+                {
+                  "id": "faux-fuyant",
+                  "answerExplanation": {
+                    "en": "You can hear fuir in it: the speaker flees the question.",
+                    "fr": "On y entend fuir : celui qui parle fuit la question.",
+                    "de": "Darin steckt fuir, fliehen: Man flieht vor der Frage."
+                  }
+                },
+                {
+                  "id": "mutisme",
+                  "answerExplanation": {
+                    "en": "From the same family as muet, silent or mute.",
+                    "fr": "De la même famille que muet.",
+                    "de": "Aus derselben Wortfamilie wie muet, stumm."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["relance", "confidence", "faux-fuyant", "mutisme"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "vecu",
+              "context": { "roleId": "invite", "text": "Le procès a duré trois ans." },
+              "roleId": "journaliste",
+              "before": "",
+              "after": "ces trois années ?",
+              "choiceExpressionIds": ["disiez", "vecu", "temps", "revenir"],
+              "answerExplanation": {
+                "en": "Vécu takes a direct object: ces trois années. The other expressions cannot be followed by this noun.",
+                "fr": "Vécu appelle un complément direct : ces trois années. Les autres expressions ne peuvent pas être suivies de ce nom.",
+                "de": "Vécu verlangt ein direktes Objekt: ces trois années. Auf die anderen Ausdrücke kann dieses Nomen nicht folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "disiez",
+              "context": { "roleId": "invite", "text": "Je n’ai jamais regretté ma décision." },
+              "roleId": "journaliste",
+              "before": "",
+              "after": "que vous en aviez pourtant perdu le sommeil.",
+              "choiceExpressionIds": ["disiez", "cest-a-dire", "vecu", "oblige"],
+              "answerExplanation": {
+                "en": "Dire que introduces the guest’s earlier words, set against what he says now.",
+                "fr": "Dire que introduit les propos antérieurs de l’invité, opposés à ce qu’il affirme à présent.",
+                "de": "Dire que leitet frühere Worte des Gastes ein, die dem widersprechen, was er jetzt sagt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "cest-a-dire",
+              "context": {
+                "roleId": "invite",
+                "text": "Avec mes associés, c’était devenu compliqué."
+              },
+              "roleId": "journaliste",
+              "before": "Compliqué…",
+              "after": "Que recouvre ce mot, au juste ?",
+              "choiceExpressionIds": ["marque", "vecu", "disiez", "cest-a-dire"],
+              "answerExplanation": {
+                "en": "The journalist wants the vague word compliqué explained.",
+                "fr": "La journaliste veut faire préciser le mot vague compliqué.",
+                "de": "Die Journalistin möchte das vage Wort compliqué erläutert haben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "temps",
+              "context": {
+                "roleId": "invite",
+                "text": "Attendez… Il faut que je retrouve ses mots exacts."
+              },
+              "roleId": "journaliste",
+              "before": "",
+              "after": "Nous avons toute l’émission devant nous.",
+              "choiceExpressionIds": ["cest-a-dire", "marque", "temps", "vecu"],
+              "answerExplanation": {
+                "en": "He is searching his memory: she gives him the time he needs.",
+                "fr": "Il fouille sa mémoire : elle lui laisse le temps nécessaire.",
+                "de": "Er sucht in seiner Erinnerung: Sie lässt ihm die nötige Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "oblige",
+              "context": { "roleId": "invite", "text": "Cette question touche à ma vie privée." },
+              "roleId": "journaliste",
+              "before": "Vous avez raison de le signaler.",
+              "after": "Nous pouvons passer à autre chose.",
+              "choiceExpressionIds": ["revenir", "oblige", "cest-a-dire", "marque"],
+              "answerExplanation": {
+                "en": "She offers to change the subject, so she is releasing him from the question.",
+                "fr": "Elle propose de changer de sujet : elle le dispense donc de répondre.",
+                "de": "Sie bietet einen Themenwechsel an: Er braucht also nicht zu antworten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "revenir",
+              "context": {
+                "roleId": "invite",
+                "text": "Parlons plutôt de mon prochain livre, voulez-vous ?"
+              },
+              "roleId": "journaliste",
+              "before": "Volontiers, mais vous n’avez rien dit de votre départ.",
+              "after": ": pourquoi être parti si vite ?",
+              "choiceExpressionIds": ["oblige", "marque", "vecu", "revenir"],
+              "answerExplanation": {
+                "en": "He changes the subject; she returns to his departure and asks her question again.",
+                "fr": "Il change de sujet ; elle revient à son départ et repose sa question.",
+                "de": "Er wechselt das Thema; sie kommt auf seinen Weggang zurück und stellt ihre Frage erneut."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "marque",
+              "context": {
+                "roleId": "invite",
+                "text": "Trente ans de tribunaux, ça laisse des traces."
+              },
+              "roleId": "journaliste",
+              "before": "Trente ans, des centaines de procès.",
+              "after": "Un visage, une voix, une phrase ?",
+              "choiceExpressionIds": ["vecu", "marque", "oblige", "revenir"],
+              "answerExplanation": {
+                "en": "The face, the voice and the phrase are possible answers to the open question.",
+                "fr": "Le visage, la voix et la phrase sont des réponses possibles à la question ouverte.",
+                "de": "Gesicht, Stimme und Satz sind mögliche Antworten auf die offene Frage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "marque",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce qui" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "a" },
+                { "tokenId": "t4", "text": "le plus marqué" },
+                { "tokenId": "t5", "text": "chez cet homme ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Qu’est-ce qui is the subject, and the object pronoun vous comes before the auxiliary a.",
+                "fr": "Qu’est-ce qui est sujet, et le pronom complément vous précède l’auxiliaire a.",
+                "de": "Qu’est-ce qui ist Subjekt, und das Objektpronomen vous steht vor dem Hilfsverb a."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "disiez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "disiez" },
+                { "tokenId": "t3", "text": "tout à l’heure que" },
+                { "tokenId": "t4", "text": "votre départ" },
+                { "tokenId": "t5", "text": "n’était pas" },
+                { "tokenId": "t6", "text": "un choix." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The reminder comes first, then que and the guest’s words.",
+                "fr": "D’abord le rappel, puis que et les propos de l’invité.",
+                "de": "Zuerst die Erinnerung, dann que und die Worte des Gastes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "cest-a-dire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "parlez" },
+                { "tokenId": "t3", "text": "d’une page tournée," },
+                { "tokenId": "t4", "text": "c’est-à-dire ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Quote the guest’s words, then ask for the explanation.",
+                "fr": "On cite les mots de l’invité, puis on demande l’explication.",
+                "de": "Erst die Worte des Gastes zitieren, dann um Erläuterung bitten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "vecu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Comment" },
+                { "tokenId": "t2", "text": "avez-vous" },
+                { "tokenId": "t3", "text": "vécu" },
+                { "tokenId": "t4", "text": "le silence" },
+                { "tokenId": "t5", "text": "de vos proches ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Question word, inverted auxiliary, participle, then the event.",
+                "fr": "Mot interrogatif, auxiliaire inversé, participe, puis l’événement.",
+                "de": "Fragewort, Hilfsverb mit Inversion, Partizip, dann das Ereignis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "temps",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Prenez" },
+                { "tokenId": "t2", "text": "votre temps," },
+                { "tokenId": "t3", "text": "le micro" },
+                { "tokenId": "t4", "text": "peut" },
+                { "tokenId": "t5", "text": "attendre." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The invitation comes first, then a remark that removes the pressure.",
+                "fr": "D’abord l’invitation, puis une remarque qui fait retomber la pression.",
+                "de": "Zuerst die Aufforderung, dann eine Bemerkung, die den Druck nimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "oblige",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sur ce point," },
+                { "tokenId": "t2", "text": "rien" },
+                { "tokenId": "t3", "text": "ne vous" },
+                { "tokenId": "t4", "text": "oblige" },
+                { "tokenId": "t5", "text": "à répondre." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Rien is the subject, so ne follows it, without pas.",
+                "fr": "Rien est sujet : ne le suit, sans pas.",
+                "de": "Rien ist Subjekt: Danach folgt ne, ohne pas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "revenir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous avez changé" },
+                { "tokenId": "t2", "text": "de sujet ;" },
+                { "tokenId": "t3", "text": "je me permets" },
+                { "tokenId": "t4", "text": "d’y" },
+                { "tokenId": "t5", "text": "revenir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Se permettre de + infinitive, with y just before revenir.",
+                "fr": "Se permettre de + infinitif, avec y juste devant revenir.",
+                "de": "Se permettre de + Infinitiv, mit y direkt vor revenir."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "cest-a-dire",
+              "context": { "roleId": "invite", "text": "Disons que le tournage a été… sportif." },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Vous avez donc toujours détesté le sport ?" },
+                { "optionId": "o2", "text": "Sportif ? C’est-à-dire ?" },
+                { "optionId": "o3", "text": "Le tournage n’a donc pas encore commencé ?" },
+                { "optionId": "o4", "text": "Vous refusez donc d’en dire un seul mot ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Sportif is a euphemism for difficult: the right follow-up asks what lies behind it.",
+                "fr": "Sportif est ici un euphémisme pour difficile : la bonne relance demande ce qu’il cache.",
+                "de": "Sportif ist hier ein Euphemismus für schwierig: Die passende Nachfrage will wissen, was dahintersteckt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "temps",
+              "context": { "roleId": "invite", "text": "Pardon… L’émotion me coupe la voix." },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Plus fort, je vous prie, et sans pause." },
+                { "optionId": "o2", "text": "Vous n’éprouvez donc rien ?" },
+                { "optionId": "o3", "text": "Vous trouvez donc cette histoire amusante ?" },
+                { "optionId": "o4", "text": "Prenez votre temps, nous ne sommes pas pressés." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He is overcome: she lets the silence settle. The other replies ignore or contradict what he feels.",
+                "fr": "L’émotion le submerge : elle laisse le silence s’installer. Les autres réponses ignorent ou contredisent ce qu’il ressent.",
+                "de": "Die Rührung überwältigt ihn: Sie lässt die Stille zu. Die anderen Antworten übergehen sein Gefühl oder widersprechen ihm."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "oblige",
+              "context": {
+                "roleId": "invite",
+                "text": "Je préférerais ne pas parler de mon divorce."
+              },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "C’est votre droit. Rien ne vous oblige à répondre." },
+                {
+                  "optionId": "o2",
+                  "text": "Très bien : qui a demandé le divorce, vous ou elle ?"
+                },
+                { "optionId": "o3", "text": "Puisque vous y tenez, parlons-en longuement." },
+                { "optionId": "o4", "text": "Merci d’avoir abordé ce divorce de vous-même." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He sets a limit and she respects it. The other replies act as if he had agreed to talk.",
+                "fr": "Il pose une limite et elle la respecte. Les autres réponses font comme s’il avait accepté d’en parler.",
+                "de": "Er setzt eine Grenze und sie achtet sie. Die anderen Antworten tun so, als wollte er darüber reden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "revenir",
+              "context": {
+                "roleId": "invite",
+                "text": "Ma démission ? Oh, regardez plutôt ce soleil !"
+              },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Merci, voilà une réponse très précise." },
+                { "optionId": "o2", "text": "Vous avez donc démissionné à cause du soleil ?" },
+                {
+                  "optionId": "o3",
+                  "text": "Il est superbe. Mais votre démission, je me permets d’y revenir."
+                },
+                { "optionId": "o4", "text": "Vous n’avez donc jamais démissionné ?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He dodges with a remark about the weather; she returns politely to the resignation.",
+                "fr": "Il se dérobe par une remarque sur le temps ; elle revient poliment à la démission.",
+                "de": "Er weicht mit einer Bemerkung über das Wetter aus; sie kommt höflich auf den Rücktritt zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "disiez",
+              "context": { "roleId": "invite", "text": "Non, vraiment, je n’ai jamais douté." },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Vous avouez donc avoir douté chaque jour ?" },
+                {
+                  "optionId": "o2",
+                  "text": "Vous disiez tout à l’heure que vous aviez failli tout arrêter."
+                },
+                { "optionId": "o3", "text": "Merci de reconnaître enfin vos doutes." },
+                {
+                  "optionId": "o4",
+                  "text": "Et ces doutes dont vous venez de parler, d’où venaient-ils ?"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She sets his earlier words against his denial. The other replies act as if he had just admitted to doubts.",
+                "fr": "Elle oppose ses propos antérieurs à sa dénégation. Les autres réponses font comme s’il venait d’avouer des doutes.",
+                "de": "Sie stellt seine früheren Worte seiner Verneinung gegenüber. Die anderen Antworten tun so, als hätte er gerade Zweifel eingeräumt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "vecu",
+              "context": {
+                "roleId": "invite",
+                "text": "Du jour au lendemain, plus personne ne m’a appelé."
+              },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Comment avez-vous supporté tous ces appels ?" },
+                { "optionId": "o2", "text": "Le téléphone sonnait donc sans arrêt ?" },
+                { "optionId": "o3", "text": "Vous n’aviez donc plus un instant de calme ?" },
+                { "optionId": "o4", "text": "Comment avez-vous vécu ce silence ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The calls stopped: she asks how he felt about it. The other replies assume that the phone kept ringing.",
+                "fr": "Les appels ont cessé : elle l’interroge sur son ressenti. Les autres réponses supposent que le téléphone sonnait encore.",
+                "de": "Die Anrufe blieben aus: Sie fragt nach seinem Empfinden. Die anderen Antworten setzen voraus, dass das Telefon weiter klingelte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "marque",
+              "context": {
+                "roleId": "invite",
+                "text": "J’ai couvert onze conflits. Par où voulez-vous que je commence ?"
+              },
+              "roleId": "journaliste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Par le souvenir le plus vif : qu’est-ce qui vous a le plus marqué ?"
+                },
+                { "optionId": "o2", "text": "Par le conflit que vous n’avez pas couvert." },
+                { "optionId": "o3", "text": "Vous n’avez donc jamais quitté la rédaction ?" },
+                { "optionId": "o4", "text": "Dommage que vous n’ayez jamais vu la guerre." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks for a starting point: she gives him one with an open question. The other replies contradict his experience.",
+                "fr": "Il demande un point de départ : elle le lui donne par une question ouverte. Les autres réponses contredisent son expérience.",
+                "de": "Er bittet um einen Ausgangspunkt: Sie gibt ihn ihm mit einer offenen Frage. Die anderen Antworten widersprechen seiner Erfahrung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-relance",
+              "wordId": "relance",
+              "prompt": {
+                "en": "follow-up question in an interview (rel…)",
+                "de": "Nachfrage im Interview (rel…)"
+              },
+              "accepted": { "answers": ["une relance", "la relance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une relance.",
+                "fr": "Nom féminin : une relance.",
+                "de": "Feminines Nomen: une relance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-confidence",
+              "wordId": "confidence",
+              "prompt": {
+                "en": "something personal confided to someone (confid…)",
+                "de": "vertrauliche, persönliche Mitteilung (confid…)"
+              },
+              "accepted": { "answers": ["une confidence", "la confidence"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une confidence.",
+                "fr": "Nom féminin : une confidence.",
+                "de": "Feminines Nomen: une confidence."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-faux-fuyant",
+              "wordId": "faux-fuyant",
+              "prompt": {
+                "en": "evasion, way of dodging a question (faux-…)",
+                "de": "Ausflucht, ausweichende Antwort (faux-…)"
+              },
+              "accepted": { "answers": ["un faux-fuyant", "le faux-fuyant"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with a hyphen: un faux-fuyant.",
+                "fr": "Nom masculin, avec un trait d’union : un faux-fuyant.",
+                "de": "Maskulines Nomen mit Bindestrich: un faux-fuyant."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mutisme",
+              "wordId": "mutisme",
+              "prompt": {
+                "en": "obstinate silence, refusal to speak (mut…)",
+                "de": "beharrliches Schweigen, Weigerung zu sprechen (mut…)"
+              },
+              "accepted": { "answers": ["un mutisme", "le mutisme"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un mutisme.",
+                "fr": "Nom masculin : un mutisme.",
+                "de": "Maskulines Nomen: un mutisme."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "vecu",
+              "context": { "roleId": "invite", "text": "Mon restaurant a fermé en un week-end." },
+              "roleId": "journaliste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Comment" },
+                { "tokenId": "t2", "text": "êtes-vous" },
+                { "tokenId": "t3", "text": "avez-vous" },
+                { "tokenId": "t4", "text": "vécu" },
+                { "tokenId": "t5", "text": "cet" },
+                { "tokenId": "t6", "text": "cette" },
+                { "tokenId": "t7", "text": "fermeture ?" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t1", "t3", "t4", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Vivre takes the auxiliary avoir, and fermeture is feminine: cette.",
+                "fr": "Vivre se conjugue avec avoir, et fermeture est féminin : cette.",
+                "de": "Vivre bildet das Passé composé mit avoir, und fermeture ist feminin: cette."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "disiez",
+              "context": { "roleId": "invite", "text": "Je n’en veux à personne, vous savez." },
+              "roleId": "journaliste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "dites" },
+                { "tokenId": "t3", "text": "disiez" },
+                { "tokenId": "t4", "text": "tout à l’heure que" },
+                { "tokenId": "t5", "text": "vos associés" },
+                { "tokenId": "t6", "text": "vous aient" },
+                { "tokenId": "t7", "text": "vous avaient" },
+                { "tokenId": "t8", "text": "trahi." }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t1", "t3", "t4", "t5", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Tout à l’heure refers to the past here, hence disiez; after dire que in a statement, the indicative: avaient trahi.",
+                "fr": "Tout à l’heure renvoie ici au passé, d’où disiez ; après dire que qui rapporte un fait, l’indicatif : avaient trahi.",
+                "de": "Tout à l’heure bezieht sich hier auf die Vergangenheit, daher disiez; nach dire que in einer Aussage steht der Indikativ: avaient trahi."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "revenir",
+              "context": {
+                "roleId": "invite",
+                "text": "Et si nous parlions plutôt de vos auditeurs ?"
+              },
+              "roleId": "journaliste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous éludez la question ; je me" },
+                { "tokenId": "t2", "text": "permet" },
+                { "tokenId": "t3", "text": "permets" },
+                { "tokenId": "t4", "text": "de le" },
+                { "tokenId": "t5", "text": "d’y" },
+                { "tokenId": "t6", "text": "revenir." }
+              ],
+              "distractorTokenIds": ["t2", "t4"],
+              "acceptedOrders": [["t1", "t3", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Je takes permets with -s, and revenir à la question becomes y revenir.",
+                "fr": "Avec je, on écrit permets avec -s, et revenir à la question devient y revenir.",
+                "de": "Mit je steht permets mit -s, und aus revenir à la question wird y revenir."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "marque",
+              "context": {
+                "roleId": "invite",
+                "text": "Quarante ans de cuisine, c’est long à raconter."
+              },
+              "roleId": "journaliste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce que" },
+                { "tokenId": "t2", "text": "Qu’est-ce qui" },
+                { "tokenId": "t3", "text": "vous" },
+                { "tokenId": "t4", "text": "ont" },
+                { "tokenId": "t5", "text": "a" },
+                { "tokenId": "t6", "text": "le plus marqué pendant ces années ?" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t2", "t3", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The question word is the subject, so qu’est-ce qui, with a singular verb: a.",
+                "fr": "Le mot interrogatif est sujet : qu’est-ce qui, avec un verbe au singulier : a.",
+                "de": "Das Fragewort ist Subjekt: qu’est-ce qui, mit dem Verb im Singular: a."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "journaliste",
+                  "before": "Vous avez dirigé les urgences pendant vingt ans. De toutes ces nuits de garde,",
+                  "translation": {
+                    "en": "You ran the emergency department for twenty years. Of all those nights on duty, what struck you most?",
+                    "de": "Sie haben zwanzig Jahre lang die Notaufnahme geleitet. Was hat Sie in all diesen Nachtdiensten am meisten beeindruckt?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "marque",
+                    "accepted": {
+                      "answers": [
+                        "qu’est-ce qui vous a le plus marqué",
+                        "qu’est-ce qui vous a marqué le plus"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The open question: qu’est-ce qui vous a le plus marqué ? Marqué is masculine, like the guest.",
+                      "fr": "La question ouverte : qu’est-ce qui vous a le plus marqué ? Marqué est au masculin, comme l’invité.",
+                      "de": "Die offene Frage: qu’est-ce qui vous a le plus marqué ? Marqué steht im Maskulinum, wie der Gast."
+                    }
+                  },
+                  "after": "? (qu’est-ce qui, marquer)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "invite",
+                  "before": "Rien de particulier. On fait son métier.",
+                  "translation": {
+                    "en": "Nothing in particular. You do your job.",
+                    "de": "Nichts Besonderes. Man macht seine Arbeit."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "journaliste",
+                  "before": "« Son métier »…",
+                  "translation": {
+                    "en": "“Your job”… Meaning?",
+                    "de": "„Seine Arbeit“… Das heißt?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "cest-a-dire",
+                    "accepted": { "answers": ["C’est-à-dire", "c’est-à-dire"] },
+                    "answerExplanation": {
+                      "en": "She asks him to spell out a vague phrase: C’est-à-dire ? It takes two hyphens.",
+                      "fr": "Elle lui fait préciser une formule vague : C’est-à-dire ? L’expression prend deux traits d’union.",
+                      "de": "Sie lässt ihn eine vage Formulierung erläutern: C’est-à-dire ? Der Ausdruck hat zwei Bindestriche."
+                    }
+                  },
+                  "after": "? (dire)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "invite",
+                  "before": "On soigne, on rentre, on dort mal. Enfin, il y a eu un soir…",
+                  "translation": {
+                    "en": "You treat people, you go home, you sleep badly. Well, there was one evening…",
+                    "de": "Man behandelt, man geht nach Hause, man schläft schlecht. Na ja, da war ein Abend…"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "journaliste",
+                  "before": "Un soir…",
+                  "translation": {
+                    "en": "One evening… Take your time.",
+                    "de": "Ein Abend… Lassen Sie sich Zeit."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "temps",
+                    "accepted": {
+                      "answers": [
+                        "Prenez votre temps",
+                        "Prenez tout votre temps",
+                        "Prenez le temps qu’il faut",
+                        "Prenez le temps qu’il vous faut"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He hesitates: Prenez votre temps gives him room to speak.",
+                      "fr": "Il hésite : Prenez votre temps lui laisse l’espace de parler.",
+                      "de": "Er zögert: Prenez votre temps gibt ihm Raum zum Reden."
+                    }
+                  },
+                  "after": ". (prendre)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "invite",
+                  "before": "Non, laissez. Je n’en ai jamais parlé, même à ma femme.",
+                  "translation": {
+                    "en": "No, leave it. I’ve never spoken about it, not even to my wife.",
+                    "de": "Nein, lassen Sie es. Ich habe nie darüber gesprochen, nicht einmal mit meiner Frau."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "journaliste",
+                  "before": "Je comprends.",
+                  "translation": {
+                    "en": "I understand. Nothing obliges you to answer.",
+                    "de": "Ich verstehe. Nichts zwingt Sie zu antworten."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "oblige",
+                    "accepted": {
+                      "answers": [
+                        "Rien ne vous oblige à répondre",
+                        "Rien ne vous oblige à me répondre"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She respects his refusal: Rien ne vous oblige à répondre.",
+                      "fr": "Elle respecte son refus : Rien ne vous oblige à répondre.",
+                      "de": "Sie achtet seine Weigerung: Rien ne vous oblige à répondre."
+                    }
+                  },
+                  "after": ". (rien, obliger, répondre)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "invite",
+                  "before": "Merci. De toute façon, j’ai tourné la page.",
+                  "translation": {
+                    "en": "Thank you. Anyway, I’ve moved on.",
+                    "de": "Danke. Ich habe ohnehin damit abgeschlossen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "journaliste",
+                  "before": "",
+                  "translation": {
+                    "en": "You were saying earlier that you slept badly. Have you really moved on?",
+                    "de": "Sie sagten vorhin, dass Sie schlecht schliefen. Haben Sie wirklich damit abgeschlossen?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-5",
+                    "expressionId": "disiez",
+                    "accepted": {
+                      "answers": [
+                        "Vous disiez tout à l’heure",
+                        "Tout à l’heure, vous disiez",
+                        "Tout à l’heure vous disiez",
+                        "Vous me disiez tout à l’heure",
+                        "Vous nous disiez tout à l’heure",
+                        "Tout à l’heure, vous me disiez",
+                        "Tout à l’heure, vous nous disiez"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She picks up his own words: Vous disiez tout à l’heure que…",
+                      "fr": "Elle reprend ses propres mots : Vous disiez tout à l’heure que…",
+                      "de": "Sie greift seine eigenen Worte auf: Vous disiez tout à l’heure que…"
+                    }
+                  },
+                  "after": "que vous dormiez mal. La page est-elle vraiment tournée ? (dire à l’imparfait, tout à l’heure)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "invite",
+                  "before": "Vous ne lâchez rien… Ce soir-là, j’ai perdu un petit patient de six ans.",
+                  "translation": {
+                    "en": "You don’t give up… That evening, I lost a little patient, six years old.",
+                    "de": "Sie lassen nicht locker… An jenem Abend habe ich einen kleinen Patienten verloren, sechs Jahre alt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "journaliste",
+                  "before": "Merci de nous l’avoir confié.",
+                  "translation": {
+                    "en": "Thank you for confiding that to us.",
+                    "de": "Danke, dass Sie uns das anvertraut haben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "invite",
+                  "before": "C’est la première fois que je le dis à voix haute.",
+                  "translation": {
+                    "en": "It’s the first time I’ve said it out loud.",
+                    "de": "Es ist das erste Mal, dass ich es laut ausspreche."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

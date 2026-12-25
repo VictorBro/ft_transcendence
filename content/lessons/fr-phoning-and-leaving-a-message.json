@@ -1,0 +1,1758 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-phoning-and-leaving-a-message",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Téléphoner et laisser un message",
+  "objective": {
+    "en": "Phone a practice, say who you are and why you are calling, ask to speak to someone and leave a message.",
+    "fr": "Appeler un cabinet, te présenter, dire pourquoi tu appelles, demander une personne et laisser un message.",
+    "de": "In einer Praxis anrufen, dich vorstellen, den Grund nennen, nach einer Person fragen und eine Nachricht hinterlassen."
+  },
+  "estimatedMinutes": 25,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:36:29.641Z",
+    "inputHashes": {
+      "outline": "1cc7b3c37f7e2cc6ba3e8ef4df2fe279b809e7335e0943ae71927b36dce238be",
+      "brief": "26e74559b7120bdd284ca424bcf990373e52f9f29e66d7913d52dc8082f9e1ae"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["cabinet", "ligne", "dossier", "renseignement", "disponible"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "a-lappareil",
+                "je-voudrais-parler-a",
+                "de-la-part-de-qui",
+                "je-vous-appelle",
+                "ne-quittez-pas",
+                "laisser-un-message",
+                "elle-peut-me-rappeler",
+                "vous-pouvez-me-joindre"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "secretaire",
+                  "text": "Cabinet de kiné, Sophie à l’appareil, bonjour !",
+                  "translation": {
+                    "en": "Physiotherapy practice, Sophie speaking, hello!",
+                    "de": "Physiotherapiepraxis, Sophie am Apparat, guten Tag!"
+                  },
+                  "note": {
+                    "en": "The receptionist names the practice, then herself. Kiné is short for kinésithérapeute.",
+                    "fr": "La secrétaire dit le nom du cabinet, puis son prénom. Kiné est le mot court pour kinésithérapeute.",
+                    "de": "Die Sekretärin nennt die Praxis und dann ihren Vornamen. Kiné ist die Kurzform von kinésithérapeute."
+                  },
+                  "expressionIds": ["a-lappareil"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "patient",
+                  "text": "Bonjour, madame. Je voudrais parler à Madame Morel, s’il vous plaît.",
+                  "translation": {
+                    "en": "Hello. I would like to speak to Mrs Morel, please.",
+                    "de": "Guten Tag. Ich möchte gern mit Frau Morel sprechen, bitte."
+                  },
+                  "note": {
+                    "en": "Greet first, then ask for the person.",
+                    "fr": "Salue d’abord, puis demande la personne.",
+                    "de": "Grüß zuerst und frag dann nach der Person."
+                  },
+                  "expressionIds": ["je-voudrais-parler-a"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "secretaire",
+                  "text": "C’est de la part de qui ?",
+                  "translation": { "en": "Who’s calling?", "de": "Wen darf ich melden?" },
+                  "note": {
+                    "en": "She wants to know the caller’s name.",
+                    "fr": "Elle veut savoir le nom de la personne qui appelle.",
+                    "de": "Sie möchte den Namen des Anrufers wissen."
+                  },
+                  "expressionIds": ["de-la-part-de-qui"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "patient",
+                  "text": "De Lucas Petit. Je vous appelle au sujet de mon rendez-vous de jeudi.",
+                  "translation": {
+                    "en": "Lucas Petit. I’m calling you about my appointment on Thursday.",
+                    "de": "Lucas Petit. Ich rufe Sie wegen meines Termins am Donnerstag an."
+                  },
+                  "note": {
+                    "en": "De + name answers the question; then he gives the reason for his call.",
+                    "fr": "De + nom répond à la question ; ensuite, il donne la raison de son appel.",
+                    "de": "De + Name beantwortet die Frage; dann nennt er den Grund für seinen Anruf."
+                  },
+                  "expressionIds": ["je-vous-appelle"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "secretaire",
+                  "text": "Ne quittez pas. Je regarde si elle est disponible.",
+                  "translation": {
+                    "en": "Hold the line, please. I’ll see if she’s available.",
+                    "de": "Bleiben Sie bitte dran. Ich sehe nach, ob sie verfügbar ist."
+                  },
+                  "note": {
+                    "en": "You wait on the phone and do not hang up.",
+                    "fr": "Tu attends au téléphone et tu ne raccroches pas.",
+                    "de": "Du wartest am Telefon und legst nicht auf."
+                  },
+                  "expressionIds": ["ne-quittez-pas"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "patient",
+                  "text": "D’accord, merci.",
+                  "translation": { "en": "All right, thank you.", "de": "In Ordnung, danke." },
+                  "note": {
+                    "en": "A short, polite answer while you wait.",
+                    "fr": "Une réponse courte et polie avant d’attendre.",
+                    "de": "Eine kurze, höfliche Antwort vor dem Warten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "secretaire",
+                  "text": "Monsieur Petit ? Désolée, sa ligne est occupée.",
+                  "translation": {
+                    "en": "Mr Petit? I’m sorry, her line is busy.",
+                    "de": "Herr Petit? Tut mir leid, ihre Leitung ist besetzt."
+                  },
+                  "note": {
+                    "en": "Mrs Morel is already on the phone. Désolée has -e because a woman is speaking.",
+                    "fr": "Madame Morel est déjà au téléphone. Désolée prend un -e parce qu’une femme parle.",
+                    "de": "Frau Morel telefoniert schon. Désolée hat ein -e, weil eine Frau spricht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "patient",
+                  "text": "Ce n’est pas grave. Je peux laisser un message ?",
+                  "translation": {
+                    "en": "Never mind. Can I leave a message?",
+                    "de": "Das macht nichts. Kann ich eine Nachricht hinterlassen?"
+                  },
+                  "note": {
+                    "en": "Ce n’est pas grave accepts an apology kindly.",
+                    "fr": "Ce n’est pas grave est une réponse gentille à une excuse.",
+                    "de": "Mit Ce n’est pas grave reagierst du freundlich auf eine Entschuldigung."
+                  },
+                  "expressionIds": ["laisser-un-message"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "secretaire",
+                  "text": "Bien sûr, je vous écoute.",
+                  "translation": { "en": "Of course, go ahead.", "de": "Natürlich, ich höre." },
+                  "note": {
+                    "en": "Je vous écoute invites you to speak.",
+                    "fr": "Je vous écoute t’invite à parler.",
+                    "de": "Je vous écoute lädt dich ein zu sprechen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "patient",
+                  "text": "Je ne suis pas libre jeudi. Elle peut me rappeler ?",
+                  "translation": {
+                    "en": "I’m not free on Thursday. Can she call me back?",
+                    "de": "Ich habe am Donnerstag keine Zeit. Kann sie mich zurückrufen?"
+                  },
+                  "note": {
+                    "en": "A good message is short: the problem, then the request.",
+                    "fr": "Un bon message est court : le problème, puis la demande.",
+                    "de": "Eine gute Nachricht ist kurz: erst das Problem, dann die Bitte."
+                  },
+                  "expressionIds": ["elle-peut-me-rappeler"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "secretaire",
+                  "text": "Oui, cet après-midi. Quel est votre numéro ?",
+                  "translation": {
+                    "en": "Yes, this afternoon. What’s your number?",
+                    "de": "Ja, heute Nachmittag. Wie ist Ihre Nummer?"
+                  },
+                  "note": {
+                    "en": "She asks for the phone number.",
+                    "fr": "Elle demande le numéro de téléphone.",
+                    "de": "Sie fragt nach der Telefonnummer."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "patient",
+                  "text": "Vous pouvez me joindre au 06 39 98 12 45. Merci, au revoir !",
+                  "translation": {
+                    "en": "You can reach me on 06 39 98 12 45. Thank you, goodbye!",
+                    "de": "Sie erreichen mich unter 06 39 98 12 45. Danke, auf Wiederhören!"
+                  },
+                  "note": {
+                    "en": "French phone numbers are usually said two digits at a time.",
+                    "fr": "En France, on dit en général les numéros de téléphone deux chiffres par deux chiffres.",
+                    "de": "In Frankreich nennt man Telefonnummern meist in Zweiergruppen."
+                  },
+                  "expressionIds": ["vous-pouvez-me-joindre"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "a-lappareil",
+                  "answerExplanation": {
+                    "en": "It follows your name when you introduce yourself on the phone.",
+                    "fr": "Cette expression suit ton nom quand tu te présentes au téléphone.",
+                    "de": "Das steht nach deinem Namen, wenn du dich am Telefon vorstellst."
+                  }
+                },
+                {
+                  "id": "je-voudrais-parler-a",
+                  "answerExplanation": {
+                    "en": "It asks politely for a person: parler à + name.",
+                    "fr": "Tu demandes poliment une personne : parler à + nom.",
+                    "de": "So fragst du höflich nach einer Person: parler à + Name."
+                  }
+                },
+                {
+                  "id": "de-la-part-de-qui",
+                  "answerExplanation": {
+                    "en": "The receptionist asks who is calling.",
+                    "fr": "La secrétaire demande qui appelle.",
+                    "de": "Die Sekretärin fragt, wer anruft."
+                  }
+                },
+                {
+                  "id": "je-vous-appelle",
+                  "answerExplanation": {
+                    "en": "Au sujet de introduces the reason for the call.",
+                    "fr": "Au sujet de introduit la raison de l’appel.",
+                    "de": "Au sujet de leitet den Grund für den Anruf ein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ne-quittez-pas",
+                  "answerExplanation": {
+                    "en": "Quitter means to leave: here, do not leave the phone.",
+                    "fr": "Quitter, c’est partir d’un lieu : ici, on te demande de rester au téléphone.",
+                    "de": "Quitter heißt verlassen: Hier sollst du am Telefon bleiben."
+                  }
+                },
+                {
+                  "id": "laisser-un-message",
+                  "answerExplanation": {
+                    "en": "Laisser un message means to leave a message.",
+                    "fr": "Tu laisses un message quand la personne n’est pas là.",
+                    "de": "Laisser un message heißt eine Nachricht hinterlassen."
+                  }
+                },
+                {
+                  "id": "elle-peut-me-rappeler",
+                  "answerExplanation": {
+                    "en": "Rappeler means to call back; me comes before the verb.",
+                    "fr": "Rappeler, c’est appeler de nouveau ; me se place devant le verbe.",
+                    "de": "Rappeler heißt zurückrufen; me steht vor dem Verb."
+                  }
+                },
+                {
+                  "id": "vous-pouvez-me-joindre",
+                  "answerExplanation": {
+                    "en": "Joindre means to reach someone by phone here; the number follows au.",
+                    "fr": "Joindre quelqu’un, c’est ici lui parler au téléphone ; le numéro vient après au.",
+                    "de": "Joindre heißt hier jemanden telefonisch erreichen; die Nummer folgt auf au."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "cabinet",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un cabinet, the place where a doctor works.",
+                    "fr": "Nom masculin : un cabinet, le lieu où travaille un médecin.",
+                    "de": "Maskulines Nomen: un cabinet, dort arbeitet ein Arzt."
+                  }
+                },
+                {
+                  "id": "ligne",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une ligne. La ligne est occupée.",
+                    "fr": "Nom féminin : une ligne. La ligne est occupée.",
+                    "de": "Feminines Nomen: une ligne. La ligne est occupée."
+                  }
+                },
+                {
+                  "id": "dossier",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un dossier, a set of documents.",
+                    "fr": "Nom masculin : un dossier, un ensemble de documents.",
+                    "de": "Maskulines Nomen: un dossier, eine Sammlung von Unterlagen."
+                  }
+                },
+                {
+                  "id": "renseignement",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un renseignement, something you want to know.",
+                    "fr": "Nom masculin : un renseignement, une chose que tu veux savoir.",
+                    "de": "Maskulines Nomen: un renseignement, etwas, das du wissen möchtest."
+                  }
+                },
+                {
+                  "id": "disponible",
+                  "answerExplanation": {
+                    "en": "Someone who is disponible has time for you.",
+                    "fr": "Une personne disponible a du temps pour toi.",
+                    "de": "Wer disponible ist, hat Zeit für dich."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["cabinet", "ligne", "dossier", "renseignement"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "a-lappareil",
+              "context": {
+                "roleId": "patient",
+                "text": "Allô, bonjour. Je suis bien au cabinet de kiné ?"
+              },
+              "roleId": "secretaire",
+              "before": "Oui, monsieur. Sophie",
+              "after": "",
+              "choiceExpressionIds": [
+                "a-lappareil",
+                "je-voudrais-parler-a",
+                "elle-peut-me-rappeler",
+                "vous-pouvez-me-joindre"
+              ],
+              "answerExplanation": {
+                "en": "She introduces herself: first name + à l’appareil.",
+                "fr": "Elle se présente : prénom + à l’appareil.",
+                "de": "Sie stellt sich vor: Vorname + à l’appareil."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "je-voudrais-parler-a",
+              "context": { "roleId": "secretaire", "text": "Cabinet de kiné, bonjour !" },
+              "roleId": "patient",
+              "before": "Bonjour, madame.",
+              "after": "Monsieur Girard, s’il vous plaît.",
+              "choiceExpressionIds": [
+                "vous-pouvez-me-joindre",
+                "je-voudrais-parler-a",
+                "a-lappareil",
+                "elle-peut-me-rappeler"
+              ],
+              "answerExplanation": {
+                "en": "He asks for a person: Je voudrais parler à + name.",
+                "fr": "Il demande une personne : Je voudrais parler à + nom.",
+                "de": "Er fragt nach einer Person: Je voudrais parler à + Name."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "de-la-part-de-qui",
+              "context": {
+                "roleId": "patient",
+                "text": "Bonjour, je voudrais parler au directeur."
+              },
+              "roleId": "secretaire",
+              "before": "Oui, monsieur.",
+              "after": "",
+              "choiceExpressionIds": [
+                "laisser-un-message",
+                "elle-peut-me-rappeler",
+                "de-la-part-de-qui",
+                "a-lappareil"
+              ],
+              "answerExplanation": {
+                "en": "The caller has not given his name, so she asks for it.",
+                "fr": "Le patient n’a pas dit son nom, alors elle le demande.",
+                "de": "Der Anrufer hat seinen Namen nicht genannt, also fragt sie danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "je-vous-appelle",
+              "context": { "roleId": "secretaire", "text": "Bonjour, monsieur. Je vous écoute." },
+              "roleId": "patient",
+              "before": "Bonjour.",
+              "after": "ma facture.",
+              "choiceExpressionIds": [
+                "je-voudrais-parler-a",
+                "vous-pouvez-me-joindre",
+                "elle-peut-me-rappeler",
+                "je-vous-appelle"
+              ],
+              "answerExplanation": {
+                "en": "The bill is the reason for the call: au sujet de ma facture.",
+                "fr": "La facture est la raison de l’appel : au sujet de ma facture.",
+                "de": "Die Rechnung ist der Grund für den Anruf: au sujet de ma facture."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ne-quittez-pas",
+              "context": {
+                "roleId": "patient",
+                "text": "Je voudrais parler à Monsieur Girard. C’est Lucas Petit."
+              },
+              "roleId": "secretaire",
+              "before": "Très bien, monsieur Petit.",
+              "after": "Il arrive.",
+              "choiceExpressionIds": [
+                "de-la-part-de-qui",
+                "ne-quittez-pas",
+                "laisser-un-message",
+                "vous-pouvez-me-joindre"
+              ],
+              "answerExplanation": {
+                "en": "She already knows his name; she asks him to wait on the phone.",
+                "fr": "Elle sait déjà son nom ; elle lui demande d’attendre au téléphone.",
+                "de": "Sie kennt seinen Namen schon; sie bittet ihn, am Telefon zu warten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "laisser-un-message",
+              "context": {
+                "roleId": "secretaire",
+                "text": "Madame Morel n’est pas là aujourd’hui."
+              },
+              "roleId": "patient",
+              "before": "Ah, dommage.",
+              "after": "",
+              "choiceExpressionIds": [
+                "ne-quittez-pas",
+                "de-la-part-de-qui",
+                "laisser-un-message",
+                "vous-pouvez-me-joindre"
+              ],
+              "answerExplanation": {
+                "en": "She is not there, so he asks to leave a message.",
+                "fr": "Elle n’est pas là, alors il demande s’il peut laisser un message.",
+                "de": "Sie ist nicht da, also möchte er eine Nachricht hinterlassen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "elle-peut-me-rappeler",
+              "context": {
+                "roleId": "secretaire",
+                "text": "Madame Morel est en rendez-vous jusqu’à midi."
+              },
+              "roleId": "patient",
+              "before": "D’accord.",
+              "after": "Je suis chez moi cet après-midi.",
+              "choiceExpressionIds": [
+                "elle-peut-me-rappeler",
+                "de-la-part-de-qui",
+                "a-lappareil",
+                "je-vous-appelle"
+              ],
+              "answerExplanation": {
+                "en": "He will be at home later, so he asks for a call back.",
+                "fr": "Il sera chez lui plus tard, alors il demande un rappel.",
+                "de": "Er ist später zu Hause, also bittet er um einen Rückruf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "vous-pouvez-me-joindre",
+              "context": { "roleId": "secretaire", "text": "Quel est votre numéro, monsieur ?" },
+              "roleId": "patient",
+              "before": "",
+              "after": "06 39 98 20 31, après dix-sept heures.",
+              "choiceExpressionIds": [
+                "je-vous-appelle",
+                "je-voudrais-parler-a",
+                "de-la-part-de-qui",
+                "vous-pouvez-me-joindre"
+              ],
+              "answerExplanation": {
+                "en": "He gives his number: Vous pouvez me joindre au + number.",
+                "fr": "Il donne son numéro : Vous pouvez me joindre au + numéro.",
+                "de": "Er nennt seine Nummer: Vous pouvez me joindre au + Nummer."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "a-lappareil",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bonjour," },
+                { "tokenId": "t2", "text": "Lucas Petit" },
+                { "tokenId": "t3", "text": "à" },
+                { "tokenId": "t4", "text": "l’appareil." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Greeting, then name, then à l’appareil.",
+                "fr": "La salutation, puis le nom, puis à l’appareil.",
+                "de": "Erst der Gruß, dann der Name, dann à l’appareil."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "je-voudrais-parler-a",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "voudrais" },
+                { "tokenId": "t3", "text": "parler" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "la" },
+                { "tokenId": "t6", "text": "directrice." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Je voudrais + infinitive, then à + the person.",
+                "fr": "Je voudrais + infinitif, puis à + la personne.",
+                "de": "Je voudrais + Infinitiv, dann à + die Person."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "de-la-part-de-qui",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "de la part" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "qui" },
+                { "tokenId": "t5", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In this set question, qui comes at the end.",
+                "fr": "Dans cette question toute faite, qui est à la fin.",
+                "de": "In dieser festen Frage steht qui am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "je-vous-appelle",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "appelle" },
+                { "tokenId": "t4", "text": "au sujet" },
+                { "tokenId": "t5", "text": "de" },
+                { "tokenId": "t6", "text": "votre annonce." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Vous comes before the verb; the reason follows au sujet de.",
+                "fr": "Vous se place devant le verbe ; la raison vient après au sujet de.",
+                "de": "Vous steht vor dem Verb; der Grund folgt auf au sujet de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ne-quittez-pas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ne" },
+                { "tokenId": "t2", "text": "quittez" },
+                { "tokenId": "t3", "text": "pas," },
+                { "tokenId": "t4", "text": "monsieur." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ne and pas go around the verb quittez.",
+                "fr": "Ne et pas entourent le verbe quittez.",
+                "de": "Ne und pas umschließen das Verb quittez."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "laisser-un-message",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "peux" },
+                { "tokenId": "t3", "text": "laisser" },
+                { "tokenId": "t4", "text": "un" },
+                { "tokenId": "t5", "text": "message" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Je peux + infinitive: here the voice makes it a question.",
+                "fr": "Je peux + infinitif : ici, la voix fait la question.",
+                "de": "Je peux + Infinitiv: Hier macht die Stimme daraus eine Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "elle-peut-me-rappeler",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Elle" },
+                { "tokenId": "t2", "text": "peut" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "rappeler" },
+                { "tokenId": "t5", "text": "demain ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Me stands just before the infinitive rappeler.",
+                "fr": "Me se place juste devant l’infinitif rappeler.",
+                "de": "Me steht direkt vor dem Infinitiv rappeler."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "vous-pouvez-me-joindre",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "pouvez" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "joindre" },
+                { "tokenId": "t5", "text": "au" },
+                { "tokenId": "t6", "text": "06 39 98 14 52." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Me comes before joindre, and the number follows au.",
+                "fr": "Me se place devant joindre, et le numéro vient après au.",
+                "de": "Me steht vor joindre, und die Nummer folgt auf au."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "a-lappareil",
+              "context": {
+                "roleId": "patient",
+                "text": "Allô ? Je suis bien au cabinet dentaire ?"
+              },
+              "roleId": "secretaire",
+              "options": [
+                { "optionId": "o1", "text": "Elle peut me rappeler ?" },
+                { "optionId": "o2", "text": "Oui, Sophie à l’appareil." },
+                { "optionId": "o3", "text": "Je vous appelle au sujet de ma facture." },
+                { "optionId": "o4", "text": "Vous pouvez me joindre ce soir." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She confirms and introduces herself.",
+                "fr": "Elle dit oui et se présente.",
+                "de": "Sie bestätigt und stellt sich vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "je-voudrais-parler-a",
+              "context": { "roleId": "secretaire", "text": "Cabinet dentaire, bonjour !" },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "C’est de la part de qui ?" },
+                { "optionId": "o2", "text": "Ne quittez pas, monsieur." },
+                { "optionId": "o3", "text": "Bonjour, je voudrais parler à Monsieur Girard." },
+                { "optionId": "o4", "text": "Oui, il est disponible." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The caller greets her and asks for a person. The other replies belong to the receptionist.",
+                "fr": "Le patient salue et demande une personne. Les autres réponses sont pour la secrétaire.",
+                "de": "Der Anrufer grüßt und fragt nach einer Person. Die anderen Antworten passen zur Sekretärin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "de-la-part-de-qui",
+              "context": {
+                "roleId": "patient",
+                "text": "Bonjour, je voudrais parler à Madame Morel."
+              },
+              "roleId": "secretaire",
+              "options": [
+                { "optionId": "o1", "text": "Oui. C’est de la part de qui ?" },
+                { "optionId": "o2", "text": "Elle peut me rappeler ?" },
+                { "optionId": "o3", "text": "Je vous appelle au sujet de mon dos." },
+                { "optionId": "o4", "text": "Je peux laisser un message ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks who is calling. The other replies are things a caller says.",
+                "fr": "Elle demande qui appelle. Les autres réponses sont pour la personne qui appelle.",
+                "de": "Sie fragt, wer anruft. Die anderen Antworten passen zum Anrufer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "je-vous-appelle",
+              "context": {
+                "roleId": "secretaire",
+                "text": "Bonjour, monsieur. C’est à quel sujet ?"
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "De Lucas Petit." },
+                { "optionId": "o2", "text": "Ne quittez pas." },
+                { "optionId": "o3", "text": "C’est de la part de qui ?" },
+                { "optionId": "o4", "text": "Je vous appelle au sujet de mon dossier." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "À quel sujet asks for the reason for the call, not the name.",
+                "fr": "À quel sujet demande la raison de l’appel, pas le nom.",
+                "de": "À quel sujet fragt nach dem Grund des Anrufs, nicht nach dem Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ne-quittez-pas",
+              "context": {
+                "roleId": "patient",
+                "text": "Bonjour. Monsieur Girard est disponible, s’il vous plaît ?"
+              },
+              "roleId": "secretaire",
+              "options": [
+                { "optionId": "o1", "text": "Je voudrais parler à Monsieur Girard." },
+                { "optionId": "o2", "text": "Oui, ne quittez pas." },
+                { "optionId": "o3", "text": "Elle peut me rappeler ?" },
+                { "optionId": "o4", "text": "Non, je vous appelle au sujet de mon dos." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He is available, so she asks the caller to stay on the line.",
+                "fr": "Il est disponible, alors elle demande au patient d’attendre.",
+                "de": "Er ist verfügbar, also bittet sie den Anrufer zu warten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "laisser-un-message",
+              "context": { "roleId": "secretaire", "text": "Désolée, Monsieur Girard est absent." },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Alors, je peux laisser un message ?" },
+                { "optionId": "o2", "text": "Elle peut me rappeler ?" },
+                { "optionId": "o3", "text": "C’est de la part de qui ?" },
+                { "optionId": "o4", "text": "Ne quittez pas, monsieur." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He is absent, so the caller leaves a message. Elle does not fit: Monsieur Girard is a man.",
+                "fr": "Il est absent, alors le patient laisse un message. Elle ne va pas : Monsieur Girard est un homme.",
+                "de": "Er ist nicht da, also hinterlässt der Anrufer eine Nachricht. Elle passt nicht: Monsieur Girard ist ein Mann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "elle-peut-me-rappeler",
+              "context": {
+                "roleId": "secretaire",
+                "text": "Madame Morel n’est pas disponible ce matin."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "C’est de la part de qui ?" },
+                { "optionId": "o2", "text": "Il peut me rappeler cet après-midi ?" },
+                { "optionId": "o3", "text": "Elle peut me rappeler cet après-midi ?" },
+                { "optionId": "o4", "text": "Ne quittez pas, je vous écoute." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for a call back; for Madame Morel, the pronoun is elle.",
+                "fr": "Il demande un rappel ; pour Madame Morel, le pronom est elle.",
+                "de": "Er bittet um einen Rückruf; für Madame Morel ist das Pronomen elle."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "vous-pouvez-me-joindre",
+              "context": { "roleId": "secretaire", "text": "Quel est votre numéro de téléphone ?" },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Je voudrais parler à Madame Morel." },
+                { "optionId": "o2", "text": "C’est de la part de Lucas Petit." },
+                { "optionId": "o3", "text": "Je vous appelle au sujet de ma facture." },
+                { "optionId": "o4", "text": "Vous pouvez me joindre au 06 39 98 33 08." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for his number, and only this reply gives one.",
+                "fr": "Elle demande son numéro, et seule cette réponse en donne un.",
+                "de": "Sie fragt nach seiner Nummer, und nur diese Antwort nennt eine."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-cabinet",
+              "wordId": "cabinet",
+              "prompt": { "en": "practice (a doctor’s)", "de": "Praxis (eines Arztes)" },
+              "accepted": { "answers": ["un cabinet", "un cabinet médical"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un cabinet.",
+                "fr": "Nom masculin : un cabinet.",
+                "de": "Maskulines Nomen: un cabinet."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ligne",
+              "wordId": "ligne",
+              "prompt": { "en": "phone line", "de": "Telefonleitung" },
+              "accepted": {
+                "answers": ["une ligne", "une ligne téléphonique", "une ligne de téléphone"]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: une ligne.",
+                "fr": "Nom féminin : une ligne.",
+                "de": "Feminines Nomen: une ligne."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-dossier",
+              "wordId": "dossier",
+              "prompt": {
+                "en": "file (a patient’s documents)",
+                "de": "Akte (Unterlagen eines Patienten)"
+              },
+              "accepted": { "answers": ["un dossier", "un dossier médical"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un dossier.",
+                "fr": "Nom masculin : un dossier.",
+                "de": "Maskulines Nomen: un dossier."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-renseignement",
+              "wordId": "renseignement",
+              "prompt": { "en": "piece of information (r…)", "de": "Auskunft (r…)" },
+              "accepted": { "answers": ["un renseignement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un renseignement.",
+                "fr": "Nom masculin : un renseignement.",
+                "de": "Maskulines Nomen: un renseignement."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-disponible",
+              "wordId": "disponible",
+              "prompt": { "en": "available (d…)", "de": "verfügbar (d…)" },
+              "accepted": { "answers": ["disponible"] },
+              "answerExplanation": {
+                "en": "Disponible has the same form for a man and a woman.",
+                "fr": "Disponible a la même forme pour un homme et une femme.",
+                "de": "Disponible hat dieselbe Form für Mann und Frau."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "de-la-part-de-qui",
+              "context": {
+                "roleId": "patient",
+                "text": "Allô ? Je voudrais parler au docteur Girard."
+              },
+              "roleId": "secretaire",
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "de la" },
+                { "tokenId": "t3", "text": "part" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "qui, monsieur ?" },
+                { "tokenId": "t6", "text": "du" },
+                { "tokenId": "t7", "text": "quoi, monsieur ?" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Part is feminine here (de la part), and qui asks about a person; quoi asks about a thing.",
+                "fr": "Part est féminin ici (de la part). Qui pose une question sur une personne ; quoi, sur une chose.",
+                "de": "Part ist hier feminin (de la part), und qui fragt nach einer Person; quoi fragt nach einer Sache."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "ne-quittez-pas",
+              "context": {
+                "roleId": "patient",
+                "text": "Je voudrais parler à Madame Morel. C’est Lucas Petit."
+              },
+              "roleId": "secretaire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ne" },
+                { "tokenId": "t2", "text": "quittez" },
+                { "tokenId": "t3", "text": "pas, elle" },
+                { "tokenId": "t4", "text": "arrive." },
+                { "tokenId": "t5", "text": "quitter" },
+                { "tokenId": "t6", "text": "arrivent." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The imperative with vous ends in -ez: quittez. With elle, the verb is arrive.",
+                "fr": "L’impératif avec vous finit ici en -ez : quittez. Avec elle, le verbe est arrive.",
+                "de": "Der Imperativ mit vous endet hier auf -ez: quittez. Mit elle heißt das Verb arrive."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "je-vous-appelle",
+              "context": {
+                "roleId": "secretaire",
+                "text": "Cabinet dentaire, bonjour. Je vous écoute."
+              },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "appelle" },
+                { "tokenId": "t4", "text": "au sujet" },
+                { "tokenId": "t5", "text": "de" },
+                { "tokenId": "t6", "text": "mon ordonnance." },
+                { "tokenId": "t7", "text": "appelles" },
+                { "tokenId": "t8", "text": "du" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "With je, the verb is appelle. Before mon, de does not change; du is de + le.",
+                "fr": "Avec je, le verbe est appelle. Devant mon, de ne change pas ; du, c’est de + le.",
+                "de": "Mit je heißt das Verb appelle. Vor mon bleibt de unverändert; du ist de + le."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "elle-peut-me-rappeler",
+              "context": { "roleId": "secretaire", "text": "Madame Morel est absente ce matin." },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Elle" },
+                { "tokenId": "t2", "text": "peut" },
+                { "tokenId": "t3", "text": "me rappeler" },
+                { "tokenId": "t4", "text": "ce soir ?" },
+                { "tokenId": "t5", "text": "peux" },
+                { "tokenId": "t6", "text": "rappeler moi" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With elle, the verb is peut. Me comes before the infinitive: me rappeler.",
+                "fr": "Avec elle, le verbe est peut. Me se place devant l’infinitif : me rappeler.",
+                "de": "Mit elle heißt das Verb peut. Me steht vor dem Infinitiv: me rappeler."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 232,
+          "timeLimitS": 348,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "secretaire",
+                  "before": "Cabinet dentaire, bonjour !",
+                  "translation": {
+                    "en": "Dental practice, hello!",
+                    "de": "Zahnarztpraxis, guten Tag!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "patient",
+                  "before": "Bonjour, madame. Karim Haddad",
+                  "translation": {
+                    "en": "Hello. Karim Haddad speaking.",
+                    "de": "Guten Tag. Karim Haddad am Apparat."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "a-lappareil",
+                    "accepted": { "answers": ["à l’appareil", "au téléphone"] },
+                    "answerExplanation": {
+                      "en": "He introduces himself: name + à l’appareil.",
+                      "fr": "Il se présente : nom + à l’appareil.",
+                      "de": "Er stellt sich vor: Name + à l’appareil."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "secretaire",
+                  "before": "Bonjour, monsieur. Je vous écoute.",
+                  "translation": {
+                    "en": "Hello, sir. How can I help?",
+                    "de": "Guten Tag. Ich höre."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "patient",
+                  "before": "",
+                  "translation": {
+                    "en": "I would like to speak to Mrs Leroy, please.",
+                    "de": "Ich möchte gern mit Frau Leroy sprechen, bitte."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-voudrais-parler-a",
+                    "accepted": {
+                      "answers": [
+                        "Je voudrais parler à",
+                        "J’aimerais parler à",
+                        "Je souhaiterais parler à",
+                        "Je souhaite parler à",
+                        "Je voudrais parler avec",
+                        "J’aimerais parler avec",
+                        "Je souhaiterais parler avec",
+                        "Je souhaite parler avec"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for a person politely: Je voudrais parler à + name.",
+                      "fr": "Il demande poliment une personne : Je voudrais parler à + nom.",
+                      "de": "Er fragt höflich nach einer Person: Je voudrais parler à + Name."
+                    }
+                  },
+                  "after": "Madame Leroy, s’il vous plaît. (parler)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "secretaire",
+                  "before": "Madame Leroy est absente aujourd’hui. C’est à quel sujet ?",
+                  "translation": {
+                    "en": "Mrs Leroy is away today. What is it about?",
+                    "de": "Frau Leroy ist heute nicht da. Worum geht es?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "patient",
+                  "before": "",
+                  "translation": {
+                    "en": "I’m calling you about my appointment on Monday.",
+                    "de": "Ich rufe Sie wegen meines Termins am Montag an."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "je-vous-appelle",
+                    "accepted": {
+                      "answers": [
+                        "Je vous appelle au sujet de",
+                        "J’appelle au sujet de",
+                        "Je vous téléphone au sujet de",
+                        "Je téléphone au sujet de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives the reason: Je vous appelle au sujet de + the subject.",
+                      "fr": "Il donne la raison : Je vous appelle au sujet de + le sujet.",
+                      "de": "Er nennt den Grund: Je vous appelle au sujet de + das Thema."
+                    }
+                  },
+                  "after": "mon rendez-vous de lundi. (appeler, sujet)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "secretaire",
+                  "before": "Ah, c’est elle qui a votre dossier.",
+                  "translation": {
+                    "en": "Ah, she’s the one who has your file.",
+                    "de": "Ah, sie hat Ihre Akte."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "patient",
+                  "before": "D’accord.",
+                  "translation": {
+                    "en": "All right. Can I leave a message for her?",
+                    "de": "In Ordnung. Kann ich eine Nachricht für sie hinterlassen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "laisser-un-message",
+                    "accepted": {
+                      "answers": [
+                        "Je peux laisser un message",
+                        "Est-ce que je peux laisser un message",
+                        "Puis-je laisser un message",
+                        "Je pourrais laisser un message",
+                        "Est-ce que je pourrais laisser un message",
+                        "Pourrais-je laisser un message"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Mrs Leroy is away, so he asks: Je peux laisser un message ?",
+                      "fr": "Madame Leroy est absente, alors il demande : Je peux laisser un message ?",
+                      "de": "Frau Leroy ist nicht da, also fragt er: Je peux laisser un message ?"
+                    }
+                  },
+                  "after": "pour elle ? (laisser)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "secretaire",
+                  "before": "Bien sûr. Quel est votre message ?",
+                  "translation": {
+                    "en": "Of course. What’s your message?",
+                    "de": "Natürlich. Wie lautet Ihre Nachricht?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "patient",
+                  "before": "Je serai en retard lundi.",
+                  "translation": {
+                    "en": "I’ll be late on Monday. Can she call me back tomorrow morning?",
+                    "de": "Ich komme am Montag zu spät. Kann sie mich morgen früh zurückrufen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "elle-peut-me-rappeler",
+                    "accepted": {
+                      "answers": [
+                        "Elle peut me rappeler",
+                        "Est-ce qu’elle peut me rappeler",
+                        "Peut-elle me rappeler",
+                        "Elle pourrait me rappeler",
+                        "Est-ce qu’elle pourrait me rappeler",
+                        "Pourrait-elle me rappeler"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for a call back: Elle peut me rappeler ?",
+                      "fr": "Il demande un rappel : Elle peut me rappeler ?",
+                      "de": "Er bittet um einen Rückruf: Elle peut me rappeler ?"
+                    }
+                  },
+                  "after": "demain matin ? (pouvoir, rappeler)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "secretaire",
+                  "before": "Oui, monsieur. À quel numéro ?",
+                  "translation": {
+                    "en": "Yes, sir. On what number?",
+                    "de": "Ja. Unter welcher Nummer?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "patient",
+                  "before": "",
+                  "translation": {
+                    "en": "You can reach me on 06 39 98 47 10.",
+                    "de": "Sie erreichen mich unter 06 39 98 47 10."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "vous-pouvez-me-joindre",
+                    "accepted": {
+                      "answers": [
+                        "Vous pouvez me joindre au",
+                        "Vous pourrez me joindre au",
+                        "Vous pouvez me joindre sur le"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives his number: Vous pouvez me joindre au + number.",
+                      "fr": "Il donne son numéro : Vous pouvez me joindre au + numéro.",
+                      "de": "Er nennt seine Nummer: Vous pouvez me joindre au + Nummer."
+                    }
+                  },
+                  "after": "06 39 98 47 10. (pouvoir, joindre)"
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "secretaire",
+                  "before": "C’est noté. Bonne journée, monsieur !",
+                  "translation": {
+                    "en": "I’ve made a note of it. Have a nice day, sir!",
+                    "de": "Ich habe es notiert. Einen schönen Tag!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "patient",
+                  "before": "Merci, madame. Au revoir !",
+                  "translation": { "en": "Thank you. Goodbye!", "de": "Danke. Auf Wiederhören!" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

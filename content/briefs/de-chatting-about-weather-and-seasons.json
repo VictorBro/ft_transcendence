@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 2,
+  "id": "de-chatting-about-weather-and-seasons",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Über Wetter und Jahreszeiten plaudern",
+  "objective": {
+    "en": "Chat with a neighbour or colleague about the weather, compare the climate in two places and say which season you like best.",
+    "fr": "Bavarder avec un voisin ou une collègue du temps qu’il fait, comparer le climat de deux endroits et dire quelle saison tu préfères.",
+    "de": "Mit Nachbarn oder Kollegen über das Wetter plaudern, das Klima an zwei Orten vergleichen und sagen, welche Jahreszeit du am liebsten magst."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:34:44.891Z",
+    "inputHashes": { "outline": "11eae730a0b8ac3134b2d237d4a4e8c8367cb936c04d892b7acf1c7d86aa6339" }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "situation": {
+    "en": "Jonas meets his neighbour Elena, who comes from Spain, outside their building; they chat about the weather.",
+    "fr": "Jonas rencontre devant l’immeuble sa voisine Elena, qui vient d’Espagne ; ils bavardent du temps qu’il fait.",
+    "de": "Jonas trifft vor dem Haus seine Nachbarin Elena aus Spanien; die beiden plaudern über das Wetter."
+  },
+  "coverageNotes": {
+    "en": "Starting a chat about the weather (Heute ist es aber kalt!), agreeing (Da hast du recht.), comparing places (Bei euch ist es im Winter wärmer, oder?, Bei uns ist es …), asking about and naming a favourite season (Welche Jahreszeit magst du am liebsten?, Am liebsten mag ich …) and expressing a hope (Hoffentlich wird es bald …).",
+    "fr": "Lancer la conversation sur le temps (Heute ist es aber kalt!), être d’accord (Da hast du recht.), comparer des lieux (Bei euch ist es im Winter wärmer, oder?, Bei uns ist es …), demander et nommer la saison préférée (Welche Jahreszeit magst du am liebsten?, Am liebsten mag ich …) et exprimer un espoir (Hoffentlich wird es bald …).",
+    "de": "Ein Gespräch über das Wetter beginnen (Heute ist es aber kalt!), zustimmen (Da hast du recht.), Orte vergleichen (Bei euch ist es im Winter wärmer, oder?, Bei uns ist es …), nach der liebsten Jahreszeit fragen und sie nennen (Welche Jahreszeit magst du am liebsten?, Am liebsten mag ich …) und eine Hoffnung ausdrücken (Hoffentlich wird es bald …)."
+  },
+  "prerequisites": [
+    {
+      "en": "The names of the seasons and basic weather words.",
+      "fr": "Les noms des saisons et les mots de base du temps qu’il fait.",
+      "de": "Die Namen der Jahreszeiten und einfache Wetterwörter."
+    },
+    {
+      "en": "The comparative, the superlative with am and the verb werden.",
+      "fr": "Le comparatif, le superlatif avec am et le verbe werden.",
+      "de": "Der Komparativ, der Superlativ mit am und das Verb werden."
+    }
+  ],
+  "roles": [
+    {
+      "id": "nachbar",
+      "label": "der Nachbar",
+      "translation": { "en": "the neighbour (man)", "fr": "le voisin" }
+    },
+    {
+      "id": "nachbarin",
+      "label": "die Nachbarin",
+      "translation": { "en": "the neighbour (woman)", "fr": "la voisine" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "heute-kalt",
+      "text": "Heute ist es aber kalt!",
+      "openEnd": false,
+      "translations": {
+        "en": ["It’s really cold today!"],
+        "fr": ["Qu’est-ce qu’il fait froid aujourd’hui !"]
+      },
+      "explanation": {
+        "en": "A friendly way to start a chat. Here aber does not mean “but”: it shows surprise.",
+        "fr": "Une façon sympathique de lancer la conversation. Ici, aber ne veut pas dire « mais » : il exprime la surprise.",
+        "de": "Ein freundlicher Anfang für ein Gespräch. Aber zeigt hier Überraschung, keinen Gegensatz."
+      },
+      "example": {
+        "text": "Heute ist es aber kalt! Wo ist meine Mütze?",
+        "translation": {
+          "en": "It’s really cold today! Where is my hat?",
+          "fr": "Qu’est-ce qu’il fait froid aujourd’hui ! Où est mon bonnet ?"
+        }
+      }
+    },
+    {
+      "id": "da-hast-du-recht",
+      "text": "Da hast du recht.",
+      "openEnd": false,
+      "translations": {
+        "en": ["You’re right about that.", "You’re right."],
+        "fr": ["Là, tu as raison.", "Tu as raison."]
+      },
+      "explanation": {
+        "en": "Agrees with what someone has just said. Informal (du); the formal version is Da haben Sie recht.",
+        "fr": "Pour être d’accord avec ce que l’autre vient de dire. Informel (du) ; la version formelle est Da haben Sie recht.",
+        "de": "Damit stimmst du zu. Informell (du); formell sagt man: Da haben Sie recht."
+      },
+      "example": {
+        "text": "Da hast du recht. Der Wind ist sehr kalt.",
+        "translation": {
+          "en": "You’re right about that. The wind is very cold.",
+          "fr": "Là, tu as raison. Le vent est très froid."
+        }
+      }
+    },
+    {
+      "id": "bei-euch",
+      "text": "Bei euch ist es im Winter wärmer, oder?",
+      "openEnd": false,
+      "translations": {
+        "en": ["It’s warmer in winter where you come from, isn’t it?"],
+        "fr": ["Chez vous, il fait plus chaud en hiver, non ?"]
+      },
+      "explanation": {
+        "en": "Bei euch means “where you and your people live”. With oder? at the end you ask for confirmation.",
+        "fr": "Bei euch veut dire « chez vous », dans ta région ou ton pays. Avec oder? à la fin, tu demandes une confirmation.",
+        "de": "Bei euch heißt: in deiner Region oder deinem Land. Mit oder? am Ende bittest du um Bestätigung."
+      },
+      "example": {
+        "text": "Du kommst aus Italien. Bei euch ist es im Winter wärmer, oder?",
+        "translation": {
+          "en": "You come from Italy. It’s warmer in winter where you come from, isn’t it?",
+          "fr": "Tu viens d’Italie. Chez vous, il fait plus chaud en hiver, non ?"
+        }
+      }
+    },
+    {
+      "id": "bei-uns",
+      "text": "Bei uns ist es",
+      "openEnd": true,
+      "translations": { "en": ["Back home, it’s"], "fr": ["Chez nous, il fait"] },
+      "explanation": {
+        "en": "Describes the weather in your own region or country. Bei takes the dative: uns.",
+        "fr": "Pour décrire le temps dans ta région ou ton pays. Bei est suivi du datif : uns.",
+        "de": "Damit beschreibst du das Wetter in deiner Region oder deinem Land. Nach bei steht der Dativ: uns."
+      },
+      "example": {
+        "text": "Bei uns ist es im Sommer sehr trocken.",
+        "translation": {
+          "en": "Back home, it’s very dry in summer.",
+          "fr": "Chez nous, il fait très sec en été."
+        }
+      }
+    },
+    {
+      "id": "welche-jahreszeit",
+      "text": "Welche Jahreszeit magst du am liebsten?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Which season do you like best?"],
+        "fr": ["Quelle saison préfères-tu ?", "Quelle saison est-ce que tu préfères ?"]
+      },
+      "explanation": {
+        "en": "Asks about someone’s favourite season. Informal (du); with Sie: Welche Jahreszeit mögen Sie am liebsten?",
+        "fr": "Pour demander la saison préférée. Informel (du) ; avec Sie : Welche Jahreszeit mögen Sie am liebsten?",
+        "de": "Damit fragst du nach der Lieblingsjahreszeit. Informell (du); mit Sie: Welche Jahreszeit mögen Sie am liebsten?"
+      },
+      "example": {
+        "text": "Sag mal, welche Jahreszeit magst du am liebsten?",
+        "translation": {
+          "en": "Tell me, which season do you like best?",
+          "fr": "Dis-moi, quelle saison préfères-tu ?"
+        }
+      }
+    },
+    {
+      "id": "am-liebsten",
+      "text": "Am liebsten mag ich",
+      "openEnd": true,
+      "translations": { "en": ["What I like best is"], "fr": ["Ce que je préfère, c’est"] },
+      "explanation": {
+        "en": "Names your favourite, in the accusative: den Frühling. The verb comes right after am liebsten.",
+        "fr": "Pour nommer ce que tu préfères, à l’accusatif : den Frühling. Le verbe vient juste après am liebsten.",
+        "de": "Damit nennst du deinen Favoriten im Akkusativ: den Frühling. Das Verb steht direkt nach am liebsten."
+      },
+      "example": {
+        "text": "Am liebsten mag ich den Winter mit viel Schnee.",
+        "translation": {
+          "en": "What I like best is winter with lots of snow.",
+          "fr": "Ce que je préfère, c’est l’hiver avec beaucoup de neige."
+        }
+      }
+    },
+    {
+      "id": "hoffentlich",
+      "text": "Hoffentlich wird es bald",
+      "openEnd": true,
+      "translations": {
+        "en": ["Hopefully it will soon get"],
+        "fr": ["J’espère qu’il va bientôt faire"]
+      },
+      "explanation": {
+        "en": "Expresses a hope about the weather. Wird shows a change: wärmer, trocken, Frühling …",
+        "fr": "Pour exprimer un espoir sur le temps. Wird montre un changement : wärmer, trocken, Frühling …",
+        "de": "Damit drückst du eine Hoffnung zum Wetter aus. Wird zeigt eine Veränderung: wärmer, trocken, Frühling …"
+      },
+      "example": {
+        "text": "Hoffentlich wird es bald wieder sonnig.",
+        "translation": {
+          "en": "Hopefully it will soon get sunny again.",
+          "fr": "J’espère qu’il va bientôt faire de nouveau soleil."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "jahreszeit",
+      "term": "Jahreszeit",
+      "teachingForm": "die Jahreszeit",
+      "translations": { "en": ["season"], "fr": ["saison"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, plural die Jahreszeiten. It is made of Jahr (year) and Zeit (time).",
+        "fr": "Nom féminin, pluriel die Jahreszeiten. Il est formé de Jahr (année) et de Zeit (temps).",
+        "de": "Feminines Nomen, Plural die Jahreszeiten. Es besteht aus Jahr und Zeit."
+      },
+      "example": {
+        "text": "Der Herbst ist eine schöne Jahreszeit.",
+        "translation": {
+          "en": "Autumn is a beautiful season.",
+          "fr": "L’automne est une belle saison."
+        }
+      }
+    },
+    {
+      "id": "klima",
+      "term": "Klima",
+      "teachingForm": "das Klima",
+      "translations": { "en": ["climate"], "fr": ["climat"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, although it ends in -a: das Klima.",
+        "fr": "Nom neutre, même s’il finit en -a : das Klima.",
+        "de": "Neutrales Nomen, auch wenn es auf -a endet: das Klima."
+      },
+      "example": {
+        "text": "Das Klima am Meer ist gesund.",
+        "translation": {
+          "en": "The climate by the sea is healthy.",
+          "fr": "Le climat au bord de la mer est sain."
+        }
+      }
+    },
+    {
+      "id": "hitze",
+      "term": "Hitze",
+      "teachingForm": "die Hitze",
+      "translations": { "en": ["heat"], "fr": ["grosse chaleur", "chaleur"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun for very hot weather. It goes with the adjective heiß.",
+        "fr": "Nom féminin pour un temps très chaud. Il va avec l’adjectif heiß.",
+        "de": "Feminines Nomen für sehr heißes Wetter. Es gehört zum Adjektiv heiß."
+      },
+      "example": {
+        "text": "Bei dieser Hitze bleibe ich zu Hause.",
+        "translation": {
+          "en": "In this heat I’m staying at home.",
+          "fr": "Avec cette grosse chaleur, je reste à la maison."
+        }
+      }
+    },
+    {
+      "id": "schatten",
+      "term": "Schatten",
+      "teachingForm": "der Schatten",
+      "translations": { "en": ["shade", "shadow"], "fr": ["ombre"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun. In the shade is im Schatten.",
+        "fr": "Nom masculin en allemand. À l’ombre se dit im Schatten.",
+        "de": "Maskulines Nomen. Oft sagt man: im Schatten."
+      },
+      "example": {
+        "text": "Im Schatten ist es nicht so heiß.",
+        "translation": {
+          "en": "It’s not so hot in the shade.",
+          "fr": "Il ne fait pas aussi chaud à l’ombre."
+        }
+      }
+    },
+    {
+      "id": "mild",
+      "term": "mild",
+      "teachingForm": "mild",
+      "translations": { "en": ["mild"], "fr": ["doux"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective for weather that is not really cold and not hot.",
+        "fr": "Adjectif pour un temps ni vraiment froid ni très chaud.",
+        "de": "Adjektiv für Wetter, das nicht richtig kalt und nicht heiß ist."
+      },
+      "example": {
+        "text": "Der März war dieses Jahr sehr mild.",
+        "translation": {
+          "en": "March was very mild this year.",
+          "fr": "Le mois de mars a été très doux cette année."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

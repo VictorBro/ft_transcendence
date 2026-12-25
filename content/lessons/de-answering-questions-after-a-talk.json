@@ -1,0 +1,1713 @@
+{
+  "schemaVersion": 2,
+  "id": "de-answering-questions-after-a-talk",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Fragen nach einem Vortrag beantworten",
+  "objective": {
+    "en": "Respond to questions after a talk, gain time politely and deal openly with things you do not know.",
+    "fr": "Répondre aux questions après un exposé, gagner du temps poliment et reconnaître ouvertement ce que tu ne sais pas.",
+    "de": "Nach einem Vortrag auf Fragen eingehen, höflich Zeit gewinnen und offen mit Wissenslücken umgehen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:49:55.147Z",
+    "inputHashes": {
+      "outline": "6e563d704ee890c5a3217c0f12cb9c5a4817edab7e10810ae5af5a0adcdc94ea",
+      "brief": "bebc7512bc3ecce2018adbe6b659fe1c828b2849787fdbeea967c60d986ffc72"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["fragerunde", "zwischenruf", "wissensluecke", "fachgebiet"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "berechtigte-frage",
+                "kurz-ueberlegen",
+                "worauf-abzielen",
+                "gleich-zurueck",
+                "ueberfragt",
+                "keine-zahlen",
+                "pruefen-nachreichen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "referentin",
+                  "text": "Damit bin ich am Ende meines Vortrags. Wir kommen nun zur Fragerunde.",
+                  "translation": {
+                    "en": "That brings me to the end of my talk. We now come to the Q&A session.",
+                    "fr": "J’arrive ainsi à la fin de mon exposé. Nous passons maintenant à la séance de questions-réponses."
+                  },
+                  "note": {
+                    "en": "The speaker closes her talk and invites questions.",
+                    "fr": "La conférencière conclut son exposé et invite le public à poser des questions.",
+                    "de": "Die Referentin schließt ihren Vortrag ab und lädt zu Fragen ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "zuhoerer",
+                  "text": "Vielen Dank! Sie sagen, Tablets verbessern den Unterricht. Gilt das für alle Fächer?",
+                  "translation": {
+                    "en": "Thank you very much! You say tablets improve lessons. Is that true of all subjects?",
+                    "fr": "Merci beaucoup ! Vous dites que les tablettes améliorent les cours. Est-ce vrai pour toutes les matières ?"
+                  },
+                  "note": {
+                    "en": "He repeats a claim from the talk and questions it politely.",
+                    "fr": "Il reprend une affirmation de l’exposé et l’interroge poliment.",
+                    "de": "Er greift eine Aussage aus dem Vortrag auf und hinterfragt sie höflich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "referentin",
+                  "text": "Das ist eine berechtigte Frage. In Mathematik ist der Effekt deutlich, in anderen Fächern kleiner.",
+                  "translation": {
+                    "en": "That’s a legitimate question. In maths the effect is clear, in other subjects it is smaller.",
+                    "fr": "C’est une question légitime. En mathématiques, l’effet est net ; dans d’autres matières, il est plus faible."
+                  },
+                  "note": {
+                    "en": "She takes the question seriously, then answers it.",
+                    "fr": "Elle prend la question au sérieux, puis y répond.",
+                    "de": "Sie nimmt die Frage ernst und beantwortet sie dann."
+                  },
+                  "expressionIds": ["berechtigte-frage"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "zuhoerer",
+                  "text": "Und was kostet das eine Schule?",
+                  "translation": {
+                    "en": "And what does that cost a school?",
+                    "fr": "Et combien cela coûte-t-il à une école ?"
+                  },
+                  "note": {
+                    "en": "He moves on to a new point: the costs.",
+                    "fr": "Il passe à un nouveau point : les coûts.",
+                    "de": "Er spricht einen neuen Punkt an: die Kosten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "referentin",
+                  "text": "Darauf komme ich gleich zurück. Ich möchte zuerst den Vergleich der Fächer abschließen.",
+                  "translation": {
+                    "en": "I’ll come back to that in a moment. First I’d like to finish comparing the subjects.",
+                    "fr": "J’y reviens dans un instant. Je voudrais d’abord terminer la comparaison des matières."
+                  },
+                  "note": {
+                    "en": "She postpones the answer and gives a reason.",
+                    "fr": "Elle repousse la réponse et donne une raison.",
+                    "de": "Sie verschiebt die Antwort und nennt einen Grund."
+                  },
+                  "expressionIds": ["gleich-zurueck"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "zuhoerer",
+                  "text": "Gern. Mich interessiert vor allem, ob sich das Ganze lohnt.",
+                  "translation": {
+                    "en": "Of course. I’m mainly interested in whether it is all worth it.",
+                    "fr": "Volontiers. Ce qui m’intéresse surtout, c’est de savoir si tout cela en vaut la peine."
+                  },
+                  "note": {
+                    "en": "The question is vague: worth it in what way?",
+                    "fr": "La question est vague : en vaut la peine de quel point de vue ?",
+                    "de": "Die Frage ist vage: In welcher Hinsicht soll es sich lohnen?"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "referentin",
+                  "text": "Worauf genau zielt Ihre Frage ab? Meinen Sie die Kosten oder den Lernerfolg?",
+                  "translation": {
+                    "en": "What exactly is your question getting at? Do you mean the costs or the learning outcomes?",
+                    "fr": "Où voulez-vous en venir exactement avec votre question ? Parlez-vous des coûts ou des résultats d’apprentissage ?"
+                  },
+                  "note": {
+                    "en": "She asks him to be precise and offers two possibilities.",
+                    "fr": "Elle lui demande de préciser et propose deux possibilités.",
+                    "de": "Sie bittet um Präzisierung und bietet zwei Möglichkeiten an."
+                  },
+                  "expressionIds": ["worauf-abzielen"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "zuhoerer",
+                  "text": "Den Lernerfolg. Welches Ergebnis finden Sie persönlich am wichtigsten?",
+                  "translation": {
+                    "en": "The learning outcomes. Which result do you personally find most important?",
+                    "fr": "Des résultats d’apprentissage. Quel résultat trouvez-vous personnellement le plus important ?"
+                  },
+                  "note": {
+                    "en": "Den Lernerfolg is accusative because it answers Meinen Sie …?",
+                    "fr": "Den Lernerfolg est à l’accusatif, car il répond à Meinen Sie …?",
+                    "de": "Den Lernerfolg steht im Akkusativ, weil es auf Meinen Sie …? antwortet."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "referentin",
+                  "text": "Lassen Sie mich kurz überlegen. Am wichtigsten finde ich, dass schwächere Schüler stärker mitarbeiten.",
+                  "translation": {
+                    "en": "Let me think for a moment. What I find most important is that weaker pupils take a more active part.",
+                    "fr": "Laissez-moi réfléchir un instant. Le plus important, à mon avis, c’est que les élèves plus faibles participent davantage."
+                  },
+                  "note": {
+                    "en": "She gains a moment to think, then gives her view.",
+                    "fr": "Elle gagne un instant de réflexion, puis donne son avis.",
+                    "de": "Sie gewinnt einen Moment Zeit und nennt dann ihre Meinung."
+                  },
+                  "expressionIds": ["kurz-ueberlegen"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "zuhoerer",
+                  "text": "Und wie sieht es an Grundschulen aus?",
+                  "translation": {
+                    "en": "And what is the situation in primary schools?",
+                    "fr": "Et qu’en est-il dans les écoles primaires ?"
+                  },
+                  "note": {
+                    "en": "Wie sieht es … aus? asks about the situation somewhere.",
+                    "fr": "Wie sieht es … aus? interroge sur la situation quelque part.",
+                    "de": "Wie sieht es … aus? fragt nach der Situation an einem Ort."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "referentin",
+                  "text": "Dazu liegen mir keine Zahlen vor. Wir haben nur Gymnasien untersucht. Nun zu den Kosten: Es sind rund 400 Euro pro Gerät.",
+                  "translation": {
+                    "en": "I don’t have any figures on that. We only studied grammar schools. Now to the costs: it is around 400 euros per device.",
+                    "fr": "Je n’ai pas de chiffres à ce sujet. Nous n’avons étudié que des lycées. Passons aux coûts : c’est environ 400 euros par appareil."
+                  },
+                  "note": {
+                    "en": "She admits that data is missing and returns to the costs, as promised.",
+                    "fr": "Elle reconnaît que des données manquent et revient aux coûts, comme promis.",
+                    "de": "Sie gibt zu, dass Daten fehlen, und kommt wie versprochen auf die Kosten zurück."
+                  },
+                  "expressionIds": ["keine-zahlen"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "zuhoerer",
+                  "text": "Und wie lange hält so ein Gerät im Durchschnitt?",
+                  "translation": {
+                    "en": "And how long does a device like that last on average?",
+                    "fr": "Et combien de temps un tel appareil dure-t-il en moyenne ?"
+                  },
+                  "note": {
+                    "en": "He asks for a detail that was not in the talk.",
+                    "fr": "Il demande un détail qui n’était pas dans l’exposé.",
+                    "de": "Er fragt nach einem Detail, das im Vortrag nicht vorkam."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "referentin",
+                  "text": "Da bin ich überfragt. Das prüfe ich und reiche es nach.",
+                  "translation": {
+                    "en": "I’m afraid I don’t know. I’ll check that and get back to you with it.",
+                    "fr": "Là, je ne saurais pas vous répondre. Je vérifie cela et je vous le transmets plus tard."
+                  },
+                  "note": {
+                    "en": "First she admits the gap, then she offers a solution.",
+                    "fr": "Elle reconnaît d’abord sa lacune, puis propose une solution.",
+                    "de": "Erst gibt sie die Lücke zu, dann bietet sie eine Lösung an."
+                  },
+                  "expressionIds": ["ueberfragt", "pruefen-nachreichen"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "zuhoerer",
+                  "text": "Sehr gern. Vielen Dank für Ihre offenen Antworten!",
+                  "translation": {
+                    "en": "That would be great. Thank you very much for your frank answers!",
+                    "fr": "Avec plaisir. Merci beaucoup pour vos réponses franches !"
+                  },
+                  "note": {
+                    "en": "Offen means frank here: she did not hide what she does not know.",
+                    "fr": "Offen signifie ici franc : elle n’a pas caché ce qu’elle ne sait pas.",
+                    "de": "Offen heißt hier ehrlich: Sie hat ihre Wissenslücken nicht versteckt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "berechtigte-frage",
+                  "answerExplanation": {
+                    "en": "Berechtigt means legitimate: there is good reason to ask.",
+                    "fr": "Berechtigt signifie légitime : il y a de bonnes raisons de poser la question.",
+                    "de": "Berechtigt heißt: Es gibt gute Gründe für die Frage."
+                  }
+                },
+                {
+                  "id": "kurz-ueberlegen",
+                  "answerExplanation": {
+                    "en": "Überlegen means to think something over; kurz means for a short time.",
+                    "fr": "Überlegen signifie réfléchir ; kurz signifie un court moment.",
+                    "de": "Überlegen heißt nachdenken; kurz heißt: nur einen Moment."
+                  }
+                },
+                {
+                  "id": "worauf-abzielen",
+                  "answerExplanation": {
+                    "en": "Abzielen auf means to aim at, so the question word is worauf.",
+                    "fr": "Abzielen auf signifie viser, d’où le mot interrogatif worauf.",
+                    "de": "Das Verb heißt abzielen auf, deshalb fragt man mit worauf."
+                  }
+                },
+                {
+                  "id": "gleich-zurueck",
+                  "answerExplanation": {
+                    "en": "Auf etwas zurückkommen means to come back to a topic; gleich means very soon.",
+                    "fr": "Auf etwas zurückkommen signifie revenir sur un sujet ; gleich signifie très bientôt.",
+                    "de": "Auf etwas zurückkommen heißt, ein Thema wieder aufzugreifen; gleich heißt sehr bald."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ueberfragt",
+                  "answerExplanation": {
+                    "en": "Überfragt sein means not knowing the answer to a question.",
+                    "fr": "Überfragt sein signifie ne pas connaître la réponse à une question.",
+                    "de": "Überfragt sein heißt, die Antwort auf eine Frage nicht zu kennen."
+                  }
+                },
+                {
+                  "id": "keine-zahlen",
+                  "answerExplanation": {
+                    "en": "Zahlen are figures here; mir liegt etwas vor means that I have it available.",
+                    "fr": "Zahlen désigne ici des chiffres ; mir liegt etwas vor signifie que j’en dispose.",
+                    "de": "Zahlen sind hier Daten; mir liegt etwas vor heißt: Ich habe es zur Verfügung."
+                  }
+                },
+                {
+                  "id": "pruefen-nachreichen",
+                  "answerExplanation": {
+                    "en": "Prüfen means to check, nachreichen means to supply something later.",
+                    "fr": "Prüfen signifie vérifier, nachreichen signifie fournir quelque chose plus tard.",
+                    "de": "Prüfen heißt kontrollieren, nachreichen heißt, etwas später zu liefern."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "fragerunde",
+                  "answerExplanation": {
+                    "en": "Frage (question) + Runde (round).",
+                    "fr": "Frage (question) + Runde (tour).",
+                    "de": "Zusammengesetzt aus Frage und Runde."
+                  }
+                },
+                {
+                  "id": "zwischenruf",
+                  "answerExplanation": {
+                    "en": "Zwischen (between) + Ruf (call): a call that interrupts someone.",
+                    "fr": "Zwischen (entre) + Ruf (cri) : une parole qui interrompt quelqu’un.",
+                    "de": "Zwischen + Ruf: ein Ruf, der jemanden unterbricht."
+                  }
+                },
+                {
+                  "id": "wissensluecke",
+                  "answerExplanation": {
+                    "en": "Wissen (knowledge) + Lücke (gap), joined by an -s-.",
+                    "fr": "Wissen (savoir) + Lücke (trou), reliés par un -s-.",
+                    "de": "Wissen + Lücke, verbunden durch ein -s-."
+                  }
+                },
+                {
+                  "id": "fachgebiet",
+                  "answerExplanation": {
+                    "en": "Fach (subject) + Gebiet (area).",
+                    "fr": "Fach (matière) + Gebiet (domaine).",
+                    "de": "Zusammengesetzt aus Fach und Gebiet."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["fragerunde", "zwischenruf", "wissensluecke", "fachgebiet"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "berechtigte-frage",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Warum haben Sie nur Gymnasien untersucht?"
+              },
+              "roleId": "referentin",
+              "before": "",
+              "after": "Die Antwort ist einfach: Uns fehlte das Geld für eine größere Studie.",
+              "choiceExpressionIds": [
+                "ueberfragt",
+                "berechtigte-frage",
+                "gleich-zurueck",
+                "pruefen-nachreichen"
+              ],
+              "answerExplanation": {
+                "en": "She answers straight away, so she neither postpones the answer nor lacks it.",
+                "fr": "Elle répond tout de suite : elle ne repousse pas la réponse et elle la connaît.",
+                "de": "Sie antwortet sofort, also verschiebt sie die Antwort nicht und kennt sie auch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "kurz-ueberlegen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Welchen Rat würden Sie einer jungen Lehrerin geben?"
+              },
+              "roleId": "referentin",
+              "before": "",
+              "after": "Ja, ich würde ihr raten, klein anzufangen.",
+              "choiceExpressionIds": [
+                "keine-zahlen",
+                "ueberfragt",
+                "kurz-ueberlegen",
+                "pruefen-nachreichen"
+              ],
+              "answerExplanation": {
+                "en": "She thinks for a moment and then gives advice.",
+                "fr": "Elle réfléchit un instant, puis donne un conseil.",
+                "de": "Sie denkt einen Moment nach und gibt dann einen Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "worauf-abzielen",
+              "context": { "roleId": "zuhoerer", "text": "Und was ist mit den Eltern?" },
+              "roleId": "referentin",
+              "before": "",
+              "after": "Meinen Sie ihre Zustimmung oder ihre Mitarbeit?",
+              "choiceExpressionIds": [
+                "worauf-abzielen",
+                "gleich-zurueck",
+                "ueberfragt",
+                "pruefen-nachreichen"
+              ],
+              "answerExplanation": {
+                "en": "The question is unclear, so she asks what he means.",
+                "fr": "La question n’est pas claire, elle demande donc ce qu’il veut dire.",
+                "de": "Die Frage ist unklar, deshalb fragt sie nach, was er meint."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "gleich-zurueck",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Wie hoch waren die Kosten des Projekts?"
+              },
+              "roleId": "referentin",
+              "before": "",
+              "after": "Die Kosten stehen auf der übernächsten Folie.",
+              "choiceExpressionIds": [
+                "ueberfragt",
+                "keine-zahlen",
+                "worauf-abzielen",
+                "gleich-zurueck"
+              ],
+              "answerExplanation": {
+                "en": "The figures are coming on a later slide, so she postpones the answer.",
+                "fr": "Les chiffres arrivent sur une autre diapositive : elle repousse donc la réponse.",
+                "de": "Die Zahlen kommen auf einer späteren Folie, also verschiebt sie die Antwort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ueberfragt",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Wer hat eigentlich das erste Tablet erfunden?"
+              },
+              "roleId": "referentin",
+              "before": "",
+              "after": "Technikgeschichte ist nicht mein Fachgebiet.",
+              "choiceExpressionIds": [
+                "gleich-zurueck",
+                "ueberfragt",
+                "keine-zahlen",
+                "worauf-abzielen"
+              ],
+              "answerExplanation": {
+                "en": "She does not know the answer. The question is clear, and it asks for a person, not for figures.",
+                "fr": "Elle ne connaît pas la réponse. La question est claire et porte sur une personne, pas sur des chiffres.",
+                "de": "Sie kennt die Antwort nicht. Die Frage ist klar und fragt nach einer Person, nicht nach Zahlen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "keine-zahlen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Wie viele Schulen in der Schweiz nutzen Tablets?"
+              },
+              "roleId": "referentin",
+              "before": "",
+              "after": "Unsere Statistik erfasst nur deutsche Schulen.",
+              "choiceExpressionIds": [
+                "kurz-ueberlegen",
+                "worauf-abzielen",
+                "keine-zahlen",
+                "gleich-zurueck"
+              ],
+              "answerExplanation": {
+                "en": "He asks for a number, but her statistics do not cover Switzerland.",
+                "fr": "Il demande un nombre, mais ses statistiques ne couvrent pas la Suisse.",
+                "de": "Er fragt nach einer Zahl, aber ihre Statistik enthält die Schweiz nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "pruefen-nachreichen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "In welchem Jahr ist die zweite Studie erschienen?"
+              },
+              "roleId": "referentin",
+              "before": "Das weiß ich gerade nicht.",
+              "after": "Sie bekommen die Angabe morgen per E-Mail.",
+              "choiceExpressionIds": [
+                "pruefen-nachreichen",
+                "gleich-zurueck",
+                "kurz-ueberlegen",
+                "worauf-abzielen"
+              ],
+              "answerExplanation": {
+                "en": "The information follows tomorrow, so gleich (in a moment) does not fit.",
+                "fr": "L’information arrive demain, donc gleich (dans un instant) ne convient pas.",
+                "de": "Die Angabe kommt erst morgen, deshalb passt gleich nicht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "berechtigte-frage",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das ist" },
+                { "tokenId": "t2", "text": "eine berechtigte" },
+                { "tokenId": "t3", "text": "Frage," },
+                { "tokenId": "t4", "text": "über die" },
+                { "tokenId": "t5", "text": "wir lange" },
+                { "tokenId": "t6", "text": "diskutiert haben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The relative clause follows Frage, and its verb goes to the end.",
+                "fr": "La relative suit Frage et son verbe se place à la fin.",
+                "de": "Der Relativsatz folgt auf Frage, sein Verb steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "kurz-ueberlegen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Lassen Sie" },
+                { "tokenId": "t2", "text": "mich" },
+                { "tokenId": "t3", "text": "kurz überlegen," },
+                { "tokenId": "t4", "text": "wo ich" },
+                { "tokenId": "t5", "text": "das" },
+                { "tokenId": "t6", "text": "gelesen habe." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The imperative Lassen Sie comes first; the indirect question ends with its verb.",
+                "fr": "L’impératif Lassen Sie vient en premier ; l’interrogative indirecte se termine par son verbe.",
+                "de": "Der Imperativ Lassen Sie steht vorn; die indirekte Frage endet mit dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "worauf-abzielen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Worauf genau" },
+                { "tokenId": "t2", "text": "zielt" },
+                { "tokenId": "t3", "text": "Ihre Frage" },
+                { "tokenId": "t4", "text": "ab," },
+                { "tokenId": "t5", "text": "auf den Preis" },
+                { "tokenId": "t6", "text": "oder die Qualität?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Abzielen is separable: zielt stands in second position, ab closes the main clause.",
+                "fr": "Abzielen est séparable : zielt est en deuxième position, ab ferme la proposition.",
+                "de": "Abzielen ist trennbar: zielt steht auf Position zwei, ab schließt den Hauptsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "gleich-zurueck",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Darauf" },
+                { "tokenId": "t2", "text": "komme ich" },
+                { "tokenId": "t3", "text": "gleich zurück," },
+                { "tokenId": "t4", "text": "aber zuerst" },
+                { "tokenId": "t5", "text": "zeige ich" },
+                { "tokenId": "t6", "text": "ein Beispiel." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After Darauf and after zuerst the verb comes before ich.",
+                "fr": "Après Darauf et après zuerst, le verbe se place avant ich.",
+                "de": "Nach Darauf und nach zuerst steht das Verb vor ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ueberfragt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "bin ich" },
+                { "tokenId": "t3", "text": "überfragt," },
+                { "tokenId": "t4", "text": "aber meine Kollegin" },
+                { "tokenId": "t5", "text": "weiß es" },
+                { "tokenId": "t6", "text": "bestimmt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Da takes first position, so bin comes before ich.",
+                "fr": "Da occupe la première position, donc bin précède ich.",
+                "de": "Da steht auf Position eins, deshalb kommt bin vor ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "keine-zahlen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dazu" },
+                { "tokenId": "t2", "text": "liegen mir" },
+                { "tokenId": "t3", "text": "keine Zahlen" },
+                { "tokenId": "t4", "text": "vor," },
+                { "tokenId": "t5", "text": "weil die Studie" },
+                { "tokenId": "t6", "text": "noch läuft." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Vorliegen is separable: vor closes the main clause, then the weil clause follows.",
+                "fr": "Vorliegen est séparable : vor ferme la principale, puis vient la subordonnée avec weil.",
+                "de": "Vorliegen ist trennbar: vor schließt den Hauptsatz, dann folgt der weil-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "pruefen-nachreichen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "prüfe ich" },
+                { "tokenId": "t3", "text": "und reiche" },
+                { "tokenId": "t4", "text": "es nach," },
+                { "tokenId": "t5", "text": "sobald ich" },
+                { "tokenId": "t6", "text": "im Büro bin." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Nach, the separable part of nachreichen, comes after es.",
+                "fr": "Nach, la particule séparable de nachreichen, se place après es.",
+                "de": "Nach, der trennbare Teil von nachreichen, steht hinter es."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "berechtigte-frage",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Sind drei Schulen für so eine Studie nicht viel zu wenig?"
+              },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Da bin ich überfragt. Die Folien sind schon online." },
+                {
+                  "optionId": "o2",
+                  "text": "Das ist eine berechtigte Frage. Wir planen deshalb eine größere Studie."
+                },
+                { "optionId": "o3", "text": "Nein, der Vortrag beginnt erst um zehn." },
+                {
+                  "optionId": "o4",
+                  "text": "Dazu liegen mir keine Zahlen vor. Es gibt drei Pausen."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She accepts the criticism and says what will be done about it.",
+                "fr": "Elle accepte la critique et dit ce qui est prévu pour y répondre.",
+                "de": "Sie nimmt die Kritik an und sagt, was geplant ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "kurz-ueberlegen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Welches Buch zum Thema empfehlen Sie uns?"
+              },
+              "roleId": "referentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dazu liegen mir keine Zahlen vor. Es waren genau zwölf."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Das prüfe ich und reiche es nach. Die Pause dauert zehn Minuten."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Nein, Bücher haben wir in der Studie nicht eingesetzt."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Lassen Sie mich kurz überlegen. Am besten passt das Buch auf meiner letzten Folie."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She thinks briefly and then recommends a book.",
+                "fr": "Elle réfléchit un instant, puis recommande un livre.",
+                "de": "Sie denkt kurz nach und empfiehlt dann ein Buch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "worauf-abzielen",
+              "context": { "roleId": "zuhoerer", "text": "Und wie ist das dann mit der Schule?" },
+              "roleId": "referentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Worauf genau zielt Ihre Frage ab? Geht es Ihnen um die Kosten?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Dazu liegen mir keine Zahlen vor. Es sind genau 48 Prozent."
+                },
+                { "optionId": "o3", "text": "Da bin ich überfragt. Die Antwort kenne ich genau." },
+                { "optionId": "o4", "text": "Vielen Dank, den Bericht habe ich schon bekommen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "His question is vague, so she asks what it is about.",
+                "fr": "Sa question est vague, elle demande donc sur quoi elle porte.",
+                "de": "Seine Frage ist vage, deshalb fragt sie, worum es ihm geht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "gleich-zurueck",
+              "context": { "roleId": "zuhoerer", "text": "Was kostet die Software pro Schüler?" },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Da bin ich überfragt. Sie kostet genau neun Euro." },
+                { "optionId": "o2", "text": "Ja, die Schüler haben gern mitgemacht." },
+                {
+                  "optionId": "o3",
+                  "text": "Darauf komme ich gleich zurück. Zum Preis habe ich eine eigene Folie."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Lassen Sie mich kurz überlegen. Es waren drei Lehrerinnen."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She will talk about the price shortly, on a separate slide.",
+                "fr": "Elle parlera bientôt du prix, sur une diapositive à part.",
+                "de": "Sie spricht gleich über den Preis, auf einer eigenen Folie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ueberfragt",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Wie funktioniert der Akku in diesen Geräten?"
+              },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, die Geräte gehören der Schule." },
+                {
+                  "optionId": "o2",
+                  "text": "Da bin ich überfragt. Fragen Sie am besten einen Techniker."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Dazu liegen mir keine Zahlen vor. Er hält genau neun Stunden."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Darauf komme ich gleich zurück. Der Vortrag ist jetzt zu Ende."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She does not know and names someone who can help.",
+                "fr": "Elle ne sait pas et indique qui peut aider.",
+                "de": "Sie weiß es nicht und nennt jemanden, der helfen kann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "keine-zahlen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Wie viel Prozent der Eltern waren dagegen?"
+              },
+              "roleId": "referentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dazu liegen mir keine Zahlen vor. Die Eltern haben wir nicht befragt."
+                },
+                { "optionId": "o2", "text": "Da bin ich überfragt. Es waren genau 20 Prozent." },
+                {
+                  "optionId": "o3",
+                  "text": "Das ist eine berechtigte Frage. Die Eltern kommen um acht."
+                },
+                { "optionId": "o4", "text": "Ja, die Schüler mögen die neuen Geräte." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The parents were not surveyed, so there are no figures.",
+                "fr": "Les parents n’ont pas été interrogés, il n’y a donc pas de chiffres.",
+                "de": "Die Eltern wurden nicht befragt, deshalb gibt es keine Zahlen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "pruefen-nachreichen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Von wem stammt das Zitat auf Folie drei?"
+              },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, das Zitat gefällt mir auch sehr gut." },
+                {
+                  "optionId": "o2",
+                  "text": "Dazu liegen mir keine Zahlen vor. Es waren drei Folien."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Das weiß ich nicht auswendig. Das prüfe ich und reiche es nach."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Worauf genau zielt Ihre Frage ab? Die Fragerunde ist morgen."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She does not remember the name and promises to supply it later.",
+                "fr": "Elle ne se souvient pas du nom et promet de le fournir plus tard.",
+                "de": "Sie weiß den Namen nicht auswendig und verspricht, ihn später zu liefern."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns (der, die or das).",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms (der, die ou das).",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel (der, die oder das)."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fragerunde",
+              "wordId": "fragerunde",
+              "prompt": {
+                "en": "Q&A session (Frager…)",
+                "fr": "séance de questions-réponses (Frager…)"
+              },
+              "accepted": { "answers": ["die Fragerunde"] },
+              "answerExplanation": {
+                "en": "Feminine, like die Runde: die Fragerunde.",
+                "fr": "Féminin, comme die Runde : die Fragerunde.",
+                "de": "Feminin wie die Runde: die Fragerunde."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zwischenruf",
+              "wordId": "zwischenruf",
+              "prompt": {
+                "en": "interjection from the audience (Zw…)",
+                "fr": "interruption lancée par le public (Zw…)"
+              },
+              "accepted": { "answers": ["der Zwischenruf"] },
+              "answerExplanation": {
+                "en": "Masculine, like der Ruf: der Zwischenruf.",
+                "fr": "Masculin, comme der Ruf : der Zwischenruf.",
+                "de": "Maskulin wie der Ruf: der Zwischenruf."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-wissensluecke",
+              "wordId": "wissensluecke",
+              "prompt": {
+                "en": "gap in your knowledge (Wiss…)",
+                "fr": "lacune dans les connaissances (Wiss…)"
+              },
+              "accepted": { "answers": ["die Wissenslücke"] },
+              "answerExplanation": {
+                "en": "Feminine, like die Lücke: die Wissenslücke.",
+                "fr": "Féminin, comme die Lücke : die Wissenslücke.",
+                "de": "Feminin wie die Lücke: die Wissenslücke."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fachgebiet",
+              "wordId": "fachgebiet",
+              "prompt": {
+                "en": "field of expertise (Fachg…)",
+                "fr": "domaine de spécialité (Fachg…)"
+              },
+              "accepted": { "answers": ["das Fachgebiet"] },
+              "answerExplanation": {
+                "en": "Neuter, like das Gebiet: das Fachgebiet.",
+                "fr": "Neutre, comme das Gebiet : das Fachgebiet.",
+                "de": "Neutrum wie das Gebiet: das Fachgebiet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "berechtigte-frage",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Sie haben nur vier Klassen befragt. Reicht das wirklich aus?"
+              },
+              "roleId": "referentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das ist" },
+                { "tokenId": "t2", "text": "ein" },
+                { "tokenId": "t3", "text": "berechtigte Frage," },
+                { "tokenId": "t4", "text": "sind wenig." },
+                { "tokenId": "t5", "text": "eine" },
+                { "tokenId": "t6", "text": "berechtigten Frage," },
+                { "tokenId": "t7", "text": "denn vier Klassen" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t1", "t5", "t3", "t7", "t4"]],
+              "answerExplanation": {
+                "en": "Frage is feminine and nominative here: eine berechtigte Frage. After denn the verb stays in second position.",
+                "fr": "Frage est féminin et ici au nominatif : eine berechtigte Frage. Après denn, le verbe reste en deuxième position.",
+                "de": "Frage ist feminin und steht hier im Nominativ: eine berechtigte Frage. Nach denn bleibt das Verb auf Position zwei."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "keine-zahlen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Wie viele Privatschulen beginnen erst um neun?"
+              },
+              "roleId": "referentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "liegen mich" },
+                { "tokenId": "t2", "text": "keine Zahlen" },
+                { "tokenId": "t3", "text": "Dazu" },
+                { "tokenId": "t4", "text": "vor, nur einzelne Berichte." },
+                { "tokenId": "t5", "text": "liegen mir" },
+                { "tokenId": "t6", "text": "Daran" }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t3", "t5", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "Vorliegen takes the dative mir, and figures on a topic are Zahlen dazu.",
+                "fr": "Vorliegen demande le datif mir, et des chiffres sur un sujet se disent Zahlen dazu.",
+                "de": "Vorliegen verlangt den Dativ mir, und Zahlen zu einem Thema sind Zahlen dazu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "kurz-ueberlegen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Welches Ergebnis hat Sie am meisten überrascht?"
+              },
+              "roleId": "referentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "kurz überlegen," },
+                { "tokenId": "t2", "text": "mir" },
+                { "tokenId": "t3", "text": "Lassen Sie" },
+                { "tokenId": "t4", "text": "darauf antwortet." },
+                { "tokenId": "t5", "text": "bevor ich" },
+                { "tokenId": "t6", "text": "mich" },
+                { "tokenId": "t7", "text": "darauf antworte." }
+              ],
+              "distractorTokenIds": ["t2", "t4"],
+              "acceptedOrders": [["t3", "t6", "t1", "t5", "t7"]],
+              "answerExplanation": {
+                "en": "Lassen takes the accusative mich; with ich the verb is antworte.",
+                "fr": "Lassen demande l’accusatif mich ; avec ich, le verbe est antworte.",
+                "de": "Lassen verlangt den Akkusativ mich; zu ich gehört die Form antworte."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "worauf-abzielen",
+              "context": {
+                "roleId": "zuhoerer",
+                "text": "Ist das alles nicht ein bisschen einseitig?"
+              },
+              "roleId": "referentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "zielen" },
+                { "tokenId": "t2", "text": "Ihre Frage" },
+                { "tokenId": "t3", "text": "Woran genau" },
+                { "tokenId": "t4", "text": "zielt" },
+                { "tokenId": "t5", "text": "ab: auf die Auswahl der Schulen?" },
+                { "tokenId": "t6", "text": "Worauf genau" }
+              ],
+              "distractorTokenIds": ["t1", "t3"],
+              "acceptedOrders": [["t6", "t4", "t2", "t5"]],
+              "answerExplanation": {
+                "en": "The verb is abzielen auf, so the question starts with worauf; Ihre Frage is singular, so it is zielt.",
+                "fr": "Le verbe est abzielen auf, la question commence donc par worauf ; Ihre Frage est au singulier, d’où zielt.",
+                "de": "Das Verb heißt abzielen auf, also fragt man mit worauf; Ihre Frage ist Singular, deshalb zielt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "referentin",
+                  "before": "Das war der erste Teil meines Vortrags. Gibt es schon Fragen?",
+                  "translation": {
+                    "en": "That was the first part of my talk. Are there any questions yet?",
+                    "fr": "C’était la première partie de mon exposé. Y a-t-il déjà des questions ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "zuhoerer",
+                  "before": "Ja. Wie haben die Eltern auf den späteren Unterrichtsbeginn reagiert?",
+                  "translation": {
+                    "en": "Yes. How did the parents react to the later start of lessons?",
+                    "fr": "Oui. Comment les parents ont-ils réagi au début plus tardif des cours ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "referentin",
+                  "before": "",
+                  "translation": {
+                    "en": "I’ll come back to that in a moment. The second part is about the parents.",
+                    "fr": "J’y reviens dans un instant. La deuxième partie porte sur les parents."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "gleich-zurueck",
+                    "accepted": {
+                      "answers": [
+                        "Darauf komme ich gleich zurück",
+                        "Darauf komme ich gleich noch zurück",
+                        "Darauf werde ich gleich zurückkommen",
+                        "Darauf werde ich gleich noch zurückkommen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The answer comes in the second part: Darauf komme ich gleich zurück.",
+                      "fr": "La réponse vient dans la deuxième partie : Darauf komme ich gleich zurück.",
+                      "de": "Die Antwort kommt im zweiten Teil: Darauf komme ich gleich zurück."
+                    }
+                  },
+                  "after": ". Im zweiten Teil geht es um die Eltern. (Darauf …, gleich, zurückkommen)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "zuhoerer",
+                  "before": "Gut. Und was ist mit den Lehrern?",
+                  "translation": {
+                    "en": "Good. And what about the teachers?",
+                    "fr": "Bien. Et qu’en est-il des professeurs ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "referentin",
+                  "before": "",
+                  "translation": {
+                    "en": "What exactly is your question getting at? Do you mean their working hours or their opinion?",
+                    "fr": "Où voulez-vous en venir exactement avec votre question ? Parlez-vous de leur temps de travail ou de leur opinion ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "worauf-abzielen",
+                    "accepted": {
+                      "answers": [
+                        "Worauf genau zielt Ihre Frage ab",
+                        "Worauf zielt Ihre Frage genau ab",
+                        "Worauf zielt genau Ihre Frage ab",
+                        "Worauf genau zielen Sie mit Ihrer Frage ab",
+                        "Worauf zielen Sie mit Ihrer Frage genau ab",
+                        "Worauf zielen Sie genau mit Ihrer Frage ab"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks what he means. Abzielen is separable: zielt … ab.",
+                      "fr": "Elle demande ce qu’il veut dire. Abzielen est séparable : zielt … ab.",
+                      "de": "Sie fragt nach, was er meint. Abzielen ist trennbar: zielt … ab."
+                    }
+                  },
+                  "after": "? Meinen Sie ihre Arbeitszeit oder ihre Meinung? (Worauf …, genau, Frage, abzielen)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "zuhoerer",
+                  "before": "Ihre Meinung. Welche Aussage ist Ihnen im Gedächtnis geblieben?",
+                  "translation": {
+                    "en": "Their opinion. Which statement has stuck in your mind?",
+                    "fr": "De leur opinion. Quelle déclaration vous est restée en mémoire ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "referentin",
+                  "before": "",
+                  "translation": {
+                    "en": "Let me think for a moment. Yes: one teacher said her class was finally awake.",
+                    "fr": "Laissez-moi réfléchir un instant. Oui : une professeure a dit que sa classe était enfin réveillée."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "kurz-ueberlegen",
+                    "accepted": {
+                      "answers": [
+                        "Lassen Sie mich kurz überlegen",
+                        "Lassen Sie mich mal kurz überlegen",
+                        "Lassen Sie mich bitte kurz überlegen",
+                        "Lassen Sie mich ganz kurz überlegen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She gains a moment to think: Lassen Sie mich kurz überlegen.",
+                      "fr": "Elle gagne un instant de réflexion : Lassen Sie mich kurz überlegen.",
+                      "de": "Sie gewinnt einen Moment Zeit: Lassen Sie mich kurz überlegen."
+                    }
+                  },
+                  "after": ". Ja: Eine Lehrerin sagte, ihre Klasse sei endlich wach. (Lassen …, kurz, überlegen)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "zuhoerer",
+                  "before": "Interessant! Und was passiert im Schlaf genau im Gehirn?",
+                  "translation": {
+                    "en": "Interesting! And what exactly happens in the brain during sleep?",
+                    "fr": "Intéressant ! Et que se passe-t-il exactement dans le cerveau pendant le sommeil ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "referentin",
+                  "before": "",
+                  "translation": {
+                    "en": "I’m afraid I don’t know. Brain research is not my field of expertise.",
+                    "fr": "Là, je ne saurais pas vous répondre. La recherche sur le cerveau n’est pas mon domaine de spécialité."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "ueberfragt",
+                    "accepted": {
+                      "answers": [
+                        "Da bin ich überfragt",
+                        "Da bin ich leider überfragt",
+                        "Da bin ich ehrlich gesagt überfragt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She admits openly that she does not know: Da bin ich überfragt.",
+                      "fr": "Elle reconnaît ouvertement qu’elle ne sait pas : Da bin ich überfragt.",
+                      "de": "Sie gibt offen zu, dass sie es nicht weiß: Da bin ich überfragt."
+                    }
+                  },
+                  "after": ". Hirnforschung ist nicht mein Fachgebiet. (Da …, überfragt)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "zuhoerer",
+                  "before": "Verstehe. Und an welchem Tag endete Ihre Umfrage?",
+                  "translation": {
+                    "en": "I see. And on what day did your survey end?",
+                    "fr": "Je comprends. Et quel jour votre enquête s’est-elle terminée ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "referentin",
+                  "before": "Das habe ich nicht im Kopf.",
+                  "translation": {
+                    "en": "I can’t remember that offhand. I’ll check that and get back to you with it. You’ll receive the date by email.",
+                    "fr": "Je ne l’ai pas en tête. Je vérifie cela et je vous le transmets plus tard. Vous recevrez la date par e-mail."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "pruefen-nachreichen",
+                    "accepted": {
+                      "answers": [
+                        "Das prüfe ich und reiche es nach",
+                        "Das prüfe ich und reiche es Ihnen nach",
+                        "Das prüfe ich und ich reiche es nach",
+                        "Das prüfe ich und reiche das nach",
+                        "Das prüfe ich und werde es nachreichen",
+                        "Das werde ich prüfen und nachreichen",
+                        "Das werde ich prüfen und es nachreichen",
+                        "Das werde ich prüfen und Ihnen nachreichen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She promises the information for later: Das prüfe ich und reiche es nach.",
+                      "fr": "Elle promet l’information pour plus tard : Das prüfe ich und reiche es nach.",
+                      "de": "Sie verspricht die Information für später: Das prüfe ich und reiche es nach."
+                    }
+                  },
+                  "after": ". Sie bekommen das Datum per E-Mail. (Das …, prüfen, nachreichen)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "zuhoerer",
+                  "before": "Das ist nett. Ich bin gespannt auf den zweiten Teil!",
+                  "translation": {
+                    "en": "That’s kind of you. I’m looking forward to the second part!",
+                    "fr": "C’est gentil. J’ai hâte d’entendre la deuxième partie !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 2,
+  "id": "de-coping-with-a-hotline",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Mit einer Hotline zurechtkommen",
+  "objective": {
+    "en": "Describe your problem briefly to a hotline, get a case number and pin down what you have been promised.",
+    "fr": "Exposer brièvement ton problème à une hotline, obtenir un numéro de dossier et faire confirmer les engagements pris.",
+    "de": "Bei einer Hotline das Anliegen knapp schildern, eine Vorgangsnummer bekommen und Zusagen festhalten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:35:52.550Z",
+    "inputHashes": { "outline": "1c380701ed2498bf1eb33163d093e785695814cec69e18bce9c534d59d994ebd" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A customer calls her internet provider’s hotline because her connection is down; an agent takes the call.",
+    "fr": "Une cliente appelle la hotline de son fournisseur d’accès parce que sa connexion est en panne ; un employé prend l’appel.",
+    "de": "Eine Kundin ruft die Hotline ihres Internetanbieters an, weil ihr Anschluss gestört ist; ein Mitarbeiter nimmt den Anruf an."
+  },
+  "coverageNotes": {
+    "en": "Describing the problem briefly (Es geht um, Ich wurde schon dreimal weiterverbunden), getting a case number (Wie lautet die Vorgangsnummer?), pinning down promises (Wann ruft man mich zurück?, Ich halte also fest, Können Sie mir das schriftlich bestätigen?).",
+    "fr": "Exposer brièvement le problème (Es geht um, Ich wurde schon dreimal weiterverbunden), obtenir un numéro de dossier (Wie lautet die Vorgangsnummer?), fixer les engagements (Wann ruft man mich zurück?, Ich halte also fest, Können Sie mir das schriftlich bestätigen?).",
+    "de": "Das Anliegen knapp schildern (Es geht um, Ich wurde schon dreimal weiterverbunden), eine Vorgangsnummer bekommen (Wie lautet die Vorgangsnummer?), Zusagen festhalten (Wann ruft man mich zurück?, Ich halte also fest, Können Sie mir das schriftlich bestätigen?)."
+  },
+  "prerequisites": [
+    {
+      "en": "The passive in the simple past (ich wurde verbunden).",
+      "fr": "Le passif au prétérit (ich wurde verbunden).",
+      "de": "Das Passiv im Präteritum (ich wurde verbunden)."
+    }
+  ],
+  "roles": [
+    {
+      "id": "mitarbeiter",
+      "label": "der Mitarbeiter",
+      "translation": { "en": "the agent", "fr": "l’employé" }
+    },
+    {
+      "id": "anruferin",
+      "label": "die Anruferin",
+      "translation": { "en": "the caller", "fr": "l’appelante" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "es-geht-um",
+      "text": "Es geht um",
+      "openEnd": true,
+      "translations": { "en": ["It’s about"], "fr": ["Il s’agit de"] },
+      "explanation": {
+        "en": "Names your problem in one sentence: Es geht um + accusative. Neutral and polite.",
+        "fr": "Pour nommer ton problème en une phrase : Es geht um + accusatif. Neutre et poli.",
+        "de": "Damit nennst du dein Anliegen in einem Satz: Es geht um + Akkusativ. Neutral und höflich."
+      },
+      "example": {
+        "text": "Guten Tag, es geht um meine letzte Rechnung.",
+        "translation": {
+          "en": "Hello, it’s about my last bill.",
+          "fr": "Bonjour, il s’agit de ma dernière facture."
+        }
+      }
+    },
+    {
+      "id": "dreimal",
+      "text": "Ich wurde schon dreimal weiterverbunden.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ve already been transferred three times."],
+        "fr": ["On m’a déjà transférée trois fois."]
+      },
+      "explanation": {
+        "en": "Says firmly but factually that you do not want to be transferred again. The passive blames nobody.",
+        "fr": "Pour dire fermement, mais sans agressivité, que tu ne veux plus être transféré. Le passif n’accuse personne.",
+        "de": "Damit sagst du bestimmt, aber sachlich, dass du nicht noch einmal verbunden werden willst. Das Passiv beschuldigt niemanden."
+      },
+      "example": {
+        "text": "Entschuldigung, aber ich wurde schon dreimal weiterverbunden.",
+        "translation": {
+          "en": "Excuse me, but I’ve already been transferred three times.",
+          "fr": "Excusez-moi, mais on m’a déjà transférée trois fois."
+        }
+      }
+    },
+    {
+      "id": "nummer",
+      "text": "Wie lautet die Vorgangsnummer?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What is the case number?"],
+        "fr": ["Quel est le numéro de dossier ?"]
+      },
+      "explanation": {
+        "en": "Asks for the number of your case, so that the next agent can find it. Lauten is a little more formal than sein.",
+        "fr": "Pour demander le numéro de ton dossier, afin que la personne suivante le retrouve. Lauten est un peu plus soutenu que sein.",
+        "de": "Damit fragst du nach der Nummer deines Falls, damit ihn die nächste Person findet. Lauten klingt etwas formeller als sein."
+      },
+      "example": {
+        "text": "Bevor wir auflegen: Wie lautet die Vorgangsnummer?",
+        "translation": {
+          "en": "Before we hang up: what is the case number?",
+          "fr": "Avant de raccrocher : quel est le numéro de dossier ?"
+        }
+      }
+    },
+    {
+      "id": "rueckruf-wann",
+      "text": "Wann ruft man mich zurück?",
+      "openEnd": false,
+      "translations": {
+        "en": ["When will someone call me back?"],
+        "fr": ["Quand est-ce qu’on me rappellera ?"]
+      },
+      "explanation": {
+        "en": "Asks for a definite time. Man is useful when you do not know who will call.",
+        "fr": "Pour demander un moment précis. Man est pratique quand tu ne sais pas qui va appeler.",
+        "de": "Damit fragst du nach einem festen Zeitpunkt. Man passt gut, wenn du nicht weißt, wer anruft."
+      },
+      "example": {
+        "text": "Und wann ruft man mich zurück?",
+        "translation": {
+          "en": "And when will someone call me back?",
+          "fr": "Et quand est-ce qu’on me rappellera ?"
+        }
+      }
+    },
+    {
+      "id": "festhalten",
+      "text": "Ich halte also fest",
+      "openEnd": true,
+      "translations": { "en": ["So, to confirm"], "fr": ["Je récapitule donc"] },
+      "explanation": {
+        "en": "Sums up what has been agreed, so that both sides mean the same thing. After a colon, a main clause can follow.",
+        "fr": "Pour résumer ce qui est convenu, afin que tout soit clair des deux côtés. Après les deux-points, une proposition principale peut suivre.",
+        "de": "Damit fasst du zusammen, was vereinbart ist, damit beide dasselbe meinen. Nach einem Doppelpunkt kann ein Hauptsatz folgen."
+      },
+      "example": {
+        "text": "Ich halte also fest: Sie schicken mir bis Freitag eine neue Rechnung.",
+        "translation": {
+          "en": "So, to confirm: you’ll send me a new bill by Friday.",
+          "fr": "Je récapitule donc : vous m’envoyez une nouvelle facture d’ici vendredi."
+        }
+      }
+    },
+    {
+      "id": "bestaetigen",
+      "text": "Können Sie mir das schriftlich bestätigen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can you confirm that for me in writing?"],
+        "fr": ["Pouvez-vous me le confirmer par écrit ?"]
+      },
+      "explanation": {
+        "en": "Asks politely for written proof of a promise (Sie). Könnten Sie … sounds even more polite.",
+        "fr": "Pour demander poliment une preuve écrite d’un engagement (Sie). Könnten Sie … est encore plus poli.",
+        "de": "Damit bittest du höflich um einen schriftlichen Beleg für eine Zusage (Sie). Könnten Sie … klingt noch höflicher."
+      },
+      "example": {
+        "text": "Das klingt gut. Können Sie mir das schriftlich bestätigen?",
+        "translation": {
+          "en": "That sounds good. Can you confirm that for me in writing?",
+          "fr": "Ça me convient. Pouvez-vous me le confirmer par écrit ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "anliegen",
+      "term": "Anliegen",
+      "teachingForm": "das Anliegen",
+      "translations": { "en": ["concern", "request", "matter"], "fr": ["demande", "requête"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Anliegen, plural die Anliegen. The matter you are calling or writing about.",
+        "fr": "Nom neutre : das Anliegen, pluriel die Anliegen. La raison pour laquelle tu appelles ou écris.",
+        "de": "Neutrales Nomen: das Anliegen, Plural die Anliegen. Die Sache, wegen der du anrufst oder schreibst."
+      },
+      "example": {
+        "text": "Bitte schildern Sie kurz Ihr Anliegen.",
+        "translation": {
+          "en": "Please describe your concern briefly.",
+          "fr": "Veuillez exposer brièvement votre demande."
+        }
+      }
+    },
+    {
+      "id": "warteschleife",
+      "term": "Warteschleife",
+      "teachingForm": "die Warteschleife",
+      "translations": {
+        "en": ["hold queue", "telephone queue"],
+        "fr": ["file d’attente téléphonique", "attente téléphonique"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Warteschleife. You are in der Warteschleife while you wait on the phone.",
+        "fr": "Nom féminin : die Warteschleife. Tu es in der Warteschleife quand tu patientes au téléphone.",
+        "de": "Feminines Nomen: die Warteschleife. Du bist in der Warteschleife, während du am Telefon wartest."
+      },
+      "example": {
+        "text": "Ich hänge seit zwanzig Minuten in der Warteschleife.",
+        "translation": {
+          "en": "I’ve been stuck in the hold queue for twenty minutes.",
+          "fr": "Je suis coincée dans la file d’attente téléphonique depuis vingt minutes."
+        }
+      }
+    },
+    {
+      "id": "zusage",
+      "term": "Zusage",
+      "teachingForm": "die Zusage",
+      "translations": { "en": ["commitment", "promise"], "fr": ["engagement", "promesse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Zusage, plural die Zusagen. Here: what the company promises to do.",
+        "fr": "Nom féminin : die Zusage, pluriel die Zusagen. Ici : ce que l’entreprise s’engage à faire.",
+        "de": "Feminines Nomen: die Zusage, Plural die Zusagen. Hier: was die Firma verspricht."
+      },
+      "example": {
+        "text": "Auf diese Zusage verlasse ich mich.",
+        "translation": {
+          "en": "I’m relying on this commitment.",
+          "fr": "Je compte sur cet engagement."
+        }
+      }
+    },
+    {
+      "id": "rueckruf",
+      "term": "Rückruf",
+      "teachingForm": "der Rückruf",
+      "translations": {
+        "en": ["callback", "return call"],
+        "fr": ["rappel téléphonique", "rappel"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Rückruf, plural die Rückrufe. It belongs to the verb zurückrufen.",
+        "fr": "Nom masculin : der Rückruf, pluriel die Rückrufe. Il correspond au verbe zurückrufen.",
+        "de": "Maskulines Nomen: der Rückruf, Plural die Rückrufe. Es gehört zum Verb zurückrufen."
+      },
+      "example": {
+        "text": "Der Rückruf kam erst am nächsten Tag.",
+        "translation": {
+          "en": "The callback didn’t come until the next day.",
+          "fr": "Le rappel n’est arrivé que le lendemain."
+        }
+      }
+    },
+    {
+      "id": "zustaendig",
+      "term": "zuständig",
+      "teachingForm": "zuständig",
+      "translations": { "en": ["responsible", "in charge"], "fr": ["compétent", "responsable"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective, used with für + accusative: zuständig für Rechnungen. It says whose job something is.",
+        "fr": "Adjectif, avec für + accusatif : zuständig für Rechnungen. Il indique qui doit s’occuper de quelque chose.",
+        "de": "Adjektiv, mit für + Akkusativ: zuständig für Rechnungen. Es sagt, wessen Aufgabe etwas ist."
+      },
+      "example": {
+        "text": "Wer ist für Reklamationen zuständig?",
+        "translation": {
+          "en": "Who is responsible for complaints?",
+          "fr": "Qui est responsable des réclamations ?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

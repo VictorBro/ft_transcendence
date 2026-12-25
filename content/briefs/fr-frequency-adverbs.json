@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-frequency-adverbs",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Souvent, parfois, rarement",
+  "objective": {
+    "en": "Say how often you do something with toujours, souvent, d'habitude, parfois, de temps en temps and rarement, and put these words in the right place.",
+    "fr": "Dire la fréquence d'une habitude avec toujours, souvent, d'habitude, parfois, de temps en temps et rarement, et bien placer ces mots dans la phrase.",
+    "de": "Sagen, wie oft man etwas tut, mit toujours, souvent, d'habitude, parfois, de temps en temps und rarement, und diese Wörter richtig stellen."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:53:53.945Z",
+    "inputHashes": { "outline": "658168c840b67555e2334f443370aabf04bb9c3ebce976d193c917d15d6188d9" }
+  },
+  "kind": "grammar",
+  "topic": "adverbs",
+  "scopeBoundaries": {
+    "en": "Covers the meaning and position of six frequency expressions with a verb in the present tense. Excludes adverbs in the passé composé and the negation with jamais.",
+    "fr": "Couvre le sens et la place de six expressions de fréquence avec un verbe au présent. Exclut les adverbes au passé composé et la négation avec jamais.",
+    "de": "Behandelt Bedeutung und Stellung von sechs Häufigkeitsangaben mit einem Verb im Präsens. Ausgeschlossen sind Adverbien im Passé composé und die Verneinung mit jamais."
+  },
+  "prerequisites": [
+    {
+      "en": "The present tense of common verbs, including reflexive verbs",
+      "fr": "Le présent des verbes courants, y compris les verbes pronominaux",
+      "de": "Das Präsens häufiger Verben, auch der reflexiven Verben"
+    },
+    {
+      "en": "Everyday activities and times of day",
+      "fr": "Les activités quotidiennes et l'heure",
+      "de": "Alltägliche Aktivitäten und Uhrzeiten"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-frequency-scale",
+      "summary": {
+        "en": "From most to least often: toujours, souvent, parfois / de temps en temps, rarement.",
+        "fr": "Du plus fréquent au moins fréquent : toujours, souvent, parfois / de temps en temps, rarement.",
+        "de": "Von sehr häufig bis selten: toujours, souvent, parfois / de temps en temps, rarement."
+      }
+    },
+    {
+      "id": "rule-after-verb",
+      "summary": {
+        "en": "In the present, toujours, souvent, parfois and rarement usually go right after the verb: je vais souvent au cinéma.",
+        "fr": "Au présent, toujours, souvent, parfois et rarement se placent en général juste après le verbe : je vais souvent au cinéma.",
+        "de": "Im Präsens stehen toujours, souvent, parfois und rarement meist direkt nach dem Verb: je vais souvent au cinéma."
+      }
+    },
+    {
+      "id": "rule-sentence-start",
+      "summary": {
+        "en": "D'habitude and de temps en temps often go at the start of the sentence, or at the end. Parfois can also go at the start.",
+        "fr": "D'habitude et de temps en temps se placent souvent au début de la phrase, ou à la fin. Parfois peut aussi se mettre au début.",
+        "de": "D'habitude und de temps en temps stehen oft am Satzanfang oder am Satzende. Auch parfois kann am Anfang stehen."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-scale",
+      "title": {
+        "en": "How often? From toujours to rarement",
+        "fr": "À quelle fréquence ? De toujours à rarement",
+        "de": "Wie oft? Von toujours bis rarement"
+      },
+      "ruleIds": ["rule-frequency-scale"],
+      "explanationPlan": {
+        "en": "Present the frequency words on a scale, from toujours (every time) to rarement (almost never). Show that parfois and de temps en temps have the same meaning and that these words never change form.",
+        "fr": "Présenter les mots de fréquence sur une échelle, de toujours (chaque fois) à rarement (presque jamais). Montrer que parfois et de temps en temps ont le même sens et que ces mots sont invariables.",
+        "de": "Die Häufigkeitswörter auf einer Skala vorstellen, von toujours (jedes Mal) bis rarement (fast nie). Zeigen, dass parfois und de temps en temps dasselbe bedeuten und dass diese Wörter unveränderlich sind."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je bois toujours du thé le matin.",
+          "translation": {
+            "en": "I always drink tea in the morning.",
+            "de": "Ich trinke morgens immer Tee."
+          }
+        },
+        {
+          "text": "Elles vont souvent au marché.",
+          "translation": {
+            "en": "They often go to the market.",
+            "de": "Sie gehen oft auf den Markt."
+          }
+        },
+        {
+          "text": "Il pleut rarement ici.",
+          "translation": { "en": "It rarely rains here.", "de": "Hier regnet es selten." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "These words never take an -s or an -e to agree: elles vont souvent au marché.",
+          "fr": "Ces mots ne s'accordent pas : elles vont souvent au marché.",
+          "de": "Diese Wörter werden nicht angeglichen: elles vont souvent au marché."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-scale-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-frequency-scale"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-scale-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-frequency-scale"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-after-verb",
+      "title": {
+        "en": "After the verb: je vais souvent",
+        "fr": "Après le verbe : je vais souvent",
+        "de": "Nach dem Verb: je vais souvent"
+      },
+      "ruleIds": ["rule-after-verb"],
+      "explanationPlan": {
+        "en": "Show that in the present toujours, souvent, parfois and rarement go right after the verb, not between the subject and the verb. Include a reflexive verb: je me lève toujours tôt.",
+        "fr": "Montrer qu'au présent toujours, souvent, parfois et rarement se placent juste après le verbe, pas entre le sujet et le verbe. Inclure un verbe pronominal : je me lève toujours tôt.",
+        "de": "Zeigen, dass toujours, souvent, parfois und rarement im Präsens direkt nach dem Verb stehen, nicht zwischen Subjekt und Verb. Auch ein reflexives Verb zeigen: je me lève toujours tôt."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je vais souvent au cinéma.",
+          "translation": { "en": "I often go to the cinema.", "de": "Ich gehe oft ins Kino." }
+        },
+        {
+          "text": "Je me lève toujours tôt.",
+          "translation": { "en": "I always get up early.", "de": "Ich stehe immer früh auf." }
+        },
+        {
+          "text": "Nous regardons rarement la télé.",
+          "translation": { "en": "We rarely watch TV.", "de": "Wir sehen selten fern." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English puts the adverb before the verb (I often go); French puts it after (je vais souvent).",
+          "fr": "Ne mets pas l'adverbe entre le sujet et le verbe : on dit je vais souvent.",
+          "de": "Stell das Adverb nicht zwischen Subjekt und Verb: Man sagt je vais souvent."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-verb-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-after-verb"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-verb-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-after-verb"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-start",
+      "title": {
+        "en": "At the start: d'habitude, de temps en temps",
+        "fr": "Au début : d'habitude, de temps en temps",
+        "de": "Am Satzanfang: d'habitude, de temps en temps"
+      },
+      "ruleIds": ["rule-sentence-start"],
+      "explanationPlan": {
+        "en": "Teach d'habitude (what is normal for you) and de temps en temps at the start of the sentence, with a comma, or at the end. Show the contrast d'habitude…, mais aujourd'hui… and the fact that parfois can also open the sentence.",
+        "fr": "Enseigner d'habitude (ce qui est normal pour toi) et de temps en temps au début de la phrase, avec une virgule, ou à la fin. Montrer le contraste d'habitude…, mais aujourd'hui… et le fait que parfois peut aussi ouvrir la phrase.",
+        "de": "D'habitude (was für dich normal ist) und de temps en temps am Satzanfang mit Komma oder am Satzende vermitteln. Den Gegensatz d'habitude…, mais aujourd'hui… zeigen und dass auch parfois den Satz eröffnen kann."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "D'habitude, je dîne tôt.",
+          "translation": {
+            "en": "I usually have dinner early.",
+            "de": "Normalerweise esse ich früh zu Abend."
+          }
+        },
+        {
+          "text": "De temps en temps, nous mangeons au restaurant.",
+          "translation": {
+            "en": "From time to time, we eat at a restaurant.",
+            "de": "Ab und zu essen wir im Restaurant."
+          }
+        },
+        {
+          "text": "Tu te lèves à quelle heure, d'habitude ?",
+          "translation": {
+            "en": "What time do you usually get up?",
+            "de": "Um wie viel Uhr stehst du normalerweise auf?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Write d'habitude with d' and no -s: de becomes d' before habitude.",
+          "fr": "Écris d'habitude avec d' et sans -s : de devient d' devant habitude.",
+          "de": "Schreib d'habitude mit d' und ohne -s: de wird vor habitude zu d'."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-start-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-sentence-start"],
+          "estimatedDurationS": 36
+        },
+        {
+          "id": "ex-start-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-sentence-start"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-start-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-sentence-start"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-meaning",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-frequency-scale"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-expressions",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-sentence-start"],
+        "estimatedDurationS": 45,
+        "timeLimitS": 75
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-after-verb", "rule-sentence-start"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

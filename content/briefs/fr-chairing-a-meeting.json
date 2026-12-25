@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-chairing-a-meeting",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Animer une réunion",
+  "objective": {
+    "en": "Open a meeting, announce the agenda, give people the floor, bring the discussion back on track and sum up the decisions.",
+    "fr": "Ouvrir une réunion, annoncer l’ordre du jour, distribuer la parole, recentrer le débat et récapituler les décisions.",
+    "de": "Eine Besprechung eröffnen, die Tagesordnung ankündigen, das Wort erteilen, zum Thema zurückführen und die Beschlüsse zusammenfassen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:25:30.219Z",
+    "inputHashes": { "outline": "4f385ed8a3fc7e5710a1f002a2967adb01945630c452505e25c4bd65e68679fd" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "A chair leads a team meeting; Karim, a participant, reacts and sometimes wanders off the subject.",
+    "fr": "Une animatrice mène une réunion d’équipe ; Karim, un participant, réagit et s’écarte parfois du sujet.",
+    "de": "Eine Sitzungsleiterin führt durch eine Teambesprechung; Karim, ein Teilnehmer, reagiert und schweift manchmal ab."
+  },
+  "coverageNotes": {
+    "en": "Opening (Je vous propose de commencer), agenda (L’ordre du jour comporte), giving the floor (Je passe la parole à, un tour de table), refocusing (On s’éloigne du sujet, Si on revenait à), concluding with the decisions (Pour récapituler, Nous avons décidé de).",
+    "fr": "Ouvrir (Je vous propose de commencer), annoncer l’ordre du jour (L’ordre du jour comporte), distribuer la parole (Je passe la parole à, un tour de table), recentrer (On s’éloigne du sujet, Si on revenait à), conclure par les décisions (Pour récapituler, Nous avons décidé de).",
+    "de": "Eröffnen (Je vous propose de commencer), Tagesordnung (L’ordre du jour comporte), das Wort erteilen (Je passe la parole à, un tour de table), zum Thema zurückführen (On s’éloigne du sujet, Si on revenait à), mit den Beschlüssen schließen (Pour récapituler, Nous avons décidé de)."
+  },
+  "prerequisites": [
+    {
+      "en": "Making a suggestion with si + imperfect.",
+      "fr": "Proposer avec si + imparfait.",
+      "de": "Einen Vorschlag mit si + Imparfait machen."
+    }
+  ],
+  "roles": [
+    {
+      "id": "animatrice",
+      "label": "l’animatrice",
+      "translation": { "en": "the chair", "de": "die Sitzungsleiterin" }
+    },
+    {
+      "id": "participant",
+      "label": "le participant",
+      "translation": { "en": "the participant", "de": "der Teilnehmer" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "commencer",
+      "text": "Je vous propose de commencer.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I suggest we start."],
+        "de": ["Ich schlage vor, dass wir anfangen."]
+      },
+      "explanation": {
+        "en": "Opens the meeting politely. Vous addresses the whole group.",
+        "fr": "Pour ouvrir la réunion poliment. Vous s’adresse à tout le groupe.",
+        "de": "Eröffnet die Besprechung höflich. Vous spricht die ganze Gruppe an."
+      },
+      "example": {
+        "text": "Nous sommes tous là. Je vous propose de commencer.",
+        "translation": {
+          "en": "We are all here. I suggest we start.",
+          "de": "Wir sind alle da. Ich schlage vor, dass wir anfangen."
+        }
+      }
+    },
+    {
+      "id": "ordre-du-jour",
+      "text": "L’ordre du jour comporte",
+      "openEnd": true,
+      "translations": { "en": ["The agenda includes"], "de": ["Die Tagesordnung umfasst"] },
+      "explanation": {
+        "en": "Announces the items to be discussed: L’ordre du jour comporte + the number of items. Rather formal.",
+        "fr": "Pour annoncer les sujets à traiter : L’ordre du jour comporte + le nombre de points. Plutôt soutenu.",
+        "de": "Kündigt die Themen an: L’ordre du jour comporte + Anzahl der Punkte. Eher formell."
+      },
+      "example": {
+        "text": "L’ordre du jour comporte trois points.",
+        "translation": {
+          "en": "The agenda includes three items.",
+          "de": "Die Tagesordnung umfasst drei Punkte."
+        }
+      }
+    },
+    {
+      "id": "passer-la-parole",
+      "text": "Je passe la parole à",
+      "openEnd": true,
+      "translations": { "en": ["I give the floor to"], "de": ["Ich übergebe das Wort an"] },
+      "explanation": {
+        "en": "Lets someone speak: Je passe la parole à + a person. Je donne la parole à is also common.",
+        "fr": "Pour laisser parler quelqu’un : Je passe la parole à + une personne. On dit aussi Je donne la parole à.",
+        "de": "Lässt jemanden sprechen: Je passe la parole à + Person. Auch Je donne la parole à ist üblich."
+      },
+      "example": {
+        "text": "Je passe la parole à Léa, qui a suivi le dossier.",
+        "translation": {
+          "en": "I give the floor to Léa, who has been following the matter.",
+          "de": "Ich übergebe das Wort an Léa, die die Sache betreut hat."
+        }
+      }
+    },
+    {
+      "id": "seloigner-du-sujet",
+      "text": "On s’éloigne du sujet.",
+      "openEnd": false,
+      "translations": {
+        "en": ["We are getting off the subject."],
+        "de": ["Wir kommen vom Thema ab."]
+      },
+      "explanation": {
+        "en": "Points out a digression. On includes you, so nobody is singled out; Je crois qu’on… softens it further.",
+        "fr": "Pour signaler une digression. On t’inclut, donc personne n’est visé ; Je crois qu’on… adoucit encore la remarque.",
+        "de": "Weist auf eine Abschweifung hin. On schließt dich ein, so wird niemand bloßgestellt; Je crois qu’on… klingt noch milder."
+      },
+      "example": {
+        "text": "Je crois qu’on s’éloigne du sujet.",
+        "translation": {
+          "en": "I think we are getting off the subject.",
+          "de": "Ich glaube, wir kommen vom Thema ab."
+        }
+      }
+    },
+    {
+      "id": "si-on-revenait",
+      "text": "Si on revenait à",
+      "openEnd": true,
+      "translations": {
+        "en": ["How about we go back to"],
+        "de": ["Wie wäre es, wenn wir zurückkämen auf"]
+      },
+      "explanation": {
+        "en": "Suggests returning to the topic: si + imperfect, as a question. Note that à + le becomes au: Si on revenait au budget ?",
+        "fr": "Pour proposer de revenir au sujet : si + imparfait, sous forme de question. Attention, à + le devient au : Si on revenait au budget ?",
+        "de": "Schlägt vor, zum Thema zurückzukehren: si + Imparfait, als Frage. Achtung, à + le wird zu au: Si on revenait au budget ?"
+      },
+      "example": {
+        "text": "Si on revenait à la question du calendrier ?",
+        "translation": {
+          "en": "How about we go back to the question of the schedule?",
+          "de": "Wie wäre es, wenn wir auf die Frage des Zeitplans zurückkämen?"
+        }
+      }
+    },
+    {
+      "id": "recapituler",
+      "text": "Pour récapituler",
+      "openEnd": true,
+      "translations": { "en": ["To sum up"], "de": ["Um zusammenzufassen"] },
+      "explanation": {
+        "en": "Introduces the summary at the end of a discussion.",
+        "fr": "Pour introduire le résumé à la fin d’une discussion.",
+        "de": "Leitet die Zusammenfassung am Ende einer Diskussion ein."
+      },
+      "example": {
+        "text": "Pour récapituler, nous gardons la date du 12 juin.",
+        "translation": {
+          "en": "To sum up, we are keeping the date of 12 June.",
+          "de": "Um zusammenzufassen: Wir behalten den Termin am 12. Juni bei."
+        }
+      }
+    },
+    {
+      "id": "nous-avons-decide",
+      "text": "Nous avons décidé de",
+      "openEnd": true,
+      "translations": { "en": ["We have decided to"], "de": ["Wir haben beschlossen,"] },
+      "explanation": {
+        "en": "States a decision made together: Nous avons décidé de + infinitive.",
+        "fr": "Pour énoncer une décision commune : Nous avons décidé de + infinitif.",
+        "de": "Nennt einen gemeinsamen Beschluss: Nous avons décidé de + Infinitiv."
+      },
+      "example": {
+        "text": "Nous avons décidé de repousser le lancement.",
+        "translation": {
+          "en": "We have decided to postpone the launch.",
+          "de": "Wir haben beschlossen, den Start zu verschieben."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "tour-de-table",
+      "term": "tour de table",
+      "teachingForm": "un tour de table",
+      "translations": {
+        "en": ["go-round (everyone speaks in turn)"],
+        "de": ["Runde, in der alle reihum sprechen"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine: un tour de table. Each participant speaks in turn.",
+        "fr": "Masculin : un tour de table. Chaque participant parle à son tour.",
+        "de": "Maskulin: un tour de table. Alle Teilnehmenden sprechen nacheinander."
+      },
+      "example": {
+        "text": "Faisons un tour de table pour que chacun donne son avis.",
+        "translation": {
+          "en": "Let’s go round the table so that everyone can give their opinion.",
+          "de": "Machen wir eine Runde, damit jeder seine Meinung sagen kann."
+        }
+      }
+    },
+    {
+      "id": "prise-de-parole",
+      "term": "prise de parole",
+      "teachingForm": "une prise de parole",
+      "translations": {
+        "en": ["contribution (when someone speaks)"],
+        "de": ["Redebeitrag", "Wortbeitrag"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine: une prise de parole. It comes from prendre la parole.",
+        "fr": "Féminin : une prise de parole. Le nom vient de prendre la parole.",
+        "de": "Feminin: une prise de parole. Das Nomen kommt von prendre la parole."
+      },
+      "example": {
+        "text": "Chaque prise de parole est limitée à deux minutes.",
+        "translation": {
+          "en": "Each contribution is limited to two minutes.",
+          "de": "Jeder Redebeitrag ist auf zwei Minuten begrenzt."
+        }
+      }
+    },
+    {
+      "id": "digression",
+      "term": "digression",
+      "teachingForm": "une digression",
+      "translations": { "en": ["digression"], "de": ["Abschweifung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine: une digression. The speaker leaves the subject for a while.",
+        "fr": "Féminin : une digression. La personne qui parle quitte le sujet un moment.",
+        "de": "Feminin: une digression. Wer spricht, verlässt eine Weile das Thema."
+      },
+      "example": {
+        "text": "Après une longue digression, il a repris son exposé.",
+        "translation": {
+          "en": "After a long digression, he went back to his presentation.",
+          "de": "Nach einer langen Abschweifung setzte er seinen Vortrag fort."
+        }
+      }
+    },
+    {
+      "id": "compte-rendu",
+      "term": "compte rendu",
+      "teachingForm": "un compte rendu",
+      "translations": { "en": ["minutes (of a meeting)"], "de": ["Protokoll (einer Sitzung)"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine: un compte rendu. The spelling compte-rendu is also found.",
+        "fr": "Masculin : un compte rendu. On trouve aussi la graphie compte-rendu.",
+        "de": "Maskulin: un compte rendu. Man findet auch die Schreibweise compte-rendu."
+      },
+      "example": {
+        "text": "Vous recevrez le compte rendu demain matin.",
+        "translation": {
+          "en": "You will receive the minutes tomorrow morning.",
+          "de": "Sie erhalten das Protokoll morgen früh."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

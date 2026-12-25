@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-near-future-or-simple-future",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Je vais partir ou je partirai ?",
+  "objective": {
+    "en": "Choose the futur proche for a decided plan or something about to happen, and the futur simple for a distant future or a promise.",
+    "fr": "Choisir le futur proche pour un projet décidé ou tout proche, et le futur simple pour un avenir lointain ou une promesse.",
+    "de": "Das futur proche für einen festen Plan oder etwas unmittelbar Bevorstehendes wählen, das futur simple für eine ferne Zukunft oder ein Versprechen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:29:55.752Z",
+    "inputHashes": { "outline": "ed6a7db42ca355ca59d4b0a2165eabda9c3be51fb15e1f5dee6bf4c080f513f7" }
+  },
+  "kind": "grammar",
+  "topic": "verb_usage",
+  "scopeBoundaries": {
+    "en": "Covers the choice between two known tenses. Leaves out their full conjugation, sentences with si and the present used for the future.",
+    "fr": "Couvre le choix entre deux temps déjà connus. Laisse de côté leur conjugaison complète, les phrases avec si et le présent à valeur de futur.",
+    "de": "Behandelt die Wahl zwischen zwei bekannten Zeitformen. Nicht behandelt werden die vollständige Konjugation, Sätze mit si und das Präsens mit Zukunftsbedeutung."
+  },
+  "prerequisites": [
+    {
+      "en": "The futur proche: aller in the present + infinitive",
+      "fr": "Le futur proche : aller au présent + infinitif",
+      "de": "Das futur proche: aller im Präsens + Infinitiv"
+    },
+    {
+      "en": "The futur simple of regular verbs and the common irregular stems",
+      "fr": "Le futur simple des verbes réguliers et les radicaux irréguliers courants",
+      "de": "Das futur simple der regelmäßigen Verben und die häufigen unregelmäßigen Stämme"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-near",
+      "summary": {
+        "en": "Futur proche for a decided plan or something about to happen: je vais partir demain.",
+        "fr": "Futur proche pour un projet décidé ou tout proche : je vais partir demain.",
+        "de": "Futur proche für einen festen Plan oder etwas unmittelbar Bevorstehendes: je vais partir demain."
+      }
+    },
+    {
+      "id": "rule-distant",
+      "summary": {
+        "en": "Futur simple for a distant future: un jour, j'habiterai à la mer.",
+        "fr": "Futur simple pour un avenir lointain : un jour, j'habiterai à la mer.",
+        "de": "Futur simple für eine ferne Zukunft: un jour, j'habiterai à la mer."
+      }
+    },
+    {
+      "id": "rule-promise",
+      "summary": {
+        "en": "Futur simple for a promise, even for tomorrow: je t'aiderai, c'est promis.",
+        "fr": "Futur simple pour une promesse, même pour demain : je t'aiderai, c'est promis.",
+        "de": "Futur simple für ein Versprechen, auch für morgen: je t'aiderai, c'est promis."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-near-distant",
+      "title": {
+        "en": "Decided or distant?",
+        "fr": "Décidé ou lointain ?",
+        "de": "Fest geplant oder weit weg?"
+      },
+      "ruleIds": ["rule-near", "rule-distant"],
+      "explanationPlan": {
+        "en": "Contrast the futur proche (decided plan, about to happen) with the futur simple (distant future). Say that both are often correct and that the choice shows how the speaker sees the event.",
+        "fr": "Opposer le futur proche (projet décidé, action toute proche) et le futur simple (avenir lointain). Dire que les deux sont souvent corrects et que le choix montre comment on voit l'action.",
+        "de": "Das futur proche (fester Plan, unmittelbar bevorstehend) dem futur simple (ferne Zukunft) gegenüberstellen. Sagen, dass oft beide korrekt sind und die Wahl zeigt, wie man das Ereignis sieht."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je vais partir demain.",
+          "translation": { "en": "I'm going to leave tomorrow.", "de": "Ich fahre morgen ab." }
+        },
+        {
+          "text": "Attention, tu vas tomber !",
+          "translation": {
+            "en": "Careful, you're going to fall!",
+            "de": "Vorsicht, du fällst gleich!"
+          }
+        },
+        {
+          "text": "Un jour, j'habiterai à la mer.",
+          "translation": {
+            "en": "One day, I'll live by the sea.",
+            "de": "Eines Tages werde ich am Meer wohnen."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not mix the two tenses: after aller, the verb stays in the infinitive (je vais partir).",
+          "fr": "Ne mélange pas les deux temps : après aller, le verbe reste à l'infinitif (je vais partir).",
+          "de": "Vermische die beiden Zeitformen nicht: Nach aller bleibt das Verb im Infinitiv (je vais partir)."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-near-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-near", "rule-distant"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-near-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-near", "rule-distant"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-near-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-near", "rule-distant"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-promise",
+      "title": {
+        "en": "A plan or a promise?",
+        "fr": "Un projet ou une promesse ?",
+        "de": "Ein Plan oder ein Versprechen?"
+      },
+      "ruleIds": ["rule-promise", "rule-near"],
+      "explanationPlan": {
+        "en": "Show the futur simple for promises and compare it with the futur proche for plans. Use the same date in both to show that the date alone does not decide.",
+        "fr": "Montrer le futur simple pour les promesses et le comparer au futur proche pour les projets. Garder la même date pour montrer que la date seule ne décide pas.",
+        "de": "Das futur simple für Versprechen zeigen und mit dem futur proche für Pläne vergleichen. Dasselbe Datum verwenden, um zu zeigen, dass das Datum allein nicht entscheidet."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je t'aiderai, c'est promis.",
+          "translation": {
+            "en": "I'll help you, that's a promise.",
+            "de": "Ich werde dir helfen, versprochen."
+          }
+        },
+        {
+          "text": "Demain, je vais ranger ma chambre.",
+          "translation": {
+            "en": "Tomorrow, I'm going to tidy my room.",
+            "de": "Morgen räume ich mein Zimmer auf."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Demain does not always call for the futur proche: a promise for tomorrow is usually in the futur simple.",
+          "fr": "Demain n'appelle pas toujours le futur proche : une promesse pour demain se met plutôt au futur simple.",
+          "de": "Demain verlangt nicht immer das futur proche: Ein Versprechen für morgen steht meist im futur simple."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-promise-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-promise", "rule-near"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-promise-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-promise", "rule-near"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-promise-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-promise", "rule-near"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "sauter", "translations": { "en": "to jump", "de": "springen" } },
+    {
+      "infinitive": "rouler",
+      "translations": { "en": "to drive, to run (vehicle)", "de": "fahren (Fahrzeug)" }
+    },
+    { "infinitive": "brûler", "translations": { "en": "to burn", "de": "verbrennen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-near-distant",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-near", "rule-distant"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-promise-plan",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-promise", "rule-near"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-near", "rule-distant", "rule-promise"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1440,8 +1440,8 @@ profils, ce que chacun montre, et ce qu'ils partagent.
 | eva       | Europe/Berlin    | français A1 terminé, « Start A2 » (commencer l'A2)                                                                                                                                              |
 | felix     | UTC              | pas de français ; cours d'anglais sans niveau (arrive à l'étape 2 de l'onboarding)                                                                                                              |
 
-Chaque niveau a **12 leçons prêtes** dans `content/`, et `SMALLEST_LEVEL = 12` le dit ; une spec
-unitaire tient le français A1 à ce minimum. Un niveau est terminé quand chaque leçon est tentée et
+Les profils sont écrits pour un niveau d'**au moins 12 leçons prêtes**, `SMALLEST_LEVEL = 12` ; une
+spec unitaire tient le français A1, qui en a 120, à ce minimum. Un niveau est terminé quand chaque leçon est tentée et
 que 80 % sont réussies, et une leçon ratée est proposée de nouveau en premier. Donc chaque profil
 de français sauf celui d'eva finit **moins de 12 leçons en tout**, jours passés et aujourd'hui
 (anna 3, ben 11, chloe 10, david 6) : une leçon reste non tentée, donc le niveau n'est jamais

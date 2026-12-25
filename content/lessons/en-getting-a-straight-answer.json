@@ -1,0 +1,1515 @@
+{
+  "schemaVersion": 2,
+  "id": "en-getting-a-straight-answer",
+  "lang": "en",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Is that a yes or a no? Getting a straight answer",
+  "objective": {
+    "en": "Probe and rephrase your questions until a salesperson or supplier gives you a clear answer.",
+    "fr": "Creuser et reformuler tes questions jusqu’à obtenir une réponse claire d’un vendeur ou d’un fournisseur.",
+    "de": "Nachhaken und Fragen umformulieren, bis ein Verkäufer oder Lieferant eine klare Antwort gibt."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:41:28.007Z",
+    "inputHashes": {
+      "outline": "6d15f1374b45962d1db316fba3d1da8c7b1a4c67c268535b77e4081eff898399",
+      "brief": "881786d1e1da2e7f89e89b62eab28e3da6b82296b98851fe1185e4405b4b2597"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "telling-me",
+                "another-way",
+                "yes-or-no",
+                "not-answer",
+                "pin-down",
+                "trying-to-establish",
+                "exactly-mean"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "customer",
+                  "text": "I like this oak kitchen, but I need to know whether fitting is included in the price.",
+                  "translation": {
+                    "fr": "Cette cuisine en chêne me plaît, mais j’ai besoin de savoir si la pose est comprise dans le prix.",
+                    "de": "Diese Eichenküche gefällt mir, aber ich muss wissen, ob der Einbau im Preis enthalten ist."
+                  },
+                  "note": {
+                    "en": "She opens with a precise question.",
+                    "fr": "Elle commence par une question précise.",
+                    "de": "Sie beginnt mit einer präzisen Frage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "rep",
+                  "text": "Well, we offer a very comprehensive service to all our customers.",
+                  "translation": {
+                    "fr": "Eh bien, nous offrons un service très complet à tous nos clients.",
+                    "de": "Nun, wir bieten allen unseren Kunden einen sehr umfassenden Service."
+                  },
+                  "note": {
+                    "en": "It sounds positive, but it says nothing about the price.",
+                    "fr": "Cela semble positif, mais ne dit rien du prix.",
+                    "de": "Das klingt positiv, sagt aber nichts über den Preis."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "customer",
+                  "text": "That doesn’t really answer my question. Is fitting included or not?",
+                  "translation": {
+                    "fr": "Cela ne répond pas vraiment à ma question. La pose est-elle comprise ou non ?",
+                    "de": "Das beantwortet meine Frage nicht wirklich. Ist der Einbau enthalten oder nicht?"
+                  },
+                  "note": {
+                    "en": "She points out the evasion, then repeats the question with or not.",
+                    "fr": "Elle relève l’esquive, puis répète la question avec or not.",
+                    "de": "Sie benennt das Ausweichen und wiederholt die Frage mit or not."
+                  },
+                  "expressionIds": ["not-answer"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "rep",
+                  "text": "We can certainly arrange it, at a modest extra charge.",
+                  "translation": {
+                    "fr": "Nous pouvons tout à fait l’organiser, pour un supplément modeste.",
+                    "de": "Das können wir selbstverständlich organisieren, gegen einen bescheidenen Aufpreis."
+                  },
+                  "note": {
+                    "en": "The answer is no, but it is wrapped in friendly words.",
+                    "fr": "La réponse est non, mais elle est enrobée de mots aimables.",
+                    "de": "Die Antwort ist Nein, aber freundlich verpackt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "customer",
+                  "text": "What exactly do you mean by “modest”?",
+                  "translation": {
+                    "fr": "Qu’entendez-vous exactement par « modeste » ?",
+                    "de": "Was genau meinen Sie mit „bescheiden“?"
+                  },
+                  "note": {
+                    "en": "She picks out the vague word and asks him to define it.",
+                    "fr": "Elle relève le mot vague et lui demande de le définir.",
+                    "de": "Sie greift das vage Wort heraus und lässt es ihn erklären."
+                  },
+                  "expressionIds": ["exactly-mean"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "rep",
+                  "text": "It varies. A lot depends on the layout of the room.",
+                  "translation": {
+                    "fr": "C’est variable. Cela dépend beaucoup de la disposition de la pièce.",
+                    "de": "Das ist unterschiedlich. Vieles hängt vom Grundriss des Raums ab."
+                  },
+                  "note": {
+                    "en": "It varies is a common way to avoid giving a figure.",
+                    "fr": "It varies est une façon courante d’éviter de donner un chiffre.",
+                    "de": "It varies ist eine gängige Art, keine Zahl zu nennen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "customer",
+                  "text": "Let me put it another way. What did your last customer pay for fitting?",
+                  "translation": {
+                    "fr": "Je vais formuler ça autrement. Combien votre dernier client a-t-il payé pour la pose ?",
+                    "de": "Ich formuliere es mal anders. Was hat Ihr letzter Kunde für den Einbau bezahlt?"
+                  },
+                  "note": {
+                    "en": "The new question asks for a fact, which is harder to avoid.",
+                    "fr": "La nouvelle question porte sur un fait, plus difficile à esquiver.",
+                    "de": "Die neue Frage zielt auf eine Tatsache, der man schwerer ausweichen kann."
+                  },
+                  "expressionIds": ["another-way"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "rep",
+                  "text": "About nine hundred pounds, if I remember rightly.",
+                  "translation": {
+                    "fr": "Environ neuf cents livres, si je me souviens bien.",
+                    "de": "Etwa neunhundert Pfund, wenn ich mich recht erinnere."
+                  },
+                  "note": {
+                    "en": "At last, a figure.",
+                    "fr": "Enfin un chiffre.",
+                    "de": "Endlich eine Zahl."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "customer",
+                  "text": "Thank you. As for delivery, what I’m trying to establish is whether the kitchen will be here before April.",
+                  "translation": {
+                    "fr": "Merci. Quant à la livraison, ce que je cherche à savoir, c’est si la cuisine sera là avant avril.",
+                    "de": "Danke. Was die Lieferung betrifft: Was ich herausfinden möchte, ist, ob die Küche vor April da ist."
+                  },
+                  "note": {
+                    "en": "Whether introduces the exact point she wants settled.",
+                    "fr": "Whether introduit le point précis qu’elle veut éclaircir.",
+                    "de": "Whether leitet genau den Punkt ein, den sie klären will."
+                  },
+                  "expressionIds": ["trying-to-establish"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "rep",
+                  "text": "We’d very much hope so, all being well.",
+                  "translation": {
+                    "fr": "Nous l’espérons vivement, si tout va bien.",
+                    "de": "Das hoffen wir sehr, wenn alles gut geht."
+                  },
+                  "note": {
+                    "en": "A hope is not a promise.",
+                    "fr": "Un espoir n’est pas une promesse.",
+                    "de": "Eine Hoffnung ist kein Versprechen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "customer",
+                  "text": "Is that a yes or a no?",
+                  "translation": {
+                    "fr": "C’est oui ou c’est non ?",
+                    "de": "Ist das ein Ja oder ein Nein?"
+                  },
+                  "note": {
+                    "en": "Very direct: it leaves little room for another vague reply.",
+                    "fr": "Très direct : cela laisse peu de place à une autre réponse vague.",
+                    "de": "Sehr direkt: Das lässt wenig Raum für eine weitere vage Antwort."
+                  },
+                  "expressionIds": ["yes-or-no"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "rep",
+                  "text": "It’s a yes, barring any problems at the factory.",
+                  "translation": {
+                    "fr": "C’est oui, sauf problème à l’usine.",
+                    "de": "Es ist ein Ja, sofern es im Werk keine Probleme gibt."
+                  },
+                  "note": {
+                    "en": "Barring means “unless there are”: he is still leaving himself a way out.",
+                    "fr": "Barring signifie « sauf » : il se garde encore une porte de sortie.",
+                    "de": "Barring bedeutet „sofern es keine … gibt“: Er hält sich noch ein Hintertürchen offen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "customer",
+                  "text": "So what you’re telling me is that you can’t guarantee it. Can I pin you down to a date?",
+                  "translation": {
+                    "fr": "Donc, ce que vous me dites, c’est que vous ne pouvez pas le garantir. Puis-je vous demander de vous engager sur une date ?",
+                    "de": "Sie sagen mir also, dass Sie es nicht garantieren können. Kann ich Sie auf ein Datum festnageln?"
+                  },
+                  "note": {
+                    "en": "She sums up what he implied, then asks for a commitment.",
+                    "fr": "Elle résume ce qu’il a laissé entendre, puis demande un engagement.",
+                    "de": "Sie fasst zusammen, was er angedeutet hat, und verlangt dann eine Zusage."
+                  },
+                  "expressionIds": ["telling-me", "pin-down"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "rep",
+                  "text": "All right. The twenty-eighth of March, and I’ll put it in writing.",
+                  "translation": {
+                    "fr": "D’accord. Le vingt-huit mars, et je vous le mets par écrit.",
+                    "de": "In Ordnung. Der achtundzwanzigste März, und das gebe ich Ihnen schriftlich."
+                  },
+                  "note": {
+                    "en": "Put it in writing: a written date is much easier to rely on.",
+                    "fr": "Put it in writing : une date écrite est bien plus fiable.",
+                    "de": "Put it in writing: Auf ein schriftliches Datum kann man sich viel eher verlassen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "telling-me",
+                  "answerExplanation": {
+                    "en": "Sums up what the other person has said or implied.",
+                    "fr": "Résume ce que l’autre a dit ou laissé entendre.",
+                    "de": "Fasst zusammen, was der andere gesagt oder angedeutet hat."
+                  }
+                },
+                {
+                  "id": "another-way",
+                  "answerExplanation": {
+                    "en": "To put something another way is to rephrase it.",
+                    "fr": "To put something another way, c’est le reformuler.",
+                    "de": "To put something another way heißt, es umzuformulieren."
+                  }
+                },
+                {
+                  "id": "yes-or-no",
+                  "answerExplanation": {
+                    "en": "Here yes and no are nouns, so each takes a: a yes, a no.",
+                    "fr": "Ici, yes et no sont des noms, d’où l’article a : a yes, a no.",
+                    "de": "Hier sind yes und no Nomen, daher der Artikel a: a yes, a no."
+                  }
+                },
+                {
+                  "id": "not-answer",
+                  "answerExplanation": {
+                    "en": "Says that the reply missed or avoided the question.",
+                    "fr": "Dit que la réponse est passée à côté de la question ou l’a évitée.",
+                    "de": "Sagt, dass die Antwort an der Frage vorbeiging oder ihr auswich."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "pin-down",
+                  "answerExplanation": {
+                    "en": "To pin someone down is to make them commit to something definite.",
+                    "fr": "To pin someone down, c’est amener quelqu’un à s’engager sur quelque chose de précis.",
+                    "de": "To pin someone down heißt, jemanden auf etwas Bestimmtes festzulegen."
+                  }
+                },
+                {
+                  "id": "trying-to-establish",
+                  "answerExplanation": {
+                    "en": "Here establish means find out for certain.",
+                    "fr": "Ici, establish signifie savoir avec certitude.",
+                    "de": "Hier bedeutet establish, etwas sicher herauszufinden."
+                  }
+                },
+                {
+                  "id": "exactly-mean",
+                  "answerExplanation": {
+                    "en": "Mean by asks for the sense someone gives to a word.",
+                    "fr": "Mean by demande le sens que quelqu’un donne à un mot.",
+                    "de": "Mean by fragt danach, welchen Sinn jemand einem Wort gibt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-page-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-1",
+              "expressionId": "telling-me",
+              "context": {
+                "roleId": "rep",
+                "text": "The warranty covers parts, but labour is charged separately."
+              },
+              "roleId": "customer",
+              "before": "",
+              "after": "that I’d have to pay for the labour myself.",
+              "choiceExpressionIds": ["pin-down", "telling-me", "exactly-mean", "another-way"],
+              "answerExplanation": {
+                "en": "She draws the conclusion from his words: So what you’re telling me is + that.",
+                "fr": "Elle tire la conclusion de ses paroles : So what you’re telling me is + that.",
+                "de": "Sie zieht den Schluss aus seinen Worten: So what you’re telling me is + that."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-2",
+              "expressionId": "another-way",
+              "context": { "roleId": "rep", "text": "I’m afraid I don’t follow you." },
+              "roleId": "customer",
+              "before": "Sorry, my question wasn’t clear.",
+              "after": "If I order today, when will the table arrive?",
+              "choiceExpressionIds": ["yes-or-no", "telling-me", "another-way", "exactly-mean"],
+              "answerExplanation": {
+                "en": "He didn’t understand, so she rephrases her question.",
+                "fr": "Il n’a pas compris, donc elle reformule sa question.",
+                "de": "Er hat sie nicht verstanden, also formuliert sie ihre Frage um."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-3",
+              "expressionId": "yes-or-no",
+              "context": {
+                "roleId": "rep",
+                "text": "Can we deliver on Saturday? Well, I don’t see why not."
+              },
+              "roleId": "customer",
+              "before": "Sorry, I need to be sure.",
+              "after": "One word will do.",
+              "choiceExpressionIds": ["yes-or-no", "another-way", "pin-down", "exactly-mean"],
+              "answerExplanation": {
+                "en": "One word will do: she wants to hear yes or no.",
+                "fr": "One word will do : elle veut entendre oui ou non.",
+                "de": "One word will do: Sie möchte Ja oder Nein hören."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-4",
+              "expressionId": "not-answer",
+              "context": {
+                "roleId": "rep",
+                "text": "Is it waterproof? Well, it’s one of our most popular jackets."
+              },
+              "roleId": "customer",
+              "before": "",
+              "after": "I asked if it was waterproof, not if it was popular.",
+              "choiceExpressionIds": ["exactly-mean", "pin-down", "telling-me", "not-answer"],
+              "answerExplanation": {
+                "en": "He talked about popularity instead of answering, and she says so.",
+                "fr": "Il a parlé de popularité au lieu de répondre, et elle le lui dit.",
+                "de": "Er hat über Beliebtheit gesprochen, statt zu antworten, und das sagt sie ihm."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-5",
+              "expressionId": "pin-down",
+              "context": {
+                "roleId": "rep",
+                "text": "The sofa should be with you some time in the spring."
+              },
+              "roleId": "customer",
+              "before": "That’s rather vague.",
+              "after": "a particular week?",
+              "choiceExpressionIds": ["another-way", "pin-down", "yes-or-no", "telling-me"],
+              "answerExplanation": {
+                "en": "She wants a commitment: Can I pin you down to + a noun phrase.",
+                "fr": "Elle veut un engagement : Can I pin you down to + un groupe nominal.",
+                "de": "Sie möchte eine Zusage: Can I pin you down to + Nominalgruppe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-6",
+              "expressionId": "trying-to-establish",
+              "context": {
+                "roleId": "rep",
+                "text": "Are you asking about the price or the delivery?"
+              },
+              "roleId": "customer",
+              "before": "Neither.",
+              "after": "whether the table can be returned.",
+              "choiceExpressionIds": [
+                "telling-me",
+                "exactly-mean",
+                "trying-to-establish",
+                "pin-down"
+              ],
+              "answerExplanation": {
+                "en": "She states what she wants to know; whether introduces the open question.",
+                "fr": "Elle précise ce qu’elle veut savoir ; whether introduit la question en suspens.",
+                "de": "Sie sagt, was sie wissen will; whether leitet die offene Frage ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-7",
+              "expressionId": "exactly-mean",
+              "context": { "roleId": "rep", "text": "The finish is virtually scratch-proof." },
+              "roleId": "customer",
+              "before": "",
+              "after": "“virtually”? Will it scratch or not?",
+              "choiceExpressionIds": [
+                "exactly-mean",
+                "trying-to-establish",
+                "another-way",
+                "pin-down"
+              ],
+              "answerExplanation": {
+                "en": "She repeats his vague word and asks what it means.",
+                "fr": "Elle reprend son mot vague et demande ce qu’il signifie.",
+                "de": "Sie wiederholt sein vages Wort und fragt, was es bedeutet."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "telling-me",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "So what" },
+                { "tokenId": "t2", "text": "you’re" },
+                { "tokenId": "t3", "text": "telling me" },
+                { "tokenId": "t4", "text": "is that" },
+                { "tokenId": "t5", "text": "the offer" },
+                { "tokenId": "t6", "text": "has ended." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After what, the subject comes before the verb: what you’re telling me.",
+                "fr": "Après what, le sujet précède le verbe : what you’re telling me.",
+                "de": "Nach what steht das Subjekt vor dem Verb: what you’re telling me."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "another-way",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Let me" },
+                { "tokenId": "t2", "text": "put it" },
+                { "tokenId": "t3", "text": "another way:" },
+                { "tokenId": "t4", "text": "is delivery" },
+                { "tokenId": "t5", "text": "free?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First announce the rephrasing, then ask the new question.",
+                "fr": "Annonce d’abord la reformulation, puis pose la nouvelle question.",
+                "de": "Kündige zuerst die Umformulierung an und stell dann die neue Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "yes-or-no",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry," },
+                { "tokenId": "t2", "text": "is that" },
+                { "tokenId": "t3", "text": "a yes" },
+                { "tokenId": "t4", "text": "or" },
+                { "tokenId": "t5", "text": "a no?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Sorry softens the question; a yes comes before a no.",
+                "fr": "Sorry adoucit la question ; a yes vient avant a no.",
+                "de": "Sorry mildert die Frage ab; a yes steht vor a no."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "not-answer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m afraid" },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "doesn’t really" },
+                { "tokenId": "t4", "text": "answer" },
+                { "tokenId": "t5", "text": "my question." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "I’m afraid makes the criticism more polite. Answer takes a direct object, with no to.",
+                "fr": "I’m afraid rend la critique plus polie. Le verbe answer a un complément direct, sans to.",
+                "de": "I’m afraid macht die Kritik höflicher. Das Verb answer hat ein direktes Objekt, ohne to."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "pin-down",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Can I" },
+                { "tokenId": "t2", "text": "pin" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "down to" },
+                { "tokenId": "t5", "text": "a delivery" },
+                { "tokenId": "t6", "text": "date?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The pronoun stands between the verb and down: pin you down.",
+                "fr": "Le pronom se place entre le verbe et down : pin you down.",
+                "de": "Das Pronomen steht zwischen dem Verb und down: pin you down."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "trying-to-establish",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What I’m" },
+                { "tokenId": "t2", "text": "trying to" },
+                { "tokenId": "t3", "text": "establish" },
+                { "tokenId": "t4", "text": "is whether" },
+                { "tokenId": "t5", "text": "the price" },
+                { "tokenId": "t6", "text": "includes VAT." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After whether, use statement order: the price includes.",
+                "fr": "Après whether, l’ordre est celui d’une affirmation : the price includes.",
+                "de": "Nach whether gilt die Wortstellung des Aussagesatzes: the price includes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "exactly-mean",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What exactly" },
+                { "tokenId": "t2", "text": "do you" },
+                { "tokenId": "t3", "text": "mean" },
+                { "tokenId": "t4", "text": "by" },
+                { "tokenId": "t5", "text": "“almost new”?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "By comes just before the words you are questioning.",
+                "fr": "By se place juste avant les mots que tu contestes.",
+                "de": "By steht direkt vor den Wörtern, die du hinterfragst."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "telling-me",
+              "context": {
+                "roleId": "rep",
+                "text": "I’m afraid the guarantee doesn’t apply to items bought in the sale."
+              },
+              "roleId": "customer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "So what you’re telling me is that I’m fully covered."
+                },
+                { "optionId": "o2", "text": "So what you’re telling me is that I’m not covered." },
+                { "optionId": "o3", "text": "Can I pin you down to a delivery date?" },
+                { "optionId": "o4", "text": "What exactly do you mean by “free”?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "No guarantee on sale items means she isn’t covered.",
+                "fr": "Pas de garantie sur les articles soldés : elle n’est donc pas couverte.",
+                "de": "Keine Garantie auf reduzierte Ware heißt, dass sie nicht abgesichert ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "another-way",
+              "context": {
+                "roleId": "rep",
+                "text": "I’m sorry, I don’t quite understand the question."
+              },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "So what you’re telling me is that it’s free." },
+                { "optionId": "o2", "text": "Is that a yes or a no?" },
+                { "optionId": "o3", "text": "Great, I’ll take two of them, then." },
+                { "optionId": "o4", "text": "Let me put it another way: who pays if it breaks?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He didn’t understand, so rephrasing is the reply that helps.",
+                "fr": "Il n’a pas compris : reformuler est la réponse utile.",
+                "de": "Er hat nicht verstanden, also hilft es, die Frage umzuformulieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "yes-or-no",
+              "context": {
+                "roleId": "rep",
+                "text": "Can we repair it by Friday? Well, we’ll certainly do our best."
+              },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "I need to plan ahead. Is that a yes or a no?" },
+                {
+                  "optionId": "o2",
+                  "text": "So what you’re telling me is that you refuse to repair it."
+                },
+                { "optionId": "o3", "text": "What exactly do you mean by “next month”?" },
+                { "optionId": "o4", "text": "Let me put it another way: how much did it cost?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Doing your best is not a promise, so she asks for a clear decision.",
+                "fr": "Faire de son mieux n’est pas une promesse : elle demande donc une décision claire.",
+                "de": "Sein Bestes zu tun ist kein Versprechen, also verlangt sie eine klare Entscheidung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "not-answer",
+              "context": {
+                "roleId": "rep",
+                "text": "How much does it cost to run? Well, it’s a beautifully designed machine."
+              },
+              "roleId": "customer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "So what you’re telling me is that it’s cheap to run."
+                },
+                { "optionId": "o2", "text": "Thank you, that’s exactly the figure I needed." },
+                {
+                  "optionId": "o3",
+                  "text": "That doesn’t really answer my question. What does it cost to run?"
+                },
+                { "optionId": "o4", "text": "What exactly do you mean by “cheap”?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He praised the design and said nothing about the running costs.",
+                "fr": "Il a vanté le design sans rien dire du coût d’utilisation.",
+                "de": "Er hat das Design gelobt und nichts zu den Betriebskosten gesagt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "pin-down",
+              "context": {
+                "roleId": "rep",
+                "text": "Your order should be ready in the next few weeks."
+              },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "So what you’re telling me is that it’s ready now." },
+                { "optionId": "o2", "text": "Can I pin you down to an exact day?" },
+                { "optionId": "o3", "text": "What exactly do you mean by “tomorrow”?" },
+                { "optionId": "o4", "text": "Let me put it another way: what colour is it?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The next few weeks is vague, so she asks for an exact day.",
+                "fr": "The next few weeks est vague : elle demande donc un jour précis.",
+                "de": "The next few weeks ist vage, also fragt sie nach einem genauen Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "trying-to-establish",
+              "context": { "roleId": "rep", "text": "Sorry, what is it that you’d like to know?" },
+              "roleId": "customer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "What I’m trying to establish is who pays for returns."
+                },
+                { "optionId": "o2", "text": "Is that a yes or a no?" },
+                { "optionId": "o3", "text": "So what you’re telling me is that returns are free." },
+                { "optionId": "o4", "text": "That’s very clear, thank you. I’ll think about it." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks what she wants to know, and she states it precisely.",
+                "fr": "Il demande ce qu’elle veut savoir, et elle le précise.",
+                "de": "Er fragt, was sie wissen möchte, und sie sagt es genau."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "exactly-mean",
+              "context": { "roleId": "rep", "text": "There may be a small administration fee." },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "What exactly do you mean by “free”?" },
+                {
+                  "optionId": "o2",
+                  "text": "So what you’re telling me is that there’s no fee at all."
+                },
+                { "optionId": "o3", "text": "Can I pin you down to a colour?" },
+                { "optionId": "o4", "text": "What exactly do you mean by “small”?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Small is the vague word he used, so that is the one to question.",
+                "fr": "Small est le mot vague qu’il a employé : c’est celui qu’il faut contester.",
+                "de": "Small ist das vage Wort, das er benutzt hat, also muss man dieses hinterfragen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "pin-down",
+              "context": {
+                "roleId": "rep",
+                "text": "We’ll send an engineer out to you as soon as we can."
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "down to" },
+                { "tokenId": "t2", "text": "pinning" },
+                { "tokenId": "t3", "text": "Can I" },
+                { "tokenId": "t4", "text": "a specific day?" },
+                { "tokenId": "t5", "text": "pin" },
+                { "tokenId": "t6", "text": "up to" },
+                { "tokenId": "t7", "text": "you" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t3", "t5", "t7", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "Can takes the base form pin, and the phrasal verb is pin someone down.",
+                "fr": "Can est suivi de la base verbale pin, et le verbe à particule est pin someone down.",
+                "de": "Nach can steht die Grundform pin, und das Phrasal Verb heißt pin someone down."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "trying-to-establish",
+              "context": {
+                "roleId": "rep",
+                "text": "So is it the size of the monthly payments you’re worried about?"
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "established" },
+                { "tokenId": "t2", "text": "is whether" },
+                { "tokenId": "t3", "text": "What I’m" },
+                { "tokenId": "t4", "text": "any interest." },
+                { "tokenId": "t5", "text": "trying to" },
+                { "tokenId": "t6", "text": "I’ll pay" },
+                { "tokenId": "t7", "text": "establish" }
+              ],
+              "distractorTokenIds": ["t1"],
+              "acceptedOrders": [["t3", "t5", "t7", "t2", "t6", "t4"]],
+              "answerExplanation": {
+                "en": "Trying to is followed by the base form establish.",
+                "fr": "Trying to est suivi de la base verbale establish.",
+                "de": "Nach trying to steht die Grundform establish."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "exactly-mean",
+              "context": {
+                "roleId": "rep",
+                "text": "The battery life is broadly similar to that of the older model."
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "mean with" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "“broadly similar”?" },
+                { "tokenId": "t4", "text": "What exactly" },
+                { "tokenId": "t5", "text": "means by" },
+                { "tokenId": "t6", "text": "do" },
+                { "tokenId": "t7", "text": "mean by" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t4", "t6", "t2", "t7", "t3"]],
+              "answerExplanation": {
+                "en": "After do you, use the base form mean; the preposition is by, not with.",
+                "fr": "Après do you, on emploie la base verbale mean ; la préposition est by, pas with.",
+                "de": "Nach do you steht die Grundform mean; die Präposition ist by, nicht with."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "telling-me",
+              "context": {
+                "roleId": "rep",
+                "text": "Strictly speaking, that lamp is the last one the factory will ever make."
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "is that" },
+                { "tokenId": "t2", "text": "saying me" },
+                { "tokenId": "t3", "text": "order another." },
+                { "tokenId": "t4", "text": "you’re" },
+                { "tokenId": "t5", "text": "So what" },
+                { "tokenId": "t6", "text": "you can’t" },
+                { "tokenId": "t7", "text": "telling me" }
+              ],
+              "distractorTokenIds": ["t2"],
+              "acceptedOrders": [["t5", "t4", "t7", "t1", "t6", "t3"]],
+              "answerExplanation": {
+                "en": "Tell takes a person directly (telling me); say does not.",
+                "fr": "Tell est suivi directement de la personne (telling me) ; say ne l’est pas.",
+                "de": "Auf tell folgt die Person direkt (telling me), auf say nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 212,
+          "timeLimitS": 318,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "rep",
+                  "before": "Good morning. I gather you have a question about your coffee machine order.",
+                  "translation": {
+                    "fr": "Bonjour. Je crois savoir que vous avez une question sur votre commande de machine à café.",
+                    "de": "Guten Morgen. Wie ich höre, haben Sie eine Frage zu Ihrer Bestellung der Kaffeemaschine."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "customer",
+                  "before": "Yes. Will it be here in time for the opening of my café on the tenth of May?",
+                  "translation": {
+                    "fr": "Oui. Sera-t-elle là à temps pour l’ouverture de mon café, le dix mai ?",
+                    "de": "Ja. Ist sie rechtzeitig zur Eröffnung meines Cafés am zehnten Mai da?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "rep",
+                  "before": "It’s one of our most sought-after machines, you know.",
+                  "translation": {
+                    "fr": "C’est l’une de nos machines les plus demandées, vous savez.",
+                    "de": "Sie ist eine unserer gefragtesten Maschinen, wissen Sie."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "customer",
+                  "before": "",
+                  "translation": {
+                    "fr": "Cela ne répond pas vraiment à ma question. Je vous ai interrogé sur la livraison.",
+                    "de": "Das beantwortet meine Frage nicht wirklich. Ich habe nach der Lieferung gefragt."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "not-answer",
+                    "accepted": {
+                      "answers": [
+                        "That doesn’t really answer my question",
+                        "That does not really answer my question",
+                        "That doesn’t answer my question",
+                        "That really doesn’t answer my question",
+                        "That doesn’t quite answer my question",
+                        "That isn’t really an answer to my question",
+                        "That’s not really an answer to my question",
+                        "This doesn’t really answer my question"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He praised the machine instead of answering: That doesn’t really answer my question.",
+                      "fr": "Il a vanté la machine au lieu de répondre : That doesn’t really answer my question.",
+                      "de": "Er hat die Maschine gelobt, statt zu antworten: That doesn’t really answer my question."
+                    }
+                  },
+                  "after": ". I asked about delivery."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "rep",
+                  "before": "Ah, delivery. That depends on so many factors, I’m afraid.",
+                  "translation": {
+                    "fr": "Ah, la livraison. Cela dépend de tant de facteurs, malheureusement.",
+                    "de": "Ach, die Lieferung. Das hängt leider von so vielen Faktoren ab."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "customer",
+                  "before": "",
+                  "translation": {
+                    "fr": "Je vais formuler ça autrement. Si je payais aujourd’hui, quand quitterait-elle votre entrepôt ?",
+                    "de": "Ich formuliere es mal anders. Wenn ich heute bezahlen würde, wann würde sie Ihr Lager verlassen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "another-way",
+                    "accepted": {
+                      "answers": [
+                        "Let me put it another way",
+                        "Let me put that another way",
+                        "Let me put this another way",
+                        "Let me put it a different way",
+                        "Let me put it differently",
+                        "Let me rephrase that",
+                        "Let me rephrase my question",
+                        "I’ll put it another way"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She rephrases with a more precise question: Let me put it another way.",
+                      "fr": "Elle reformule avec une question plus précise : Let me put it another way.",
+                      "de": "Sie formuliert die Frage genauer: Let me put it another way."
+                    }
+                  },
+                  "after": ". If I paid today, when would it leave your warehouse?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "rep",
+                  "before": "At the end of April, assuming the factory keeps to its schedule.",
+                  "translation": {
+                    "fr": "Fin avril, à condition que l’usine respecte son planning.",
+                    "de": "Ende April, vorausgesetzt, das Werk hält seinen Zeitplan ein."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "customer",
+                  "before": "",
+                  "translation": {
+                    "fr": "Donc, ce que vous me dites, c’est que la date n’est pas garantie.",
+                    "de": "Sie sagen mir also, dass der Termin nicht garantiert ist."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "telling-me",
+                    "accepted": {
+                      "answers": [
+                        "So what you’re telling me is",
+                        "So what you are telling me is",
+                        "So what you’re saying is",
+                        "So what you are saying is",
+                        "So you’re telling me",
+                        "So you are telling me",
+                        "So you’re saying",
+                        "What you’re telling me is"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She sums up what assuming implies: So what you’re telling me is that …",
+                      "fr": "Elle résume ce que sous-entend assuming : So what you’re telling me is that …",
+                      "de": "Sie fasst zusammen, was assuming andeutet: So what you’re telling me is that …"
+                    }
+                  },
+                  "after": "that the date isn’t guaranteed."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "rep",
+                  "before": "I wouldn’t go that far. We’re fairly confident it’ll be with you by the tenth.",
+                  "translation": {
+                    "fr": "Je n’irais pas jusque-là. Nous sommes assez confiants : elle sera chez vous d’ici le dix.",
+                    "de": "So weit würde ich nicht gehen. Wir sind recht zuversichtlich, dass sie bis zum Zehnten bei Ihnen ist."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "customer",
+                  "before": "Fairly confident?",
+                  "translation": {
+                    "fr": "Assez confiants ? C’est oui ou c’est non ?",
+                    "de": "Recht zuversichtlich? Ist das ein Ja oder ein Nein?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "yes-or-no",
+                    "accepted": {
+                      "answers": [
+                        "Is that a yes or a no",
+                        "Is that a yes or no",
+                        "Is that yes or no",
+                        "So is that a yes or a no",
+                        "So, is that a yes or a no",
+                        "Is it a yes or a no",
+                        "Is it yes or no"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She wants a clear decision, and he replies with it’s a yes: Is that a yes or a no?",
+                      "fr": "Elle veut une décision claire, et il répond it’s a yes : Is that a yes or a no?",
+                      "de": "Sie will eine klare Entscheidung, und er antwortet mit it’s a yes: Is that a yes or a no?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "rep",
+                  "before": "All right, it’s a yes. You’ll have it in the first week of May.",
+                  "translation": {
+                    "fr": "D’accord, c’est oui. Vous l’aurez la première semaine de mai.",
+                    "de": "In Ordnung, es ist ein Ja. Sie bekommen sie in der ersten Maiwoche."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "customer",
+                  "before": "Good.",
+                  "translation": {
+                    "fr": "Bien. Puis-je vous demander de vous engager sur un jour particulier ?",
+                    "de": "Gut. Kann ich Sie auf einen bestimmten Tag festnageln?"
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "pin-down",
+                    "accepted": {
+                      "answers": [
+                        "Can I pin you down to",
+                        "Could I pin you down to",
+                        "May I pin you down to",
+                        "Can I pin you down on",
+                        "Could I pin you down on",
+                        "May I pin you down on"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks him to commit to one day: Can I pin you down to a particular day?",
+                      "fr": "Elle lui demande de s’engager sur un jour : Can I pin you down to a particular day?",
+                      "de": "Sie bittet ihn, sich auf einen Tag festzulegen: Can I pin you down to a particular day?"
+                    }
+                  },
+                  "after": "a particular day?"
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "rep",
+                  "before": "Tuesday the fourth. I’ll confirm that by email this afternoon.",
+                  "translation": {
+                    "fr": "Le mardi quatre. Je vous le confirme par e-mail cet après-midi.",
+                    "de": "Dienstag, der Vierte. Das bestätige ich Ihnen heute Nachmittag per E-Mail."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "customer",
+                  "before": "Thank you. That’s all I needed to know.",
+                  "translation": {
+                    "fr": "Merci. C’est tout ce que j’avais besoin de savoir.",
+                    "de": "Danke. Mehr wollte ich gar nicht wissen."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-justifying-your-opinion",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Justifier son opinion",
+  "objective": {
+    "en": "Give your opinion and support it with a reason, an example and a conclusion, and ask someone to justify theirs.",
+    "fr": "Donner ton opinion, la soutenir par un argument, un exemple et une conclusion, et demander à quelqu’un de justifier la sienne.",
+    "de": "Deine Meinung sagen, sie mit einem Grund, einem Beispiel und einer Schlussfolgerung stützen und andere nach ihrer Begründung fragen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:41:28.676Z",
+    "inputHashes": { "outline": "ccb3a522e6d2562f6a78de93188c0acc721bee164aafdef2178f824823a665d4" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "Two friends, Nadia and Thomas, compare their opinions and explain why they hold them.",
+    "fr": "Deux amis, Nadia et Thomas, comparent leurs opinions et expliquent pourquoi ils pensent cela.",
+    "de": "Zwei Freunde, Nadia und Thomas, vergleichen ihre Meinungen und erklären, warum sie so denken."
+  },
+  "coverageNotes": {
+    "en": "Opinion (Je suis convaincu que … parce que …), argument (La raison principale, c’est que), example (Prenons l’exemple de), evidence (La preuve, c’est que), conclusion (C’est pour ça que). Two questions ask the other person to justify an opinion: Qu’est-ce qui te fait dire ça ? and Tu as un exemple ?",
+    "fr": "L’opinion (Je suis convaincu que … parce que …), l’argument (La raison principale, c’est que), l’exemple (Prenons l’exemple de), la preuve (La preuve, c’est que), la conclusion (C’est pour ça que). Deux questions demandent à l’autre de justifier son opinion : Qu’est-ce qui te fait dire ça ? et Tu as un exemple ?",
+    "de": "Meinung (Je suis convaincu que … parce que …), Argument (La raison principale, c’est que), Beispiel (Prenons l’exemple de), Beleg (La preuve, c’est que), Schlussfolgerung (C’est pour ça que). Zwei Fragen bitten den anderen um eine Begründung: Qu’est-ce qui te fait dire ça ? und Tu as un exemple ?"
+  },
+  "prerequisites": [
+    {
+      "en": "Giving a simple opinion and linking a reason with parce que.",
+      "fr": "Donner un avis simple et ajouter une raison avec parce que.",
+      "de": "Eine einfache Meinung äußern und mit parce que einen Grund nennen."
+    }
+  ],
+  "roles": [
+    { "id": "nadia", "label": "Nadia", "translation": { "en": "Nadia", "de": "Nadia" } },
+    { "id": "thomas", "label": "Thomas", "translation": { "en": "Thomas", "de": "Thomas" } }
+  ],
+  "expressions": [
+    {
+      "id": "je-suis-convaincu",
+      "text": "Je suis convaincu que",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’m convinced that", "I am convinced that"],
+        "de": ["Ich bin überzeugt, dass", "Ich bin davon überzeugt, dass"]
+      },
+      "explanation": {
+        "en": "Gives a strong opinion; add your reason with parce que. A woman writes convaincue. Que becomes qu’ before a vowel.",
+        "fr": "Pour donner une opinion forte ; ajoute ta raison avec parce que. Une femme écrit convaincue. Que devient qu’ devant une voyelle.",
+        "de": "Drückt eine feste Meinung aus; den Grund fügst du mit parce que an. Eine Frau schreibt convaincue. Vor einem Vokal wird que zu qu’."
+      },
+      "example": {
+        "text": "Je suis convaincu que ce livre va te plaire, parce que tu adores l’histoire.",
+        "translation": {
+          "en": "I’m convinced that you’ll like this book, because you love history.",
+          "de": "Ich bin überzeugt, dass dir dieses Buch gefallen wird, weil du Geschichte liebst."
+        }
+      }
+    },
+    {
+      "id": "quest-ce-qui",
+      "text": "Qu’est-ce qui te fait dire ça ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What makes you say that?"],
+        "de": ["Wie kommst du darauf?", "Warum sagst du das?"]
+      },
+      "explanation": {
+        "en": "Asks a friend to justify an opinion (tu). With vous: Qu’est-ce qui vous fait dire ça ?",
+        "fr": "Pour demander à un ami de justifier son opinion (tu). Avec vous : Qu’est-ce qui vous fait dire ça ?",
+        "de": "Bittet einen Freund, seine Meinung zu begründen (tu). Mit vous: Qu’est-ce qui vous fait dire ça ?"
+      },
+      "example": {
+        "text": "Ce quartier est dangereux ? Qu’est-ce qui te fait dire ça ?",
+        "translation": {
+          "en": "This neighbourhood is dangerous? What makes you say that?",
+          "de": "Dieses Viertel ist gefährlich? Wie kommst du darauf?"
+        }
+      }
+    },
+    {
+      "id": "la-raison",
+      "text": "La raison principale, c’est que",
+      "openEnd": true,
+      "translations": { "en": ["The main reason is that"], "de": ["Der Hauptgrund ist, dass"] },
+      "explanation": {
+        "en": "Introduces your most important argument. A full sentence follows.",
+        "fr": "Pour présenter ton argument le plus important. Une phrase complète suit.",
+        "de": "Leitet dein wichtigstes Argument ein. Danach folgt ein ganzer Satz."
+      },
+      "example": {
+        "text": "J’ai changé de travail. La raison principale, c’est que le bureau était trop loin.",
+        "translation": {
+          "en": "I’ve changed jobs. The main reason is that the office was too far away.",
+          "de": "Ich habe die Stelle gewechselt. Der Hauptgrund ist, dass das Büro zu weit weg war."
+        }
+      }
+    },
+    {
+      "id": "tu-as-un-exemple",
+      "text": "Tu as un exemple ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Do you have an example?", "Have you got an example?"],
+        "de": ["Hast du ein Beispiel?"]
+      },
+      "explanation": {
+        "en": "Asks a friend for a concrete case (tu). With vous: Vous avez un exemple ?",
+        "fr": "Pour demander un cas concret à un ami (tu). Avec vous : Vous avez un exemple ?",
+        "de": "Fragt einen Freund nach einem konkreten Fall (tu). Mit vous: Vous avez un exemple ?"
+      },
+      "example": {
+        "text": "Tu dis que tout est plus cher ici. Tu as un exemple ?",
+        "translation": {
+          "en": "You say everything is more expensive here. Do you have an example?",
+          "de": "Du sagst, dass hier alles teurer ist. Hast du ein Beispiel?"
+        }
+      }
+    },
+    {
+      "id": "prenons-lexemple",
+      "text": "Prenons l’exemple de",
+      "openEnd": true,
+      "translations": { "en": ["Let’s take the example of"], "de": ["Nehmen wir das Beispiel"] },
+      "explanation": {
+        "en": "Introduces an example, followed by a noun or a name. De + le becomes du: Prenons l’exemple du vélo.",
+        "fr": "Pour présenter un exemple, suivi d’un nom. De + le devient du : Prenons l’exemple du vélo.",
+        "de": "Leitet ein Beispiel ein, gefolgt von einem Nomen oder Namen. De + le wird zu du: Prenons l’exemple du vélo."
+      },
+      "example": {
+        "text": "Prenons l’exemple de mon frère : il va au travail à vélo, même en hiver.",
+        "translation": {
+          "en": "Let’s take the example of my brother: he cycles to work, even in winter.",
+          "de": "Nehmen wir das Beispiel meines Bruders: Er fährt mit dem Rad zur Arbeit, sogar im Winter."
+        }
+      }
+    },
+    {
+      "id": "la-preuve",
+      "text": "La preuve, c’est que",
+      "openEnd": true,
+      "translations": { "en": ["The proof is that"], "de": ["Der Beweis ist, dass"] },
+      "explanation": {
+        "en": "Introduces a fact that shows you are right. Common in conversation.",
+        "fr": "Pour présenter un fait qui montre que tu as raison. Courant dans la conversation.",
+        "de": "Leitet eine Tatsache ein, die zeigt, dass du recht hast. Im Gespräch üblich."
+      },
+      "example": {
+        "text": "Ce restaurant est excellent. La preuve, c’est que toutes les tables sont prises.",
+        "translation": {
+          "en": "This restaurant is excellent. The proof is that all the tables are taken.",
+          "de": "Dieses Restaurant ist ausgezeichnet. Der Beweis ist, dass alle Tische besetzt sind."
+        }
+      }
+    },
+    {
+      "id": "cest-pour-ca",
+      "text": "C’est pour ça que",
+      "openEnd": true,
+      "translations": { "en": ["That’s why"], "de": ["Deshalb", "Deswegen"] },
+      "explanation": {
+        "en": "Introduces the consequence or conclusion, after the reason. In a more formal text: C’est pour cela que.",
+        "fr": "Pour présenter la conséquence ou la conclusion, après la raison. Dans un texte plus soutenu : C’est pour cela que.",
+        "de": "Leitet nach dem Grund die Folge oder Schlussfolgerung ein. In einem formelleren Text: C’est pour cela que."
+      },
+      "example": {
+        "text": "Le bus est toujours en retard. C’est pour ça que je prends le métro.",
+        "translation": {
+          "en": "The bus is always late. That’s why I take the underground.",
+          "de": "Der Bus hat immer Verspätung. Deshalb nehme ich die U-Bahn."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

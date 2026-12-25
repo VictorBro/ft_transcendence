@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-for-advice-at-the-pharmacy",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "In der Apotheke um Rat fragen",
+  "objective": {
+    "en": "Ask for something for your symptoms at the pharmacy, find out if you need a prescription, and ask how to take the medicine.",
+    "fr": "Demander un remède à la pharmacie, savoir s’il faut une ordonnance et demander comment prendre le médicament.",
+    "de": "In der Apotheke ein Mittel gegen Beschwerden verlangen, nach dem Rezept fragen und klären, wie man das Mittel nimmt."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:10:00.513Z",
+    "inputHashes": { "outline": "16a6bb67597a0d3d2d187cd6d8fe148644ac72d12eb9b9b3e9167cf188be5ab6" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A customer with a cough asks the pharmacist for advice at the pharmacy.",
+    "fr": "Un client qui tousse demande conseil à la pharmacienne, à la pharmacie.",
+    "de": "Ein Kunde mit Husten fragt die Apothekerin in der Apotheke um Rat."
+  },
+  "coverageNotes": {
+    "en": "Asking for a remedy (Ich hätte gern etwas gegen, Was können Sie mir empfehlen?), the pharmacist’s question (Seit wann haben Sie), the prescription (Brauche ich ein Rezept?) and how to take the medicine (Wie oft soll ich, Vor oder nach dem Essen?).",
+    "fr": "Demander un remède (Ich hätte gern etwas gegen, Was können Sie mir empfehlen?), la question de la pharmacienne (Seit wann haben Sie), l’ordonnance (Brauche ich ein Rezept?) et la prise du médicament (Wie oft soll ich, Vor oder nach dem Essen?).",
+    "de": "Ein Mittel verlangen (Ich hätte gern etwas gegen, Was können Sie mir empfehlen?), die Frage der Apothekerin (Seit wann haben Sie), das Rezept (Brauche ich ein Rezept?) und die Einnahme (Wie oft soll ich, Vor oder nach dem Essen?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Common symptoms: cough, cold, fever, pain.",
+      "fr": "Les symptômes courants : toux, rhume, fièvre, douleurs.",
+      "de": "Häufige Beschwerden: Husten, Schnupfen, Fieber, Schmerzen."
+    },
+    {
+      "en": "The modal verb sollen and the polite form hätte.",
+      "fr": "Le verbe de modalité sollen et la forme polie hätte.",
+      "de": "Das Modalverb sollen und die höfliche Form hätte."
+    }
+  ],
+  "roles": [
+    {
+      "id": "apothekerin",
+      "label": "die Apothekerin",
+      "translation": { "en": "the pharmacist", "fr": "la pharmacienne" }
+    },
+    {
+      "id": "kunde",
+      "label": "der Kunde",
+      "translation": { "en": "the customer", "fr": "le client" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "haette-gern",
+      "text": "Ich hätte gern etwas gegen",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like something for"],
+        "fr": ["Je voudrais quelque chose contre"]
+      },
+      "explanation": {
+        "en": "The polite way to ask for a remedy: gegen + the symptom, often without an article.",
+        "fr": "La façon polie de demander un remède : gegen + le symptôme, souvent sans article.",
+        "de": "So verlangst du höflich ein Mittel: gegen + Beschwerde, oft ohne Artikel."
+      },
+      "example": {
+        "text": "Ich hätte gern etwas gegen Kopfschmerzen.",
+        "translation": {
+          "en": "I would like something for a headache.",
+          "fr": "Je voudrais quelque chose contre le mal de tête."
+        }
+      }
+    },
+    {
+      "id": "seit-wann",
+      "text": "Seit wann haben Sie",
+      "openEnd": true,
+      "translations": { "en": ["How long have you had"], "fr": ["Depuis quand avez-vous"] },
+      "explanation": {
+        "en": "The pharmacist asks when the problem started. German uses the present tense here. Formal (Sie).",
+        "fr": "La pharmacienne demande quand le problème a commencé. Le verbe est au présent. Formel (Sie).",
+        "de": "Die Apothekerin fragt nach dem Beginn der Beschwerden. Das Verb steht im Präsens. Formell (Sie)."
+      },
+      "example": {
+        "text": "Seit wann haben Sie Fieber?",
+        "translation": {
+          "en": "How long have you had a fever?",
+          "fr": "Depuis quand avez-vous de la fièvre ?"
+        }
+      }
+    },
+    {
+      "id": "empfehlen",
+      "text": "Was können Sie mir empfehlen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What can you recommend?"],
+        "fr": ["Que pouvez-vous me recommander ?"]
+      },
+      "explanation": {
+        "en": "Asks for advice when you do not know which product to take. Formal (Sie).",
+        "fr": "Pour demander conseil quand tu ne sais pas quel produit prendre. Formel (Sie).",
+        "de": "So fragst du um Rat, wenn du nicht weißt, welches Mittel gut ist. Formell (Sie)."
+      },
+      "example": {
+        "text": "Ich bin oft müde. Was können Sie mir empfehlen?",
+        "translation": {
+          "en": "I am often tired. What can you recommend?",
+          "fr": "Je suis souvent fatigué. Que pouvez-vous me recommander ?"
+        }
+      }
+    },
+    {
+      "id": "brauche-rezept",
+      "text": "Brauche ich ein Rezept?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Do I need a prescription?"],
+        "fr": ["Est-ce que j’ai besoin d’une ordonnance ?"]
+      },
+      "explanation": {
+        "en": "Asks whether you need a doctor’s prescription. Brauchen takes the accusative: ein Rezept.",
+        "fr": "Pour savoir s’il te faut une ordonnance du médecin. Brauchen est suivi de l’accusatif : ein Rezept.",
+        "de": "So fragst du, ob du ein Rezept vom Arzt brauchst. Nach brauchen steht der Akkusativ: ein Rezept."
+      },
+      "example": {
+        "text": "Das Mittel ist stark. Brauche ich ein Rezept?",
+        "translation": {
+          "en": "The remedy is strong. Do I need a prescription?",
+          "fr": "Le remède est fort. Est-ce que j’ai besoin d’une ordonnance ?"
+        }
+      }
+    },
+    {
+      "id": "wie-oft",
+      "text": "Wie oft soll ich",
+      "openEnd": true,
+      "translations": { "en": ["How often should I"], "fr": ["Combien de fois dois-je"] },
+      "explanation": {
+        "en": "Asks for instructions. The second verb goes to the end: Wie oft soll ich … nehmen?",
+        "fr": "Pour demander des consignes. Le deuxième verbe va à la fin : Wie oft soll ich … nehmen?",
+        "de": "So fragst du nach einer Anweisung. Das zweite Verb steht am Ende: Wie oft soll ich … nehmen?"
+      },
+      "example": {
+        "text": "Wie oft soll ich den Tee trinken?",
+        "translation": {
+          "en": "How often should I drink the tea?",
+          "fr": "Combien de fois dois-je boire la tisane ?"
+        }
+      }
+    },
+    {
+      "id": "vor-nach-essen",
+      "text": "Vor oder nach dem Essen?",
+      "openEnd": false,
+      "translations": { "en": ["Before or after meals?"], "fr": ["Avant ou après le repas ?"] },
+      "explanation": {
+        "en": "Asks when to take the medicine. In this sense, vor and nach take the dative: dem Essen.",
+        "fr": "Pour savoir quand prendre le médicament. Dans ce sens, vor et nach sont suivis du datif : dem Essen.",
+        "de": "So fragst du nach dem richtigen Zeitpunkt. Vor und nach stehen hier mit Dativ: dem Essen."
+      },
+      "example": {
+        "text": "Wann nehme ich die Tablette: vor oder nach dem Essen?",
+        "translation": {
+          "en": "When do I take the tablet: before or after meals?",
+          "fr": "Quand est-ce que je prends le comprimé : avant ou après le repas ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "mittel",
+      "term": "Mittel",
+      "teachingForm": "das Mittel",
+      "translations": { "en": ["remedy"], "fr": ["remède"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Mittel. The plural has the same form: die Mittel.",
+        "fr": "Nom neutre : das Mittel. Le pluriel a la même forme : die Mittel.",
+        "de": "Neutrales Nomen: das Mittel. Der Plural hat die gleiche Form: die Mittel."
+      },
+      "example": {
+        "text": "Das Mittel hilft gegen Schnupfen.",
+        "translation": {
+          "en": "The remedy helps with a cold.",
+          "fr": "Le remède est efficace contre le rhume."
+        }
+      }
+    },
+    {
+      "id": "tablette",
+      "term": "Tablette",
+      "teachingForm": "die Tablette",
+      "translations": { "en": ["tablet", "pill"], "fr": ["comprimé", "cachet"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Tablette, plural die Tabletten.",
+        "fr": "Nom féminin : die Tablette, pluriel die Tabletten.",
+        "de": "Feminines Nomen: die Tablette, Plural die Tabletten."
+      },
+      "example": {
+        "text": "Nehmen Sie morgens eine Tablette.",
+        "translation": {
+          "en": "Take one tablet in the morning.",
+          "fr": "Prenez un comprimé le matin."
+        }
+      }
+    },
+    {
+      "id": "rezept",
+      "term": "Rezept",
+      "teachingForm": "das Rezept",
+      "translations": { "en": ["prescription"], "fr": ["ordonnance"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Rezept. In the kitchen, the same word means a recipe.",
+        "fr": "Nom neutre : das Rezept. En cuisine, le même mot veut dire « recette ».",
+        "de": "Neutrales Nomen: das Rezept. Auch beim Kochen gibt es ein Rezept."
+      },
+      "example": {
+        "text": "Der Arzt gibt mir ein Rezept.",
+        "translation": {
+          "en": "The doctor gives me a prescription.",
+          "fr": "Le médecin me donne une ordonnance."
+        }
+      }
+    },
+    {
+      "id": "nebenwirkung",
+      "term": "Nebenwirkung",
+      "teachingForm": "die Nebenwirkung",
+      "translations": { "en": ["side effect"], "fr": ["effet secondaire", "effet indésirable"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, with the feminine ending -ung: die Nebenwirkung, plural die Nebenwirkungen.",
+        "fr": "Nom féminin, avec la terminaison féminine -ung : die Nebenwirkung, pluriel die Nebenwirkungen.",
+        "de": "Feminines Nomen mit der femininen Endung -ung: die Nebenwirkung, Plural die Nebenwirkungen."
+      },
+      "example": {
+        "text": "Eine Nebenwirkung ist Müdigkeit.",
+        "translation": {
+          "en": "One side effect is tiredness.",
+          "fr": "Un des effets secondaires est la fatigue."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

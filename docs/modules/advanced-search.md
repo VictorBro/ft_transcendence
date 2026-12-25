@@ -124,8 +124,8 @@ lesson kind, it links to this page with a filter already set, for example
    shows "21 to 40 of N". Click **Previous** or a page number to move again.
 6. **Filters.** Under **Kind**, tick **Grammar**. The list changes at once, the URL gets
    `kind=grammar`, and a **Grammar** chip appears above the list. Under **Status**, tick
-   **Coming soon**: only the grammar lessons not written yet are left, greyed and not
-   clickable. Click the **Coming soon** chip to remove that filter. Open **Topics** and tick
+   **Not started**: a second chip appears, and every grammar lesson stays, because a new account
+   has started none. Click the **Not started** chip to remove that filter. Open **Topics** and tick
    **Pronouns**: only the grammar lessons about pronouns are left.
 7. **Search.** Click **Clear filters**. Type `etre` in the box "Search a title or a word". After
    a short pause the list shows "Le verbe être au présent": accents do not matter. Type
@@ -136,7 +136,8 @@ lesson kind, it links to this page with a filter already set, for example
    Finish one lesson first to see it move to the top.
 9. **Groups.** Set **Group** to **Kind**: the rows now come kind by kind, under a **Grammar**
    header. The grammar lessons fill the first pages; page 3 shows where the **Vocabulary** header
-   starts. Set it to **Status**: "Not started", then "Coming soon".
+   starts. Set it to **Status**: with a new account
+   every lesson is under "Not started".
 10. **The URL is the view.** Copy the URL, open it in a new tab: the same boxes, selects and
     rows. Press **Back** in the first tab: it undoes one change.
 11. **A hand-edited URL.** Open `/en/learn/fr/lessons?sort=foo&page=0`: no error, the default

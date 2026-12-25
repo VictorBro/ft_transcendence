@@ -1,0 +1,1492 @@
+{
+  "schemaVersion": 2,
+  "id": "de-summarising-a-discussion",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Diskussion zusammenfassen",
+  "objective": {
+    "en": "Sum up the interpretations of a novel discussed in a seminar, report an objection and name the questions that remain open.",
+    "fr": "Résumer les interprétations d’un roman discutées en séminaire, rapporter une objection et nommer les questions encore ouvertes.",
+    "de": "Im Seminar die Deutungen eines Romans knapp zusammenfassen, einen Einwand wiedergeben und offene Fragen benennen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:40:31.945Z",
+    "inputHashes": {
+      "outline": "6e4cc5623c9316f6b57f2eb804a42843d89376e5103d7d3e72ce319844f5cf9b",
+      "brief": "59ccaa85c70cf4f8fba7ee226e2bc720b62c00b06aa4bc22ce96ecb89d5e91ac"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["deutung", "beleg", "indiz", "mehrdeutig"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "fassen-wir",
+                "einig-sind",
+                "dieser-lesart",
+                "dagegen-wurde",
+                "offen-bleibt",
+                "etwas-vergessen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "dozentin",
+                  "text": "Fassen wir kurz zusammen. Was steht nach dieser Sitzung fest?",
+                  "translation": {
+                    "en": "Let’s sum up briefly. What has been established after this session?",
+                    "fr": "Résumons brièvement. Qu’est-ce qui est établi après cette séance ?"
+                  },
+                  "note": {
+                    "en": "The lecturer opens the summary. Feststehen means to be certain.",
+                    "fr": "L’enseignante ouvre le résumé. Feststehen veut dire être certain.",
+                    "de": "Die Dozentin eröffnet die Zusammenfassung. Feststehen heißt: sicher sein."
+                  },
+                  "expressionIds": ["fassen-wir"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "student",
+                  "text": "Einig sind wir uns, dass die Erzählerin lügt: Sie hat den Brief ihres Bruders gelesen.",
+                  "translation": {
+                    "en": "We agree that the narrator is lying: she has read her brother’s letter.",
+                    "fr": "Nous sommes d’accord que la narratrice ment : elle a lu la lettre de son frère."
+                  },
+                  "note": {
+                    "en": "The consensus comes first; einig opens the sentence for emphasis.",
+                    "fr": "Le consensus vient d’abord ; einig ouvre la phrase pour insister.",
+                    "de": "Zuerst kommt der Konsens; einig steht zur Betonung am Satzanfang."
+                  },
+                  "expressionIds": ["einig-sind"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "dozentin",
+                  "text": "Und welcher Beleg spricht dafür?",
+                  "translation": {
+                    "en": "And what piece of evidence supports that?",
+                    "fr": "Et quelle preuve tirée du texte va dans ce sens ?"
+                  },
+                  "note": {
+                    "en": "Dafür sprechen: to support a claim.",
+                    "fr": "Dafür sprechen : aller dans le sens d’une affirmation.",
+                    "de": "Dafür sprechen: eine Behauptung stützen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "student",
+                  "text": "Im dritten Kapitel zitiert sie wörtlich aus dem Brief, den sie angeblich nie bekommen hat.",
+                  "translation": {
+                    "en": "In chapter three she quotes word for word from the letter she supposedly never received.",
+                    "fr": "Au troisième chapitre, elle cite mot pour mot la lettre qu’elle n’aurait jamais reçue."
+                  },
+                  "note": {
+                    "en": "Angeblich shows that the student does not believe her claim.",
+                    "fr": "Angeblich montre que l’étudiant ne croit pas ce qu’elle affirme.",
+                    "de": "Angeblich zeigt, dass der Student ihrer Behauptung nicht glaubt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "dozentin",
+                  "text": "Gut. Strittig war allerdings, was hinter der Lüge steckt.",
+                  "translation": {
+                    "en": "Good. What was disputed, though, was what lies behind the lie.",
+                    "fr": "Bien. Ce qui faisait débat, en revanche, c’est ce que cache ce mensonge."
+                  },
+                  "note": {
+                    "en": "Strittig: people disagree about it.",
+                    "fr": "Strittig : les avis divergent sur ce point.",
+                    "de": "Strittig: Darüber gehen die Meinungen auseinander."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "student",
+                  "text": "Ja, eine Gruppe sprach von Scham. Dieser Lesart zufolge schweigt sie, weil sie ihrem Bruder nicht geholfen hat.",
+                  "translation": {
+                    "en": "Yes, one group spoke of shame. According to this reading, she keeps silent because she did not help her brother.",
+                    "fr": "Oui, un groupe a parlé de honte. Selon cette lecture, elle se tait parce qu’elle n’a pas aidé son frère."
+                  },
+                  "note": {
+                    "en": "He reports the reading without saying whether he shares it.",
+                    "fr": "Il rapporte cette lecture sans dire s’il la partage.",
+                    "de": "Er gibt die Lesart wieder, ohne zu sagen, ob er sie teilt."
+                  },
+                  "expressionIds": ["dieser-lesart"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "dozentin",
+                  "text": "Dagegen wurde eingewandt, dass sie an keiner Stelle Reue zeigt.",
+                  "translation": {
+                    "en": "It was objected that she shows no remorse at any point.",
+                    "fr": "On a objecté à cela qu’elle ne montre de remords à aucun moment."
+                  },
+                  "note": {
+                    "en": "The passive keeps the focus on the objection, not on the person.",
+                    "fr": "Le passif met l’accent sur l’objection, pas sur la personne.",
+                    "de": "Das Passiv lenkt den Blick auf den Einwand, nicht auf die Person."
+                  },
+                  "expressionIds": ["dagegen-wurde"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "student",
+                  "text": "Stimmt. Offen bleibt die Frage, warum sie den Brief überhaupt erwähnt.",
+                  "translation": {
+                    "en": "True. The question remains open as to why she mentions the letter at all.",
+                    "fr": "C’est vrai. Reste ouverte la question de savoir pourquoi elle mentionne cette lettre."
+                  },
+                  "note": {
+                    "en": "In the indirect question, the verb erwähnt stands at the end.",
+                    "fr": "Dans la question indirecte, le verbe erwähnt est à la fin.",
+                    "de": "In der indirekten Frage steht das Verb erwähnt am Ende."
+                  },
+                  "expressionIds": ["offen-bleibt"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "dozentin",
+                  "text": "Damit steigen wir nächste Woche ein. Habe ich etwas Wesentliches vergessen?",
+                  "translation": {
+                    "en": "We’ll start with that next week. Have I forgotten anything essential?",
+                    "fr": "Nous commencerons par là la semaine prochaine. Ai-je oublié quelque chose d’essentiel ?"
+                  },
+                  "note": {
+                    "en": "Before closing, she invites additions.",
+                    "fr": "Avant de conclure, elle invite à compléter.",
+                    "de": "Vor dem Schluss bittet sie um Ergänzungen."
+                  },
+                  "expressionIds": ["etwas-vergessen"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "student",
+                  "text": "Nur den Schluss. Der ist so mehrdeutig, dass wir dafür mehr Zeit brauchen.",
+                  "translation": {
+                    "en": "Only the ending. It is so ambiguous that we need more time for it.",
+                    "fr": "Seulement la fin. Elle est si ambiguë qu’il nous faut plus de temps pour en parler."
+                  },
+                  "note": {
+                    "en": "Der Schluss is the ending of the novel here.",
+                    "fr": "Der Schluss désigne ici la fin du roman.",
+                    "de": "Der Schluss ist hier das Ende des Romans."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "fassen-wir",
+                  "answerExplanation": {
+                    "en": "Zusammenfassen means to sum up; this opens the summary.",
+                    "fr": "Zusammenfassen veut dire résumer ; la phrase ouvre le résumé.",
+                    "de": "Mit zusammenfassen eröffnest du den Überblick."
+                  }
+                },
+                {
+                  "id": "einig-sind",
+                  "answerExplanation": {
+                    "en": "Sich einig sein means to agree; it names the consensus.",
+                    "fr": "Sich einig sein veut dire être d’accord ; on nomme le consensus.",
+                    "de": "Sich einig sein heißt: dieselbe Meinung haben. So nennst du den Konsens."
+                  }
+                },
+                {
+                  "id": "dieser-lesart",
+                  "answerExplanation": {
+                    "en": "Die Lesart is a reading of a text; zufolge means according to.",
+                    "fr": "Die Lesart est une lecture d’un texte ; zufolge veut dire selon.",
+                    "de": "Die Lesart ist eine Deutung des Textes; zufolge bedeutet nach oder laut."
+                  }
+                },
+                {
+                  "id": "dagegen-wurde",
+                  "answerExplanation": {
+                    "en": "Einwenden means to object; the passive leaves out who did it.",
+                    "fr": "Einwenden veut dire objecter ; le passif ne dit pas qui l’a fait.",
+                    "de": "Einwenden heißt: ein Gegenargument nennen. Das Passiv lässt offen, wer es war."
+                  }
+                },
+                {
+                  "id": "offen-bleibt",
+                  "answerExplanation": {
+                    "en": "Offen bleiben means to remain unsettled.",
+                    "fr": "Offen bleiben veut dire rester sans réponse.",
+                    "de": "Offen bleiben heißt: noch nicht geklärt sein."
+                  }
+                },
+                {
+                  "id": "etwas-vergessen",
+                  "answerExplanation": {
+                    "en": "Etwas Wesentliches is something essential; the question invites additions.",
+                    "fr": "Etwas Wesentliches est quelque chose d’essentiel ; la question invite à compléter.",
+                    "de": "Etwas Wesentliches ist etwas sehr Wichtiges; die Frage lädt zu Ergänzungen ein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "deutung",
+                  "answerExplanation": {
+                    "en": "Die Deutung comes from deuten, to interpret.",
+                    "fr": "Die Deutung vient de deuten, interpréter.",
+                    "de": "Die Deutung kommt von deuten."
+                  }
+                },
+                {
+                  "id": "beleg",
+                  "answerExplanation": {
+                    "en": "Der Beleg supports a claim with a passage from the text.",
+                    "fr": "Der Beleg appuie une affirmation par un passage du texte.",
+                    "de": "Der Beleg stützt eine Behauptung mit einer Textstelle."
+                  }
+                },
+                {
+                  "id": "indiz",
+                  "answerExplanation": {
+                    "en": "Das Indiz points to something without proving it.",
+                    "fr": "Das Indiz suggère quelque chose sans le prouver.",
+                    "de": "Das Indiz deutet auf etwas hin, ohne es zu beweisen."
+                  }
+                },
+                {
+                  "id": "mehrdeutig",
+                  "answerExplanation": {
+                    "en": "Mehr + deutig: with more than one meaning.",
+                    "fr": "Mehr + deutig : qui a plus d’un sens.",
+                    "de": "Mehr + deutig: mit mehr als einer Bedeutung."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["deutung", "beleg", "indiz"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "fassen-wir",
+              "context": {
+                "roleId": "student",
+                "text": "Bei so vielen Deutungen habe ich den Überblick verloren."
+              },
+              "roleId": "dozentin",
+              "before": "Kein Problem.",
+              "after": "Bisher stehen zwei Deutungen nebeneinander.",
+              "choiceExpressionIds": ["einig-sind", "fassen-wir", "offen-bleibt", "dagegen-wurde"],
+              "answerExplanation": {
+                "en": "The student needs an overview, so the lecturer opens a summary. The other expressions cannot stand alone as a sentence here.",
+                "fr": "L’étudiant a besoin d’une vue d’ensemble : l’enseignante ouvre un résumé. Les autres expressions ne peuvent pas former ici une phrase seules.",
+                "de": "Der Student braucht einen Überblick, also eröffnet die Dozentin eine Zusammenfassung. Die anderen Ausdrücke können hier nicht allein als Satz stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "einig-sind",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Gibt es einen Punkt, den niemand mehr bezweifelt?"
+              },
+              "roleId": "student",
+              "before": "Ja.",
+              "after": ", dass die Erzählerin den Brief kennt.",
+              "choiceExpressionIds": [
+                "dagegen-wurde",
+                "offen-bleibt",
+                "einig-sind",
+                "dieser-lesart"
+              ],
+              "answerExplanation": {
+                "en": "A point nobody doubts is a consensus: Einig sind wir uns, dass …",
+                "fr": "Un point dont personne ne doute est un consensus : Einig sind wir uns, dass …",
+                "de": "Ein Punkt, den niemand bezweifelt, ist ein Konsens: Einig sind wir uns, dass …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "dieser-lesart",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Wie deutet die zweite Gruppe das Schweigen der Mutter?"
+              },
+              "roleId": "student",
+              "before": "Als Schutz.",
+              "after": "will die Mutter ihre Kinder schonen.",
+              "choiceExpressionIds": [
+                "dieser-lesart",
+                "einig-sind",
+                "dagegen-wurde",
+                "offen-bleibt"
+              ],
+              "answerExplanation": {
+                "en": "He reports the group’s reading. The verb will follows directly after Dieser Lesart zufolge.",
+                "fr": "Il rapporte la lecture du groupe. Le verbe will suit directement Dieser Lesart zufolge.",
+                "de": "Er gibt die Lesart der Gruppe wieder. Das Verb will folgt direkt auf Dieser Lesart zufolge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "dagegen-wurde",
+              "context": {
+                "roleId": "student",
+                "text": "Die erste Gruppe hält den Bruder für eine Erfindung der Erzählerin."
+              },
+              "roleId": "dozentin",
+              "before": "Nicht alle waren überzeugt.",
+              "after": ", dass auch die Nachbarin ihn gesehen hat.",
+              "choiceExpressionIds": [
+                "offen-bleibt",
+                "dieser-lesart",
+                "fassen-wir",
+                "dagegen-wurde"
+              ],
+              "answerExplanation": {
+                "en": "The neighbour’s sighting is an objection to the thesis: Dagegen wurde eingewandt, dass …",
+                "fr": "Le témoignage de la voisine est une objection à la thèse : Dagegen wurde eingewandt, dass …",
+                "de": "Dass die Nachbarin ihn gesehen hat, ist ein Einwand gegen die These: Dagegen wurde eingewandt, dass …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "offen-bleibt",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Was müssen wir in der nächsten Sitzung noch klären?"
+              },
+              "roleId": "student",
+              "before": "",
+              "after": ", wer den Brief geschrieben hat.",
+              "choiceExpressionIds": [
+                "dagegen-wurde",
+                "offen-bleibt",
+                "etwas-vergessen",
+                "dieser-lesart"
+              ],
+              "answerExplanation": {
+                "en": "Something still has to be settled, and an indirect question with wer follows.",
+                "fr": "Il reste un point à régler, et une question indirecte avec wer suit.",
+                "de": "Etwas ist noch zu klären, und es folgt eine indirekte Frage mit wer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "etwas-vergessen",
+              "context": { "roleId": "student", "text": "Ihre Zusammenfassung war sehr klar." },
+              "roleId": "dozentin",
+              "before": "Danke.",
+              "after": "",
+              "choiceExpressionIds": [
+                "fassen-wir",
+                "einig-sind",
+                "etwas-vergessen",
+                "offen-bleibt"
+              ],
+              "answerExplanation": {
+                "en": "The summary is already finished, so she checks whether it is complete.",
+                "fr": "Le résumé est déjà terminé : elle vérifie donc s’il est complet.",
+                "de": "Die Zusammenfassung ist schon fertig, also prüft sie, ob sie vollständig ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "fassen-wir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Fassen" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "kurz" },
+                { "tokenId": "t4", "text": "zusammen:" },
+                { "tokenId": "t5", "text": "Der Schluss" },
+                { "tokenId": "t6", "text": "bleibt" },
+                { "tokenId": "t7", "text": "mehrdeutig." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The verb opens the suggestion, and the prefix zusammen closes it.",
+                "fr": "Le verbe ouvre la proposition et la particule zusammen la ferme.",
+                "de": "Das Verb eröffnet die Aufforderung, die Vorsilbe zusammen schließt sie ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "einig-sind",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Einig" },
+                { "tokenId": "t2", "text": "sind" },
+                { "tokenId": "t3", "text": "wir" },
+                { "tokenId": "t4", "text": "uns," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "die Mutter" },
+                { "tokenId": "t7", "text": "etwas" },
+                { "tokenId": "t8", "text": "verschweigt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Einig comes first and the verb second; in the dass clause the verb goes to the end.",
+                "fr": "Einig est en tête et le verbe en deuxième position ; après dass, le verbe va à la fin.",
+                "de": "Einig steht vorn, das Verb auf Position 2; im dass-Satz steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "dieser-lesart",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dieser" },
+                { "tokenId": "t2", "text": "Lesart" },
+                { "tokenId": "t3", "text": "zufolge" },
+                { "tokenId": "t4", "text": "hat" },
+                { "tokenId": "t5", "text": "der Bruder" },
+                { "tokenId": "t6", "text": "nie" },
+                { "tokenId": "t7", "text": "existiert." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Zufolge follows its noun, and the conjugated verb comes right after the phrase.",
+                "fr": "Zufolge suit son nom, et le verbe conjugué vient juste après le groupe.",
+                "de": "Zufolge steht hinter dem Nomen, und direkt nach der Gruppe folgt das konjugierte Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "dagegen-wurde",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dagegen" },
+                { "tokenId": "t2", "text": "wurde" },
+                { "tokenId": "t3", "text": "eingewandt," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Brief" },
+                { "tokenId": "t6", "text": "kein Datum" },
+                { "tokenId": "t7", "text": "trägt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the objection is announced in the passive, then the dass clause gives its content.",
+                "fr": "L’objection est d’abord annoncée au passif, puis la proposition avec dass en donne le contenu.",
+                "de": "Erst wird der Einwand im Passiv angekündigt, dann nennt der dass-Satz seinen Inhalt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "offen-bleibt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Offen" },
+                { "tokenId": "t2", "text": "bleibt" },
+                { "tokenId": "t3", "text": "die Frage," },
+                { "tokenId": "t4", "text": "wem" },
+                { "tokenId": "t5", "text": "die Erzählerin" },
+                { "tokenId": "t6", "text": "vertraut." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The indirect question starts with wem, and its verb stands at the end.",
+                "fr": "La question indirecte commence par wem et son verbe est à la fin.",
+                "de": "Die indirekte Frage beginnt mit wem, ihr Verb steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "etwas-vergessen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Habe" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "etwas" },
+                { "tokenId": "t4", "text": "Wesentliches" },
+                { "tokenId": "t5", "text": "vergessen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In a yes/no question the auxiliary comes first and the participle last.",
+                "fr": "Dans une question fermée, l’auxiliaire est en tête et le participe à la fin.",
+                "de": "In der Ja-Nein-Frage steht das Hilfsverb vorn und das Partizip am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "fassen-wir",
+              "context": {
+                "roleId": "student",
+                "text": "Können wir die Ergebnisse vor dem Ende noch einmal ordnen?"
+              },
+              "roleId": "dozentin",
+              "options": [
+                { "optionId": "o1", "text": "Gern. Der Roman ist im Frühjahr erschienen." },
+                {
+                  "optionId": "o2",
+                  "text": "Gern. Fassen wir kurz zusammen: Drei Punkte sind geklärt."
+                },
+                { "optionId": "o3", "text": "Natürlich. Lesen Sie bitte das erste Kapitel vor." },
+                { "optionId": "o4", "text": "Ja, die Erzählerin heißt Marta." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for an overview of the results, and she begins a summary.",
+                "fr": "Il demande une vue d’ensemble des résultats, et elle commence un résumé.",
+                "de": "Er wünscht sich einen Überblick über die Ergebnisse, und sie beginnt eine Zusammenfassung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "einig-sind",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Worüber gibt es in der Gruppe keinen Streit mehr?"
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "Offen bleibt die Frage, wo der Brief liegt." },
+                { "optionId": "o2", "text": "Strittig ist, ob sie den Brief versteckt hat." },
+                { "optionId": "o3", "text": "Dagegen wurde eingewandt, dass der Brief fehlt." },
+                {
+                  "optionId": "o4",
+                  "text": "Einig sind wir uns, dass sie den Brief versteckt hat."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "No more dispute means consensus: Einig sind wir uns, dass …",
+                "fr": "Plus de désaccord veut dire consensus : Einig sind wir uns, dass …",
+                "de": "Kein Streit mehr heißt Konsens: Einig sind wir uns, dass …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "dieser-lesart",
+              "context": { "roleId": "dozentin", "text": "Wie erklärt die erste Gruppe die Lüge?" },
+              "roleId": "student",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Mit Schuldgefühlen. Dieser Lesart zufolge schützt sich die Erzählerin vor der Wahrheit."
+                },
+                { "optionId": "o2", "text": "Einig sind wir uns, dass die Gruppe zu groß ist." },
+                {
+                  "optionId": "o3",
+                  "text": "Offen bleibt die Frage, wann sich die Gruppe trifft."
+                },
+                { "optionId": "o4", "text": "Die erste Gruppe hat das zweite Kapitel vorgestellt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks for an explanation of the lie, and he reports the group’s reading.",
+                "fr": "Elle demande une explication du mensonge, et il rapporte la lecture du groupe.",
+                "de": "Sie fragt nach einer Erklärung für die Lüge, und er gibt die Lesart der Gruppe wieder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "dagegen-wurde",
+              "context": {
+                "roleId": "student",
+                "text": "Welcher Einwand kam gegen die These, alles sei ein Traum?"
+              },
+              "roleId": "dozentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dieser Lesart zufolge träumt die Erzählerin alles nur."
+                },
+                { "optionId": "o2", "text": "Fassen wir kurz zusammen: Die These gefällt allen." },
+                {
+                  "optionId": "o3",
+                  "text": "Dagegen wurde eingewandt, dass andere Figuren dasselbe erleben."
+                },
+                { "optionId": "o4", "text": "Einig sind wir uns, dass der Traum schön ist." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for the objection, and Dagegen wurde eingewandt introduces it.",
+                "fr": "Il demande quelle était l’objection, et Dagegen wurde eingewandt l’introduit.",
+                "de": "Er fragt nach dem Einwand, und Dagegen wurde eingewandt leitet ihn ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "offen-bleibt",
+              "context": { "roleId": "dozentin", "text": "Welcher Punkt ist noch nicht geklärt?" },
+              "roleId": "student",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Einig sind wir uns, dass das Sommerhaus verkauft wurde."
+                },
+                { "optionId": "o2", "text": "Offen bleibt die Frage, was im Sommerhaus geschah." },
+                { "optionId": "o3", "text": "Geklärt ist, wem das Sommerhaus gehört." },
+                { "optionId": "o4", "text": "Das Sommerhaus liegt an einem See." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "An unsettled point is introduced with Offen bleibt die Frage.",
+                "fr": "Un point non réglé s’introduit par Offen bleibt die Frage.",
+                "de": "Einen ungeklärten Punkt leitet man mit Offen bleibt die Frage ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "etwas-vergessen",
+              "context": {
+                "roleId": "student",
+                "text": "Sie haben jetzt drei Deutungen und eine offene Frage genannt."
+              },
+              "roleId": "dozentin",
+              "options": [
+                { "optionId": "o1", "text": "Stimmt, die Diskussion hat noch nicht begonnen." },
+                { "optionId": "o2", "text": "Nein, wir haben noch keine Deutung gehört." },
+                {
+                  "optionId": "o3",
+                  "text": "Richtig, über Deutungen sprechen wir erst nächste Woche."
+                },
+                { "optionId": "o4", "text": "Genau. Habe ich etwas Wesentliches vergessen?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The summary has been given, so she asks whether anything is missing. The other replies contradict what he says.",
+                "fr": "Le résumé est fait : elle demande s’il manque quelque chose. Les autres réponses contredisent ce qu’il dit.",
+                "de": "Die Zusammenfassung liegt vor, also fragt sie, ob etwas fehlt. Die anderen Antworten widersprechen seiner Aussage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-deutung",
+              "wordId": "deutung",
+              "prompt": { "en": "interpretation (D…)", "fr": "interprétation (D…)" },
+              "accepted": { "answers": ["die Deutung"] },
+              "answerExplanation": {
+                "en": "Feminine noun formed with -ung: die Deutung.",
+                "fr": "Nom féminin formé avec -ung : die Deutung.",
+                "de": "Feminines Nomen mit -ung: die Deutung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beleg",
+              "wordId": "beleg",
+              "prompt": {
+                "en": "piece of evidence from a text (Bel…, 5 letters)",
+                "fr": "preuve tirée du texte (Bel…, 5 lettres)"
+              },
+              "accepted": { "answers": ["der Beleg"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Beleg.",
+                "fr": "Nom masculin : der Beleg.",
+                "de": "Maskulines Nomen: der Beleg."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-indiz",
+              "wordId": "indiz",
+              "prompt": { "en": "clue (I…)", "fr": "indice (I…)" },
+              "accepted": { "answers": ["das Indiz"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Indiz, plural die Indizien.",
+                "fr": "Nom neutre : das Indiz, pluriel die Indizien.",
+                "de": "Neutrales Nomen: das Indiz, Plural die Indizien."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mehrdeutig",
+              "wordId": "mehrdeutig",
+              "prompt": { "en": "ambiguous (me…)", "fr": "ambigu (me…)" },
+              "accepted": { "answers": ["mehrdeutig"] },
+              "answerExplanation": {
+                "en": "Adjective, without an article: mehrdeutig.",
+                "fr": "Adjectif, sans article : mehrdeutig.",
+                "de": "Adjektiv, ohne Artikel: mehrdeutig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "einig-sind",
+              "context": { "roleId": "dozentin", "text": "Was ist inzwischen unstrittig?" },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "Einig" },
+                { "tokenId": "t2", "text": "sind" },
+                { "tokenId": "t3", "text": "wir uns," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "die Erzählerin den Unfall" },
+                { "tokenId": "t6", "text": "erfindet." },
+                { "tokenId": "t7", "text": "haben" },
+                { "tokenId": "t8", "text": "ob" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Sich einig sein takes sein, not haben; a settled fact follows with dass, not ob.",
+                "fr": "Sich einig sein se construit avec sein, pas avec haben ; un fait établi suit avec dass, pas avec ob.",
+                "de": "Sich einig sein steht mit sein, nicht mit haben; eine geklärte Tatsache folgt mit dass, nicht mit ob."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "dieser-lesart",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Eine Gruppe versteht das Haus als Gefängnis. Was bedeutet dann der Schluss?"
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dieser" },
+                { "tokenId": "t2", "text": "Lesart" },
+                { "tokenId": "t3", "text": "zufolge" },
+                { "tokenId": "t4", "text": "befreit" },
+                { "tokenId": "t5", "text": "sich die Tochter am Ende." },
+                { "tokenId": "t7", "text": "Diese" },
+                { "tokenId": "t8", "text": "laut" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Zufolge follows a dative: dieser Lesart. Laut would have to stand before the noun.",
+                "fr": "Zufolge suit un datif : dieser Lesart. Laut devrait se placer avant le nom.",
+                "de": "Zufolge steht hinter einem Dativ: dieser Lesart. Laut müsste vor dem Nomen stehen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "dagegen-wurde",
+              "context": {
+                "roleId": "student",
+                "text": "Was sprach eigentlich gegen die These von der erfundenen Reise?"
+              },
+              "roleId": "dozentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dagegen" },
+                { "tokenId": "t2", "text": "wurde" },
+                { "tokenId": "t3", "text": "eingewandt," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Text die Reise" },
+                { "tokenId": "t6", "text": "genau datiert." },
+                { "tokenId": "t7", "text": "hat" },
+                { "tokenId": "t8", "text": "worden" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The passive in the Präteritum is wurde + participle, without hat or worden.",
+                "fr": "Le passif au prétérit se forme avec wurde + participe, sans hat ni worden.",
+                "de": "Das Passiv im Präteritum besteht aus wurde + Partizip, ohne hat oder worden."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "offen-bleibt",
+              "context": {
+                "roleId": "dozentin",
+                "text": "Was nehmen wir ungeklärt in die nächste Sitzung mit?"
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "Offen" },
+                { "tokenId": "t2", "text": "bleibt" },
+                { "tokenId": "t3", "text": "die Frage," },
+                { "tokenId": "t4", "text": "warum" },
+                { "tokenId": "t5", "text": "der Vater" },
+                { "tokenId": "t6", "text": "schweigt." },
+                { "tokenId": "t7", "text": "bleiben" },
+                { "tokenId": "t8", "text": "dass" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Die Frage is singular, so bleibt; an open question needs a question word such as warum, not dass.",
+                "fr": "Die Frage est au singulier, donc bleibt ; une question ouverte demande un mot interrogatif comme warum, pas dass.",
+                "de": "Die Frage ist Singular, also bleibt; eine offene Frage braucht ein Fragewort wie warum, nicht dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "dozentin",
+                  "before": "Die Zeit ist fast um.",
+                  "translation": {
+                    "en": "We’re almost out of time. Let’s sum up briefly. What do we know about the narrator?",
+                    "fr": "Il ne reste presque plus de temps. Résumons brièvement. Que savons-nous du narrateur ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "fassen-wir",
+                    "accepted": {
+                      "answers": [
+                        "Fassen wir kurz zusammen",
+                        "Fassen wir also kurz zusammen",
+                        "Fassen wir das kurz zusammen",
+                        "Fassen wir noch einmal kurz zusammen",
+                        "Lassen Sie uns kurz zusammenfassen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She opens the summary: Fassen wir kurz zusammen.",
+                      "fr": "Elle ouvre le résumé : Fassen wir kurz zusammen.",
+                      "de": "Sie eröffnet die Zusammenfassung: Fassen wir kurz zusammen."
+                    }
+                  },
+                  "after": ". Was wissen wir über den Erzähler?"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "student",
+                  "before": "",
+                  "translation": {
+                    "en": "We agree that he lies to his wife.",
+                    "fr": "Nous sommes d’accord qu’il ment à sa femme."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "einig-sind",
+                    "accepted": {
+                      "answers": [
+                        "Einig sind wir uns",
+                        "Einig sind wir uns darin",
+                        "Einig sind wir uns darüber",
+                        "Wir sind uns einig",
+                        "Wir sind uns darin einig",
+                        "Wir sind uns darüber einig",
+                        "Wir sind uns einig darin",
+                        "Wir sind uns einig darüber"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He names the consensus: Einig sind wir uns, dass …",
+                      "fr": "Il nomme le consensus : Einig sind wir uns, dass …",
+                      "de": "Er nennt den Konsens: Einig sind wir uns, dass …"
+                    }
+                  },
+                  "after": ", dass er seine Frau belügt."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "dozentin",
+                  "before": "Und welche Erklärung bot die erste Gruppe an?",
+                  "translation": {
+                    "en": "And what explanation did the first group offer?",
+                    "fr": "Et quelle explication le premier groupe a-t-il proposée ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "student",
+                  "before": "Er hat Angst, sie zu verlieren.",
+                  "translation": {
+                    "en": "He is afraid of losing her. According to this reading, he lies out of love.",
+                    "fr": "Il a peur de la perdre. Selon cette lecture, il ment par amour."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "dieser-lesart",
+                    "accepted": {
+                      "answers": [
+                        "Dieser Lesart zufolge",
+                        "Nach dieser Lesart",
+                        "Dieser Lesart nach",
+                        "Laut dieser Lesart",
+                        "Gemäß dieser Lesart",
+                        "Dieser Lesart gemäß",
+                        "In dieser Lesart",
+                        "Zufolge dieser Lesart"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He reports the group’s reading: Dieser Lesart zufolge + verb.",
+                      "fr": "Il rapporte la lecture du groupe : Dieser Lesart zufolge + verbe.",
+                      "de": "Er gibt die Lesart der Gruppe wieder: Dieser Lesart zufolge + Verb."
+                    }
+                  },
+                  "after": "lügt er aus Liebe. (Lesart)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "dozentin",
+                  "before": "",
+                  "translation": {
+                    "en": "It was objected that he deceives his friends too.",
+                    "fr": "On a objecté à cela qu’il trompe aussi ses amis."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "dagegen-wurde",
+                    "accepted": {
+                      "answers": [
+                        "Dagegen wurde eingewandt",
+                        "Dagegen wurde eingewendet",
+                        "Es wurde dagegen eingewandt",
+                        "Es wurde dagegen eingewendet",
+                        "Dagegen ist eingewandt worden",
+                        "Dagegen ist eingewendet worden",
+                        "Eingewandt wurde dagegen",
+                        "Eingewendet wurde dagegen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She reports the objection in the passive: Dagegen wurde eingewandt, dass …",
+                      "fr": "Elle rapporte l’objection au passif : Dagegen wurde eingewandt, dass …",
+                      "de": "Sie gibt den Einwand im Passiv wieder: Dagegen wurde eingewandt, dass …"
+                    }
+                  },
+                  "after": ", dass er auch seine Freunde täuscht. (dagegen)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "student",
+                  "before": "Ja, das war ein starkes Argument.",
+                  "translation": {
+                    "en": "Yes, that was a strong argument.",
+                    "fr": "Oui, c’était un argument solide."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "dozentin",
+                  "before": "Und was konnten wir heute nicht klären?",
+                  "translation": {
+                    "en": "And what were we unable to settle today?",
+                    "fr": "Et qu’est-ce que nous n’avons pas pu régler aujourd’hui ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "student",
+                  "before": "",
+                  "translation": {
+                    "en": "The question remains open as to who wrote the last pages.",
+                    "fr": "Reste ouverte la question de savoir qui a écrit les dernières pages."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "offen-bleibt",
+                    "accepted": {
+                      "answers": [
+                        "Offen bleibt die Frage",
+                        "Die Frage bleibt offen",
+                        "Es bleibt die Frage offen",
+                        "Offen bleibt",
+                        "Es bleibt offen",
+                        "Offen ist die Frage",
+                        "Offen bleibt weiterhin die Frage",
+                        "Offen ist"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He names what is unsettled: Offen bleibt die Frage, wer …",
+                      "fr": "Il nomme ce qui n’est pas réglé : Offen bleibt die Frage, wer …",
+                      "de": "Er benennt, was ungeklärt ist: Offen bleibt die Frage, wer …"
+                    }
+                  },
+                  "after": ", wer die letzten Seiten geschrieben hat."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "dozentin",
+                  "before": "Das sehe ich auch so.",
+                  "translation": {
+                    "en": "I see it that way too. Have I forgotten anything essential?",
+                    "fr": "Je suis du même avis. Ai-je oublié quelque chose d’essentiel ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "etwas-vergessen",
+                    "accepted": {
+                      "answers": [
+                        "Habe ich etwas Wesentliches vergessen",
+                        "Hab ich etwas Wesentliches vergessen",
+                        "Habe ich irgendetwas Wesentliches vergessen",
+                        "Habe ich was Wesentliches vergessen",
+                        "Habe ich etwas Wichtiges vergessen",
+                        "Hab ich etwas Wichtiges vergessen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She checks that the summary is complete: Habe ich etwas Wesentliches vergessen?",
+                      "fr": "Elle vérifie que le résumé est complet : Habe ich etwas Wesentliches vergessen?",
+                      "de": "Sie prüft, ob die Zusammenfassung vollständig ist: Habe ich etwas Wesentliches vergessen?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "student",
+                  "before": "Nein, aus meiner Sicht ist alles gesagt.",
+                  "translation": {
+                    "en": "No, from my point of view everything has been said.",
+                    "fr": "Non, de mon point de vue, tout est dit."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

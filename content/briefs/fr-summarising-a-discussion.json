@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-summarising-a-discussion",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Résumer une discussion sans la déformer",
+  "objective": {
+    "en": "Sum up a discussion or a document in a few sentences while staying faithful to each person’s position.",
+    "fr": "Résumer une discussion ou un document en quelques phrases, en restant fidèle aux positions de chacun.",
+    "de": "Eine Diskussion oder ein Dokument in wenigen Sätzen zusammenfassen und dabei jede Position getreu wiedergeben."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:53:38.647Z",
+    "inputHashes": { "outline": "fcd96031ec315912877c498714e3bb3dd4a57cf7d7ab29f3fc33582e35e49d1c" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "The director of a public library missed a meeting; her deputy sums it up for her.",
+    "fr": "La directrice d’une médiathèque a manqué une réunion ; son adjoint la lui résume.",
+    "de": "Die Leiterin einer Mediathek hat eine Sitzung verpasst; ihr Stellvertreter fasst sie für sie zusammen."
+  },
+  "coverageNotes": {
+    "en": "Summing up (En résumé), setting out two positions (D’un côté… de l’autre), locating the disagreement (Le point de désaccord porte sur) and the common ground (Tout le monde s’accorde à dire que), quoting faithfully (Pour reprendre ses termes), drawing the main point from a document (Il en ressort que), saying that nothing is decided (La question reste en suspens).",
+    "fr": "Résumer (En résumé), présenter deux positions (D’un côté… de l’autre), situer le désaccord (Le point de désaccord porte sur) et le terrain d’entente (Tout le monde s’accorde à dire que), citer fidèlement (Pour reprendre ses termes), dégager l’essentiel d’un document (Il en ressort que), dire que rien n’est décidé (La question reste en suspens).",
+    "de": "Zusammenfassen (En résumé), zwei Positionen darstellen (D’un côté… de l’autre), die Uneinigkeit benennen (Le point de désaccord porte sur) und die Gemeinsamkeit (Tout le monde s’accorde à dire que), getreu zitieren (Pour reprendre ses termes), das Wesentliche eines Dokuments nennen (Il en ressort que), sagen, dass nichts entschieden ist (La question reste en suspens)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "directrice",
+      "label": "la directrice",
+      "translation": { "en": "the director", "de": "die Leiterin" }
+    },
+    {
+      "id": "adjoint",
+      "label": "l’adjoint",
+      "translation": { "en": "the deputy", "de": "der Stellvertreter" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "saccordent",
+      "text": "Tout le monde s’accorde à dire que",
+      "openEnd": true,
+      "translations": { "en": ["Everyone agrees that"], "de": ["Alle sind sich einig, dass"] },
+      "explanation": {
+        "en": "States the common ground. The verb stays singular after tout le monde, and que is followed by the indicative.",
+        "fr": "Présente le terrain d’entente. Le verbe reste au singulier après tout le monde, et que est suivi de l’indicatif.",
+        "de": "Nennt die Gemeinsamkeit. Nach tout le monde steht das Verb im Singular, nach que der Indikativ."
+      },
+      "example": {
+        "text": "Tout le monde s’accorde à dire que le bâtiment est trop petit.",
+        "translation": {
+          "en": "Everyone agrees that the building is too small.",
+          "de": "Alle sind sich einig, dass das Gebäude zu klein ist."
+        }
+      }
+    },
+    {
+      "id": "dun-cote",
+      "text": "D’un côté",
+      "openEnd": true,
+      "translations": { "en": ["On the one hand"], "de": ["Auf der einen Seite"] },
+      "explanation": {
+        "en": "Introduces the first of two positions; de l’autre introduces the second. Give both sides the same weight.",
+        "fr": "Introduit la première de deux positions ; de l’autre introduit la seconde. Donne le même poids aux deux camps.",
+        "de": "Leitet die erste von zwei Positionen ein; de l’autre leitet die zweite ein. Gib beiden Seiten gleiches Gewicht."
+      },
+      "example": {
+        "text": "D’un côté, les parents applaudissent ; de l’autre, les enseignants hésitent.",
+        "translation": {
+          "en": "On the one hand, the parents are applauding; on the other, the teachers are hesitating.",
+          "de": "Auf der einen Seite applaudieren die Eltern, auf der anderen zögern die Lehrkräfte."
+        }
+      }
+    },
+    {
+      "id": "point-desaccord",
+      "text": "Le point de désaccord porte sur",
+      "openEnd": true,
+      "translations": {
+        "en": ["The point of disagreement is"],
+        "de": ["Der strittige Punkt betrifft"]
+      },
+      "explanation": {
+        "en": "Says exactly what divides people. Porter sur is followed by a noun here: sur le prix, sur la date.",
+        "fr": "Dit précisément ce qui divise. Porter sur est suivi ici d’un nom : sur le prix, sur la date.",
+        "de": "Sagt genau, was die Beteiligten trennt. Auf porter sur folgt hier ein Nomen: sur le prix, sur la date."
+      },
+      "example": {
+        "text": "Le point de désaccord porte sur le financement du projet.",
+        "translation": {
+          "en": "The point of disagreement is the funding of the project.",
+          "de": "Der strittige Punkt betrifft die Finanzierung des Projekts."
+        }
+      }
+    },
+    {
+      "id": "reprendre-termes",
+      "text": "Pour reprendre ses termes",
+      "openEnd": true,
+      "translations": {
+        "en": ["To use his or her own words"],
+        "de": ["Um es mit seinen oder ihren Worten zu sagen"]
+      },
+      "explanation": {
+        "en": "Signals that you are quoting someone’s words and not giving your own opinion. Ses refers to one person or group already mentioned.",
+        "fr": "Signale que tu cites les mots de quelqu’un et que tu ne donnes pas ton avis. Ses renvoie à une personne ou à un groupe déjà mentionné.",
+        "de": "Zeigt, dass du jemanden zitierst und nicht deine eigene Meinung sagst. Ses bezieht sich auf eine bereits genannte Person oder Gruppe."
+      },
+      "example": {
+        "text": "Le maire est sévère : pour reprendre ses termes, le dossier est « bâclé ».",
+        "translation": {
+          "en": "The mayor is harsh: to use his own words, the application is “botched”.",
+          "de": "Der Bürgermeister ist streng: Um es mit seinen Worten zu sagen, ist die Akte „hingeschludert“."
+        }
+      }
+    },
+    {
+      "id": "il-en-ressort",
+      "text": "Il en ressort que",
+      "openEnd": true,
+      "translations": {
+        "en": ["What emerges from it is that"],
+        "de": ["Daraus geht hervor, dass"]
+      },
+      "explanation": {
+        "en": "Gives the main finding of a document or debate just mentioned: en stands for it. Rather formal.",
+        "fr": "Donne l’idée principale d’un document ou d’un débat déjà mentionné, que en reprend. Plutôt soutenu.",
+        "de": "Nennt das Hauptergebnis eines zuvor erwähnten Dokuments oder einer Debatte, auf die sich en bezieht. Eher formell."
+      },
+      "example": {
+        "text": "J’ai lu l’enquête. Il en ressort que les habitants se sentent peu écoutés.",
+        "translation": {
+          "en": "I have read the survey. What emerges from it is that the residents feel they are not really listened to.",
+          "de": "Ich habe die Umfrage gelesen. Daraus geht hervor, dass sich die Einwohner wenig gehört fühlen."
+        }
+      }
+    },
+    {
+      "id": "question-suspens",
+      "text": "La question reste en suspens",
+      "openEnd": false,
+      "translations": {
+        "en": ["The question remains unresolved"],
+        "de": ["Die Frage bleibt offen"]
+      },
+      "explanation": {
+        "en": "Says that no decision has been made yet, without blaming anyone.",
+        "fr": "Indique qu’aucune décision n’a encore été prise, sans accuser personne.",
+        "de": "Sagt, dass noch keine Entscheidung gefallen ist, ohne jemandem die Schuld zu geben."
+      },
+      "example": {
+        "text": "Faute de majorité, la question reste en suspens.",
+        "translation": {
+          "en": "For lack of a majority, the question remains unresolved.",
+          "de": "Mangels Mehrheit bleibt die Frage offen."
+        }
+      }
+    },
+    {
+      "id": "en-resume",
+      "text": "En résumé",
+      "openEnd": true,
+      "translations": { "en": ["In short"], "de": ["Kurz zusammengefasst"] },
+      "explanation": {
+        "en": "Announces the essential points in one or two sentences, without adding any new information.",
+        "fr": "Annonce l’essentiel en une ou deux phrases, sans ajouter d’information nouvelle.",
+        "de": "Kündigt das Wesentliche in ein oder zwei Sätzen an, ohne neue Informationen hinzuzufügen."
+      },
+      "example": {
+        "text": "En résumé, le projet est accepté, mais il sera retardé.",
+        "translation": {
+          "en": "In short, the project has been accepted, but it will be delayed.",
+          "de": "Kurz zusammengefasst: Das Projekt ist angenommen, wird sich aber verzögern."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "synthese",
+      "term": "synthèse",
+      "teachingForm": "une synthèse",
+      "translations": {
+        "en": ["synthesis, overall summary"],
+        "de": ["zusammenfassende Darstellung"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une synthèse brings several ideas or sources together in a short text or talk.",
+        "fr": "Nom féminin : une synthèse réunit plusieurs idées ou sources dans un texte ou un exposé court.",
+        "de": "Feminines Nomen: une synthèse führt mehrere Ideen oder Quellen in einem kurzen Text oder Vortrag zusammen."
+      },
+      "example": {
+        "text": "Elle a rédigé une synthèse claire des débats.",
+        "translation": {
+          "en": "She wrote a clear summary of the debates.",
+          "de": "Sie hat eine klare Zusammenfassung der Debatten verfasst."
+        }
+      }
+    },
+    {
+      "id": "compte-rendu",
+      "term": "compte rendu",
+      "teachingForm": "un compte rendu",
+      "translations": { "en": ["minutes, report of a meeting"], "de": ["Sitzungsbericht"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un compte rendu reports what was said or done. It is also written with a hyphen: compte-rendu.",
+        "fr": "Nom masculin : un compte rendu rapporte ce qui a été dit ou fait. On l’écrit aussi avec un trait d’union : compte-rendu.",
+        "de": "Maskulines Nomen: un compte rendu berichtet, was gesagt oder getan wurde. Man schreibt es auch mit Bindestrich: compte-rendu."
+      },
+      "example": {
+        "text": "Le compte rendu sera envoyé demain aux participants.",
+        "translation": {
+          "en": "The minutes will be sent to the participants tomorrow.",
+          "de": "Der Sitzungsbericht wird den Teilnehmenden morgen zugeschickt."
+        }
+      }
+    },
+    {
+      "id": "divergence",
+      "term": "divergence",
+      "teachingForm": "une divergence",
+      "translations": { "en": ["difference of opinion"], "de": ["Meinungsverschiedenheit"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une divergence is a gap between two positions. It is more neutral than un conflit.",
+        "fr": "Nom féminin : une divergence est un écart entre deux positions. Le mot est plus neutre que conflit.",
+        "de": "Feminines Nomen: une divergence ist ein Abstand zwischen zwei Positionen. Das Wort ist neutraler als conflit."
+      },
+      "example": {
+        "text": "Une divergence est apparue entre les élus et les habitants.",
+        "translation": {
+          "en": "A difference of opinion emerged between the councillors and the residents.",
+          "de": "Zwischen den Ratsmitgliedern und den Einwohnern zeigte sich eine Meinungsverschiedenheit."
+        }
+      }
+    },
+    {
+      "id": "ordre-du-jour",
+      "term": "ordre du jour",
+      "teachingForm": "un ordre du jour",
+      "translations": { "en": ["agenda (of a meeting)"], "de": ["Tagesordnung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un ordre du jour is the list of topics planned for a meeting.",
+        "fr": "Nom masculin : un ordre du jour est la liste des sujets prévus pour une réunion.",
+        "de": "Maskulines Nomen: un ordre du jour ist die Liste der für eine Sitzung geplanten Themen."
+      },
+      "example": {
+        "text": "Le budget est à l’ordre du jour de la réunion.",
+        "translation": {
+          "en": "The budget is on the agenda for the meeting.",
+          "de": "Der Haushalt steht auf der Tagesordnung der Sitzung."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "id": "en-checking-you-understand",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Checking you understand",
+  "objective": {
+    "en": "Show that you are following, check what you heard and make sure you have understood correctly.",
+    "fr": "Montrer que tu suis, vérifier ce que tu as entendu et t’assurer que tu as bien compris.",
+    "de": "Zeigen, dass du folgst, nachfragen, was du gehört hast, und sicherstellen, dass du richtig verstanden hast."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:46:45.046Z",
+    "inputHashes": { "outline": "b50ffa7e32017fc50ad382e5b8f1c0f82aa185c0cd5dd6ad485e49af2c6585eb" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "A new student checks the details of her English course with the receptionist at a language school.",
+    "fr": "Une nouvelle étudiante vérifie les détails de son cours d’anglais avec le réceptionniste d’une école de langues.",
+    "de": "Eine neue Kursteilnehmerin klärt mit dem Rezeptionisten einer Sprachschule die Einzelheiten ihres Englischkurses."
+  },
+  "coverageNotes": {
+    "en": "Showing you are following (Right, I see), checking a word you heard (Sorry, did you say …?), checking the meaning (So you mean …?), asking for confirmation (Is that right?) and giving it (That’s right).",
+    "fr": "Montrer qu’on suit (Right, I see), vérifier un mot entendu (Sorry, did you say …?), vérifier le sens (So you mean …?), demander une confirmation (Is that right?) et la donner (That’s right).",
+    "de": "Zeigen, dass man folgt (Right, I see), ein gehörtes Wort überprüfen (Sorry, did you say …?), die Bedeutung klären (So you mean …?), um Bestätigung bitten (Is that right?) und sie geben (That’s right)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "receptionist",
+      "label": "the receptionist",
+      "translation": { "fr": "le réceptionniste", "de": "der Rezeptionist" }
+    },
+    {
+      "id": "student",
+      "label": "the student",
+      "translation": { "fr": "l’étudiante", "de": "die Kursteilnehmerin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "i-see",
+      "text": "I see.",
+      "openEnd": false,
+      "translations": { "fr": ["Je vois.", "Je comprends."], "de": ["Ich verstehe.", "Verstehe."] },
+      "explanation": {
+        "en": "Shows that you are following. People often say Right first: Right, I see. It works in formal and informal talk.",
+        "fr": "Montre que tu suis. On dit souvent Right avant : Right, I see. Convient dans un cadre formel ou informel.",
+        "de": "Zeigt, dass du folgst. Oft sagt man zuerst Right: Right, I see. Passt formell und informell."
+      },
+      "example": {
+        "text": "Right, I see. The class is full.",
+        "translation": {
+          "fr": "D’accord, je vois. Le cours est complet.",
+          "de": "Gut, ich verstehe. Der Kurs ist voll."
+        }
+      }
+    },
+    {
+      "id": "did-you-say",
+      "text": "Did you say",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Vous avez dit", "Tu as dit", "Avez-vous dit"],
+        "de": ["Haben Sie gesagt", "Hast du gesagt"]
+      },
+      "explanation": {
+        "en": "Checks a word you heard: Did you say + the word. Put Sorry first to be polite.",
+        "fr": "Vérifie un mot entendu : Did you say + le mot. Commence par Sorry pour être poli.",
+        "de": "Überprüft ein gehörtes Wort: Did you say + das Wort. Mit Sorry am Anfang klingt es höflich."
+      },
+      "example": {
+        "text": "Sorry, did you say room ten?",
+        "translation": {
+          "fr": "Pardon, vous avez dit salle dix ?",
+          "de": "Entschuldigung, haben Sie Raum zehn gesagt?"
+        }
+      }
+    },
+    {
+      "id": "so-you-mean",
+      "text": "So you mean",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Donc, vous voulez dire que", "Donc, tu veux dire que"],
+        "de": ["Sie meinen also", "Du meinst also"]
+      },
+      "explanation": {
+        "en": "Checks the meaning: say the idea again in your own words, with a question in your voice.",
+        "fr": "Vérifie le sens : redis l’idée avec tes propres mots, sur le ton d’une question.",
+        "de": "Klärt die Bedeutung: Sag den Gedanken noch einmal mit eigenen Worten, im Frageton."
+      },
+      "example": {
+        "text": "So you mean there’s no class today?",
+        "translation": {
+          "fr": "Donc, vous voulez dire qu’il n’y a pas de cours aujourd’hui ?",
+          "de": "Sie meinen also, dass heute kein Unterricht ist?"
+        }
+      }
+    },
+    {
+      "id": "is-that-right",
+      "text": "Is that right?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est bien ça ?", "C’est exact ?"],
+        "de": ["Stimmt das?", "Ist das richtig?"]
+      },
+      "explanation": {
+        "en": "Say what you understood, then ask this to check it.",
+        "fr": "Dis ce que tu as compris, puis pose cette question pour vérifier.",
+        "de": "Sag, was du verstanden hast, und frag dann so nach."
+      },
+      "example": {
+        "text": "You’re the new teacher. Is that right?",
+        "translation": {
+          "fr": "Vous êtes le nouveau professeur. C’est bien ça ?",
+          "de": "Sie sind der neue Lehrer. Stimmt das?"
+        }
+      }
+    },
+    {
+      "id": "thats-right",
+      "text": "That’s right.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est exact.", "C’est ça.", "Exactement."],
+        "de": ["Das ist richtig.", "Das stimmt.", "Genau."]
+      },
+      "explanation": {
+        "en": "The answer when the other person has understood correctly.",
+        "fr": "La réponse quand l’autre personne a bien compris.",
+        "de": "Die Antwort, wenn die andere Person richtig verstanden hat."
+      },
+      "example": {
+        "text": "That’s right. The test is on Friday.",
+        "translation": {
+          "fr": "C’est exact. Le test est vendredi.",
+          "de": "Das ist richtig. Der Test ist am Freitag."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "explain",
+      "term": "explain",
+      "teachingForm": "explain",
+      "translations": { "fr": ["expliquer"], "de": ["erklären"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb: to make something clear. You explain something to someone.",
+        "fr": "Verbe : rendre quelque chose clair. On dit explain something to someone.",
+        "de": "Verb: etwas verständlich machen. Man sagt explain something to someone."
+      },
+      "example": {
+        "text": "Can you explain this word, please?",
+        "translation": {
+          "fr": "Pouvez-vous expliquer ce mot, s’il vous plaît ?",
+          "de": "Können Sie dieses Wort bitte erklären?"
+        }
+      }
+    },
+    {
+      "id": "confirm",
+      "term": "confirm",
+      "teachingForm": "confirm",
+      "translations": { "fr": ["confirmer"], "de": ["bestätigen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb: to say that something is correct or certain.",
+        "fr": "Verbe : dire que quelque chose est exact ou certain.",
+        "de": "Verb: sagen, dass etwas richtig oder sicher ist."
+      },
+      "example": {
+        "text": "Please confirm your name and address.",
+        "translation": {
+          "fr": "Veuillez confirmer votre nom et votre adresse.",
+          "de": "Bitte bestätigen Sie Ihren Namen und Ihre Adresse."
+        }
+      }
+    },
+    {
+      "id": "beginner",
+      "term": "beginner",
+      "teachingForm": "beginner",
+      "translations": { "fr": ["débutant", "débutante"], "de": ["Anfänger", "Anfängerin"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Noun: a person who is starting to learn something. It is the same for a man or a woman.",
+        "fr": "Nom : une personne qui commence à apprendre quelque chose. Le mot est le même pour un homme ou une femme.",
+        "de": "Nomen: eine Person, die anfängt, etwas zu lernen. Das Wort ist für Männer und Frauen gleich."
+      },
+      "example": {
+        "text": "I’m a beginner, so I speak slowly.",
+        "translation": {
+          "fr": "Je suis débutante, alors je parle lentement.",
+          "de": "Ich bin Anfängerin, deshalb spreche ich langsam."
+        }
+      }
+    },
+    {
+      "id": "certificate",
+      "term": "certificate",
+      "teachingForm": "certificate",
+      "translations": { "fr": ["certificat"], "de": ["Zertifikat"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Noun: an official paper, for example one that shows you finished a course.",
+        "fr": "Nom : un document officiel, par exemple pour montrer que tu as terminé un cours.",
+        "de": "Nomen: ein offizielles Dokument, zum Beispiel als Nachweis für einen abgeschlossenen Kurs."
+      },
+      "example": {
+        "text": "This is my English certificate.",
+        "translation": {
+          "fr": "Voici mon certificat d’anglais.",
+          "de": "Das ist mein Englischzertifikat."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

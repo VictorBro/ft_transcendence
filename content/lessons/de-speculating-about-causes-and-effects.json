@@ -1,0 +1,1635 @@
+{
+  "schemaVersion": 2,
+  "id": "de-speculating-about-causes-and-effects",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Über Ursachen und Folgen spekulieren",
+  "objective": {
+    "en": "Speculate about the causes and effects of a drought or a storm, and say what would have happened if things had been different.",
+    "fr": "Faire des hypothèses sur les causes et les conséquences d’une sécheresse ou d’une tempête, et dire ce qui se serait passé dans d’autres conditions.",
+    "de": "Über Ursachen und Folgen einer Dürre oder eines Unwetters spekulieren und sagen, was unter anderen Umständen passiert wäre."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:55:31.288Z",
+    "inputHashes": {
+      "outline": "8c53f0206c96cee404ca64f43453af5cff1d0144e9399d84f570729f8922b789",
+      "brief": "a076db5794cd0b8e528c4cdc2cf38c1feeaecd8253d9da2ccc593300b3aacf68"
+    }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["duerre", "ernteausfall", "grundwasser", "starkregen", "versickern"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "woran-liegen",
+                "liegt-an",
+                "damit-zu-tun",
+                "wenn-geregnet",
+                "dann-ernte",
+                "dazu-fuehren",
+                "welche-folgen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "reporterin",
+                  "text": "Herr Brandt, auf Ihren Feldern ist der Mais kaum gewachsen. Woran könnte das liegen?",
+                  "translation": {
+                    "en": "Mr Brandt, the maize in your fields has hardly grown. What could be the reason for that?",
+                    "fr": "Monsieur Brandt, dans vos champs, le maïs a à peine poussé. À quoi cela pourrait-il être dû ?"
+                  },
+                  "note": {
+                    "en": "Woran belongs to the verb liegen an: it asks for the cause.",
+                    "fr": "Woran va avec le verbe liegen an : il demande la cause.",
+                    "de": "Woran gehört zum Verb liegen an: Es fragt nach der Ursache."
+                  },
+                  "expressionIds": ["woran-liegen"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "landwirt",
+                  "text": "Das liegt vermutlich an der Dürre im Frühjahr, vielleicht auch am warmen, trockenen Winter.",
+                  "translation": {
+                    "en": "That’s presumably due to the drought in spring, perhaps also to the warm, dry winter.",
+                    "fr": "C’est sans doute dû à la sécheresse du printemps, peut-être aussi à l’hiver chaud et sec."
+                  },
+                  "note": {
+                    "en": "An takes the dative here: an der Dürre, am (an dem) Winter.",
+                    "fr": "Ici, an est suivi du datif : an der Dürre, am (an dem) Winter.",
+                    "de": "An steht hier mit Dativ: an der Dürre, am (an dem) Winter."
+                  },
+                  "expressionIds": ["liegt-an"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "reporterin",
+                  "text": "Aber im Juni gab es doch Starkregen. Hat der nicht geholfen?",
+                  "translation": {
+                    "en": "But there was very heavy rain in June. Didn’t that help?",
+                    "fr": "Mais il y a eu des pluies torrentielles en juin. Cela n’a pas aidé ?"
+                  },
+                  "note": {
+                    "en": "Doch reminds him of something they both know.",
+                    "fr": "Doch rappelle un fait que les deux connaissent.",
+                    "de": "Doch erinnert an etwas, das beide wissen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "landwirt",
+                  "text": "Leider kaum. Das hat wahrscheinlich damit zu tun, dass der Boden schon steinhart war. Das Wasser konnte nicht versickern.",
+                  "translation": {
+                    "en": "Hardly, unfortunately. That probably has to do with the fact that the soil was already rock hard. The water couldn’t seep away.",
+                    "fr": "À peine, malheureusement. Cela a probablement à voir avec le fait que le sol était déjà dur comme de la pierre. L’eau ne pouvait pas s’infiltrer."
+                  },
+                  "note": {
+                    "en": "After dass, the verb war stands at the end.",
+                    "fr": "Après dass, le verbe war est à la fin.",
+                    "de": "Nach dass steht das Verb war am Ende."
+                  },
+                  "expressionIds": ["damit-zu-tun"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "reporterin",
+                  "text": "Und wenn der Regen schon im April gekommen wäre?",
+                  "translation": {
+                    "en": "And if the rain had come in April?",
+                    "fr": "Et si la pluie était arrivée dès avril ?"
+                  },
+                  "note": {
+                    "en": "The reporter imagines a different past: gekommen wäre.",
+                    "fr": "La journaliste imagine un autre passé : gekommen wäre.",
+                    "de": "Die Reporterin stellt sich eine andere Vergangenheit vor: gekommen wäre."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "landwirt",
+                  "text": "Wenn es früher geregnet hätte, hätten sich die Pflanzen noch erholt. Dann wäre die Ernte besser gewesen.",
+                  "translation": {
+                    "en": "If it had rained earlier, the plants would still have recovered. Then the harvest would have been better.",
+                    "fr": "S’il avait plu plus tôt, les plantes se seraient encore remises. Alors, la récolte aurait été meilleure."
+                  },
+                  "note": {
+                    "en": "The wenn clause takes position 1, so the main clause starts with its verb: hätten.",
+                    "fr": "La proposition avec wenn occupe la position 1 : la principale commence donc par son verbe, hätten.",
+                    "de": "Der wenn-Satz steht auf Position 1, deshalb beginnt der Hauptsatz mit dem Verb: hätten."
+                  },
+                  "expressionIds": ["wenn-geregnet", "dann-ernte"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "reporterin",
+                  "text": "Auch das Grundwasser steht inzwischen sehr tief. Welche Folgen könnte das haben?",
+                  "translation": {
+                    "en": "The groundwater is also very low by now. What consequences could that have?",
+                    "fr": "L’eau souterraine est aussi très basse maintenant. Quelles conséquences cela pourrait-il avoir ?"
+                  },
+                  "note": {
+                    "en": "Now she asks about effects, no longer about causes.",
+                    "fr": "Maintenant, elle demande les conséquences et non plus les causes.",
+                    "de": "Jetzt fragt sie nach den Folgen, nicht mehr nach den Ursachen."
+                  },
+                  "expressionIds": ["welche-folgen"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "landwirt",
+                  "text": "Das könnte dazu führen, dass wir die Felder bald nicht mehr bewässern dürfen.",
+                  "translation": {
+                    "en": "That could lead to a situation where we soon aren’t allowed to water the fields any more.",
+                    "fr": "Cela pourrait avoir pour conséquence que nous n’ayons bientôt plus le droit d’arroser les champs."
+                  },
+                  "note": {
+                    "en": "Könnte marks the effect as possible, not certain.",
+                    "fr": "Könnte présente la conséquence comme possible, pas certaine.",
+                    "de": "Könnte zeigt, dass die Folge möglich, aber nicht sicher ist."
+                  },
+                  "expressionIds": ["dazu-fuehren"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "reporterin",
+                  "text": "Und wie geht es auf Ihrem Hof jetzt weiter?",
+                  "translation": {
+                    "en": "And what happens next on your farm?",
+                    "fr": "Et comment les choses vont-elles continuer dans votre ferme ?"
+                  },
+                  "note": {
+                    "en": "Es geht weiter means that something continues.",
+                    "fr": "Es geht weiter signifie que quelque chose continue.",
+                    "de": "Es geht weiter bedeutet, dass etwas fortgesetzt wird."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "landwirt",
+                  "text": "Nach diesem Ernteausfall werde ich wohl weniger Mais anbauen und mehr Hirse. Die braucht weniger Wasser.",
+                  "translation": {
+                    "en": "After this crop failure I’ll probably grow less maize and more millet. It needs less water.",
+                    "fr": "Après cette perte de récolte, je cultiverai sans doute moins de maïs et plus de millet. Il a besoin de moins d’eau."
+                  },
+                  "note": {
+                    "en": "Werde … wohl expresses a plan that is not quite certain yet.",
+                    "fr": "Werde … wohl exprime un projet qui n’est pas encore tout à fait certain.",
+                    "de": "Werde … wohl drückt einen Plan aus, der noch nicht ganz sicher ist."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "woran-liegen",
+                  "answerExplanation": {
+                    "en": "Woran … liegen asks for the cause.",
+                    "fr": "Woran … liegen demande la cause.",
+                    "de": "Woran … liegen fragt nach der Ursache."
+                  }
+                },
+                {
+                  "id": "liegt-an",
+                  "answerExplanation": {
+                    "en": "Liegen an + dative names the cause; vermutlich shows that you are guessing.",
+                    "fr": "Liegen an + datif donne la cause ; vermutlich montre que tu supposes.",
+                    "de": "Liegen an + Dativ nennt die Ursache; vermutlich zeigt, dass du vermutest."
+                  }
+                },
+                {
+                  "id": "damit-zu-tun",
+                  "answerExplanation": {
+                    "en": "Damit points to the dass clause, which contains the cause.",
+                    "fr": "Damit annonce la proposition avec dass, qui contient la cause.",
+                    "de": "Damit weist auf den dass-Satz hin, der die Ursache enthält."
+                  }
+                },
+                {
+                  "id": "wenn-geregnet",
+                  "answerExplanation": {
+                    "en": "Geregnet hätte: it did not rain earlier, you only imagine it.",
+                    "fr": "Geregnet hätte : il n’a pas plu plus tôt, tu l’imagines seulement.",
+                    "de": "Geregnet hätte: Es hat nicht früher geregnet, du stellst es dir nur vor."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "dann-ernte",
+                  "answerExplanation": {
+                    "en": "Wäre … gewesen states an imagined result in the past.",
+                    "fr": "Wäre … gewesen donne un résultat imaginé dans le passé.",
+                    "de": "Wäre … gewesen nennt ein vorgestelltes Ergebnis in der Vergangenheit."
+                  }
+                },
+                {
+                  "id": "dazu-fuehren",
+                  "answerExplanation": {
+                    "en": "Dazu führen, dass introduces an effect.",
+                    "fr": "Dazu führen, dass introduit une conséquence.",
+                    "de": "Dazu führen, dass leitet eine Folge ein."
+                  }
+                },
+                {
+                  "id": "welche-folgen",
+                  "answerExplanation": {
+                    "en": "Die Folge is the consequence: the question is about effects.",
+                    "fr": "Die Folge est la conséquence : la question porte sur les effets.",
+                    "de": "Die Folge ist das, was danach passiert: Die Frage zielt auf die Wirkung."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "duerre",
+                  "answerExplanation": {
+                    "en": "Die Dürre: a long period with far too little rain.",
+                    "fr": "Die Dürre : une longue période avec beaucoup trop peu de pluie.",
+                    "de": "Die Dürre: eine lange Zeit mit viel zu wenig Regen."
+                  }
+                },
+                {
+                  "id": "ernteausfall",
+                  "answerExplanation": {
+                    "en": "Die Ernte is the harvest, der Ausfall the loss.",
+                    "fr": "Die Ernte est la récolte, der Ausfall la perte.",
+                    "de": "Die Ernte fällt aus: Das ist ein Ernteausfall."
+                  }
+                },
+                {
+                  "id": "grundwasser",
+                  "answerExplanation": {
+                    "en": "Das Grundwasser is the water below the ground.",
+                    "fr": "Das Grundwasser est l’eau sous la terre.",
+                    "de": "Das Grundwasser ist das Wasser unter der Erde."
+                  }
+                },
+                {
+                  "id": "starkregen",
+                  "answerExplanation": {
+                    "en": "Stark + Regen: a lot of rain in a short time.",
+                    "fr": "Stark + Regen : beaucoup de pluie en peu de temps.",
+                    "de": "Stark + Regen: sehr viel Regen in kurzer Zeit."
+                  }
+                },
+                {
+                  "id": "versickern",
+                  "answerExplanation": {
+                    "en": "Versickern: water slowly disappears into the ground.",
+                    "fr": "Versickern : l’eau disparaît lentement dans la terre.",
+                    "de": "Versickern: Wasser verschwindet langsam in der Erde."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["duerre", "ernteausfall", "grundwasser", "starkregen"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "woran-liegen",
+              "context": {
+                "roleId": "landwirt",
+                "text": "Die Kirschbäume haben dieses Jahr schon im Februar geblüht."
+              },
+              "roleId": "reporterin",
+              "before": "Ungewöhnlich früh!",
+              "after": "Nennen Sie uns bitte eine mögliche Ursache.",
+              "choiceExpressionIds": [
+                "woran-liegen",
+                "welche-folgen",
+                "dann-ernte",
+                "dazu-fuehren"
+              ],
+              "answerExplanation": {
+                "en": "She wants to know a possible cause (Ursache), so she asks with woran.",
+                "fr": "Elle veut connaître une cause possible (Ursache), elle demande donc avec woran.",
+                "de": "Sie möchte eine mögliche Ursache wissen, also fragt sie mit woran."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "liegt-an",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Warum sind die Äpfel dieses Jahr so klein?"
+              },
+              "roleId": "landwirt",
+              "before": "",
+              "after": "der Trockenheit im Sommer.",
+              "choiceExpressionIds": ["damit-zu-tun", "liegt-an", "dazu-fuehren", "wenn-geregnet"],
+              "answerExplanation": {
+                "en": "A noun in the dative follows (der Trockenheit), not a clause: liegt an.",
+                "fr": "Un nom au datif suit (der Trockenheit), pas une proposition : liegt an.",
+                "de": "Es folgt ein Nomen im Dativ (der Trockenheit), kein Satz: liegt an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "damit-zu-tun",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Wie erklären Sie sich das Hochwasser im Dorf?"
+              },
+              "roleId": "landwirt",
+              "before": "",
+              "after": "es drei Tage lang ununterbrochen geregnet hat.",
+              "choiceExpressionIds": ["dazu-fuehren", "liegt-an", "damit-zu-tun", "wenn-geregnet"],
+              "answerExplanation": {
+                "en": "The rain is the cause of the flood. Dazu führen, dass would introduce an effect.",
+                "fr": "La pluie est la cause de l’inondation. Dazu führen, dass introduirait une conséquence.",
+                "de": "Der Regen ist die Ursache des Hochwassers. Dazu führen, dass würde eine Folge einleiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "wenn-geregnet",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Viele Pflanzen sind im Mai vertrocknet. Wäre das vermeidbar gewesen?"
+              },
+              "roleId": "landwirt",
+              "before": "",
+              "after": ", hätten sie wohl überlebt.",
+              "choiceExpressionIds": ["liegt-an", "dann-ernte", "dazu-fuehren", "wenn-geregnet"],
+              "answerExplanation": {
+                "en": "The main clause hätten sie überlebt needs a condition: Wenn … hätte.",
+                "fr": "La principale hätten sie überlebt a besoin d’une condition : Wenn … hätte.",
+                "de": "Der Hauptsatz hätten sie überlebt braucht eine Bedingung: Wenn … hätte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "dann-ernte",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Was hätte ein nasser April für Ihren Weizen bedeutet?"
+              },
+              "roleId": "landwirt",
+              "before": "Er wäre viel kräftiger gewachsen.",
+              "after": "",
+              "choiceExpressionIds": ["liegt-an", "dann-ernte", "welche-folgen", "dazu-fuehren"],
+              "answerExplanation": {
+                "en": "He states the imagined result of a wet April.",
+                "fr": "Il donne le résultat imaginé d’un mois d’avril pluvieux.",
+                "de": "Er nennt das vorgestellte Ergebnis eines nassen Aprils."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "dazu-fuehren",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Der Boden kann kaum noch Wasser aufnehmen. Was befürchten Sie?"
+              },
+              "roleId": "landwirt",
+              "before": "",
+              "after": "beim nächsten Gewitter die Keller volllaufen.",
+              "choiceExpressionIds": ["damit-zu-tun", "wenn-geregnet", "liegt-an", "dazu-fuehren"],
+              "answerExplanation": {
+                "en": "The flooded cellars would be a future effect, not the cause.",
+                "fr": "Les caves inondées seraient une conséquence future, pas la cause.",
+                "de": "Die vollen Keller wären eine zukünftige Folge, nicht die Ursache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "welche-folgen",
+              "context": {
+                "roleId": "landwirt",
+                "text": "Der Fluss führt seit Wochen kaum noch Wasser."
+              },
+              "roleId": "reporterin",
+              "before": "Das klingt beunruhigend.",
+              "after": "Muss man zum Beispiel mit einem Fischsterben rechnen?",
+              "choiceExpressionIds": [
+                "woran-liegen",
+                "welche-folgen",
+                "damit-zu-tun",
+                "dann-ernte"
+              ],
+              "answerExplanation": {
+                "en": "Dying fish are an example of an effect, so she asks about Folgen.",
+                "fr": "La mort des poissons est un exemple de conséquence, elle demande donc les Folgen.",
+                "de": "Ein Fischsterben ist ein Beispiel für eine Folge, also fragt sie nach den Folgen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "woran-liegen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "glauben" },
+                { "tokenId": "t3", "text": "Sie," },
+                { "tokenId": "t4", "text": "woran" },
+                { "tokenId": "t5", "text": "könnte" },
+                { "tokenId": "t6", "text": "das" },
+                { "tokenId": "t7", "text": "liegen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After woran comes könnte; the infinitive liegen stands at the end.",
+                "fr": "Après woran vient könnte ; l’infinitif liegen est à la fin.",
+                "de": "Nach woran kommt könnte; der Infinitiv liegen steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "liegt-an",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "liegt" },
+                { "tokenId": "t3", "text": "vermutlich" },
+                { "tokenId": "t4", "text": "an" },
+                { "tokenId": "t5", "text": "den" },
+                { "tokenId": "t6", "text": "milden" },
+                { "tokenId": "t7", "text": "Wintern." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Vermutlich stands before the cause: an den milden Wintern (dative plural).",
+                "fr": "Vermutlich se place avant la cause : an den milden Wintern (datif pluriel).",
+                "de": "Vermutlich steht vor der Ursache: an den milden Wintern (Dativ Plural)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "damit-zu-tun",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "wahrscheinlich damit" },
+                { "tokenId": "t4", "text": "zu tun," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "der Sommer" },
+                { "tokenId": "t7", "text": "zu trocken" },
+                { "tokenId": "t8", "text": "war." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The cause follows in the dass clause, with war at the end.",
+                "fr": "La cause suit dans la proposition avec dass, avec war à la fin.",
+                "de": "Die Ursache folgt im dass-Satz, mit war am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "wenn-geregnet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wenn" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "früher" },
+                { "tokenId": "t4", "text": "geregnet" },
+                { "tokenId": "t5", "text": "hätte," },
+                { "tokenId": "t6", "text": "wäre" },
+                { "tokenId": "t7", "text": "der Fluss" },
+                { "tokenId": "t8", "text": "nicht ausgetrocknet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Hätte ends the wenn clause; the main clause then starts with wäre.",
+                "fr": "Hätte termine la proposition avec wenn ; la principale commence ensuite par wäre.",
+                "de": "Hätte beendet den wenn-Satz; der Hauptsatz beginnt dann mit wäre."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "dann-ernte",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dann" },
+                { "tokenId": "t2", "text": "wäre" },
+                { "tokenId": "t3", "text": "die Ernte" },
+                { "tokenId": "t4", "text": "besser" },
+                { "tokenId": "t5", "text": "gewesen" },
+                { "tokenId": "t6", "text": "als im letzten Jahr." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Dann takes position 1 and wäre position 2; the comparison with als comes last here.",
+                "fr": "Dann est en position 1 et wäre en position 2 ; ici, la comparaison avec als vient à la fin.",
+                "de": "Dann steht auf Position 1, wäre auf Position 2; der Vergleich mit als kommt hier zum Schluss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "dazu-fuehren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "könnte" },
+                { "tokenId": "t3", "text": "dazu" },
+                { "tokenId": "t4", "text": "führen," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "die Brotpreise" },
+                { "tokenId": "t7", "text": "weiter steigen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Dazu announces the effect, which follows in the dass clause.",
+                "fr": "Dazu annonce la conséquence, qui suit dans la proposition avec dass.",
+                "de": "Dazu kündigt die Folge an, die im dass-Satz steht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "welche-folgen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "meinen" },
+                { "tokenId": "t3", "text": "Sie," },
+                { "tokenId": "t4", "text": "welche" },
+                { "tokenId": "t5", "text": "Folgen" },
+                { "tokenId": "t6", "text": "könnte" },
+                { "tokenId": "t7", "text": "das" },
+                { "tokenId": "t8", "text": "haben?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Welche Folgen stays together; könnte follows and haben comes last.",
+                "fr": "Welche Folgen reste ensemble ; könnte suit et haben vient à la fin.",
+                "de": "Welche Folgen bleibt zusammen; dann folgt könnte, und haben steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "woran-liegen",
+              "context": {
+                "roleId": "landwirt",
+                "text": "In diesem Jahr sind bei uns viel weniger Bienen unterwegs als sonst."
+              },
+              "roleId": "reporterin",
+              "options": [
+                { "optionId": "o1", "text": "Schön, dass es den Bienen so gut geht." },
+                { "optionId": "o2", "text": "Das ist ja merkwürdig. Woran könnte das liegen?" },
+                { "optionId": "o3", "text": "Dann sind es ja deutlich mehr als im letzten Jahr." },
+                { "optionId": "o4", "text": "Dann wäre die Ernte besser gewesen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "There are fewer bees than usual, so she asks for the cause.",
+                "fr": "Il y a moins d’abeilles que d’habitude, elle demande donc la cause.",
+                "de": "Es gibt weniger Bienen als sonst, also fragt sie nach der Ursache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "liegt-an",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Warum ist das Getreide dieses Jahr so niedrig geblieben?"
+              },
+              "roleId": "landwirt",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das könnte dazu führen, dass wir weniger Stroh haben."
+                },
+                { "optionId": "o2", "text": "Ja, es ist dieses Jahr besonders hoch gewachsen." },
+                {
+                  "optionId": "o3",
+                  "text": "Das liegt vermutlich an den trockenen Monaten im Frühjahr."
+                },
+                { "optionId": "o4", "text": "Dann wäre die Ernte besser gewesen." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Warum asks for the cause: the dry months. Less straw would be an effect.",
+                "fr": "Warum demande la cause : les mois secs. Moins de paille serait une conséquence.",
+                "de": "Warum fragt nach der Ursache: den trockenen Monaten. Weniger Stroh wäre eine Folge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "damit-zu-tun",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Wie kommt es, dass der Hang abgerutscht ist?"
+              },
+              "roleId": "landwirt",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das hat wahrscheinlich damit zu tun, dass dort keine Bäume mehr stehen."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Das könnte dazu führen, dass die Straße gesperrt bleibt."
+                },
+                { "optionId": "o3", "text": "Wenn es geregnet hätte, wäre er abgerutscht." },
+                { "optionId": "o4", "text": "Welche Folgen könnte das haben?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Wie kommt es, dass … asks for the cause: the trees are missing.",
+                "fr": "Wie kommt es, dass … demande la cause : il n’y a plus d’arbres.",
+                "de": "Wie kommt es, dass … fragt nach der Ursache: Die Bäume fehlen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "wenn-geregnet",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Wäre der Waldbrand Ihrer Meinung nach zu verhindern gewesen?"
+              },
+              "roleId": "landwirt",
+              "options": [
+                { "optionId": "o1", "text": "Das könnte dazu führen, dass der Wald brennt." },
+                {
+                  "optionId": "o2",
+                  "text": "Wenn es noch trockener gewesen wäre, hätte es nicht gebrannt."
+                },
+                { "optionId": "o3", "text": "Das liegt vermutlich an der nächsten Ernte." },
+                {
+                  "optionId": "o4",
+                  "text": "Wenn es früher geregnet hätte, wäre er wohl gar nicht ausgebrochen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Earlier rain could have prevented the fire; drier weather could not.",
+                "fr": "Une pluie plus précoce aurait pu empêcher l’incendie ; un temps plus sec, non.",
+                "de": "Früherer Regen hätte den Brand verhindern können, trockeneres Wetter nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "dann-ernte",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Und wenn die Dürre nur zwei Wochen gedauert hätte?"
+              },
+              "roleId": "landwirt",
+              "options": [
+                { "optionId": "o1", "text": "Dann ist die Ernte besser gewesen." },
+                { "optionId": "o2", "text": "Dann wäre die Ernte besser gewesen." },
+                { "optionId": "o3", "text": "Dann wäre die Ernte noch schlechter gewesen." },
+                { "optionId": "o4", "text": "Das liegt vermutlich an den zwei Wochen Regen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The question is imaginary, so the answer needs wäre, not ist; a short drought does less harm.",
+                "fr": "La question est imaginaire : il faut wäre et non ist ; une courte sécheresse fait moins de dégâts.",
+                "de": "Die Frage ist irreal, also braucht die Antwort wäre, nicht ist; eine kurze Dürre schadet weniger."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "dazu-fuehren",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Womit rechnen Sie, falls es weiterhin so trocken bleibt?"
+              },
+              "roleId": "landwirt",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das liegt vermutlich an der Hitze im letzten Sommer."
+                },
+                { "optionId": "o2", "text": "Dann wäre die Ernte besser gewesen." },
+                {
+                  "optionId": "o3",
+                  "text": "Das könnte dazu führen, dass wir Tiere verkaufen müssen."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Das hat wahrscheinlich damit zu tun, dass es viel geregnet hat."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks what he expects, so he names a possible effect.",
+                "fr": "Elle demande à quoi il s’attend, il donne donc une conséquence possible.",
+                "de": "Sie fragt, was er erwartet, also nennt er eine mögliche Folge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "welche-folgen",
+              "context": {
+                "roleId": "landwirt",
+                "text": "Der Sturm hat fast den ganzen Wald am Hang zerstört."
+              },
+              "roleId": "reporterin",
+              "options": [
+                { "optionId": "o1", "text": "Das ist ja schlimm. Welche Folgen könnte das haben?" },
+                { "optionId": "o2", "text": "Zum Glück ist dem Wald nichts passiert." },
+                { "optionId": "o3", "text": "Dann wäre der Sturm stärker gewesen." },
+                {
+                  "optionId": "o4",
+                  "text": "Das könnte dazu führen, dass es gestern gestürmt hat."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She reacts to the bad news and asks about the effects.",
+                "fr": "Elle réagit à la mauvaise nouvelle et demande les conséquences.",
+                "de": "Sie reagiert auf die schlechte Nachricht und fragt nach den Folgen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-duerre",
+              "wordId": "duerre",
+              "prompt": { "en": "drought (Dü…)", "fr": "sécheresse (Dü…)" },
+              "accepted": { "answers": ["die Dürre", "die Dürreperiode", "die Dürrezeit"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Dürre.",
+                "fr": "Nom féminin : die Dürre.",
+                "de": "Feminines Nomen: die Dürre."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ernteausfall",
+              "wordId": "ernteausfall",
+              "prompt": { "en": "crop failure (E…ausfall)", "fr": "perte de récolte (E…ausfall)" },
+              "accepted": { "answers": ["der Ernteausfall", "der Ertragsausfall"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Ausfall: der Ernteausfall.",
+                "fr": "Nom masculin, comme der Ausfall : der Ernteausfall.",
+                "de": "Maskulines Nomen wie der Ausfall: der Ernteausfall."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-grundwasser",
+              "wordId": "grundwasser",
+              "prompt": { "en": "groundwater", "fr": "eau souterraine (Gr…)" },
+              "accepted": { "answers": ["das Grundwasser"] },
+              "answerExplanation": {
+                "en": "Neuter noun, like das Wasser: das Grundwasser.",
+                "fr": "Nom neutre, comme das Wasser : das Grundwasser.",
+                "de": "Neutrales Nomen wie das Wasser: das Grundwasser."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-starkregen",
+              "wordId": "starkregen",
+              "prompt": {
+                "en": "very heavy rain (one word, Sta…)",
+                "fr": "pluie torrentielle (un seul mot, Sta…)"
+              },
+              "accepted": { "answers": ["der Starkregen"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Regen: der Starkregen.",
+                "fr": "Nom masculin, comme der Regen : der Starkregen.",
+                "de": "Maskulines Nomen wie der Regen: der Starkregen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-versickern",
+              "wordId": "versickern",
+              "prompt": {
+                "en": "to seep away (water in the ground, ver…)",
+                "fr": "s’infiltrer dans le sol (eau, ver…)"
+              },
+              "accepted": { "answers": ["versickern"] },
+              "answerExplanation": {
+                "en": "Verb with the prefix ver-: versickern.",
+                "fr": "Verbe avec le préfixe ver- : versickern.",
+                "de": "Verb mit der Vorsilbe ver-: versickern."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "liegt-an",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Warum stehen diese Wiesen so oft unter Wasser?"
+              },
+              "roleId": "landwirt",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "liegt" },
+                { "tokenId": "t3", "text": "vermutlich an" },
+                { "tokenId": "t4", "text": "der Nähe" },
+                { "tokenId": "t5", "text": "zum Fluss." },
+                { "tokenId": "t6", "text": "die Nähe" },
+                { "tokenId": "t7", "text": "kommt" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb is liegen an, with the dative: an der Nähe.",
+                "fr": "Le verbe est liegen an, avec le datif : an der Nähe.",
+                "de": "Das Verb ist liegen an, mit Dativ: an der Nähe."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "damit-zu-tun",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Weshalb sind so viele Fische im See gestorben?"
+              },
+              "roleId": "landwirt",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "wahrscheinlich damit" },
+                { "tokenId": "t4", "text": "zu tun," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "das Wasser" },
+                { "tokenId": "t7", "text": "zu warm war." },
+                { "tokenId": "t8", "text": "ist" },
+                { "tokenId": "t9", "text": "wahrscheinlich daran" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The phrase is etwas hat damit zu tun, with haben and damit.",
+                "fr": "L’expression est etwas hat damit zu tun, avec haben et damit.",
+                "de": "Die Wendung heißt etwas hat damit zu tun, mit haben und damit."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "wenn-geregnet",
+              "context": {
+                "roleId": "reporterin",
+                "text": "Ihre Kartoffeln sind im Boden vertrocknet. War das unvermeidlich?"
+              },
+              "roleId": "landwirt",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wenn es" },
+                { "tokenId": "t2", "text": "früher geregnet" },
+                { "tokenId": "t3", "text": "hätte," },
+                { "tokenId": "t4", "text": "hätten" },
+                { "tokenId": "t5", "text": "wir sie" },
+                { "tokenId": "t6", "text": "retten können." },
+                { "tokenId": "t7", "text": "wäre," },
+                { "tokenId": "t8", "text": "haben" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Regnen takes haben: geregnet hätte. The main clause is unreal too: hätten.",
+                "fr": "Regnen se construit avec haben : geregnet hätte. La principale est irréelle aussi : hätten.",
+                "de": "Regnen bildet das Perfekt mit haben: geregnet hätte. Auch der Hauptsatz ist irreal: hätten."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "dazu-fuehren",
+              "context": {
+                "roleId": "reporterin",
+                "text": "In den Bergen liegt immer weniger Schnee. Was bedeutet das für den Sommer?"
+              },
+              "roleId": "landwirt",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "könnte" },
+                { "tokenId": "t3", "text": "dazu" },
+                { "tokenId": "t4", "text": "führen," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "die Flüsse" },
+                { "tokenId": "t7", "text": "austrocknen." },
+                { "tokenId": "t8", "text": "damit" },
+                { "tokenId": "t9", "text": "trocknen aus." }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Führen goes with dazu; in the dass clause the separable verb stays together: austrocknen.",
+                "fr": "Führen va avec dazu ; dans la proposition avec dass, le verbe séparable reste entier : austrocknen.",
+                "de": "Zu führen gehört dazu; im dass-Satz bleibt das trennbare Verb zusammen: austrocknen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "reporterin",
+                  "before": "Herr Brandt, so große Hagelkörner gab es hier noch nie.",
+                  "translation": {
+                    "en": "Mr Brandt, there have never been such big hailstones here. What could be the reason for that?",
+                    "fr": "Monsieur Brandt, il n’y a jamais eu d’aussi gros grêlons ici. À quoi cela pourrait-il être dû ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "woran-liegen",
+                    "accepted": {
+                      "answers": [
+                        "Woran könnte das liegen",
+                        "Woran könnte es liegen",
+                        "Woran könnte dies liegen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the cause: Woran könnte das liegen?",
+                      "fr": "Elle demande la cause : Woran könnte das liegen?",
+                      "de": "Sie fragt nach der Ursache: Woran könnte das liegen?"
+                    }
+                  },
+                  "after": "? (könnte, liegen)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "landwirt",
+                  "before": "",
+                  "translation": {
+                    "en": "That’s presumably due to the hot, humid air of the last few days.",
+                    "fr": "C’est sans doute dû à l’air chaud et humide de ces derniers jours."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "liegt-an",
+                    "accepted": {
+                      "answers": [
+                        "Das liegt vermutlich an",
+                        "Es liegt vermutlich an",
+                        "Dies liegt vermutlich an",
+                        "Vermutlich liegt das an",
+                        "Vermutlich liegt es an",
+                        "Vermutlich liegt dies an"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He suggests a cause with liegen an + dative: an der Luft.",
+                      "fr": "Il suppose une cause avec liegen an + datif : an der Luft.",
+                      "de": "Er vermutet eine Ursache mit liegen an + Dativ: an der Luft."
+                    }
+                  },
+                  "after": "der heißen, feuchten Luft der letzten Tage. (liegen, vermutlich)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "reporterin",
+                  "before": "Was hat der Hagel auf Ihrem Hof angerichtet?",
+                  "translation": {
+                    "en": "What damage did the hail do on your farm?",
+                    "fr": "Quels dégâts la grêle a-t-elle causés dans votre ferme ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "landwirt",
+                  "before": "Der Weizen liegt am Boden, und zwei Dächer sind beschädigt.",
+                  "translation": {
+                    "en": "The wheat is flat on the ground, and two roofs are damaged.",
+                    "fr": "Le blé est couché par terre et deux toits sont endommagés."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "reporterin",
+                  "before": "Der Weizen ist also verloren.",
+                  "translation": {
+                    "en": "So the wheat is lost. What consequences could that have?",
+                    "fr": "Le blé est donc perdu. Quelles conséquences cela pourrait-il avoir ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "welche-folgen",
+                    "accepted": {
+                      "answers": [
+                        "Welche Folgen könnte das haben",
+                        "Welche Folgen könnte es haben",
+                        "Welche Folgen könnte dies haben"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about the effects: Welche Folgen könnte das haben?",
+                      "fr": "Elle demande les conséquences : Welche Folgen könnte das haben?",
+                      "de": "Sie fragt nach der Wirkung: Welche Folgen könnte das haben?"
+                    }
+                  },
+                  "after": "? (welche, Folgen, könnte, haben)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "landwirt",
+                  "before": "Uns fehlt dann das Mehl für den Hofladen, und wir verlieren Kunden.",
+                  "translation": {
+                    "en": "We’ll then be short of flour for the farm shop, and we’ll lose customers.",
+                    "fr": "Il nous manquera alors la farine pour la boutique de la ferme et nous perdrons des clients."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "reporterin",
+                  "before": "Und wenn das Unwetter an Ihrem Hof vorbeigezogen wäre?",
+                  "translation": {
+                    "en": "And if the storm had passed your farm by?",
+                    "fr": "Et si la tempête était passée à côté de votre ferme ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "landwirt",
+                  "before": "",
+                  "translation": {
+                    "en": "Then the harvest would have been better.",
+                    "fr": "Alors, la récolte aurait été meilleure."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "dann-ernte",
+                    "accepted": {
+                      "answers": [
+                        "Dann wäre die Ernte besser gewesen",
+                        "Die Ernte wäre dann besser gewesen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "An imagined result in the past: wäre … gewesen.",
+                      "fr": "Un résultat imaginé dans le passé : wäre … gewesen.",
+                      "de": "Ein vorgestelltes Ergebnis in der Vergangenheit: wäre … gewesen."
+                    }
+                  },
+                  "after": ". (dann, die Ernte, besser, sein)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "reporterin",
+                  "before": "Im Frühjahr war es außerdem sehr trocken. Hat das auch geschadet?",
+                  "translation": {
+                    "en": "It was also very dry in spring. Did that do harm too?",
+                    "fr": "En plus, le printemps a été très sec. Est-ce que cela a aussi fait des dégâts ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "landwirt",
+                  "before": "Ja, sicher.",
+                  "translation": {
+                    "en": "Yes, certainly. If it had rained earlier, the wheat would have had stronger stalks.",
+                    "fr": "Oui, certainement. S’il avait plu plus tôt, le blé aurait eu des tiges plus solides."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "wenn-geregnet",
+                    "accepted": {
+                      "answers": [
+                        "Wenn es früher geregnet hätte",
+                        "Hätte es früher geregnet",
+                        "Falls es früher geregnet hätte"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "An unreal condition in the past: Wenn es früher geregnet hätte.",
+                      "fr": "Une condition irréelle dans le passé : Wenn es früher geregnet hätte.",
+                      "de": "Eine irreale Bedingung in der Vergangenheit: Wenn es früher geregnet hätte."
+                    }
+                  },
+                  "after": ", hätte der Weizen stärkere Halme gehabt. (es, früher, regnen)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "reporterin",
+                  "before": "Vielen Dank für das Gespräch, Herr Brandt.",
+                  "translation": {
+                    "en": "Thank you very much for talking to us, Mr Brandt.",
+                    "fr": "Merci beaucoup pour cet entretien, monsieur Brandt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "landwirt",
+                  "before": "Gern. Hoffen wir auf ruhigeres Wetter!",
+                  "translation": {
+                    "en": "You’re welcome. Let’s hope for calmer weather!",
+                    "fr": "Avec plaisir. Espérons un temps plus calme !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

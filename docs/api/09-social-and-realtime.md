@@ -1437,8 +1437,8 @@ each one shows, and what they share.
 | eva | Europe/Berlin | French A1 complete, "Start A2" |
 | felix | UTC | no French; English course with no level (lands on onboarding step 2) |
 
-Every level has **12 ready lessons** in `content/`, and `SMALLEST_LEVEL = 12` says so; a unit
-spec holds French A1 to it. A level is complete once every lesson is attempted and 80% pass,
+The profiles are written for a level of **at least 12 ready lessons**, `SMALLEST_LEVEL = 12`; a unit
+spec holds French A1 to it, which has 120. A level is complete once every lesson is attempted and 80% pass,
 and a failed lesson is offered again first. So every French profile but eva's finishes
 **fewer than 12 lessons in all**, past days and today (anna 3, ben 11, chloe 10, david 6): a
 lesson stays untried, so the level is never complete, and today's fixed scores land on lessons

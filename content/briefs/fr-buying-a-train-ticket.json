@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-buying-a-train-ticket",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Acheter un billet de train",
+  "objective": {
+    "en": "Buy a ticket at the counter: say where and when you are going, choose a single or a return, ask for the price and the platform.",
+    "fr": "Acheter un billet au guichet : dire sa destination, le jour et l’heure, choisir un aller simple ou un aller-retour, demander le prix et le quai.",
+    "de": "Am Schalter eine Fahrkarte kaufen: Ziel, Tag und Uhrzeit nennen, einfache Fahrt oder Hin- und Rückfahrt wählen, nach Preis und Bahnsteig fragen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:25:55.876Z",
+    "inputHashes": { "outline": "f8e1af1cbaf3b10a8698de903134b01d7719daf64598c7b0dcbf793e435de80c" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A traveller buys a train ticket at the station; the clerk serves her at the counter.",
+    "fr": "Une voyageuse achète un billet de train à la gare ; l’employé la sert au guichet.",
+    "de": "Eine Reisende kauft am Bahnhof eine Fahrkarte; der Angestellte bedient sie am Schalter."
+  },
+  "coverageNotes": {
+    "en": "Destination (Je voudrais un billet pour), day and time (Vous partez quand ?, Je pars), type of ticket (Aller simple ou aller-retour ?, Un aller-retour, s’il vous plaît.), price (Ça coûte combien ?) and platform (Le train part de quel quai ?). The station nouns come from the lesson before, so there is no separate word list.",
+    "fr": "La destination (Je voudrais un billet pour), le jour et l’heure (Vous partez quand ?, Je pars), le type de billet (Aller simple ou aller-retour ?, Un aller-retour, s’il vous plaît.), le prix (Ça coûte combien ?) et le quai (Le train part de quel quai ?). Les noms de la gare viennent d’une leçon précédente : il n’y a donc pas de liste de mots.",
+    "de": "Ziel (Je voudrais un billet pour), Tag und Uhrzeit (Vous partez quand ?, Je pars), Art der Fahrkarte (Aller simple ou aller-retour ?, Un aller-retour, s’il vous plaît.), Preis (Ça coûte combien ?) und Bahnsteig (Le train part de quel quai ?). Die Nomen zum Bahnhof stammen aus einer früheren Lektion, deshalb gibt es keine eigene Wortliste."
+  },
+  "prerequisites": [
+    {
+      "en": "Station words: le billet, l’aller simple, l’aller-retour, le quai.",
+      "fr": "Les mots de la gare : le billet, l’aller simple, l’aller-retour, le quai.",
+      "de": "Wörter zum Bahnhof: le billet, l’aller simple, l’aller-retour, le quai."
+    },
+    {
+      "en": "The verb partir in the present, the days and the time.",
+      "fr": "Le verbe partir au présent, les jours et l’heure.",
+      "de": "Das Verb partir im Präsens, die Wochentage und die Uhrzeit."
+    }
+  ],
+  "roles": [
+    {
+      "id": "employe",
+      "label": "l’employé",
+      "translation": { "en": "the ticket clerk", "de": "der Angestellte am Schalter" }
+    },
+    {
+      "id": "voyageuse",
+      "label": "la voyageuse",
+      "translation": { "en": "the traveller", "de": "die Reisende" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "billet-pour",
+      "text": "Je voudrais un billet pour",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like a ticket to"],
+        "de": ["Ich möchte eine Fahrkarte nach"]
+      },
+      "explanation": {
+        "en": "The polite way to ask for a ticket: add the name of the town after pour.",
+        "fr": "La façon polie de demander un billet : ajoute le nom de la ville après pour.",
+        "de": "So bittest du höflich um eine Fahrkarte: Nach pour kommt der Name der Stadt."
+      },
+      "example": {
+        "text": "Bonjour. Je voudrais un billet pour Lyon, s’il vous plaît.",
+        "translation": {
+          "en": "Hello. I would like a ticket to Lyon, please.",
+          "de": "Guten Tag. Ich möchte eine Fahrkarte nach Lyon, bitte."
+        }
+      }
+    },
+    {
+      "id": "partez-quand",
+      "text": "Vous partez quand ?",
+      "openEnd": false,
+      "translations": { "en": ["When are you leaving?"], "de": ["Wann fahren Sie?"] },
+      "explanation": {
+        "en": "The clerk’s polite question about the day and time of your journey (vous).",
+        "fr": "La question polie de l’employé sur le jour et l’heure du voyage (vous).",
+        "de": "Die höfliche Frage des Angestellten nach Tag und Uhrzeit der Reise (vous)."
+      },
+      "example": {
+        "text": "D’accord, un billet pour Nice. Vous partez quand ?",
+        "translation": {
+          "en": "All right, a ticket to Nice. When are you leaving?",
+          "de": "In Ordnung, eine Fahrkarte nach Nizza. Wann fahren Sie?"
+        }
+      }
+    },
+    {
+      "id": "je-pars",
+      "text": "Je pars",
+      "openEnd": true,
+      "translations": { "en": ["I’m leaving"], "de": ["Ich fahre"] },
+      "explanation": {
+        "en": "Says when you are travelling: Je pars + the day + à + the time.",
+        "fr": "Pour dire quand tu voyages : Je pars + le jour + à + l’heure.",
+        "de": "So sagst du, wann du reist: Je pars + Tag + à + Uhrzeit."
+      },
+      "example": {
+        "text": "Je pars lundi, à huit heures.",
+        "translation": {
+          "en": "I’m leaving on Monday, at eight o’clock.",
+          "de": "Ich fahre am Montag um acht Uhr."
+        }
+      }
+    },
+    {
+      "id": "simple-ou-retour",
+      "text": "Aller simple ou aller-retour ?",
+      "openEnd": false,
+      "translations": { "en": ["Single or return?"], "de": ["Einfach oder hin und zurück?"] },
+      "explanation": {
+        "en": "The clerk’s short question about the type of ticket: one way, or there and back.",
+        "fr": "La question courte de l’employé sur le type de billet : aller seulement, ou aller et retour.",
+        "de": "Die kurze Frage des Angestellten nach der Art der Fahrkarte: nur hin oder hin und zurück."
+      },
+      "example": {
+        "text": "Un billet pour Lille, très bien. Aller simple ou aller-retour ?",
+        "translation": {
+          "en": "A ticket to Lille, very good. Single or return?",
+          "de": "Eine Fahrkarte nach Lille, sehr gern. Einfach oder hin und zurück?"
+        }
+      }
+    },
+    {
+      "id": "aller-retour",
+      "text": "Un aller-retour, s’il vous plaît.",
+      "openEnd": false,
+      "translations": { "en": ["A return ticket, please."], "de": ["Hin und zurück, bitte."] },
+      "explanation": {
+        "en": "Chooses a ticket there and back. For one way, say: Un aller simple, s’il vous plaît.",
+        "fr": "Pour choisir un billet aller et retour. Pour l’aller seulement, dis : Un aller simple, s’il vous plaît.",
+        "de": "So wählst du Hin- und Rückfahrt. Nur für die Hinfahrt sagst du: Un aller simple, s’il vous plaît."
+      },
+      "example": {
+        "text": "Un aller-retour, s’il vous plaît. Le retour, c’est dimanche.",
+        "translation": {
+          "en": "A return ticket, please. The return is on Sunday.",
+          "de": "Hin und zurück, bitte. Die Rückfahrt ist am Sonntag."
+        }
+      }
+    },
+    {
+      "id": "combien",
+      "text": "Ça coûte combien ?",
+      "openEnd": false,
+      "translations": { "en": ["How much does it cost?"], "de": ["Wie viel kostet das?"] },
+      "explanation": {
+        "en": "Asks for the price. You can also say: C’est combien ?",
+        "fr": "Pour demander le prix. Tu peux aussi dire : C’est combien ?",
+        "de": "So fragst du nach dem Preis. Du kannst auch sagen: C’est combien ?"
+      },
+      "example": {
+        "text": "Un aller simple pour Nantes, ça coûte combien ?",
+        "translation": {
+          "en": "How much does a single to Nantes cost?",
+          "de": "Wie viel kostet eine einfache Fahrt nach Nantes?"
+        }
+      }
+    },
+    {
+      "id": "quel-quai",
+      "text": "Le train part de quel quai ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Which platform does the train leave from?"],
+        "de": ["Von welchem Bahnsteig fährt der Zug ab?"]
+      },
+      "explanation": {
+        "en": "Asks where to catch your train. The answer can be: Du quai numéro trois.",
+        "fr": "Pour demander où prendre ton train. La réponse peut être : Du quai numéro trois.",
+        "de": "So fragst du, wo dein Zug abfährt. Die Antwort kann sein: Du quai numéro trois."
+      },
+      "example": {
+        "text": "Excusez-moi, le train part de quel quai ?",
+        "translation": {
+          "en": "Excuse me, which platform does the train leave from?",
+          "de": "Entschuldigung, von welchem Bahnsteig fährt der Zug ab?"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

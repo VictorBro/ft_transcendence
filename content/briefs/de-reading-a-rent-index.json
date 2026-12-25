@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-rent-index",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Mietspiegel lesen",
+  "objective": {
+    "en": "Read a city’s rent index and work out the local reference rent for a flat, with its additions and deductions, in order to check a rent increase.",
+    "fr": "Lire la grille des loyers d’une ville et déterminer le loyer de référence local d’un logement, avec majorations et décotes, pour vérifier une hausse de loyer.",
+    "de": "Den Mietspiegel einer Stadt lesen und für eine Wohnung die ortsübliche Vergleichsmiete mit Zu- und Abschlägen bestimmen, um eine Mieterhöhung zu prüfen."
+  },
+  "estimatedMinutes": 12,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:06:29.801Z",
+    "inputHashes": { "outline": "224c0f3ccb5085cb9ba161baa8a934002ab375b09f9c4ce3c850df845729e5fa" }
+  },
+  "kind": "reading",
+  "theme": "house_and_home",
+  "genre": "other",
+  "situation": {
+    "en": "The city of Brünsberg explains its new rent index to tenants and landlords. A tenant who has received a rent increase uses it to check the amount.",
+    "fr": "La ville de Brünsberg explique sa nouvelle grille des loyers aux locataires et aux propriétaires. Une locataire qui a reçu une hausse de loyer s’en sert pour vérifier le montant.",
+    "de": "Die Stadt Brünsberg erläutert Mietern und Vermietern ihren neuen Mietspiegel. Eine Mieterin, die eine Mieterhöhung erhalten hat, prüft damit den Betrag."
+  },
+  "readerTask": {
+    "en": "Find the base value by year of construction, apply the additions and deductions for location and fittings, and decide whether a rent increase is permissible.",
+    "fr": "Trouver la valeur de base selon l’année de construction, appliquer les majorations et décotes liées à la situation et à l’équipement, et juger si une hausse de loyer est admissible.",
+    "de": "Den Basiswert nach Baujahr finden, Zu- und Abschläge für Wohnlage und Ausstattung anwenden und beurteilen, ob eine Mieterhöhung zulässig ist."
+  },
+  "keywords": [
+    {
+      "id": "vergleichsmiete",
+      "term": "die ortsübliche Vergleichsmiete",
+      "translations": {
+        "en": ["the local reference rent", "the local comparative rent"],
+        "fr": ["le loyer de référence local", "le loyer comparatif local"]
+      },
+      "explanation": {
+        "en": "The rent usually paid locally for comparable flats. A landlord can use it to justify a rent increase.",
+        "fr": "Le loyer habituellement payé sur place pour des logements comparables. Un propriétaire peut s’en servir pour justifier une hausse.",
+        "de": "Die Miete, die am Ort für vergleichbare Wohnungen üblicherweise gezahlt wird. Vermieter können damit eine Mieterhöhung begründen."
+      }
+    },
+    {
+      "id": "wohnlage",
+      "term": "die Wohnlage",
+      "translations": { "en": ["the residential location"], "fr": ["la situation du logement"] },
+      "explanation": {
+        "en": "The quality of the area a flat is in: einfach, mittel or gut in this rent index.",
+        "fr": "La qualité du secteur où se trouve le logement : einfach, mittel ou gut dans cette grille.",
+        "de": "Die Qualität der Gegend, in der eine Wohnung liegt: in diesem Mietspiegel einfach, mittel oder gut."
+      }
+    },
+    {
+      "id": "abschlag",
+      "term": "der Abschlag",
+      "translations": {
+        "en": ["the deduction", "the reduction"],
+        "fr": ["la décote", "l’abattement"]
+      },
+      "explanation": {
+        "en": "An amount taken off a base value, for example for a poor location. The opposite is der Zuschlag.",
+        "fr": "Un montant retiré d’une valeur de base, par exemple pour une situation peu favorable. Le contraire est der Zuschlag.",
+        "de": "Ein Betrag, der von einem Grundwert abgezogen wird, etwa wegen einer einfachen Lage. Das Gegenteil ist der Zuschlag."
+      }
+    },
+    {
+      "id": "spanne",
+      "term": "die Spanne",
+      "translations": { "en": ["the range"], "fr": ["la fourchette"] },
+      "explanation": {
+        "en": "The distance between a lowest and a highest value: eine Spanne von 8 bis 10 Euro.",
+        "fr": "L’écart entre une valeur minimale et une valeur maximale : eine Spanne von 8 bis 10 Euro.",
+        "de": "Der Bereich zwischen einem niedrigsten und einem höchsten Wert: eine Spanne von 8 bis 10 Euro."
+      }
+    },
+    {
+      "id": "kappungsgrenze",
+      "term": "die Kappungsgrenze",
+      "translations": {
+        "en": ["the cap on rent increases"],
+        "fr": ["le plafond des hausses de loyer"]
+      },
+      "explanation": {
+        "en": "The legal limit on how many per cent a rent may rise within three years. From kappen, to cut off.",
+        "fr": "La limite légale, en pourcentage, de la hausse d’un loyer sur trois ans. De kappen, couper.",
+        "de": "Die gesetzliche Grenze, um wie viel Prozent eine Miete innerhalb von drei Jahren steigen darf. Von kappen, also abschneiden."
+      }
+    },
+    {
+      "id": "massgeblich",
+      "term": "maßgeblich",
+      "translations": { "en": ["decisive", "determining"], "fr": ["déterminant", "décisif"] },
+      "explanation": {
+        "en": "Formal: this is what counts for a decision or a calculation.",
+        "fr": "Registre soutenu : c’est ce qui compte pour une décision ou un calcul.",
+        "de": "Formell: Das ist es, was für eine Entscheidung oder Berechnung zählt."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 467,
+      "contents": {
+        "en": "Brünsberg’s rent index: its purpose, net rents without running costs, then four steps (base value by year of construction and floor area, location, fittings, calculation with a range), a worked example for Ms Aydin, and the further conditions for a rent increase: 15 months unchanged, cap of 15 per cent, time to consent.",
+        "fr": "La grille des loyers de Brünsberg : son but, des loyers hors charges, puis quatre étapes (valeur de base selon l’année de construction et la surface, situation, équipement, calcul avec fourchette), un exemple pour Mme Aydin et les autres conditions d’une hausse : 15 mois sans changement, plafond de 15 %, délai pour accepter.",
+        "de": "Der Mietspiegel von Brünsberg: Zweck, Nettokaltmieten ohne Betriebskosten, dann vier Schritte (Basiswert nach Baujahr und Wohnfläche, Wohnlage, Ausstattung, Berechnung mit Spanne), ein Beispiel für Frau Aydin und die weiteren Voraussetzungen einer Mieterhöhung: 15 Monate unverändert, Kappungsgrenze von 15 Prozent, Frist für die Zustimmung."
+      }
+    },
+    "exam": {
+      "targetWords": 223,
+      "contents": {
+        "en": "The short version of a simple rent index from another town, Ellershagen: its limited weight in court, starting values by year of construction with an exception for gutted buildings, additions and deductions in euros with an upper limit, and advice on rent increases.",
+        "fr": "La version courte d’une grille simple d’une autre ville, Ellershagen : son poids limité au tribunal, des valeurs de départ selon l’année de construction avec une exception pour les immeubles entièrement refaits, des majorations plafonnées et des décotes en euros, et des conseils en cas de hausse.",
+        "de": "Die Kurzfassung eines einfachen Mietspiegels aus einer anderen Stadt, Ellershagen: sein begrenztes Gewicht vor Gericht, Ausgangswerte nach Baujahr mit einer Ausnahme für entkernte Gebäude, Zuschläge mit Obergrenze und Abschläge in Euro sowie Hinweise zur Mieterhöhung."
+      }
+    }
+  },
+  "skim": { "focus": "purpose" },
+  "detailQuestions": [
+    {
+      "id": "q-year",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "Whether modernisation changes the construction period",
+        "fr": "L’effet d’une modernisation sur la catégorie d’année de construction",
+        "de": "Ob eine Modernisierung die Baujahresklasse ändert"
+      }
+    },
+    {
+      "id": "q-kitchen",
+      "type": "reading_choice",
+      "focus": {
+        "en": "Why the fitted kitchen does not count in the example",
+        "fr": "Pourquoi la cuisine équipée ne compte pas dans l’exemple",
+        "de": "Warum die Einbauküche im Beispiel nicht zählt"
+      }
+    },
+    {
+      "id": "q-calc",
+      "type": "reading_choice",
+      "focus": {
+        "en": "Working out the mean value for another flat",
+        "fr": "Le calcul de la valeur moyenne pour un autre logement",
+        "de": "Die Berechnung des Mittelwerts für eine andere Wohnung"
+      }
+    },
+    {
+      "id": "q-cap",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The highest permissible rent, given the reference rent and the cap",
+        "fr": "Le loyer maximal admissible, selon le loyer de référence et le plafond",
+        "de": "Die höchste zulässige Miete nach Vergleichsmiete und Kappungsgrenze"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

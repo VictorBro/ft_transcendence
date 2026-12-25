@@ -417,8 +417,8 @@ seed and every authored file under `content/`:
 |---|---|
 | `content/items/` | The question bank: one `QuestionBank` row per authored question, matched on `sourceId` |
 | `content/outlines/` | One `Lesson` row per entry, 3,990 in all, with its position |
-| `content/briefs/` | The brief of each written lesson, 216 today |
-| `content/lessons/` | The content file of each written lesson that is not vocabulary, 108 today |
+| `content/briefs/` | The brief of each lesson, 3,990 today |
+| `content/lessons/` | The content file of each lesson that is not vocabulary, 2,052 today |
 
 The image only **carries** them. Nothing in it writes or generates content: the
 `migrate` service of `compose.deploy.yml` (locally, `make migrate` then `make seed`) runs
@@ -468,7 +468,7 @@ flowchart TB
 
 Each engine gets two e2e jobs, each with its own stack: the specs that play
 lessons, and every other spec. Chromium has a third, `content`, which plays
-every French A1 lesson, and WebKit's `rest` is cut in two. The monitoring check and the API restart run once, in the Chromium
+up to 12 French A1 lessons of each kind, and WebKit's `rest` is cut in two. The monitoring check and the API restart run once, in the Chromium
 `rest` job, after its suite. The gate job carries the required check.
 
 Two of those checks are **subject rejection criteria**, which is why they run

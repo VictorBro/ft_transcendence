@@ -1,0 +1,1491 @@
+{
+  "schemaVersion": 2,
+  "id": "en-booking-a-hotel-room-by-phone",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Booking a hotel room by phone",
+  "objective": {
+    "en": "Book a hotel room by phone, make polite requests and check details such as the price, the name and the check-in time.",
+    "fr": "Réserver une chambre d’hôtel par téléphone, faire des demandes polies et vérifier des détails comme le prix, le nom et l’heure d’arrivée.",
+    "de": "Ein Hotelzimmer telefonisch buchen, höfliche Bitten äußern und Details wie Preis, Name und Check-in-Zeit klären."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:16:25.732Z",
+    "inputHashes": {
+      "outline": "873142e66c91c6aeb767670a2977cabbfad8842a5c29d848992b633dfd4f79d6",
+      "brief": "7914ff5ef323d34c02ccfb0ad0b0424b7c63e9e56479478d313ae55bec8fc912"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["sea-view", "cot", "expiry-date"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["double-room", "like-to-book", "spelling", "possible", "breakfast", "confirm"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "receptionist",
+                  "text": "Good morning, Harbour Hotel. How can I help?",
+                  "translation": {
+                    "fr": "Bonjour, hôtel Harbour. Que puis-je faire pour vous ?",
+                    "de": "Guten Morgen, Hotel Harbour. Wie kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "On the phone, the hotel gives its name first.",
+                    "fr": "Au téléphone, l’hôtel donne d’abord son nom.",
+                    "de": "Am Telefon nennt das Hotel zuerst seinen Namen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "caller",
+                  "text": "Good morning. Do you have a double room on the 14th?",
+                  "translation": {
+                    "fr": "Bonjour. Avez-vous une chambre double le 14 ?",
+                    "de": "Guten Morgen. Haben Sie am 14. ein Doppelzimmer?"
+                  },
+                  "note": {
+                    "en": "Use on before a date: on the 14th.",
+                    "fr": "On met on devant une date : on the 14th.",
+                    "de": "Vor einem Datum steht on: on the 14th."
+                  },
+                  "expressionIds": ["double-room"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "receptionist",
+                  "text": "The 14th of May? Yes, we have one left, at £95 a night.",
+                  "translation": {
+                    "fr": "Le 14 mai ? Oui, il nous en reste une, à 95 livres la nuit.",
+                    "de": "Am 14. Mai? Ja, wir haben noch eins, für 95 Pfund pro Nacht."
+                  },
+                  "note": {
+                    "en": "We have one left means that one room is still free.",
+                    "fr": "We have one left veut dire qu’une chambre est encore libre.",
+                    "de": "We have one left bedeutet, dass noch ein Zimmer frei ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "caller",
+                  "text": "Does that include breakfast?",
+                  "translation": {
+                    "fr": "Est-ce que le petit-déjeuner est compris ?",
+                    "de": "Ist das Frühstück inbegriffen?"
+                  },
+                  "note": {
+                    "en": "That is the price: £95 a night.",
+                    "fr": "That désigne le prix : 95 livres la nuit.",
+                    "de": "That ist der Preis: 95 Pfund pro Nacht."
+                  },
+                  "expressionIds": ["breakfast"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "receptionist",
+                  "text": "Yes, it does. We serve it until ten.",
+                  "translation": {
+                    "fr": "Oui. Nous le servons jusqu’à dix heures.",
+                    "de": "Ja. Wir servieren es bis zehn Uhr."
+                  },
+                  "note": {
+                    "en": "Yes, it does is the short answer to Does that …?",
+                    "fr": "Yes, it does est la réponse courte à Does that … ?",
+                    "de": "Yes, it does ist die Kurzantwort auf Does that …?"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "caller",
+                  "text": "Great. I’d like to book it for two nights, please. My name’s Daniel Kowalczyk.",
+                  "translation": {
+                    "fr": "Parfait. Je voudrais la réserver pour deux nuits, s’il vous plaît. Je m’appelle Daniel Kowalczyk.",
+                    "de": "Sehr gut. Ich möchte es für zwei Nächte buchen, bitte. Mein Name ist Daniel Kowalczyk."
+                  },
+                  "note": {
+                    "en": "Use for with the length of the stay: for two nights.",
+                    "fr": "On met for devant la durée du séjour : for two nights.",
+                    "de": "Vor der Dauer des Aufenthalts steht for: for two nights."
+                  },
+                  "expressionIds": ["like-to-book"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "receptionist",
+                  "text": "Thank you. Would you mind spelling that?",
+                  "translation": {
+                    "fr": "Merci. Cela vous dérangerait de l’épeler ?",
+                    "de": "Danke. Würde es Ihnen etwas ausmachen, das zu buchstabieren?"
+                  },
+                  "note": {
+                    "en": "After Would you mind, the verb ends in -ing: spelling.",
+                    "fr": "Après Would you mind, le verbe se termine en -ing : spelling.",
+                    "de": "Nach Would you mind endet das Verb auf -ing: spelling."
+                  },
+                  "expressionIds": ["spelling"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "caller",
+                  "text": "Not at all. It’s K-O-W-A-L-C-Z-Y-K.",
+                  "translation": {
+                    "fr": "Pas du tout. C’est K-O-W-A-L-C-Z-Y-K.",
+                    "de": "Überhaupt nicht. K-O-W-A-L-C-Z-Y-K."
+                  },
+                  "note": {
+                    "en": "Not at all means that he is happy to do it.",
+                    "fr": "Not at all veut dire qu’il le fait volontiers.",
+                    "de": "Not at all bedeutet, dass er es gern macht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "receptionist",
+                  "text": "Thank you, Mr Kowalczyk. Is there anything else?",
+                  "translation": {
+                    "fr": "Merci, monsieur Kowalczyk. Vous désirez autre chose ?",
+                    "de": "Danke, Herr Kowalczyk. Kann ich sonst noch etwas für Sie tun?"
+                  },
+                  "note": {
+                    "en": "A good moment to ask for something special.",
+                    "fr": "C’est le bon moment pour demander quelque chose de particulier.",
+                    "de": "Ein guter Moment, um eine besondere Bitte zu äußern."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "caller",
+                  "text": "Yes. Would it be possible to check in early? Our train gets in at eleven.",
+                  "translation": {
+                    "fr": "Oui. Serait-il possible de prendre la chambre plus tôt ? Notre train arrive à onze heures.",
+                    "de": "Ja. Wäre es möglich, früher einzuchecken? Unser Zug kommt um elf an."
+                  },
+                  "note": {
+                    "en": "He gives a reason, which makes the request easier to accept.",
+                    "fr": "Il donne une raison : sa demande est plus facile à accepter.",
+                    "de": "Er nennt einen Grund, so lässt sich die Bitte leichter annehmen."
+                  },
+                  "expressionIds": ["possible"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "receptionist",
+                  "text": "That should be fine. I’ll make a note of it.",
+                  "translation": {
+                    "fr": "Cela ne devrait pas poser de problème. Je le note.",
+                    "de": "Das sollte kein Problem sein. Ich notiere es mir."
+                  },
+                  "note": {
+                    "en": "That should be fine means probably yes.",
+                    "fr": "That should be fine veut dire probablement oui.",
+                    "de": "That should be fine bedeutet wahrscheinlich ja."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "caller",
+                  "text": "Perfect. Could you confirm that by email?",
+                  "translation": {
+                    "fr": "Parfait. Pourriez-vous me le confirmer par e-mail ?",
+                    "de": "Perfekt. Könnten Sie das per E-Mail bestätigen?"
+                  },
+                  "note": {
+                    "en": "He wants the details in writing.",
+                    "fr": "Il veut avoir les détails par écrit.",
+                    "de": "Er möchte die Details schriftlich haben."
+                  },
+                  "expressionIds": ["confirm"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "receptionist",
+                  "text": "Certainly. Just text us your email address.",
+                  "translation": {
+                    "fr": "Bien sûr. Envoyez-nous simplement votre adresse e-mail par SMS.",
+                    "de": "Natürlich. Schicken Sie uns einfach Ihre E-Mail-Adresse per SMS."
+                  },
+                  "note": {
+                    "en": "Certainly is a polite, professional yes.",
+                    "fr": "Certainly est un oui poli et professionnel.",
+                    "de": "Certainly ist ein höfliches, professionelles Ja."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "caller",
+                  "text": "I will. Thank you very much. Goodbye.",
+                  "translation": {
+                    "fr": "D’accord. Merci beaucoup. Au revoir.",
+                    "de": "Das mache ich. Vielen Dank. Auf Wiederhören."
+                  },
+                  "note": {
+                    "en": "I will is short for I will text you the address.",
+                    "fr": "I will est la forme courte de I will text you the address.",
+                    "de": "I will ist kurz für I will text you the address."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "double-room",
+                  "answerExplanation": {
+                    "en": "Asks if a room for two is free.",
+                    "fr": "Pour demander si une chambre pour deux est libre.",
+                    "de": "Fragt, ob ein Zimmer für zwei frei ist."
+                  }
+                },
+                {
+                  "id": "like-to-book",
+                  "answerExplanation": {
+                    "en": "I’d like to + verb says politely what you want to do.",
+                    "fr": "I’d like to + verbe dit poliment ce que tu veux faire.",
+                    "de": "I’d like to + Verb sagt höflich, was du tun möchtest."
+                  }
+                },
+                {
+                  "id": "spelling",
+                  "answerExplanation": {
+                    "en": "To spell is to say a word letter by letter.",
+                    "fr": "To spell, c’est dire un mot lettre par lettre.",
+                    "de": "To spell heißt, ein Wort Buchstabe für Buchstabe zu sagen."
+                  }
+                },
+                {
+                  "id": "possible",
+                  "answerExplanation": {
+                    "en": "A polite way to ask for something special.",
+                    "fr": "Une façon polie de demander quelque chose de particulier.",
+                    "de": "Eine höfliche Art, um etwas Besonderes zu bitten."
+                  }
+                },
+                {
+                  "id": "breakfast",
+                  "answerExplanation": {
+                    "en": "Checks what you get for the price.",
+                    "fr": "Pour vérifier ce que le prix comprend.",
+                    "de": "Klärt, was im Preis enthalten ist."
+                  }
+                },
+                {
+                  "id": "confirm",
+                  "answerExplanation": {
+                    "en": "Asks politely for the details in writing.",
+                    "fr": "Pour demander poliment les détails par écrit.",
+                    "de": "Bittet höflich um die Details in schriftlicher Form."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "sea-view",
+                  "answerExplanation": {
+                    "en": "With a sea view, you can see the sea from your room.",
+                    "fr": "Avec a sea view, tu vois la mer depuis ta chambre.",
+                    "de": "Mit a sea view siehst du von deinem Zimmer aus das Meer."
+                  }
+                },
+                {
+                  "id": "cot",
+                  "answerExplanation": {
+                    "en": "A cot is a small bed for a baby.",
+                    "fr": "A cot est un petit lit pour un bébé.",
+                    "de": "A cot ist ein kleines Bett für ein Baby."
+                  }
+                },
+                {
+                  "id": "expiry-date",
+                  "answerExplanation": {
+                    "en": "The expiry date is printed on a bank card.",
+                    "fr": "The expiry date est inscrite sur une carte bancaire.",
+                    "de": "The expiry date steht auf einer Bankkarte."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "double-room",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Good evening, Park Hotel. How can I help?"
+              },
+              "roleId": "caller",
+              "before": "Good evening.",
+              "after": "with a sea view for Saturday?",
+              "choiceExpressionIds": ["like-to-book", "double-room", "possible", "spelling"],
+              "answerExplanation": {
+                "en": "With a sea view describes a room, so the gap needs a double room.",
+                "fr": "With a sea view décrit une chambre : il faut donc a double room.",
+                "de": "With a sea view beschreibt ein Zimmer, also braucht die Lücke a double room."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "like-to-book",
+              "context": {
+                "roleId": "receptionist",
+                "text": "We have a room free on the 20th, for £70."
+              },
+              "roleId": "caller",
+              "before": "Perfect.",
+              "after": "it, please.",
+              "choiceExpressionIds": ["possible", "breakfast", "like-to-book", "double-room"],
+              "answerExplanation": {
+                "en": "It is the room: he wants to book it.",
+                "fr": "It désigne la chambre : il veut la réserver.",
+                "de": "It ist das Zimmer: Er möchte es buchen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "spelling",
+              "context": { "roleId": "caller", "text": "The name is Brian Keogh." },
+              "roleId": "receptionist",
+              "before": "Sorry, I’m not sure how to write it.",
+              "after": "",
+              "choiceExpressionIds": ["spelling", "double-room", "breakfast", "possible"],
+              "answerExplanation": {
+                "en": "She needs the letters of the name, so she asks him to spell it.",
+                "fr": "Elle a besoin des lettres du nom, donc elle lui demande de l’épeler.",
+                "de": "Sie braucht die Buchstaben des Namens, also bittet sie ihn, ihn zu buchstabieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "possible",
+              "context": { "roleId": "receptionist", "text": "Check-in is from three o’clock." },
+              "roleId": "caller",
+              "before": "",
+              "after": "leave our bags with you before that?",
+              "choiceExpressionIds": ["double-room", "confirm", "like-to-book", "possible"],
+              "answerExplanation": {
+                "en": "Would it be possible to is followed by a verb in the base form: leave.",
+                "fr": "Would it be possible to est suivi de la base verbale : leave.",
+                "de": "Nach Would it be possible to steht die Grundform des Verbs: leave."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "breakfast",
+              "context": { "roleId": "receptionist", "text": "The room is £90 a night." },
+              "roleId": "caller",
+              "before": "I see.",
+              "after": "We’d like to eat at the hotel in the morning.",
+              "choiceExpressionIds": ["confirm", "breakfast", "spelling", "possible"],
+              "answerExplanation": {
+                "en": "He talks about eating in the morning, so he asks about breakfast.",
+                "fr": "Il parle de manger le matin, donc il demande si le petit-déjeuner est compris.",
+                "de": "Er spricht vom Essen am Morgen, also fragt er nach dem Frühstück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "confirm",
+              "context": {
+                "roleId": "receptionist",
+                "text": "So that’s two nights from the 8th of July, under the name Evans."
+              },
+              "roleId": "caller",
+              "before": "Yes, that’s right.",
+              "after": "I’d like to have it in writing.",
+              "choiceExpressionIds": ["breakfast", "double-room", "confirm", "possible"],
+              "answerExplanation": {
+                "en": "He wants the details in writing, so he asks for an email.",
+                "fr": "Il veut les détails par écrit, donc il demande un e-mail.",
+                "de": "Er möchte die Details schriftlich, also bittet er um eine E-Mail."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "double-room",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Do" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "have" },
+                { "tokenId": "t4", "text": "a double" },
+                { "tokenId": "t5", "text": "room" },
+                { "tokenId": "t6", "text": "for tonight?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Question order: Do + you + have, then the room and the time.",
+                "fr": "Ordre de la question : Do + you + have, puis la chambre et le moment.",
+                "de": "Wortstellung der Frage: Do + you + have, dann das Zimmer und die Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "like-to-book",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d" },
+                { "tokenId": "t2", "text": "like" },
+                { "tokenId": "t3", "text": "to book" },
+                { "tokenId": "t4", "text": "a room" },
+                { "tokenId": "t5", "text": "with" },
+                { "tokenId": "t6", "text": "a balcony." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "I’d like to book comes first, then the room and what it has.",
+                "fr": "I’d like to book vient d’abord, puis la chambre et ce qu’elle a.",
+                "de": "Zuerst I’d like to book, dann das Zimmer und seine Ausstattung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "spelling",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Would" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "mind" },
+                { "tokenId": "t4", "text": "spelling" },
+                { "tokenId": "t5", "text": "that" },
+                { "tokenId": "t6", "text": "for me?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Would you mind + verb in -ing + object.",
+                "fr": "Would you mind + verbe en -ing + complément.",
+                "de": "Would you mind + Verb mit -ing + Objekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "possible",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Would" },
+                { "tokenId": "t2", "text": "it" },
+                { "tokenId": "t3", "text": "be" },
+                { "tokenId": "t4", "text": "possible" },
+                { "tokenId": "t5", "text": "to pay" },
+                { "tokenId": "t6", "text": "by card?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Would it be possible + to + verb.",
+                "fr": "Would it be possible + to + verbe.",
+                "de": "Would it be possible + to + Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "breakfast",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Does" },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "include" },
+                { "tokenId": "t4", "text": "breakfast" },
+                { "tokenId": "t5", "text": "for two people?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Does + that + verb in the base form: include has no -s here.",
+                "fr": "Does + that + base verbale : include ne prend pas de -s ici.",
+                "de": "Does + that + Grundform: include hat hier kein -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "confirm",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "confirm" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "by" },
+                { "tokenId": "t6", "text": "email," },
+                { "tokenId": "t7", "text": "please?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Could you + verb + object, then how: by email.",
+                "fr": "Could you + verbe + complément, puis le moyen : by email.",
+                "de": "Could you + Verb + Objekt, dann das Mittel: by email."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "double-room",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Good morning, Station Hotel. How can I help?"
+              },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "Not at all. It’s B-R-O-W-N." },
+                {
+                  "optionId": "o2",
+                  "text": "Hello. Do you have a double room for tomorrow night?"
+                },
+                { "optionId": "o3", "text": "Yes, that’s right, for two nights." },
+                { "optionId": "o4", "text": "Yes, it does. We serve it until ten." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The call is just starting, so he says what he needs.",
+                "fr": "L’appel commence : il dit donc ce qu’il cherche.",
+                "de": "Das Gespräch beginnt gerade, also sagt er, was er braucht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "like-to-book",
+              "context": {
+                "roleId": "receptionist",
+                "text": "The double room is free that weekend. Would you like it?"
+              },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "It’s P-A-T-E-L." },
+                { "optionId": "o2", "text": "No, it doesn’t include breakfast." },
+                { "optionId": "o3", "text": "Not at all. My card number is on the form." },
+                { "optionId": "o4", "text": "Yes, please. I’d like to book it for both nights." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She offers the room, and he accepts and books it.",
+                "fr": "Elle propose la chambre ; il accepte et la réserve.",
+                "de": "Sie bietet das Zimmer an, er nimmt es und bucht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "spelling",
+              "context": { "roleId": "caller", "text": "My surname is Featherstone." },
+              "roleId": "receptionist",
+              "options": [
+                { "optionId": "o1", "text": "Thank you. Would you mind spelling that, please?" },
+                { "optionId": "o2", "text": "Yes, breakfast is included." },
+                { "optionId": "o3", "text": "No, we don’t have a car park." },
+                { "optionId": "o4", "text": "Yes, you can check in at two." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He gives his name, and she asks how to spell it.",
+                "fr": "Il donne son nom, et elle lui demande de l’épeler.",
+                "de": "Er nennt seinen Namen, und sie bittet ihn, ihn zu buchstabieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "possible",
+              "context": { "roleId": "receptionist", "text": "Your room will be ready at three." },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "Yes, I can spell it for you." },
+                { "optionId": "o2", "text": "No, it’s a double room, not a single." },
+                {
+                  "optionId": "o3",
+                  "text": "We arrive at noon. Would it be possible to check in earlier?"
+                },
+                { "optionId": "o4", "text": "Good morning. Is that the Park Hotel?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Three is too late for him, so he politely asks for an earlier time.",
+                "fr": "Trois heures, c’est trop tard pour lui : il demande poliment une heure plus tôt.",
+                "de": "Drei Uhr ist ihm zu spät, also bittet er höflich um eine frühere Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "breakfast",
+              "context": {
+                "roleId": "receptionist",
+                "text": "That’s £110 a night for the two of you."
+              },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it’s T-U-R-N-E-R." },
+                { "optionId": "o2", "text": "Does that include breakfast, or is it extra?" },
+                { "optionId": "o3", "text": "Not at all. I’ll spell it again." },
+                { "optionId": "o4", "text": "Our train gets in at eleven." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He has heard the price and checks what it includes.",
+                "fr": "Il a entendu le prix et vérifie ce qu’il comprend.",
+                "de": "Er hat den Preis gehört und klärt, was er enthält."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "confirm",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Your room is now booked for the 2nd of August."
+              },
+              "roleId": "caller",
+              "options": [
+                { "optionId": "o1", "text": "Hello. Do you have any rooms in August?" },
+                { "optionId": "o2", "text": "Yes, it does, until ten o’clock." },
+                { "optionId": "o3", "text": "Not at all. It’s H-U-G-H-E-S." },
+                { "optionId": "o4", "text": "Great. Could you confirm that by email?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The booking is made, so he asks for the details in writing.",
+                "fr": "La réservation est faite : il demande les détails par écrit.",
+                "de": "Die Buchung steht, also bittet er um die Details in schriftlicher Form."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sea-view",
+              "wordId": "sea-view",
+              "prompt": { "fr": "vue sur la mer", "de": "Meerblick" },
+              "accepted": {
+                "answers": [
+                  "sea view",
+                  "a sea view",
+                  "view of the sea",
+                  "a view of the sea",
+                  "sea views",
+                  "ocean view",
+                  "view over the sea"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Sea view: you can see the sea from the window.",
+                "fr": "Sea view : on voit la mer depuis la fenêtre.",
+                "de": "Sea view: Man sieht vom Fenster aus das Meer."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-cot",
+              "wordId": "cot",
+              "prompt": { "fr": "lit bébé", "de": "Babybett" },
+              "accepted": {
+                "answers": [
+                  "cot",
+                  "a cot",
+                  "crib",
+                  "a crib",
+                  "baby bed",
+                  "baby cot",
+                  "baby’s cot",
+                  "baby’s bed"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Cot is the British word; Americans say crib.",
+                "fr": "Cot est le mot britannique ; les Américains disent crib.",
+                "de": "Cot ist das britische Wort; in den USA sagt man crib."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-expiry-date",
+              "wordId": "expiry-date",
+              "prompt": {
+                "fr": "date d’expiration (d’une carte bancaire)",
+                "de": "Ablaufdatum (einer Bankkarte)"
+              },
+              "accepted": {
+                "answers": [
+                  "expiry date",
+                  "the expiry date",
+                  "an expiry date",
+                  "expiration date",
+                  "the expiration date",
+                  "an expiration date",
+                  "date of expiry"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Expiry date is the British form; Americans say expiration date.",
+                "fr": "Expiry date est la forme britannique ; les Américains disent expiration date.",
+                "de": "Expiry date ist die britische Form; in den USA sagt man expiration date."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "possible",
+              "context": { "roleId": "receptionist", "text": "Check-out is at ten." },
+              "roleId": "caller",
+              "tokens": [
+                { "tokenId": "t1", "text": "Would" },
+                { "tokenId": "t2", "text": "it" },
+                { "tokenId": "t3", "text": "be" },
+                { "tokenId": "t4", "text": "possible" },
+                { "tokenId": "t5", "text": "to check out" },
+                { "tokenId": "t6", "text": "at noon?" },
+                { "tokenId": "t7", "text": "checking out" },
+                { "tokenId": "t8", "text": "been" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After would, use be, not been; after possible, use to + verb.",
+                "fr": "Après would, on met be et non been ; après possible, on met to + verbe.",
+                "de": "Nach would steht be, nicht been; nach possible steht to + Verb."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "spelling",
+              "context": { "roleId": "caller", "text": "My name’s Wojcik, W-O-J-C-I-K." },
+              "roleId": "receptionist",
+              "tokens": [
+                { "tokenId": "t1", "text": "Would" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "mind" },
+                { "tokenId": "t4", "text": "spelling" },
+                { "tokenId": "t5", "text": "that" },
+                { "tokenId": "t6", "text": "again?" },
+                { "tokenId": "t7", "text": "to spell" },
+                { "tokenId": "t8", "text": "are" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Mind takes the -ing form: spelling, not to spell.",
+                "fr": "Mind est suivi de la forme en -ing : spelling, et non to spell.",
+                "de": "Nach mind steht die -ing-Form: spelling, nicht to spell."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "breakfast",
+              "context": { "roleId": "receptionist", "text": "The family room is £120 a night." },
+              "roleId": "caller",
+              "tokens": [
+                { "tokenId": "t1", "text": "Does" },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "include" },
+                { "tokenId": "t4", "text": "breakfast" },
+                { "tokenId": "t5", "text": "for the children?" },
+                { "tokenId": "t6", "text": "includes" },
+                { "tokenId": "t7", "text": "is" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Does already has the -s, so the verb stays include.",
+                "fr": "Does porte déjà la marque -s, donc le verbe reste include.",
+                "de": "Does trägt schon das -s, also bleibt das Verb include."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "confirm",
+              "context": {
+                "roleId": "receptionist",
+                "text": "I’ve changed your booking to the 9th."
+              },
+              "roleId": "caller",
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "confirm" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "by email this morning?" },
+                { "tokenId": "t7", "text": "confirming" },
+                { "tokenId": "t8", "text": "with email this morning?" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After could you, use the base form confirm; the fixed phrase is by email.",
+                "fr": "Après could you, on met la base verbale confirm ; l’expression figée est by email.",
+                "de": "Nach could you steht die Grundform confirm; die feste Wendung ist by email."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 212,
+          "timeLimitS": 318,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "receptionist",
+                  "before": "Good afternoon, Hilltop Hotel. How can I help you?",
+                  "translation": {
+                    "fr": "Bonjour, hôtel Hilltop. Que puis-je faire pour vous ?",
+                    "de": "Guten Tag, Hotel Hilltop. Wie kann ich Ihnen helfen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "caller",
+                  "before": "Good afternoon.",
+                  "translation": {
+                    "fr": "Bonjour. Avez-vous une chambre double du 21 au 23 juin ?",
+                    "de": "Guten Tag. Haben Sie ein Doppelzimmer vom 21. bis zum 23. Juni?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "double-room",
+                    "accepted": {
+                      "answers": [
+                        "Do you have a double room",
+                        "Do you have a double room available",
+                        "Do you have a double room free",
+                        "Do you have any double rooms",
+                        "Do you have any double rooms available",
+                        "Do you have any double rooms free"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks if a room is free: Do you have a double room …?",
+                      "fr": "Il demande si une chambre est libre : Do you have a double room … ?",
+                      "de": "Er fragt, ob ein Zimmer frei ist: Do you have a double room …?"
+                    }
+                  },
+                  "after": "from the 21st to the 23rd of June? (do)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "receptionist",
+                  "before": "Yes, we do. It’s £100 a night, and it has a sea view.",
+                  "translation": {
+                    "fr": "Oui. Elle coûte 100 livres la nuit et elle a vue sur la mer.",
+                    "de": "Ja. Es kostet 100 Pfund pro Nacht und hat Meerblick."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "caller",
+                  "before": "That sounds lovely.",
+                  "translation": {
+                    "fr": "C’est parfait. Est-ce que le petit-déjeuner est compris ?",
+                    "de": "Das klingt wunderbar. Ist das Frühstück inbegriffen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "breakfast",
+                    "accepted": {
+                      "answers": [
+                        "Does that include breakfast",
+                        "Does it include breakfast",
+                        "Does this include breakfast",
+                        "Does the price include breakfast",
+                        "Does that price include breakfast",
+                        "Does this price include breakfast",
+                        "Does the room include breakfast",
+                        "Does the room price include breakfast"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He checks what the price covers: Does that include breakfast?",
+                      "fr": "Il vérifie ce que le prix comprend : Does that include breakfast?",
+                      "de": "Er klärt, was der Preis enthält: Does that include breakfast?"
+                    }
+                  },
+                  "after": "? (include)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "receptionist",
+                  "before": "Yes, a full English breakfast.",
+                  "translation": {
+                    "fr": "Oui, un petit-déjeuner anglais complet.",
+                    "de": "Ja, ein komplettes englisches Frühstück."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "caller",
+                  "before": "Then",
+                  "translation": {
+                    "fr": "Alors je voudrais réserver la chambre, s’il vous plaît.",
+                    "de": "Dann möchte ich das Zimmer buchen, bitte."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "like-to-book",
+                    "accepted": {
+                      "answers": [
+                        "I’d like to book",
+                        "I would like to book",
+                        "I’d like to reserve",
+                        "I would like to reserve",
+                        "I want to book",
+                        "I want to reserve"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He decides to take the room: I’d like to book …",
+                      "fr": "Il décide de prendre la chambre : I’d like to book …",
+                      "de": "Er entscheidet sich für das Zimmer: I’d like to book …"
+                    }
+                  },
+                  "after": "the room, please."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "receptionist",
+                  "before": "Of course. What name is it, please?",
+                  "translation": {
+                    "fr": "Bien sûr. C’est à quel nom, s’il vous plaît ?",
+                    "de": "Natürlich. Auf welchen Namen, bitte?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "caller",
+                  "before": "It’s Anton Szczepanski.",
+                  "translation": { "fr": "Anton Szczepanski.", "de": "Anton Szczepanski." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "receptionist",
+                  "before": "Thank you.",
+                  "translation": {
+                    "fr": "Merci. Cela vous dérangerait de l’épeler ?",
+                    "de": "Danke. Würde es Ihnen etwas ausmachen, das zu buchstabieren?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "spelling",
+                    "accepted": {
+                      "answers": [
+                        "Would you mind spelling that",
+                        "Would you mind spelling it",
+                        "Do you mind spelling that",
+                        "Do you mind spelling it",
+                        "Would you mind spelling that for me",
+                        "Would you mind spelling it for me",
+                        "Would you mind spelling your name",
+                        "Would you mind spelling your surname"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Would you mind is followed by the -ing form: spelling.",
+                      "fr": "Would you mind est suivi de la forme en -ing : spelling.",
+                      "de": "Nach Would you mind steht die -ing-Form: spelling."
+                    }
+                  },
+                  "after": "? (mind)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "caller",
+                  "before": "Not at all. It’s S-Z-C-Z-E-P-A-N-S-K-I.",
+                  "translation": {
+                    "fr": "Pas du tout. C’est S-Z-C-Z-E-P-A-N-S-K-I.",
+                    "de": "Überhaupt nicht. S-Z-C-Z-E-P-A-N-S-K-I."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "receptionist",
+                  "before": "Thank you. You can check in from three o’clock.",
+                  "translation": {
+                    "fr": "Merci. Vous pouvez prendre la chambre à partir de quinze heures.",
+                    "de": "Danke. Sie können ab fünfzehn Uhr einchecken."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "caller",
+                  "before": "Our flight lands at nine in the morning.",
+                  "translation": {
+                    "fr": "Notre avion atterrit à neuf heures du matin. Serait-il possible de prendre la chambre plus tôt ?",
+                    "de": "Unser Flug landet um neun Uhr morgens. Wäre es möglich, früher einzuchecken?"
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "possible",
+                    "accepted": {
+                      "answers": [
+                        "Would it be possible to",
+                        "Would it be possible for us to",
+                        "Is it possible to",
+                        "Is it possible for us to",
+                        "Might it be possible to",
+                        "Might it be possible for us to"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A polite request for something special: Would it be possible to + verb.",
+                      "fr": "Une demande polie et particulière : Would it be possible to + verbe.",
+                      "de": "Eine höfliche besondere Bitte: Would it be possible to + Verb."
+                    }
+                  },
+                  "after": "check in early? (possible)"
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "receptionist",
+                  "before": "I’m sure we can do that. Is there anything else?",
+                  "translation": {
+                    "fr": "Je suis sûre que c’est faisable. Vous désirez autre chose ?",
+                    "de": "Das lässt sich sicher machen. Kann ich sonst noch etwas für Sie tun?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "caller",
+                  "before": "No, that’s everything. Thank you for your help.",
+                  "translation": {
+                    "fr": "Non, c’est tout. Merci pour votre aide.",
+                    "de": "Nein, das ist alles. Danke für Ihre Hilfe."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

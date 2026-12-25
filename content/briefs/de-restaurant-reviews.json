@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 2,
+  "id": "de-restaurant-reviews",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Restaurantkritik",
+  "objective": {
+    "en": "Describe and rate a restaurant: its setting, service, food and prices.",
+    "fr": "Décrire et évaluer un restaurant : le cadre, le service, les plats et les prix.",
+    "de": "Ein Restaurant beschreiben und bewerten: Ambiente, Service, Essen und Preise."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:24:35.044Z",
+    "inputHashes": { "outline": "269810690e5463663d6ac1ca60b37d8eebd7703f01ba693977beb30467d4fa78" }
+  },
+  "kind": "vocabulary",
+  "theme": "food_and_drink",
+  "coverageNotes": {
+    "en": "The eight words of the outline, plus four that are frequent in restaurant reviews: die Wartezeit, üppig, lieblos and der Geheimtipp. Basic restaurant words (ordering, paying, the menu) belong to earlier lessons and are not repeated.",
+    "fr": "Les huit mots du plan, plus quatre mots fréquents dans les critiques de restaurants : die Wartezeit, üppig, lieblos et der Geheimtipp. Les mots de base du restaurant (commander, payer, la carte) relèvent de leçons précédentes et ne sont pas repris.",
+    "de": "Die acht Wörter der Gliederung und vier weitere, die in Restaurantkritiken häufig sind: die Wartezeit, üppig, lieblos und der Geheimtipp. Grundwörter zum Restaurant (bestellen, bezahlen, die Speisekarte) gehören zu früheren Lektionen und werden nicht wiederholt."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve words are enough to write a complete review without overloading the lesson.",
+    "fr": "Douze mots suffisent pour écrire une critique complète sans surcharger la leçon.",
+    "de": "Zwölf Wörter reichen für eine vollständige Kritik, ohne die Lektion zu überladen."
+  },
+  "difficultyBalance": {
+    "en": "Seven core words, some close to English or French, and five demanding ones.",
+    "fr": "Sept mots de base, dont certains proches du français ou de l’anglais, et cinq mots plus exigeants.",
+    "de": "Sieben Grundwörter, manche dem Englischen oder Französischen ähnlich, und fünf anspruchsvollere Wörter."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic vocabulary for ordering and paying in a restaurant.",
+      "fr": "Le vocabulaire de base pour commander et payer au restaurant.",
+      "de": "Grundwortschatz zum Bestellen und Bezahlen im Restaurant."
+    }
+  ],
+  "groups": [
+    {
+      "id": "ambiente-service",
+      "label": {
+        "en": "Setting and service",
+        "fr": "Cadre et service",
+        "de": "Ambiente und Service"
+      },
+      "targetIds": ["ambiente", "atmosphaere", "service", "zuvorkommend", "wartezeit"],
+      "introduction": {
+        "en": "A review often starts with the **first impression**. `das Ambiente` is mainly about the setting: furniture, light, decoration. `die Atmosphäre` is mainly about the mood you feel in the room. In everyday use the two overlap.\n\nThen comes the **staff**:\n\n- `der Service` can be fast, friendly or slow.\n- A waiter who thinks of your wishes before you ask is `zuvorkommend`.\n- If the food takes a long time, you complain about `die Wartezeit`.",
+        "fr": "Une critique commence souvent par la **première impression**. `das Ambiente` désigne surtout le cadre : les meubles, la lumière, la décoration. `die Atmosphäre` désigne surtout l’ambiance que l’on ressent dans la salle. Dans l’usage courant, les deux se recoupent.\n\nVient ensuite le **personnel** :\n\n- `der Service` peut être rapide, aimable ou lent.\n- Un serveur qui devance tes souhaits est `zuvorkommend`.\n- Si les plats tardent, on se plaint de `die Wartezeit`.",
+        "de": "Eine Kritik beginnt oft mit dem **ersten Eindruck**. `das Ambiente` meint vor allem den Rahmen: Möbel, Licht, Dekoration. `die Atmosphäre` meint vor allem die Stimmung, die man im Raum spürt. Im Alltag überschneiden sich die beiden Wörter.\n\nDann geht es um das **Personal**:\n\n- `der Service` kann schnell, freundlich oder langsam sein.\n- Ein Kellner, der an deine Wünsche denkt, bevor du fragst, ist `zuvorkommend`.\n- Wenn das Essen lange dauert, beschwert man sich über `die Wartezeit`."
+      }
+    },
+    {
+      "id": "essen",
+      "label": { "en": "On the plate", "fr": "Dans l’assiette", "de": "Auf dem Teller" },
+      "targetIds": ["portion", "ueppig", "lieblos"],
+      "introduction": {
+        "en": "Now for the food itself. **How much** is there, and **how carefully** is it prepared?\n\n- `die Portion` is the amount served to one person.\n- A very generous portion is `üppig`.\n- A dish thrown together without care is `lieblos`.",
+        "fr": "Passons aux plats. **Quelle quantité** y a-t-il, et avec **quel soin** sont-ils préparés ?\n\n- `die Portion` est la quantité servie à une personne.\n- Une portion très généreuse est `üppig`.\n- Un plat préparé sans aucun soin est `lieblos`.",
+        "de": "Nun zum Essen selbst. **Wie viel** gibt es, und **wie sorgfältig** ist es zubereitet?\n\n- `die Portion` ist die Menge, die eine Person bekommt.\n- Eine sehr große, reichliche Portion ist `üppig`.\n- Ein Gericht, das ohne Sorgfalt zubereitet wurde, ist `lieblos`."
+      }
+    },
+    {
+      "id": "urteil",
+      "label": { "en": "Price and verdict", "fr": "Prix et verdict", "de": "Preis und Urteil" },
+      "targetIds": ["ueberteuert", "preis-leistung", "empfehlenswert", "geheimtipp"],
+      "introduction": {
+        "en": "At the end you give your **verdict**. Is the price fair?\n\n- If you pay far too much, the food is `überteuert`.\n- If quality and price match, `das Preis-Leistungs-Verhältnis` is good. People also say that it `stimmt`.\n- A restaurant you would recommend is `empfehlenswert`.\n- A very good place that few people know is `der Geheimtipp`.",
+        "fr": "À la fin, tu donnes ton **verdict**. Le prix est-il juste ?\n\n- Si l’on paie beaucoup trop, le repas est `überteuert`.\n- Si la qualité et le prix se correspondent, `das Preis-Leistungs-Verhältnis` est bon. On dit aussi qu’il `stimmt`.\n- Un restaurant que tu recommanderais est `empfehlenswert`.\n- Une très bonne adresse que peu de gens connaissent est `der Geheimtipp`.",
+        "de": "Am Ende gibst du dein **Urteil** ab. Ist der Preis fair?\n\n- Wenn man viel zu viel bezahlt, ist das Essen `überteuert`.\n- Wenn Qualität und Preis zusammenpassen, ist `das Preis-Leistungs-Verhältnis` gut. Man sagt auch, dass es `stimmt`.\n- Ein Restaurant, das du empfehlen würdest, ist `empfehlenswert`.\n- Ein sehr gutes Lokal, das nur wenige kennen, ist `der Geheimtipp`."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "ambiente",
+      "term": "Ambiente",
+      "translations": { "en": ["ambience", "setting"], "fr": ["cadre", "décor"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Ambiente",
+      "examForms": ["das Ambiente"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das amˈbi̯ɛntə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Das Restaurant überzeugt durch sein elegantes Ambiente.",
+        "translation": {
+          "en": "The restaurant impresses with its elegant ambience.",
+          "fr": "Le restaurant séduit par son cadre élégant."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Ambiente is mainly the setting (furniture, light, decoration); Atmosphäre is mainly the mood.",
+        "fr": "Ambiente désigne surtout le cadre (meubles, lumière, décoration) ; Atmosphäre désigne surtout l’ambiance ressentie.",
+        "de": "Ambiente meint vor allem den Rahmen (Möbel, Licht, Dekoration), Atmosphäre vor allem die Stimmung."
+      },
+      "explanation": {
+        "en": "Das Ambiente is the setting of a place: its furniture, light and decoration.",
+        "fr": "Das Ambiente désigne le cadre d’un lieu : ses meubles, sa lumière, sa décoration.",
+        "de": "Das Ambiente ist der Rahmen eines Ortes: Möbel, Licht und Dekoration."
+      },
+      "genderExplanation": {
+        "en": "Ambiente is neuter: das Ambiente. Many nouns in -e are feminine, but not this one, which comes from Italian.",
+        "fr": "Ambiente est neutre : das Ambiente. Beaucoup de noms en -e sont féminins, mais pas celui-ci, qui vient de l’italien.",
+        "de": "Ambiente ist ein Neutrum: das Ambiente. Viele Nomen auf -e sind feminin, dieses aus dem Italienischen aber nicht."
+      },
+      "matchingLabel": { "en": "ambience (setting and décor)", "fr": "cadre (décor, mobilier)" },
+      "examPrompt": {
+        "en": "the ambience, the setting and décor of a restaurant (Am…)",
+        "fr": "le cadre, le décor d’un restaurant (Am…)"
+      },
+      "gap": {
+        "before": "Hohe Decken, dunkle Holzmöbel und alte Gemälde: Das stilvolle ",
+        "after": " hat uns sofort beeindruckt.",
+        "accepted": { "answers": ["Ambiente"] },
+        "referenceTargetIds": ["atmosphaere", "ambiente", "service", "portion"],
+        "explanation": {
+          "en": "Ceilings, furniture and paintings make up the setting, and das needs a neuter noun: Ambiente.",
+          "fr": "Les plafonds, les meubles et les tableaux forment le cadre, et das demande un nom neutre : Ambiente.",
+          "de": "Decken, Möbel und Gemälde bilden den Rahmen, und das verlangt ein Neutrum: Ambiente."
+        }
+      },
+      "listeningOptionTargetIds": ["ambiente", "atmosphaere", "service", "geheimtipp"]
+    },
+    {
+      "id": "atmosphaere",
+      "term": "Atmosphäre",
+      "translations": { "en": ["atmosphere", "mood"], "fr": ["ambiance", "atmosphère"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Atmosphäre",
+      "examForms": ["die Atmosphäre"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː atmoˈsfɛːʁə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Trotz der vielen Gäste war die Atmosphäre sehr entspannt.",
+        "translation": {
+          "en": "Despite the many guests, the atmosphere was very relaxed.",
+          "fr": "Malgré les nombreux clients, l’ambiance était très détendue."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Atmosphäre is mainly the mood you feel; for furniture and decoration, Ambiente is more precise.",
+        "fr": "Atmosphäre désigne surtout l’ambiance ressentie ; pour les meubles et la décoration, Ambiente est plus précis.",
+        "de": "Atmosphäre meint vor allem die Stimmung, die man spürt; für Möbel und Dekoration ist Ambiente genauer."
+      },
+      "explanation": {
+        "en": "Die Atmosphäre is the mood you feel in a place. It is written with ph and an a umlaut.",
+        "fr": "Die Atmosphäre est l’ambiance que l’on ressent dans un lieu. Le mot s’écrit avec ph et un a umlaut (tréma).",
+        "de": "Die Atmosphäre ist die Stimmung, die man an einem Ort spürt. Man schreibt das Wort mit ph und a-Umlaut."
+      },
+      "genderExplanation": {
+        "en": "Atmosphäre is feminine: die Atmosphäre, like die Sphäre.",
+        "fr": "Atmosphäre est féminin : die Atmosphäre, comme die Sphäre.",
+        "de": "Atmosphäre ist feminin: die Atmosphäre, wie die Sphäre."
+      },
+      "matchingLabel": {
+        "en": "atmosphere (mood in the room)",
+        "fr": "ambiance (ce que l’on ressent)"
+      },
+      "examPrompt": {
+        "en": "the atmosphere, the mood in a restaurant (At…)",
+        "fr": "l’ambiance, l’atmosphère d’un restaurant (At…)"
+      },
+      "gap": {
+        "before": "Alle Gäste plauderten entspannt miteinander, es herrschte eine herzliche ",
+        "after": ".",
+        "accepted": { "answers": ["Atmosphäre"] },
+        "referenceTargetIds": ["wartezeit", "ambiente", "atmosphaere", "service"],
+        "explanation": {
+          "en": "Guests chatting in a relaxed way create a mood, and eine herzliche needs a feminine noun: Atmosphäre.",
+          "fr": "Des clients qui bavardent tranquillement créent une ambiance, et eine herzliche demande un nom féminin : Atmosphäre.",
+          "de": "Entspannt plaudernde Gäste schaffen eine Stimmung, und eine herzliche verlangt ein feminines Nomen: Atmosphäre."
+        }
+      },
+      "listeningOptionTargetIds": ["ambiente", "portion", "atmosphaere", "wartezeit"]
+    },
+    {
+      "id": "service",
+      "term": "Service",
+      "translations": { "en": ["service"], "fr": ["service"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Service",
+      "examForms": ["der Service"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈsœːɐ̯vɪs/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Der Service war freundlich, aber ziemlich langsam.",
+        "translation": {
+          "en": "The service was friendly but rather slow.",
+          "fr": "Le service était aimable, mais assez lent."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Das Service, pronounced as in French, is a set of matching crockery. In Austria, das is also used for the service in a restaurant; this lesson uses der.",
+        "fr": "Das Service, prononcé à la française, est un service de vaisselle. En Autriche, on emploie aussi das pour le service au restaurant ; cette leçon utilise der.",
+        "de": "Das Service, französisch ausgesprochen, ist zusammengehöriges Geschirr. In Österreich sagt man auch für die Bedienung das Service; diese Lektion verwendet der."
+      },
+      "explanation": {
+        "en": "Der Service is the way guests are served. The word is pronounced roughly as in English.",
+        "fr": "Der Service est la manière dont les clients sont servis. Le mot se prononce à peu près comme en anglais.",
+        "de": "Der Service ist die Art, wie Gäste bedient werden. Man spricht das Wort ungefähr wie im Englischen aus."
+      },
+      "genderExplanation": {
+        "en": "Service in the sense of serving guests is masculine: der Service. Das Service is a set of crockery.",
+        "fr": "Au sens de servir les clients, Service est masculin : der Service. Das Service est un service de vaisselle.",
+        "de": "Im Sinn von Bedienung ist Service maskulin: der Service. Das Service ist zusammengehöriges Geschirr."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the service in a restaurant (S…)",
+        "fr": "le service au restaurant (S…)"
+      },
+      "gap": {
+        "before": "Kaum saßen wir, brachte uns die Kellnerin schon die Karte: Der ",
+        "after": " ist hier wirklich schnell.",
+        "accepted": { "answers": ["Service"] },
+        "referenceTargetIds": ["geheimtipp", "service", "wartezeit", "ambiente"],
+        "explanation": {
+          "en": "The waitress comes at once, so the serving of guests is fast: der Service.",
+          "fr": "La serveuse arrive aussitôt : c’est la manière de servir qui est rapide, der Service.",
+          "de": "Die Kellnerin kommt sofort, also ist die Bedienung schnell: der Service."
+        }
+      },
+      "listeningOptionTargetIds": ["portion", "geheimtipp", "ambiente", "service"]
+    },
+    {
+      "id": "zuvorkommend",
+      "term": "zuvorkommend",
+      "translations": {
+        "en": ["obliging", "attentive", "courteous"],
+        "fr": ["prévenant", "attentionné"]
+      },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "zuvorkommend",
+      "examForms": ["zuvorkommend"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/t͡suˈfoːɐ̯ˌkɔmənt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Das Personal war ausgesprochen zuvorkommend.",
+        "translation": {
+          "en": "The staff were extremely obliging.",
+          "fr": "Le personnel était extrêmement prévenant."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Someone who is zuvorkommend is polite and helps before being asked. The word is related to zuvorkommen, to get there first.",
+        "fr": "Une personne zuvorkommend est polie et aide avant qu’on le lui demande. Le mot est lié à zuvorkommen, devancer.",
+        "de": "Wer zuvorkommend ist, ist höflich und hilft, bevor man ihn bittet. Das Wort ist mit dem Verb zuvorkommen verwandt."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "obliging, very courteous and attentive (zuv…)",
+        "fr": "prévenant, très attentionné (zuv…)"
+      },
+      "gap": {
+        "before": "Der Kellner nahm uns die Mäntel ab und erklärte uns geduldig jedes Gericht. Er war äußerst ",
+        "after": ".",
+        "accepted": { "answers": ["zuvorkommend"] },
+        "referenceTargetIds": ["lieblos", "ueberteuert", "zuvorkommend", "ueppig"],
+        "explanation": {
+          "en": "The waiter is polite and helpful without being asked: zuvorkommend.",
+          "fr": "Le serveur est poli et aide sans qu’on le lui demande : zuvorkommend.",
+          "de": "Der Kellner ist höflich und hilft, ohne dass man ihn bittet: zuvorkommend."
+        }
+      },
+      "listeningOptionTargetIds": ["empfehlenswert", "zuvorkommend", "ueberteuert", "lieblos"]
+    },
+    {
+      "id": "wartezeit",
+      "term": "Wartezeit",
+      "translations": { "en": ["waiting time", "wait"], "fr": ["temps d’attente", "attente"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Wartezeit",
+      "examForms": ["die Wartezeit"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈvaʁtəˌt͡saɪ̯t/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Am Wochenende ist die Wartezeit oft sehr lang.",
+        "translation": {
+          "en": "At the weekend the waiting time is often very long.",
+          "fr": "Le week-end, le temps d’attente est souvent très long."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Wartezeit combines warten (to wait) and die Zeit (time): the time you spend waiting.",
+        "fr": "Die Wartezeit réunit warten (attendre) et die Zeit (le temps) : c’est le temps passé à attendre.",
+        "de": "Die Wartezeit besteht aus warten und die Zeit: Es ist die Zeit, in der man wartet."
+      },
+      "genderExplanation": {
+        "en": "A compound takes the gender of its last part: die Zeit, so die Wartezeit.",
+        "fr": "Un nom composé prend le genre de son dernier élément : die Zeit, donc die Wartezeit.",
+        "de": "Ein zusammengesetztes Nomen hat das Genus des letzten Teils: die Zeit, also die Wartezeit."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the waiting time (one word, …zeit)",
+        "fr": "le temps d’attente (un seul mot, …zeit)"
+      },
+      "gap": {
+        "before": "Weil die Küche überlastet war, mussten wir eine ",
+        "after": " von fast einer Stunde hinnehmen.",
+        "accepted": { "answers": ["Wartezeit"] },
+        "referenceTargetIds": ["portion", "atmosphaere", "service", "wartezeit"],
+        "explanation": {
+          "en": "Almost an hour is a length of time, so the word is Wartezeit.",
+          "fr": "Presque une heure est une durée : le mot est donc Wartezeit.",
+          "de": "Fast eine Stunde ist eine Dauer, also passt Wartezeit."
+        }
+      },
+      "listeningOptionTargetIds": ["wartezeit", "service", "geheimtipp", "atmosphaere"]
+    },
+    {
+      "id": "portion",
+      "term": "Portion",
+      "translations": { "en": ["portion", "helping", "serving"], "fr": ["portion"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Portion",
+      "examForms": ["die Portion"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː pɔʁˈt͡si̯oːn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Portion war für den Preis viel zu klein.",
+        "translation": {
+          "en": "The portion was far too small for the price.",
+          "fr": "La portion était bien trop petite pour le prix."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Portion is the amount of food served to one person. The ti is pronounced like tsi.",
+        "fr": "Die Portion est la quantité de nourriture servie à une personne. Le ti se prononce comme tsi.",
+        "de": "Die Portion ist die Menge Essen für eine Person. Das ti spricht man wie zi aus."
+      },
+      "genderExplanation": {
+        "en": "Nouns ending in -tion are feminine: die Portion.",
+        "fr": "Les noms en -tion sont féminins : die Portion.",
+        "de": "Nomen auf -tion sind feminin: die Portion."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the portion, the amount of food for one person (P…)",
+        "fr": "la portion, la quantité servie à une personne (P…)"
+      },
+      "gap": {
+        "before": "Schon nach der ersten ",
+        "after": " Käsespätzle war ich satt.",
+        "accepted": { "answers": ["Portion"] },
+        "referenceTargetIds": ["service", "portion", "atmosphaere", "wartezeit"],
+        "explanation": {
+          "en": "You eat an amount of Käsespätzle until you are full: eine Portion.",
+          "fr": "On mange une certaine quantité de Käsespätzle jusqu’à ne plus avoir faim : eine Portion.",
+          "de": "Man isst eine bestimmte Menge Käsespätzle, bis man satt ist: eine Portion."
+        }
+      },
+      "listeningOptionTargetIds": ["atmosphaere", "wartezeit", "portion", "service"]
+    },
+    {
+      "id": "ueppig",
+      "term": "üppig",
+      "translations": { "en": ["lavish", "generous", "ample"], "fr": ["copieux", "abondant"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "üppig",
+      "examForms": ["üppig"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈʏpɪç/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Das Frühstück ist hier besonders üppig.",
+        "translation": {
+          "en": "Breakfast is particularly lavish here.",
+          "fr": "Le petit-déjeuner est particulièrement copieux ici."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Used of a meal, üppig means plentiful. Used of a person’s figure, it means full or curvy.",
+        "fr": "Pour un repas, üppig signifie copieux. Pour la silhouette d’une personne, il signifie plantureux.",
+        "de": "Bei einer Mahlzeit bedeutet üppig sehr reichlich. Bei der Figur eines Menschen bedeutet es füllig."
+      },
+      "explanation": {
+        "en": "Üppig describes a meal or portion that is very plentiful. It is written with a u umlaut and a double p.",
+        "fr": "Üppig décrit un repas ou une portion très abondants. Le mot s’écrit avec un u umlaut (tréma) et deux p.",
+        "de": "Üppig beschreibt eine sehr reichliche Mahlzeit oder Portion. Man schreibt es mit u-Umlaut und Doppel-p."
+      },
+      "genderExplanation": null,
+      "matchingLabel": { "en": "lavish, plentiful (meal)", "fr": "copieux (repas)" },
+      "examPrompt": {
+        "en": "lavish, very plentiful (of a meal; ü…)",
+        "fr": "copieux, très abondant (pour un repas ; ü…)"
+      },
+      "gap": {
+        "before": "Eine Portion reicht hier locker für zwei Personen, so ",
+        "after": " ist sie.",
+        "accepted": { "answers": ["üppig"] },
+        "referenceTargetIds": ["ueppig", "zuvorkommend", "lieblos", "ueberteuert"],
+        "explanation": {
+          "en": "A portion big enough for two is very plentiful: üppig.",
+          "fr": "Une portion qui suffit pour deux est très abondante : üppig.",
+          "de": "Eine Portion, die für zwei reicht, ist sehr reichlich: üppig."
+        }
+      },
+      "listeningOptionTargetIds": ["lieblos", "ueppig", "ueberteuert", "zuvorkommend"]
+    },
+    {
+      "id": "lieblos",
+      "term": "lieblos",
+      "translations": {
+        "en": ["careless", "without care", "uninspired"],
+        "fr": ["sans soin", "négligé"]
+      },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "lieblos",
+      "examForms": ["lieblos"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈliːploːs/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Die Nudeln schmeckten fade und waren lieblos angerichtet.",
+        "translation": {
+          "en": "The pasta tasted bland and was carelessly presented.",
+          "fr": "Les pâtes étaient fades et présentées sans soin."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Of food or a room, lieblos means done without care. Of the way people are treated, it means unloving.",
+        "fr": "Pour un plat ou une pièce, lieblos signifie fait sans soin. Pour la façon de traiter quelqu’un, il signifie sans affection.",
+        "de": "Bei Essen oder Räumen bedeutet lieblos ohne Sorgfalt gemacht. Im Umgang mit Menschen bedeutet es ohne Zuneigung."
+      },
+      "explanation": {
+        "en": "Lieblos is made of Liebe and -los (without): a dish prepared without care or effort.",
+        "fr": "Lieblos est formé de Liebe et de -los (sans) : un plat préparé sans soin ni effort.",
+        "de": "Lieblos besteht aus Liebe und -los (ohne): So ist ein Gericht, das ohne Sorgfalt und Mühe zubereitet wurde."
+      },
+      "genderExplanation": null,
+      "matchingLabel": { "en": "done without care (dish)", "fr": "fait sans soin (plat)" },
+      "examPrompt": {
+        "en": "done without care or effort, e.g. a dish (lie…)",
+        "fr": "fait sans soin ni effort, p. ex. un plat (lie…)"
+      },
+      "gap": {
+        "before": "Der Salat war ",
+        "after": " angerichtet: ein paar welke Blätter, einfach auf den Teller geworfen.",
+        "accepted": { "answers": ["lieblos"] },
+        "referenceTargetIds": ["ueberteuert", "ueppig", "lieblos", "zuvorkommend"],
+        "explanation": {
+          "en": "Limp leaves thrown onto a plate show a lack of care: lieblos.",
+          "fr": "Des feuilles flétries jetées dans l’assiette montrent un manque de soin : lieblos.",
+          "de": "Welke Blätter, auf den Teller geworfen, zeigen fehlende Sorgfalt: lieblos."
+        }
+      },
+      "listeningOptionTargetIds": ["lieblos", "empfehlenswert", "ueppig", "zuvorkommend"]
+    },
+    {
+      "id": "ueberteuert",
+      "term": "überteuert",
+      "translations": { "en": ["overpriced"], "fr": ["trop cher", "hors de prix"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "überteuert",
+      "examForms": ["überteuert"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yːbɐˈtɔɪ̯ɐt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Getränke sind gut, aber völlig überteuert.",
+        "translation": {
+          "en": "The drinks are good but completely overpriced.",
+          "fr": "Les boissons sont bonnes, mais beaucoup trop chères."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Teuer means expensive, which may be justified. Überteuert says the price is too high for what you get.",
+        "fr": "Teuer signifie cher, ce qui peut être justifié. Überteuert dit que le prix est trop élevé pour ce que l’on reçoit.",
+        "de": "Teuer kann berechtigt sein. Überteuert sagt, dass der Preis für die Leistung zu hoch ist."
+      },
+      "explanation": {
+        "en": "Überteuert contains teuer (expensive): the price is higher than the product is worth.",
+        "fr": "Überteuert contient teuer (cher) : le prix dépasse la valeur du produit.",
+        "de": "In überteuert steckt teuer: Der Preis ist höher, als das Produkt wert ist."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "overpriced (one word, ü…ert)",
+        "fr": "trop cher pour ce que c’est (un seul mot, ü…ert)"
+      },
+      "gap": {
+        "before": "Achtzehn Euro für eine kleine Tomatensuppe aus der Dose? Das ist völlig ",
+        "after": "!",
+        "accepted": { "answers": ["überteuert"] },
+        "referenceTargetIds": ["empfehlenswert", "ueberteuert", "zuvorkommend", "ueppig"],
+        "explanation": {
+          "en": "Eighteen euros is far too much for tinned soup: überteuert.",
+          "fr": "Dix-huit euros, c’est beaucoup trop pour une soupe en boîte : überteuert.",
+          "de": "Achtzehn Euro sind für eine Dosensuppe viel zu viel: überteuert."
+        }
+      },
+      "listeningOptionTargetIds": ["ueppig", "empfehlenswert", "zuvorkommend", "ueberteuert"]
+    },
+    {
+      "id": "preis-leistung",
+      "term": "Preis-Leistungs-Verhältnis",
+      "translations": { "en": ["value for money"], "fr": ["rapport qualité-prix"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Preis-Leistungs-Verhältnis",
+      "examForms": ["das Preis-Leistungs-Verhältnis"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das pʁaɪ̯sˈlaɪ̯stʊŋsfɛɐ̯ˌhɛltnɪs/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Beim Mittagsmenü ist das Preis-Leistungs-Verhältnis hervorragend.",
+        "translation": {
+          "en": "The set lunch is excellent value for money.",
+          "fr": "Pour le menu du midi, le rapport qualité-prix est excellent."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "The word joins Preis (price), Leistung (what you get) and Verhältnis (ratio). It is written with two hyphens and an a umlaut.",
+        "fr": "Le mot réunit Preis (prix), Leistung (prestation) et Verhältnis (rapport). Il s’écrit avec deux traits d’union et un a umlaut (tréma).",
+        "de": "Das Wort verbindet Preis, Leistung und Verhältnis. Man schreibt es mit zwei Bindestrichen und a-Umlaut."
+      },
+      "genderExplanation": {
+        "en": "The last part decides the gender: das Verhältnis, so das Preis-Leistungs-Verhältnis.",
+        "fr": "Le dernier élément détermine le genre : das Verhältnis, donc das Preis-Leistungs-Verhältnis.",
+        "de": "Der letzte Teil bestimmt das Genus: das Verhältnis, also das Preis-Leistungs-Verhältnis."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the value for money (three parts with hyphens, P…-L…-V…)",
+        "fr": "le rapport qualité-prix (trois éléments avec traits d’union, P…-L…-V…)"
+      },
+      "gap": {
+        "before": "Für zwölf Euro bekommt man drei frisch gekochte Gänge: Das ",
+        "after": " stimmt hier wirklich.",
+        "accepted": { "answers": ["Preis-Leistungs-Verhältnis"] },
+        "referenceTargetIds": ["service", "portion", "geheimtipp", "preis-leistung"],
+        "explanation": {
+          "en": "Three fresh courses for twelve euros: quality and price match, so the Preis-Leistungs-Verhältnis is right.",
+          "fr": "Trois plats frais pour douze euros : la qualité et le prix se correspondent, le Preis-Leistungs-Verhältnis est donc bon.",
+          "de": "Drei frische Gänge für zwölf Euro: Qualität und Preis passen zusammen, also stimmt das Preis-Leistungs-Verhältnis."
+        }
+      },
+      "listeningOptionTargetIds": ["portion", "preis-leistung", "service", "wartezeit"]
+    },
+    {
+      "id": "empfehlenswert",
+      "term": "empfehlenswert",
+      "translations": {
+        "en": ["worth recommending", "recommendable"],
+        "fr": ["recommandable", "à recommander"]
+      },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "empfehlenswert",
+      "examForms": ["empfehlenswert"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ɛmˈp͡feːlənsˌveːɐ̯t/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Besonders empfehlenswert ist der hausgemachte Apfelstrudel.",
+        "translation": {
+          "en": "The homemade apple strudel is particularly worth recommending.",
+          "fr": "Le strudel aux pommes maison est particulièrement recommandable."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Empfehlenswert joins empfehlen (to recommend) and wert (worth): good enough to be recommended.",
+        "fr": "Empfehlenswert réunit empfehlen (recommander) et wert (qui vaut) : assez bon pour être recommandé.",
+        "de": "Empfehlenswert verbindet empfehlen und wert: so gut, dass man es empfehlen kann."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "worth recommending (one word, e…wert)",
+        "fr": "recommandable, que l’on peut conseiller (un seul mot, e…wert)"
+      },
+      "gap": {
+        "before": "Wir kommen bestimmt bald wieder, denn dieses Restaurant ist wirklich ",
+        "after": ".",
+        "accepted": { "answers": ["empfehlenswert"] },
+        "referenceTargetIds": ["ueberteuert", "lieblos", "empfehlenswert", "ueppig"],
+        "explanation": {
+          "en": "Wanting to come back is a positive verdict on the restaurant: empfehlenswert.",
+          "fr": "Vouloir revenir est un avis positif sur le restaurant : empfehlenswert.",
+          "de": "Wer wiederkommen will, urteilt positiv über das Restaurant: empfehlenswert."
+        }
+      },
+      "listeningOptionTargetIds": ["empfehlenswert", "ueberteuert", "lieblos", "zuvorkommend"]
+    },
+    {
+      "id": "geheimtipp",
+      "term": "Geheimtipp",
+      "translations": {
+        "en": ["insider tip", "hidden gem"],
+        "fr": ["bonne adresse confidentielle", "bon plan"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Geheimtipp",
+      "examForms": ["der Geheimtipp"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ɡəˈhaɪ̯mˌtɪp/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Das kleine Lokal am Hafen ist noch ein Geheimtipp.",
+        "translation": {
+          "en": "The little restaurant by the harbour is still a hidden gem.",
+          "fr": "Le petit restaurant du port est encore une bonne adresse confidentielle."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Geheimtipp combines geheim (secret) and der Tipp (tip): something very good that few people know about.",
+        "fr": "Der Geheimtipp réunit geheim (secret) et der Tipp (le conseil) : quelque chose de très bien que peu de gens connaissent.",
+        "de": "Der Geheimtipp besteht aus geheim und der Tipp: etwas sehr Gutes, das nur wenige kennen."
+      },
+      "genderExplanation": {
+        "en": "A compound takes the gender of its last part: der Tipp, so der Geheimtipp.",
+        "fr": "Un nom composé prend le genre de son dernier élément : der Tipp, donc der Geheimtipp.",
+        "de": "Ein zusammengesetztes Nomen hat das Genus des letzten Teils: der Tipp, also der Geheimtipp."
+      },
+      "matchingLabel": { "en": "insider tip, hidden gem", "fr": "bonne adresse peu connue" },
+      "examPrompt": {
+        "en": "the insider tip, a great place few people know (G…)",
+        "fr": "la bonne adresse que peu de gens connaissent (G…)"
+      },
+      "gap": {
+        "before": "Das kleine Lokal steht in keinem Reiseführer, nur ein paar Einheimische kennen es: ein echter ",
+        "after": "!",
+        "accepted": { "answers": ["Geheimtipp"] },
+        "referenceTargetIds": ["ambiente", "geheimtipp", "portion", "service"],
+        "explanation": {
+          "en": "A good place known to a few locals is an insider tip: ein echter Geheimtipp.",
+          "fr": "Un bon restaurant connu de quelques habitants est une adresse confidentielle : ein echter Geheimtipp.",
+          "de": "Ein gutes Lokal, das nur ein paar Einheimische kennen, ist ein echter Geheimtipp."
+        }
+      },
+      "listeningOptionTargetIds": ["service", "wartezeit", "ambiente", "geheimtipp"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

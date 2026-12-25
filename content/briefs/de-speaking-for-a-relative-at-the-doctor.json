@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 2,
+  "id": "de-speaking-for-a-relative-at-the-doctor",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Beim Arzt für einen Angehörigen sprechen",
+  "objective": {
+    "en": "Speak to a doctor on behalf of a family member: say who you are, pass on concerns and wishes, and ask about alternatives or a later date.",
+    "fr": "Parler à un médecin au nom d’un proche : dire qui tu es, transmettre des inquiétudes et des souhaits, demander une alternative ou un report.",
+    "de": "Beim Arzt für ein Familienmitglied sprechen: sagen, wer du bist, Bedenken und Wünsche weitergeben, nach Alternativen oder einem Aufschub fragen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:44:45.707Z",
+    "inputHashes": { "outline": "ba3f6c74ebf2c5eb9e8228e7036806d7aa19550a15aa74efcae4f8a2caaafd3d" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "At the hospital, a daughter speaks to the doctor on behalf of her mother, who is due to have an operation.",
+    "fr": "À l’hôpital, une fille parle à la médecin au nom de sa mère, qui doit être opérée.",
+    "de": "Im Krankenhaus spricht eine Tochter mit der Ärztin für ihre Mutter, die operiert werden soll."
+  },
+  "coverageNotes": {
+    "en": "Saying who you are (Ich bin die Tochter von) and that you have been asked to speak (Sie hat mich gebeten), passing on concerns and wishes (Meine Mutter hat Bedenken wegen, Ihr liegt viel daran), asking tactfully about alternatives and a delay (Was spräche dagegen, Ließe sich der Eingriff aufschieben?), understanding the doctor’s assessment (Aus ärztlicher Sicht).",
+    "fr": "Dire qui l’on est (Ich bin die Tochter von) et que l’on a été chargé de parler (Sie hat mich gebeten), transmettre inquiétudes et souhaits (Meine Mutter hat Bedenken wegen, Ihr liegt viel daran), demander avec tact une alternative ou un report (Was spräche dagegen, Ließe sich der Eingriff aufschieben?), comprendre l’avis de la médecin (Aus ärztlicher Sicht).",
+    "de": "Sagen, wer man ist (Ich bin die Tochter von) und dass man um das Gespräch gebeten wurde (Sie hat mich gebeten), Bedenken und Wünsche weitergeben (Meine Mutter hat Bedenken wegen, Ihr liegt viel daran), taktvoll nach Alternativen und Aufschub fragen (Was spräche dagegen, Ließe sich der Eingriff aufschieben?), die Einschätzung der Ärztin verstehen (Aus ärztlicher Sicht)."
+  },
+  "prerequisites": [
+    {
+      "en": "Konjunktiv II forms without würde (ließe, spräche)",
+      "fr": "Les formes du Konjunktiv II sans würde (ließe, spräche)",
+      "de": "Formen des Konjunktivs II ohne würde (ließe, spräche)"
+    },
+    {
+      "en": "sich lassen + infinitive with a passive meaning",
+      "fr": "sich lassen + infinitif au sens passif",
+      "de": "sich lassen + Infinitiv mit passivischer Bedeutung"
+    }
+  ],
+  "roles": [
+    {
+      "id": "aerztin",
+      "label": "die Ärztin",
+      "translation": { "en": "the doctor", "fr": "la médecin" }
+    },
+    {
+      "id": "tochter",
+      "label": "die Tochter",
+      "translation": { "en": "the daughter", "fr": "la fille" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ich-bin-die-tochter",
+      "text": "Ich bin die Tochter von",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’m the daughter of", "I am the daughter of"],
+        "fr": ["Je suis la fille de"]
+      },
+      "explanation": {
+        "en": "Says straight away how you are related to the patient. A son says Ich bin der Sohn von.",
+        "fr": "Indique d’emblée ton lien avec la patiente. Un fils dit Ich bin der Sohn von.",
+        "de": "Damit nennst du gleich zu Beginn dein Verhältnis zur Patientin. Ein Sohn sagt: Ich bin der Sohn von."
+      },
+      "example": {
+        "text": "Guten Tag, ich bin die Tochter von Herrn Aydin.",
+        "translation": {
+          "en": "Hello, I’m the daughter of Mr Aydin.",
+          "fr": "Bonjour, je suis la fille de M. Aydin."
+        }
+      }
+    },
+    {
+      "id": "sie-hat-mich-gebeten",
+      "text": "Sie hat mich gebeten",
+      "openEnd": true,
+      "translations": {
+        "en": ["She has asked me to", "She asked me to"],
+        "fr": ["Elle m’a demandé de", "Elle m’a priée de"]
+      },
+      "explanation": {
+        "en": "Shows that you are speaking at the patient’s request. An infinitive with zu follows after a comma.",
+        "fr": "Montre que tu parles à la demande de la patiente. Après une virgule vient un infinitif avec zu.",
+        "de": "Damit zeigst du, dass du auf Wunsch der Patientin sprichst. Nach dem Komma folgt ein Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Sie hat mich gebeten, bei dem Gespräch dabei zu sein.",
+        "translation": {
+          "en": "She has asked me to be there for the conversation.",
+          "fr": "Elle m’a demandé d’être présente à l’entretien."
+        }
+      }
+    },
+    {
+      "id": "hat-bedenken",
+      "text": "Meine Mutter hat Bedenken wegen",
+      "openEnd": true,
+      "translations": {
+        "en": ["My mother has concerns about", "My mother is concerned about"],
+        "fr": ["Ma mère a des réticences au sujet de", "Ma mère a des inquiétudes au sujet de"]
+      },
+      "explanation": {
+        "en": "Passes on a worry factually and politely. Bedenken is plural here; in careful German wegen takes the genitive.",
+        "fr": "Transmet une inquiétude de façon objective et polie. Bedenken est ici au pluriel ; en allemand soigné, wegen est suivi du génitif.",
+        "de": "Damit gibst du eine Sorge sachlich und höflich weiter. Bedenken steht hier im Plural; standardsprachlich folgt auf wegen der Genitiv."
+      },
+      "example": {
+        "text": "Meine Mutter hat Bedenken wegen der Nebenwirkungen.",
+        "translation": {
+          "en": "My mother has concerns about the side effects.",
+          "fr": "Ma mère a des réticences au sujet des effets secondaires."
+        }
+      }
+    },
+    {
+      "id": "ihr-liegt-viel-daran",
+      "text": "Ihr liegt viel daran",
+      "openEnd": true,
+      "translations": {
+        "en": ["It matters a lot to her", "It means a lot to her"],
+        "fr": ["Elle tient beaucoup à", "Il lui importe beaucoup"]
+      },
+      "explanation": {
+        "en": "Passes on an important wish in a rather formal way. The person is in the dative (ihr); a dass clause often follows.",
+        "fr": "Transmet un souhait important, dans un style plutôt soutenu. La personne est au datif (ihr) ; une proposition avec dass suit souvent.",
+        "de": "Damit gibst du einen wichtigen Wunsch eher förmlich weiter. Die Person steht im Dativ (ihr); oft folgt ein dass-Satz."
+      },
+      "example": {
+        "text": "Ihr liegt viel daran, dass sie bald wieder zu Hause ist.",
+        "translation": {
+          "en": "It matters a lot to her that she is back home soon.",
+          "fr": "Elle tient beaucoup à être bientôt de retour chez elle."
+        }
+      }
+    },
+    {
+      "id": "was-spraeche-dagegen",
+      "text": "Was spräche dagegen",
+      "openEnd": true,
+      "translations": {
+        "en": ["What would be the argument against"],
+        "fr": ["Qu’est-ce qui s’opposerait à"]
+      },
+      "explanation": {
+        "en": "Suggests an alternative without challenging the doctor. The Konjunktiv II spräche makes the question tactful.",
+        "fr": "Propose une alternative sans contester l’avis du médecin. Le Konjunktiv II spräche donne du tact à la question.",
+        "de": "Damit schlägst du eine Alternative vor, ohne die Ärztin anzugreifen. Der Konjunktiv II spräche macht die Frage taktvoll."
+      },
+      "example": {
+        "text": "Was spräche dagegen, noch eine Woche abzuwarten?",
+        "translation": {
+          "en": "What would be the argument against waiting another week?",
+          "fr": "Qu’est-ce qui s’opposerait à attendre encore une semaine ?"
+        }
+      }
+    },
+    {
+      "id": "liesse-sich-aufschieben",
+      "text": "Ließe sich der Eingriff aufschieben?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could the procedure be postponed?"],
+        "fr": [
+          "L’intervention pourrait-elle être reportée ?",
+          "Serait-il possible de reporter l’intervention ?"
+        ]
+      },
+      "explanation": {
+        "en": "A very polite way to ask for a later date. Ließe sich + infinitive means könnte … werden.",
+        "fr": "Une façon très polie de demander un report. Ließe sich + infinitif signifie könnte … werden.",
+        "de": "Eine sehr höfliche Frage nach einem späteren Termin. Ließe sich + Infinitiv bedeutet: könnte … werden."
+      },
+      "example": {
+        "text": "Ließe sich der Eingriff aufschieben? Sie ist stark erkältet.",
+        "translation": {
+          "en": "Could the procedure be postponed? She has a bad cold.",
+          "fr": "L’intervention pourrait-elle être reportée ? Elle est très enrhumée."
+        }
+      }
+    },
+    {
+      "id": "aus-aerztlicher-sicht",
+      "text": "Aus ärztlicher Sicht",
+      "openEnd": true,
+      "translations": {
+        "en": ["From a medical point of view"],
+        "fr": ["D’un point de vue médical", "Du point de vue médical"]
+      },
+      "explanation": {
+        "en": "The doctor introduces her professional assessment with this. The verb follows directly.",
+        "fr": "La médecin introduit ainsi son avis professionnel. Le verbe suit directement.",
+        "de": "Damit leitet die Ärztin ihre fachliche Einschätzung ein. Direkt danach steht das Verb."
+      },
+      "example": {
+        "text": "Aus ärztlicher Sicht ist die Operation nicht dringend.",
+        "translation": {
+          "en": "From a medical point of view, the operation is not urgent.",
+          "fr": "D’un point de vue médical, l’opération n’est pas urgente."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "eingriff",
+      "term": "Eingriff",
+      "teachingForm": "der Eingriff",
+      "translations": { "en": ["procedure", "operation"], "fr": ["intervention", "opération"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Eingriff. In medicine, a factual word for an operation.",
+        "fr": "Nom masculin : der Eingriff. En médecine, un mot neutre pour une opération.",
+        "de": "Maskulines Nomen: der Eingriff. In der Medizin ein sachliches Wort für eine Operation."
+      },
+      "example": {
+        "text": "Der Eingriff dauert etwa eine Stunde.",
+        "translation": {
+          "en": "The procedure takes about an hour.",
+          "fr": "L’intervention dure environ une heure."
+        }
+      }
+    },
+    {
+      "id": "narkose",
+      "term": "Narkose",
+      "teachingForm": "die Narkose",
+      "translations": {
+        "en": ["general anaesthetic", "anaesthesia"],
+        "fr": ["anesthésie générale", "anesthésie"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Narkose. Nouns ending in -ose are usually feminine.",
+        "fr": "Nom féminin : die Narkose. Les noms en -ose sont en général féminins.",
+        "de": "Feminines Nomen: die Narkose. Nomen auf -ose sind meist feminin."
+      },
+      "example": {
+        "text": "Aus der Narkose ist sie schnell aufgewacht.",
+        "translation": {
+          "en": "She came round from the general anaesthetic quickly.",
+          "fr": "Elle s’est vite réveillée de l’anesthésie générale."
+        }
+      }
+    },
+    {
+      "id": "schweigepflicht",
+      "term": "Schweigepflicht",
+      "teachingForm": "die Schweigepflicht",
+      "translations": {
+        "en": ["duty of confidentiality", "medical confidentiality"],
+        "fr": ["secret médical", "secret professionnel"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Pflicht: the doctor may not pass on patient information without permission.",
+        "fr": "Nom féminin, comme die Pflicht : le médecin ne peut pas transmettre d’informations sans autorisation.",
+        "de": "Feminines Nomen wie die Pflicht: Die Ärztin darf Informationen nicht ohne Erlaubnis weitergeben."
+      },
+      "example": {
+        "text": "Ärztinnen und Ärzte unterliegen der Schweigepflicht.",
+        "translation": {
+          "en": "Doctors are bound by a duty of confidentiality.",
+          "fr": "Les médecins sont tenus au secret médical."
+        }
+      }
+    },
+    {
+      "id": "vollmacht",
+      "term": "Vollmacht",
+      "teachingForm": "die Vollmacht",
+      "translations": {
+        "en": ["power of attorney", "written authorisation"],
+        "fr": ["procuration"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Macht: it allows you to act for another person.",
+        "fr": "Nom féminin, comme die Macht : elle te permet d’agir pour une autre personne.",
+        "de": "Feminines Nomen wie die Macht: Sie erlaubt dir, für eine andere Person zu handeln."
+      },
+      "example": {
+        "text": "Ohne schriftliche Vollmacht darf ich Ihnen nichts sagen.",
+        "translation": {
+          "en": "Without a written power of attorney, I’m not allowed to tell you anything.",
+          "fr": "Sans procuration écrite, je n’ai pas le droit de vous dire quoi que ce soit."
+        }
+      }
+    },
+    {
+      "id": "einverstaendnis",
+      "term": "Einverständnis",
+      "teachingForm": "das Einverständnis",
+      "translations": { "en": ["consent", "agreement"], "fr": ["consentement", "accord"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Einverständnis. It belongs to einverstanden sein (to agree).",
+        "fr": "Nom neutre : das Einverständnis. Il est lié à einverstanden sein (être d’accord).",
+        "de": "Neutrales Nomen: das Einverständnis. Es gehört zu einverstanden sein."
+      },
+      "example": {
+        "text": "Dafür brauchen wir das Einverständnis der Patientin.",
+        "translation": {
+          "en": "We need the patient’s consent for that.",
+          "fr": "Pour cela, nous avons besoin du consentement de la patiente."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

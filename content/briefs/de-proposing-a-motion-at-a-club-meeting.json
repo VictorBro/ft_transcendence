@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 2,
+  "id": "de-proposing-a-motion-at-a-club-meeting",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Im Verein einen Antrag stellen",
+  "objective": {
+    "en": "Propose a motion at a club’s general meeting, give reasons for it, take the vote and announce the result.",
+    "fr": "Déposer une motion à l’assemblée générale d’une association, la motiver, faire voter et annoncer le résultat.",
+    "de": "In der Mitgliederversammlung einen Antrag stellen und begründen, darüber abstimmen lassen und das Ergebnis verkünden."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:46:51.561Z",
+    "inputHashes": { "outline": "32e1e905ab62327f5a5f1eda7c4eebb6a1034400ddbbad6def11e421c70bcedc" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "At a sports club’s general meeting, the secretary, Mr Brandt, proposes a motion and counts the votes; the chairwoman, Ms Seidel, runs the vote.",
+    "fr": "À l’assemblée générale d’un club de sport, le secrétaire, M. Brandt, dépose une motion et compte les voix ; la présidente, Mme Seidel, dirige le vote.",
+    "de": "In der Mitgliederversammlung eines Sportvereins stellt der Schriftführer, Herr Brandt, einen Antrag und zählt die Stimmen; die Vorsitzende, Frau Seidel, leitet die Abstimmung."
+  },
+  "coverageNotes": {
+    "en": "Proposing the motion (Ich stelle den Antrag, … zu …) and giving reasons; opening the debate and the vote; the three questions Wer ist dafür?, Wer ist dagegen?, Gibt es Enthaltungen?; announcing the result (Der Antrag ist angenommen). The words cover the rules and results of a vote.",
+    "fr": "Déposer la motion (Ich stelle den Antrag, … zu …) et la motiver ; ouvrir le débat et le vote ; les trois questions Wer ist dafür?, Wer ist dagegen?, Gibt es Enthaltungen? ; annoncer le résultat (Der Antrag ist angenommen). Les mots couvrent les règles et les résultats d’un vote.",
+    "de": "Den Antrag stellen (Ich stelle den Antrag, … zu …) und begründen; Aussprache und Abstimmung eröffnen; die drei Fragen Wer ist dafür?, Wer ist dagegen?, Gibt es Enthaltungen?; das Ergebnis verkünden (Der Antrag ist angenommen). Die Wörter decken Regeln und Ergebnisse einer Abstimmung ab."
+  },
+  "prerequisites": [
+    {
+      "en": "Infinitive clauses with zu",
+      "fr": "Les propositions infinitives avec zu",
+      "de": "Infinitivsätze mit zu"
+    },
+    {
+      "en": "Basic vocabulary of clubs and meetings",
+      "fr": "Le vocabulaire de base des associations et des réunions",
+      "de": "Grundwortschatz zu Vereinen und Sitzungen"
+    }
+  ],
+  "roles": [
+    {
+      "id": "vorsitzende",
+      "label": "die Vorsitzende",
+      "translation": { "en": "the chairwoman", "fr": "la présidente" }
+    },
+    {
+      "id": "schriftfuehrer",
+      "label": "der Schriftführer",
+      "translation": { "en": "the secretary", "fr": "le secrétaire" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "antrag-stellen",
+      "text": "Ich stelle den Antrag",
+      "openEnd": true,
+      "translations": {
+        "en": ["I propose the motion", "I move"],
+        "fr": ["Je dépose une motion visant à", "Je propose la motion"]
+      },
+      "explanation": {
+        "en": "The formal way to propose a motion. What you want follows after a comma, in an infinitive clause with zu.",
+        "fr": "La formule officielle pour déposer une motion. Ce que tu demandes suit après une virgule, à l’infinitif avec zu.",
+        "de": "Die formelle Art, einen Antrag einzubringen. Was du erreichen willst, folgt nach einem Komma im Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Ich stelle den Antrag, den Beitrag zu senken.",
+        "translation": {
+          "en": "I propose the motion that the membership fee be reduced.",
+          "fr": "Je dépose une motion visant à baisser la cotisation."
+        }
+      }
+    },
+    {
+      "id": "antrag-begruenden",
+      "text": "Ich begründe den Antrag wie folgt",
+      "openEnd": true,
+      "translations": {
+        "en": ["My reasons for the motion are as follows"],
+        "fr": ["Voici les motifs de ma motion"]
+      },
+      "explanation": {
+        "en": "Introduces your reasons in a formal way. Wie folgt means as follows and is set off by a colon in writing.",
+        "fr": "Introduit tes arguments de façon officielle. Wie folgt signifie comme suit ; à l’écrit, on met ensuite deux-points.",
+        "de": "Leitet deine Gründe formell ein. Nach wie folgt steht in der Schrift ein Doppelpunkt."
+      },
+      "example": {
+        "text": "Ich begründe den Antrag wie folgt: Der Verein hat genug Geld.",
+        "translation": {
+          "en": "My reasons for the motion are as follows: the club has enough money.",
+          "fr": "Voici les motifs de ma motion : l’association a assez d’argent."
+        }
+      }
+    },
+    {
+      "id": "wortmeldungen",
+      "text": "Gibt es dazu Wortmeldungen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Would anyone like to speak on this?"],
+        "fr": ["Quelqu’un souhaite-t-il prendre la parole à ce sujet ?"]
+      },
+      "explanation": {
+        "en": "The chair opens the debate. A Wortmeldung is a request to speak.",
+        "fr": "La présidente ouvre le débat. Une Wortmeldung est une demande de parole.",
+        "de": "Damit eröffnet die Leitung die Aussprache. Mit einer Wortmeldung zeigt man, dass man sprechen möchte."
+      },
+      "example": {
+        "text": "Der Antrag liegt Ihnen vor. Gibt es dazu Wortmeldungen?",
+        "translation": {
+          "en": "You have the motion in front of you. Would anyone like to speak on this?",
+          "fr": "Vous avez la motion sous les yeux. Quelqu’un souhaite-t-il prendre la parole à ce sujet ?"
+        }
+      }
+    },
+    {
+      "id": "zur-abstimmung",
+      "text": "Wir kommen zur Abstimmung.",
+      "openEnd": false,
+      "translations": {
+        "en": ["We will now proceed to the vote."],
+        "fr": ["Nous passons au vote."]
+      },
+      "explanation": {
+        "en": "The chair closes the debate and starts the vote. The subject of the vote follows with über + accusative.",
+        "fr": "La présidente clôt le débat et lance le vote. L’objet du vote suit avec über + accusatif.",
+        "de": "Die Leitung geht von der Aussprache zur Abstimmung über. Der Gegenstand folgt mit über + Akkusativ."
+      },
+      "example": {
+        "text": "Die Aussprache ist beendet. Wir kommen zur Abstimmung.",
+        "translation": {
+          "en": "The debate is closed. We will now proceed to the vote.",
+          "fr": "Le débat est clos. Nous passons au vote."
+        }
+      }
+    },
+    {
+      "id": "wer-dafuer",
+      "text": "Wer ist dafür?",
+      "openEnd": false,
+      "translations": { "en": ["Who is in favour?"], "fr": ["Qui est pour ?"] },
+      "explanation": {
+        "en": "Asks for the votes in favour. In a series of questions you will also hear the short form Wer dafür?",
+        "fr": "Demande les voix pour. Dans une série de questions, on entend aussi la forme courte Wer dafür?",
+        "de": "Fragt nach den Jastimmen. In einer Reihe von Fragen hört man auch die Kurzform Wer dafür?"
+      },
+      "example": {
+        "text": "Ich bitte um das Handzeichen: Wer ist dafür?",
+        "translation": {
+          "en": "Please raise your hands: who is in favour?",
+          "fr": "Veuillez lever la main : qui est pour ?"
+        }
+      }
+    },
+    {
+      "id": "wer-dagegen",
+      "text": "Wer ist dagegen?",
+      "openEnd": false,
+      "translations": { "en": ["Who is against?"], "fr": ["Qui est contre ?"] },
+      "explanation": {
+        "en": "Asks for the votes against, usually after the votes in favour. Short form: Wer dagegen?",
+        "fr": "Demande les voix contre, en général après les voix pour. Forme courte : Wer dagegen?",
+        "de": "Fragt nach den Gegenstimmen, meist nach den Jastimmen. Kurzform: Wer dagegen?"
+      },
+      "example": {
+        "text": "Das ist notiert. Wer ist dagegen?",
+        "translation": {
+          "en": "That has been noted. Who is against?",
+          "fr": "C’est noté. Qui est contre ?"
+        }
+      }
+    },
+    {
+      "id": "enthaltungen",
+      "text": "Gibt es Enthaltungen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Are there any abstentions?"],
+        "fr": ["Y a-t-il des abstentions ?"]
+      },
+      "explanation": {
+        "en": "Asks who votes neither for nor against. Chairs often simply say Enthaltungen? The verb is sich enthalten.",
+        "fr": "Demande qui ne vote ni pour ni contre. On dit souvent simplement Enthaltungen? Le verbe est sich enthalten.",
+        "de": "Fragt, wer weder dafür noch dagegen stimmt. Oft sagt man nur: Enthaltungen? Das Verb ist sich enthalten."
+      },
+      "example": {
+        "text": "Und zum Schluss: Gibt es Enthaltungen?",
+        "translation": {
+          "en": "And finally: are there any abstentions?",
+          "fr": "Et pour finir : y a-t-il des abstentions ?"
+        }
+      }
+    },
+    {
+      "id": "angenommen",
+      "text": "Der Antrag ist angenommen.",
+      "openEnd": false,
+      "translations": { "en": ["The motion is carried."], "fr": ["La motion est adoptée."] },
+      "explanation": {
+        "en": "Announces a positive result. The opposite is Der Antrag ist abgelehnt.",
+        "fr": "Annonce un résultat positif. Le contraire est Der Antrag ist abgelehnt.",
+        "de": "Verkündet ein positives Ergebnis. Das Gegenteil ist: Der Antrag ist abgelehnt."
+      },
+      "example": {
+        "text": "Die Mehrheit ist dafür. Der Antrag ist angenommen.",
+        "translation": {
+          "en": "The majority is in favour. The motion is carried.",
+          "fr": "La majorité est pour. La motion est adoptée."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "satzung",
+      "term": "Satzung",
+      "teachingForm": "die Satzung",
+      "translations": {
+        "en": ["club constitution", "statutes"],
+        "fr": ["statuts (d’une association)", "statuts"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, singular in German: the written rules of a club.",
+        "fr": "Nom féminin, au singulier en allemand : les règles écrites d’une association.",
+        "de": "Feminines Nomen: die schriftlichen Regeln eines Vereins."
+      },
+      "example": {
+        "text": "Die Satzung regelt, wer stimmberechtigt ist.",
+        "translation": {
+          "en": "The club constitution lays down who is entitled to vote.",
+          "fr": "Les statuts fixent qui a le droit de vote."
+        }
+      }
+    },
+    {
+      "id": "handzeichen",
+      "term": "Handzeichen",
+      "teachingForm": "das Handzeichen",
+      "translations": { "en": ["show of hands"], "fr": ["vote à main levée", "main levée"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: raising your hand to vote. Per Handzeichen abstimmen means to vote by a show of hands.",
+        "fr": "Nom neutre : le fait de lever la main pour voter. Per Handzeichen abstimmen signifie voter à main levée.",
+        "de": "Neutrales Nomen: das Heben der Hand bei der Abstimmung. Man stimmt per Handzeichen ab."
+      },
+      "example": {
+        "text": "Wir stimmen per Handzeichen ab.",
+        "translation": { "en": "We vote by a show of hands.", "fr": "Nous votons à main levée." }
+      }
+    },
+    {
+      "id": "gegenstimme",
+      "term": "Gegenstimme",
+      "teachingForm": "die Gegenstimme",
+      "translations": { "en": ["vote against"], "fr": ["voix contre"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a vote against a motion. The opposite is die Jastimme.",
+        "fr": "Nom féminin : une voix contre une motion. Le contraire est die Jastimme.",
+        "de": "Feminines Nomen: eine Stimme gegen einen Antrag. Das Gegenteil ist die Jastimme."
+      },
+      "example": {
+        "text": "Es gab nur eine Gegenstimme.",
+        "translation": {
+          "en": "There was only one vote against.",
+          "fr": "Il n’y a eu qu’une voix contre."
+        }
+      }
+    },
+    {
+      "id": "einstimmig",
+      "term": "einstimmig",
+      "teachingForm": "einstimmig",
+      "translations": { "en": ["unanimous", "unanimously"], "fr": ["unanime", "à l’unanimité"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Describes a decision with no votes against. It is also used as an adverb: einstimmig wählen.",
+        "fr": "Qualifie une décision sans voix contre. S’emploie aussi comme adverbe : einstimmig wählen.",
+        "de": "Beschreibt eine Entscheidung ohne Gegenstimmen. Auch als Adverb: einstimmig wählen."
+      },
+      "example": {
+        "text": "Der Vorstand wurde einstimmig gewählt.",
+        "translation": {
+          "en": "The committee was elected unanimously.",
+          "fr": "Le bureau a été élu à l’unanimité."
+        }
+      }
+    },
+    {
+      "id": "beschlussfaehig",
+      "term": "beschlussfähig",
+      "teachingForm": "beschlussfähig",
+      "translations": {
+        "en": ["quorate", "having a quorum"],
+        "fr": ["apte à délibérer (quorum atteint)", "apte à délibérer"]
+      },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Said of a meeting that is allowed to take valid decisions, for example because enough members are present.",
+        "fr": "Se dit d’une assemblée qui peut prendre des décisions valables, par exemple parce qu’assez de membres sont présents.",
+        "de": "So nennt man eine Versammlung, die gültige Beschlüsse fassen darf, etwa weil genug Mitglieder da sind."
+      },
+      "example": {
+        "text": "Die Versammlung ist beschlussfähig.",
+        "translation": {
+          "en": "The meeting is quorate.",
+          "fr": "L’assemblée est apte à délibérer."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

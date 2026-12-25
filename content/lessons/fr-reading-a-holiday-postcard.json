@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-holiday-postcard",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire une carte postale",
+  "objective": {
+    "en": "Read a holiday postcard, recognise how it begins and ends, and find where the writer is, who with, and what the weather is like.",
+    "fr": "Lire une carte postale de vacances, repérer le début et la fin, et trouver où est l’auteur, avec qui et le temps qu’il fait.",
+    "de": "Eine Urlaubskarte lesen, Anfang und Ende erkennen und herausfinden, wo die Person ist, mit wem und wie das Wetter ist."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:16:47.399Z",
+    "inputHashes": {
+      "outline": "16f81f7d28c99a46a60216ec2cccc6785ba965be5840e8aabf1cc36589768fb7",
+      "brief": "d196c2a8246c997f6056b1a376319e21a92aedea877ba5f2da9d9b71de803b9a"
+    }
+  },
+  "kind": "reading",
+  "theme": "weather",
+  "genre": "postcard",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": null,
+      "meta": ["Nice, le 12 juillet"],
+      "paragraphs": [
+        "Chère Léa,",
+        "Je suis en vacances à Nice avec ma sœur Julie. L’hôtel est petit, mais il est à côté de la plage. Il fait beau et il fait chaud : 30 degrés !",
+        "Le matin, on va à la plage. L’après-midi, on visite la ville. Le soir, on mange une glace au port. Demain, on va à Monaco en train.",
+        "Et toi, ça va ? Il pleut à Paris ?",
+        "Grosses bises et à bientôt !\nNina"
+      ],
+      "highlights": [
+        { "keywordId": "chere", "text": "Chère" },
+        { "keywordId": "en-vacances", "text": "en vacances" },
+        { "keywordId": "la-plage", "text": "la plage" },
+        { "keywordId": "il-fait-beau", "text": "Il fait beau" },
+        { "keywordId": "grosses-bises", "text": "Grosses bises" },
+        { "keywordId": "a-bientot", "text": "à bientôt" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["Chamonix, le 3 février"],
+      "paragraphs": [
+        "Salut Paul,",
+        "Je suis à la montagne avec mes parents. Il neige et il fait très froid ! Le matin, je fais du ski. Le soir, on mange une fondue au restaurant.",
+        "À bientôt,\nHugo"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "chere",
+                "en-vacances",
+                "la-plage",
+                "il-fait-beau",
+                "grosses-bises",
+                "a-bientot"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "chere",
+                "en-vacances",
+                "la-plage",
+                "il-fait-beau",
+                "grosses-bises",
+                "a-bientot"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 85,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 65
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "author",
+              "question": "Qui écrit cette carte ?",
+              "options": [
+                { "optionId": "o1", "text": "Julie, la sœur de Nina" },
+                { "optionId": "o2", "text": "Nina, une amie de Léa" },
+                { "optionId": "o3", "text": "Léa, une amie de Nina" },
+                { "optionId": "o4", "text": "L’hôtel, à une cliente" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The writer’s name is at the end: Nina. The name at the beginning, after Chère, is the person who receives the card: Léa.",
+                "fr": "Le nom de l’auteur est à la fin : Nina. Le nom au début, après Chère, est celui de la personne qui reçoit la carte : Léa.",
+                "de": "Der Name der Schreiberin steht am Ende: Nina. Der Name am Anfang, nach Chère, ist die Empfängerin: Léa."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-where",
+              "question": "Où est Nina ?",
+              "options": [
+                { "optionId": "o1", "text": "À Monaco" },
+                { "optionId": "o2", "text": "À Paris" },
+                { "optionId": "o3", "text": "À Nice" },
+                { "optionId": "o4", "text": "À la montagne" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Je suis en vacances à Nice. The place is also at the top, before the date. She is going to Monaco tomorrow (demain).",
+                "fr": "Je suis en vacances à Nice. Le lieu est aussi en haut, avant la date. Monaco, c’est pour demain.",
+                "de": "Je suis en vacances à Nice. Der Ort steht auch oben, vor dem Datum. Nach Monaco fährt sie erst morgen (demain)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-with",
+              "question": "Avec qui est-elle en vacances ?",
+              "options": [
+                { "optionId": "o1", "text": "Avec sa sœur" },
+                { "optionId": "o2", "text": "Avec Léa" },
+                { "optionId": "o3", "text": "Avec ses parents" },
+                { "optionId": "o4", "text": "Avec son frère" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Look for avec: avec ma sœur Julie. Léa is the friend who receives the card.",
+                "fr": "Cherche le mot avec : avec ma sœur Julie. Léa est l’amie qui reçoit la carte.",
+                "de": "Such das Wort avec: avec ma sœur Julie. Léa ist die Freundin, die die Karte bekommt."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-weather",
+              "statement": "À Nice, il pleut et il fait froid.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: il fait beau et il fait chaud, 30 degrees. Il pleut is in Nina’s question about Paris.",
+                "fr": "Faux : il fait beau et il fait chaud, 30 degrés. Il pleut est dans la question de Nina sur Paris.",
+                "de": "Falsch: il fait beau et il fait chaud, 30 Grad. Il pleut steht in Ninas Frage zu Paris."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-ending",
+              "question": "Comment Nina finit-elle sa carte ?",
+              "options": [
+                { "optionId": "o1", "text": "Chère Léa" },
+                { "optionId": "o2", "text": "Bonne journée, Léa" },
+                { "optionId": "o3", "text": "Et toi, ça va ?" },
+                { "optionId": "o4", "text": "Grosses bises et à bientôt !" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Grosses bises et à bientôt ! comes just before her name. Chère Léa opens the card.",
+                "fr": "Grosses bises et à bientôt ! est juste avant son nom. Chère Léa est au début de la carte.",
+                "de": "Grosses bises et à bientôt ! steht direkt vor ihrem Namen. Chère Léa steht am Anfang der Karte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Elle parle du temps à Nice." },
+                { "pieceId": "p5", "text": "Elle dit au revoir." },
+                { "pieceId": "p1", "text": "Nina dit bonjour à Léa." },
+                { "pieceId": "p4", "text": "Elle raconte ses journées." },
+                { "pieceId": "p2", "text": "Elle dit où elle est et avec qui." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Greeting (Chère Léa), place and company (à Nice avec ma sœur), weather (Il fait beau), the days (Le matin…), then goodbye (Grosses bises et à bientôt).",
+                "fr": "Le bonjour (Chère Léa), le lieu et avec qui (à Nice avec ma sœur), le temps (Il fait beau), les journées (Le matin…), puis l’au revoir (Grosses bises et à bientôt).",
+                "de": "Begrüßung (Chère Léa), Ort und Begleitung (à Nice avec ma sœur), Wetter (Il fait beau), die Tage (Le matin…), dann der Abschied (Grosses bises et à bientôt)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 130,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-opening",
+              "question": "Comment Hugo commence-t-il sa carte ?",
+              "options": [
+                { "optionId": "o1", "text": "À bientôt" },
+                { "optionId": "o2", "text": "Salut Paul" },
+                { "optionId": "o3", "text": "Cher Hugo" },
+                { "optionId": "o4", "text": "Grosses bises" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Salut Paul is the friendly opening. À bientôt is at the end of the card.",
+                "fr": "Salut Paul est le début, amical. À bientôt est à la fin de la carte.",
+                "de": "Salut Paul ist der freundschaftliche Anfang. À bientôt steht am Ende der Karte."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-where",
+              "question": "Où est Hugo ?",
+              "options": [
+                { "optionId": "o1", "text": "À la plage" },
+                { "optionId": "o2", "text": "À Nice" },
+                { "optionId": "o3", "text": "À Paris" },
+                { "optionId": "o4", "text": "À la montagne" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Je suis à la montagne. He is writing from Chamonix, in the Alps.",
+                "fr": "Je suis à la montagne. Il écrit de Chamonix, dans les Alpes.",
+                "de": "Je suis à la montagne. Er schreibt aus Chamonix in den Alpen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-with",
+              "question": "Avec qui est Hugo ?",
+              "options": [
+                { "optionId": "o1", "text": "Avec Paul" },
+                { "optionId": "o2", "text": "Avec sa sœur" },
+                { "optionId": "o3", "text": "Avec ses parents" },
+                { "optionId": "o4", "text": "Avec ses collègues" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Avec mes parents: with his parents. Paul receives the card.",
+                "fr": "Avec mes parents : Hugo est avec ses parents. Paul reçoit la carte.",
+                "de": "Avec mes parents: mit seinen Eltern. Paul bekommt die Karte."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-weather",
+              "question": "Quel temps fait-il à Chamonix ?",
+              "options": [
+                { "optionId": "o1", "text": "Il neige et il fait froid." },
+                { "optionId": "o2", "text": "Il fait beau et chaud." },
+                { "optionId": "o3", "text": "Il pleut et il fait chaud." },
+                { "optionId": "o4", "text": "Il pleut, mais il ne fait pas froid." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Il neige et il fait très froid: it is snowing and very cold.",
+                "fr": "Hugo écrit : Il neige et il fait très froid !",
+                "de": "Il neige et il fait très froid: Es schneit und es ist sehr kalt."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-evening",
+              "statement": "Le soir, Hugo mange au restaurant.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Le soir, on mange une fondue au restaurant. Here on means Hugo and his parents.",
+                "fr": "Vrai : Le soir, on mange une fondue au restaurant. Ici, on veut dire Hugo et ses parents.",
+                "de": "Richtig: Le soir, on mange une fondue au restaurant. Mit on sind hier Hugo und seine Eltern gemeint."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

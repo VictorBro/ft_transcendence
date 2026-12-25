@@ -176,7 +176,7 @@ finished twice in a day counts once. Nothing tracks minutes, and `DailyStat` is 
 
 > **Open, for the team: how long a lesson takes.** The goal counts lessons at
 > `LESSON_MINUTES = 10`, but the ready lessons are planned at 8 to 37 minutes
-> (`estimatedMinutes`, median 18), so the six lessons of the 60-minute goal can take well over an
+> (`estimatedMinutes`, median 19), so the six lessons of the 60-minute goal can take well over an
 > hour. Either the
 > goal keeps counting 1, 3 or 6 lessons and the minutes are a rough label, or the authoring kit
 > ([#83](https://github.com/VictorBro/ft_transcendence/issues/83)) keeps lessons nearer ten
@@ -217,8 +217,8 @@ backwards: it is never before its `lastGoalDay` or its newest result's day, so a
 cannot undo a day that was already met.
 
 **A level is complete when every ready lesson was attempted and at least 80% are passed.** A
-lesson is passed when its best score is 70 or more. With 12 ready lessons per level today, that is
-all 12 attempted and 10 passed; the bar moves as more lessons become ready. Only a complete level offers "Start B1": attempting
+lesson is passed when its best score is 70 or more. At A1, with 120
+lessons, that is all 120 attempted and 96 passed; the bar moves if lessons are added. Only a complete level offers "Start B1": attempting
 every lesson means the whole syllabus was seen, and 80% means it was learned, without asking for a
 perfect score on each one. The learner can still change level, or retake placement, at any time.
 **Switching level keeps all progress**: nothing is reset, and switching back continues where the
@@ -229,7 +229,7 @@ regenerates nothing and moves no progress: the same list of lessons is simply wa
 slower. A syllabus per goal would mean three copies of every level to generate and review, and a
 learner dropping from 60 to 10 would need their finished lessons mapped onto a different list.
 Every language has the same number of outline entries per level, from 120 at A1 to 320 at C2:
-3,990 `Lesson` rows in all, of which **588 are ready, the head of each language and level outline** ([content/lessons.md](../content/lessons.md) §2).
+3,990 `Lesson` rows in all, of which **all are ready** ([content/lessons.md](../content/lessons.md) §2).
 How many there are and how they are split by kind is in [content/lessons.md](../content/lessons.md) §0 to §3, how the
 seed sets `ready` in §4, and how they are written in §7.
 

@@ -1,0 +1,1340 @@
+{
+  "schemaVersion": 2,
+  "id": "de-calling-in-sick",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Sich krankmelden",
+  "objective": {
+    "en": "Phone work or school, say who you are, and report that you or your child is ill and staying at home.",
+    "fr": "Appeler le travail ou l’école, dire qui tu es et signaler que toi ou ton enfant êtes malades et restez à la maison.",
+    "de": "Bei der Arbeit oder in der Schule anrufen, deinen Namen sagen und dich oder dein Kind krankmelden."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:04:47.730Z",
+    "inputHashes": {
+      "outline": "3b9954b5541300dd2f74dd3ff2418d7392f9af7020533da0617bacfc2c0c8c5a",
+      "brief": "709657431fc9da3f60c8a1811dd6f17df2d39a8959409085754ec51337e2e4d8"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["anruf", "sekretariat", "klassenlehrerin", "attest"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "hier-ist",
+                "krankmelden",
+                "bin-krank",
+                "mein-sohn",
+                "er-bleibt",
+                "gute-besserung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "sekretaerin",
+                  "text": "Firma Berger, guten Morgen.",
+                  "translation": {
+                    "en": "Berger, good morning.",
+                    "fr": "Entreprise Berger, bonjour."
+                  },
+                  "note": {
+                    "en": "At work, people often answer the phone with the company name.",
+                    "fr": "Au travail, on répond souvent au téléphone avec le nom de l’entreprise.",
+                    "de": "Bei der Arbeit meldet man sich am Telefon oft mit dem Namen der Firma."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "anrufer",
+                  "text": "Guten Morgen. Hier ist Nowak. Ich möchte mich krankmelden.",
+                  "translation": {
+                    "en": "Good morning. This is Nowak. I’d like to call in sick.",
+                    "fr": "Bonjour. Ici Nowak. Je voudrais signaler que je suis malade."
+                  },
+                  "note": {
+                    "en": "First your name, then the reason for the call.",
+                    "fr": "D’abord ton nom, puis la raison de l’appel.",
+                    "de": "Erst dein Name, dann der Grund für den Anruf."
+                  },
+                  "expressionIds": ["hier-ist", "krankmelden"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "sekretaerin",
+                  "text": "Guten Morgen, Herr Nowak. Was ist los?",
+                  "translation": {
+                    "en": "Good morning, Mr Nowak. What’s the matter?",
+                    "fr": "Bonjour, monsieur Nowak. Qu’est-ce qui se passe ?"
+                  },
+                  "note": {
+                    "en": "Was ist los? asks what has happened.",
+                    "fr": "Was ist los? demande ce qui se passe.",
+                    "de": "Mit Was ist los? fragt man, was passiert ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "anrufer",
+                  "text": "Ich bin krank und kann heute nicht kommen. Ich habe Kopfschmerzen.",
+                  "translation": {
+                    "en": "I’m ill and can’t come in today. I have a headache.",
+                    "fr": "Je suis malade et je ne peux pas venir aujourd’hui. J’ai mal à la tête."
+                  },
+                  "note": {
+                    "en": "The second ich is left out after und: … und kann heute nicht kommen.",
+                    "fr": "Après und, on ne répète pas ich : … und kann heute nicht kommen.",
+                    "de": "Nach und fällt das zweite ich weg: … und kann heute nicht kommen."
+                  },
+                  "expressionIds": ["bin-krank"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "sekretaerin",
+                  "text": "Das tut mir leid. Und wie geht es Ihrer Familie?",
+                  "translation": {
+                    "en": "I’m sorry to hear that. And how is your family?",
+                    "fr": "Je suis désolée. Et comment va votre famille ?"
+                  },
+                  "note": {
+                    "en": "Das tut mir leid shows sympathy here.",
+                    "fr": "Das tut mir leid exprime ici la compassion.",
+                    "de": "Das tut mir leid zeigt hier Mitgefühl."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "anrufer",
+                  "text": "Nicht so gut. Mein Sohn hat Fieber. Er bleibt zu Hause.",
+                  "translation": {
+                    "en": "Not so well. My son has a fever. He is staying at home.",
+                    "fr": "Pas très bien. Mon fils a de la fièvre. Il reste à la maison."
+                  },
+                  "note": {
+                    "en": "You can say the same two sentences when you phone the school.",
+                    "fr": "Tu peux dire les deux mêmes phrases quand tu appelles l’école.",
+                    "de": "Diese zwei Sätze kannst du auch in der Schule am Telefon sagen."
+                  },
+                  "expressionIds": ["mein-sohn", "er-bleibt"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "sekretaerin",
+                  "text": "Oje! Gehen Sie heute zum Arzt?",
+                  "translation": {
+                    "en": "Oh dear! Are you going to the doctor today?",
+                    "fr": "Oh là là ! Vous allez chez le médecin aujourd’hui ?"
+                  },
+                  "note": {
+                    "en": "Oje! is a friendly reaction to bad news.",
+                    "fr": "Oje! est une réaction aimable à une mauvaise nouvelle.",
+                    "de": "Oje! ist eine freundliche Reaktion auf eine schlechte Nachricht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "anrufer",
+                  "text": "Ja, um zehn Uhr. Ich schicke Ihnen dann das Attest.",
+                  "translation": {
+                    "en": "Yes, at ten o’clock. Then I’ll send you the doctor’s note.",
+                    "fr": "Oui, à dix heures. Je vous envoie ensuite le certificat médical."
+                  },
+                  "note": {
+                    "en": "Das Attest is the doctor’s note for work or school.",
+                    "fr": "Das Attest est le certificat du médecin pour le travail ou l’école.",
+                    "de": "Das Attest kommt vom Arzt und ist für die Arbeit oder die Schule."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "sekretaerin",
+                  "text": "Danke. Gute Besserung!",
+                  "translation": {
+                    "en": "Thank you. Get well soon!",
+                    "fr": "Merci. Bon rétablissement !"
+                  },
+                  "note": {
+                    "en": "You can answer Gute Besserung! with Danke or Vielen Dank.",
+                    "fr": "Tu peux répondre à Gute Besserung! par Danke ou Vielen Dank.",
+                    "de": "Auf Gute Besserung! kannst du mit Danke oder Vielen Dank antworten."
+                  },
+                  "expressionIds": ["gute-besserung"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "anrufer",
+                  "text": "Vielen Dank. Auf Wiederhören!",
+                  "translation": {
+                    "en": "Thank you very much. Goodbye!",
+                    "fr": "Merci beaucoup. Au revoir !"
+                  },
+                  "note": {
+                    "en": "Auf Wiederhören is the polite goodbye on the phone.",
+                    "fr": "Auf Wiederhören est l’au revoir poli au téléphone.",
+                    "de": "Auf Wiederhören sagt man höflich am Ende eines Telefongesprächs."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "hier-ist",
+                  "answerExplanation": {
+                    "en": "Hier ist + your name says who is calling.",
+                    "fr": "Hier ist + ton nom dit qui appelle.",
+                    "de": "Hier ist + dein Name sagt, wer anruft."
+                  }
+                },
+                {
+                  "id": "krankmelden",
+                  "answerExplanation": {
+                    "en": "Sich krankmelden means to report that you are ill.",
+                    "fr": "Sich krankmelden veut dire signaler qu’on est malade.",
+                    "de": "Sich krankmelden heißt: sagen, dass man krank ist und nicht kommt."
+                  }
+                },
+                {
+                  "id": "bin-krank",
+                  "answerExplanation": {
+                    "en": "Krank means ill; nicht kommen können means not to be able to come.",
+                    "fr": "Krank veut dire malade ; nicht kommen können, ne pas pouvoir venir.",
+                    "de": "Der Satz nennt den Grund (krank) und die Folge (nicht kommen)."
+                  }
+                },
+                {
+                  "id": "mein-sohn",
+                  "answerExplanation": {
+                    "en": "Mein Sohn is my son; Fieber is a fever.",
+                    "fr": "Mein Sohn, c’est mon fils ; Fieber, c’est la fièvre.",
+                    "de": "Der Satz sagt, was das Kind hat: Fieber."
+                  }
+                },
+                {
+                  "id": "er-bleibt",
+                  "answerExplanation": {
+                    "en": "Bleiben means to stay; zu Hause means at home.",
+                    "fr": "Bleiben veut dire rester ; zu Hause, à la maison.",
+                    "de": "Zu Hause bleiben heißt: nicht weggehen."
+                  }
+                },
+                {
+                  "id": "gute-besserung",
+                  "answerExplanation": {
+                    "en": "This is the wish for someone who is ill.",
+                    "fr": "C’est le souhait pour une personne malade.",
+                    "de": "Das wünscht man einer kranken Person."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "anruf",
+                  "answerExplanation": {
+                    "en": "Der Anruf comes from anrufen, to phone.",
+                    "fr": "Der Anruf vient de anrufen, téléphoner.",
+                    "de": "Der Anruf kommt von anrufen."
+                  }
+                },
+                {
+                  "id": "sekretariat",
+                  "answerExplanation": {
+                    "en": "Das Sekretariat is the office you phone at a school.",
+                    "fr": "Das Sekretariat est le bureau que tu appelles dans une école.",
+                    "de": "Im Sekretariat rufst du an, wenn dein Kind krank ist."
+                  }
+                },
+                {
+                  "id": "klassenlehrerin",
+                  "answerExplanation": {
+                    "en": "Klasse + Lehrerin: the teacher responsible for a class.",
+                    "fr": "Klasse + Lehrerin : la professeure responsable d’une classe.",
+                    "de": "Klasse + Lehrerin: Sie ist für eine Klasse verantwortlich."
+                  }
+                },
+                {
+                  "id": "attest",
+                  "answerExplanation": {
+                    "en": "Das Attest comes from the doctor.",
+                    "fr": "Das Attest vient du médecin.",
+                    "de": "Das Attest bekommst du vom Arzt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["anruf", "sekretariat", "klassenlehrerin", "attest"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "hier-ist",
+              "context": { "roleId": "sekretaerin", "text": "Grundschule am Park, guten Morgen." },
+              "roleId": "anrufer",
+              "before": "Guten Morgen.",
+              "after": "Nowak, der Vater von Paul.",
+              "choiceExpressionIds": ["er-bleibt", "hier-ist", "mein-sohn", "gute-besserung"],
+              "answerExplanation": {
+                "en": "A name follows, so he is saying who is calling: Hier ist Nowak.",
+                "fr": "Un nom suit : il dit donc qui appelle, Hier ist Nowak.",
+                "de": "Danach kommt ein Name. Er sagt also, wer anruft: Hier ist Nowak."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "krankmelden",
+              "context": {
+                "roleId": "sekretaerin",
+                "text": "Firma Berger, guten Tag. Was kann ich für Sie tun?"
+              },
+              "roleId": "anrufer",
+              "before": "Guten Tag, Nowak hier.",
+              "after": "",
+              "choiceExpressionIds": ["gute-besserung", "hier-ist", "krankmelden", "er-bleibt"],
+              "answerExplanation": {
+                "en": "She asks what he wants, so he gives the reason for his call.",
+                "fr": "Elle demande ce qu’il veut : il donne donc la raison de son appel.",
+                "de": "Sie fragt, was er möchte. Er nennt also den Grund für seinen Anruf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "bin-krank",
+              "context": {
+                "roleId": "sekretaerin",
+                "text": "Guten Morgen, Herr Nowak. Kommen Sie heute ins Büro?"
+              },
+              "roleId": "anrufer",
+              "before": "Nein, leider nicht.",
+              "after": "",
+              "choiceExpressionIds": ["bin-krank", "er-bleibt", "hier-ist", "gute-besserung"],
+              "answerExplanation": {
+                "en": "She asks about him, so he answers with ich and says why he is not coming.",
+                "fr": "Elle parle de lui : il répond avec ich et dit pourquoi il ne vient pas.",
+                "de": "Sie fragt nach ihm. Er antwortet mit ich und sagt, warum er nicht kommt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "mein-sohn",
+              "context": { "roleId": "sekretaerin", "text": "Warum kommt Paul heute nicht?" },
+              "roleId": "anrufer",
+              "before": "",
+              "after": "Er hat 39 Grad.",
+              "choiceExpressionIds": ["krankmelden", "gute-besserung", "hier-ist", "mein-sohn"],
+              "answerExplanation": {
+                "en": "The question is about Paul, and 39 Grad fits a fever.",
+                "fr": "La question concerne Paul, et 39 Grad correspond à la fièvre.",
+                "de": "In der Frage geht es um Paul, und 39 Grad passen zu Fieber."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "er-bleibt",
+              "context": { "roleId": "sekretaerin", "text": "Kommt Paul heute in die Schule?" },
+              "roleId": "anrufer",
+              "before": "Nein, er ist krank.",
+              "after": "",
+              "choiceExpressionIds": ["hier-ist", "er-bleibt", "gute-besserung", "krankmelden"],
+              "answerExplanation": {
+                "en": "Paul is ill and not going to school, so he is staying at home.",
+                "fr": "Paul est malade et ne va pas à l’école : il reste donc à la maison.",
+                "de": "Paul ist krank und geht nicht in die Schule. Er bleibt also zu Hause."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "gute-besserung",
+              "context": {
+                "roleId": "anrufer",
+                "text": "Ich habe Fieber und gehe jetzt zum Arzt."
+              },
+              "roleId": "sekretaerin",
+              "before": "Das tut mir leid, Herr Nowak.",
+              "after": "",
+              "choiceExpressionIds": ["krankmelden", "er-bleibt", "gute-besserung", "hier-ist"],
+              "answerExplanation": {
+                "en": "He is ill, so she wishes him a good recovery.",
+                "fr": "Il est malade : elle lui souhaite donc un bon rétablissement.",
+                "de": "Er ist krank. Deshalb wünscht sie ihm gute Besserung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "hier-ist",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Guten Abend," },
+                { "tokenId": "t2", "text": "hier" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "Nowak." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Greeting first, then hier ist + name.",
+                "fr": "D’abord la salutation, puis hier ist + nom.",
+                "de": "Erst der Gruß, dann hier ist + Name."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "krankmelden",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Guten Tag." },
+                { "tokenId": "t2", "text": "Ich" },
+                { "tokenId": "t3", "text": "möchte" },
+                { "tokenId": "t4", "text": "mich" },
+                { "tokenId": "t5", "text": "krankmelden." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Möchte is in position 2, and krankmelden goes to the end.",
+                "fr": "Möchte est en position 2, et krankmelden va à la fin.",
+                "de": "Möchte steht auf Position 2, krankmelden steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "bin-krank",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "bin krank" },
+                { "tokenId": "t3", "text": "und" },
+                { "tokenId": "t4", "text": "kann" },
+                { "tokenId": "t5", "text": "heute" },
+                { "tokenId": "t6", "text": "nicht kommen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the reason, then und kann heute nicht kommen, with kommen at the end.",
+                "fr": "D’abord la raison, puis und kann heute nicht kommen, avec kommen à la fin.",
+                "de": "Erst der Grund, dann und kann heute nicht kommen, mit kommen am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "mein-sohn",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mein" },
+                { "tokenId": "t2", "text": "Sohn" },
+                { "tokenId": "t3", "text": "hat" },
+                { "tokenId": "t4", "text": "Fieber" },
+                { "tokenId": "t5", "text": "und Kopfschmerzen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Person first, then hat, then what he has.",
+                "fr": "D’abord la personne, puis hat, puis ce qu’il a.",
+                "de": "Erst die Person, dann hat, dann die Krankheit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "er-bleibt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Er" },
+                { "tokenId": "t2", "text": "bleibt" },
+                { "tokenId": "t3", "text": "zu" },
+                { "tokenId": "t4", "text": "Hause" },
+                { "tokenId": "t5", "text": "und schläft." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb bleibt is in position 2, then comes zu Hause.",
+                "fr": "Le verbe bleibt est en position 2, puis vient zu Hause.",
+                "de": "Das Verb bleibt steht auf Position 2, dann kommt zu Hause."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "gute-besserung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Danke" },
+                { "tokenId": "t2", "text": "für" },
+                { "tokenId": "t3", "text": "den Anruf" },
+                { "tokenId": "t4", "text": "und" },
+                { "tokenId": "t5", "text": "gute" },
+                { "tokenId": "t6", "text": "Besserung!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the thanks for the call, then the wish at the end.",
+                "fr": "D’abord le merci pour l’appel, puis le souhait à la fin.",
+                "de": "Erst der Dank für den Anruf, dann am Ende der Wunsch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "hier-ist",
+              "context": {
+                "roleId": "sekretaerin",
+                "text": "Grundschule am Park, Sekretariat, guten Tag."
+              },
+              "roleId": "anrufer",
+              "options": [
+                { "optionId": "o1", "text": "Gute Besserung!" },
+                { "optionId": "o2", "text": "Guten Tag, hier ist Nowak, der Vater von Paul." },
+                { "optionId": "o3", "text": "Er kommt morgen wieder." },
+                { "optionId": "o4", "text": "Ja, um zehn Uhr." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The secretary answers the phone, so the caller greets her and gives his name.",
+                "fr": "La secrétaire décroche : l’homme la salue et dit son nom.",
+                "de": "Die Sekretärin geht ans Telefon. Der Anrufer grüßt und sagt seinen Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "krankmelden",
+              "context": {
+                "roleId": "sekretaerin",
+                "text": "Guten Morgen, Herr Nowak. Was kann ich für Sie tun?"
+              },
+              "roleId": "anrufer",
+              "options": [
+                { "optionId": "o1", "text": "Hier ist Frau Lange." },
+                { "optionId": "o2", "text": "Gute Besserung, Frau Lange!" },
+                { "optionId": "o3", "text": "Auf Wiederhören!" },
+                { "optionId": "o4", "text": "Ich möchte mich krankmelden. Ich habe Fieber." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks what she can do for him: he says why he is calling.",
+                "fr": "Elle demande ce qu’elle peut faire pour lui : il dit pourquoi il appelle.",
+                "de": "Sie fragt, was sie für ihn tun kann. Er sagt, warum er anruft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "bin-krank",
+              "context": {
+                "roleId": "sekretaerin",
+                "text": "Herr Nowak, wo sind Sie? Es ist schon neun Uhr!"
+              },
+              "roleId": "anrufer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Entschuldigung! Ich bin krank und kann heute nicht kommen."
+                },
+                { "optionId": "o2", "text": "Er bleibt zu Hause." },
+                { "optionId": "o3", "text": "Gute Besserung!" },
+                { "optionId": "o4", "text": "Ja, meine Tochter auch." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She is waiting for him at work, so he explains why he is not there.",
+                "fr": "Elle l’attend au travail : il explique pourquoi il n’est pas là.",
+                "de": "Sie wartet bei der Arbeit auf ihn. Er erklärt, warum er nicht da ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "mein-sohn",
+              "context": { "roleId": "sekretaerin", "text": "Paul ist krank? Was hat er denn?" },
+              "roleId": "anrufer",
+              "options": [
+                { "optionId": "o1", "text": "Er ist acht Jahre alt." },
+                { "optionId": "o2", "text": "Ich heiße Nowak." },
+                { "optionId": "o3", "text": "Mein Sohn hat Fieber. Er ist sehr müde." },
+                { "optionId": "o4", "text": "Um acht Uhr." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Was hat er? asks about the illness: he has a fever.",
+                "fr": "Was hat er? porte sur la maladie : il a de la fièvre.",
+                "de": "Was hat er? fragt nach der Krankheit: Er hat Fieber."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "er-bleibt",
+              "context": { "roleId": "sekretaerin", "text": "Kommt Ihr Sohn morgen wieder?" },
+              "roleId": "anrufer",
+              "options": [
+                { "optionId": "o1", "text": "Nein, ich heiße Nowak." },
+                { "optionId": "o2", "text": "Nein, noch nicht. Er bleibt zu Hause." },
+                { "optionId": "o3", "text": "Ja, gestern." },
+                { "optionId": "o4", "text": "Gute Besserung!" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks about tomorrow: the son is not coming back yet.",
+                "fr": "Elle parle de demain : le fils ne revient pas encore.",
+                "de": "Sie fragt nach morgen: Der Sohn kommt noch nicht wieder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "gute-besserung",
+              "context": { "roleId": "anrufer", "text": "Ich bin krank und gehe heute zum Arzt." },
+              "roleId": "sekretaerin",
+              "options": [
+                { "optionId": "o1", "text": "Herzlichen Glückwunsch!" },
+                { "optionId": "o2", "text": "Guten Appetit!" },
+                { "optionId": "o3", "text": "Ich möchte mich krankmelden." },
+                { "optionId": "o4", "text": "Oh, das tut mir leid. Gute Besserung!" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "To someone who is ill, you say Gute Besserung!",
+                "fr": "À une personne malade, on dit Gute Besserung !",
+                "de": "Zu einer kranken Person sagt man Gute Besserung!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-anruf",
+              "wordId": "anruf",
+              "prompt": { "en": "phone call (An…)", "fr": "appel téléphonique (An…)" },
+              "accepted": { "answers": ["der Anruf"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Anruf.",
+                "fr": "Nom masculin : der Anruf.",
+                "de": "Maskulines Nomen: der Anruf."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sekretariat",
+              "wordId": "sekretariat",
+              "prompt": { "en": "school office (Se…)", "fr": "secrétariat (Se…)" },
+              "accepted": { "answers": ["das Sekretariat"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Sekretariat.",
+                "fr": "Nom neutre : das Sekretariat.",
+                "de": "Neutrales Nomen: das Sekretariat."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-klassenlehrerin",
+              "wordId": "klassenlehrerin",
+              "prompt": {
+                "en": "class teacher (woman) (Kl…)",
+                "fr": "professeure principale (Kl…)"
+              },
+              "accepted": {
+                "answers": ["die Klassenlehrerin", "die Klassenleiterin", "die Klassleiterin"]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun with -in: die Klassenlehrerin.",
+                "fr": "Nom féminin en -in : die Klassenlehrerin.",
+                "de": "Feminines Nomen mit -in: die Klassenlehrerin."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-attest",
+              "wordId": "attest",
+              "prompt": { "en": "doctor’s note (At…)", "fr": "certificat médical (At…)" },
+              "accepted": { "answers": ["das Attest"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Attest.",
+                "fr": "Nom neutre : das Attest.",
+                "de": "Neutrales Nomen: das Attest."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "krankmelden",
+              "context": { "roleId": "sekretaerin", "text": "Firma Berger, Lange, guten Morgen." },
+              "roleId": "anrufer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Hier Nowak. Ich" },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "mich" },
+                { "tokenId": "t4", "text": "krankmelden." },
+                { "tokenId": "t5", "text": "mir" },
+                { "tokenId": "t6", "text": "möchten" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With ich the form is möchte, and sich krankmelden takes mich, not mir.",
+                "fr": "Avec ich, la forme est möchte, et sich krankmelden prend mich, pas mir.",
+                "de": "Bei ich heißt die Form möchte, und bei sich krankmelden steht mich, nicht mir."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "bin-krank",
+              "context": {
+                "roleId": "sekretaerin",
+                "text": "Kommen Sie heute zur Arbeit, Herr Nowak?"
+              },
+              "roleId": "anrufer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein, ich bin" },
+                { "tokenId": "t2", "text": "krank" },
+                { "tokenId": "t3", "text": "und" },
+                { "tokenId": "t4", "text": "kann heute" },
+                { "tokenId": "t5", "text": "nicht" },
+                { "tokenId": "t6", "text": "kommen." },
+                { "tokenId": "t7", "text": "kein" },
+                { "tokenId": "t8", "text": "können heute" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "With ich the form is kann, and a verb is made negative with nicht, not kein.",
+                "fr": "Avec ich, la forme est kann, et on nie un verbe avec nicht, pas avec kein.",
+                "de": "Bei ich heißt die Form kann, und ein Verb verneint man mit nicht, nicht mit kein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "er-bleibt",
+              "context": { "roleId": "sekretaerin", "text": "Ist Paul heute in der Schule?" },
+              "roleId": "anrufer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein, er" },
+                { "tokenId": "t2", "text": "bleibt" },
+                { "tokenId": "t3", "text": "zu" },
+                { "tokenId": "t4", "text": "Hause." },
+                { "tokenId": "t5", "text": "nach" },
+                { "tokenId": "t6", "text": "bleiben" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With er the form is bleibt. Zu Hause says where; nach Hause says where to.",
+                "fr": "Avec er, la forme est bleibt. Zu Hause dit où l’on est ; nach Hause, où l’on va.",
+                "de": "Bei er heißt die Form bleibt. Zu Hause antwortet auf wo, nach Hause auf wohin."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "gute-besserung",
+              "context": { "roleId": "anrufer", "text": "Paul ist krank und kommt heute nicht." },
+              "roleId": "sekretaerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Danke, Herr Nowak, und" },
+                { "tokenId": "t2", "text": "gute" },
+                { "tokenId": "t3", "text": "Besserung für Paul!" },
+                { "tokenId": "t5", "text": "guten" },
+                { "tokenId": "t6", "text": "besser" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Besserung is a feminine noun, so the form is gute, not guten.",
+                "fr": "Besserung est un nom féminin : la forme est donc gute, pas guten.",
+                "de": "Besserung ist ein feminines Nomen, deshalb heißt es gute, nicht guten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "sekretaerin",
+                  "before": "Grundschule am Park, Sekretariat, guten Morgen.",
+                  "translation": {
+                    "en": "Park Primary School, school office, good morning.",
+                    "fr": "École primaire du Parc, secrétariat, bonjour."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "anrufer",
+                  "before": "Guten Morgen, Frau Lange.",
+                  "translation": {
+                    "en": "Good morning, Ms Lange. This is Adam Nowak, Paul’s father.",
+                    "fr": "Bonjour, madame Lange. Ici Adam Nowak, le père de Paul."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "hier-ist",
+                    "accepted": {
+                      "answers": ["Hier ist", "Hier spricht", "Hier", "Ich bin", "Mein Name ist"]
+                    },
+                    "answerExplanation": {
+                      "en": "On the phone you give your name with Hier ist.",
+                      "fr": "Au téléphone, on se présente avec Hier ist.",
+                      "de": "Am Telefon sagst du deinen Namen mit Hier ist."
+                    }
+                  },
+                  "after": "Adam Nowak, der Vater von Paul."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "sekretaerin",
+                  "before": "Guten Morgen, Herr Nowak. Was ist los?",
+                  "translation": {
+                    "en": "Good morning, Mr Nowak. What’s the matter?",
+                    "fr": "Bonjour, monsieur Nowak. Qu’est-ce qui se passe ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "anrufer",
+                  "before": "",
+                  "translation": {
+                    "en": "My son has a fever and can’t come today.",
+                    "fr": "Mon fils a de la fièvre et ne peut pas venir aujourd’hui."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "mein-sohn",
+                    "accepted": { "answers": ["Mein Sohn hat Fieber", "Mein Sohn hat Temperatur"] },
+                    "answerExplanation": {
+                      "en": "Mein Sohn hat Fieber: Fieber has no article here.",
+                      "fr": "Mein Sohn hat Fieber : Fieber est ici sans article.",
+                      "de": "Mein Sohn hat Fieber: Fieber steht hier ohne Artikel."
+                    }
+                  },
+                  "after": "und kann heute nicht kommen."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "sekretaerin",
+                  "before": "Oje! Geht er heute zum Arzt?",
+                  "translation": {
+                    "en": "Oh dear! Is he going to the doctor today?",
+                    "fr": "Oh là là ! Il va chez le médecin aujourd’hui ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "anrufer",
+                  "before": "Ja, um elf Uhr.",
+                  "translation": {
+                    "en": "Yes, at eleven o’clock. He is staying at home and sleeping a lot.",
+                    "fr": "Oui, à onze heures. Il reste à la maison et dort beaucoup."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "er-bleibt",
+                    "accepted": {
+                      "answers": ["Er bleibt zu Hause", "Er bleibt zuhause", "Er bleibt daheim"]
+                    },
+                    "answerExplanation": {
+                      "en": "Bleiben goes with zu Hause: Er bleibt zu Hause.",
+                      "fr": "Bleiben s’emploie avec zu Hause : Er bleibt zu Hause.",
+                      "de": "Zu bleiben passt zu Hause: Er bleibt zu Hause."
+                    }
+                  },
+                  "after": "und schläft viel."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "sekretaerin",
+                  "before": "Gut. Dann brauchen wir bitte ein Attest.",
+                  "translation": {
+                    "en": "All right. Then we need a doctor’s note, please.",
+                    "fr": "Bien. Alors il nous faut un certificat médical, s’il vous plaît."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "anrufer",
+                  "before": "Natürlich. Ich schicke es Ihnen morgen.",
+                  "translation": {
+                    "en": "Of course. I’ll send it to you tomorrow.",
+                    "fr": "Bien sûr. Je vous l’envoie demain."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "sekretaerin",
+                  "before": "Vielen Dank.",
+                  "translation": {
+                    "en": "Thank you very much. Get well soon and goodbye!",
+                    "fr": "Merci beaucoup. Bon rétablissement et au revoir !"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "gute-besserung",
+                    "accepted": { "answers": ["Gute Besserung", "Gute Genesung"] },
+                    "answerExplanation": {
+                      "en": "The wish for someone who is ill is Gute Besserung.",
+                      "fr": "Le souhait pour une personne malade est Gute Besserung.",
+                      "de": "Einer kranken Person wünscht man Gute Besserung."
+                    }
+                  },
+                  "after": "und auf Wiederhören!"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "anrufer",
+                  "before": "Danke schön. Auf Wiederhören!",
+                  "translation": { "en": "Thank you. Goodbye!", "fr": "Merci bien. Au revoir !" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

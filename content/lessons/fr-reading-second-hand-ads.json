@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-second-hand-ads",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire des petites annonces d’occasion",
+  "objective": {
+    "en": "Read second-hand ads from private sellers and find the condition of each item, its price and how to collect it.",
+    "fr": "Lire des annonces de vente entre particuliers et trouver pour chaque objet son état, son prix et comment le récupérer.",
+    "de": "Private Kleinanzeigen lesen und für jeden Gegenstand den Zustand, den Preis und die Art der Übergabe finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:05:29.870Z",
+    "inputHashes": {
+      "outline": "2ad984fec09bedf027cd16f5d32fd0361c36a51f6fb33618a1d4d6046a28cbe0",
+      "brief": "11913196c9b1f4bb93c967f5264ac5dca604fc5a93b04d5109936490ced7c61f"
+    }
+  },
+  "kind": "reading",
+  "theme": "shopping",
+  "genre": "classified_ad",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Petites annonces entre particuliers",
+      "meta": ["Lyon et environs", "Samedi 14 mars"],
+      "paragraphs": [
+        "Vélo de ville bleu, d’occasion\nJe l’ai acheté il y a deux ans et il est en très bon état. Les freins sont neufs. Prix : 120 €, à débattre. À venir chercher chez moi, à Villeurbanne, le soir après 18 h. Nadia",
+        "Canapé gris, trois places\nJe déménage, alors je vends mon canapé. État correct : il y a une petite tache sur un coussin. Prix ferme : 80 €. Il est lourd : venez à deux, samedi ou dimanche, avec une camionnette. Marc",
+        "Manteau d’hiver noir, taille 40\nJamais porté, il a encore son étiquette. Prix : 45 €, à débattre. Envoi possible par la poste (6 € en plus) ou remise en main propre à la gare de la Part-Dieu. Inès"
+      ],
+      "highlights": [
+        { "keywordId": "d-occasion", "text": "d’occasion" },
+        { "keywordId": "en-tres-bon-etat", "text": "en très bon état" },
+        { "keywordId": "a-debattre", "text": "à débattre" },
+        { "keywordId": "venir-chercher", "text": "venir chercher" },
+        { "keywordId": "prix-ferme", "text": "Prix ferme" },
+        { "keywordId": "en-main-propre", "text": "en main propre" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "À vendre près de Nantes",
+      "meta": ["Dimanche 4 octobre"],
+      "paragraphs": [
+        "Table en bois et quatre chaises\nLa table est en très bon état, mais une chaise est à réparer. Prix : 90 €, à débattre. À venir chercher à Rezé avant le 15 octobre. Hugo",
+        "Appareil photo d’occasion\nIl marche très bien. Je le vends avec son sac. Prix ferme : 60 €. Remise en main propre à Nantes, pas d’envoi. Salma"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "d-occasion",
+                "en-tres-bon-etat",
+                "a-debattre",
+                "prix-ferme",
+                "venir-chercher",
+                "en-main-propre"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "d-occasion",
+                "en-tres-bon-etat",
+                "a-debattre",
+                "prix-ferme",
+                "venir-chercher",
+                "en-main-propre"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 105,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 85
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi Nadia, Marc et Inès écrivent-ils ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour donner des objets gratuitement" },
+                { "optionId": "o2", "text": "Pour vendre des objets à d’autres personnes" },
+                { "optionId": "o3", "text": "Pour acheter des meubles et des vêtements" },
+                { "optionId": "o4", "text": "Pour se plaindre d’un magasin" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Each ad describes an item and gives a price: they want to sell. Marc even writes je vends mon canapé.",
+                "fr": "Chaque annonce décrit un objet et donne un prix : ils veulent vendre. Marc écrit même : je vends mon canapé.",
+                "de": "Jede Anzeige beschreibt einen Gegenstand und nennt einen Preis: Sie wollen verkaufen. Marc schreibt sogar: je vends mon canapé."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-condition",
+              "question": "Dans quel état est le canapé de Marc ?",
+              "options": [
+                { "optionId": "o1", "text": "Il est neuf, avec son étiquette." },
+                { "optionId": "o2", "text": "Il est cassé." },
+                { "optionId": "o3", "text": "Il est correct, mais il a une petite tache." },
+                { "optionId": "o4", "text": "Il est en très bon état, sans tache." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Marc writes: État correct : il y a une petite tache sur un coussin. The item with its label is the coat.",
+                "fr": "Marc écrit : État correct : il y a une petite tache sur un coussin. L’objet avec son étiquette, c’est le manteau.",
+                "de": "Marc schreibt: État correct : il y a une petite tache sur un coussin. Der Gegenstand mit Etikett ist der Mantel."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-price",
+              "question": "Pour quel objet est-ce qu’on ne peut pas discuter le prix ?",
+              "options": [
+                { "optionId": "o1", "text": "Le canapé" },
+                { "optionId": "o2", "text": "Le vélo" },
+                { "optionId": "o3", "text": "Le manteau" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The sofa has a prix ferme: 80 €. The bike and the coat are à débattre.",
+                "fr": "Le canapé est à prix ferme : 80 €. Pour le vélo et le manteau, le prix est à débattre.",
+                "de": "Das Sofa hat einen prix ferme: 80 €. Beim Fahrrad und beim Mantel ist der Preis à débattre."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-collect",
+              "question": "Comment est-ce qu’on récupère le vélo ?",
+              "options": [
+                { "optionId": "o1", "text": "Nadia l’envoie par la poste." },
+                { "optionId": "o2", "text": "On le prend à la gare." },
+                { "optionId": "o3", "text": "Nadia l’apporte avec une camionnette." },
+                { "optionId": "o4", "text": "On va chez Nadia, le soir." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "À venir chercher chez moi, le soir après 18 h: the buyer goes to Nadia’s home. The post and the station are for the coat.",
+                "fr": "À venir chercher chez moi, le soir après 18 h : l’acheteur va chez Nadia. La poste et la gare, c’est pour le manteau.",
+                "de": "À venir chercher chez moi, le soir après 18 h: Der Käufer geht zu Nadia. Post und Bahnhof gelten für den Mantel."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-post",
+              "statement": "On peut recevoir le manteau par la poste.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: envoi possible par la poste, for 6 € more. You can also meet Inès at the station.",
+                "fr": "Vrai : envoi possible par la poste, pour 6 € en plus. On peut aussi retrouver Inès à la gare.",
+                "de": "Richtig: envoi possible par la poste, für 6 € mehr. Man kann Inès auch am Bahnhof treffen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Reread Nadia’s ad. Put the information in the order she gives it.",
+            "fr": "Relis l’annonce de Nadia. Remets les informations dans l’ordre de son texte.",
+            "de": "Lies Nadias Anzeige noch einmal. Bring die Informationen in die Reihenfolge ihres Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Le prix : 120 €, mais on peut en discuter" },
+                { "pieceId": "p1", "text": "L’objet : un vélo de ville bleu" },
+                { "pieceId": "p4", "text": "Le rendez-vous : chez Nadia, après 18 h" },
+                { "pieceId": "p2", "text": "L’état : très bon, avec des freins neufs" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "Nadia gives the item, then its condition (en très bon état), its price (à débattre) and how to collect it (à venir chercher). The other two ads follow the same order.",
+                "fr": "Nadia donne l’objet, puis son état (en très bon état), son prix (à débattre) et la façon de le récupérer (à venir chercher). Les deux autres annonces suivent le même ordre.",
+                "de": "Nadia nennt den Gegenstand, dann den Zustand (en très bon état), den Preis (à débattre) und die Abholung (à venir chercher). Die beiden anderen Anzeigen haben dieselbe Reihenfolge."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 144,
+          "timeLimitS": 220,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-condition",
+              "question": "Quel est le problème avec les meubles de Hugo ?",
+              "options": [
+                { "optionId": "o1", "text": "La table a une tache." },
+                { "optionId": "o2", "text": "Une chaise est abîmée." },
+                { "optionId": "o3", "text": "Il manque une chaise." },
+                { "optionId": "o4", "text": "La table est cassée." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Une chaise est à réparer: one chair needs mending. The table is en très bon état, and all four chairs are there.",
+                "fr": "Une chaise est à réparer : elle est abîmée. La table est en très bon état, et les quatre chaises sont là.",
+                "de": "Une chaise est à réparer: Ein Stuhl muss repariert werden. Der Tisch ist en très bon état, und alle vier Stühle sind da."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-price",
+              "question": "Julie veut payer 80 € pour la table et les chaises. Que peut-elle faire ?",
+              "options": [
+                { "optionId": "o1", "text": "Rien : le prix de Hugo est fixe." },
+                { "optionId": "o2", "text": "Demander une réduction à Salma." },
+                { "optionId": "o3", "text": "Attendre le mois de novembre." },
+                { "optionId": "o4", "text": "Proposer ce prix à Hugo." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The price is 90 €, à débattre: Julie can suggest less. Salma sells the camera, and the table must be collected before 15 October.",
+                "fr": "Le prix est de 90 €, à débattre : Julie peut proposer moins. Salma vend l’appareil photo, et il faut venir chercher la table avant le 15 octobre.",
+                "de": "Der Preis ist 90 €, à débattre: Julie kann weniger vorschlagen. Salma verkauft den Fotoapparat, und der Tisch muss vor dem 15. Oktober abgeholt werden."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-collect",
+              "question": "Comment est-ce qu’on récupère la table ?",
+              "options": [
+                { "optionId": "o1", "text": "On va la chercher à Rezé." },
+                { "optionId": "o2", "text": "Hugo l’apporte à Nantes." },
+                { "optionId": "o3", "text": "On la reçoit par la poste." },
+                { "optionId": "o4", "text": "On la prend dans un magasin." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "À venir chercher à Rezé: the buyer goes there to get the table.",
+                "fr": "À venir chercher à Rezé : l’acheteur va là-bas pour prendre la table.",
+                "de": "À venir chercher à Rezé: Der Käufer holt den Tisch dort ab."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-camera",
+              "question": "Quelle phrase est vraie pour l’appareil photo ?",
+              "options": [
+                { "optionId": "o1", "text": "Il marche bien, et on peut discuter le prix." },
+                { "optionId": "o2", "text": "Il est à réparer et il coûte 60 €." },
+                { "optionId": "o3", "text": "Il marche bien et il coûte 60 €, pas moins." },
+                { "optionId": "o4", "text": "Il est neuf et il coûte 90 €." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Il marche très bien and prix ferme : 60 €. It is second-hand (d’occasion), not new, and Salma will not lower the price.",
+                "fr": "Il marche très bien et prix ferme : 60 €. Il est d’occasion, pas neuf, et Salma ne veut pas baisser le prix.",
+                "de": "Il marche très bien und prix ferme : 60 €. Er ist gebraucht (d’occasion), nicht neu, und Salma will den Preis nicht senken."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-post",
+              "statement": "Salma peut envoyer l’appareil photo par la poste.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: pas d’envoi. Salma hands it over in person (en main propre) in Nantes.",
+                "fr": "Faux : pas d’envoi. Salma le donne en main propre, à Nantes.",
+                "de": "Falsch: pas d’envoi. Salma übergibt ihn persönlich (en main propre) in Nantes."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

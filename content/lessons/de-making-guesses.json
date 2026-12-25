@@ -1,0 +1,1612 @@
+{
+  "schemaVersion": 2,
+  "id": "de-making-guesses",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Vermutungen äußern",
+  "objective": {
+    "en": "Make guesses about the weather and plans, and say how sure you are.",
+    "fr": "Faire des suppositions sur le temps et les projets, et dire à quel point on est sûr.",
+    "de": "Vermutungen über Wetter und Pläne äußern und sagen, wie sicher man ist."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:50:53.715Z",
+    "inputHashes": {
+      "outline": "7dd738a8bfe02f0c0c48e77e1e77e22faca7280e97f0cd87951ab53623456450",
+      "brief": "110ab29c02e206fb71be379b956728639809abbdd95c73e7bb441e8845c6c709"
+    }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["vorhersage", "ausflug", "picknick", "ausfallen", "verschieben"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "vielleicht",
+                "wahrscheinlich",
+                "bestimmt",
+                "es-kann-sein",
+                "ich-nehme-an",
+                "ich-bin-mir-sicher",
+                "ich-bin-mir-nicht-sicher"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "kollegin",
+                  "text": "Hallo, Jan! Hast du schon die Vorhersage für Samstag gesehen?",
+                  "translation": {
+                    "en": "Hi, Jan! Have you seen the forecast for Saturday yet?",
+                    "fr": "Salut, Jan ! Tu as déjà vu les prévisions pour samedi ?"
+                  },
+                  "note": {
+                    "en": "The two colleagues say du to each other.",
+                    "fr": "Les deux collègues se disent du.",
+                    "de": "Die beiden duzen sich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kollege",
+                  "text": "Ja. Vielleicht regnet es, vielleicht bleibt es aber auch trocken.",
+                  "translation": {
+                    "en": "Yes. Perhaps it will rain, but perhaps it will stay dry.",
+                    "fr": "Oui. Il va peut-être pleuvoir, mais le temps restera peut-être sec."
+                  },
+                  "note": {
+                    "en": "Vielleicht … vielleicht: both are possible. The verb follows directly.",
+                    "fr": "Vielleicht … vielleicht : les deux sont possibles. Le verbe suit directement.",
+                    "de": "Vielleicht … vielleicht: Beides ist möglich. Das Verb folgt direkt."
+                  },
+                  "expressionIds": ["vielleicht"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "kollegin",
+                  "text": "Oh nein! Fällt der Ausflug dann aus?",
+                  "translation": {
+                    "en": "Oh no! Will the outing be cancelled then?",
+                    "fr": "Oh non ! L’excursion sera annulée dans ce cas ?"
+                  },
+                  "note": {
+                    "en": "Ausfallen is separable: fällt … aus.",
+                    "fr": "Ausfallen est séparable : fällt … aus.",
+                    "de": "Ausfallen ist trennbar: fällt … aus."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kollege",
+                  "text": "Es kann sein, dass wir ihn verschieben müssen.",
+                  "translation": {
+                    "en": "It may be that we have to postpone it.",
+                    "fr": "Il se peut que nous devions la reporter."
+                  },
+                  "note": {
+                    "en": "After dass, the conjugated verb müssen stands at the end.",
+                    "fr": "Après dass, le verbe conjugué müssen est à la fin.",
+                    "de": "Nach dass steht das konjugierte Verb müssen am Ende."
+                  },
+                  "expressionIds": ["es-kann-sein"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "kollegin",
+                  "text": "Und was ist mit Sophie? Kommt sie mit?",
+                  "translation": {
+                    "en": "And what about Sophie? Is she coming along?",
+                    "fr": "Et Sophie ? Elle vient avec nous ?"
+                  },
+                  "note": {
+                    "en": "Was ist mit …? asks about a person or a thing.",
+                    "fr": "Was ist mit …? sert à demander ce qu’il en est d’une personne ou d’une chose.",
+                    "de": "Mit Was ist mit …? fragt man nach einer Person oder Sache."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kollege",
+                  "text": "Ich bin mir nicht sicher, ob sie Zeit hat. Sie arbeitet samstags oft.",
+                  "translation": {
+                    "en": "I’m not sure whether she has time. She often works on Saturdays.",
+                    "fr": "Je ne suis pas sûr qu’elle ait le temps. Elle travaille souvent le samedi."
+                  },
+                  "note": {
+                    "en": "The question is open: Hat sie Zeit? That is why ob follows.",
+                    "fr": "La question reste ouverte : Hat sie Zeit? C’est pourquoi on met ob.",
+                    "de": "Die Frage ist offen: Hat sie Zeit? Deshalb folgt ob."
+                  },
+                  "expressionIds": ["ich-bin-mir-nicht-sicher"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "kollegin",
+                  "text": "Und Paul? Er hat noch nicht geantwortet.",
+                  "translation": {
+                    "en": "And Paul? He hasn’t replied yet.",
+                    "fr": "Et Paul ? Il n’a pas encore répondu."
+                  },
+                  "note": {
+                    "en": "Noch nicht: she is still waiting for his answer.",
+                    "fr": "Noch nicht : elle attend encore sa réponse.",
+                    "de": "Noch nicht: Sie wartet noch auf seine Antwort."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kollege",
+                  "text": "Bestimmt kommt er mit. Er liebt Picknicks!",
+                  "translation": {
+                    "en": "He’ll certainly come along. He loves picnics!",
+                    "fr": "Il viendra certainement. Il adore les pique-niques !"
+                  },
+                  "note": {
+                    "en": "He is almost certain and gives his reason.",
+                    "fr": "Il est presque certain et donne sa raison.",
+                    "de": "Er ist fast ganz sicher und nennt den Grund."
+                  },
+                  "expressionIds": ["bestimmt"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "kollegin",
+                  "text": "Stimmt. Brauchen wir am See warme Jacken?",
+                  "translation": {
+                    "en": "That’s true. Do we need warm jackets at the lake?",
+                    "fr": "C’est vrai. Est-ce qu’il nous faut des vestes chaudes au lac ?"
+                  },
+                  "note": {
+                    "en": "Stimmt means that you agree.",
+                    "fr": "Stimmt veut dire que tu es d’accord.",
+                    "de": "Mit Stimmt sagst du, dass die andere Person recht hat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kollege",
+                  "text": "Ja, ich nehme an, dass es am Abend kühl wird.",
+                  "translation": {
+                    "en": "Yes, I assume that it will get cool in the evening.",
+                    "fr": "Oui, je suppose qu’il fera frais le soir."
+                  },
+                  "note": {
+                    "en": "Annehmen is separable: ich nehme … an.",
+                    "fr": "Annehmen est séparable : ich nehme … an.",
+                    "de": "Annehmen ist trennbar: ich nehme … an."
+                  },
+                  "expressionIds": ["ich-nehme-an"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "kollegin",
+                  "text": "Gut. Wahrscheinlich bringe ich auch heißen Tee mit.",
+                  "translation": {
+                    "en": "Good. I’ll probably bring some hot tea too.",
+                    "fr": "Bien. J’apporterai probablement aussi du thé chaud."
+                  },
+                  "note": {
+                    "en": "The plan is likely, but not yet fixed.",
+                    "fr": "Le projet est probable, mais pas encore fixé.",
+                    "de": "Der Plan ist wahrscheinlich, steht aber noch nicht fest."
+                  },
+                  "expressionIds": ["wahrscheinlich"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "kollege",
+                  "text": "Super! Ich bin mir sicher, dass es ein schöner Tag wird.",
+                  "translation": {
+                    "en": "Great! I’m sure that it will be a lovely day.",
+                    "fr": "Super ! Je suis sûr que ce sera une belle journée."
+                  },
+                  "note": {
+                    "en": "He has no doubt: ich bin mir sicher, dass …",
+                    "fr": "Il n’a aucun doute : ich bin mir sicher, dass …",
+                    "de": "Er hat keinen Zweifel: ich bin mir sicher, dass …"
+                  },
+                  "expressionIds": ["ich-bin-mir-sicher"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "vielleicht",
+                  "answerExplanation": {
+                    "en": "Vielleicht: something is possible, but you are not sure.",
+                    "fr": "Vielleicht : c’est possible, mais tu n’es pas sûr.",
+                    "de": "Vielleicht: Etwas ist möglich, aber du bist nicht sicher."
+                  }
+                },
+                {
+                  "id": "wahrscheinlich",
+                  "answerExplanation": {
+                    "en": "Wahrscheinlich: you have good reasons, but a little doubt remains.",
+                    "fr": "Wahrscheinlich : tu as de bonnes raisons, mais il reste un petit doute.",
+                    "de": "Wahrscheinlich: Du hast gute Gründe, aber ein kleiner Zweifel bleibt."
+                  }
+                },
+                {
+                  "id": "bestimmt",
+                  "answerExplanation": {
+                    "en": "Bestimmt: you are almost certain.",
+                    "fr": "Bestimmt : tu es presque certain.",
+                    "de": "Bestimmt: Du bist fast ganz sicher."
+                  }
+                },
+                {
+                  "id": "es-kann-sein",
+                  "answerExplanation": {
+                    "en": "Es kann sein, dass … names a possibility.",
+                    "fr": "Es kann sein, dass … évoque une possibilité.",
+                    "de": "Es kann sein, dass … nennt eine Möglichkeit."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ich-nehme-an",
+                  "answerExplanation": {
+                    "en": "Ich nehme an comes from annehmen: to assume.",
+                    "fr": "Ich nehme an vient de annehmen : supposer.",
+                    "de": "Ich nehme an kommt von annehmen: etwas vermuten."
+                  }
+                },
+                {
+                  "id": "ich-bin-mir-sicher",
+                  "answerExplanation": {
+                    "en": "Ich bin mir sicher, dass …: you have no doubt.",
+                    "fr": "Ich bin mir sicher, dass … : tu n’as aucun doute.",
+                    "de": "Ich bin mir sicher, dass …: Du hast keinen Zweifel."
+                  }
+                },
+                {
+                  "id": "ich-bin-mir-nicht-sicher",
+                  "answerExplanation": {
+                    "en": "Ich bin mir nicht sicher, ob …: the answer is open.",
+                    "fr": "Ich bin mir nicht sicher, ob … : la réponse reste ouverte.",
+                    "de": "Ich bin mir nicht sicher, ob …: Die Antwort ist offen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "vorhersage",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Vorhersage. It says what will happen, for example with the weather.",
+                    "fr": "Nom féminin : die Vorhersage. Elle dit ce qui va se passer, par exemple pour la météo.",
+                    "de": "Feminines Nomen: die Vorhersage. Sie sagt, was kommt, zum Beispiel beim Wetter."
+                  }
+                },
+                {
+                  "id": "ausflug",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Ausflug, a short trip for pleasure.",
+                    "fr": "Nom masculin : der Ausflug, une petite sortie pour le plaisir.",
+                    "de": "Maskulines Nomen: der Ausflug, eine kurze Fahrt oder Wanderung zum Vergnügen."
+                  }
+                },
+                {
+                  "id": "picknick",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Picknick, a meal outdoors.",
+                    "fr": "Nom neutre : das Picknick, un repas en plein air.",
+                    "de": "Neutrales Nomen: das Picknick, ein Essen im Freien."
+                  }
+                },
+                {
+                  "id": "ausfallen",
+                  "answerExplanation": {
+                    "en": "An event that fällt aus does not take place.",
+                    "fr": "Un événement qui fällt aus n’a pas lieu.",
+                    "de": "Was ausfällt, findet nicht statt."
+                  }
+                },
+                {
+                  "id": "verschieben",
+                  "answerExplanation": {
+                    "en": "With verschieben, the event takes place at another time.",
+                    "fr": "Avec verschieben, l’événement a lieu à un autre moment.",
+                    "de": "Was man verschiebt, findet zu einer anderen Zeit statt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["vorhersage", "ausflug", "picknick"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "vielleicht",
+              "context": { "roleId": "kollegin", "text": "Kommt Ben am Samstag mit?" },
+              "roleId": "kollege",
+              "before": "Keine Ahnung.",
+              "after": "kommt er, vielleicht auch nicht.",
+              "choiceExpressionIds": ["bestimmt", "vielleicht", "ich-nehme-an", "es-kann-sein"],
+              "answerExplanation": {
+                "en": "He has no idea, so bestimmt does not fit. Ich nehme an and es kann sein cannot stand directly before kommt er.",
+                "fr": "Il n’en a aucune idée, donc bestimmt ne convient pas. Ich nehme an et es kann sein ne peuvent pas être placés juste avant kommt er.",
+                "de": "Er hat keine Ahnung, also passt bestimmt nicht. Ich nehme an und es kann sein können nicht direkt vor kommt er stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "wahrscheinlich",
+              "context": { "roleId": "kollegin", "text": "Findet das Picknick morgen statt?" },
+              "roleId": "kollege",
+              "before": "Der Himmel ist ganz grau.",
+              "after": "fällt es aus, aber ganz sicher ist das noch nicht.",
+              "choiceExpressionIds": [
+                "wahrscheinlich",
+                "ich-bin-mir-sicher",
+                "bestimmt",
+                "es-kann-sein"
+              ],
+              "answerExplanation": {
+                "en": "A little doubt remains, so bestimmt does not fit. The other two cannot stand directly before fällt es aus.",
+                "fr": "Il reste un petit doute, donc bestimmt ne convient pas. Les deux autres ne peuvent pas être placés juste avant fällt es aus.",
+                "de": "Ein kleiner Zweifel bleibt, also passt bestimmt nicht. Die anderen beiden können nicht direkt vor fällt es aus stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "bestimmt",
+              "context": {
+                "roleId": "kollege",
+                "text": "Sophie ist noch nicht da. Kommt sie noch?"
+              },
+              "roleId": "kollegin",
+              "before": "Ja, keine Sorge.",
+              "after": "kommt sie gleich, da habe ich keinen Zweifel.",
+              "choiceExpressionIds": [
+                "ich-nehme-an",
+                "vielleicht",
+                "ich-bin-mir-nicht-sicher",
+                "bestimmt"
+              ],
+              "answerExplanation": {
+                "en": "She has no doubt, so vielleicht is too weak. The other two cannot stand directly before kommt sie.",
+                "fr": "Elle n’a aucun doute, donc vielleicht est trop faible. Les deux autres ne peuvent pas être placés juste avant kommt sie.",
+                "de": "Sie hat keinen Zweifel, also ist vielleicht zu schwach. Die anderen beiden können nicht direkt vor kommt sie stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "es-kann-sein",
+              "context": { "roleId": "kollegin", "text": "Warum nimmst du einen Schirm mit?" },
+              "roleId": "kollege",
+              "before": "",
+              "after": ", dass es regnet. Vielleicht bleibt es aber auch trocken.",
+              "choiceExpressionIds": [
+                "ich-bin-mir-sicher",
+                "wahrscheinlich",
+                "es-kann-sein",
+                "bestimmt"
+              ],
+              "answerExplanation": {
+                "en": "Rain is only one possibility, so ich bin mir sicher does not fit. Wahrscheinlich and bestimmt do not go with this dass clause.",
+                "fr": "La pluie n’est qu’une possibilité, donc ich bin mir sicher ne convient pas. Wahrscheinlich et bestimmt ne vont pas avec cette subordonnée en dass.",
+                "de": "Regen ist nur eine Möglichkeit, also passt ich bin mir sicher nicht. Wahrscheinlich und bestimmt passen nicht zu diesem dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ich-nehme-an",
+              "context": { "roleId": "kollege", "text": "Warum ist Paul heute nicht im Büro?" },
+              "roleId": "kollegin",
+              "before": "Genau weiß ich es nicht.",
+              "after": ", dass er krank ist.",
+              "choiceExpressionIds": [
+                "ich-nehme-an",
+                "bestimmt",
+                "ich-bin-mir-sicher",
+                "wahrscheinlich"
+              ],
+              "answerExplanation": {
+                "en": "She does not know exactly, so ich bin mir sicher does not fit. Bestimmt and wahrscheinlich do not go with this dass clause.",
+                "fr": "Elle ne le sait pas exactement, donc ich bin mir sicher ne convient pas. Bestimmt et wahrscheinlich ne vont pas avec cette subordonnée en dass.",
+                "de": "Sie weiß es nicht genau, also passt ich bin mir sicher nicht. Bestimmt und wahrscheinlich passen nicht zu diesem dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "ich-bin-mir-sicher",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Glaubst du, dass das Wetter am Sonntag gut wird?"
+              },
+              "roleId": "kollege",
+              "before": "Ja, hundertprozentig!",
+              "after": ", dass die Sonne scheint.",
+              "choiceExpressionIds": [
+                "wahrscheinlich",
+                "es-kann-sein",
+                "bestimmt",
+                "ich-bin-mir-sicher"
+              ],
+              "answerExplanation": {
+                "en": "He is one hundred per cent sure, so es kann sein is too weak. Wahrscheinlich and bestimmt do not go with this dass clause.",
+                "fr": "Il est sûr à cent pour cent, donc es kann sein est trop faible. Wahrscheinlich et bestimmt ne vont pas avec cette subordonnée en dass.",
+                "de": "Er ist hundertprozentig sicher, also ist es kann sein zu schwach. Wahrscheinlich und bestimmt passen nicht zu diesem dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "ich-bin-mir-nicht-sicher",
+              "context": { "roleId": "kollege", "text": "Können wir morgen draußen essen?" },
+              "roleId": "kollegin",
+              "before": "",
+              "after": ", ob es warm genug ist.",
+              "choiceExpressionIds": [
+                "ich-nehme-an",
+                "ich-bin-mir-nicht-sicher",
+                "es-kann-sein",
+                "ich-bin-mir-sicher"
+              ],
+              "answerExplanation": {
+                "en": "Ob introduces an open question, so ich bin mir nicht sicher fits. The other three take dass here.",
+                "fr": "Ob introduit une question ouverte, donc ich bin mir nicht sicher convient. Les trois autres demandent dass ici.",
+                "de": "Ob leitet eine offene Frage ein, also passt ich bin mir nicht sicher. Die anderen drei brauchen hier dass."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "vielleicht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vielleicht" },
+                { "tokenId": "t2", "text": "schneit" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "am Wochenende." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Vielleicht is in first position, so the verb schneit comes second, before es.",
+                "fr": "Vielleicht est en première position, donc le verbe schneit vient en deuxième, avant es.",
+                "de": "Vielleicht steht auf Position 1, also kommt das Verb schneit auf Position 2, vor es."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "wahrscheinlich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wahrscheinlich" },
+                { "tokenId": "t2", "text": "müssen" },
+                { "tokenId": "t3", "text": "wir" },
+                { "tokenId": "t4", "text": "das Picknick" },
+                { "tokenId": "t5", "text": "verschieben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The modal verb müssen is in second position, the infinitive verschieben at the end.",
+                "fr": "Le verbe modal müssen est en deuxième position, l’infinitif verschieben à la fin.",
+                "de": "Das Modalverb müssen steht auf Position 2, der Infinitiv verschieben am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "bestimmt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bestimmt" },
+                { "tokenId": "t2", "text": "ruft" },
+                { "tokenId": "t3", "text": "er" },
+                { "tokenId": "t4", "text": "uns" },
+                { "tokenId": "t5", "text": "morgen an." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After bestimmt comes the verb ruft, then the subject er. The prefix an stands at the end.",
+                "fr": "Après bestimmt vient le verbe ruft, puis le sujet er. Le préfixe an est à la fin.",
+                "de": "Nach bestimmt kommt das Verb ruft, dann das Subjekt er. Die Vorsilbe an steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "es-kann-sein",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Es" },
+                { "tokenId": "t2", "text": "kann" },
+                { "tokenId": "t3", "text": "sein," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Zug" },
+                { "tokenId": "t6", "text": "Verspätung" },
+                { "tokenId": "t7", "text": "hat." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After dass, the subject comes first and the verb hat stands at the end.",
+                "fr": "Après dass, le sujet vient d’abord et le verbe hat est à la fin.",
+                "de": "Nach dass kommt zuerst das Subjekt, und das Verb hat steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ich-nehme-an",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "nehme" },
+                { "tokenId": "t3", "text": "an," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "es" },
+                { "tokenId": "t6", "text": "neblig" },
+                { "tokenId": "t7", "text": "wird." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The prefix an stands before the comma, the verb wird at the end of the dass clause.",
+                "fr": "Le préfixe an est avant la virgule, le verbe wird à la fin de la subordonnée en dass.",
+                "de": "Die Vorsilbe an steht vor dem Komma, das Verb wird am Ende des dass-Satzes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "ich-bin-mir-sicher",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich bin" },
+                { "tokenId": "t2", "text": "mir" },
+                { "tokenId": "t3", "text": "sicher," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "Paul" },
+                { "tokenId": "t6", "text": "pünktlich" },
+                { "tokenId": "t7", "text": "kommt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Mir stands before sicher. In the dass clause, the verb kommt is at the end.",
+                "fr": "Mir est placé avant sicher. Dans la subordonnée en dass, le verbe kommt est à la fin.",
+                "de": "Mir steht vor sicher. Im dass-Satz steht das Verb kommt am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "ich-bin-mir-nicht-sicher",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich bin" },
+                { "tokenId": "t2", "text": "mir" },
+                { "tokenId": "t3", "text": "nicht" },
+                { "tokenId": "t4", "text": "sicher," },
+                { "tokenId": "t5", "text": "ob" },
+                { "tokenId": "t6", "text": "Sophie" },
+                { "tokenId": "t7", "text": "heute arbeitet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Nicht stands directly before sicher. After ob, the verb arbeitet is at the end.",
+                "fr": "Nicht est placé juste avant sicher. Après ob, le verbe arbeitet est à la fin.",
+                "de": "Nicht steht direkt vor sicher. Nach ob steht das Verb arbeitet am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "vielleicht",
+              "context": { "roleId": "kollegin", "text": "Was machst du am Sonntag?" },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Bestimmt war es gestern schön." },
+                {
+                  "optionId": "o2",
+                  "text": "Das weiß ich noch nicht. Vielleicht gehe ich wandern."
+                },
+                { "optionId": "o3", "text": "Ich nehme an, dass er krank ist." },
+                { "optionId": "o4", "text": "Ich bin mir sicher, dass sie schon da ist." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks about his plans. He names a possible plan with vielleicht.",
+                "fr": "Elle l’interroge sur ses projets. Il évoque un projet possible avec vielleicht.",
+                "de": "Sie fragt nach seinen Plänen. Er nennt mit vielleicht einen möglichen Plan."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "wahrscheinlich",
+              "context": { "roleId": "kollege", "text": "Gehst du heute noch joggen?" },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Bei dem Regen? Wahrscheinlich bleibe ich zu Hause." },
+                { "optionId": "o2", "text": "Vielleicht ist er noch im Büro." },
+                { "optionId": "o3", "text": "Es kann sein, dass der Film langweilig ist." },
+                { "optionId": "o4", "text": "Ich bin mir sicher, dass sie gestern da war." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Because of the rain, she will probably not go jogging.",
+                "fr": "À cause de la pluie, elle n’ira probablement pas courir.",
+                "de": "Wegen des Regens geht sie wahrscheinlich nicht joggen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "bestimmt",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Wo ist denn Paul? Die Besprechung beginnt gleich."
+              },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Vielleicht regnet es am Sonntag." },
+                { "optionId": "o2", "text": "Wahrscheinlich fahren wir mit dem Zug ans Meer." },
+                { "optionId": "o3", "text": "Ich nehme an, dass sie gern Tee trinkt." },
+                { "optionId": "o4", "text": "Keine Sorge. Bestimmt ist er gleich da." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She is waiting for Paul. He reassures her with bestimmt.",
+                "fr": "Elle attend Paul. Il la rassure avec bestimmt.",
+                "de": "Sie wartet auf Paul. Er beruhigt sie mit bestimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "es-kann-sein",
+              "context": { "roleId": "kollege", "text": "Warum packst du eine Mütze ein?" },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Bestimmt ruft er mich morgen an." },
+                { "optionId": "o2", "text": "Ich bin mir sicher, dass der Bus schon weg ist." },
+                { "optionId": "o3", "text": "Es kann sein, dass es auf dem Berg kalt ist." },
+                { "optionId": "o4", "text": "Wahrscheinlich gibt es heute Fisch." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Possible cold on the mountain is the reason for the hat.",
+                "fr": "Le froid possible en montagne est la raison du bonnet.",
+                "de": "Die mögliche Kälte auf dem Berg ist der Grund für die Mütze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ich-nehme-an",
+              "context": { "roleId": "kollegin", "text": "Warum ist das Büro heute so leer?" },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Vielleicht nehme ich den Schirm mit." },
+                { "optionId": "o2", "text": "Ich nehme an, dass viele im Urlaub sind." },
+                { "optionId": "o3", "text": "Bestimmt schmeckt der Kuchen gut." },
+                { "optionId": "o4", "text": "Ich bin mir nicht sicher, ob ich morgen koche." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He guesses the reason for the empty office with ich nehme an.",
+                "fr": "Il suppose la raison du bureau vide avec ich nehme an.",
+                "de": "Er vermutet mit ich nehme an den Grund für das leere Büro."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "ich-bin-mir-sicher",
+              "context": { "roleId": "kollege", "text": "Bleibt der Schnee bis morgen liegen?" },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Nein. Ich bin mir sicher, dass er schnell schmilzt." },
+                { "optionId": "o2", "text": "Ja, wahrscheinlich ist sie müde." },
+                { "optionId": "o3", "text": "Vielleicht fährt er mit dem Auto." },
+                { "optionId": "o4", "text": "Es kann sein, dass der Chef anruft." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Only this reply is about the snow: she has no doubt that it will melt.",
+                "fr": "Seule cette réponse parle de la neige : elle ne doute pas qu’elle va fondre.",
+                "de": "Nur diese Antwort spricht vom Schnee: Sie hat keinen Zweifel, dass er schmilzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "ich-bin-mir-nicht-sicher",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Hat der Supermarkt um zehn Uhr abends noch offen?"
+              },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Bestimmt ist er schon verheiratet." },
+                { "optionId": "o2", "text": "Ich nehme an, dass es morgen schneit." },
+                { "optionId": "o3", "text": "Ich bin mir nicht sicher, ob er so lange offen hat." },
+                { "optionId": "o4", "text": "Wahrscheinlich ziehe ich eine Jacke an." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He does not know the opening hours, so he uses ich bin mir nicht sicher, ob …",
+                "fr": "Il ne connaît pas les horaires, donc il utilise ich bin mir nicht sicher, ob …",
+                "de": "Er kennt die Öffnungszeiten nicht, also sagt er ich bin mir nicht sicher, ob …"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-vorhersage",
+              "wordId": "vorhersage",
+              "prompt": { "en": "forecast (V…)", "fr": "prévision (V…)" },
+              "accepted": { "answers": ["die Vorhersage", "die Voraussage"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Vorhersage.",
+                "fr": "Nom féminin : die Vorhersage.",
+                "de": "Feminines Nomen: die Vorhersage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ausflug",
+              "wordId": "ausflug",
+              "prompt": { "en": "outing (A…)", "fr": "excursion (A…)" },
+              "accepted": { "answers": ["der Ausflug"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Ausflug.",
+                "fr": "Nom masculin : der Ausflug.",
+                "de": "Maskulines Nomen: der Ausflug."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-picknick",
+              "wordId": "picknick",
+              "prompt": { "en": "picnic", "fr": "pique-nique" },
+              "accepted": { "answers": ["das Picknick"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Picknick, with ck twice.",
+                "fr": "Nom neutre : das Picknick, avec deux fois ck.",
+                "de": "Neutrales Nomen: das Picknick, mit zweimal ck."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ausfallen",
+              "wordId": "ausfallen",
+              "prompt": {
+                "en": "to be cancelled, not to take place (aus…)",
+                "fr": "être annulé, ne pas avoir lieu (aus…)"
+              },
+              "accepted": { "answers": ["ausfallen"] },
+              "answerExplanation": {
+                "en": "Separable verb: ausfallen, es fällt aus.",
+                "fr": "Verbe séparable : ausfallen, es fällt aus.",
+                "de": "Trennbares Verb: ausfallen, es fällt aus."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-verschieben",
+              "wordId": "verschieben",
+              "prompt": { "en": "to postpone (versch…)", "fr": "reporter à plus tard (versch…)" },
+              "accepted": { "answers": ["verschieben"] },
+              "answerExplanation": {
+                "en": "Verschieben: to move something to another time.",
+                "fr": "Verschieben : mettre quelque chose à un autre moment.",
+                "de": "Verschieben: etwas auf eine andere Zeit legen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "vielleicht",
+              "context": { "roleId": "kollege", "text": "Was machen wir morgen bei Regen?" },
+              "roleId": "kollegin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vielleicht" },
+                { "tokenId": "t2", "text": "gehen" },
+                { "tokenId": "t3", "text": "wir" },
+                { "tokenId": "t4", "text": "ins Museum." },
+                { "tokenId": "t5", "text": "geht" },
+                { "tokenId": "t6", "text": "im Museum." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The verb follows vielleicht: gehen wir. Wohin? takes the accusative: ins Museum.",
+                "fr": "Le verbe suit vielleicht : gehen wir. Wohin? demande l’accusatif : ins Museum.",
+                "de": "Nach vielleicht folgt das Verb: gehen wir. Wohin? verlangt den Akkusativ: ins Museum."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "ich-nehme-an",
+              "context": { "roleId": "kollegin", "text": "Warum trägt Paul heute einen Schal?" },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "nehme" },
+                { "tokenId": "t3", "text": "an," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "er" },
+                { "tokenId": "t6", "text": "erkältet" },
+                { "tokenId": "t7", "text": "ist." },
+                { "tokenId": "t8", "text": "ob" },
+                { "tokenId": "t9", "text": "hat." }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ich nehme an is followed by dass, not ob. You say erkältet sein, so the verb is ist.",
+                "fr": "Ich nehme an est suivi de dass, pas de ob. On dit erkältet sein, donc le verbe est ist.",
+                "de": "Auf ich nehme an folgt dass, nicht ob. Man sagt erkältet sein, also ist das Verb ist."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "ich-bin-mir-nicht-sicher",
+              "context": { "roleId": "kollege", "text": "Kommt Sophie heute Abend auch ins Kino?" },
+              "roleId": "kollegin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich bin" },
+                { "tokenId": "t2", "text": "mir nicht sicher," },
+                { "tokenId": "t3", "text": "ob" },
+                { "tokenId": "t4", "text": "sie" },
+                { "tokenId": "t5", "text": "Lust hat." },
+                { "tokenId": "t6", "text": "mich nicht sicher," },
+                { "tokenId": "t7", "text": "wenn" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The pronoun is in the dative: mir. An open yes-no question starts with ob, not wenn.",
+                "fr": "Le pronom est au datif : mir. Une question ouverte en oui ou non commence par ob, pas par wenn.",
+                "de": "Das Pronomen steht im Dativ: mir. Eine offene Ja-Nein-Frage beginnt mit ob, nicht mit wenn."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "wahrscheinlich",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Was passiert bei Sturm mit dem Konzert im Park?"
+              },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wahrscheinlich" },
+                { "tokenId": "t2", "text": "fällt" },
+                { "tokenId": "t3", "text": "das Konzert" },
+                { "tokenId": "t4", "text": "aus." },
+                { "tokenId": "t5", "text": "fallen" },
+                { "tokenId": "t6", "text": "ausfällt." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "In a main clause, ausfallen splits: fällt in second position, aus at the end.",
+                "fr": "Dans une principale, ausfallen se sépare : fällt en deuxième position, aus à la fin.",
+                "de": "Im Hauptsatz wird ausfallen getrennt: fällt auf Position 2, aus am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "kollege",
+                  "before": "Hallo! Grillen wir am Freitag im Park?",
+                  "translation": {
+                    "en": "Hi! Are we having a barbecue in the park on Friday?",
+                    "fr": "Salut ! On fait un barbecue au parc vendredi ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kollegin",
+                  "before": "Ich hoffe es.",
+                  "translation": {
+                    "en": "I hope so. But perhaps there will be a thunderstorm.",
+                    "fr": "Je l’espère. Mais il y aura peut-être un orage."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "vielleicht",
+                    "accepted": {
+                      "answers": ["Vielleicht", "Eventuell", "Möglicherweise", "Womöglich"]
+                    },
+                    "answerExplanation": {
+                      "en": "Perhaps is vielleicht; the verb gibt follows directly.",
+                      "fr": "Peut-être se dit vielleicht ; le verbe gibt suit directement.",
+                      "de": "Vielleicht zeigt eine Möglichkeit; das Verb gibt folgt direkt."
+                    }
+                  },
+                  "after": "gibt es aber ein Gewitter."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "kollege",
+                  "before": "Oh nein! Was sagt die Vorhersage genau?",
+                  "translation": {
+                    "en": "Oh no! What does the forecast say exactly?",
+                    "fr": "Oh non ! Que disent exactement les prévisions ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kollegin",
+                  "before": "",
+                  "translation": {
+                    "en": "It probably won’t rain until the evening.",
+                    "fr": "Il ne pleuvra probablement que le soir."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "wahrscheinlich",
+                    "accepted": {
+                      "answers": [
+                        "Wahrscheinlich",
+                        "Vermutlich",
+                        "Voraussichtlich",
+                        "Höchstwahrscheinlich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Probably is wahrscheinlich; the verb regnet follows directly.",
+                      "fr": "Probablement se dit wahrscheinlich ; le verbe regnet suit directement.",
+                      "de": "Wahrscheinlich zeigt eine gut begründete Vermutung; das Verb regnet folgt direkt."
+                    }
+                  },
+                  "after": "regnet es erst am Abend."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "kollege",
+                  "before": "Gut, dann fangen wir früh an. Kommt Ben auch?",
+                  "translation": {
+                    "en": "Good, then we’ll start early. Is Ben coming too?",
+                    "fr": "Bien, alors on commencera tôt. Ben vient aussi ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kollegin",
+                  "before": "Ja!",
+                  "translation": {
+                    "en": "Yes! He’ll certainly come. He loves barbecues.",
+                    "fr": "Oui ! Il viendra certainement. Il adore les barbecues."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "bestimmt",
+                    "accepted": { "answers": ["Bestimmt"] },
+                    "answerExplanation": {
+                      "en": "She is almost certain: bestimmt, then the verb kommt.",
+                      "fr": "Elle est presque certaine : bestimmt, puis le verbe kommt.",
+                      "de": "Sie ist fast ganz sicher: bestimmt, dann das Verb kommt."
+                    }
+                  },
+                  "after": "kommt er. Er grillt so gern. (B…)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "kollege",
+                  "before": "Und Sophie?",
+                  "translation": { "en": "And Sophie?", "fr": "Et Sophie ?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kollegin",
+                  "before": "",
+                  "translation": {
+                    "en": "It may be that she has to work.",
+                    "fr": "Il se peut qu’elle doive travailler."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "es-kann-sein",
+                    "accepted": {
+                      "answers": [
+                        "Es kann sein",
+                        "Es könnte sein",
+                        "Es ist möglich",
+                        "Es wäre möglich",
+                        "Es mag sein",
+                        "Kann sein",
+                        "Könnte sein"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "It may be is es kann sein, followed by a dass clause.",
+                      "fr": "Il se peut se dit es kann sein, suivi d’une subordonnée en dass.",
+                      "de": "Es kann sein nennt eine Möglichkeit; danach folgt ein dass-Satz."
+                    }
+                  },
+                  "after": ", dass sie arbeiten muss."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "kollege",
+                  "before": "Schade! Brauchen wir Jacken?",
+                  "translation": {
+                    "en": "What a pity! Do we need jackets?",
+                    "fr": "Dommage ! Est-ce qu’il nous faut des vestes ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kollegin",
+                  "before": "Ja.",
+                  "translation": {
+                    "en": "Yes. I assume that it will get cool later.",
+                    "fr": "Oui. Je suppose qu’il fera frais plus tard."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "ich-nehme-an",
+                    "accepted": {
+                      "answers": [
+                        "Ich nehme an",
+                        "Ich nehme mal an",
+                        "Ich vermute",
+                        "Ich gehe davon aus",
+                        "Ich schätze"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "I assume is ich nehme an, from annehmen.",
+                      "fr": "Je suppose se dit ich nehme an, du verbe annehmen.",
+                      "de": "Ich nehme an kommt von annehmen und drückt eine Vermutung aus."
+                    }
+                  },
+                  "after": ", dass es später kühl wird."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "kollege",
+                  "before": "Okay. Hoffentlich wird es trotzdem schön.",
+                  "translation": {
+                    "en": "Okay. I hope it will be nice anyway.",
+                    "fr": "D’accord. J’espère que ce sera quand même agréable."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "kollegin",
+                  "before": "Keine Sorge!",
+                  "translation": {
+                    "en": "Don’t worry! I’m sure that we’ll have a lot of fun.",
+                    "fr": "Ne t’inquiète pas ! Je suis sûre que nous allons bien nous amuser."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "ich-bin-mir-sicher",
+                    "accepted": {
+                      "answers": [
+                        "Ich bin mir sicher",
+                        "Ich bin sicher",
+                        "Ich bin mir ganz sicher",
+                        "Ich bin ganz sicher",
+                        "Ich bin überzeugt",
+                        "Ich bin davon überzeugt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She has no doubt: ich bin mir sicher, dass …",
+                      "fr": "Elle n’a aucun doute : ich bin mir sicher, dass …",
+                      "de": "Sie hat keinen Zweifel: ich bin mir sicher, dass …"
+                    }
+                  },
+                  "after": ", dass wir viel Spaß haben."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

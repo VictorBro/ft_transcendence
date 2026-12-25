@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 2,
+  "id": "de-escalating-a-complaint",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Beschwerde mit Nachdruck weiterverfolgen",
+  "objective": {
+    "en": "Follow up firmly on an unanswered complaint to a tour operator: refer to it, set a deadline and announce the next step.",
+    "fr": "Relancer fermement un voyagiste après une réclamation restée sans réponse : la rappeler, fixer un délai et annoncer la suite.",
+    "de": "Bei einem Reiseveranstalter nach einer unbeantworteten Reklamation nachfassen: Bezug nehmen, eine Frist setzen und den nächsten Schritt ankündigen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:00:08.880Z",
+    "inputHashes": { "outline": "7f37b812def3c892f32e74ebda2c09417ebe7202cb1780c7233ab662bc2b35f9" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A customer phones a tour operator because her complaint has gone unanswered for weeks; a customer service agent tries to put her off.",
+    "fr": "Une cliente appelle un voyagiste, car sa réclamation est sans réponse depuis des semaines ; un employé du service clients essaie de la faire patienter.",
+    "de": "Eine Kundin ruft bei einem Reiseveranstalter an, weil ihre Reklamation seit Wochen unbeantwortet ist; ein Sachbearbeiter versucht, sie zu vertrösten."
+  },
+  "coverageNotes": {
+    "en": "Referring to the complaint (Ich beziehe mich auf), stating the lack of an answer (Bis heute warte ich vergeblich auf), refusing to be put off (Das kann ich so nicht hinnehmen), setting a deadline (Ich setze Ihnen eine Frist bis zum), announcing consequences (Sollte ich bis dahin keine Antwort erhalten; Andernfalls sehe ich mich gezwungen) and asking for written confirmation.",
+    "fr": "Rappeler la réclamation (Ich beziehe mich auf), constater l’absence de réponse (Bis heute warte ich vergeblich auf), refuser d’attendre encore (Das kann ich so nicht hinnehmen), fixer un délai (Ich setze Ihnen eine Frist bis zum), annoncer les conséquences (Sollte ich bis dahin keine Antwort erhalten ; Andernfalls sehe ich mich gezwungen) et demander une confirmation écrite.",
+    "de": "Auf die Reklamation Bezug nehmen (Ich beziehe mich auf), die fehlende Antwort feststellen (Bis heute warte ich vergeblich auf), sich nicht vertrösten lassen (Das kann ich so nicht hinnehmen), eine Frist setzen (Ich setze Ihnen eine Frist bis zum), Folgen ankündigen (Sollte ich bis dahin keine Antwort erhalten; Andernfalls sehe ich mich gezwungen) und eine schriftliche Bestätigung verlangen."
+  },
+  "prerequisites": [
+    {
+      "en": "Conditions without wenn (Sollte es regnen, …)",
+      "fr": "Les conditions sans wenn (Sollte es regnen, …)",
+      "de": "Bedingungen ohne wenn (Sollte es regnen, …)"
+    }
+  ],
+  "roles": [
+    {
+      "id": "sachbearbeiter",
+      "label": "der Sachbearbeiter",
+      "translation": { "en": "the customer service agent", "fr": "l’employé du service clients" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "beziehe-mich",
+      "text": "Ich beziehe mich auf",
+      "openEnd": true,
+      "translations": { "en": ["I am referring to"], "fr": ["Je me réfère à"] },
+      "explanation": {
+        "en": "Formal opening that names the earlier letter or complaint; auf takes the accusative here.",
+        "fr": "Entrée en matière formelle qui rappelle un courrier ou une réclamation ; auf est suivi ici de l’accusatif.",
+        "de": "Formeller Einstieg, der ein früheres Schreiben oder eine Reklamation nennt; auf steht hier mit Akkusativ."
+      },
+      "example": {
+        "text": "Ich beziehe mich auf unser Telefonat vom vergangenen Montag.",
+        "translation": {
+          "en": "I am referring to our telephone call last Monday.",
+          "fr": "Je me réfère à notre conversation téléphonique de lundi dernier."
+        }
+      }
+    },
+    {
+      "id": "warte-vergeblich",
+      "text": "Bis heute warte ich vergeblich auf",
+      "openEnd": true,
+      "translations": {
+        "en": ["To this day I have been waiting in vain for"],
+        "fr": ["À ce jour, j’attends en vain"]
+      },
+      "explanation": {
+        "en": "States firmly but factually that nothing has arrived; vergeblich means without success.",
+        "fr": "Constate avec fermeté, mais sans agressivité, que rien n’est arrivé ; vergeblich signifie sans succès.",
+        "de": "Stellt deutlich, aber sachlich fest, dass nichts gekommen ist; vergeblich heißt ohne Erfolg."
+      },
+      "example": {
+        "text": "Bis heute warte ich vergeblich auf die versprochene Erstattung.",
+        "translation": {
+          "en": "To this day I have been waiting in vain for the promised refund.",
+          "fr": "À ce jour, j’attends en vain le remboursement promis."
+        }
+      }
+    },
+    {
+      "id": "nicht-hinnehmen",
+      "text": "Das kann ich so nicht hinnehmen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I can’t simply accept that."],
+        "fr": ["Je ne peux pas accepter cela."]
+      },
+      "explanation": {
+        "en": "Rejects an excuse or a delay clearly while staying polite; etwas hinnehmen means to put up with something.",
+        "fr": "Rejette clairement une excuse ou un retard tout en restant poli ; etwas hinnehmen signifie se résigner à quelque chose.",
+        "de": "Weist eine Ausrede oder Verzögerung klar zurück und bleibt dabei höflich; etwas hinnehmen heißt, sich damit abfinden."
+      },
+      "example": {
+        "text": "Sie vertrösten mich seit Wochen. Das kann ich so nicht hinnehmen.",
+        "translation": {
+          "en": "You have been putting me off for weeks. I can’t simply accept that.",
+          "fr": "Vous me faites patienter depuis des semaines. Je ne peux pas accepter cela."
+        }
+      }
+    },
+    {
+      "id": "setze-frist",
+      "text": "Ich setze Ihnen eine Frist bis zum",
+      "openEnd": true,
+      "translations": {
+        "en": ["I am giving you a deadline of"],
+        "fr": ["Je vous fixe un délai jusqu’au"]
+      },
+      "explanation": {
+        "en": "Sets a binding date, formally (Sie). The fixed phrase is jemandem eine Frist setzen.",
+        "fr": "Fixe une date limite, de manière formelle (Sie). L’expression figée est jemandem eine Frist setzen.",
+        "de": "Nennt einen verbindlichen Termin, formell (Sie). Die feste Verbindung lautet jemandem eine Frist setzen."
+      },
+      "example": {
+        "text": "Ich setze Ihnen eine Frist bis zum 1. Juni.",
+        "translation": {
+          "en": "I am giving you a deadline of 1 June.",
+          "fr": "Je vous fixe un délai jusqu’au 1er juin."
+        }
+      }
+    },
+    {
+      "id": "sollte-keine-antwort",
+      "text": "Sollte ich bis dahin keine Antwort erhalten",
+      "openEnd": true,
+      "translations": {
+        "en": ["Should I receive no answer by then"],
+        "fr": ["Si je ne reçois pas de réponse d’ici là"]
+      },
+      "explanation": {
+        "en": "Formal condition without wenn: sollte comes first, erhalten last. The consequence follows after the comma.",
+        "fr": "Condition formelle sans wenn : sollte est en tête, erhalten à la fin. La conséquence suit la virgule.",
+        "de": "Formelle Bedingung ohne wenn: sollte steht am Anfang, erhalten am Ende. Nach dem Komma folgt die Konsequenz."
+      },
+      "example": {
+        "text": "Sollte ich bis dahin keine Antwort erhalten, nehme ich mir einen Anwalt.",
+        "translation": {
+          "en": "Should I receive no answer by then, I will get a lawyer.",
+          "fr": "Si je ne reçois pas de réponse d’ici là, je prendrai un avocat."
+        }
+      }
+    },
+    {
+      "id": "andernfalls-gezwungen",
+      "text": "Andernfalls sehe ich mich gezwungen",
+      "openEnd": true,
+      "translations": {
+        "en": ["Otherwise I will be forced"],
+        "fr": ["Dans le cas contraire, je me verrai contrainte"]
+      },
+      "explanation": {
+        "en": "Announces a consequence very formally; an infinitive with zu follows.",
+        "fr": "Annonce une conséquence de façon très formelle ; un infinitif avec zu suit.",
+        "de": "Kündigt sehr formell eine Konsequenz an; es folgt ein Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Antworten Sie bitte umgehend. Andernfalls sehe ich mich gezwungen, den Fall öffentlich zu machen.",
+        "translation": {
+          "en": "Please reply without delay. Otherwise I will be forced to make the case public.",
+          "fr": "Veuillez répondre sans tarder. Dans le cas contraire, je me verrai contrainte de rendre l’affaire publique."
+        }
+      }
+    },
+    {
+      "id": "schriftlich-bestaetigen",
+      "text": "Bitte bestätigen Sie mir schriftlich",
+      "openEnd": true,
+      "translations": {
+        "en": ["Please confirm to me in writing"],
+        "fr": ["Veuillez me confirmer par écrit"]
+      },
+      "explanation": {
+        "en": "Asks for proof of what was said on the phone; often followed by a dass clause.",
+        "fr": "Demande une preuve de ce qui a été dit au téléphone ; souvent suivi d’une proposition avec dass.",
+        "de": "Verlangt einen Nachweis über das am Telefon Gesagte; oft folgt ein Nebensatz mit dass."
+      },
+      "example": {
+        "text": "Bitte bestätigen Sie mir schriftlich, dass Sie meine Reklamation prüfen.",
+        "translation": {
+          "en": "Please confirm to me in writing that you are looking into my complaint.",
+          "fr": "Veuillez me confirmer par écrit que vous examinez ma réclamation."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "stellungnahme",
+      "term": "Stellungnahme",
+      "teachingForm": "die Stellungnahme",
+      "translations": {
+        "en": ["official response", "statement"],
+        "fr": ["prise de position", "réponse officielle"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a reply in which a company or person officially states its position.",
+        "fr": "Nom féminin : réponse dans laquelle une entreprise ou une personne expose officiellement sa position.",
+        "de": "Feminines Nomen: eine Antwort, in der eine Firma oder Person offiziell ihre Position darlegt."
+      },
+      "example": {
+        "text": "Die Stellungnahme des Veranstalters fiel enttäuschend aus.",
+        "translation": {
+          "en": "The tour operator’s official response was disappointing.",
+          "fr": "La prise de position du voyagiste a été décevante."
+        }
+      }
+    },
+    {
+      "id": "schlichtungsstelle",
+      "term": "Schlichtungsstelle",
+      "teachingForm": "die Schlichtungsstelle",
+      "translations": { "en": ["conciliation body"], "fr": ["organisme de médiation"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: an independent body that helps settle disputes out of court.",
+        "fr": "Nom féminin : organisme indépendant qui aide à régler des litiges sans passer par le tribunal.",
+        "de": "Feminines Nomen: eine unabhängige Einrichtung, die hilft, Streitfälle außergerichtlich beizulegen."
+      },
+      "example": {
+        "text": "Die Schlichtungsstelle hat einen Vergleich vorgeschlagen.",
+        "translation": {
+          "en": "The conciliation body has proposed a settlement.",
+          "fr": "L’organisme de médiation a proposé un accord amiable."
+        }
+      }
+    },
+    {
+      "id": "reisemangel",
+      "term": "Reisemangel",
+      "teachingForm": "der Reisemangel",
+      "translations": {
+        "en": ["defect in a package holiday"],
+        "fr": ["défaut de conformité du voyage"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, plural die Reisemängel: a legal term for a holiday service that is not as agreed.",
+        "fr": "Nom masculin, pluriel die Reisemängel : terme juridique pour une prestation de voyage non conforme au contrat.",
+        "de": "Maskulines Nomen, Plural die Reisemängel: ein Rechtsbegriff für eine Reiseleistung, die nicht der Vereinbarung entspricht."
+      },
+      "example": {
+        "text": "Ständiger Baulärm am Hotel kann ein Reisemangel sein.",
+        "translation": {
+          "en": "Constant building noise at the hotel can be a defect in a package holiday.",
+          "fr": "Un bruit de chantier permanent à l’hôtel peut être un défaut de conformité du voyage."
+        }
+      }
+    },
+    {
+      "id": "aktenzeichen",
+      "term": "Aktenzeichen",
+      "teachingForm": "das Aktenzeichen",
+      "translations": { "en": ["file reference"], "fr": ["numéro de dossier"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: the combination of numbers or letters that identifies a case.",
+        "fr": "Nom neutre : combinaison de chiffres ou de lettres qui identifie un dossier.",
+        "de": "Neutrales Nomen: die Kombination aus Zahlen oder Buchstaben, die einen Vorgang kennzeichnet."
+      },
+      "example": {
+        "text": "Geben Sie bei Rückfragen bitte das Aktenzeichen an.",
+        "translation": {
+          "en": "Please quote the file reference if you have any queries.",
+          "fr": "Pour toute question, veuillez indiquer le numéro de dossier."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

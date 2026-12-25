@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-dealing-with-a-travel-problem",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Train annulé, valise perdue : que faire ?",
+  "objective": {
+    "en": "Explain a travel problem (cancelled train, lost suitcase, broken-down car) and ask for a solution.",
+    "fr": "Expliquer un problème en voyage (train annulé, valise perdue, voiture en panne) et demander une solution.",
+    "de": "Ein Problem auf Reisen erklären (Zug fällt aus, Koffer verloren, Autopanne) und nach einer Lösung fragen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:47:11.077Z",
+    "inputHashes": { "outline": "c24a1dd0d61a73bc9e23744939e428b5e6ed935cf00dd8a28391e25e58a12428" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A traveller has a problem on her journey; an employee helps her find a solution.",
+    "fr": "Une voyageuse a un problème pendant son voyage ; un employé l’aide à trouver une solution.",
+    "de": "Eine Reisende hat unterwegs ein Problem; ein Angestellter hilft ihr, eine Lösung zu finden."
+  },
+  "coverageNotes": {
+    "en": "Three problems (Mon train est annulé, J’ai perdu…, Ma voiture est en panne), two ways to ask for a solution (Qu’est-ce que je peux faire ?, Il y a un autre train ?) and two things the employee says (Qu’est-ce qui se passe ?, Ne vous inquiétez pas).",
+    "fr": "Trois problèmes (Mon train est annulé, J’ai perdu…, Ma voiture est en panne), deux façons de demander une solution (Qu’est-ce que je peux faire ?, Il y a un autre train ?) et deux phrases de l’employé (Qu’est-ce qui se passe ?, Ne vous inquiétez pas).",
+    "de": "Drei Probleme (Mon train est annulé, J’ai perdu…, Ma voiture est en panne), zwei Fragen nach einer Lösung (Qu’est-ce que je peux faire ?, Il y a un autre train ?) und zwei Sätze des Angestellten (Qu’est-ce qui se passe ?, Ne vous inquiétez pas)."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic words for trains, luggage and the car.",
+      "fr": "Les mots de base pour le train, les bagages et la voiture.",
+      "de": "Grundwortschatz zu Zug, Gepäck und Auto."
+    }
+  ],
+  "roles": [
+    {
+      "id": "employe",
+      "label": "l’employé",
+      "translation": { "en": "the employee", "de": "der Angestellte" }
+    },
+    {
+      "id": "voyageuse",
+      "label": "la voyageuse",
+      "translation": { "en": "the traveller", "de": "die Reisende" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "que-se-passe",
+      "text": "Qu’est-ce qui se passe ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What’s going on?", "What’s happening?", "What’s the matter?"],
+        "de": ["Was ist los?"]
+      },
+      "explanation": {
+        "en": "Asks someone to explain the problem. It works in formal and informal situations.",
+        "fr": "Pour demander à quelqu’un d’expliquer le problème. Ça marche avec tu et avec vous.",
+        "de": "Damit bittest du jemanden, das Problem zu erklären. Das passt zu tu und zu vous."
+      },
+      "example": {
+        "text": "Bonjour, monsieur. Qu’est-ce qui se passe ?",
+        "translation": { "en": "Hello, sir. What’s going on?", "de": "Guten Tag. Was ist los?" }
+      }
+    },
+    {
+      "id": "train-annule",
+      "text": "Mon train est annulé.",
+      "openEnd": false,
+      "translations": {
+        "en": ["My train is cancelled.", "My train has been cancelled."],
+        "de": ["Mein Zug fällt aus.", "Mein Zug ist gestrichen."]
+      },
+      "explanation": {
+        "en": "Says that your train is not running. For a flight: Mon vol est annulé.",
+        "fr": "Pour dire que ton train ne part pas. Pour un avion : Mon vol est annulé.",
+        "de": "Damit sagst du, dass dein Zug nicht fährt. Bei einem Flug: Mon vol est annulé."
+      },
+      "example": {
+        "text": "Mon train est annulé à cause de la grève.",
+        "translation": {
+          "en": "My train is cancelled because of the strike.",
+          "de": "Mein Zug fällt wegen des Streiks aus."
+        }
+      }
+    },
+    {
+      "id": "jai-perdu",
+      "text": "J’ai perdu",
+      "openEnd": true,
+      "translations": { "en": ["I’ve lost", "I have lost"], "de": ["Ich habe … verloren"] },
+      "explanation": {
+        "en": "J’ai perdu + the thing you have lost: ma valise, mon billet.",
+        "fr": "J’ai perdu + la chose perdue : ma valise, mon billet.",
+        "de": "J’ai perdu + die verlorene Sache: ma valise, mon billet."
+      },
+      "example": {
+        "text": "J’ai perdu mon billet de train.",
+        "translation": {
+          "en": "I’ve lost my train ticket.",
+          "de": "Ich habe meine Zugfahrkarte verloren."
+        }
+      }
+    },
+    {
+      "id": "voiture-panne",
+      "text": "Ma voiture est en panne.",
+      "openEnd": false,
+      "translations": { "en": ["My car has broken down."], "de": ["Mein Auto hat eine Panne."] },
+      "explanation": {
+        "en": "Says that your car no longer works. En panne does not change.",
+        "fr": "Pour dire que ta voiture ne marche plus. En panne ne change pas.",
+        "de": "Damit sagst du, dass dein Auto nicht mehr fährt. En panne bleibt unverändert."
+      },
+      "example": {
+        "text": "Allô ? Ma voiture est en panne sur l’autoroute.",
+        "translation": {
+          "en": "Hello? My car has broken down on the motorway.",
+          "de": "Hallo? Mein Auto hat eine Panne auf der Autobahn."
+        }
+      }
+    },
+    {
+      "id": "je-peux-faire",
+      "text": "Qu’est-ce que je peux faire ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What can I do?"],
+        "de": ["Was kann ich tun?", "Was kann ich machen?"]
+      },
+      "explanation": {
+        "en": "Asks for a solution after you have explained your problem.",
+        "fr": "Pour demander une solution après avoir expliqué ton problème.",
+        "de": "Damit fragst du nach einer Lösung, wenn du dein Problem erklärt hast."
+      },
+      "example": {
+        "text": "Mon vol est annulé. Qu’est-ce que je peux faire ?",
+        "translation": {
+          "en": "My flight is cancelled. What can I do?",
+          "de": "Mein Flug fällt aus. Was kann ich tun?"
+        }
+      }
+    },
+    {
+      "id": "autre-train",
+      "text": "Il y a un autre train ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Is there another train?"],
+        "de": ["Gibt es einen anderen Zug?", "Gibt es noch einen Zug?"]
+      },
+      "explanation": {
+        "en": "Asks about another possibility. You can change the noun: un autre bus, un autre vol.",
+        "fr": "Pour demander une autre possibilité. Tu peux changer le nom : un autre bus, un autre vol.",
+        "de": "Damit fragst du nach einer anderen Möglichkeit. Du kannst das Nomen ändern: un autre bus, un autre vol."
+      },
+      "example": {
+        "text": "Il y a un autre train pour Lille ce soir ?",
+        "translation": {
+          "en": "Is there another train to Lille this evening?",
+          "de": "Gibt es heute Abend einen anderen Zug nach Lille?"
+        }
+      }
+    },
+    {
+      "id": "pas-inquieter",
+      "text": "Ne vous inquiétez pas.",
+      "openEnd": false,
+      "translations": { "en": ["Don’t worry."], "de": ["Machen Sie sich keine Sorgen."] },
+      "explanation": {
+        "en": "Reassures someone politely (vous). To a friend: Ne t’inquiète pas.",
+        "fr": "Pour rassurer quelqu’un poliment (vous). À un ami : Ne t’inquiète pas.",
+        "de": "Damit beruhigst du jemanden höflich (vous). Zu einem Freund: Ne t’inquiète pas."
+      },
+      "example": {
+        "text": "Ne vous inquiétez pas, votre valise est ici.",
+        "translation": {
+          "en": "Don’t worry, your suitcase is here.",
+          "de": "Machen Sie sich keine Sorgen, Ihr Koffer ist hier."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "solution",
+      "term": "solution",
+      "teachingForm": "une solution",
+      "translations": { "en": ["solution"], "de": ["Lösung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une solution. You say trouver une solution.",
+        "fr": "Nom féminin : une solution. On dit trouver une solution.",
+        "de": "Feminines Nomen: une solution. Man sagt trouver une solution."
+      },
+      "example": {
+        "text": "Il y a toujours une solution.",
+        "translation": { "en": "There is always a solution.", "de": "Es gibt immer eine Lösung." }
+      }
+    },
+    {
+      "id": "remboursement",
+      "term": "remboursement",
+      "teachingForm": "un remboursement",
+      "translations": { "en": ["refund"], "de": ["Rückerstattung", "Erstattung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un remboursement. You get your money back.",
+        "fr": "Nom masculin : un remboursement. On te rend ton argent.",
+        "de": "Maskulines Nomen: un remboursement. Du bekommst dein Geld zurück."
+      },
+      "example": {
+        "text": "Je voudrais un remboursement, s’il vous plaît.",
+        "translation": {
+          "en": "I would like a refund, please.",
+          "de": "Ich hätte gern eine Rückerstattung, bitte."
+        }
+      }
+    },
+    {
+      "id": "depanneuse",
+      "term": "dépanneuse",
+      "teachingForm": "une dépanneuse",
+      "translations": { "en": ["breakdown truck", "tow truck"], "de": ["Abschleppwagen"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une dépanneuse. It comes when a car is en panne.",
+        "fr": "Nom féminin : une dépanneuse. Elle vient quand une voiture est en panne.",
+        "de": "Feminines Nomen: une dépanneuse. Sie kommt, wenn ein Auto en panne ist."
+      },
+      "example": {
+        "text": "La dépanneuse arrive dans une heure.",
+        "translation": {
+          "en": "The breakdown truck will be here in an hour.",
+          "de": "Der Abschleppwagen kommt in einer Stunde."
+        }
+      }
+    },
+    {
+      "id": "garage",
+      "term": "garage",
+      "teachingForm": "un garage",
+      "translations": { "en": ["garage"], "de": ["Autowerkstatt", "Werkstatt"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un garage. Here, the place where cars are repaired.",
+        "fr": "Nom masculin : un garage. Ici, l’endroit où on répare les voitures.",
+        "de": "Maskulines Nomen: un garage. Hier der Ort, an dem man Autos repariert."
+      },
+      "example": {
+        "text": "Il y a un garage près d’ici ?",
+        "translation": {
+          "en": "Is there a garage near here?",
+          "de": "Gibt es hier in der Nähe eine Autowerkstatt?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

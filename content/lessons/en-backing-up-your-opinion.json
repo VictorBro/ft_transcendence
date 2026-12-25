@@ -1,0 +1,1443 @@
+{
+  "schemaVersion": 2,
+  "id": "en-backing-up-your-opinion",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Backing up your opinion",
+  "objective": {
+    "en": "Support your opinion in a discussion with reasons, examples and evidence, and lead up to a clear conclusion.",
+    "fr": "Défendre ton opinion dans une discussion avec des raisons, des exemples et des preuves, et arriver à une conclusion claire.",
+    "de": "Deine Meinung in einer Diskussion mit Gründen, Beispielen und Belegen stützen und zu einem klaren Schluss kommen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:06:31.274Z",
+    "inputHashes": {
+      "outline": "eecef6c67c923e6919bc3cb4ba1eeadc9a107935fe50e3330883217cb73e8b46",
+      "brief": "3487b680e449e597f8bbb0d5a45c26560e0998e7dcc8301f27b1da1da082b004"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["evidence", "claim", "convincing", "back-up"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "what-makes-you-say-that",
+                "for-one-thing",
+                "on-top-of-that",
+                "take-school-uniforms",
+                "research-shows-that",
+                "thats-why-im-convinced"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "tutor",
+                  "text": "Let’s talk about school rules. Are there too many of them?",
+                  "translation": {
+                    "fr": "Parlons du règlement scolaire. Y a-t-il trop de règles ?",
+                    "de": "Sprechen wir über Schulregeln. Gibt es zu viele davon?"
+                  },
+                  "note": {
+                    "en": "The tutor introduces the topic and asks for an opinion.",
+                    "fr": "Le professeur présente le sujet et demande une opinion.",
+                    "de": "Der Dozent führt das Thema ein und fragt nach einer Meinung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "student",
+                  "text": "Yes, I think so. A lot of them don’t help anyone to learn.",
+                  "translation": {
+                    "fr": "Oui, je trouve. Beaucoup d’entre elles n’aident personne à apprendre.",
+                    "de": "Ja, ich glaube schon. Viele davon helfen niemandem beim Lernen."
+                  },
+                  "note": {
+                    "en": "She gives an opinion, but no support for it yet.",
+                    "fr": "Elle donne une opinion, mais sans la justifier pour l’instant.",
+                    "de": "Sie äußert eine Meinung, begründet sie aber noch nicht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "tutor",
+                  "text": "That’s a bold claim. What makes you say that?",
+                  "translation": {
+                    "fr": "C’est une affirmation audacieuse. Qu’est-ce qui vous fait dire ça ?",
+                    "de": "Das ist eine gewagte Behauptung. Wie kommen Sie darauf?"
+                  },
+                  "note": {
+                    "en": "What makes you say that? asks for reasons without attacking the person.",
+                    "fr": "What makes you say that? demande des raisons sans attaquer la personne.",
+                    "de": "What makes you say that? fragt nach Gründen, ohne die Person anzugreifen."
+                  },
+                  "expressionIds": ["what-makes-you-say-that"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "student",
+                  "text": "Take school uniforms, for example. They don’t make lessons any better.",
+                  "translation": {
+                    "fr": "Prenons l’exemple des uniformes scolaires. Ils n’améliorent en rien les cours.",
+                    "de": "Nehmen wir zum Beispiel Schuluniformen. Sie machen den Unterricht kein bisschen besser."
+                  },
+                  "note": {
+                    "en": "Take …, for example turns a general opinion into a concrete case.",
+                    "fr": "Take …, for example transforme une opinion générale en cas concret.",
+                    "de": "Take …, for example macht aus einer allgemeinen Meinung einen konkreten Fall."
+                  },
+                  "expressionIds": ["take-school-uniforms"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "tutor",
+                  "text": "Perhaps not, but many parents like them. Why are you against them?",
+                  "translation": {
+                    "fr": "Peut-être pas, mais beaucoup de parents les apprécient. Pourquoi êtes-vous contre ?",
+                    "de": "Vielleicht nicht, aber viele Eltern mögen sie. Warum sind Sie dagegen?"
+                  },
+                  "note": {
+                    "en": "The tutor gives the other side and asks for reasons.",
+                    "fr": "Le professeur présente l’autre point de vue et demande des raisons.",
+                    "de": "Der Dozent nennt die Gegenseite und fragt nach Gründen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "student",
+                  "text": "For one thing, they’re expensive. On top of that, children grow out of them quickly.",
+                  "translation": {
+                    "fr": "Tout d’abord, ils sont chers. En plus de ça, ils deviennent vite trop petits pour les enfants.",
+                    "de": "Zum einen sind sie teuer. Obendrein wachsen Kinder schnell heraus."
+                  },
+                  "note": {
+                    "en": "For one thing gives the first reason; On top of that adds the next.",
+                    "fr": "For one thing donne la première raison ; On top of that ajoute la suivante.",
+                    "de": "For one thing nennt den ersten Grund, On top of that fügt den nächsten hinzu."
+                  },
+                  "expressionIds": ["for-one-thing", "on-top-of-that"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "tutor",
+                  "text": "Fair point. And what about the time school starts?",
+                  "translation": {
+                    "fr": "C’est juste. Et que pensez-vous de l’heure à laquelle l’école commence ?",
+                    "de": "Da ist was dran. Und was ist mit dem Schulbeginn am Morgen?"
+                  },
+                  "note": {
+                    "en": "Fair point accepts an argument before moving on.",
+                    "fr": "Fair point reconnaît un argument avant de passer à la suite.",
+                    "de": "Fair point erkennt ein Argument an, bevor es weitergeht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "student",
+                  "text": "I’d start later. Research shows that teenagers need more sleep than adults.",
+                  "translation": {
+                    "fr": "Je commencerais plus tard. Des études montrent que les adolescents ont besoin de plus de sommeil que les adultes.",
+                    "de": "Ich würde später anfangen. Studien zeigen, dass Jugendliche mehr Schlaf brauchen als Erwachsene."
+                  },
+                  "note": {
+                    "en": "She backs up her idea with evidence: Research shows that + clause.",
+                    "fr": "Elle étaye son idée avec des preuves : Research shows that + proposition.",
+                    "de": "Sie untermauert ihre Idee mit Belegen: Research shows that + Satz."
+                  },
+                  "expressionIds": ["research-shows-that"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "tutor",
+                  "text": "That’s convincing. So what’s your conclusion?",
+                  "translation": {
+                    "fr": "C’est convaincant. Alors, quelle est votre conclusion ?",
+                    "de": "Das ist überzeugend. Was ist also Ihr Fazit?"
+                  },
+                  "note": {
+                    "en": "The argument is convincing; the listener is convinced.",
+                    "fr": "L’argument est convincing ; la personne qui écoute est convinced.",
+                    "de": "Das Argument ist convincing, wer zuhört, ist convinced."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "student",
+                  "text": "Schools follow tradition too often. That’s why I’m convinced that some rules need to change.",
+                  "translation": {
+                    "fr": "Les écoles suivent trop souvent la tradition. C’est pourquoi je suis convaincue que certaines règles doivent changer.",
+                    "de": "Schulen folgen zu oft der Tradition. Deshalb bin ich davon überzeugt, dass sich manche Regeln ändern müssen."
+                  },
+                  "note": {
+                    "en": "The conclusion comes after the reasons, the example and the evidence.",
+                    "fr": "La conclusion vient après les raisons, l’exemple et les preuves.",
+                    "de": "Der Schluss kommt nach den Gründen, dem Beispiel und den Belegen."
+                  },
+                  "expressionIds": ["thats-why-im-convinced"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "what-makes-you-say-that",
+                  "answerExplanation": {
+                    "en": "Asks for the reasons behind an opinion.",
+                    "fr": "Demande les raisons d’une opinion.",
+                    "de": "Fragt nach den Gründen für eine Meinung."
+                  }
+                },
+                {
+                  "id": "for-one-thing",
+                  "answerExplanation": {
+                    "en": "Gives one reason and suggests there are others.",
+                    "fr": "Donne une raison et laisse entendre qu’il y en a d’autres.",
+                    "de": "Nennt einen Grund und deutet weitere an."
+                  }
+                },
+                {
+                  "id": "on-top-of-that",
+                  "answerExplanation": {
+                    "en": "Adds another point to the one before.",
+                    "fr": "Ajoute un argument au précédent.",
+                    "de": "Fügt dem vorigen Punkt einen weiteren hinzu."
+                  }
+                },
+                {
+                  "id": "take-school-uniforms",
+                  "answerExplanation": {
+                    "en": "Take + noun, for example introduces a concrete case.",
+                    "fr": "Take + nom, for example introduit un cas concret.",
+                    "de": "Take + Nomen, for example führt einen konkreten Fall ein."
+                  }
+                },
+                {
+                  "id": "research-shows-that",
+                  "answerExplanation": {
+                    "en": "Introduces evidence. Research takes a singular verb: shows.",
+                    "fr": "Introduit des preuves. Research prend un verbe au singulier : shows.",
+                    "de": "Leitet Belege ein. Nach research steht das Verb im Singular: shows."
+                  }
+                },
+                {
+                  "id": "thats-why-im-convinced",
+                  "answerExplanation": {
+                    "en": "Leads from your reasons to a firm conclusion.",
+                    "fr": "Mène de tes raisons à une conclusion ferme.",
+                    "de": "Führt von deinen Gründen zu einem klaren Schluss."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "evidence",
+                  "answerExplanation": {
+                    "en": "Facts that show something is true. The noun is uncountable.",
+                    "fr": "Des faits qui montrent que quelque chose est vrai. Le nom est indénombrable.",
+                    "de": "Fakten, die zeigen, dass etwas stimmt. Das Nomen ist nicht zählbar."
+                  }
+                },
+                {
+                  "id": "claim",
+                  "answerExplanation": {
+                    "en": "A statement that others may doubt.",
+                    "fr": "Une déclaration dont on peut douter.",
+                    "de": "Eine Aussage, die man bezweifeln kann."
+                  }
+                },
+                {
+                  "id": "convincing",
+                  "answerExplanation": {
+                    "en": "A convincing argument makes people believe it.",
+                    "fr": "Un argument convincing persuade les gens.",
+                    "de": "Ein Argument, das convincing ist, überzeugt die Leute."
+                  }
+                },
+                {
+                  "id": "back-up",
+                  "answerExplanation": {
+                    "en": "You back up an opinion with facts or reasons.",
+                    "fr": "On étaye une opinion (back up) avec des faits ou des raisons.",
+                    "de": "Man untermauert eine Meinung (back up) mit Fakten oder Gründen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "what-makes-you-say-that",
+              "context": { "roleId": "student", "text": "Exams are a waste of time." },
+              "roleId": "tutor",
+              "before": "Really?",
+              "after": "",
+              "choiceExpressionIds": [
+                "for-one-thing",
+                "what-makes-you-say-that",
+                "research-shows-that",
+                "thats-why-im-convinced"
+              ],
+              "answerExplanation": {
+                "en": "The tutor asks for reasons. The other three are only the start of a sentence.",
+                "fr": "Le professeur demande des raisons. Les trois autres ne sont que des débuts de phrase.",
+                "de": "Der Dozent fragt nach Gründen. Die anderen drei sind nur Satzanfänge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "for-one-thing",
+              "context": { "roleId": "tutor", "text": "Why don’t you like homework?" },
+              "roleId": "student",
+              "before": "",
+              "after": ", it takes up the whole evening.",
+              "choiceExpressionIds": [
+                "research-shows-that",
+                "thats-why-im-convinced",
+                "for-one-thing",
+                "what-makes-you-say-that"
+              ],
+              "answerExplanation": {
+                "en": "She gives a first reason. For one thing is followed by a comma.",
+                "fr": "Elle donne une première raison. For one thing est suivi d’une virgule.",
+                "de": "Sie nennt einen ersten Grund. Nach For one thing steht ein Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "on-top-of-that",
+              "context": { "roleId": "tutor", "text": "Is homework really so bad?" },
+              "roleId": "student",
+              "before": "Yes. It’s tiring.",
+              "after": ", it’s often boring.",
+              "choiceExpressionIds": [
+                "on-top-of-that",
+                "thats-why-im-convinced",
+                "what-makes-you-say-that",
+                "research-shows-that"
+              ],
+              "answerExplanation": {
+                "en": "She adds a second point to the first: On top of that, + clause.",
+                "fr": "Elle ajoute un deuxième argument au premier : On top of that, + proposition.",
+                "de": "Sie fügt dem ersten Punkt einen zweiten hinzu: On top of that, + Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "take-school-uniforms",
+              "context": {
+                "roleId": "tutor",
+                "text": "Can school rules really be a problem for parents?"
+              },
+              "roleId": "student",
+              "before": "Yes, some of them cost a lot of money.",
+              "after": "",
+              "choiceExpressionIds": [
+                "on-top-of-that",
+                "research-shows-that",
+                "thats-why-im-convinced",
+                "take-school-uniforms"
+              ],
+              "answerExplanation": {
+                "en": "She gives a concrete example. The other three need a clause after them.",
+                "fr": "Elle donne un exemple concret. Les trois autres doivent être suivis d’une proposition.",
+                "de": "Sie nennt ein konkretes Beispiel. Nach den anderen dreien muss noch ein Satz folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "research-shows-that",
+              "context": {
+                "roleId": "tutor",
+                "text": "Do you have any evidence that sleep matters?"
+              },
+              "roleId": "student",
+              "before": "Yes, I do.",
+              "after": "we remember more after a good night’s sleep and that tired students make more mistakes.",
+              "choiceExpressionIds": [
+                "for-one-thing",
+                "research-shows-that",
+                "take-school-uniforms",
+                "what-makes-you-say-that"
+              ],
+              "answerExplanation": {
+                "en": "The tutor wants evidence. Research shows that … and that … presents two findings.",
+                "fr": "Le professeur veut des preuves. Research shows that … and that … présente deux résultats.",
+                "de": "Der Dozent möchte Belege. Research shows that … and that … nennt zwei Ergebnisse."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "thats-why-im-convinced",
+              "context": { "roleId": "tutor", "text": "So what’s your conclusion about homework?" },
+              "roleId": "student",
+              "before": "It does more harm than good.",
+              "after": "we should ban it and that nobody would miss it.",
+              "choiceExpressionIds": [
+                "what-makes-you-say-that",
+                "take-school-uniforms",
+                "thats-why-im-convinced",
+                "for-one-thing"
+              ],
+              "answerExplanation": {
+                "en": "She draws her conclusion: convinced that … and that …",
+                "fr": "Elle tire sa conclusion : convinced that … and that …",
+                "de": "Sie zieht ihren Schluss: convinced that … and that …"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "what-makes-you-say-that",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "But" },
+                { "tokenId": "t2", "text": "what" },
+                { "tokenId": "t3", "text": "makes" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "say" },
+                { "tokenId": "t6", "text": "that?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "What is the subject, so there is no do or does: what makes you + verb.",
+                "fr": "What est le sujet, donc pas de do ni de does : what makes you + verbe.",
+                "de": "What ist das Subjekt, deshalb steht kein do oder does: what makes you + Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "for-one-thing",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "For one" },
+                { "tokenId": "t2", "text": "thing," },
+                { "tokenId": "t3", "text": "exams" },
+                { "tokenId": "t4", "text": "put students" },
+                { "tokenId": "t5", "text": "under" },
+                { "tokenId": "t6", "text": "pressure." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "For one thing comes first here, then subject + verb.",
+                "fr": "For one thing vient ici en premier, puis sujet + verbe.",
+                "de": "For one thing steht hier am Anfang, dann folgen Subjekt + Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "on-top-of-that",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On top" },
+                { "tokenId": "t2", "text": "of that," },
+                { "tokenId": "t3", "text": "teachers" },
+                { "tokenId": "t4", "text": "have to" },
+                { "tokenId": "t5", "text": "mark" },
+                { "tokenId": "t6", "text": "everything." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After On top of that, the subject still comes before the verb.",
+                "fr": "Après On top of that, le sujet reste devant le verbe.",
+                "de": "Nach On top of that steht das Subjekt weiterhin vor dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "take-school-uniforms",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Take" },
+                { "tokenId": "t2", "text": "school uniforms," },
+                { "tokenId": "t3", "text": "for example:" },
+                { "tokenId": "t4", "text": "nobody" },
+                { "tokenId": "t5", "text": "likes" },
+                { "tokenId": "t6", "text": "wearing them." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the example (Take …, for example), then what it shows.",
+                "fr": "D’abord l’exemple (Take …, for example), puis ce qu’il montre.",
+                "de": "Erst das Beispiel (Take …, for example), dann das, was es zeigt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "research-shows-that",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Research" },
+                { "tokenId": "t2", "text": "shows" },
+                { "tokenId": "t3", "text": "that" },
+                { "tokenId": "t4", "text": "regular exercise" },
+                { "tokenId": "t5", "text": "improves" },
+                { "tokenId": "t6", "text": "our mood." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Research shows that is followed by a full clause: subject + verb.",
+                "fr": "Research shows that est suivi d’une proposition complète : sujet + verbe.",
+                "de": "Nach Research shows that folgt ein ganzer Satz: Subjekt + Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "thats-why-im-convinced",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "That’s why" },
+                { "tokenId": "t2", "text": "I’m" },
+                { "tokenId": "t3", "text": "convinced" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "exams" },
+                { "tokenId": "t6", "text": "should be" },
+                { "tokenId": "t7", "text": "shorter." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "That’s why + I’m convinced that + your conclusion.",
+                "fr": "That’s why + I’m convinced that + ta conclusion.",
+                "de": "That’s why + I’m convinced that + dein Fazit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "what-makes-you-say-that",
+              "context": {
+                "roleId": "student",
+                "text": "I think school uniforms should be banned."
+              },
+              "roleId": "tutor",
+              "options": [
+                { "optionId": "o1", "text": "That’s why I bought a new one." },
+                { "optionId": "o2", "text": "Banned? What makes you say that?" },
+                { "optionId": "o3", "text": "Certainly. What size do you need?" },
+                { "optionId": "o4", "text": "On top of that, it was raining." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She gives an opinion, so the tutor asks for her reasons.",
+                "fr": "Elle donne une opinion, donc le professeur lui demande ses raisons.",
+                "de": "Sie äußert eine Meinung, deshalb fragt der Dozent nach ihren Gründen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "for-one-thing",
+              "context": {
+                "roleId": "tutor",
+                "text": "Why do you think schools should teach cooking?"
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "Because I had cooked it for too long." },
+                {
+                  "optionId": "o2",
+                  "text": "That’s why I’m convinced that the kitchen is closed."
+                },
+                { "optionId": "o3", "text": "For one thing, it helps young people to eat well." },
+                { "optionId": "o4", "text": "Take the second door on the left." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Why asks for a reason, and For one thing gives one.",
+                "fr": "Why demande une raison, et For one thing en donne une.",
+                "de": "Why fragt nach einem Grund, und For one thing nennt einen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "on-top-of-that",
+              "context": {
+                "roleId": "tutor",
+                "text": "Languages are useful at work, I agree. Is there any other reason to study them?"
+              },
+              "roleId": "student",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Yes. On top of that, they help you to make friends abroad."
+                },
+                { "optionId": "o2", "text": "Yes. For one thing, the office is closed today." },
+                { "optionId": "o3", "text": "No, I don’t work there any more." },
+                { "optionId": "o4", "text": "No, the other student was German." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The tutor wants another reason, and On top of that adds one.",
+                "fr": "Le professeur veut une autre raison, et On top of that en ajoute une.",
+                "de": "Der Dozent möchte einen weiteren Grund, und On top of that fügt einen hinzu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "take-school-uniforms",
+              "context": {
+                "roleId": "tutor",
+                "text": "Can you think of a school rule that costs parents money?"
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "Yes. Take as much time as you need." },
+                { "optionId": "o2", "text": "No, my parents never lent me any money." },
+                { "optionId": "o3", "text": "Yes. For one thing, the bank was closed." },
+                { "optionId": "o4", "text": "Yes, I can. Take school uniforms, for example." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The tutor wants an example of a rule, and uniforms are one.",
+                "fr": "Le professeur veut un exemple de règle, et les uniformes en sont un.",
+                "de": "Der Dozent möchte ein Beispiel für eine Regel, und Uniformen sind eines."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "research-shows-that",
+              "context": {
+                "roleId": "tutor",
+                "text": "Is there any evidence that students are tired?"
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "Yes, the evidence was in the bedroom." },
+                {
+                  "optionId": "o2",
+                  "text": "Yes. Research shows that many teenagers sleep too little."
+                },
+                { "optionId": "o3", "text": "No, I’m not tired of this film yet." },
+                { "optionId": "o4", "text": "Yes. Take a seat by the window." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The tutor asks for evidence, and Research shows that introduces it.",
+                "fr": "Le professeur demande des preuves, et Research shows that les introduit.",
+                "de": "Der Dozent fragt nach Belegen, und Research shows that leitet sie ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "thats-why-im-convinced",
+              "context": {
+                "roleId": "tutor",
+                "text": "You’ve given several reasons against exams. So what’s your conclusion?"
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "For one thing, I’ve forgotten my pen." },
+                { "optionId": "o2", "text": "My last exam finished on Friday." },
+                {
+                  "optionId": "o3",
+                  "text": "Exams only test memory. That’s why I’m convinced that coursework is fairer."
+                },
+                { "optionId": "o4", "text": "On top of that, the room was too small." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The tutor wants a conclusion, and That’s why I’m convinced that leads to it.",
+                "fr": "Le professeur veut une conclusion, et That’s why I’m convinced that y mène.",
+                "de": "Der Dozent möchte ein Fazit, und That’s why I’m convinced that führt dorthin."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English. The first letters are given.",
+            "fr": "Traduis chaque mot en anglais. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Englische. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-evidence",
+              "wordId": "evidence",
+              "prompt": { "fr": "preuves (ev…)", "de": "Belege (ev…)" },
+              "accepted": { "answers": ["evidence"] },
+              "answerExplanation": {
+                "en": "Evidence is uncountable: no plural -s.",
+                "fr": "Evidence est indénombrable : pas de -s au pluriel.",
+                "de": "Evidence ist nicht zählbar: kein Plural-s."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-claim",
+              "wordId": "claim",
+              "prompt": { "fr": "affirmation (cl…)", "de": "Behauptung (cl…)" },
+              "accepted": { "answers": ["claim", "a claim"] },
+              "answerExplanation": {
+                "en": "A claim is a statement that others may doubt.",
+                "fr": "A claim est une déclaration dont on peut douter.",
+                "de": "A claim ist eine Aussage, die man bezweifeln kann."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-convincing",
+              "wordId": "convincing",
+              "prompt": { "fr": "convaincant (conv…)", "de": "überzeugend (conv…)" },
+              "accepted": { "answers": ["convincing"] },
+              "answerExplanation": {
+                "en": "The argument is convincing (-ing); the listener is convinced (-ed).",
+                "fr": "L’argument est convincing (-ing) ; la personne qui écoute est convinced (-ed).",
+                "de": "Das Argument ist convincing (-ing), wer zuhört, ist convinced (-ed)."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-back-up",
+              "wordId": "back-up",
+              "prompt": {
+                "fr": "étayer (une opinion) (ba… u…)",
+                "de": "(eine Meinung) untermauern (ba… u…)"
+              },
+              "accepted": { "answers": ["back up", "to back up"] },
+              "answerExplanation": {
+                "en": "The verb is written as two words: back up.",
+                "fr": "Le verbe s’écrit en deux mots : back up.",
+                "de": "Das Verb schreibt man in zwei Wörtern: back up."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "for-one-thing",
+              "context": { "roleId": "tutor", "text": "Why are you in favour of school trips?" },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "For" },
+                { "tokenId": "t2", "text": "one" },
+                { "tokenId": "t3", "text": "thing," },
+                { "tokenId": "t4", "text": "trips" },
+                { "tokenId": "t5", "text": "bring" },
+                { "tokenId": "t6", "text": "history to life." },
+                { "tokenId": "t7", "text": "things," },
+                { "tokenId": "t8", "text": "brings" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "One takes the singular thing, and the plural trips takes bring.",
+                "fr": "One est suivi du singulier thing, et le pluriel trips demande bring.",
+                "de": "Nach one steht der Singular thing, und zum Plural trips gehört bring."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "on-top-of-that",
+              "context": {
+                "roleId": "tutor",
+                "text": "Small classes are quieter, I agree. But is that the only advantage?"
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "No. On" },
+                { "tokenId": "t2", "text": "top" },
+                { "tokenId": "t3", "text": "of" },
+                { "tokenId": "t4", "text": "that," },
+                { "tokenId": "t5", "text": "teachers" },
+                { "tokenId": "t6", "text": "can give" },
+                { "tokenId": "t7", "text": "more help." },
+                { "tokenId": "t8", "text": "over" },
+                { "tokenId": "t9", "text": "what," }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is On top of that, with of and that.",
+                "fr": "L’expression figée est On top of that, avec of et that.",
+                "de": "Die feste Wendung heißt On top of that, mit of und that."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "research-shows-that",
+              "context": {
+                "roleId": "tutor",
+                "text": "Is there any evidence that sleep affects learning?"
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "Research" },
+                { "tokenId": "t2", "text": "shows that" },
+                { "tokenId": "t3", "text": "tired students" },
+                { "tokenId": "t4", "text": "find it harder" },
+                { "tokenId": "t5", "text": "to concentrate." },
+                { "tokenId": "t6", "text": "Researches" },
+                { "tokenId": "t7", "text": "show that" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Research is uncountable here: no plural -s, and a singular verb, shows.",
+                "fr": "Research est ici indénombrable : pas de -s au pluriel, et un verbe au singulier, shows.",
+                "de": "Research ist hier nicht zählbar: kein Plural-s und ein Verb im Singular, shows."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "thats-why-im-convinced",
+              "context": {
+                "roleId": "tutor",
+                "text": "You say that cooking saves money and helps people to eat well. So what do you conclude?"
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "That’s" },
+                { "tokenId": "t2", "text": "why I’m" },
+                { "tokenId": "t3", "text": "convinced that" },
+                { "tokenId": "t4", "text": "every school" },
+                { "tokenId": "t5", "text": "should" },
+                { "tokenId": "t6", "text": "teach it." },
+                { "tokenId": "t7", "text": "what I’m" },
+                { "tokenId": "t8", "text": "convincing that" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "That’s why introduces the conclusion, and a person is convinced, not convincing, that something is true.",
+                "fr": "That’s why introduit la conclusion, et une personne est convinced, pas convincing, que quelque chose est vrai.",
+                "de": "That’s why leitet den Schluss ein, und eine Person ist convinced, nicht convincing, dass etwas stimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets as they are.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses tels quels.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern unverändert."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "tutor",
+                  "before": "Today we’re discussing what education costs families. Is state school really free?",
+                  "translation": {
+                    "fr": "Aujourd’hui, nous discutons de ce que l’éducation coûte aux familles. L’école publique est-elle vraiment gratuite ?",
+                    "de": "Heute diskutieren wir darüber, was Bildung Familien kostet. Ist die staatliche Schule wirklich kostenlos?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "student",
+                  "before": "Not in my opinion. Parents still pay for a lot of things.",
+                  "translation": {
+                    "fr": "Pas à mon avis. Les parents paient quand même beaucoup de choses.",
+                    "de": "Meiner Meinung nach nicht. Die Eltern bezahlen trotzdem viele Dinge."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "tutor",
+                  "before": "That’s a strong claim.",
+                  "translation": {
+                    "fr": "C’est une affirmation forte. Qu’est-ce qui vous fait dire ça ?",
+                    "de": "Das ist eine starke Behauptung. Wie kommen Sie darauf?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "what-makes-you-say-that",
+                    "accepted": { "answers": ["What makes you say that"] },
+                    "answerExplanation": {
+                      "en": "The tutor asks for her reasons: What makes you say that?",
+                      "fr": "Le professeur lui demande ses raisons : What makes you say that?",
+                      "de": "Der Dozent fragt nach ihren Gründen: What makes you say that?"
+                    }
+                  },
+                  "after": "? (makes, say, that)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "student",
+                  "before": "Some rules cost parents a fortune.",
+                  "translation": {
+                    "fr": "Certaines règles coûtent une fortune aux parents. Prenons l’exemple des uniformes scolaires.",
+                    "de": "Manche Regeln kosten die Eltern ein Vermögen. Nehmen wir zum Beispiel Schuluniformen."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "take-school-uniforms",
+                    "accepted": {
+                      "answers": [
+                        "Take school uniforms, for example",
+                        "Take school uniforms for example",
+                        "Take, for example, school uniforms",
+                        "Take for example school uniforms",
+                        "For example, take school uniforms",
+                        "For example take school uniforms"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She introduces a concrete case: Take school uniforms, for example.",
+                      "fr": "Elle introduit un cas concret : Take school uniforms, for example.",
+                      "de": "Sie führt einen konkreten Fall ein: Take school uniforms, for example."
+                    }
+                  },
+                  "after": ". (take, school uniforms, for example)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "tutor",
+                  "before": "But a uniform can last for years. Why do you call it a problem?",
+                  "translation": {
+                    "fr": "Mais un uniforme peut durer des années. Pourquoi dites-vous que c’est un problème ?",
+                    "de": "Aber eine Uniform kann jahrelang halten. Warum nennen Sie sie ein Problem?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "student",
+                  "before": "",
+                  "translation": {
+                    "fr": "Tout d’abord, une veste à elle seule peut coûter plus de quarante livres.",
+                    "de": "Zum einen kann allein ein Blazer über vierzig Pfund kosten."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "for-one-thing",
+                    "accepted": { "answers": ["For one thing"] },
+                    "answerExplanation": {
+                      "en": "She gives her first reason: For one thing, …",
+                      "fr": "Elle donne sa première raison : For one thing, …",
+                      "de": "Sie nennt ihren ersten Grund: For one thing, …"
+                    }
+                  },
+                  "after": ", a blazer alone can cost over forty pounds. (one, thing)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "tutor",
+                  "before": "All right, that’s the price. Is there another problem?",
+                  "translation": {
+                    "fr": "D’accord, voilà pour le prix. Y a-t-il un autre problème ?",
+                    "de": "Gut, das ist der Preis. Gibt es noch ein Problem?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "student",
+                  "before": "Yes, there is.",
+                  "translation": {
+                    "fr": "Oui. En plus de ça, des enfants sont punis parce qu’ils portent les mauvaises chaussures.",
+                    "de": "Ja. Obendrein werden Kinder bestraft, weil sie die falschen Schuhe tragen."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "on-top-of-that",
+                    "accepted": { "answers": ["On top of that"] },
+                    "answerExplanation": {
+                      "en": "She adds a second point: On top of that, …",
+                      "fr": "Elle ajoute un deuxième argument : On top of that, …",
+                      "de": "Sie fügt einen zweiten Punkt hinzu: On top of that, …"
+                    }
+                  },
+                  "after": ", children are punished for wearing the wrong shoes. (top, that)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "tutor",
+                  "before": "Let’s turn to school meals. Does food affect learning?",
+                  "translation": {
+                    "fr": "Passons aux repas scolaires. L’alimentation a-t-elle un effet sur l’apprentissage ?",
+                    "de": "Kommen wir zum Schulessen. Wirkt sich das Essen auf das Lernen aus?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "student",
+                  "before": "It does.",
+                  "translation": {
+                    "fr": "Oui. Des études montrent que les enfants qui ont faim réussissent souvent moins bien à l’école.",
+                    "de": "Ja. Studien zeigen, dass hungrige Kinder in der Schule oft schlechter abschneiden."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "research-shows-that",
+                    "accepted": {
+                      "answers": [
+                        "Research shows that",
+                        "Research shows",
+                        "The research shows that",
+                        "The research shows"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She gives evidence: Research shows that … You can leave out that.",
+                      "fr": "Elle donne des preuves : Research shows that … On peut omettre that.",
+                      "de": "Sie nennt Belege: Research shows that … Das that kann wegfallen."
+                    }
+                  },
+                  "after": "hungry children often do less well at school. (research, shows)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "tutor",
+                  "before": "You back up your ideas well. So what would you change?",
+                  "translation": {
+                    "fr": "Vous étayez bien vos idées. Alors, que changeriez-vous ?",
+                    "de": "Sie untermauern Ihre Ideen gut. Was würden Sie also ändern?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "student",
+                  "before": "Many families can’t afford good lunches.",
+                  "translation": {
+                    "fr": "Beaucoup de familles n’ont pas les moyens d’offrir de bons déjeuners. C’est pourquoi je suis convaincue que les repas scolaires devraient être gratuits.",
+                    "de": "Viele Familien können sich kein gutes Mittagessen leisten. Deshalb bin ich davon überzeugt, dass das Schulessen kostenlos sein sollte."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "thats-why-im-convinced",
+                    "accepted": {
+                      "answers": [
+                        "That’s why I’m convinced that",
+                        "That’s why I’m convinced",
+                        "That’s why I am convinced that",
+                        "That’s why I am convinced",
+                        "That is why I’m convinced that",
+                        "That is why I’m convinced",
+                        "That is why I am convinced that",
+                        "That is why I am convinced"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She draws her conclusion: That’s why I’m convinced that … You can leave out the last that.",
+                      "fr": "Elle tire sa conclusion : That’s why I’m convinced that … On peut omettre le dernier that.",
+                      "de": "Sie zieht ihren Schluss: That’s why I’m convinced that … Das letzte that kann wegfallen."
+                    }
+                  },
+                  "after": "school meals should be free. (that’s why, convinced)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

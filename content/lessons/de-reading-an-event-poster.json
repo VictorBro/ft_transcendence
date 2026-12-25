@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-an-event-poster",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Veranstaltungsplakat lesen",
+  "objective": {
+    "en": "Read a poster for a flea market with a concert and find out what is on, when and where, and what it costs.",
+    "fr": "Lire l’affiche d’un marché aux puces avec concert et trouver ce qui a lieu, quand, où et à quel prix.",
+    "de": "Ein Plakat für einen Flohmarkt mit Konzert lesen und finden, was wann und wo stattfindet und was es kostet."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:54:15.175Z",
+    "inputHashes": {
+      "outline": "b27549d98008ab142fbc3cc006f8a8f06496e68c8411f1f894423ba3e2e16977",
+      "brief": "973a1d043febd08bc2fa7f722bde72467d8b1e1726352aab56ad5454e5768a3c"
+    }
+  },
+  "kind": "reading",
+  "theme": "free_time",
+  "genre": "notice",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Flohmarkt mit Musik",
+      "meta": ["Samstag, 12. Juni", "10 bis 18 Uhr", "Stadtpark, Gartenstraße 8"],
+      "paragraphs": [
+        "Um 16 Uhr im Park: Konzert mit der Band Blauer Montag!",
+        "Ab 10 Uhr: Flohmarkt mit Büchern, Kleidung und Spielzeug\n12 Uhr: Suppe und Kuchen\n14 Uhr: Spiele für Kinder",
+        "Flohmarkt: Eintritt frei\nKonzert: Erwachsene 5 Euro, Kinder bis 12 Jahre 2 Euro",
+        "Bei Regen sind wir in der Sporthalle."
+      ],
+      "highlights": [
+        { "keywordId": "flohmarkt", "text": "Flohmarkt" },
+        { "keywordId": "eintritt", "text": "Eintritt" },
+        { "keywordId": "frei", "text": "frei" },
+        { "keywordId": "erwachsene", "text": "Erwachsene" },
+        { "keywordId": "bis", "text": "bis" },
+        { "keywordId": "bei-regen", "text": "Bei Regen" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Sommerkonzert",
+      "meta": ["Freitag, 9. Juli, 19 Uhr", "Schillerschule, Schulstraße 3"],
+      "paragraphs": [
+        "Der Chor Cantara singt Lieder aus Italien und Spanien.",
+        "Erwachsene 8 Euro, Kinder bis 14 Jahre 3 Euro",
+        "Ab 18 Uhr: Pizza und Getränke auf dem Schulhof"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["flohmarkt", "eintritt", "frei", "erwachsene", "bis", "bei-regen"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["flohmarkt", "eintritt", "frei", "erwachsene", "bis", "bei-regen"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 55
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Was für ein Text ist das?",
+              "options": [
+                { "optionId": "o1", "text": "Ein Plakat für ein Sportfest" },
+                { "optionId": "o2", "text": "Ein Plakat für einen Flohmarkt mit Konzert" },
+                { "optionId": "o3", "text": "Eine Speisekarte im Café" },
+                { "optionId": "o4", "text": "Eine Anzeige für Kleidung und Bücher" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title is Flohmarkt mit Musik, and the text gives a date, times, a place and prices: it is an event poster.",
+                "fr": "Le titre est Flohmarkt mit Musik, et le texte donne une date, des heures, un lieu et des prix : c’est l’affiche d’un événement.",
+                "de": "Der Titel ist Flohmarkt mit Musik, und der Text nennt Datum, Uhrzeiten, Ort und Preise: Es ist ein Veranstaltungsplakat."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-time",
+              "question": "Wann beginnt das Konzert?",
+              "options": [
+                { "optionId": "o1", "text": "Um 10 Uhr" },
+                { "optionId": "o2", "text": "Um 14 Uhr" },
+                { "optionId": "o3", "text": "Um 16 Uhr" },
+                { "optionId": "o4", "text": "Um 18 Uhr" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Um 16 Uhr im Park: Konzert. The flea market starts at 10, the children’s games are at 14, and everything ends at 18 Uhr.",
+                "fr": "Um 16 Uhr im Park: Konzert. Le marché commence à 10 h, les jeux pour enfants sont à 14 h et tout finit à 18 h.",
+                "de": "Um 16 Uhr im Park: Konzert. Um 10 Uhr beginnt der Flohmarkt, um 14 Uhr gibt es Spiele für Kinder, und um 18 Uhr ist alles zu Ende."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-rain",
+              "question": "Es regnet am Samstag. Wo ist der Flohmarkt?",
+              "options": [
+                { "optionId": "o1", "text": "In der Sporthalle" },
+                { "optionId": "o2", "text": "Im Stadtpark" },
+                { "optionId": "o3", "text": "In der Schule" },
+                { "optionId": "o4", "text": "Im Café" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Bei Regen sind wir in der Sporthalle. The Stadtpark is the place when it does not rain.",
+                "fr": "Bei Regen sind wir in der Sporthalle. Le Stadtpark est le lieu prévu s’il ne pleut pas.",
+                "de": "Bei Regen sind wir in der Sporthalle. Im Stadtpark ist der Flohmarkt, wenn es nicht regnet."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-child",
+              "question": "Lena ist 10 Jahre alt. Was bezahlt sie für das Konzert?",
+              "options": [
+                { "optionId": "o1", "text": "Nichts" },
+                { "optionId": "o2", "text": "5 Euro" },
+                { "optionId": "o3", "text": "12 Euro" },
+                { "optionId": "o4", "text": "2 Euro" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Kinder bis 12 Jahre 2 Euro: Lena is 10, so she pays the children’s price. 5 euros is for adults, and 12 is an age.",
+                "fr": "Kinder bis 12 Jahre 2 Euro : Lena a 10 ans, elle paie donc le prix enfant. 5 euros, c’est pour les adultes, et 12 est un âge.",
+                "de": "Kinder bis 12 Jahre 2 Euro: Lena ist 10, also bezahlt sie den Preis für Kinder. 5 Euro bezahlen Erwachsene, und 12 ist das Alter."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-entry",
+              "statement": "Der Eintritt zum Flohmarkt kostet 5 Euro.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Flohmarkt: Eintritt frei. The 5 euros are for the concert.",
+                "fr": "Faux : Flohmarkt: Eintritt frei. Les 5 euros, c’est pour le concert.",
+                "de": "Falsch: Flohmarkt: Eintritt frei. Die 5 Euro sind für das Konzert."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens on Saturday? Put it in order, from first to last.",
+            "fr": "Que se passe-t-il samedi ? Remets le programme dans l’ordre, du début à la fin.",
+            "de": "Was passiert am Samstag? Bring das Programm in die richtige Reihenfolge, vom Anfang bis zum Ende."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Die Band spielt." },
+                { "pieceId": "p2", "text": "Es gibt Suppe und Kuchen." },
+                { "pieceId": "p1", "text": "Der Flohmarkt beginnt." },
+                { "pieceId": "p3", "text": "Es gibt Spiele für Kinder." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "Look at the times: 10 Uhr flea market, 12 Uhr soup and cake, 14 Uhr games, 16 Uhr concert. The poster names the concert first, but it comes last.",
+                "fr": "Regarde les heures : 10 Uhr marché aux puces, 12 Uhr soupe et gâteaux, 14 Uhr jeux, 16 Uhr concert. L’affiche annonce le concert en premier, mais il vient en dernier.",
+                "de": "Achte auf die Uhrzeiten: 10 Uhr Flohmarkt, 12 Uhr Suppe und Kuchen, 14 Uhr Spiele, 16 Uhr Konzert. Das Plakat nennt das Konzert zuerst, aber es kommt zuletzt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 129,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-place",
+              "question": "Wo ist das Sommerkonzert?",
+              "options": [
+                { "optionId": "o1", "text": "Im Stadtpark" },
+                { "optionId": "o2", "text": "In einer Schule" },
+                { "optionId": "o3", "text": "In einer Pizzeria" },
+                { "optionId": "o4", "text": "In einer Sporthalle" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The poster gives the place under the date: Schillerschule, Schulstraße 3.",
+                "fr": "L’affiche donne le lieu sous la date : Schillerschule, Schulstraße 3.",
+                "de": "Der Ort steht unter dem Datum: Schillerschule, Schulstraße 3."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-time",
+              "question": "Um wie viel Uhr beginnt das Sommerkonzert?",
+              "options": [
+                { "optionId": "o1", "text": "Um 9 Uhr" },
+                { "optionId": "o2", "text": "Um 14 Uhr" },
+                { "optionId": "o3", "text": "Um 18 Uhr" },
+                { "optionId": "o4", "text": "Um 19 Uhr" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Freitag, 9. Juli, 19 Uhr. From 18 Uhr there is pizza; 9 is the date and 14 is an age.",
+                "fr": "Freitag, 9. Juli, 19 Uhr. Dès 18 h, il y a de la pizza ; 9 est la date et 14 un âge.",
+                "de": "Freitag, 9. Juli, 19 Uhr. Ab 18 Uhr gibt es Pizza; 9 ist das Datum und 14 ein Alter."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-child",
+              "question": "Max ist 13 Jahre alt. Was bezahlt er für das Konzert?",
+              "options": [
+                { "optionId": "o1", "text": "3 Euro" },
+                { "optionId": "o2", "text": "8 Euro" },
+                { "optionId": "o3", "text": "14 Euro" },
+                { "optionId": "o4", "text": "Nichts" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Kinder bis 14 Jahre 3 Euro: Max is 13, so he pays the children’s price.",
+                "fr": "Kinder bis 14 Jahre 3 Euro : Max a 13 ans, il paie donc le prix enfant.",
+                "de": "Kinder bis 14 Jahre 3 Euro: Max ist 13, also bezahlt er den Preis für Kinder."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-adults",
+              "statement": "Für Erwachsene ist der Eintritt frei.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: adults pay 8 euros (Erwachsene 8 Euro).",
+                "fr": "Faux : les adultes paient 8 euros (Erwachsene 8 Euro).",
+                "de": "Falsch: Erwachsene bezahlen 8 Euro."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-pizza",
+              "statement": "Vor dem Konzert gibt es Pizza.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: there is pizza from 18 Uhr (ab 18 Uhr), and the concert starts at 19 Uhr.",
+                "fr": "Vrai : il y a de la pizza dès 18 h (ab 18 Uhr), et le concert commence à 19 h.",
+                "de": "Richtig: Ab 18 Uhr gibt es Pizza, und das Konzert beginnt um 19 Uhr."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-hosting-guests",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Recevoir des invités",
+  "objective": {
+    "en": "Welcome guests, offer them a drink and food, compliment the host and say thank you when you leave.",
+    "fr": "Accueillir des invités, leur proposer à boire et à manger, complimenter ses hôtes et les remercier en partant.",
+    "de": "Gäste empfangen, ihnen etwas zu trinken und zu essen anbieten, das Essen loben und sich beim Gehen bedanken."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:01:22.663Z",
+    "inputHashes": { "outline": "fcff4efb534b7207054f5f8a8b698512868e6919797590ab3297f63deb347921" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Hélène has invited a couple to dinner at her home; she talks with one of her guests, Marc.",
+    "fr": "Hélène a invité un couple à dîner chez elle ; elle parle avec l’un de ses invités, Marc.",
+    "de": "Hélène hat ein Paar zum Abendessen zu sich eingeladen; sie spricht mit einem ihrer Gäste, Marc."
+  },
+  "coverageNotes": {
+    "en": "Welcoming (Entrez, je vous en prie, Mettez-vous à l’aise), accepting a gift (Il ne fallait pas), offering drinks and food (Qu’est-ce que je vous sers ?, Servez-vous), complimenting (C’est délicieux), announcing that you are leaving and thanking (On ne va pas tarder, Merci pour cette belle soirée).",
+    "fr": "Accueillir (Entrez, je vous en prie, Mettez-vous à l’aise), recevoir un cadeau (Il ne fallait pas), proposer à boire et à manger (Qu’est-ce que je vous sers ?, Servez-vous), complimenter (C’est délicieux), annoncer son départ et remercier (On ne va pas tarder, Merci pour cette belle soirée).",
+    "de": "Empfangen (Entrez, je vous en prie, Mettez-vous à l’aise), ein Geschenk annehmen (Il ne fallait pas), Getränke und Essen anbieten (Qu’est-ce que je vous sers ?, Servez-vous), loben (C’est délicieux), den Aufbruch ankündigen und danken (On ne va pas tarder, Merci pour cette belle soirée)."
+  },
+  "prerequisites": [
+    {
+      "en": "The imperative with vous, including reflexive verbs.",
+      "fr": "L’impératif avec vous, y compris pour les verbes pronominaux.",
+      "de": "Der Imperativ mit vous, auch bei reflexiven Verben."
+    }
+  ],
+  "roles": [
+    {
+      "id": "hotesse",
+      "label": "l’hôtesse",
+      "translation": { "en": "the hostess", "de": "die Gastgeberin" }
+    },
+    { "id": "invite", "label": "l’invité", "translation": { "en": "the guest", "de": "der Gast" } }
+  ],
+  "expressions": [
+    {
+      "id": "entrez",
+      "text": "Entrez, je vous en prie.",
+      "openEnd": false,
+      "translations": { "en": ["Please, come in."], "de": ["Kommen Sie doch bitte herein."] },
+      "explanation": {
+        "en": "A polite welcome at the door (vous). To a friend, say Entre, je t’en prie.",
+        "fr": "Un accueil poli à la porte (vous). À un ami, dis Entre, je t’en prie.",
+        "de": "Eine höfliche Begrüßung an der Tür (vous). Zu einem Freund sagst du Entre, je t’en prie."
+      },
+      "example": {
+        "text": "Ne restez pas dehors ! Entrez, je vous en prie.",
+        "translation": {
+          "en": "Don’t stay outside! Please, come in.",
+          "de": "Bleiben Sie nicht draußen! Kommen Sie doch bitte herein."
+        }
+      }
+    },
+    {
+      "id": "il-ne-fallait-pas",
+      "text": "Il ne fallait pas.",
+      "openEnd": false,
+      "translations": {
+        "en": ["You shouldn’t have."],
+        "de": ["Das wäre doch nicht nötig gewesen."]
+      },
+      "explanation": {
+        "en": "A warm, modest reaction when someone gives you a present. It works with tu and vous.",
+        "fr": "Une réaction chaleureuse et modeste quand on t’offre un cadeau. Elle convient avec tu et avec vous.",
+        "de": "Eine herzliche, bescheidene Reaktion, wenn dir jemand etwas schenkt. Sie passt zu tu und zu vous."
+      },
+      "example": {
+        "text": "Oh, des fleurs ! Il ne fallait pas.",
+        "translation": {
+          "en": "Oh, flowers! You shouldn’t have.",
+          "de": "Oh, Blumen! Das wäre doch nicht nötig gewesen."
+        }
+      }
+    },
+    {
+      "id": "mettez-vous-a-laise",
+      "text": "Mettez-vous à l’aise.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Make yourselves comfortable.", "Make yourself comfortable."],
+        "de": ["Machen Sie es sich bequem."]
+      },
+      "explanation": {
+        "en": "Invites guests to relax, take off their coats and sit down (vous). To a friend: Mets-toi à l’aise.",
+        "fr": "Invite à se détendre, à enlever son manteau, à s’asseoir (vous). À un ami : Mets-toi à l’aise.",
+        "de": "Lädt Gäste ein, sich zu entspannen, abzulegen und sich zu setzen (vous). Zu einem Freund: Mets-toi à l’aise."
+      },
+      "example": {
+        "text": "Mettez-vous à l’aise, j’arrive tout de suite.",
+        "translation": {
+          "en": "Make yourselves comfortable, I’ll be right with you.",
+          "de": "Machen Sie es sich bequem, ich komme sofort."
+        }
+      }
+    },
+    {
+      "id": "quest-ce-que-je-vous-sers",
+      "text": "Qu’est-ce que je vous sers ?",
+      "openEnd": false,
+      "translations": { "en": ["What can I get you?"], "de": ["Was darf ich Ihnen anbieten?"] },
+      "explanation": {
+        "en": "Offers a drink (vous). To a friend: Qu’est-ce que je te sers ?",
+        "fr": "Pour proposer à boire (vous). À un ami : Qu’est-ce que je te sers ?",
+        "de": "Damit bietest du etwas zu trinken an (vous). Zu einem Freund: Qu’est-ce que je te sers ?"
+      },
+      "example": {
+        "text": "Qu’est-ce que je vous sers ? Un jus de fruits ?",
+        "translation": {
+          "en": "What can I get you? A fruit juice?",
+          "de": "Was darf ich Ihnen anbieten? Einen Fruchtsaft?"
+        }
+      }
+    },
+    {
+      "id": "servez-vous",
+      "text": "Servez-vous.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Help yourselves.", "Help yourself."],
+        "de": ["Bedienen Sie sich.", "Greifen Sie zu."]
+      },
+      "explanation": {
+        "en": "Invites guests to take food or drink themselves (vous). To a friend: Sers-toi.",
+        "fr": "Invite à prendre soi-même à manger ou à boire (vous). À un ami : Sers-toi.",
+        "de": "Lädt Gäste ein, sich selbst Essen oder Getränke zu nehmen (vous). Zu einem Freund: Sers-toi."
+      },
+      "example": {
+        "text": "Servez-vous, il y a encore du fromage.",
+        "translation": {
+          "en": "Help yourselves, there’s still some cheese.",
+          "de": "Bedienen Sie sich, es ist noch Käse da."
+        }
+      }
+    },
+    {
+      "id": "cest-delicieux",
+      "text": "C’est délicieux.",
+      "openEnd": false,
+      "translations": { "en": ["It’s delicious."], "de": ["Das schmeckt köstlich."] },
+      "explanation": {
+        "en": "Compliments the food. The adjective stays masculine after c’est, even for une tarte.",
+        "fr": "Pour complimenter la cuisine. L’adjectif reste au masculin après c’est, même pour une tarte.",
+        "de": "Damit lobst du das Essen. Nach c’est bleibt das Adjektiv maskulin, auch bei une tarte."
+      },
+      "example": {
+        "text": "Goûte cette sauce, c’est délicieux.",
+        "translation": {
+          "en": "Taste this sauce, it’s delicious.",
+          "de": "Probier diese Soße, das schmeckt köstlich."
+        }
+      }
+    },
+    {
+      "id": "on-ne-va-pas-tarder",
+      "text": "On ne va pas tarder.",
+      "openEnd": false,
+      "translations": {
+        "en": ["We’ll be leaving soon."],
+        "de": ["Wir machen uns bald auf den Weg."]
+      },
+      "explanation": {
+        "en": "Gently announces that you are about to leave. Here on means nous; the tone is conversational.",
+        "fr": "Pour annoncer en douceur ton départ. Ici, on veut dire nous ; le ton est celui de la conversation.",
+        "de": "Damit kündigst du sanft an, dass ihr bald geht. Hier bedeutet on nous; der Ton ist umgangssprachlich."
+      },
+      "example": {
+        "text": "Les enfants sont fatigués, on ne va pas tarder.",
+        "translation": {
+          "en": "The children are tired, we’ll be leaving soon.",
+          "de": "Die Kinder sind müde, wir machen uns bald auf den Weg."
+        }
+      }
+    },
+    {
+      "id": "merci-soiree",
+      "text": "Merci pour cette belle soirée.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Thank you for this lovely evening."],
+        "de": ["Danke für diesen schönen Abend."]
+      },
+      "explanation": {
+        "en": "Thanks your hosts as you leave. It works with tu and vous.",
+        "fr": "Pour remercier tes hôtes au moment de partir. La phrase convient avec tu et avec vous.",
+        "de": "Damit dankst du deinen Gastgebern beim Abschied. Der Satz passt zu tu und zu vous."
+      },
+      "example": {
+        "text": "Merci pour cette belle soirée, on a bien ri.",
+        "translation": {
+          "en": "Thank you for this lovely evening, we had a good laugh.",
+          "de": "Danke für diesen schönen Abend, wir haben viel gelacht."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "aperitif",
+      "term": "apéritif",
+      "teachingForm": "un apéritif",
+      "translations": { "en": ["pre-dinner drink", "aperitif"], "de": ["Aperitif"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un apéritif, a drink with snacks before the meal. In conversation: un apéro.",
+        "fr": "Nom masculin : un apéritif, une boisson avec des choses à grignoter avant le repas. À l’oral : un apéro.",
+        "de": "Maskulines Nomen: un apéritif, ein Getränk mit Knabbereien vor dem Essen. Umgangssprachlich: un apéro."
+      },
+      "example": {
+        "text": "On prend un apéritif sur la terrasse ?",
+        "translation": {
+          "en": "Shall we have a pre-dinner drink on the terrace?",
+          "de": "Trinken wir einen Aperitif auf der Terrasse?"
+        }
+      }
+    },
+    {
+      "id": "glacon",
+      "term": "glaçon",
+      "teachingForm": "un glaçon",
+      "translations": { "en": ["ice cube"], "de": ["Eiswürfel"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, with a cedilla under the c: un glaçon.",
+        "fr": "Nom masculin, avec une cédille sous le c : un glaçon.",
+        "de": "Maskulines Nomen, mit einer Cedille unter dem c: un glaçon."
+      },
+      "example": {
+        "text": "Tu veux un glaçon dans ton verre ?",
+        "translation": {
+          "en": "Do you want an ice cube in your glass?",
+          "de": "Möchtest du einen Eiswürfel in dein Glas?"
+        }
+      }
+    },
+    {
+      "id": "part",
+      "term": "part",
+      "teachingForm": "une part",
+      "translations": { "en": ["slice", "portion"], "de": ["Stück", "Portion"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une part, one person’s share of a cake, a tart or a pizza.",
+        "fr": "Nom féminin : une part, le morceau de gâteau, de tarte ou de pizza d’une personne.",
+        "de": "Feminines Nomen: une part, das Stück Kuchen, Tarte oder Pizza für eine Person."
+      },
+      "example": {
+        "text": "Il reste une part de gâteau au chocolat.",
+        "translation": {
+          "en": "There’s one slice of chocolate cake left.",
+          "de": "Es ist noch ein Stück Schokoladenkuchen übrig."
+        }
+      }
+    },
+    {
+      "id": "bouquet",
+      "term": "bouquet",
+      "teachingForm": "un bouquet",
+      "translations": { "en": ["bunch of flowers", "bouquet"], "de": ["Blumenstrauß"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un bouquet, or un bouquet de fleurs.",
+        "fr": "Nom masculin : un bouquet, ou un bouquet de fleurs.",
+        "de": "Maskulines Nomen: un bouquet oder un bouquet de fleurs."
+      },
+      "example": {
+        "text": "Paul a offert un bouquet à sa voisine.",
+        "translation": {
+          "en": "Paul gave his neighbour a bunch of flowers.",
+          "de": "Paul hat seiner Nachbarin einen Blumenstrauß geschenkt."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

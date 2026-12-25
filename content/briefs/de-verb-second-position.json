@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 2,
+  "id": "de-verb-second-position",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Inversion: das Verb auf Position 2",
+  "objective": {
+    "en": "Start a sentence with a time or a place and put the subject after the verb, because the verb stays in position 2.",
+    "fr": "Commencer une phrase par une indication de temps ou de lieu et placer le sujet après le verbe, car le verbe reste en position 2.",
+    "de": "Eine Zeit- oder Ortsangabe an den Satzanfang stellen und das Subjekt hinter das Verb, weil das Verb auf Position 2 bleibt."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:53:37.110Z",
+    "inputHashes": { "outline": "705724fafbf5010616e484f3de05239cb48936c74f82385154fe780185cff7b0" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers statements with one verb in the present tense that begin with a time or a place. Excludes questions, modal verbs, separable verbs and subordinate clauses.",
+    "fr": "Couvre les phrases déclaratives avec un seul verbe au présent qui commencent par un temps ou un lieu. Exclut les questions, les verbes de modalité, les verbes séparables et les subordonnées.",
+    "de": "Behandelt Aussagesätze mit einem Verb im Präsens, die mit einer Zeit- oder Ortsangabe beginnen. Ausgeschlossen sind Fragen, Modalverben, trennbare Verben und Nebensätze."
+  },
+  "prerequisites": [
+    {
+      "en": "Present tense of regular verbs, of sein and haben, and of verbs with a vowel change",
+      "fr": "Le présent des verbes réguliers, de sein et haben, et des verbes à changement de voyelle",
+      "de": "Präsens der regelmäßigen Verben, von sein und haben und der Verben mit Vokalwechsel"
+    },
+    {
+      "en": "Time expressions with um, am and im",
+      "fr": "Les indications de temps avec um, am et im",
+      "de": "Zeitangaben mit um, am und im"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-verb-second",
+      "summary": {
+        "en": "In a statement the conjugated verb is in position 2, also when the sentence starts with a time: Heute arbeite ich.",
+        "fr": "Dans une phrase déclarative, le verbe conjugué est en position 2, même si la phrase commence par un temps : Heute arbeite ich.",
+        "de": "Im Aussagesatz steht das konjugierte Verb auf Position 2, auch wenn der Satz mit einer Zeitangabe beginnt: Heute arbeite ich."
+      }
+    },
+    {
+      "id": "rule-subject-after-verb",
+      "summary": {
+        "en": "When a time or a place is in position 1, the subject comes after the verb: Am Montag habe ich frei.",
+        "fr": "Quand un temps ou un lieu est en position 1, le sujet vient après le verbe : Am Montag habe ich frei.",
+        "de": "Steht eine Zeit- oder Ortsangabe auf Position 1, kommt das Subjekt hinter das Verb: Am Montag habe ich frei."
+      }
+    },
+    {
+      "id": "rule-phrase-one-position",
+      "summary": {
+        "en": "A whole time or place phrase is one position, and no comma follows it: Um acht Uhr lernt Paul Deutsch.",
+        "fr": "Un groupe entier de temps ou de lieu forme une seule position, sans virgule après : Um acht Uhr lernt Paul Deutsch.",
+        "de": "Eine ganze Zeit- oder Ortsangabe ist eine Position, und danach steht kein Komma: Um acht Uhr lernt Paul Deutsch."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-time-first",
+      "title": {
+        "en": "Time first, then the verb",
+        "fr": "Le temps d’abord, puis le verbe",
+        "de": "Zuerst die Zeit, dann das Verb"
+      },
+      "ruleIds": ["rule-verb-second", "rule-subject-after-verb"],
+      "explanationPlan": {
+        "en": "Compare Ich arbeite heute with Heute arbeite ich. Show that the verb stays in position 2 and the subject moves behind it, with the same ending.",
+        "fr": "Comparer Ich arbeite heute et Heute arbeite ich. Montrer que le verbe reste en position 2 et que le sujet passe derrière, avec la même terminaison.",
+        "de": "Ich arbeite heute mit Heute arbeite ich vergleichen. Zeigen, dass das Verb auf Position 2 bleibt und das Subjekt dahinter steht, mit derselben Endung."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Ich arbeite heute.",
+          "translation": { "en": "I am working today.", "fr": "Je travaille aujourd’hui." }
+        },
+        {
+          "text": "Heute arbeite ich.",
+          "translation": { "en": "Today I am working.", "fr": "Aujourd’hui, je travaille." }
+        },
+        {
+          "text": "Am Montag habe ich frei.",
+          "translation": { "en": "On Monday I have the day off.", "fr": "Lundi, j’ai congé." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not keep the English order: not Heute ich arbeite, but Heute arbeite ich.",
+          "fr": "Ne garde pas l’ordre du français : non pas Heute ich arbeite, mais Heute arbeite ich.",
+          "de": "Übernimm nicht die Wortstellung aus dem Englischen oder Französischen: nicht Heute ich arbeite, sondern Heute arbeite ich."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-time-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-second", "rule-subject-after-verb"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-time-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-second", "rule-subject-after-verb"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-time-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-second", "rule-subject-after-verb"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-phrase-first",
+      "title": {
+        "en": "A whole phrase is one position",
+        "fr": "Un groupe entier forme une position",
+        "de": "Eine ganze Angabe ist eine Position"
+      },
+      "ruleIds": ["rule-phrase-one-position", "rule-subject-after-verb"],
+      "explanationPlan": {
+        "en": "Show that Um acht Uhr or In Berlin counts as one position, that places work like times, and that no comma follows the phrase.",
+        "fr": "Montrer que Um acht Uhr ou In Berlin compte pour une seule position, que le lieu fonctionne comme le temps et qu’il n’y a pas de virgule après.",
+        "de": "Zeigen, dass Um acht Uhr oder In Berlin als eine Position zählt, dass Ortsangaben wie Zeitangaben funktionieren und dass danach kein Komma steht."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "Um acht Uhr lernt Paul Deutsch.",
+          "translation": {
+            "en": "At eight o’clock Paul studies German.",
+            "fr": "À huit heures, Paul apprend l’allemand."
+          }
+        },
+        {
+          "text": "In Berlin wohnt meine Schwester.",
+          "translation": { "en": "My sister lives in Berlin.", "fr": "Ma sœur habite à Berlin." }
+        },
+        {
+          "text": "Im Juli arbeiten wir in Wien.",
+          "translation": {
+            "en": "In July we are working in Vienna.",
+            "fr": "En juillet, nous travaillons à Vienne."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not write a comma after the time or place: Am Montag habe ich frei.",
+          "fr": "N’écris pas de virgule après le temps ou le lieu : Am Montag habe ich frei.",
+          "de": "Schreib kein Komma nach der Zeit- oder Ortsangabe: Am Montag habe ich frei."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-phrase-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-phrase-one-position", "rule-subject-after-verb"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-phrase-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-phrase-one-position", "rule-subject-after-verb"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-phrase-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-phrase-one-position", "rule-subject-after-verb"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-phrase-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-phrase-one-position", "rule-subject-after-verb"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 6,
+        "ruleIds": ["rule-verb-second", "rule-subject-after-verb", "rule-phrase-one-position"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-typing",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-verb-second", "rule-subject-after-verb", "rule-phrase-one-position"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

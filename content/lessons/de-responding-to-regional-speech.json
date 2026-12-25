@@ -1,0 +1,1656 @@
+{
+  "schemaVersion": 2,
+  "id": "de-responding-to-regional-speech",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Semmel, heuer, Sackerl: auf regionale Sprache reagieren",
+  "objective": {
+    "en": "Understand regional expressions, ask about them in a friendly way and reply appropriately in standard German.",
+    "fr": "Comprendre des expressions régionales, demander des précisions avec amabilité et répondre de façon adaptée en allemand standard.",
+    "de": "Regionale Ausdrücke verstehen, freundlich nachfragen und passend auf Hochdeutsch antworten."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T14:25:42.530Z",
+    "inputHashes": {
+      "outline": "d7b63da1f63431af59810061768a04b722d31d330b0bbc7d9ea416abe7d4e36f",
+      "brief": "a4fdaf5d1789b83c1ccc24813c5433f7bbb2472112e06b4b011975c28aec77fe"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["semmel", "heuer", "sackerl", "marille", "topfen"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "meinen-sie-mit",
+                "heisst-also",
+                "ist-mir-neu",
+                "bei-uns",
+                "nachhaken",
+                "einhoeren",
+                "hochdeutsch",
+                "weiter-dialekt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "wirt",
+                  "text": "Grüß Gott! Die Semmeln stehen schon am Tisch.",
+                  "translation": {
+                    "en": "Hello! The bread rolls are already on the table.",
+                    "fr": "Bonjour ! Les petits pains sont déjà sur la table."
+                  },
+                  "note": {
+                    "en": "In Austria, am Tisch can mean on the table; in Germany the usual form is auf dem Tisch.",
+                    "fr": "En Autriche, am Tisch peut signifier sur la table ; en Allemagne, on dit d’ordinaire auf dem Tisch.",
+                    "de": "In Österreich kann am Tisch auch auf dem Tisch bedeuten; in Deutschland sagt man dafür gewöhnlich auf dem Tisch."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "urlauberin",
+                  "text": "Guten Morgen! Meinen Sie mit Semmeln Brötchen?",
+                  "translation": {
+                    "en": "Good morning! By Semmeln, do you mean bread rolls?",
+                    "fr": "Bonjour ! Par Semmeln, voulez-vous dire des petits pains ?"
+                  },
+                  "note": {
+                    "en": "She offers the word she knows, so the innkeeper only has to confirm.",
+                    "fr": "Elle propose le mot qu’elle connaît : l’aubergiste n’a plus qu’à confirmer.",
+                    "de": "Sie nennt das Wort, das sie kennt; der Wirt muss es nur noch bestätigen."
+                  },
+                  "expressionIds": ["meinen-sie-mit"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "wirt",
+                  "text": "Genau. Und die Marillen sind heuer besonders süß.",
+                  "translation": {
+                    "en": "Exactly. And the apricots are especially sweet this year.",
+                    "fr": "Exactement. Et les abricots sont particulièrement sucrés cette année."
+                  },
+                  "note": {
+                    "en": "Marille and heuer belong to standard Austrian German; they are not slang.",
+                    "fr": "Marille et heuer font partie de l’allemand standard d’Autriche ; ce n’est pas de l’argot.",
+                    "de": "Marille und heuer gehören zum österreichischen Standarddeutsch; sie sind kein Slang."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "urlauberin",
+                  "text": "Heuer heißt also dieses Jahr, oder?",
+                  "translation": {
+                    "en": "So heuer means this year, right?",
+                    "fr": "Heuer veut donc dire cette année, non ?"
+                  },
+                  "note": {
+                    "en": "Also marks her conclusion; oder? asks for confirmation.",
+                    "fr": "Also marque sa conclusion ; oder? demande une confirmation.",
+                    "de": "Also markiert ihre Schlussfolgerung; oder? bittet um Bestätigung."
+                  },
+                  "expressionIds": ["heisst-also"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "wirt",
+                  "text": "Freilich. Nehmen Sie sich für unterwegs ruhig ein Sackerl mit.",
+                  "translation": {
+                    "en": "Of course. Feel free to take a bag with you for the road.",
+                    "fr": "Bien sûr. N’hésitez pas à prendre un sachet pour la route."
+                  },
+                  "note": {
+                    "en": "Freilich is a warm yes, of course, frequent in the south.",
+                    "fr": "Freilich est un oui chaleureux, fréquent dans le sud.",
+                    "de": "Freilich ist ein herzliches Ja, natürlich, das man im Süden häufig hört."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "urlauberin",
+                  "text": "Das Wort Sackerl ist mir neu. Bei uns sagt man dazu Tüte.",
+                  "translation": {
+                    "en": "The word Sackerl is new to me. Where I come from, we call it a Tüte.",
+                    "fr": "Le mot Sackerl est nouveau pour moi. Chez nous, on appelle ça une Tüte."
+                  },
+                  "note": {
+                    "en": "She compares the two words without presenting hers as the correct one.",
+                    "fr": "Elle compare les deux mots sans présenter le sien comme le seul correct.",
+                    "de": "Sie vergleicht die beiden Wörter, ohne ihres als das richtige hinzustellen."
+                  },
+                  "expressionIds": ["ist-mir-neu", "bei-uns"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "wirt",
+                  "text": "Wenn Sie gleich losgehen, geht sich die Runde bis Mittag aus.",
+                  "translation": {
+                    "en": "If you set off right away, you’ll just manage the round walk by midday.",
+                    "fr": "Si vous partez tout de suite, vous aurez juste le temps de faire la boucle avant midi."
+                  },
+                  "note": {
+                    "en": "Es geht sich aus is typically Austrian: the time, money or space is just enough.",
+                    "fr": "Es geht sich aus est typiquement autrichien : le temps, l’argent ou la place suffit tout juste.",
+                    "de": "Es geht sich aus ist typisch österreichisch: Zeit, Geld oder Platz reicht gerade."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "urlauberin",
+                  "text": "Darf ich da kurz nachhaken? Was bedeutet „geht sich aus“?",
+                  "translation": {
+                    "en": "May I just ask about that? What does “geht sich aus” mean?",
+                    "fr": "Puis-je vous demander une petite précision ? Que signifie « geht sich aus » ?"
+                  },
+                  "note": {
+                    "en": "She announces her question first and then quotes the phrase she did not understand.",
+                    "fr": "Elle annonce d’abord sa question, puis cite l’expression qu’elle n’a pas comprise.",
+                    "de": "Sie kündigt ihre Frage erst an und zitiert dann die Wendung, die sie nicht verstanden hat."
+                  },
+                  "expressionIds": ["nachhaken"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "wirt",
+                  "text": "Dass die Zeit gerade reicht. Soll ich lieber Hochdeutsch reden?",
+                  "translation": {
+                    "en": "That there’s just enough time. Should I speak standard German instead?",
+                    "fr": "Que le temps suffit tout juste. Voulez-vous que je parle plutôt en allemand standard ?"
+                  },
+                  "note": {
+                    "en": "A considerate offer: she can accept it or decline it kindly.",
+                    "fr": "Une offre attentionnée : elle peut l’accepter ou la décliner gentiment.",
+                    "de": "Ein rücksichtsvolles Angebot: Sie kann es annehmen oder freundlich ablehnen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "urlauberin",
+                  "text": "Nein, sprechen Sie ruhig weiter Dialekt. Ich muss mich erst einhören.",
+                  "translation": {
+                    "en": "No, do carry on speaking dialect. I need to get my ear in first.",
+                    "fr": "Non, continuez donc à parler en dialecte. Il faut d’abord que mon oreille s’habitue."
+                  },
+                  "note": {
+                    "en": "She takes the effort upon herself instead of asking him to change.",
+                    "fr": "Elle prend l’effort sur elle au lieu de lui demander de changer.",
+                    "de": "Sie nimmt die Mühe auf sich, statt von ihm eine Umstellung zu verlangen."
+                  },
+                  "expressionIds": ["weiter-dialekt", "einhoeren"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "wirt",
+                  "text": "Gern! Sie können ja auch ein bisserl Dialekt probieren.",
+                  "translation": {
+                    "en": "With pleasure! You could try a little dialect too, you know.",
+                    "fr": "Volontiers ! Vous pouvez aussi essayer un petit peu le dialecte."
+                  },
+                  "note": {
+                    "en": "Ein bisserl is the Austrian and Bavarian form of ein bisschen.",
+                    "fr": "Ein bisserl est la forme autrichienne et bavaroise de ein bisschen.",
+                    "de": "Ein bisserl ist die österreichische und bairische Form von ein bisschen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "urlauberin",
+                  "text": "Das klänge bei mir aufgesetzt. Ich antworte lieber auf Hochdeutsch.",
+                  "translation": {
+                    "en": "That would sound put on, coming from me. I’d rather answer in standard German.",
+                    "fr": "Dans ma bouche, cela sonnerait faux. Je préfère répondre en allemand standard."
+                  },
+                  "note": {
+                    "en": "Her reason concerns herself, not the dialect, so the refusal stays friendly.",
+                    "fr": "Sa raison porte sur elle-même, pas sur le dialecte : le refus reste aimable.",
+                    "de": "Ihre Begründung betrifft sie selbst, nicht den Dialekt; so bleibt die Ablehnung freundlich."
+                  },
+                  "expressionIds": ["hochdeutsch"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "meinen-sie-mit",
+                  "answerExplanation": {
+                    "en": "Mit introduces the word you are asking about.",
+                    "fr": "Mit introduit le mot sur lequel porte ta question.",
+                    "de": "Mit leitet das Wort ein, nach dem du fragst."
+                  }
+                },
+                {
+                  "id": "heisst-also",
+                  "answerExplanation": {
+                    "en": "Also means so or therefore here: you draw a conclusion.",
+                    "fr": "Also signifie ici donc : tu tires une conclusion.",
+                    "de": "Also zeigt hier an, dass du eine Schlussfolgerung ziehst."
+                  }
+                },
+                {
+                  "id": "ist-mir-neu",
+                  "answerExplanation": {
+                    "en": "The person for whom something is new stands in the dative: mir.",
+                    "fr": "La personne pour qui la chose est nouvelle est au datif : mir.",
+                    "de": "Die Person, für die etwas neu ist, steht im Dativ: mir."
+                  }
+                },
+                {
+                  "id": "bei-uns",
+                  "answerExplanation": {
+                    "en": "Bei uns means in our region; dazu refers to the thing being named.",
+                    "fr": "Bei uns signifie dans notre région ; dazu renvoie à la chose nommée.",
+                    "de": "Bei uns heißt in unserer Region; dazu bezieht sich auf die benannte Sache."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "nachhaken",
+                  "answerExplanation": {
+                    "en": "Nachhaken means to follow up with a question.",
+                    "fr": "Nachhaken signifie poser une question complémentaire.",
+                    "de": "Nachhaken bedeutet, mit einer weiteren Frage nachzusetzen."
+                  }
+                },
+                {
+                  "id": "einhoeren",
+                  "answerExplanation": {
+                    "en": "Sich einhören means to get used to a sound by listening.",
+                    "fr": "Sich einhören signifie s’habituer à une sonorité en écoutant.",
+                    "de": "Sich einhören bedeutet, sich durch Zuhören an einen Klang zu gewöhnen."
+                  }
+                },
+                {
+                  "id": "hochdeutsch",
+                  "answerExplanation": {
+                    "en": "Lieber expresses the preference; the variety follows auf.",
+                    "fr": "Lieber exprime la préférence ; la variété suit auf.",
+                    "de": "Lieber drückt die Vorliebe aus; die Sprachform steht nach auf."
+                  }
+                },
+                {
+                  "id": "weiter-dialekt",
+                  "answerExplanation": {
+                    "en": "Weiter means carry on; ruhig makes the request an encouragement.",
+                    "fr": "Weiter exprime la continuation ; ruhig fait de la demande un encouragement.",
+                    "de": "Weiter heißt, dass es so bleiben soll; ruhig macht die Aufforderung zur Ermunterung."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "semmel",
+                  "answerExplanation": {
+                    "en": "Die Semmel corresponds to das Brötchen.",
+                    "fr": "Die Semmel correspond à das Brötchen.",
+                    "de": "Die Semmel entspricht dem Brötchen."
+                  }
+                },
+                {
+                  "id": "heuer",
+                  "answerExplanation": {
+                    "en": "Heuer means dieses Jahr.",
+                    "fr": "Heuer signifie dieses Jahr.",
+                    "de": "Heuer bedeutet dieses Jahr."
+                  }
+                },
+                {
+                  "id": "sackerl",
+                  "answerExplanation": {
+                    "en": "Das Sackerl corresponds to die Tüte.",
+                    "fr": "Das Sackerl correspond à die Tüte.",
+                    "de": "Das Sackerl entspricht der Tüte."
+                  }
+                },
+                {
+                  "id": "marille",
+                  "answerExplanation": {
+                    "en": "Die Marille corresponds to die Aprikose.",
+                    "fr": "Die Marille correspond à die Aprikose.",
+                    "de": "Die Marille entspricht der Aprikose."
+                  }
+                },
+                {
+                  "id": "topfen",
+                  "answerExplanation": {
+                    "en": "Der Topfen corresponds to der Quark.",
+                    "fr": "Der Topfen correspond à der Quark.",
+                    "de": "Der Topfen entspricht dem Quark."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["semmel", "sackerl", "marille", "topfen"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "meinen-sie-mit",
+              "context": { "roleId": "wirt", "text": "Zum Strudel gibt es heute Topfencreme." },
+              "roleId": "urlauberin",
+              "before": "Eine kurze Frage:",
+              "after": "Topfen dasselbe wie Quark?",
+              "choiceExpressionIds": ["ist-mir-neu", "meinen-sie-mit", "bei-uns", "einhoeren"],
+              "answerExplanation": {
+                "en": "She checks the meaning: Meinen Sie mit + regional word + familiar word.",
+                "fr": "Elle vérifie le sens : Meinen Sie mit + mot régional + mot connu.",
+                "de": "Sie prüft die Bedeutung: Meinen Sie mit + regionales Wort + bekanntes Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "heisst-also",
+              "context": { "roleId": "wirt", "text": "Das Stiegenhaus wird heuer renoviert." },
+              "roleId": "urlauberin",
+              "before": "Stiegenhaus",
+              "after": "Treppenhaus, nicht wahr?",
+              "choiceExpressionIds": [
+                "meinen-sie-mit",
+                "ist-mir-neu",
+                "heisst-also",
+                "hochdeutsch"
+              ],
+              "answerExplanation": {
+                "en": "The gap links the two words and needs a verb: Stiegenhaus heißt also Treppenhaus.",
+                "fr": "Le trou relie les deux mots et demande un verbe : Stiegenhaus heißt also Treppenhaus.",
+                "de": "Die Lücke verbindet die beiden Wörter und braucht ein Verb: Stiegenhaus heißt also Treppenhaus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "ist-mir-neu",
+              "context": {
+                "roleId": "wirt",
+                "text": "Als Beilage hätten wir heute Karfiol, also Blumenkohl."
+              },
+              "roleId": "urlauberin",
+              "before": "Blumenkohl kenne ich, aber das Wort Karfiol",
+              "after": "",
+              "choiceExpressionIds": ["ist-mir-neu", "heisst-also", "meinen-sie-mit", "bei-uns"],
+              "answerExplanation": {
+                "en": "The sentence ends after the gap, so only the complete predicate ist mir neu fits.",
+                "fr": "La phrase se termine après le trou : seul le prédicat complet ist mir neu convient.",
+                "de": "Der Satz endet nach der Lücke, deshalb passt nur das vollständige Prädikat ist mir neu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "bei-uns",
+              "context": {
+                "roleId": "wirt",
+                "text": "Ich packe Ihnen die Semmeln in ein Sackerl."
+              },
+              "roleId": "urlauberin",
+              "before": "Sackerl klingt nett!",
+              "after": "Tüte.",
+              "choiceExpressionIds": ["hochdeutsch", "meinen-sie-mit", "ist-mir-neu", "bei-uns"],
+              "answerExplanation": {
+                "en": "She names the word used in her own region.",
+                "fr": "Elle donne le mot employé dans sa région.",
+                "de": "Sie nennt das Wort, das in ihrer Region üblich ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nachhaken",
+              "context": { "roleId": "wirt", "text": "Das geht sich vor dem Regen leicht aus." },
+              "roleId": "urlauberin",
+              "before": "Entschuldigung.",
+              "after": "Heißt das, die Zeit reicht?",
+              "choiceExpressionIds": ["bei-uns", "nachhaken", "heisst-also", "meinen-sie-mit"],
+              "answerExplanation": {
+                "en": "A complete sentence is needed, and it announces the question that follows.",
+                "fr": "Il faut une phrase complète, et elle annonce la question qui suit.",
+                "de": "Hier braucht es einen vollständigen Satz, und er kündigt die folgende Frage an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "einhoeren",
+              "context": {
+                "roleId": "wirt",
+                "text": "War ich zu schnell? Soll ich das wiederholen?"
+              },
+              "roleId": "urlauberin",
+              "before": "Ja, bitte.",
+              "after": "Am Abend verstehe ich sicher schon mehr.",
+              "choiceExpressionIds": ["meinen-sie-mit", "heisst-also", "einhoeren", "bei-uns"],
+              "answerExplanation": {
+                "en": "She needs time to get used to the sound; by evening it will be easier.",
+                "fr": "Il lui faut du temps pour s’habituer aux sonorités ; le soir, ce sera plus facile.",
+                "de": "Sie braucht Zeit, um sich an den Klang zu gewöhnen; am Abend geht es schon leichter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "hochdeutsch",
+              "context": { "roleId": "wirt", "text": "Sie dürfen gern auch Dialekt probieren!" },
+              "roleId": "urlauberin",
+              "before": "Danke, aber das klänge bei mir unecht.",
+              "after": "",
+              "choiceExpressionIds": ["hochdeutsch", "nachhaken", "meinen-sie-mit", "bei-uns"],
+              "answerExplanation": {
+                "en": "She declines the invitation and says how she prefers to speak.",
+                "fr": "Elle décline l’invitation et dit comment elle préfère parler.",
+                "de": "Sie lehnt die Einladung ab und sagt, wie sie lieber spricht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "weiter-dialekt",
+              "context": {
+                "roleId": "wirt",
+                "text": "Soll ich lieber Hochdeutsch mit Ihnen reden?"
+              },
+              "roleId": "urlauberin",
+              "before": "Nein, nicht nötig.",
+              "after": "Ich höre Ihnen so gern zu.",
+              "choiceExpressionIds": ["nachhaken", "ist-mir-neu", "bei-uns", "weiter-dialekt"],
+              "answerExplanation": {
+                "en": "She turns down the offer and encourages him to go on as before.",
+                "fr": "Elle décline l’offre et l’encourage à continuer comme avant.",
+                "de": "Sie lehnt das Angebot ab und ermuntert ihn, so weiterzureden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "meinen-sie-mit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Meinen" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "mit" },
+                { "tokenId": "t4", "text": "Erdäpfeln" },
+                { "tokenId": "t5", "text": "ganz normale" },
+                { "tokenId": "t6", "text": "Kartoffeln?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The regional word follows mit in the dative (Erdäpfeln); the familiar word comes last.",
+                "fr": "Le mot régional suit mit au datif (Erdäpfeln) ; le mot connu vient à la fin.",
+                "de": "Das regionale Wort steht nach mit im Dativ (Erdäpfeln); das bekannte Wort kommt am Schluss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "heisst-also",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Jänner" },
+                { "tokenId": "t2", "text": "heißt" },
+                { "tokenId": "t3", "text": "also" },
+                { "tokenId": "t4", "text": "Januar," },
+                { "tokenId": "t5", "text": "oder?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Jänner is the Austrian word for Januar. It comes first, and oder? closes the sentence.",
+                "fr": "Jänner est le mot autrichien pour Januar. Il vient en premier, et oder? clôt la phrase.",
+                "de": "Jänner ist das österreichische Wort für Januar. Es steht vorn, und oder? schließt den Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "ist-mir-neu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Der" },
+                { "tokenId": "t2", "text": "Ausdruck" },
+                { "tokenId": "t3", "text": "„Das geht sich aus“" },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "mir" },
+                { "tokenId": "t6", "text": "neu." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The quoted phrase follows Ausdruck; the dative mir stands before neu.",
+                "fr": "L’expression citée suit Ausdruck ; le datif mir précède neu.",
+                "de": "Die zitierte Wendung folgt auf Ausdruck; der Dativ mir steht vor neu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "bei-uns",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Faschiertes? Bei" },
+                { "tokenId": "t2", "text": "uns" },
+                { "tokenId": "t3", "text": "sagt" },
+                { "tokenId": "t4", "text": "man" },
+                { "tokenId": "t5", "text": "dazu" },
+                { "tokenId": "t6", "text": "Hackfleisch." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After Bei uns the verb comes second, then man; the word from your region comes last.",
+                "fr": "Après Bei uns, le verbe est en deuxième position, puis vient man ; le mot de ta région est à la fin.",
+                "de": "Nach Bei uns steht das Verb auf Position 2, dann folgt man; das Wort aus deiner Region kommt zuletzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "nachhaken",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung," },
+                { "tokenId": "t2", "text": "darf" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "da kurz" },
+                { "tokenId": "t5", "text": "nachhaken?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In the question the modal verb comes before ich, and the infinitive stands at the end.",
+                "fr": "Dans la question, le verbe modal précède ich et l’infinitif est à la fin.",
+                "de": "In der Frage steht das Modalverb vor ich und der Infinitiv am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "einhoeren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "mich" },
+                { "tokenId": "t4", "text": "erst" },
+                { "tokenId": "t5", "text": "einhören," },
+                { "tokenId": "t6", "text": "bevor ich" },
+                { "tokenId": "t7", "text": "alles" },
+                { "tokenId": "t8", "text": "verstehe." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The reflexive pronoun follows the modal verb; in the bevor clause the verb comes last.",
+                "fr": "Le pronom réfléchi suit le verbe modal ; dans la subordonnée avec bevor, le verbe est à la fin.",
+                "de": "Das Reflexivpronomen folgt auf das Modalverb; im Nebensatz mit bevor steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "hochdeutsch",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "antworte" },
+                { "tokenId": "t3", "text": "lieber" },
+                { "tokenId": "t4", "text": "auf" },
+                { "tokenId": "t5", "text": "Hochdeutsch," },
+                { "tokenId": "t6", "text": "aber ich" },
+                { "tokenId": "t7", "text": "verstehe" },
+                { "tokenId": "t8", "text": "Sie gut." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Lieber stands before auf Hochdeutsch; the aber clause reassures the other person.",
+                "fr": "Lieber précède auf Hochdeutsch ; la proposition avec aber rassure l’autre personne.",
+                "de": "Lieber steht vor auf Hochdeutsch; der Satz mit aber beruhigt das Gegenüber."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "weiter-dialekt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sprechen" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "ruhig weiter" },
+                { "tokenId": "t4", "text": "Dialekt," },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "komme" },
+                { "tokenId": "t7", "text": "gut" },
+                { "tokenId": "t8", "text": "mit." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The imperative begins with the verb and Sie; mitkommen means to follow here, and its prefix goes to the end.",
+                "fr": "L’impératif commence par le verbe et Sie ; mitkommen signifie ici suivre, et sa particule va à la fin.",
+                "de": "Der Imperativ beginnt mit Verb und Sie; mitkommen heißt hier folgen können, und die Vorsilbe steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "meinen-sie-mit",
+              "context": { "roleId": "wirt", "text": "Zum Frühstück gibt es frische Semmeln." },
+              "roleId": "urlauberin",
+              "options": [
+                { "optionId": "o1", "text": "Heuer heißt also dieses Jahr, oder?" },
+                { "optionId": "o2", "text": "Meinen Sie mit Semmeln Brötchen?" },
+                { "optionId": "o3", "text": "Bei uns sagt man dazu Tüte." },
+                { "optionId": "o4", "text": "Das Wort Sackerl ist mir neu." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He said Semmeln, and this is the only reply that takes up that word.",
+                "fr": "Il a dit Semmeln, et c’est la seule réponse qui reprend ce mot.",
+                "de": "Er hat Semmeln gesagt, und nur diese Antwort greift das Wort auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "heisst-also",
+              "context": { "roleId": "wirt", "text": "Heuer haben wir besonders viele Gäste." },
+              "roleId": "urlauberin",
+              "options": [
+                { "optionId": "o1", "text": "Meinen Sie mit Topfen Quark?" },
+                { "optionId": "o2", "text": "Bei uns sagt man dazu Brötchen." },
+                { "optionId": "o3", "text": "Das Wort Marille ist mir neu." },
+                { "optionId": "o4", "text": "Heuer heißt also dieses Jahr, oder?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She takes up heuer and has its meaning confirmed.",
+                "fr": "Elle reprend heuer et en fait confirmer le sens.",
+                "de": "Sie greift heuer auf und lässt sich die Bedeutung bestätigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "ist-mir-neu",
+              "context": { "roleId": "wirt", "text": "Die Marillen sind heute ganz frisch." },
+              "roleId": "urlauberin",
+              "options": [
+                { "optionId": "o1", "text": "Das Wort Marillen ist mir neu. Sind das Aprikosen?" },
+                { "optionId": "o2", "text": "Karfiol heißt also Blumenkohl, oder?" },
+                { "optionId": "o3", "text": "Bei uns sagt man dazu Quark." },
+                { "optionId": "o4", "text": "Meinen Sie mit Sackerl eine Tüte?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She does not know the word Marillen and makes a sensible guess.",
+                "fr": "Elle ne connaît pas le mot Marillen et fait une supposition pertinente.",
+                "de": "Sie kennt das Wort Marillen nicht und äußert eine passende Vermutung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "bei-uns",
+              "context": { "roleId": "wirt", "text": "Brauchen Sie ein Sackerl für die Äpfel?" },
+              "roleId": "urlauberin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, gern. Bei uns sagt man dazu Aprikose." },
+                { "optionId": "o2", "text": "Heuer heißt also dieses Jahr, oder?" },
+                { "optionId": "o3", "text": "Ja, gern. Bei uns sagt man dazu Tüte." },
+                { "optionId": "o4", "text": "Nein danke, das Wort Topfen ist mir neu." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "A Sackerl is a Tüte, not an Aprikose.",
+                "fr": "Un Sackerl est une Tüte, pas une Aprikose.",
+                "de": "Ein Sackerl ist eine Tüte, keine Aprikose."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "nachhaken",
+              "context": {
+                "roleId": "wirt",
+                "text": "Das geht sich bis zum letzten Bus locker aus."
+              },
+              "roleId": "urlauberin",
+              "options": [
+                { "optionId": "o1", "text": "Darf ich da kurz nachhaken? Was heißt „heuer“?" },
+                {
+                  "optionId": "o2",
+                  "text": "Darf ich da kurz nachhaken? Was heißt „geht sich aus“?"
+                },
+                { "optionId": "o3", "text": "Meinen Sie mit Karfiol Blumenkohl?" },
+                { "optionId": "o4", "text": "Bei uns sagt man dazu Brötchen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks about the phrase he has just used; he did not say heuer.",
+                "fr": "Elle demande le sens de l’expression qu’il vient d’employer ; il n’a pas dit heuer.",
+                "de": "Sie fragt nach der Wendung, die er gerade benutzt hat; heuer hat er nicht gesagt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "einhoeren",
+              "context": {
+                "roleId": "wirt",
+                "text": "Haben Sie bei meinem Dialekt alles verstanden?"
+              },
+              "roleId": "urlauberin",
+              "options": [
+                { "optionId": "o1", "text": "Jedes Wort. Könnten Sie bitte alles wiederholen?" },
+                { "optionId": "o2", "text": "Ja, gern. Bei uns sagt man dazu Tüte." },
+                { "optionId": "o3", "text": "Noch nicht ganz. Sprechen Sie bitte noch schneller." },
+                { "optionId": "o4", "text": "Noch nicht ganz. Ich muss mich erst einhören." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She has not understood everything yet and gives a consistent, friendly reason.",
+                "fr": "Elle n’a pas encore tout compris et donne une raison cohérente et aimable.",
+                "de": "Sie hat noch nicht alles verstanden und nennt einen stimmigen, freundlichen Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "hochdeutsch",
+              "context": {
+                "roleId": "wirt",
+                "text": "Wollen Sie nicht auch einmal Dialekt reden?"
+              },
+              "roleId": "urlauberin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das klänge bei mir gekünstelt. Ich antworte lieber auf Hochdeutsch."
+                },
+                { "optionId": "o2", "text": "Ja, gern. Meinen Sie mit Marille Aprikose?" },
+                { "optionId": "o3", "text": "Doch, unbedingt. Deshalb rede ich nur Hochdeutsch." },
+                { "optionId": "o4", "text": "Heuer heißt also dieses Jahr, oder?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She declines with a reason that concerns only herself.",
+                "fr": "Elle décline en donnant une raison qui ne concerne qu’elle.",
+                "de": "Sie lehnt mit einer Begründung ab, die nur sie selbst betrifft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "weiter-dialekt",
+              "context": { "roleId": "wirt", "text": "Stört es Sie, wenn ich Dialekt rede?" },
+              "roleId": "urlauberin",
+              "options": [
+                { "optionId": "o1", "text": "Überhaupt nicht. Reden Sie bitte nur Hochdeutsch." },
+                { "optionId": "o2", "text": "Ja, sehr. Reden Sie bitte genau so weiter." },
+                { "optionId": "o3", "text": "Überhaupt nicht. Sprechen Sie ruhig weiter Dialekt." },
+                { "optionId": "o4", "text": "Bei uns sagt man dazu Quark." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The dialect does not bother her, so she encourages him to go on.",
+                "fr": "Le dialecte ne la dérange pas, elle l’encourage donc à continuer.",
+                "de": "Der Dialekt stört sie nicht, also ermuntert sie ihn weiterzureden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into the regional German word from this lesson, with its article for nouns.",
+            "fr": "Traduis chaque mot par le mot régional allemand de la leçon, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort mit dem regionalen Wort aus dieser Lektion, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-semmel",
+              "wordId": "semmel",
+              "prompt": {
+                "en": "bread roll (Austria and Bavaria, S…)",
+                "fr": "petit pain (Autriche et Bavière, S…)"
+              },
+              "accepted": { "answers": ["die Semmel"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Semmel, elsewhere das Brötchen.",
+                "fr": "Nom féminin : die Semmel, ailleurs das Brötchen.",
+                "de": "Feminines Nomen: die Semmel, anderswo das Brötchen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-heuer",
+              "wordId": "heuer",
+              "prompt": {
+                "en": "this year (Austria and southern Germany, one word, h…)",
+                "fr": "cette année (Autriche et sud de l’Allemagne, un seul mot, h…)"
+              },
+              "accepted": { "answers": ["heuer"] },
+              "answerExplanation": {
+                "en": "Heuer is an adverb, so it has no article and a small h.",
+                "fr": "Heuer est un adverbe : pas d’article et une minuscule.",
+                "de": "Heuer ist ein Adverb, also ohne Artikel und kleingeschrieben."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sackerl",
+              "wordId": "sackerl",
+              "prompt": {
+                "en": "paper or plastic bag (Austria, S…erl)",
+                "fr": "sachet en papier ou en plastique (Autriche, S…erl)"
+              },
+              "accepted": { "answers": ["das Sackerl"] },
+              "answerExplanation": {
+                "en": "Neuter noun because of the diminutive -erl: das Sackerl.",
+                "fr": "Nom neutre à cause du diminutif -erl : das Sackerl.",
+                "de": "Neutrales Nomen wegen der Verkleinerungsform auf -erl: das Sackerl."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-marille",
+              "wordId": "marille",
+              "prompt": { "en": "apricot (Austria, M…)", "fr": "abricot (Autriche, M…)" },
+              "accepted": { "answers": ["die Marille"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Marille, in Germany usually die Aprikose.",
+                "fr": "Nom féminin : die Marille, en Allemagne le plus souvent die Aprikose.",
+                "de": "Feminines Nomen: die Marille, in Deutschland meist die Aprikose."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-topfen",
+              "wordId": "topfen",
+              "prompt": {
+                "en": "quark, soft curd cheese (Austria and Bavaria, T…)",
+                "fr": "fromage blanc, quark (Autriche et Bavière, T…)"
+              },
+              "accepted": { "answers": ["der Topfen"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Topfen, elsewhere der Quark.",
+                "fr": "Nom masculin : der Topfen, ailleurs der Quark.",
+                "de": "Maskulines Nomen: der Topfen, anderswo der Quark."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "nachhaken",
+              "context": {
+                "roleId": "wirt",
+                "text": "Das Häferl können Sie einfach stehen lassen."
+              },
+              "roleId": "urlauberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Darf" },
+                { "tokenId": "t2", "text": "ich da kurz" },
+                { "tokenId": "t3", "text": "nachhaken:" },
+                { "tokenId": "t4", "text": "Was" },
+                { "tokenId": "t5", "text": "ist" },
+                { "tokenId": "t6", "text": "ein Häferl?" },
+                { "tokenId": "t7", "text": "nachgehakt:" },
+                { "tokenId": "t8", "text": "Darfst" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "With ich the form is darf, and the modal verb takes the infinitive nachhaken. A Häferl is a large cup or mug.",
+                "fr": "Avec ich, la forme est darf, et le verbe modal demande l’infinitif nachhaken. Un Häferl est une grande tasse.",
+                "de": "Zu ich gehört darf, und das Modalverb verlangt den Infinitiv nachhaken. Ein Häferl ist eine große Tasse."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "einhoeren",
+              "context": { "roleId": "wirt", "text": "Reden wir hier zu schnell für Sie?" },
+              "roleId": "urlauberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ein wenig. Ich" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "mich erst" },
+                { "tokenId": "t4", "text": "einhören." },
+                { "tokenId": "t5", "text": "mir erst" },
+                { "tokenId": "t6", "text": "anhören." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Sich einhören takes the accusative: mich. Sich etwas anhören would need an object.",
+                "fr": "Sich einhören demande l’accusatif : mich. Sich etwas anhören exigerait un complément d’objet.",
+                "de": "Sich einhören steht mit Akkusativ: mich. Sich etwas anhören bräuchte ein Objekt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "hochdeutsch",
+              "context": {
+                "roleId": "wirt",
+                "text": "Unser Stammgast aus Kiel redet mit uns Dialekt. Und Sie?"
+              },
+              "roleId": "urlauberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "antworte" },
+                { "tokenId": "t3", "text": "lieber auf" },
+                { "tokenId": "t4", "text": "Hochdeutsch," },
+                { "tokenId": "t5", "text": "sonst" },
+                { "tokenId": "t6", "text": "klingt es" },
+                { "tokenId": "t7", "text": "unecht." },
+                { "tokenId": "t8", "text": "beantworte" },
+                { "tokenId": "t9", "text": "lieber zu" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "It is auf Hochdeutsch antworten; beantworten would need an object such as eine Frage.",
+                "fr": "On dit auf Hochdeutsch antworten ; beantworten exigerait un complément d’objet comme eine Frage.",
+                "de": "Es heißt auf Hochdeutsch antworten; beantworten bräuchte ein Objekt wie eine Frage."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "weiter-dialekt",
+              "context": {
+                "roleId": "wirt",
+                "text": "Verzeihung, ich falle ständig in den Dialekt."
+              },
+              "roleId": "urlauberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sprechen" },
+                { "tokenId": "t2", "text": "Sie ruhig weiter" },
+                { "tokenId": "t3", "text": "Dialekt," },
+                { "tokenId": "t4", "text": "das stört" },
+                { "tokenId": "t5", "text": "mich" },
+                { "tokenId": "t6", "text": "nicht." },
+                { "tokenId": "t7", "text": "mir" },
+                { "tokenId": "t8", "text": "Sprecht" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "With Sie the imperative is Sprechen Sie, and stören takes the accusative: mich.",
+                "fr": "Avec Sie, l’impératif est Sprechen Sie, et stören demande l’accusatif : mich.",
+                "de": "Mit Sie lautet der Imperativ Sprechen Sie, und stören steht mit Akkusativ: mich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "wirt",
+                  "before": "Guten Abend! Zum Schnitzel empfehle ich heute Fisolen.",
+                  "translation": {
+                    "en": "Good evening! With the schnitzel I recommend Fisolen today.",
+                    "fr": "Bonsoir ! Avec l’escalope panée, je recommande aujourd’hui des Fisolen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "urlauberin",
+                  "before": "Guten Abend!",
+                  "translation": {
+                    "en": "Good evening! By Fisolen, do you mean green beans?",
+                    "fr": "Bonsoir ! Par Fisolen, voulez-vous dire des haricots verts ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-a",
+                    "expressionId": "meinen-sie-mit",
+                    "accepted": { "answers": ["Meinen Sie mit"] },
+                    "answerExplanation": {
+                      "en": "She checks the regional word: Meinen Sie mit Fisolen grüne Bohnen?",
+                      "fr": "Elle vérifie le mot régional : Meinen Sie mit Fisolen grüne Bohnen?",
+                      "de": "Sie prüft das regionale Wort: Meinen Sie mit Fisolen grüne Bohnen?"
+                    }
+                  },
+                  "after": "Fisolen grüne Bohnen? (meinen, mit)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "wirt",
+                  "before": "Genau. Und zum Nachtisch gäbe es Palatschinken.",
+                  "translation": {
+                    "en": "Exactly. And for dessert there would be Palatschinken.",
+                    "fr": "Exactement. Et comme dessert, il y aurait des Palatschinken."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "urlauberin",
+                  "before": "Die kenne ich!",
+                  "translation": {
+                    "en": "I know those! Where I come from, we call them pancakes.",
+                    "fr": "Je connais ! Chez nous, on appelle ça des crêpes."
+                  },
+                  "gap": {
+                    "gapId": "gap-b",
+                    "expressionId": "bei-uns",
+                    "accepted": {
+                      "answers": [
+                        "Bei uns sagt man dazu",
+                        "Dazu sagt man bei uns",
+                        "Man sagt bei uns dazu",
+                        "Man sagt dazu bei uns"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names the word from her region: Bei uns sagt man dazu Pfannkuchen.",
+                      "fr": "Elle donne le mot de sa région : Bei uns sagt man dazu Pfannkuchen.",
+                      "de": "Sie nennt das Wort aus ihrer Region: Bei uns sagt man dazu Pfannkuchen."
+                    }
+                  },
+                  "after": "Pfannkuchen. (bei uns, man, dazu, sagen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "wirt",
+                  "before": "Richtig! Der Salat kommt übrigens mit Paradeisern.",
+                  "translation": {
+                    "en": "That’s right! The salad comes with Paradeiser, by the way.",
+                    "fr": "C’est ça ! La salade est d’ailleurs servie avec des Paradeiser."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "urlauberin",
+                  "before": "Das Wort Paradeiser",
+                  "translation": {
+                    "en": "The word Paradeiser is new to me. Are those tomatoes?",
+                    "fr": "Le mot Paradeiser est nouveau pour moi. Ce sont des tomates ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-c",
+                    "expressionId": "ist-mir-neu",
+                    "accepted": { "answers": ["ist mir neu"] },
+                    "answerExplanation": {
+                      "en": "She does not know the word: it ist mir neu, with the dative mir.",
+                      "fr": "Elle ne connaît pas le mot : il ist mir neu, avec le datif mir.",
+                      "de": "Sie kennt das Wort nicht: Es ist mir neu, mit dem Dativ mir."
+                    }
+                  },
+                  "after": ". Sind das Tomaten? (mir, neu)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "wirt",
+                  "before": "Ja, genau. Und der Kren kommt aus unserem Garten.",
+                  "translation": {
+                    "en": "Yes, exactly. And the Kren comes from our garden.",
+                    "fr": "Oui, exactement. Et le Kren vient de notre jardin."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "urlauberin",
+                  "before": "Kren",
+                  "translation": {
+                    "en": "So Kren means horseradish, doesn’t it?",
+                    "fr": "Kren veut donc dire raifort, n’est-ce pas ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-d",
+                    "expressionId": "heisst-also",
+                    "accepted": { "answers": ["heißt also"] },
+                    "answerExplanation": {
+                      "en": "She draws a conclusion and asks for confirmation: Kren heißt also Meerrettich.",
+                      "fr": "Elle tire une conclusion et demande confirmation : Kren heißt also Meerrettich.",
+                      "de": "Sie zieht einen Schluss und bittet um Bestätigung: Kren heißt also Meerrettich."
+                    }
+                  },
+                  "after": "Meerrettich, nicht wahr? (heißen, also)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "wirt",
+                  "before": "So ist es. Sie verstehen uns ja schon ausgezeichnet!",
+                  "translation": {
+                    "en": "That’s right. You already understand us extremely well!",
+                    "fr": "C’est bien ça. Vous nous comprenez déjà parfaitement !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "urlauberin",
+                  "before": "Danke, heute Abend habe ich viel gelernt.",
+                  "translation": {
+                    "en": "Thank you, I’ve learnt a lot this evening.",
+                    "fr": "Merci, j’ai beaucoup appris ce soir."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

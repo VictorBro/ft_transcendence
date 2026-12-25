@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-flat-ad",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire une annonce de logement",
+  "objective": {
+    "en": "Read a short flat ad and find the type of home, the area, the rent and how to contact the owner.",
+    "fr": "Lire une petite annonce de location et trouver le logement, le quartier, le loyer et comment contacter le propriétaire.",
+    "de": "Eine kurze Wohnungsanzeige lesen und die Art der Wohnung, das Viertel, die Miete und den Kontakt zum Vermieter finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:08:11.622Z",
+    "inputHashes": {
+      "outline": "4e96254c6412dafc7d7fe43b5cb72f8d448c7460e8f07c4d6603fb324c02dacc",
+      "brief": "c1d04d6552f6473be84262dfb320d9c8a8b55446b87c521d4183f485ea6c5b58"
+    }
+  },
+  "kind": "reading",
+  "theme": "house_and_home",
+  "genre": "classified_ad",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Deux pièces au centre-ville",
+      "meta": ["Petites annonces", "Nantes, le 12 mai"],
+      "paragraphs": [
+        "À louer au centre-ville de Nantes : joli deux pièces dans un quartier calme, à cinq minutes de la gare.",
+        "Une chambre, un salon avec une petite cuisine, une salle de bains. Libre le 1er juin.",
+        "Loyer : 650 € par mois.",
+        "Contact : Mme Morel, propriétaire. Téléphonez après 18 h au 06 39 98 12 45. Pas de mail, s’il vous plaît."
+      ],
+      "highlights": [
+        { "keywordId": "a-louer", "text": "À louer" },
+        { "keywordId": "centre-ville", "text": "centre-ville" },
+        { "keywordId": "deux-pieces", "text": "deux pièces" },
+        { "keywordId": "quartier", "text": "quartier" },
+        { "keywordId": "loyer", "text": "Loyer" },
+        { "keywordId": "proprietaire", "text": "propriétaire" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Studio à louer",
+      "meta": ["Lille, le 3 septembre"],
+      "paragraphs": [
+        "Studio avec balcon, dans le quartier de la gare, à côté d’un supermarché.",
+        "Loyer : 420 € par mois. Libre en octobre.",
+        "Écrivez un mail à M. Petit, le propriétaire : petit@example.com"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "a-louer",
+                "deux-pieces",
+                "centre-ville",
+                "quartier",
+                "loyer",
+                "proprietaire"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "a-louer",
+                "deux-pieces",
+                "centre-ville",
+                "quartier",
+                "loyer",
+                "proprietaire"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. Quand le temps est écoulé, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi Mme Morel écrit-elle ce texte ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour vendre ses meubles" },
+                { "optionId": "o2", "text": "Pour louer son appartement" },
+                { "optionId": "o3", "text": "Pour inviter ses voisins" },
+                { "optionId": "o4", "text": "Pour trouver un travail" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The ad says À louer and gives a rent (Loyer): Mme Morel wants to let her flat.",
+                "fr": "L’annonce dit À louer et donne un loyer : Mme Morel veut louer son appartement.",
+                "de": "In der Anzeige stehen À louer und eine Miete (Loyer): Mme Morel möchte ihre Wohnung vermieten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-home",
+              "question": "Quel logement est à louer ?",
+              "options": [
+                { "optionId": "o1", "text": "Un studio" },
+                { "optionId": "o2", "text": "Une maison" },
+                { "optionId": "o3", "text": "Un deux pièces" },
+                { "optionId": "o4", "text": "Un trois pièces" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The ad says joli deux pièces: there is a bedroom (une chambre) and a living room (un salon).",
+                "fr": "L’annonce dit joli deux pièces : il y a une chambre et un salon.",
+                "de": "In der Anzeige steht joli deux pièces: Es gibt ein Schlafzimmer (une chambre) und ein Wohnzimmer (un salon)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-area",
+              "question": "Où est l’appartement ?",
+              "options": [
+                { "optionId": "o1", "text": "Au centre-ville, dans un quartier calme" },
+                { "optionId": "o2", "text": "Au centre-ville, mais loin de la gare" },
+                { "optionId": "o3", "text": "Loin du centre-ville, près de la gare" },
+                { "optionId": "o4", "text": "Dans un village près de Nantes" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "It is au centre-ville de Nantes, dans un quartier calme. The station is close: à cinq minutes.",
+                "fr": "Il est au centre-ville de Nantes, dans un quartier calme. La gare est tout près : à cinq minutes.",
+                "de": "Sie liegt au centre-ville de Nantes, dans un quartier calme. Der Bahnhof ist nah: à cinq minutes."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-rent",
+              "question": "Combien coûte l’appartement par mois ?",
+              "options": [
+                { "optionId": "o1", "text": "560 €" },
+                { "optionId": "o2", "text": "605 €" },
+                { "optionId": "o3", "text": "750 €" },
+                { "optionId": "o4", "text": "650 €" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Look for the word Loyer: 650 € par mois (six cent cinquante euros).",
+                "fr": "Cherche le mot Loyer : 650 € par mois (six cent cinquante euros).",
+                "de": "Such das Wort Loyer: 650 € par mois (six cent cinquante euros)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-contact",
+              "statement": "Pour contacter Mme Morel, on écrit un mail.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the ad says Téléphonez après 18 h and Pas de mail. You have to phone.",
+                "fr": "Faux : l’annonce dit Téléphonez après 18 h et Pas de mail. Il faut téléphoner.",
+                "de": "Falsch: In der Anzeige steht Téléphonez après 18 h und Pas de mail. Man muss anrufen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Le loyer est de 650 €." },
+                { "pieceId": "p2", "text": "Il y a une chambre et un salon." },
+                { "pieceId": "p5", "text": "On téléphone après 18 h." },
+                { "pieceId": "p1", "text": "La gare est à cinq minutes." },
+                { "pieceId": "p3", "text": "L’appartement est libre en juin." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The ad gives the place first (à cinq minutes de la gare), then the rooms, the date (Libre le 1er juin), the rent and, at the end, the contact.",
+                "fr": "L’annonce donne d’abord le lieu (à cinq minutes de la gare), puis les pièces, la date (Libre le 1er juin), le loyer et, à la fin, le contact.",
+                "de": "Die Anzeige nennt zuerst die Lage (à cinq minutes de la gare), dann die Zimmer, das Datum (Libre le 1er juin), die Miete und am Ende den Kontakt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 129,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-home",
+              "question": "Quel est le logement de l’annonce ?",
+              "options": [
+                { "optionId": "o1", "text": "Un deux pièces" },
+                { "optionId": "o2", "text": "Un studio" },
+                { "optionId": "o3", "text": "Un trois pièces" },
+                { "optionId": "o4", "text": "Une maison" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The ad says Studio à louer, then Studio avec balcon. A studio has one main room.",
+                "fr": "L’annonce dit Studio à louer, puis Studio avec balcon. Un studio a une pièce principale.",
+                "de": "In der Anzeige steht Studio à louer, dann Studio avec balcon. Ein Studio hat einen Wohnraum."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-area",
+              "question": "Dans quel quartier est le logement ?",
+              "options": [
+                { "optionId": "o1", "text": "Le quartier de l’université" },
+                { "optionId": "o2", "text": "Le quartier du marché" },
+                { "optionId": "o3", "text": "Le quartier du parc" },
+                { "optionId": "o4", "text": "Le quartier de la gare" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "It is dans le quartier de la gare, next to a supermarket.",
+                "fr": "Il est dans le quartier de la gare, à côté d’un supermarché.",
+                "de": "Es liegt dans le quartier de la gare, neben einem Supermarkt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-rent",
+              "question": "Quel est le loyer ?",
+              "options": [
+                { "optionId": "o1", "text": "420 € par mois" },
+                { "optionId": "o2", "text": "240 € par mois" },
+                { "optionId": "o3", "text": "402 € par mois" },
+                { "optionId": "o4", "text": "520 € par mois" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Loyer : 420 € par mois (quatre cent vingt euros).",
+                "fr": "Loyer : 420 € par mois (quatre cent vingt euros).",
+                "de": "Loyer : 420 € par mois (quatre cent vingt euros)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-date",
+              "statement": "Le logement est libre en septembre.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Libre en octobre. Le 3 septembre is the date of the ad.",
+                "fr": "Faux : Libre en octobre. Le 3 septembre est la date de l’annonce.",
+                "de": "Falsch: Libre en octobre. Le 3 septembre ist das Datum der Anzeige."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-contact",
+              "question": "Comment contacter M. Petit ?",
+              "options": [
+                { "optionId": "o1", "text": "Par téléphone" },
+                { "optionId": "o2", "text": "Par SMS" },
+                { "optionId": "o3", "text": "Par mail" },
+                { "optionId": "o4", "text": "Par lettre" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Écrivez un mail à M. Petit: the ad gives an email address and no phone number.",
+                "fr": "Écrivez un mail à M. Petit : l’annonce donne une adresse mail et pas de numéro de téléphone.",
+                "de": "Écrivez un mail à M. Petit: Die Anzeige nennt eine Mailadresse und keine Telefonnummer."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

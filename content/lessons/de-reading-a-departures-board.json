@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-departures-board",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Abfahrtstafel und einen Fahrplan lesen",
+  "objective": {
+    "en": "Read a departures board and a simple timetable, and find a train’s departure, arrival, platform and delay.",
+    "fr": "Lire un tableau des départs et un horaire simple, et trouver le départ, l’arrivée, la voie et le retard d’un train.",
+    "de": "Eine Abfahrtstafel und einen einfachen Fahrplan lesen und Abfahrt, Ankunft, Gleis und Verspätung eines Zuges finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:18:25.987Z",
+    "inputHashes": {
+      "outline": "5b73ecf2a87cf4bd053a0046fd9d08330baee3d05029d5603b3e6f276e2412bc",
+      "brief": "891bf4f7e454823784b954ddceee5afb88b500f4140388ac18a44c737bded864"
+    }
+  },
+  "kind": "reading",
+  "theme": "travel",
+  "genre": "timetable",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Köln Hauptbahnhof",
+      "meta": ["Freitag, 14:05 Uhr"],
+      "paragraphs": [
+        "Abfahrt\n14:12 Uhr | S-Bahn S 11 nach Düsseldorf | Gleis 10\n14:20 Uhr | RE 5 nach Koblenz | Gleis 9 | heute ca. 10 Minuten später\n14:24 Uhr | ICE nach Berlin | Gleis 3 | pünktlich\n14:40 Uhr | RE 1 nach Aachen | Gleis 8",
+        "Fahrplan ICE nach Berlin\nKöln: Abfahrt 14:24 Uhr\nHannover: Ankunft 17:05 Uhr\nBerlin: Ankunft 18:50 Uhr",
+        "Information: Der RE 5 nach Koblenz hat heute Verspätung."
+      ],
+      "highlights": [
+        { "keywordId": "abfahrt", "text": "Abfahrt" },
+        { "keywordId": "ankunft", "text": "Ankunft" },
+        { "keywordId": "verspaetung", "text": "Verspätung" },
+        { "keywordId": "spaeter", "text": "später" },
+        { "keywordId": "ca", "text": "ca." },
+        { "keywordId": "puenktlich", "text": "pünktlich" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Hamburg Hauptbahnhof",
+      "meta": ["Montag, 8:30 Uhr"],
+      "paragraphs": [
+        "Abfahrt\n8:38 Uhr | S 1 nach Wedel | Gleis 3\n8:46 Uhr | ICE nach Bremen | Gleis 12 | heute ca. 15 Minuten später\n8:55 Uhr | RE 8 nach Lübeck | Gleis 7 | pünktlich",
+        "Lübeck: Ankunft 9:40 Uhr"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["abfahrt", "ankunft", "verspaetung", "spaeter", "ca", "puenktlich"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["abfahrt", "ankunft", "verspaetung", "spaeter", "ca", "puenktlich"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Was ist das?",
+              "options": [
+                { "optionId": "o1", "text": "Eine Fahrkarte nach Berlin" },
+                { "optionId": "o2", "text": "Informationen über Züge am Bahnhof" },
+                { "optionId": "o3", "text": "Eine Postkarte aus Köln" },
+                { "optionId": "o4", "text": "Ein Stadtplan von Köln" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "You see many trains with times and platforms (Gleis): it is a departures board with a timetable. A ticket is for one journey.",
+                "fr": "Tu vois plusieurs trains avec des heures et des voies (Gleis) : c’est un tableau des départs avec un horaire. Un billet est pour un seul voyage.",
+                "de": "Du siehst viele Züge mit Uhrzeiten und Gleisen: Das ist eine Abfahrtstafel mit einem Fahrplan. Eine Fahrkarte ist für eine Reise."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-platform",
+              "question": "Von welchem Gleis fährt der ICE nach Berlin?",
+              "options": [
+                { "optionId": "o1", "text": "Von Gleis 10" },
+                { "optionId": "o2", "text": "Von Gleis 9" },
+                { "optionId": "o3", "text": "Von Gleis 3" },
+                { "optionId": "o4", "text": "Von Gleis 8" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Read along the line: ICE nach Berlin | Gleis 3. The other platforms belong to other trains.",
+                "fr": "Lis toute la ligne : ICE nach Berlin | Gleis 3. Les autres voies sont celles d’autres trains.",
+                "de": "Lies die ganze Zeile: ICE nach Berlin | Gleis 3. Die anderen Gleise gehören zu anderen Zügen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-arrival",
+              "question": "Wann kommt der ICE in Berlin an?",
+              "options": [
+                { "optionId": "o1", "text": "Um 18:50 Uhr" },
+                { "optionId": "o2", "text": "Um 14:24 Uhr" },
+                { "optionId": "o3", "text": "Um 17:05 Uhr" },
+                { "optionId": "o4", "text": "Um 14:40 Uhr" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The timetable says Berlin: Ankunft 18:50 Uhr. 14:24 is the departure in Cologne, 17:05 the arrival in Hanover.",
+                "fr": "L’horaire dit Berlin: Ankunft 18:50 Uhr. 14:24 est le départ à Cologne, 17:05 l’arrivée à Hanovre.",
+                "de": "Im Fahrplan steht Berlin: Ankunft 18:50 Uhr. 14:24 Uhr ist die Abfahrt in Köln, 17:05 Uhr die Ankunft in Hannover."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-delay",
+              "question": "Welcher Zug hat heute Verspätung?",
+              "options": [
+                { "optionId": "o1", "text": "Der ICE nach Berlin" },
+                { "optionId": "o2", "text": "Der RE 1 nach Aachen" },
+                { "optionId": "o3", "text": "Die S-Bahn nach Düsseldorf" },
+                { "optionId": "o4", "text": "Der RE 5 nach Koblenz" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Next to the RE 5 you read heute ca. 10 Minuten später, and the notice says it hat heute Verspätung.",
+                "fr": "À côté du RE 5, tu lis heute ca. 10 Minuten später, et l’information dit qu’il hat heute Verspätung.",
+                "de": "Beim RE 5 steht heute ca. 10 Minuten später, und in der Information steht: Er hat heute Verspätung."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-new-time",
+              "statement": "Der RE 5 nach Koblenz fährt heute um 14:20 Uhr ab.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: 14:20 is the planned time. With ca. 10 Minuten später, the train leaves at about 14:30.",
+                "fr": "Faux : 14:20 est l’heure prévue. Avec ca. 10 Minuten später, le train part vers 14:30.",
+                "de": "Falsch: 14:20 Uhr ist die geplante Zeit. Mit ca. 10 Minuten später fährt der Zug um ca. 14:30 Uhr ab."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Which train really leaves first today? Put the trains in order, from first to last. Watch out for the delay.",
+            "fr": "Quel train part vraiment en premier aujourd’hui ? Remets les trains dans l’ordre, du premier au dernier. Attention au retard.",
+            "de": "Welcher Zug fährt heute wirklich zuerst ab? Ordne die Züge vom ersten bis zum letzten. Achte auf die Verspätung."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Der RE 5 fährt nach Koblenz." },
+                { "pieceId": "p4", "text": "Der RE 1 fährt nach Aachen." },
+                { "pieceId": "p1", "text": "Die S-Bahn fährt nach Düsseldorf." },
+                { "pieceId": "p2", "text": "Der ICE fährt nach Berlin." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "S-Bahn at 14:12, ICE at 14:24, RE 5 at about 14:30 and RE 1 at 14:40. The RE 5 is above the ICE on the board, but it is late today.",
+                "fr": "S-Bahn à 14:12, ICE à 14:24, RE 5 vers 14:30 et RE 1 à 14:40. Sur le tableau, le RE 5 est avant l’ICE, mais il est en retard aujourd’hui.",
+                "de": "S-Bahn um 14:12 Uhr, ICE um 14:24 Uhr, RE 5 um ca. 14:30 Uhr und RE 1 um 14:40 Uhr. Auf der Tafel steht der RE 5 vor dem ICE, aber er hat heute Verspätung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 131,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-destination",
+              "question": "Wohin fährt der Zug von Gleis 12?",
+              "options": [
+                { "optionId": "o1", "text": "Nach Lübeck" },
+                { "optionId": "o2", "text": "Nach Bremen" },
+                { "optionId": "o3", "text": "Nach Wedel" },
+                { "optionId": "o4", "text": "Nach Berlin" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The line with Gleis 12 says ICE nach Bremen.",
+                "fr": "La ligne avec Gleis 12 dit ICE nach Bremen.",
+                "de": "In der Zeile mit Gleis 12 steht ICE nach Bremen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-platform",
+              "question": "Von welchem Gleis fährt der Zug nach Lübeck?",
+              "options": [
+                { "optionId": "o1", "text": "Von Gleis 3" },
+                { "optionId": "o2", "text": "Von Gleis 8" },
+                { "optionId": "o3", "text": "Von Gleis 12" },
+                { "optionId": "o4", "text": "Von Gleis 7" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "RE 8 nach Lübeck | Gleis 7. The 8 is part of the train’s name, not the platform.",
+                "fr": "RE 8 nach Lübeck | Gleis 7. Le 8 fait partie du nom du train, ce n’est pas la voie.",
+                "de": "RE 8 nach Lübeck | Gleis 7. Die 8 gehört zum Namen des Zuges, sie ist nicht das Gleis."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-arrival",
+              "question": "Wann kommt der RE 8 in Lübeck an?",
+              "options": [
+                { "optionId": "o1", "text": "Um 9:40 Uhr" },
+                { "optionId": "o2", "text": "Um 8:55 Uhr" },
+                { "optionId": "o3", "text": "Um 8:46 Uhr" },
+                { "optionId": "o4", "text": "Um 8:38 Uhr" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Lübeck: Ankunft 9:40 Uhr. 8:55 is the departure in Hamburg.",
+                "fr": "Lübeck: Ankunft 9:40 Uhr. 8:55 est le départ à Hambourg.",
+                "de": "Lübeck: Ankunft 9:40 Uhr. 8:55 Uhr ist die Abfahrt in Hamburg."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-delay",
+              "question": "Wie viel Verspätung hat der ICE?",
+              "options": [
+                { "optionId": "o1", "text": "Ca. 5 Minuten" },
+                { "optionId": "o2", "text": "Ca. 12 Minuten" },
+                { "optionId": "o3", "text": "Ca. 15 Minuten" },
+                { "optionId": "o4", "text": "Ca. 46 Minuten" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Next to the ICE you read heute ca. 15 Minuten später. 12 is the platform.",
+                "fr": "À côté de l’ICE, tu lis heute ca. 15 Minuten später. 12 est la voie.",
+                "de": "Beim ICE steht heute ca. 15 Minuten später. 12 ist das Gleis."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-on-time",
+              "statement": "Der RE 8 nach Lübeck hat heute keine Verspätung.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: next to the RE 8 you read pünktlich, so it leaves on time.",
+                "fr": "Vrai : à côté du RE 8, tu lis pünktlich, donc il part à l’heure.",
+                "de": "Richtig: Beim RE 8 steht pünktlich, er hat also keine Verspätung."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reviewing-a-book",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Buch besprechen",
+  "objective": {
+    "en": "Write a pointed book review that weighs strengths against weaknesses and ends in a clear verdict.",
+    "fr": "Rédiger une critique de livre percutante qui met en balance forces et faiblesses et aboutit à un verdict clair.",
+    "de": "Eine pointierte Buchbesprechung schreiben, die Stärken und Schwächen abwägt und in ein klares Urteil mündet."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T13:02:47.897Z",
+    "inputHashes": { "outline": "92dde13f4696949e5df9bb347503de5fc02998eea71554f9d6e6577bc48f61b0" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "A reviewer goes through his book review with the newspaper’s literary editor, sentence by sentence.",
+    "fr": "Un critique passe en revue son compte rendu de lecture, phrase par phrase, avec la rédactrice des pages littéraires.",
+    "de": "Ein Rezensent geht mit der Literaturredakteurin einer Zeitung seine Buchbesprechung Satz für Satz durch."
+  },
+  "coverageNotes": {
+    "en": "Praise (besticht durch, Am stärksten ist der Roman dort, wo), criticism (verliert sich die Handlung, Weniger überzeugend gerät), weighing up (tut dem Lesevergnügen keinen Abbruch), recommendation (Wer sich darauf einlässt, wird belohnt) and verdict (Unterm Strich bleibt). The three model sentences of the outline entry are all covered.",
+    "fr": "L’éloge (besticht durch, Am stärksten ist der Roman dort, wo), la critique (verliert sich die Handlung, Weniger überzeugend gerät), la mise en balance (tut dem Lesevergnügen keinen Abbruch), la recommandation (Wer sich darauf einlässt, wird belohnt) et le verdict (Unterm Strich bleibt). Les trois phrases modèles du plan de cours sont couvertes.",
+    "de": "Lob (besticht durch, Am stärksten ist der Roman dort, wo), Kritik (verliert sich die Handlung, Weniger überzeugend gerät), Abwägung (tut dem Lesevergnügen keinen Abbruch), Empfehlung (Wer sich darauf einlässt, wird belohnt) und Fazit (Unterm Strich bleibt). Alle drei Mustersätze des Lehrplaneintrags sind abgedeckt."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "redakteurin",
+      "label": "die Redakteurin",
+      "translation": { "en": "the editor", "fr": "la rédactrice" }
+    },
+    {
+      "id": "rezensent",
+      "label": "der Rezensent",
+      "translation": { "en": "the reviewer", "fr": "le critique" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "besticht-durch",
+      "text": "besticht durch",
+      "openEnd": true,
+      "translations": { "en": ["captivates with"], "fr": ["séduit par"] },
+      "explanation": {
+        "en": "Names an outstanding quality: bestechen durch + accusative. Elevated, typical of reviews. In other contexts bestechen means to bribe.",
+        "fr": "Nomme une qualité remarquable : bestechen durch + accusatif. Registre soutenu, typique des critiques. Dans d’autres contextes, bestechen signifie corrompre.",
+        "de": "Benennt eine herausragende Qualität: bestechen durch + Akkusativ. Gehoben, typisch für Rezensionen. In anderen Zusammenhängen heißt bestechen: jemanden mit Geld beeinflussen."
+      },
+      "example": {
+        "text": "Das Debüt besticht durch seinen trockenen Humor.",
+        "translation": {
+          "en": "The debut captivates with its dry humour.",
+          "fr": "Ce premier roman séduit par son humour pince-sans-rire."
+        }
+      }
+    },
+    {
+      "id": "am-staerksten",
+      "text": "Am stärksten ist der Roman dort, wo",
+      "openEnd": true,
+      "translations": {
+        "en": ["The novel is at its strongest where"],
+        "fr": ["Le roman est le plus fort là où"]
+      },
+      "explanation": {
+        "en": "Makes praise precise by pointing to particular passages. A subordinate clause follows, with the verb at the end.",
+        "fr": "Précise l’éloge en désignant des passages particuliers. Une subordonnée suit, avec le verbe à la fin.",
+        "de": "Macht das Lob genau, indem es auf bestimmte Passagen verweist. Es folgt ein Nebensatz mit dem Verb am Ende."
+      },
+      "example": {
+        "text": "Am stärksten ist der Roman dort, wo er auf Erklärungen verzichtet.",
+        "translation": {
+          "en": "The novel is at its strongest where it does without explanations.",
+          "fr": "Le roman est le plus fort là où il renonce aux explications."
+        }
+      }
+    },
+    {
+      "id": "verliert-sich",
+      "text": "verliert sich die Handlung",
+      "openEnd": true,
+      "translations": { "en": ["the plot loses its way"], "fr": ["l’intrigue se perd"] },
+      "explanation": {
+        "en": "Criticises a lack of focus. Say where first (Im zweiten Teil), and add in + dative to say what the plot gets lost in.",
+        "fr": "Critique un manque de rigueur. Indique d’abord où (Im zweiten Teil), puis ajoute in + datif pour dire dans quoi l’intrigue se perd.",
+        "de": "Kritisiert fehlende Straffheit. Nenne zuerst die Stelle (Im zweiten Teil) und mit in + Dativ, worin sich die Handlung verliert."
+      },
+      "example": {
+        "text": "Nach dem furiosen Auftakt verliert sich die Handlung in Rückblenden.",
+        "translation": {
+          "en": "After the furious opening, the plot loses its way in flashbacks.",
+          "fr": "Après un début fulgurant, l’intrigue se perd dans des retours en arrière."
+        }
+      }
+    },
+    {
+      "id": "weniger-ueberzeugend",
+      "text": "Weniger überzeugend gerät",
+      "openEnd": true,
+      "translations": { "en": ["Less convincing is"], "fr": ["Ce qui convainc moins, c’est"] },
+      "explanation": {
+        "en": "Introduces a weakness in a measured tone. Geraten here means to turn out; the subject follows the verb in the nominative.",
+        "fr": "Introduit une faiblesse sur un ton mesuré. Geraten signifie ici être plus ou moins réussi ; le sujet suit le verbe, au nominatif.",
+        "de": "Leitet eine Schwäche in maßvollem Ton ein. Geraten heißt hier: gelingen, ausfallen; das Subjekt folgt dem Verb im Nominativ."
+      },
+      "example": {
+        "text": "Weniger überzeugend gerät die Figur des Vaters.",
+        "translation": {
+          "en": "Less convincing is the character of the father.",
+          "fr": "Ce qui convainc moins, c’est le personnage du père."
+        }
+      }
+    },
+    {
+      "id": "keinen-abbruch",
+      "text": "tut dem Lesevergnügen keinen Abbruch",
+      "openEnd": false,
+      "translations": {
+        "en": ["does not spoil the pleasure of reading"],
+        "fr": ["n’enlève rien au plaisir de la lecture"]
+      },
+      "explanation": {
+        "en": "Puts a weakness into perspective: it exists, but does no real harm. Fixed phrase: einer Sache (dative) keinen Abbruch tun.",
+        "fr": "Relativise une faiblesse : elle existe, mais ne nuit pas vraiment. Locution figée : einer Sache (datif) keinen Abbruch tun.",
+        "de": "Relativiert eine Schwäche: Es gibt sie, aber sie schadet kaum. Feste Wendung: einer Sache (Dativ) keinen Abbruch tun."
+      },
+      "example": {
+        "text": "Dass man das Ende ahnt, tut dem Lesevergnügen keinen Abbruch.",
+        "translation": {
+          "en": "The fact that you can guess the ending does not spoil the pleasure of reading.",
+          "fr": "Le fait qu’on devine la fin n’enlève rien au plaisir de la lecture."
+        }
+      }
+    },
+    {
+      "id": "wird-belohnt",
+      "text": "Wer sich darauf einlässt, wird belohnt.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Those who engage with it are rewarded."],
+        "fr": ["Qui accepte de s’y plonger est récompensé."]
+      },
+      "explanation": {
+        "en": "Recommends a demanding book. Darauf refers back to the difficulty just named, so name it first.",
+        "fr": "Recommande un livre exigeant. Darauf renvoie à la difficulté qui vient d’être citée : nomme-la donc d’abord.",
+        "de": "Empfiehlt ein forderndes Buch. Darauf bezieht sich auf die eben genannte Schwierigkeit; nenne sie also zuerst."
+      },
+      "example": {
+        "text": "Der Satzbau ist sperrig. Wer sich darauf einlässt, wird belohnt.",
+        "translation": {
+          "en": "The syntax is unwieldy. Those who engage with it are rewarded.",
+          "fr": "La syntaxe est ardue. Qui accepte de s’y plonger est récompensé."
+        }
+      }
+    },
+    {
+      "id": "unterm-strich",
+      "text": "Unterm Strich bleibt",
+      "openEnd": true,
+      "translations": {
+        "en": ["All in all, what remains is"],
+        "fr": ["Au bout du compte, il reste"]
+      },
+      "explanation": {
+        "en": "Opens the verdict after weighing everything up. The image is the line under a sum; the tone is journalistic and slightly relaxed.",
+        "fr": "Ouvre le verdict une fois tout pesé. L’image est celle du trait sous une addition ; le ton est journalistique et un peu décontracté.",
+        "de": "Eröffnet das Fazit nach der Abwägung. Das Bild ist der Strich unter einer Rechnung; der Ton ist journalistisch und leicht locker."
+      },
+      "example": {
+        "text": "Unterm Strich bleibt ein Buch, das man gern zweimal liest.",
+        "translation": {
+          "en": "All in all, what remains is a book you will happily read twice.",
+          "fr": "Au bout du compte, il reste un livre qu’on lit volontiers deux fois."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

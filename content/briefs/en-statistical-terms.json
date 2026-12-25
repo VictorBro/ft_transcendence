@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 2,
+  "id": "en-statistical-terms",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Mean, median, outlier: reading statistics critically",
+  "objective": {
+    "en": "Use twelve statistical terms to question the figures you read in reports and in the news.",
+    "fr": "Utiliser douze termes de statistique pour lire d’un œil critique les chiffres des rapports et de la presse.",
+    "de": "Mit zwölf statistischen Begriffen Zahlen in Berichten und in der Presse kritisch hinterfragen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:03:12.702Z",
+    "inputHashes": { "outline": "bd107e65a36eaaeb17d1925231c4f3a50e9cfac9e831900ff9c8e3a301d47f61" }
+  },
+  "kind": "vocabulary",
+  "theme": "education",
+  "coverageNotes": {
+    "en": "The eight terms of the outline (mean, median, mode, outlier, skewed, percentile, standard deviation, statistically significant) plus four that a critical reader needs: normal distribution, effect size, confidence interval and base rate. Margin of error, null result, correlation and causation are left to the lesson on scientific method.",
+    "fr": "Les huit termes du plan (mean, median, mode, outlier, skewed, percentile, standard deviation, statistically significant) et quatre autres utiles à une lecture critique : normal distribution, effect size, confidence interval et base rate. Margin of error, null result, correlation et causation sont réservés à la leçon sur la méthode scientifique.",
+    "de": "Die acht Begriffe der Gliederung (mean, median, mode, outlier, skewed, percentile, standard deviation, statistically significant) und vier weitere, die man zum kritischen Lesen braucht: normal distribution, effect size, confidence interval und base rate. Margin of error, null result, correlation und causation bleiben der Lektion über die wissenschaftliche Methode vorbehalten."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve terms, as the outline asks: enough to question a typical set of figures.",
+    "fr": "Douze termes, comme le demande le plan : de quoi interroger la plupart des chiffres courants.",
+    "de": "Zwölf Begriffe, wie in der Gliederung vorgesehen: genug, um übliche Zahlenangaben zu hinterfragen."
+  },
+  "difficultyBalance": {
+    "en": "Six core terms and six demanding ones, whose technical meaning is often misunderstood.",
+    "fr": "Six termes de base et six termes exigeants, dont le sens technique est souvent mal compris.",
+    "de": "Sechs Grundbegriffe und sechs anspruchsvolle, deren Fachbedeutung oft missverstanden wird."
+  },
+  "prerequisites": [
+    {
+      "en": "Words for charts, trends and research studies.",
+      "fr": "Le vocabulaire des graphiques, des tendances et des études scientifiques.",
+      "de": "Wortschatz zu Diagrammen, Trends und wissenschaftlichen Studien."
+    }
+  ],
+  "groups": [
+    {
+      "id": "averages",
+      "label": {
+        "en": "Three kinds of average",
+        "fr": "Trois façons de résumer des données",
+        "de": "Drei Arten von Mittelwerten"
+      },
+      "targetIds": ["mean", "median", "mode"],
+      "introduction": {
+        "en": "When a report says \"average\", ask **which one**. Take five salaries, in thousands of pounds: 20, 20, 24, 26 and 160.\n\n- `mean`: the total divided by the number of values, here 50.\n- `median`: the middle value once they are in order, here 24.\n- `mode`: the most frequent value, here 20.\n\nAll three are correct, yet they tell **very different stories**. One huge salary is enough to pull the `mean` far above what most people earn.",
+        "fr": "Quand un rapport parle d’« average », demande-toi **de quelle valeur il s’agit**. Prends cinq salaires, en milliers de livres : 20, 20, 24, 26 et 160.\n\n- `mean` : le total divisé par le nombre de valeurs, ici 50.\n- `median` : la valeur du milieu une fois les données classées, ici 24.\n- `mode` : la valeur la plus fréquente, ici 20.\n\nLes trois sont exactes, mais elles racontent **des histoires très différentes**. Un seul salaire énorme suffit à tirer la `mean` bien au-dessus de ce que gagnent la plupart des gens.",
+        "de": "Wenn in einem Bericht „average“ steht, frag dich, **welcher Wert gemeint ist**. Nimm fünf Gehälter in Tausend Pfund: 20, 20, 24, 26 und 160.\n\n- `mean`: die Summe geteilt durch die Anzahl der Werte, hier 50.\n- `median`: der mittlere Wert, wenn alle der Größe nach geordnet sind, hier 24.\n- `mode`: der häufigste Wert, hier 20.\n\nAlle drei stimmen, und doch erzählen sie **ganz verschiedene Geschichten**. Ein einziges riesiges Gehalt genügt, um den `mean` weit über das zu ziehen, was die meisten verdienen."
+      }
+    },
+    {
+      "id": "spread",
+      "label": { "en": "Spread and shape", "fr": "Dispersion et forme", "de": "Streuung und Form" },
+      "targetIds": ["outlier", "skewed", "percentile", "standard-deviation", "normal-distribution"],
+      "introduction": {
+        "en": "An average hides **how the values are spread**. These terms bring that back into view.\n\n- `outlier`: a value far away from all the others.\n- `skewed`: lopsided, with a longer tail on one side.\n- `percentile`: a position in the ranking; at the 90th, you are above about 90 per cent of the group.\n- `standard deviation`: a measure of how far values typically lie from the mean.\n- `normal distribution`: the symmetrical, bell-shaped pattern.\n\nIn a `normal distribution`, about 68 per cent of values lie within one `standard deviation` of the mean.",
+        "fr": "Une moyenne cache **la façon dont les valeurs se répartissent**. Ces termes permettent de la voir.\n\n- `outlier` : une valeur très éloignée de toutes les autres.\n- `skewed` : asymétrique, avec une queue plus longue d’un côté.\n- `percentile` : une position dans le classement ; au 90e, tu dépasses environ 90 % du groupe.\n- `standard deviation` : une mesure de l’écart habituel entre les valeurs et la moyenne.\n- `normal distribution` : la répartition symétrique, en forme de cloche.\n\nDans une `normal distribution`, environ 68 % des valeurs se trouvent à moins d’une `standard deviation` de la moyenne.",
+        "de": "Ein Durchschnitt verbirgt, **wie sich die Werte verteilen**. Diese Begriffe machen es wieder sichtbar.\n\n- `outlier`: ein Wert, der weit von allen anderen entfernt liegt.\n- `skewed`: schief, mit einem längeren Ausläufer auf einer Seite.\n- `percentile`: eine Position in der Rangfolge; beim 90. liegst du über etwa 90 Prozent der Gruppe.\n- `standard deviation`: ein Maß dafür, wie weit die Werte typischerweise vom Mittelwert entfernt liegen.\n- `normal distribution`: die symmetrische, glockenförmige Verteilung.\n\nIn einer `normal distribution` liegen etwa 68 Prozent der Werte höchstens eine `standard deviation` vom Mittelwert entfernt."
+      }
+    },
+    {
+      "id": "judging",
+      "label": {
+        "en": "Judging a result",
+        "fr": "Évaluer un résultat",
+        "de": "Ein Ergebnis beurteilen"
+      },
+      "targetIds": ["statistically-significant", "effect-size", "confidence-interval", "base-rate"],
+      "introduction": {
+        "en": "A headline tells you that something \"works\" or \"doubles the risk\". Ask **four questions**.\n\n- Could it easily be chance? If not, the result is `statistically significant`.\n- How big is the difference? That is the `effect size`.\n- How precise is the estimate? Look at the `confidence interval`.\n- How common was it to begin with? That is the `base rate`.\n\nBeware: in everyday English, \"significant\" suggests **important**. In statistics, a `statistically significant` result can be trivially small.",
+        "fr": "Un titre t’annonce qu’une chose « marche » ou « double le risque ». Pose-toi **quatre questions**.\n\n- Le hasard pourrait-il facilement l’expliquer ? Sinon, le résultat est `statistically significant`.\n- Quelle est l’ampleur de la différence ? C’est l’`effect size`.\n- L’estimation est-elle précise ? Regarde le `confidence interval`.\n- Le phénomène était-il fréquent au départ ? C’est le `base rate`.\n\nAttention : dans l’anglais courant, « significant » évoque quelque chose d’**important**. En statistique, un résultat `statistically significant` peut être minuscule.",
+        "de": "Eine Schlagzeile behauptet, dass etwas „wirkt“ oder „das Risiko verdoppelt“. Stell dir **vier Fragen**.\n\n- Könnte es leicht Zufall sein? Wenn nicht, ist das Ergebnis `statistically significant`.\n- Wie groß ist der Unterschied? Das ist die `effect size`.\n- Wie genau ist die Schätzung? Sieh dir das `confidence interval` an.\n- Wie häufig war es überhaupt? Das ist die `base rate`.\n\nVorsicht: Im Alltagsenglisch klingt „significant“ nach **wichtig**. In der Statistik kann ein Ergebnis `statistically significant` und trotzdem winzig sein."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "mean",
+      "term": "mean",
+      "translations": {
+        "fr": ["moyenne", "moyenne arithmétique"],
+        "de": ["arithmetisches Mittel", "Mittelwert", "Durchschnitt"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "mean",
+      "examForms": ["mean"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/miːn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The mean is misleading here because one billionaire lives in the village.",
+        "translation": {
+          "fr": "La moyenne est trompeuse ici, car un milliardaire habite le village.",
+          "de": "Das arithmetische Mittel ist hier irreführend, weil ein Milliardär im Dorf wohnt."
+        }
+      },
+      "ambiguityNote": {
+        "en": "\"Average\" is the everyday word and can be vague; \"mean\" names one precise calculation.",
+        "fr": "« Average » est le mot courant et peut rester vague ; « mean » désigne un calcul précis.",
+        "de": "„Average“ ist das Alltagswort und kann ungenau sein; „mean“ bezeichnet eine genaue Berechnung."
+      },
+      "explanation": {
+        "en": "The mean is the total of all the values divided by how many there are.",
+        "fr": "« Mean » désigne la somme des valeurs divisée par leur nombre.",
+        "de": "„Mean“ ist die Summe aller Werte geteilt durch ihre Anzahl."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "moyenne arithmétique (terme technique, un mot : m…)",
+        "de": "arithmetisches Mittel (Fachbegriff, ein Wort: m…)"
+      },
+      "gap": {
+        "before": "Add up the five scores, divide the total by five and you get the ",
+        "after": ".",
+        "accepted": { "answers": ["mean"] },
+        "referenceTargetIds": ["mean", "median", "mode", "percentile"],
+        "explanation": {
+          "en": "Adding up the values and dividing by their number gives the mean.",
+          "fr": "Additionner les valeurs puis diviser par leur nombre donne « mean », la moyenne.",
+          "de": "Wer die Werte addiert und durch ihre Anzahl teilt, erhält den „mean“."
+        }
+      },
+      "listeningOptionTargetIds": ["mean", "median", "mode", "base-rate"]
+    },
+    {
+      "id": "median",
+      "term": "median",
+      "translations": { "fr": ["médiane"], "de": ["Median", "Zentralwert"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "median",
+      "examForms": ["median"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈmiːdiən/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Half of all households earn less than the median.",
+        "translation": {
+          "fr": "La moitié des ménages gagnent moins que la médiane.",
+          "de": "Die Hälfte aller Haushalte verdient weniger als den Median."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "The median is the middle value when the data are put in order; extreme values barely affect it.",
+        "fr": "« Median » désigne la valeur du milieu quand les données sont classées ; les valeurs extrêmes l’influencent très peu.",
+        "de": "„Median“ ist der mittlere Wert der geordneten Daten; extreme Werte beeinflussen ihn kaum."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "médiane (valeur du milieu)",
+        "de": "Median (mittlerer Wert der geordneten Daten)"
+      },
+      "gap": {
+        "before": "With nine salaries ranked from lowest to highest, the fifth is by definition the ",
+        "after": ".",
+        "accepted": { "answers": ["median"] },
+        "referenceTargetIds": ["median", "mean", "mode", "outlier"],
+        "explanation": {
+          "en": "The fifth of nine ranked values has four below it and four above it: it is the median.",
+          "fr": "La cinquième de neuf valeurs classées en a quatre avant elle et quatre après : c’est « median ».",
+          "de": "Der fünfte von neun geordneten Werten hat vier unter sich und vier über sich: Das ist der „median“."
+        }
+      },
+      "listeningOptionTargetIds": ["median", "mean", "mode", "percentile"]
+    },
+    {
+      "id": "mode",
+      "term": "mode",
+      "translations": { "fr": ["mode", "valeur modale"], "de": ["Modus", "Modalwert"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "mode",
+      "examForms": ["mode"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/məʊd/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The mode is two children: no other family size is as common.",
+        "translation": {
+          "fr": "Le mode est de deux enfants : aucune autre taille de famille n’est aussi fréquente.",
+          "de": "Der Modus liegt bei zwei Kindern: Keine andere Familiengröße ist so häufig."
+        }
+      },
+      "ambiguityNote": {
+        "en": "This is not the word for clothes and trends, which is \"fashion\".",
+        "fr": "Ne confonds pas avec la mode vestimentaire, qui se dit « fashion ».",
+        "de": "Verwechsle es nicht mit der Mode bei Kleidung, die „fashion“ heißt."
+      },
+      "explanation": {
+        "en": "The mode is the value that occurs most often in the data.",
+        "fr": "« Mode » désigne la valeur la plus fréquente dans les données.",
+        "de": "„Mode“ ist der Wert, der in den Daten am häufigsten vorkommt."
+      },
+      "genderExplanation": null,
+      "matchingLabel": { "fr": "mode (en statistique)", "de": "Modus (in der Statistik)" },
+      "examPrompt": {
+        "fr": "mode (valeur la plus fréquente, un mot)",
+        "de": "Modus (häufigster Wert, ein Wort)"
+      },
+      "gap": {
+        "before": "More customers bought size 39 than any other size, so 39 is the ",
+        "after": ".",
+        "accepted": { "answers": ["mode"] },
+        "referenceTargetIds": ["mode", "mean", "median", "percentile"],
+        "explanation": {
+          "en": "The most frequent value is the mode.",
+          "fr": "La valeur la plus fréquente s’appelle « mode ».",
+          "de": "Der häufigste Wert heißt „mode“."
+        }
+      },
+      "listeningOptionTargetIds": ["mode", "mean", "median", "skewed"]
+    },
+    {
+      "id": "outlier",
+      "term": "outlier",
+      "translations": { "fr": ["valeur aberrante", "valeur extrême"], "de": ["Ausreißer"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "outlier",
+      "examForms": ["outlier"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈaʊtlaɪə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Remove that single outlier and the alleged trend disappears.",
+        "translation": {
+          "fr": "Si l’on retire cette seule valeur aberrante, la prétendue tendance disparaît.",
+          "de": "Entfernt man diesen einen Ausreißer, verschwindet der angebliche Trend."
+        }
+      },
+      "ambiguityNote": {
+        "en": "An outlier is not necessarily a mistake: it may be a perfectly genuine value.",
+        "fr": "Un « outlier » n’est pas forcément une erreur : la valeur peut être tout à fait réelle.",
+        "de": "Ein „outlier“ ist nicht unbedingt ein Fehler: Der Wert kann völlig echt sein."
+      },
+      "explanation": {
+        "en": "An outlier is a value that lies far away from the rest of the data.",
+        "fr": "« Outlier » désigne une valeur très éloignée du reste des données.",
+        "de": "„Outlier“ ist ein Wert, der weit vom Rest der Daten entfernt liegt."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "valeur aberrante (un mot : o…)",
+        "de": "Ausreißer (in Daten, ein Wort: o…)"
+      },
+      "gap": {
+        "before": "One house sold for £9 million while all the others fetched about £200,000: that sale is an obvious ",
+        "after": ".",
+        "accepted": { "answers": ["outlier"] },
+        "referenceTargetIds": ["outlier", "median", "mode", "percentile"],
+        "explanation": {
+          "en": "A price so far from all the others is an outlier.",
+          "fr": "Un prix aussi éloigné de tous les autres est un « outlier ».",
+          "de": "Ein Preis, der so weit von allen anderen entfernt liegt, ist ein „outlier“."
+        }
+      },
+      "listeningOptionTargetIds": ["outlier", "percentile", "skewed", "median"]
+    },
+    {
+      "id": "skewed",
+      "term": "skewed",
+      "translations": {
+        "fr": ["asymétrique", "dissymétrique"],
+        "de": ["schief", "schief verteilt"]
+      },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "skewed",
+      "examForms": ["skewed"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/skjuːd/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Incomes are skewed, so the mean is higher than what most people earn.",
+        "translation": {
+          "fr": "La répartition des revenus est asymétrique : la moyenne dépasse donc ce que gagnent la plupart des gens.",
+          "de": "Die Einkommen sind schief verteilt, deshalb liegt der Mittelwert über dem, was die meisten verdienen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Outside statistics, \"skewed\" often means distorted or biased: a skewed view of events.",
+        "fr": "Hors de la statistique, « skewed » signifie souvent déformé ou partial : « a skewed view of events ».",
+        "de": "Außerhalb der Statistik bedeutet „skewed“ oft verzerrt oder einseitig: „a skewed view of events“."
+      },
+      "explanation": {
+        "en": "Skewed data are lopsided: the values trail off further on one side than on the other.",
+        "fr": "Des données « skewed » sont asymétriques : elles s’étirent davantage d’un côté que de l’autre.",
+        "de": "Daten, die „skewed“ sind, sind schief: Sie laufen auf einer Seite weiter aus als auf der anderen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "asymétrique (se dit d’une distribution : s…ed)",
+        "de": "schief (von einer Verteilung: s…ed)"
+      },
+      "gap": {
+        "before": "With a few vast fortunes at one end and no matching tail at the other, the distribution of wealth is heavily ",
+        "after": ".",
+        "accepted": { "answers": ["skewed"] },
+        "referenceTargetIds": [
+          "skewed",
+          "statistically-significant",
+          "outlier",
+          "normal-distribution"
+        ],
+        "explanation": {
+          "en": "A distribution with a long tail on one side only is skewed.",
+          "fr": "Une distribution qui n’a une longue queue que d’un côté est « skewed ».",
+          "de": "Eine Verteilung mit einem langen Ausläufer auf nur einer Seite ist „skewed“."
+        }
+      },
+      "listeningOptionTargetIds": ["skewed", "mode", "mean", "outlier"]
+    },
+    {
+      "id": "percentile",
+      "term": "percentile",
+      "translations": { "fr": ["centile", "percentile"], "de": ["Perzentil"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "percentile",
+      "examForms": ["percentile"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/pəˈsentaɪl/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "A baby at the 10th percentile for weight may be perfectly healthy.",
+        "translation": {
+          "fr": "Un bébé au 10e centile pour le poids peut être en parfaite santé.",
+          "de": "Ein Baby auf dem 10. Perzentil beim Gewicht kann völlig gesund sein."
+        }
+      },
+      "ambiguityNote": {
+        "en": "A percentile is a rank, not a score: the 90th percentile does not mean 90 per cent correct answers.",
+        "fr": "Un « percentile » est un rang, pas une note : le 90e ne signifie pas 90 % de bonnes réponses.",
+        "de": "Ein „percentile“ ist ein Rang, keine Punktzahl: Das 90. bedeutet nicht 90 Prozent richtige Antworten."
+      },
+      "explanation": {
+        "en": "A percentile shows what percentage of a group falls below a given value.",
+        "fr": "« Percentile » indique quel pourcentage d’un groupe se situe au-dessous d’une valeur donnée.",
+        "de": "„Percentile“ gibt an, wie viel Prozent einer Gruppe unter einem bestimmten Wert liegen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "centile (rang sur une échelle de cent : p…)", "de": "Perzentil (p…)" },
+      "gap": {
+        "before": "She scored higher than 90 per cent of the candidates, which puts her at the 90th ",
+        "after": ".",
+        "accepted": { "answers": ["percentile"] },
+        "referenceTargetIds": ["percentile", "mean", "median", "standard-deviation"],
+        "explanation": {
+          "en": "Being above 90 per cent of a group means being at the 90th percentile.",
+          "fr": "Dépasser 90 % d’un groupe, c’est se situer au 90e « percentile ».",
+          "de": "Wer über 90 Prozent einer Gruppe liegt, befindet sich auf dem 90. „percentile“."
+        }
+      },
+      "listeningOptionTargetIds": ["percentile", "outlier", "median", "effect-size"]
+    },
+    {
+      "id": "standard-deviation",
+      "term": "standard deviation",
+      "translations": { "fr": ["écart type", "écart-type"], "de": ["Standardabweichung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "standard deviation",
+      "examForms": ["standard deviation"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌstændəd diːviˈeɪʃn/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "A small standard deviation shows that most results are close to the mean.",
+        "translation": {
+          "fr": "Un petit écart type montre que la plupart des résultats sont proches de la moyenne.",
+          "de": "Eine kleine Standardabweichung zeigt, dass die meisten Ergebnisse nahe am Mittelwert liegen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "The standard deviation measures how widely values are spread around the mean.",
+        "fr": "« Standard deviation » mesure la dispersion des valeurs autour de la moyenne.",
+        "de": "„Standard deviation“ misst, wie stark die Werte um den Mittelwert streuen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "écart type (deux mots, en entier)",
+        "de": "Standardabweichung (zwei Wörter, ausgeschrieben)"
+      },
+      "gap": {
+        "before": "Both classes have an average mark of 60, but the marks in class B are far more spread out, so class B has the larger ",
+        "after": ".",
+        "accepted": { "answers": ["standard deviation"] },
+        "referenceTargetIds": ["standard-deviation", "mean", "percentile", "base-rate"],
+        "explanation": {
+          "en": "The more spread out the marks are, the larger the standard deviation.",
+          "fr": "Plus les notes sont dispersées, plus la « standard deviation » est grande.",
+          "de": "Je stärker die Noten streuen, desto größer ist die „standard deviation“."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "standard-deviation",
+        "normal-distribution",
+        "statistically-significant",
+        "confidence-interval"
+      ]
+    },
+    {
+      "id": "normal-distribution",
+      "term": "normal distribution",
+      "translations": { "fr": ["loi normale", "distribution normale"], "de": ["Normalverteilung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "normal distribution",
+      "examForms": ["normal distribution"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌnɔːml dɪstrɪˈbjuːʃn/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The model assumes a normal distribution, but financial losses rarely behave so neatly.",
+        "translation": {
+          "fr": "Le modèle suppose une distribution normale, mais les pertes financières se comportent rarement de façon aussi régulière.",
+          "de": "Das Modell setzt eine Normalverteilung voraus, doch finanzielle Verluste verhalten sich selten so regelmäßig."
+        }
+      },
+      "ambiguityNote": {
+        "en": "\"Normal\" is a technical name here: data that follow another pattern are not abnormal.",
+        "fr": "« Normal » est ici un terme technique : des données réparties autrement n’ont rien d’anormal.",
+        "de": "„Normal“ ist hier ein Fachbegriff: Anders verteilte Daten sind nicht unnormal."
+      },
+      "explanation": {
+        "en": "A normal distribution is symmetrical and bell-shaped, with most values close to the mean.",
+        "fr": "Une « normal distribution » est symétrique et en forme de cloche ; la plupart des valeurs sont proches de la moyenne.",
+        "de": "Eine „normal distribution“ ist symmetrisch und glockenförmig; die meisten Werte liegen nahe am Mittelwert."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "distribution normale (courbe en cloche : n… d…)",
+        "de": "Normalverteilung (Glockenkurve: n… d…)"
+      },
+      "gap": {
+        "before": "Plotted on a graph, the women’s heights form a symmetrical bell curve: they roughly follow a ",
+        "after": ".",
+        "accepted": { "answers": ["normal distribution"] },
+        "referenceTargetIds": [
+          "normal-distribution",
+          "standard-deviation",
+          "confidence-interval",
+          "percentile"
+        ],
+        "explanation": {
+          "en": "A symmetrical bell curve is the typical shape of a normal distribution.",
+          "fr": "Une courbe en cloche symétrique est la forme typique d’une « normal distribution ».",
+          "de": "Eine symmetrische Glockenkurve ist die typische Form einer „normal distribution“."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "normal-distribution",
+        "standard-deviation",
+        "confidence-interval",
+        "statistically-significant"
+      ]
+    },
+    {
+      "id": "statistically-significant",
+      "term": "statistically significant",
+      "translations": { "fr": ["statistiquement significatif"], "de": ["statistisch signifikant"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "statistically significant",
+      "examForms": ["statistically significant"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/stəˌtɪstɪkli sɪɡˈnɪfɪkənt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The improvement was statistically significant but too small for patients to notice.",
+        "translation": {
+          "fr": "L’amélioration était statistiquement significative, mais trop faible pour que les patients la remarquent.",
+          "de": "Die Verbesserung war statistisch signifikant, aber zu gering, als dass die Patienten sie bemerkt hätten."
+        }
+      },
+      "ambiguityNote": {
+        "en": "It does not mean large or important, and it does not prove that a claim is true.",
+        "fr": "Cela ne veut dire ni grand ni important, et cela ne prouve pas qu’une affirmation est vraie.",
+        "de": "Es bedeutet weder groß noch wichtig und beweist nicht, dass eine Behauptung stimmt."
+      },
+      "explanation": {
+        "en": "A result is statistically significant when it would be unlikely to occur if there were no real effect.",
+        "fr": "Un résultat est « statistically significant » quand il serait peu probable en l’absence d’effet réel.",
+        "de": "Ein Ergebnis ist „statistically significant“, wenn es ohne einen echten Effekt unwahrscheinlich wäre."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "statistiquement significatif (deux mots)",
+        "de": "statistisch signifikant (zwei Wörter)"
+      },
+      "gap": {
+        "before": "If the drug had no effect, a difference this large would almost never arise by chance, so the result is ",
+        "after": ".",
+        "accepted": { "answers": ["statistically significant"] },
+        "referenceTargetIds": ["statistically-significant", "skewed", "outlier", "effect-size"],
+        "explanation": {
+          "en": "A result that chance alone would rarely produce is statistically significant.",
+          "fr": "Un résultat que le hasard seul produirait rarement est « statistically significant ».",
+          "de": "Ein Ergebnis, das allein durch Zufall selten entstünde, ist „statistically significant“."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "statistically-significant",
+        "standard-deviation",
+        "normal-distribution",
+        "confidence-interval"
+      ]
+    },
+    {
+      "id": "effect-size",
+      "term": "effect size",
+      "translations": {
+        "fr": ["taille d’effet", "taille de l’effet", "ampleur de l’effet"],
+        "de": ["Effektstärke", "Effektgröße"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "effect size",
+      "examForms": ["effect size"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ɪˈfekt saɪz/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The headline boasts of a breakthrough, but the effect size is modest.",
+        "translation": {
+          "fr": "Le titre vante une percée, mais la taille d’effet est modeste.",
+          "de": "Die Schlagzeile feiert einen Durchbruch, aber die Effektstärke ist bescheiden."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "The effect size tells you how large a difference or relationship is, not just whether there is one.",
+        "fr": "« Effect size » indique l’ampleur d’une différence ou d’un lien, et pas seulement son existence.",
+        "de": "„Effect size“ gibt an, wie groß ein Unterschied oder Zusammenhang ist, nicht nur, ob es ihn gibt."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "taille d’effet (deux mots : e… s…)",
+        "de": "Effektstärke (zwei Wörter: e… s…)"
+      },
+      "gap": {
+        "before": "The pill lengthens sleep by only two minutes a night: the finding may not be due to chance, but the ",
+        "after": " is tiny.",
+        "accepted": { "answers": ["effect size"] },
+        "referenceTargetIds": ["effect-size", "base-rate", "percentile", "outlier"],
+        "explanation": {
+          "en": "Two minutes is the size of the difference the pill makes, so the word needed is effect size.",
+          "fr": "Deux minutes, c’est l’ampleur de la différence due à la pilule : il faut donc « effect size ».",
+          "de": "Zwei Minuten sind die Größe des Unterschieds, den die Tablette bewirkt, also passt „effect size“."
+        }
+      },
+      "listeningOptionTargetIds": ["effect-size", "base-rate", "percentile", "outlier"]
+    },
+    {
+      "id": "confidence-interval",
+      "term": "confidence interval",
+      "translations": {
+        "fr": ["intervalle de confiance"],
+        "de": ["Konfidenzintervall", "Vertrauensintervall"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "confidence interval",
+      "examForms": ["confidence interval"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈkɒnfɪdəns ˌɪntəvl/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The confidence interval is so wide that the estimate tells us very little.",
+        "translation": {
+          "fr": "L’intervalle de confiance est si large que l’estimation ne nous apprend pas grand-chose.",
+          "de": "Das Konfidenzintervall ist so breit, dass uns die Schätzung sehr wenig sagt."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "A confidence interval is a range of plausible values around an estimate; the wider it is, the less precise the estimate.",
+        "fr": "Un « confidence interval » est une plage de valeurs plausibles autour d’une estimation ; plus il est large, moins l’estimation est précise.",
+        "de": "Ein „confidence interval“ ist ein Bereich plausibler Werte um eine Schätzung; je breiter er ist, desto ungenauer ist sie."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "intervalle de confiance", "de": "Konfidenzintervall" },
+      "gap": {
+        "before": "The poll puts support at 42%, with a 95% ",
+        "after": " of 39% to 45%.",
+        "accepted": { "answers": ["confidence interval"] },
+        "referenceTargetIds": [
+          "confidence-interval",
+          "standard-deviation",
+          "percentile",
+          "effect-size"
+        ],
+        "explanation": {
+          "en": "A range given around an estimate, such as 39% to 45%, is a confidence interval.",
+          "fr": "Une plage donnée autour d’une estimation, comme 39 % à 45 %, est un « confidence interval ».",
+          "de": "Ein Bereich um eine Schätzung, etwa 39 % bis 45 %, ist ein „confidence interval“."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "confidence-interval",
+        "standard-deviation",
+        "normal-distribution",
+        "effect-size"
+      ]
+    },
+    {
+      "id": "base-rate",
+      "term": "base rate",
+      "translations": { "fr": ["taux de base"], "de": ["Basisrate", "Grundrate"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "base rate",
+      "examForms": ["base rate"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈbeɪs reɪt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Doubling the risk means little if the base rate is one in a million.",
+        "translation": {
+          "fr": "Un risque doublé ne signifie pas grand-chose si le taux de base est d’un sur un million.",
+          "de": "Ein verdoppeltes Risiko bedeutet wenig, wenn die Basisrate bei eins zu einer Million liegt."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In British financial news, the base rate is the interest rate set by the Bank of England.",
+        "fr": "Dans la presse financière britannique, « base rate » désigne le taux directeur de la Banque d’Angleterre.",
+        "de": "In britischen Finanznachrichten ist die „base rate“ der Leitzins der Bank of England."
+      },
+      "explanation": {
+        "en": "The base rate is how common something is in a population before you consider any particular case.",
+        "fr": "« Base rate » désigne la fréquence d’un phénomène dans une population, avant tout examen d’un cas particulier.",
+        "de": "„Base rate“ gibt an, wie häufig etwas in einer Bevölkerung ist, bevor man einen Einzelfall betrachtet."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "taux de base (fréquence dans la population : b… r…)",
+        "de": "Basisrate (Häufigkeit in der Bevölkerung: b… r…)"
+      },
+      "gap": {
+        "before": "Before you panic about a positive test, ask how common the disease is in the first place: the ",
+        "after": " may be just one in 10,000.",
+        "accepted": { "answers": ["base rate"] },
+        "referenceTargetIds": ["base-rate", "effect-size", "percentile", "confidence-interval"],
+        "explanation": {
+          "en": "How common a disease is in the population is its base rate.",
+          "fr": "La fréquence d’une maladie dans la population est son « base rate ».",
+          "de": "Wie häufig eine Krankheit in der Bevölkerung ist, sagt die „base rate“."
+        }
+      },
+      "listeningOptionTargetIds": ["base-rate", "effect-size", "mean", "mode"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

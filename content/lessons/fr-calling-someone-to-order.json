@@ -1,0 +1,1748 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-calling-someone-to-order",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Recadrer sans braquer",
+  "objective": {
+    "en": "Address a missed commitment with a team member: state the facts, show the effects, listen and agree on what happens next.",
+    "fr": "Recadrer un collaborateur qui n’a pas tenu un engagement : décrire les faits, en montrer les effets, écouter et convenir d’une suite.",
+    "de": "Einen Mitarbeiter auf eine nicht eingehaltene Zusage ansprechen: Fakten nennen, Folgen zeigen, zuhören und das weitere Vorgehen vereinbaren."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:41:33.896Z",
+    "inputHashes": {
+      "outline": "de725a7966e02a0edb8af06c417b768d1df08fadb151223e3ad97a6e5796d06c",
+      "brief": "d90a003604407fd5b1095d511dc3eb75154838b7a27c061e4695121e24d129ff"
+    }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["echeance", "contretemps", "point-detape", "braquer"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "jai-constate",
+                "etions-convenus",
+                "pour-effet",
+                "sest-passe",
+                "jentends-bien",
+                "besoin-pour",
+                "mettons-nous",
+                "compte-sur-vous"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "responsable",
+                  "text": "Merci d’être venu, Julien. J’ai constaté que le tableau de bord n’avait pas été mis à jour depuis trois semaines.",
+                  "translation": {
+                    "en": "Thank you for coming, Julien. I’ve noticed that the dashboard hadn’t been updated for three weeks.",
+                    "de": "Danke, dass Sie gekommen sind, Julien. Ich habe festgestellt, dass das Dashboard seit drei Wochen nicht aktualisiert worden war."
+                  },
+                  "note": {
+                    "en": "She starts with a precise, checkable fact.",
+                    "fr": "Elle commence par un fait précis et vérifiable.",
+                    "de": "Sie beginnt mit einer genauen, überprüfbaren Tatsache."
+                  },
+                  "expressionIds": ["jai-constate"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "collaborateur",
+                  "text": "C’est vrai, j’ai pris du retard.",
+                  "translation": {
+                    "en": "That’s true, I’ve fallen behind.",
+                    "de": "Das stimmt, ich bin in Verzug geraten."
+                  },
+                  "note": {
+                    "en": "Prendre du retard: to fall behind.",
+                    "fr": "Prendre du retard : ne plus être dans les temps.",
+                    "de": "Prendre du retard: in Verzug geraten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "responsable",
+                  "text": "Nous étions convenus que vous le feriez chaque vendredi.",
+                  "translation": {
+                    "en": "We had agreed that you would do it every Friday.",
+                    "de": "Wir hatten vereinbart, dass Sie das jeden Freitag machen."
+                  },
+                  "note": {
+                    "en": "The conditional feriez expresses the future seen from the past.",
+                    "fr": "Le conditionnel feriez exprime ici le futur vu du passé.",
+                    "de": "Das Conditionnel feriez drückt hier die Zukunft aus Sicht der Vergangenheit aus."
+                  },
+                  "expressionIds": ["etions-convenus"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "collaborateur",
+                  "text": "Oui, je m’y étais engagé. Je pensais que ce n’était pas si urgent.",
+                  "translation": {
+                    "en": "Yes, I had committed to it. I thought it wasn’t that urgent.",
+                    "de": "Ja, ich hatte es zugesagt. Ich dachte, es sei nicht so dringend."
+                  },
+                  "note": {
+                    "en": "S’engager à quelque chose becomes s’y engager with the pronoun.",
+                    "fr": "S’engager à quelque chose devient s’y engager avec le pronom.",
+                    "de": "S’engager à quelque chose wird mit dem Pronomen zu s’y engager."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "responsable",
+                  "text": "Cela a eu pour effet de fausser les prévisions présentées à la direction.",
+                  "translation": {
+                    "en": "This had the effect of distorting the forecasts presented to senior management.",
+                    "de": "Das hatte zur Folge, dass die der Geschäftsleitung vorgelegten Prognosen verfälscht waren."
+                  },
+                  "note": {
+                    "en": "The subject is cela, not vous: she talks about the effect, not the person.",
+                    "fr": "Le sujet est cela, et non vous : elle parle de l’effet, pas de la personne.",
+                    "de": "Das Subjekt ist cela, nicht vous: Es geht um die Folge, nicht um die Person."
+                  },
+                  "expressionIds": ["pour-effet"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "collaborateur",
+                  "text": "Je n’en avais pas mesuré les conséquences. J’en suis désolé.",
+                  "translation": {
+                    "en": "I hadn’t realised what the consequences would be. I’m sorry about that.",
+                    "de": "Die Folgen waren mir nicht bewusst. Das tut mir leid."
+                  },
+                  "note": {
+                    "en": "Mesurer les conséquences: to realise how serious the effects are.",
+                    "fr": "Mesurer les conséquences : se rendre compte de leur importance.",
+                    "de": "Mesurer les conséquences: sich der Tragweite bewusst sein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "responsable",
+                  "text": "Je ne cherche pas à vous piéger. Qu’est-ce qui s’est passé ?",
+                  "translation": {
+                    "en": "I’m not trying to catch you out. What happened?",
+                    "de": "Ich will Ihnen keine Falle stellen. Was ist passiert?"
+                  },
+                  "note": {
+                    "en": "She reassures him, then asks an open question.",
+                    "fr": "Elle le rassure, puis pose une question ouverte.",
+                    "de": "Sie beruhigt ihn und stellt dann eine offene Frage."
+                  },
+                  "expressionIds": ["sest-passe"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "collaborateur",
+                  "text": "J’ai repris les dossiers de Nadia en plus des miens, et je n’ai pas osé vous le dire.",
+                  "translation": {
+                    "en": "I took over Nadia’s files on top of my own, and I didn’t dare tell you.",
+                    "de": "Ich habe zusätzlich zu meinen eigenen auch Nadias Akten übernommen und mich nicht getraut, es Ihnen zu sagen."
+                  },
+                  "note": {
+                    "en": "The open question brings out the real cause.",
+                    "fr": "La question ouverte fait apparaître la vraie cause.",
+                    "de": "Die offene Frage bringt die wahre Ursache ans Licht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "responsable",
+                  "text": "J’entends bien que votre charge a augmenté, mais il fallait m’en parler. De quoi auriez-vous besoin pour tenir ce rythme ?",
+                  "translation": {
+                    "en": "I do understand that your workload has increased, but you should have talked to me about it. What would you need in order to keep up this pace?",
+                    "de": "Ich verstehe durchaus, dass Ihre Arbeitslast gestiegen ist, aber Sie hätten mit mir darüber sprechen müssen. Was bräuchten Sie, um dieses Tempo zu halten?"
+                  },
+                  "note": {
+                    "en": "She acknowledges the reason, restates the rule, then looks for a solution.",
+                    "fr": "Elle reconnaît la raison, rappelle la règle, puis cherche une solution.",
+                    "de": "Sie erkennt den Grund an, erinnert an die Regel und sucht dann eine Lösung."
+                  },
+                  "expressionIds": ["jentends-bien", "besoin-pour"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "collaborateur",
+                  "text": "Si quelqu’un reprenait deux dossiers, j’y arriverais sans problème.",
+                  "translation": {
+                    "en": "If someone took over two files, I’d manage without any problem.",
+                    "de": "Wenn jemand zwei Akten übernehmen würde, würde ich es problemlos schaffen."
+                  },
+                  "note": {
+                    "en": "He suggests a solution himself, which makes him more likely to stick to it.",
+                    "fr": "Il propose lui-même une solution : il aura plus de chances de s’y tenir.",
+                    "de": "Er schlägt selbst eine Lösung vor und wird sich so eher daran halten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "responsable",
+                  "text": "Entendu. Mettons-nous d’accord sur un point d’étape tous les lundis.",
+                  "translation": {
+                    "en": "All right. Let’s agree on a progress review every Monday.",
+                    "de": "In Ordnung. Einigen wir uns auf eine Zwischenbesprechung jeden Montag."
+                  },
+                  "note": {
+                    "en": "The next step is concrete and has a date.",
+                    "fr": "La suite est concrète et datée.",
+                    "de": "Der nächste Schritt ist konkret und terminiert."
+                  },
+                  "expressionIds": ["mettons-nous"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "collaborateur",
+                  "text": "Ça me convient. Vous aurez le tableau à jour dès ce vendredi.",
+                  "translation": {
+                    "en": "That suits me. You’ll have the updated dashboard by this Friday.",
+                    "de": "Das passt mir. Sie bekommen das aktualisierte Dashboard schon diesen Freitag."
+                  },
+                  "note": {
+                    "en": "He renews his commitment with a date.",
+                    "fr": "Il renouvelle son engagement en donnant une date.",
+                    "de": "Er erneuert seine Zusage und nennt ein Datum."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "responsable",
+                  "text": "Parfait. Je compte sur vous pour me prévenir au moindre contretemps.",
+                  "translation": {
+                    "en": "Perfect. I’m counting on you to let me know about the slightest hitch.",
+                    "de": "Sehr gut. Ich verlasse mich darauf, dass Sie mir beim kleinsten Hindernis Bescheid geben."
+                  },
+                  "note": {
+                    "en": "She ends with trust and a clear expectation.",
+                    "fr": "Elle conclut par la confiance et une attente claire.",
+                    "de": "Sie schließt mit Vertrauen und einer klaren Erwartung."
+                  },
+                  "expressionIds": ["compte-sur-vous"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "collaborateur",
+                  "text": "C’est promis. Merci de m’avoir écouté.",
+                  "translation": {
+                    "en": "I promise. Thank you for listening to me.",
+                    "de": "Versprochen. Danke, dass Sie mir zugehört haben."
+                  },
+                  "note": {
+                    "en": "He leaves without feeling attacked.",
+                    "fr": "Il repart sans s’être senti attaqué.",
+                    "de": "Er geht, ohne sich angegriffen zu fühlen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "jai-constate",
+                  "answerExplanation": {
+                    "en": "Constater: to observe a fact.",
+                    "fr": "Constater : observer un fait.",
+                    "de": "Constater: eine Tatsache feststellen."
+                  }
+                },
+                {
+                  "id": "etions-convenus",
+                  "answerExplanation": {
+                    "en": "Convenir que: to agree that something will be done.",
+                    "fr": "Convenir que : décider ensemble qu’une chose sera faite.",
+                    "de": "Convenir que: gemeinsam vereinbaren, dass etwas geschieht."
+                  }
+                },
+                {
+                  "id": "pour-effet",
+                  "answerExplanation": {
+                    "en": "Avoir pour effet de + infinitive: to result in something.",
+                    "fr": "Avoir pour effet de + infinitif : produire un résultat.",
+                    "de": "Avoir pour effet de + Infinitiv: etwas zur Folge haben."
+                  }
+                },
+                {
+                  "id": "sest-passe",
+                  "answerExplanation": {
+                    "en": "Se passer: to happen. An open question about the causes.",
+                    "fr": "Se passer : arriver, se produire. Une question ouverte sur les causes.",
+                    "de": "Se passer: geschehen. Eine offene Frage nach den Ursachen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "jentends-bien",
+                  "answerExplanation": {
+                    "en": "Here entendre means to take in what the other person says.",
+                    "fr": "Ici, entendre signifie prendre en compte ce que dit l’autre.",
+                    "de": "Hier bedeutet entendre, das Gesagte ernst zu nehmen."
+                  }
+                },
+                {
+                  "id": "besoin-pour",
+                  "answerExplanation": {
+                    "en": "Avoir besoin de: the question therefore begins with de quoi.",
+                    "fr": "Avoir besoin de : la question commence donc par de quoi.",
+                    "de": "Avoir besoin de: Deshalb beginnt die Frage mit de quoi."
+                  }
+                },
+                {
+                  "id": "mettons-nous",
+                  "answerExplanation": {
+                    "en": "Se mettre d’accord sur: to reach an agreement on something.",
+                    "fr": "Se mettre d’accord sur : parvenir à un accord à propos d’une chose.",
+                    "de": "Se mettre d’accord sur: sich auf etwas einigen."
+                  }
+                },
+                {
+                  "id": "compte-sur-vous",
+                  "answerExplanation": {
+                    "en": "Compter sur quelqu’un: to rely on someone.",
+                    "fr": "Compter sur quelqu’un : lui faire confiance pour agir.",
+                    "de": "Compter sur quelqu’un: sich auf jemanden verlassen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "echeance",
+                  "answerExplanation": {
+                    "en": "Une échéance: the date by which something must be done.",
+                    "fr": "Une échéance : la date à laquelle une chose doit être faite.",
+                    "de": "Une échéance: der Zeitpunkt, bis zu dem etwas erledigt sein muss."
+                  }
+                },
+                {
+                  "id": "contretemps",
+                  "answerExplanation": {
+                    "en": "Un contretemps: an unexpected event that upsets a plan.",
+                    "fr": "Un contretemps : un événement imprévu qui dérange un projet.",
+                    "de": "Un contretemps: ein unerwartetes Ereignis, das einen Plan stört."
+                  }
+                },
+                {
+                  "id": "point-detape",
+                  "answerExplanation": {
+                    "en": "Un point d’étape: a short meeting on how work is progressing.",
+                    "fr": "Un point d’étape : un court échange sur l’avancement d’un travail.",
+                    "de": "Un point d’étape: ein kurzes Gespräch über den Stand einer Arbeit."
+                  }
+                },
+                {
+                  "id": "braquer",
+                  "answerExplanation": {
+                    "en": "Braquer quelqu’un: to make someone defensive and hostile.",
+                    "fr": "Braquer quelqu’un : provoquer son hostilité.",
+                    "de": "Braquer quelqu’un: jemanden in Abwehrhaltung bringen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["echeance", "contretemps", "point-detape"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "jai-constate",
+              "context": { "roleId": "collaborateur", "text": "Vous vouliez me parler ?" },
+              "roleId": "responsable",
+              "before": "Oui.",
+              "after": "vos deux derniers comptes rendus étaient incomplets.",
+              "choiceExpressionIds": [
+                "compte-sur-vous",
+                "jai-constate",
+                "mettons-nous",
+                "besoin-pour"
+              ],
+              "answerExplanation": {
+                "en": "She states a fact in a full clause, so she needs que.",
+                "fr": "Elle énonce un fait dans une proposition complète : il faut que.",
+                "de": "Sie nennt eine Tatsache in einem ganzen Satz, also braucht sie que."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "etions-convenus",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je vous ai envoyé le devis ce matin."
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "vous me l’enverriez lundi dernier.",
+              "choiceExpressionIds": [
+                "jai-constate",
+                "pour-effet",
+                "etions-convenus",
+                "compte-sur-vous"
+              ],
+              "answerExplanation": {
+                "en": "The conditional enverriez recalls what had been agreed.",
+                "fr": "Le conditionnel enverriez rappelle ce qui avait été décidé.",
+                "de": "Das Conditionnel enverriez erinnert an das, was vereinbart war."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "pour-effet",
+              "context": { "roleId": "collaborateur", "text": "Ce n’était qu’un jour de retard." },
+              "roleId": "responsable",
+              "before": "Un jour, certes.",
+              "after": "bloquer toute l’équipe.",
+              "choiceExpressionIds": [
+                "pour-effet",
+                "jai-constate",
+                "mettons-nous",
+                "jentends-bien"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive bloquer follows de and states the effect.",
+                "fr": "L’infinitif bloquer suit de et exprime l’effet produit.",
+                "de": "Der Infinitiv bloquer folgt auf de und nennt die Folge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "sest-passe",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je sais, la présentation n’était pas prête pour la réunion."
+              },
+              "roleId": "responsable",
+              "before": "Cela ne vous ressemble pas.",
+              "after": "",
+              "choiceExpressionIds": [
+                "besoin-pour",
+                "compte-sur-vous",
+                "jai-constate",
+                "sest-passe"
+              ],
+              "answerExplanation": {
+                "en": "This is the one expression here that is a complete sentence. She asks for the cause.",
+                "fr": "C’est ici la seule expression qui forme une phrase complète. Elle demande la cause.",
+                "de": "Das ist hier der einzige Ausdruck, der einen vollständigen Satz bildet. Sie fragt nach der Ursache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "jentends-bien",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je suis seul sur ce dossier depuis un mois."
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "c’est lourd, mais j’aurais dû être informée plus tôt.",
+              "choiceExpressionIds": [
+                "etions-convenus",
+                "jentends-bien",
+                "pour-effet",
+                "mettons-nous"
+              ],
+              "answerExplanation": {
+                "en": "She acknowledges his difficulty, then qualifies it with mais.",
+                "fr": "Elle reconnaît sa difficulté, puis nuance avec mais.",
+                "de": "Sie erkennt seine Schwierigkeit an und schränkt dann mit mais ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "besoin-pour",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je n’arriverai jamais à tout finir seul."
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "respecter la prochaine échéance ?",
+              "choiceExpressionIds": ["mettons-nous", "pour-effet", "besoin-pour", "jai-constate"],
+              "answerExplanation": {
+                "en": "It is a question about the help he needs, followed by an infinitive.",
+                "fr": "C’est une question sur l’aide nécessaire, suivie d’un infinitif.",
+                "de": "Es ist eine Frage nach der nötigen Hilfe, gefolgt von einem Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "mettons-nous",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je peux vous rendre le dossier jeudi ou vendredi."
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "vendredi midi, sans faute.",
+              "choiceExpressionIds": [
+                "mettons-nous",
+                "jentends-bien",
+                "besoin-pour",
+                "etions-convenus"
+              ],
+              "answerExplanation": {
+                "en": "She settles on one date: sur is followed directly by it.",
+                "fr": "Elle fixe une date : sur est directement suivi de celle-ci.",
+                "de": "Sie legt einen Termin fest: Er folgt direkt auf sur."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "compte-sur-vous",
+              "context": { "roleId": "collaborateur", "text": "Cette fois, je tiendrai le délai." },
+              "roleId": "responsable",
+              "before": "Très bien.",
+              "after": "m’avertir dès qu’une difficulté se présente.",
+              "choiceExpressionIds": [
+                "jentends-bien",
+                "mettons-nous",
+                "jai-constate",
+                "compte-sur-vous"
+              ],
+              "answerExplanation": {
+                "en": "She states what she expects from him: pour + infinitive.",
+                "fr": "Elle dit ce qu’elle attend de lui : pour + infinitif.",
+                "de": "Sie sagt, was sie von ihm erwartet: pour + Infinitiv."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "jai-constate",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "constaté" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "deux factures" },
+                { "tokenId": "t5", "text": "n’avaient pas" },
+                { "tokenId": "t6", "text": "été réglées." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "J’ai constaté que, then the fact: subject + verb.",
+                "fr": "J’ai constaté que, puis le fait : sujet + verbe.",
+                "de": "J’ai constaté que, dann die Tatsache: Subjekt + Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "etions-convenus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "étions" },
+                { "tokenId": "t3", "text": "convenus" },
+                { "tokenId": "t4", "text": "que" },
+                { "tokenId": "t5", "text": "vous" },
+                { "tokenId": "t6", "text": "relanceriez" },
+                { "tokenId": "t7", "text": "le client." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The agreement comes first, then what was to be done, in the conditional.",
+                "fr": "D’abord l’accord, puis ce qui devait être fait, au conditionnel.",
+                "de": "Zuerst die Vereinbarung, dann das, was geschehen sollte, im Conditionnel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "pour-effet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Cela" },
+                { "tokenId": "t2", "text": "a eu" },
+                { "tokenId": "t3", "text": "pour effet" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "retarder" },
+                { "tokenId": "t6", "text": "la livraison." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Avoir pour effet de is followed by an infinitive and its object.",
+                "fr": "Avoir pour effet de est suivi d’un infinitif et de son complément.",
+                "de": "Auf avoir pour effet de folgen ein Infinitiv und sein Objekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "sest-passe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Racontez-moi :" },
+                { "tokenId": "t2", "text": "qu’est-ce qui" },
+                { "tokenId": "t3", "text": "s’est" },
+                { "tokenId": "t4", "text": "passé" },
+                { "tokenId": "t5", "text": "hier" },
+                { "tokenId": "t6", "text": "matin ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The invitation to speak comes first, then the open question.",
+                "fr": "D’abord l’invitation à parler, puis la question ouverte.",
+                "de": "Zuerst die Aufforderung zu erzählen, dann die offene Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "jentends-bien",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’entends bien" },
+                { "tokenId": "t2", "text": "que" },
+                { "tokenId": "t3", "text": "les délais" },
+                { "tokenId": "t4", "text": "étaient" },
+                { "tokenId": "t5", "text": "serrés." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "J’entends bien que introduces the reason you acknowledge.",
+                "fr": "J’entends bien que introduit la raison que tu reconnais.",
+                "de": "J’entends bien que leitet den Grund ein, den du anerkennst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "besoin-pour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "De quoi" },
+                { "tokenId": "t2", "text": "auriez-vous" },
+                { "tokenId": "t3", "text": "besoin" },
+                { "tokenId": "t4", "text": "pour" },
+                { "tokenId": "t5", "text": "avancer" },
+                { "tokenId": "t6", "text": "plus vite ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "De quoi opens the question, then comes the inversion auriez-vous.",
+                "fr": "De quoi ouvre la question, puis vient l’inversion auriez-vous.",
+                "de": "De quoi eröffnet die Frage, dann folgt die Inversion auriez-vous."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "mettons-nous",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mettons-nous" },
+                { "tokenId": "t2", "text": "d’accord" },
+                { "tokenId": "t3", "text": "sur" },
+                { "tokenId": "t4", "text": "une date" },
+                { "tokenId": "t5", "text": "de remise." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Se mettre d’accord sur is followed by what you agree on.",
+                "fr": "Se mettre d’accord sur est suivi de l’objet de l’accord.",
+                "de": "Auf se mettre d’accord sur folgt das, worauf man sich einigt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "compte-sur-vous",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "compte" },
+                { "tokenId": "t3", "text": "sur vous" },
+                { "tokenId": "t4", "text": "pour" },
+                { "tokenId": "t5", "text": "tenir" },
+                { "tokenId": "t6", "text": "ce délai." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Compter sur quelqu’un pour + infinitive.",
+                "fr": "Compter sur quelqu’un pour + infinitif.",
+                "de": "Compter sur quelqu’un pour + Infinitiv."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "jai-constate",
+              "context": { "roleId": "collaborateur", "text": "Vous m’avez demandé de passer ?" },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Parfait, vous êtes donc d’accord avec cette échéance."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Oui. J’ai constaté que trois clients n’avaient pas reçu de réponse."
+                },
+                { "optionId": "o3", "text": "Il vous faudrait combien de temps, alors ?" },
+                { "optionId": "o4", "text": "Je vous remercie de l’avoir terminé si vite." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She confirms and gives the reason for the meeting: a fact.",
+                "fr": "Elle confirme et donne la raison de l’entretien : un fait.",
+                "de": "Sie bestätigt und nennt den Grund für das Gespräch: eine Tatsache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "etions-convenus",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je ne savais pas que vous attendiez un compte rendu."
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Merci, je l’ai bien reçu hier soir." },
+                { "optionId": "o2", "text": "C’est noté, je vous le rédige pour demain." },
+                { "optionId": "o3", "text": "Tant mieux, vous l’avez donc rendu à temps." },
+                {
+                  "optionId": "o4",
+                  "text": "Pourtant, nous étions convenus que vous m’en enverriez un après chaque visite."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He says he didn’t know; she reminds him of the agreement.",
+                "fr": "Il dit qu’il ne savait pas ; elle lui rappelle l’accord.",
+                "de": "Er sagt, er habe es nicht gewusst; sie erinnert ihn an die Vereinbarung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "pour-effet",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Franchement, mon retard a-t-il vraiment gêné quelqu’un ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Oui. Cela a eu pour effet de décaler le travail de deux collègues."
+                },
+                { "optionId": "o2", "text": "Oui, vous étiez parfaitement à l’heure." },
+                { "optionId": "o3", "text": "Oui, vous pouvez partir plus tôt vendredi." },
+                { "optionId": "o4", "text": "Non, c’est moi qui ai réservé la salle." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He doubts the impact; she names a concrete effect.",
+                "fr": "Il doute des conséquences ; elle cite un effet concret.",
+                "de": "Er zweifelt an den Folgen; sie nennt eine konkrete Auswirkung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "sest-passe",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Le client n’a pas reçu sa commande, et c’est ma faute."
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Bravo, le client doit être ravi." },
+                { "optionId": "o2", "text": "Tant mieux, nous sommes donc dans les temps." },
+                {
+                  "optionId": "o3",
+                  "text": "Merci de votre franchise. Qu’est-ce qui s’est passé ?"
+                },
+                { "optionId": "o4", "text": "D’accord, je transmets vos félicitations à l’équipe." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She welcomes his honesty and asks for an explanation.",
+                "fr": "Elle salue sa franchise et l’invite à s’expliquer.",
+                "de": "Sie würdigt seine Offenheit und bittet um eine Erklärung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "jentends-bien",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "J’ai dû gérer deux urgences à la fois cette semaine-là."
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "C’est dommage que vous n’ayez rien eu à faire." },
+                {
+                  "optionId": "o2",
+                  "text": "J’entends bien que vous étiez sous pression, mais un simple message aurait suffi."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Puisque la semaine était calme, vous auriez pu avancer."
+                },
+                { "optionId": "o4", "text": "Je suis ravie que tout se soit déroulé sans imprévu." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She takes his two emergencies into account, then says what was missing.",
+                "fr": "Elle tient compte de ses deux urgences, puis dit ce qui a manqué.",
+                "de": "Sie berücksichtigt seine zwei Notfälle und sagt dann, was gefehlt hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "besoin-pour",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "À ce rythme, je ne pourrai pas finir avant la fin du mois."
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "De quoi auriez-vous besoin pour finir dans les temps ?"
+                },
+                { "optionId": "o2", "text": "Parfait, puisque vous avez déjà terminé." },
+                { "optionId": "o3", "text": "Alors, pourquoi avez-vous fini si tôt ?" },
+                { "optionId": "o4", "text": "Très bien, je confirme que tout est prêt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The work is not finished: she looks for a solution with him.",
+                "fr": "Le travail n’est pas fini : elle cherche une solution avec lui.",
+                "de": "Die Arbeit ist nicht fertig: Sie sucht mit ihm eine Lösung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "mettons-nous",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je voudrais que les règles soient plus claires à l’avenir."
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vous avez raison, gardons-les aussi floues que possible."
+                },
+                { "optionId": "o2", "text": "Moi non plus, je ne les ai pas lues." },
+                { "optionId": "o3", "text": "Dans ce cas, n’en reparlons plus jamais." },
+                {
+                  "optionId": "o4",
+                  "text": "Moi aussi. Mettons-nous d’accord sur une procédure simple."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She shares his wish and proposes a clear arrangement.",
+                "fr": "Elle partage son souhait et propose un cadre clair.",
+                "de": "Sie teilt seinen Wunsch und schlägt eine klare Regelung vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "compte-sur-vous",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "C’est entendu, vous aurez le dossier complet mercredi."
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Dommage, pourquoi refusez-vous de le terminer ?" },
+                { "optionId": "o2", "text": "Non, je ne l’ai pas encore commencé." },
+                {
+                  "optionId": "o3",
+                  "text": "Merci. Je compte sur vous pour respecter cette date."
+                },
+                { "optionId": "o4", "text": "Merci, je l’ai relu hier, il était complet." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He gives a date; she thanks him and confirms what she expects.",
+                "fr": "Il donne une date ; elle le remercie et confirme son attente.",
+                "de": "Er nennt einen Termin; sie dankt ihm und bekräftigt ihre Erwartung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-echeance",
+              "wordId": "echeance",
+              "prompt": { "en": "deadline (é…)", "de": "Frist (é…)" },
+              "accepted": { "answers": ["une échéance", "l’échéance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une échéance.",
+                "fr": "Nom féminin : une échéance.",
+                "de": "Feminines Nomen: une échéance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-contretemps",
+              "wordId": "contretemps",
+              "prompt": {
+                "en": "hitch, setback (contre…)",
+                "de": "unvorhergesehenes Hindernis (contre…)"
+              },
+              "accepted": { "answers": ["un contretemps", "le contretemps"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with -s in the singular too: un contretemps.",
+                "fr": "Nom masculin, avec un -s même au singulier : un contretemps.",
+                "de": "Maskulines Nomen, auch im Singular mit -s: un contretemps."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-point-detape",
+              "wordId": "point-detape",
+              "prompt": {
+                "en": "progress review (point d’é…)",
+                "de": "Zwischenbesprechung (point d’é…)"
+              },
+              "accepted": { "answers": ["un point d’étape", "le point d’étape"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like point: un point d’étape.",
+                "fr": "Nom masculin, comme point : un point d’étape.",
+                "de": "Maskulines Nomen, wie point: un point d’étape."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-braquer",
+              "wordId": "braquer",
+              "prompt": {
+                "en": "to antagonise (someone) (bra…)",
+                "de": "(jemanden) gegen sich aufbringen (bra…)"
+              },
+              "accepted": { "answers": ["braquer"] },
+              "answerExplanation": {
+                "en": "Braquer quelqu’un: to make someone defensive and hostile.",
+                "fr": "Braquer quelqu’un : provoquer son hostilité.",
+                "de": "Braquer quelqu’un: jemanden in Abwehrhaltung bringen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "etions-convenus",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je pensais pouvoir livrer la maquette sans vous la montrer."
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "étions" },
+                { "tokenId": "t3", "text": "convenus" },
+                { "tokenId": "t4", "text": "que" },
+                { "tokenId": "t5", "text": "je" },
+                { "tokenId": "t6", "text": "la validerais d’abord." },
+                { "tokenId": "t7", "text": "avions" },
+                { "tokenId": "t8", "text": "de" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Convenus, with -s, goes with étions; a full clause follows que, not de.",
+                "fr": "Convenus, avec -s, va avec étions ; une proposition complète suit que, et non de.",
+                "de": "Convenus mit -s gehört zu étions; ein ganzer Satz folgt auf que, nicht auf de."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "pour-effet",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Je n’ai répondu que deux jours plus tard. C’est si grave ?"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Cela" },
+                { "tokenId": "t2", "text": "a eu" },
+                { "tokenId": "t3", "text": "pour effet" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "paralyser" },
+                { "tokenId": "t6", "text": "tout le service." },
+                { "tokenId": "t7", "text": "paralysé" },
+                { "tokenId": "t8", "text": "que" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Avoir pour effet de is followed by the infinitive paralyser, not the participle.",
+                "fr": "Avoir pour effet de est suivi de l’infinitif paralyser, et non du participe.",
+                "de": "Auf avoir pour effet de folgt der Infinitiv paralyser, nicht das Partizip."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "jentends-bien",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "J’avais trois projets à mener de front."
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "J’entends bien" },
+                { "tokenId": "t2", "text": "que" },
+                { "tokenId": "t3", "text": "vous" },
+                { "tokenId": "t4", "text": "étiez" },
+                { "tokenId": "t5", "text": "débordé, mais il fallait" },
+                { "tokenId": "t6", "text": "me prévenir." },
+                { "tokenId": "t7", "text": "étaient" },
+                { "tokenId": "t8", "text": "dont" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "J’entends bien que + vous étiez: the verb agrees with vous.",
+                "fr": "J’entends bien que + vous étiez : le verbe s’accorde avec vous.",
+                "de": "J’entends bien que + vous étiez: Das Verb richtet sich nach vous."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "mettons-nous",
+              "context": {
+                "roleId": "collaborateur",
+                "text": "Pour la suite, je préférerais un cadre plus précis."
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Mettons-nous" },
+                { "tokenId": "t2", "text": "d’accord" },
+                { "tokenId": "t3", "text": "sur" },
+                { "tokenId": "t4", "text": "des objectifs hebdomadaires." },
+                { "tokenId": "t5", "text": "Mettons-vous" },
+                { "tokenId": "t6", "text": "à" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With mettons the reflexive pronoun is nous, and the preposition is sur.",
+                "fr": "Avec mettons, le pronom réfléchi est nous, et la préposition est sur.",
+                "de": "Zu mettons gehört das Reflexivpronomen nous, und die Präposition ist sur."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "responsable",
+                  "before": "Asseyez-vous, Julien.",
+                  "translation": {
+                    "en": "Take a seat, Julien. I’ve noticed that three complaints had gone unanswered.",
+                    "de": "Setzen Sie sich, Julien. Ich habe festgestellt, dass drei Beschwerden unbeantwortet geblieben waren."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "jai-constate",
+                    "accepted": { "answers": ["J’ai constaté que", "J’ai pu constater que"] },
+                    "answerExplanation": {
+                      "en": "She opens with a fact: J’ai constaté que.",
+                      "fr": "Elle commence par un fait : J’ai constaté que.",
+                      "de": "Sie beginnt mit einer Tatsache: J’ai constaté que."
+                    }
+                  },
+                  "after": "trois réclamations étaient restées sans réponse. (constater, passé composé)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "collaborateur",
+                  "before": "Oui, je les ai vues trop tard.",
+                  "translation": {
+                    "en": "Yes, I saw them too late.",
+                    "de": "Ja, ich habe sie zu spät gesehen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "responsable",
+                  "before": "Cela ne vous arrive pas, d’habitude.",
+                  "translation": {
+                    "en": "That doesn’t usually happen to you. What happened?",
+                    "de": "Das passiert Ihnen sonst nicht. Was ist passiert?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "sest-passe",
+                    "accepted": {
+                      "answers": [
+                        "Qu’est-ce qui s’est passé",
+                        "Que s’est-il passé",
+                        "Qu’est-ce qu’il s’est passé"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "An open question about the cause: Qu’est-ce qui s’est passé ? Que s’est-il passé ? is more formal.",
+                      "fr": "Une question ouverte sur la cause : Qu’est-ce qui s’est passé ? Que s’est-il passé ? est plus soutenu.",
+                      "de": "Eine offene Frage nach der Ursache: Qu’est-ce qui s’est passé ? Que s’est-il passé ? ist förmlicher."
+                    }
+                  },
+                  "after": "? (se passer)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "collaborateur",
+                  "before": "Le logiciel ne m’envoyait plus d’alertes, et je ne l’ai signalé à personne.",
+                  "translation": {
+                    "en": "The software had stopped sending me alerts, and I didn’t report it to anyone.",
+                    "de": "Die Software schickte mir keine Benachrichtigungen mehr, und ich habe es niemandem gemeldet."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "responsable",
+                  "before": "",
+                  "translation": {
+                    "en": "I do understand that it was a technical problem, but the customers were waiting.",
+                    "de": "Ich verstehe durchaus, dass es ein technisches Problem war, aber die Kunden warteten."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "jentends-bien",
+                    "accepted": { "answers": ["J’entends bien que"] },
+                    "answerExplanation": {
+                      "en": "She acknowledges the reason before mais: J’entends bien que.",
+                      "fr": "Elle reconnaît la raison avant mais : J’entends bien que.",
+                      "de": "Sie erkennt vor mais den Grund an: J’entends bien que."
+                    }
+                  },
+                  "after": "c’était un problème technique, mais les clients attendaient. (entendre au présent, bien)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "collaborateur",
+                  "before": "Vous avez raison. J’aurais dû vérifier moi-même.",
+                  "translation": {
+                    "en": "You’re right. I should have checked myself.",
+                    "de": "Sie haben recht. Ich hätte selbst nachsehen müssen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "responsable",
+                  "before": "Regardons la suite.",
+                  "translation": {
+                    "en": "Let’s look ahead. What would you need in order to reply within two days?",
+                    "de": "Schauen wir nach vorn. Was bräuchten Sie, um innerhalb von zwei Tagen zu antworten?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "besoin-pour",
+                    "accepted": {
+                      "answers": [
+                        "De quoi auriez-vous besoin pour",
+                        "De quoi est-ce que vous auriez besoin pour",
+                        "Vous auriez besoin de quoi pour",
+                        "De quoi vous auriez besoin pour",
+                        "De quoi auriez-vous besoin afin de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Avoir besoin de gives de quoi: De quoi auriez-vous besoin pour + infinitive.",
+                      "fr": "Avoir besoin de donne de quoi : De quoi auriez-vous besoin pour + infinitif.",
+                      "de": "Aus avoir besoin de wird de quoi: De quoi auriez-vous besoin pour + Infinitiv."
+                    }
+                  },
+                  "after": "répondre sous deux jours ? (avoir besoin, conditionnel)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "collaborateur",
+                  "before": "D’une alerte qui fonctionne, et d’un collègue pour me relayer.",
+                  "translation": {
+                    "en": "An alert that works, and a colleague to take over from me.",
+                    "de": "Eine funktionierende Benachrichtigung und einen Kollegen, der mich ablöst."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "responsable",
+                  "before": "C’est d’accord.",
+                  "translation": {
+                    "en": "Agreed. I’m counting on you to report any new fault to me.",
+                    "de": "Einverstanden. Ich verlasse mich darauf, dass Sie mir jede neue Störung melden."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "compte-sur-vous",
+                    "accepted": { "answers": ["Je compte sur vous pour"] },
+                    "answerExplanation": {
+                      "en": "She ends with a clear expectation: Je compte sur vous pour + infinitive.",
+                      "fr": "Elle conclut par une attente claire : Je compte sur vous pour + infinitif.",
+                      "de": "Sie schließt mit einer klaren Erwartung: Je compte sur vous pour + Infinitiv."
+                    }
+                  },
+                  "after": "me signaler toute nouvelle panne. (compter)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "collaborateur",
+                  "before": "Bien sûr. Vous serez la première informée.",
+                  "translation": {
+                    "en": "Of course. You’ll be the first to know.",
+                    "de": "Natürlich. Sie erfahren es als Erste."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

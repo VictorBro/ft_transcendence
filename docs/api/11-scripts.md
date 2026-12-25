@@ -350,7 +350,7 @@ sequenceDiagram
 
 ### 5.3 [prompt.ts](../../apps/api/scripts/lessons/prompt.ts): what the model reads
 
-**Exports**: `PROMPT_VERSION` (`'author-4'`, recorded in each file's provenance),
+**Exports**: `PROMPT_VERSION` (`'author-6'`, recorded in each file's provenance),
 `systemPrompt(kind)`, `lessonPrompt(request)`, `issuesPrompt(issues, editProblems)`.
 
 The **system prompt** is the same for every lesson of a kind, so the provider can cache it.

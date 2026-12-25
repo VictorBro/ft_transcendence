@@ -1,0 +1,1671 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-returning-a-faulty-item",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Rapporter un article au magasin",
+  "objective": {
+    "en": "Return a faulty item to a shop, explain what is wrong and ask for an exchange or a refund.",
+    "fr": "Rapporter un article défectueux au magasin, expliquer ce qui ne va pas et demander un échange ou un remboursement.",
+    "de": "Einen defekten Artikel ins Geschäft zurückbringen, das Problem erklären und um Umtausch oder Erstattung bitten."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:39:37.871Z",
+    "inputHashes": {
+      "outline": "f1678a3fe42cc512fa2c49d514ec3de6ac3c3eb109c74751da217e4bd11fdd82",
+      "brief": "625d0c77a2a83e485437bc95ef98bbb0017586250850fbebf94a9ad8ec4d37e1"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["ticket-de-caisse", "defaut", "rayure", "garantie", "remboursement"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "je-voudrais-rapporter",
+                "quel-est-le-probleme",
+                "il-ne-marche-plus",
+                "il-manque",
+                "vous-avez-le-ticket",
+                "je-peux-lechanger",
+                "vous-pouvez-me-rembourser"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "vendeur",
+                  "text": "Bonjour, madame. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Hello, madam. Can I help you?",
+                    "de": "Guten Tag. Kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "A common way for a shop assistant to greet a customer.",
+                    "fr": "Une façon courante d’accueillir une cliente.",
+                    "de": "So begrüßt ein Verkäufer häufig eine Kundin."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "cliente",
+                  "text": "Bonjour. Je voudrais rapporter ce casque, s’il vous plaît.",
+                  "translation": {
+                    "en": "Hello. I would like to return these headphones, please.",
+                    "de": "Guten Tag. Ich möchte diesen Kopfhörer zurückgeben, bitte."
+                  },
+                  "note": {
+                    "en": "Un casque (audio) is singular in French.",
+                    "fr": "Ici, un casque sert à écouter de la musique.",
+                    "de": "Un casque ist hier ein Kopfhörer, kein Helm."
+                  },
+                  "expressionIds": ["je-voudrais-rapporter"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "vendeur",
+                  "text": "D’accord. Quel est le problème ?",
+                  "translation": {
+                    "en": "All right. What is the problem?",
+                    "de": "In Ordnung. Was ist das Problem?"
+                  },
+                  "note": {
+                    "en": "He asks what is wrong with the item.",
+                    "fr": "Il demande ce qui ne va pas avec l’article.",
+                    "de": "Er fragt, was mit dem Artikel nicht stimmt."
+                  },
+                  "expressionIds": ["quel-est-le-probleme"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "cliente",
+                  "text": "Il ne marche plus. Je l’ai acheté samedi dernier.",
+                  "translation": {
+                    "en": "They don’t work any more. I bought them last Saturday.",
+                    "de": "Er funktioniert nicht mehr. Ich habe ihn letzten Samstag gekauft."
+                  },
+                  "note": {
+                    "en": "Il and l’ both replace le casque.",
+                    "fr": "Il et l’ remplacent tous les deux le casque.",
+                    "de": "Il und l’ stehen beide für le casque."
+                  },
+                  "expressionIds": ["il-ne-marche-plus"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "vendeur",
+                  "text": "Ah, je suis désolé. Il y a un autre défaut ?",
+                  "translation": {
+                    "en": "Oh, I’m sorry. Is there another fault?",
+                    "de": "Oh, das tut mir leid. Gibt es noch einen Mangel?"
+                  },
+                  "note": {
+                    "en": "Un défaut is something wrong with a product.",
+                    "fr": "Un défaut, c’est quelque chose qui ne va pas sur un produit.",
+                    "de": "Un défaut ist ein Mangel an einem Produkt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "cliente",
+                  "text": "Oui, il manque un câble dans la boîte.",
+                  "translation": {
+                    "en": "Yes, a cable is missing from the box.",
+                    "de": "Ja, in der Schachtel fehlt ein Kabel."
+                  },
+                  "note": {
+                    "en": "Il manque + the thing that is not there.",
+                    "fr": "Il manque + la chose qui n’est pas là.",
+                    "de": "Il manque + die Sache, die fehlt."
+                  },
+                  "expressionIds": ["il-manque"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "vendeur",
+                  "text": "Je vois. Vous avez le ticket de caisse ?",
+                  "translation": {
+                    "en": "I see. Do you have the receipt?",
+                    "de": "Ich verstehe. Haben Sie den Kassenbon?"
+                  },
+                  "note": {
+                    "en": "Keep your receipt: shops often ask for it.",
+                    "fr": "Garde ton ticket : les magasins le demandent souvent.",
+                    "de": "Heb den Kassenbon auf: Geschäfte fragen oft danach."
+                  },
+                  "expressionIds": ["vous-avez-le-ticket"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "cliente",
+                  "text": "Oui, le voilà. Je peux l’échanger ?",
+                  "translation": {
+                    "en": "Yes, here it is. Can I exchange them?",
+                    "de": "Ja, hier ist er. Kann ich ihn umtauschen?"
+                  },
+                  "note": {
+                    "en": "Le is the receipt; l’ is the headphones.",
+                    "fr": "Le, c’est le ticket ; l’, c’est le casque.",
+                    "de": "Le ist der Kassenbon, l’ ist der Kopfhörer."
+                  },
+                  "expressionIds": ["je-peux-lechanger"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "vendeur",
+                  "text": "Un instant… Non, désolé, nous n’avons plus ce modèle.",
+                  "translation": {
+                    "en": "One moment… No, sorry, we don’t have this model any more.",
+                    "de": "Einen Moment… Nein, tut mir leid, wir haben dieses Modell nicht mehr."
+                  },
+                  "note": {
+                    "en": "An exchange is not possible: the item is out of stock.",
+                    "fr": "L’échange n’est pas possible : l’article est en rupture de stock.",
+                    "de": "Ein Umtausch ist nicht möglich: Der Artikel ist ausverkauft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "cliente",
+                  "text": "Dommage ! Vous pouvez me rembourser ?",
+                  "translation": {
+                    "en": "That’s a pity! Can you give me a refund?",
+                    "de": "Schade! Können Sie mir das Geld zurückgeben?"
+                  },
+                  "note": {
+                    "en": "She asks for her money back.",
+                    "fr": "Elle demande son argent.",
+                    "de": "Sie möchte ihr Geld zurück."
+                  },
+                  "expressionIds": ["vous-pouvez-me-rembourser"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "vendeur",
+                  "text": "Bien sûr. Le remboursement arrivera sur votre compte dans trois jours.",
+                  "translation": {
+                    "en": "Of course. The refund will reach your account in three days.",
+                    "de": "Natürlich. Die Rückerstattung ist in drei Tagen auf Ihrem Konto."
+                  },
+                  "note": {
+                    "en": "Le remboursement is the money that you get back.",
+                    "fr": "Le remboursement, c’est l’argent qu’on te rend.",
+                    "de": "Le remboursement ist das Geld, das du zurückbekommst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "cliente",
+                  "text": "Très bien, merci. Au revoir, monsieur !",
+                  "translation": {
+                    "en": "Very good, thank you. Goodbye!",
+                    "de": "Sehr gut, danke. Auf Wiedersehen!"
+                  },
+                  "note": {
+                    "en": "She thanks him and says goodbye politely.",
+                    "fr": "Elle remercie et dit au revoir poliment.",
+                    "de": "Sie bedankt und verabschiedet sich höflich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-voudrais-rapporter",
+                  "answerExplanation": {
+                    "en": "Rapporter means to take something back to the shop.",
+                    "fr": "Rapporter, c’est rendre quelque chose au magasin.",
+                    "de": "Rapporter heißt, etwas ins Geschäft zurückzubringen."
+                  }
+                },
+                {
+                  "id": "quel-est-le-probleme",
+                  "answerExplanation": {
+                    "en": "The shop assistant asks what is wrong.",
+                    "fr": "Le vendeur demande ce qui ne va pas.",
+                    "de": "Der Verkäufer fragt, was nicht stimmt."
+                  }
+                },
+                {
+                  "id": "il-ne-marche-plus",
+                  "answerExplanation": {
+                    "en": "Ne… plus: it worked before, but not now.",
+                    "fr": "Ne… plus : avant, il marchait, mais pas maintenant.",
+                    "de": "Ne… plus: Vorher hat er funktioniert, jetzt nicht mehr."
+                  }
+                },
+                {
+                  "id": "il-manque",
+                  "answerExplanation": {
+                    "en": "Il manque + what is not there.",
+                    "fr": "Il manque + ce qui n’est pas là.",
+                    "de": "Il manque + das, was fehlt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "vous-avez-le-ticket",
+                  "answerExplanation": {
+                    "en": "Le ticket de caisse proves that you bought the item.",
+                    "fr": "Le ticket de caisse prouve que tu as acheté l’article.",
+                    "de": "Le ticket de caisse beweist, dass du den Artikel gekauft hast."
+                  }
+                },
+                {
+                  "id": "je-peux-lechanger",
+                  "answerExplanation": {
+                    "en": "Échanger: you give the item back and get another one.",
+                    "fr": "Échanger : tu rends l’article et tu en reçois un autre.",
+                    "de": "Échanger: Du gibst den Artikel zurück und bekommst einen anderen."
+                  }
+                },
+                {
+                  "id": "vous-pouvez-me-rembourser",
+                  "answerExplanation": {
+                    "en": "Rembourser: the shop gives you your money back.",
+                    "fr": "Rembourser : le magasin te rend ton argent.",
+                    "de": "Rembourser: Das Geschäft gibt dir dein Geld zurück."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "ticket-de-caisse",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un ticket de caisse.",
+                    "fr": "Nom masculin : un ticket de caisse.",
+                    "de": "Maskulines Nomen: un ticket de caisse."
+                  }
+                },
+                {
+                  "id": "defaut",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un défaut.",
+                    "fr": "Nom masculin : un défaut.",
+                    "de": "Maskulines Nomen: un défaut."
+                  }
+                },
+                {
+                  "id": "rayure",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une rayure.",
+                    "fr": "Nom féminin : une rayure.",
+                    "de": "Feminines Nomen: une rayure."
+                  }
+                },
+                {
+                  "id": "garantie",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une garantie.",
+                    "fr": "Nom féminin : une garantie.",
+                    "de": "Feminines Nomen: une garantie."
+                  }
+                },
+                {
+                  "id": "remboursement",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un remboursement.",
+                    "fr": "Nom masculin : un remboursement.",
+                    "de": "Maskulines Nomen: un remboursement."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["ticket-de-caisse", "defaut", "rayure", "garantie", "remboursement"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "je-voudrais-rapporter",
+              "context": { "roleId": "vendeur", "text": "Bonjour, madame. Je peux vous aider ?" },
+              "roleId": "cliente",
+              "before": "Oui.",
+              "after": "ce réveil, s’il vous plaît.",
+              "choiceExpressionIds": [
+                "quel-est-le-probleme",
+                "je-voudrais-rapporter",
+                "il-ne-marche-plus",
+                "je-peux-lechanger"
+              ],
+              "answerExplanation": {
+                "en": "Je voudrais rapporter is followed by the item: ce réveil.",
+                "fr": "Après Je voudrais rapporter, on nomme l’article : ce réveil.",
+                "de": "Nach Je voudrais rapporter nennt man den Artikel: ce réveil."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "quel-est-le-probleme",
+              "context": { "roleId": "cliente", "text": "Bonjour. Je veux rapporter cette lampe." },
+              "roleId": "vendeur",
+              "before": "D’accord, madame.",
+              "after": "",
+              "choiceExpressionIds": [
+                "je-voudrais-rapporter",
+                "vous-pouvez-me-rembourser",
+                "quel-est-le-probleme",
+                "je-peux-lechanger"
+              ],
+              "answerExplanation": {
+                "en": "The shop assistant asks what is wrong; the other expressions are the customer’s.",
+                "fr": "Le vendeur demande ce qui ne va pas ; les autres expressions sont pour la cliente.",
+                "de": "Der Verkäufer fragt, was nicht stimmt; die anderen Ausdrücke gehören zur Kundin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "il-ne-marche-plus",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Quel est le problème avec ce téléphone ?"
+              },
+              "roleId": "cliente",
+              "before": "Je l’ai acheté lundi.",
+              "after": "",
+              "choiceExpressionIds": [
+                "il-ne-marche-plus",
+                "vous-avez-le-ticket",
+                "quel-est-le-probleme",
+                "je-voudrais-rapporter"
+              ],
+              "answerExplanation": {
+                "en": "She explains the problem: the phone has stopped working.",
+                "fr": "Elle explique le problème : le téléphone est en panne.",
+                "de": "Sie erklärt das Problem: Das Telefon ist kaputt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "il-manque",
+              "context": { "roleId": "vendeur", "text": "Il y a un problème avec ce jeu ?" },
+              "roleId": "cliente",
+              "before": "Oui.",
+              "after": "deux cartes dans la boîte.",
+              "choiceExpressionIds": [
+                "il-ne-marche-plus",
+                "je-peux-lechanger",
+                "vous-pouvez-me-rembourser",
+                "il-manque"
+              ],
+              "answerExplanation": {
+                "en": "Two cards are not in the box: Il manque + deux cartes.",
+                "fr": "Deux cartes ne sont pas dans la boîte : Il manque + deux cartes.",
+                "de": "Zwei Karten sind nicht in der Schachtel: Il manque + deux cartes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "vous-avez-le-ticket",
+              "context": {
+                "roleId": "cliente",
+                "text": "Je voudrais un remboursement pour ce casque, s’il vous plaît."
+              },
+              "roleId": "vendeur",
+              "before": "Bien sûr.",
+              "after": "",
+              "choiceExpressionIds": [
+                "je-voudrais-rapporter",
+                "vous-avez-le-ticket",
+                "je-peux-lechanger",
+                "vous-pouvez-me-rembourser"
+              ],
+              "answerExplanation": {
+                "en": "Before the refund, the shop assistant asks for the receipt.",
+                "fr": "Avant le remboursement, le vendeur demande le ticket de caisse.",
+                "de": "Vor der Rückerstattung fragt der Verkäufer nach dem Kassenbon."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "je-peux-lechanger",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Il y a un problème avec ce pull, madame ?"
+              },
+              "roleId": "cliente",
+              "before": "Oui, il est trop grand.",
+              "after": "Je voudrais une taille plus petite.",
+              "choiceExpressionIds": [
+                "il-ne-marche-plus",
+                "quel-est-le-probleme",
+                "je-peux-lechanger",
+                "vous-avez-le-ticket"
+              ],
+              "answerExplanation": {
+                "en": "She wants another size, so she asks for an exchange.",
+                "fr": "Elle veut une autre taille, donc elle demande un échange.",
+                "de": "Sie möchte eine andere Größe, also bittet sie um einen Umtausch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "vous-pouvez-me-rembourser",
+              "context": { "roleId": "vendeur", "text": "Désolé, nous n’avons plus ce modèle." },
+              "roleId": "cliente",
+              "before": "Alors, je ne veux pas d’échange.",
+              "after": "",
+              "choiceExpressionIds": [
+                "vous-pouvez-me-rembourser",
+                "je-peux-lechanger",
+                "quel-est-le-probleme",
+                "vous-avez-le-ticket"
+              ],
+              "answerExplanation": {
+                "en": "She does not want an exchange: she asks for her money back.",
+                "fr": "Elle ne veut pas d’échange : elle demande son argent.",
+                "de": "Sie möchte keinen Umtausch: Sie bittet um ihr Geld."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "je-voudrais-rapporter",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "voudrais" },
+                { "tokenId": "t3", "text": "rapporter" },
+                { "tokenId": "t4", "text": "cette" },
+                { "tokenId": "t5", "text": "montre." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Je voudrais + infinitive + the item.",
+                "fr": "Je voudrais + infinitif + l’article.",
+                "de": "Je voudrais + Infinitiv + der Artikel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "quel-est-le-probleme",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bonjour," },
+                { "tokenId": "t2", "text": "madame." },
+                { "tokenId": "t3", "text": "Quel" },
+                { "tokenId": "t4", "text": "est" },
+                { "tokenId": "t5", "text": "le" },
+                { "tokenId": "t6", "text": "problème ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Greeting first, then quel + est + the noun.",
+                "fr": "D’abord la salutation, puis quel + est + le nom.",
+                "de": "Erst der Gruß, dann quel + est + das Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "il-ne-marche-plus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "ne" },
+                { "tokenId": "t3", "text": "marche" },
+                { "tokenId": "t4", "text": "plus" },
+                { "tokenId": "t5", "text": "depuis" },
+                { "tokenId": "t6", "text": "hier." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ne and plus stand around the verb: ne marche plus.",
+                "fr": "Ne et plus entourent le verbe : ne marche plus.",
+                "de": "Ne und plus umschließen das Verb: ne marche plus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "il-manque",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "manque" },
+                { "tokenId": "t3", "text": "une pièce" },
+                { "tokenId": "t4", "text": "dans" },
+                { "tokenId": "t5", "text": "la boîte." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Il manque + the missing thing + the place.",
+                "fr": "Il manque + la chose absente + le lieu.",
+                "de": "Il manque + die fehlende Sache + der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "vous-avez-le-ticket",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "avez" },
+                { "tokenId": "t3", "text": "le ticket" },
+                { "tokenId": "t4", "text": "de caisse" },
+                { "tokenId": "t5", "text": "avec vous ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In this spoken question, the subject comes before the verb: Vous avez…",
+                "fr": "Dans cette question orale, le sujet est devant le verbe : Vous avez…",
+                "de": "In dieser mündlichen Frage steht das Subjekt vor dem Verb: Vous avez…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "je-peux-lechanger",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il est" },
+                { "tokenId": "t2", "text": "trop petit." },
+                { "tokenId": "t3", "text": "Je" },
+                { "tokenId": "t4", "text": "peux" },
+                { "tokenId": "t5", "text": "l’échanger ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t3", "t4", "t5", "t1", "t2"]
+              ],
+              "answerExplanation": {
+                "en": "One sentence gives the problem, the other asks the question. L’ stands before the infinitive.",
+                "fr": "Une phrase dit le problème, l’autre pose la question. L’ se place devant l’infinitif.",
+                "de": "Ein Satz nennt das Problem, der andere stellt die Frage. L’ steht vor dem Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "vous-pouvez-me-rembourser",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "pouvez" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "rembourser" },
+                { "tokenId": "t5", "text": "aujourd’hui ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Me stands between pouvez and the infinitive.",
+                "fr": "Me se place entre pouvez et l’infinitif.",
+                "de": "Me steht zwischen pouvez und dem Infinitiv."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "je-voudrais-rapporter",
+              "context": { "roleId": "vendeur", "text": "Bonjour, madame. Je peux vous aider ?" },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Quel est le problème, madame ?" },
+                { "optionId": "o2", "text": "Oui, je voudrais rapporter ce téléphone." },
+                { "optionId": "o3", "text": "Vous avez le ticket de caisse ?" },
+                { "optionId": "o4", "text": "De rien, monsieur. Au revoir !" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He offers help: she says what she wants to do.",
+                "fr": "Il propose son aide : elle dit ce qu’elle veut faire.",
+                "de": "Er bietet Hilfe an: Sie sagt, was sie möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "quel-est-le-probleme",
+              "context": {
+                "roleId": "cliente",
+                "text": "Bonjour. Je voudrais rapporter ce téléphone."
+              },
+              "roleId": "vendeur",
+              "options": [
+                { "optionId": "o1", "text": "Il ne marche plus." },
+                { "optionId": "o2", "text": "Vous pouvez me rembourser ?" },
+                { "optionId": "o3", "text": "Merci, monsieur. Au revoir !" },
+                { "optionId": "o4", "text": "Très bien. Quel est le problème ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The shop assistant wants to know why she is returning the phone.",
+                "fr": "Le vendeur veut savoir pourquoi elle rapporte le téléphone.",
+                "de": "Der Verkäufer möchte wissen, warum sie das Telefon zurückbringt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "il-ne-marche-plus",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Pourquoi est-ce que vous rapportez ce réveil ?"
+              },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Parce qu’il ne marche plus." },
+                { "optionId": "o2", "text": "Oui, j’ai le ticket de caisse." },
+                { "optionId": "o3", "text": "Samedi dernier, à dix heures." },
+                { "optionId": "o4", "text": "Non, je paie par carte." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Pourquoi asks for a reason: the alarm clock has stopped working.",
+                "fr": "Pourquoi demande une raison : le réveil est en panne.",
+                "de": "Pourquoi fragt nach dem Grund: Der Wecker ist kaputt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "il-manque",
+              "context": { "roleId": "vendeur", "text": "La boîte est complète, madame ?" },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Oui, je voudrais payer en espèces." },
+                { "optionId": "o2", "text": "Oui, à samedi !" },
+                { "optionId": "o3", "text": "Non, il manque un câble." },
+                { "optionId": "o4", "text": "Non, il est trop grand pour moi." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The box is not complete: a cable is not there.",
+                "fr": "La boîte n’est pas complète : un câble n’est pas là.",
+                "de": "Die Schachtel ist nicht vollständig: Ein Kabel ist nicht da."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "vous-avez-le-ticket",
+              "context": { "roleId": "cliente", "text": "Je peux échanger ce pull ?" },
+              "roleId": "vendeur",
+              "options": [
+                { "optionId": "o1", "text": "Oui, vous pouvez me rembourser ?" },
+                { "optionId": "o2", "text": "Oui. Vous avez le ticket de caisse ?" },
+                { "optionId": "o3", "text": "Oui, je l’ai acheté ici." },
+                { "optionId": "o4", "text": "Merci, c’est très gentil." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The shop assistant agrees and asks for the receipt.",
+                "fr": "Le vendeur accepte et demande le ticket de caisse.",
+                "de": "Der Verkäufer ist einverstanden und fragt nach dem Kassenbon."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "je-peux-lechanger",
+              "context": { "roleId": "vendeur", "text": "Ce pull est trop petit pour vous ?" },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Oui. Je peux l’échanger ?" },
+                { "optionId": "o2", "text": "Oui, il manque un câble." },
+                { "optionId": "o3", "text": "Non, c’est fermé le lundi." },
+                { "optionId": "o4", "text": "Oui, vous désirez ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The jumper is too small, so she asks to exchange it.",
+                "fr": "Le pull est trop petit, donc elle demande un échange.",
+                "de": "Der Pullover ist zu klein, also möchte sie ihn umtauschen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "vous-pouvez-me-rembourser",
+              "context": { "roleId": "vendeur", "text": "Désolé, nous n’avons plus ce casque." },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Parfait, je prends les deux." },
+                { "optionId": "o2", "text": "Alors, quelle est votre taille ?" },
+                { "optionId": "o3", "text": "Oui, le voilà." },
+                { "optionId": "o4", "text": "Alors, vous pouvez me rembourser ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "No exchange is possible, so she asks for a refund.",
+                "fr": "L’échange n’est pas possible, donc elle demande un remboursement.",
+                "de": "Ein Umtausch ist nicht möglich, also bittet sie um eine Rückerstattung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ticket-de-caisse",
+              "wordId": "ticket-de-caisse",
+              "prompt": { "en": "receipt (from a shop)", "de": "Kassenbon" },
+              "accepted": {
+                "answers": ["un ticket de caisse", "un ticket", "un reçu", "un reçu de caisse"]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: un ticket de caisse.",
+                "fr": "Nom masculin : un ticket de caisse.",
+                "de": "Maskulines Nomen: un ticket de caisse."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-defaut",
+              "wordId": "defaut",
+              "prompt": { "en": "fault in a product (d…t)", "de": "Mangel an einem Produkt (d…t)" },
+              "accepted": { "answers": ["un défaut"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un défaut, with an accent aigu.",
+                "fr": "Nom masculin : un défaut, avec un accent aigu.",
+                "de": "Maskulines Nomen: un défaut, mit accent aigu."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rayure",
+              "wordId": "rayure",
+              "prompt": {
+                "en": "scratch on a screen (ray…)",
+                "de": "Kratzer auf einem Bildschirm (ray…)"
+              },
+              "accepted": { "answers": ["une rayure"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une rayure.",
+                "fr": "Nom féminin : une rayure.",
+                "de": "Feminines Nomen: une rayure."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-garantie",
+              "wordId": "garantie",
+              "prompt": { "en": "guarantee (on a product)", "de": "Garantie (auf ein Produkt)" },
+              "accepted": { "answers": ["une garantie"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une garantie.",
+                "fr": "Nom féminin : une garantie.",
+                "de": "Feminines Nomen: une garantie."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-remboursement",
+              "wordId": "remboursement",
+              "prompt": { "en": "refund", "de": "Rückerstattung (Geld)" },
+              "accepted": { "answers": ["un remboursement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un remboursement.",
+                "fr": "Nom masculin : un remboursement.",
+                "de": "Maskulines Nomen: un remboursement."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "je-voudrais-rapporter",
+              "context": { "roleId": "vendeur", "text": "Bonjour, madame. Vous désirez ?" },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "voudrait" },
+                { "tokenId": "t2", "text": "Je" },
+                { "tokenId": "t3", "text": "rapporter cet aspirateur." },
+                { "tokenId": "t4", "text": "voudrais" },
+                { "tokenId": "t6", "text": "rapporté cet aspirateur." }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t2", "t4", "t3"]],
+              "answerExplanation": {
+                "en": "Je voudrais (with -s after je) + the infinitive rapporter.",
+                "fr": "Je voudrais (avec -s après je) + l’infinitif rapporter.",
+                "de": "Je voudrais (mit -s nach je) + der Infinitiv rapporter."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "quel-est-le-probleme",
+              "context": {
+                "roleId": "cliente",
+                "text": "Bonjour, monsieur. Je rapporte cette montre."
+              },
+              "roleId": "vendeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "le problème avec cette montre ?" },
+                { "tokenId": "t2", "text": "Quelle" },
+                { "tokenId": "t3", "text": "est" },
+                { "tokenId": "t4", "text": "Quel" },
+                { "tokenId": "t6", "text": "a" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t4", "t3", "t1"]],
+              "answerExplanation": {
+                "en": "Problème is masculine, so quel; the verb is est.",
+                "fr": "Problème est masculin, donc quel ; le verbe est est.",
+                "de": "Problème ist maskulin, deshalb quel; das Verb ist est."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "il-ne-marche-plus",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Pourquoi est-ce que vous rapportez ce téléphone ?"
+              },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "plus du tout." },
+                { "tokenId": "t2", "text": "Elle" },
+                { "tokenId": "t3", "text": "ne" },
+                { "tokenId": "t4", "text": "marchent" },
+                { "tokenId": "t5", "text": "Il" },
+                { "tokenId": "t7", "text": "marche" }
+              ],
+              "distractorTokenIds": ["t2", "t4"],
+              "acceptedOrders": [["t5", "t3", "t7", "t1"]],
+              "answerExplanation": {
+                "en": "Ce téléphone is masculine singular: il … marche. Ne and plus stand around the verb.",
+                "fr": "Ce téléphone est masculin singulier : il … marche. Ne et plus entourent le verbe.",
+                "de": "Ce téléphone ist maskulin Singular: il … marche. Ne und plus umschließen das Verb."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "il-manque",
+              "context": { "roleId": "vendeur", "text": "Quel est le problème avec cette veste ?" },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "manquent" },
+                { "tokenId": "t2", "text": "deux" },
+                { "tokenId": "t3", "text": "Il" },
+                { "tokenId": "t4", "text": "bouton." },
+                { "tokenId": "t5", "text": "manque" },
+                { "tokenId": "t6", "text": "boutons." }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t3", "t5", "t2", "t6"]],
+              "answerExplanation": {
+                "en": "Il manque stays singular, but boutons takes -s after deux.",
+                "fr": "Il manque reste au singulier, mais boutons prend un -s après deux.",
+                "de": "Il manque bleibt im Singular, aber boutons bekommt nach deux ein -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "vous-avez-le-ticket",
+              "context": {
+                "roleId": "cliente",
+                "text": "Bonjour. Je voudrais un remboursement pour ce grille-pain."
+              },
+              "roleId": "vendeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "êtes" },
+                { "tokenId": "t2", "text": "le ticket de caisse ?" },
+                { "tokenId": "t4", "text": "Est-ce que vous" },
+                { "tokenId": "t5", "text": "avez" },
+                { "tokenId": "t7", "text": "avoir" }
+              ],
+              "distractorTokenIds": ["t1", "t7"],
+              "acceptedOrders": [["t4", "t5", "t2"]],
+              "answerExplanation": {
+                "en": "Est-ce que + subject + verb; with vous, avoir becomes avez.",
+                "fr": "Est-ce que + sujet + verbe ; avec vous, avoir devient avez.",
+                "de": "Est-ce que + Subjekt + Verb; mit vous wird avoir zu avez."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "je-peux-lechanger",
+              "context": { "roleId": "vendeur", "text": "Cette robe est trop grande, madame ?" },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "l’échanger" },
+                { "tokenId": "t2", "text": "peut" },
+                { "tokenId": "t3", "text": "plus petite ?" },
+                { "tokenId": "t4", "text": "Je" },
+                { "tokenId": "t5", "text": "une taille" },
+                { "tokenId": "t6", "text": "contre" },
+                { "tokenId": "t7", "text": "peux" },
+                { "tokenId": "t8", "text": "l’échangé" }
+              ],
+              "distractorTokenIds": ["t2", "t8"],
+              "acceptedOrders": [["t4", "t7", "t1", "t6", "t5", "t3"]],
+              "answerExplanation": {
+                "en": "Je peux + infinitive (échanger); contre introduces what you want instead.",
+                "fr": "Je peux + infinitif (échanger) ; contre introduit ce que tu veux à la place.",
+                "de": "Je peux + Infinitiv (échanger); contre nennt, was du stattdessen möchtest."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-7",
+              "expressionId": "vous-pouvez-me-rembourser",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Désolé, madame. Nous n’avons plus ce modèle."
+              },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "moi rembourser ?" },
+                { "tokenId": "t2", "text": "pouvez" },
+                { "tokenId": "t3", "text": "Dans ce cas, vous" },
+                { "tokenId": "t4", "text": "me rembourser ?" },
+                { "tokenId": "t5", "text": "peuvent" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t3", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "With vous: pouvez. Before the infinitive: me, not moi.",
+                "fr": "Avec vous : pouvez. Devant l’infinitif : me, pas moi.",
+                "de": "Mit vous: pouvez. Vor dem Infinitiv: me, nicht moi."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "vendeur",
+                  "before": "Bonjour, madame. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Hello, madam. Can I help you?",
+                    "de": "Guten Tag. Kann ich Ihnen helfen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "cliente",
+                  "before": "Bonjour.",
+                  "translation": {
+                    "en": "Hello. I would like to return this fan.",
+                    "de": "Guten Tag. Ich möchte diesen Ventilator zurückgeben."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "je-voudrais-rapporter",
+                    "accepted": { "answers": ["Je voudrais rapporter"] },
+                    "answerExplanation": {
+                      "en": "Vouloir in the conditional is polite: Je voudrais rapporter + the item.",
+                      "fr": "Vouloir au conditionnel est poli : Je voudrais rapporter + l’article.",
+                      "de": "Vouloir im Konditional ist höflich: Je voudrais rapporter + der Artikel."
+                    }
+                  },
+                  "after": "ce ventilateur. (vouloir au conditionnel, rapporter)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "vendeur",
+                  "before": "Ah bon ?",
+                  "translation": {
+                    "en": "Oh, really? What is the problem?",
+                    "de": "Ach ja? Was ist das Problem?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "quel-est-le-probleme",
+                    "accepted": { "answers": ["Quel est le problème"] },
+                    "answerExplanation": {
+                      "en": "He asks what is wrong: Quel est le problème ?",
+                      "fr": "Il demande ce qui ne va pas : Quel est le problème ?",
+                      "de": "Er fragt, was nicht stimmt: Quel est le problème ?"
+                    }
+                  },
+                  "after": "? (quel, être)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "cliente",
+                  "before": "",
+                  "translation": {
+                    "en": "It hasn’t worked since yesterday evening.",
+                    "de": "Er funktioniert seit gestern Abend nicht mehr."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "il-ne-marche-plus",
+                    "accepted": { "answers": ["Il ne marche plus"] },
+                    "answerExplanation": {
+                      "en": "Il replaces le ventilateur; ne… plus says that it has stopped working.",
+                      "fr": "Il remplace le ventilateur ; ne… plus dit que c’est fini.",
+                      "de": "Il steht für le ventilateur; ne… plus heißt nicht mehr."
+                    }
+                  },
+                  "after": "depuis hier soir. (il, marcher, ne… plus)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "vendeur",
+                  "before": "Je comprends. Vous l’avez acheté ici ?",
+                  "translation": {
+                    "en": "I understand. Did you buy it here?",
+                    "de": "Ich verstehe. Haben Sie ihn hier gekauft?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "cliente",
+                  "before": "Oui, la semaine dernière. Voici le ticket de caisse.",
+                  "translation": {
+                    "en": "Yes, last week. Here is the receipt.",
+                    "de": "Ja, letzte Woche. Hier ist der Kassenbon."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "vendeur",
+                  "before": "Merci. Il est encore sous garantie.",
+                  "translation": {
+                    "en": "Thank you. It is still under guarantee.",
+                    "de": "Danke. Er hat noch Garantie."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "cliente",
+                  "before": "Très bien.",
+                  "translation": {
+                    "en": "Very good. Can I exchange it?",
+                    "de": "Sehr gut. Kann ich ihn umtauschen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "je-peux-lechanger",
+                    "accepted": {
+                      "answers": [
+                        "Je peux l’échanger",
+                        "Est-ce que je peux l’échanger",
+                        "Puis-je l’échanger"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for another fan: Je peux l’échanger ? L’ replaces le ventilateur.",
+                      "fr": "Elle demande un autre ventilateur : Je peux l’échanger ? L’ remplace le ventilateur.",
+                      "de": "Sie möchte einen anderen Ventilator: Je peux l’échanger ? L’ steht für le ventilateur."
+                    }
+                  },
+                  "after": "? (je, pouvoir au présent, échanger)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "vendeur",
+                  "before": "Désolé, c’était le dernier.",
+                  "translation": {
+                    "en": "Sorry, it was the last one.",
+                    "de": "Tut mir leid, das war der letzte."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "cliente",
+                  "before": "Tant pis.",
+                  "translation": {
+                    "en": "Never mind. Can you give me a refund?",
+                    "de": "Da kann man nichts machen. Können Sie mir das Geld zurückgeben?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "vous-pouvez-me-rembourser",
+                    "accepted": {
+                      "answers": [
+                        "Vous pouvez me rembourser",
+                        "Est-ce que vous pouvez me rembourser",
+                        "Pouvez-vous me rembourser",
+                        "Vous pouvez me le rembourser",
+                        "Est-ce que vous pouvez me le rembourser",
+                        "Pouvez-vous me le rembourser"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "No exchange is possible, so she asks for her money: Vous pouvez me rembourser ?",
+                      "fr": "L’échange n’est pas possible, donc elle demande son argent : Vous pouvez me rembourser ?",
+                      "de": "Ein Umtausch ist nicht möglich, also bittet sie um ihr Geld: Vous pouvez me rembourser ?"
+                    }
+                  },
+                  "after": "? (vous, pouvoir au présent, rembourser)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "vendeur",
+                  "before": "Oui, bien sûr. Voilà, madame.",
+                  "translation": {
+                    "en": "Yes, of course. Here you are, madam.",
+                    "de": "Ja, natürlich. Bitte schön."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "cliente",
+                  "before": "Merci beaucoup. Bonne journée !",
+                  "translation": {
+                    "en": "Thank you very much. Have a nice day!",
+                    "de": "Vielen Dank. Einen schönen Tag noch!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 2,
+  "id": "en-question-tags",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Question tags: isn't it? didn't you?",
+  "objective": {
+    "en": "Check information or invite agreement with a question tag: It's cold, isn't it? You didn't call, did you?",
+    "fr": "Vérifier une information ou chercher l'accord de l'autre avec un question tag : It's cold, isn't it? You didn't call, did you?",
+    "de": "Mit einem Frageanhängsel Informationen überprüfen oder Zustimmung suchen: It's cold, isn't it? You didn't call, did you?"
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:24:42.162Z",
+    "inputHashes": { "outline": "84f0caec1e2a5e768d8d353dc8568e6ee500bfa0b4aff4968db1607085128f15" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers opposite tags (negative after positive, positive after negative) with be, have, modals and do. Leaves out tags after imperatives and let's, tags with the same polarity as the sentence, and tags after everyone or nobody.",
+    "fr": "Couvre les tags de sens opposé (négatif après une phrase positive, positif après une négative) avec be, have, les modaux et do. Exclut les tags après l'impératif et let's, les tags de même polarité et les tags après everyone ou nobody.",
+    "de": "Behandelt gegensätzliche Anhängsel (negativ nach positivem Satz, positiv nach negativem) mit be, have, Modalverben und do. Nicht behandelt: Anhängsel nach Imperativ und let's, solche mit gleicher Polarität und nach everyone oder nobody."
+  },
+  "prerequisites": [
+    {
+      "en": "Questions and negatives with be, have, can, will and should",
+      "fr": "Les questions et les négations avec be, have, can, will et should",
+      "de": "Fragen und Verneinungen mit be, have, can, will und should"
+    },
+    {
+      "en": "Do, does and did in questions and negatives",
+      "fr": "Do, does et did dans les questions et les négations",
+      "de": "Do, does und did in Fragen und Verneinungen"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-negative-tag",
+      "summary": {
+        "en": "After a positive sentence, the tag is negative and repeats the auxiliary: It's cold, isn't it?",
+        "fr": "Après une phrase positive, le tag est négatif et reprend l'auxiliaire : It's cold, isn't it?",
+        "de": "Nach einem positiven Satz ist das Anhängsel negativ und wiederholt das Hilfsverb: It's cold, isn't it?"
+      }
+    },
+    {
+      "id": "rule-tag-pronoun",
+      "summary": {
+        "en": "The tag ends with a pronoun that stands for the subject: Your sister can drive, can't she?",
+        "fr": "Le tag se termine par un pronom qui reprend le sujet : Your sister can drive, can't she?",
+        "de": "Das Anhängsel endet mit einem Pronomen, das für das Subjekt steht: Your sister can drive, can't she?"
+      }
+    },
+    {
+      "id": "rule-positive-tag",
+      "summary": {
+        "en": "After a negative sentence, the tag is positive: It isn't far, is it?",
+        "fr": "Après une phrase négative, le tag est positif : It isn't far, is it?",
+        "de": "Nach einem negativen Satz ist das Anhängsel positiv: It isn't far, is it?"
+      }
+    },
+    {
+      "id": "rule-do-tag",
+      "summary": {
+        "en": "With a verb in the present or past simple, the tag uses do, does or did: You live here, don't you? You didn't call, did you?",
+        "fr": "Avec un verbe au présent simple ou au prétérit, le tag utilise do, does ou did : You live here, don't you? You didn't call, did you?",
+        "de": "Bei einem Verb im Simple Present oder Simple Past steht im Anhängsel do, does oder did: You live here, don't you? You didn't call, did you?"
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-negative",
+      "title": {
+        "en": "It's cold, isn't it? Negative tags",
+        "fr": "It's cold, isn't it? Les tags négatifs",
+        "de": "It's cold, isn't it? Negative Anhängsel"
+      },
+      "ruleIds": ["rule-negative-tag", "rule-tag-pronoun"],
+      "explanationPlan": {
+        "en": "Say what a tag is for (checking, inviting agreement) and how the voice moves. Build the negative tag: repeat the auxiliary, add n't, end with a pronoun. Show this/that → it, there, 's = is or has, and aren't I.",
+        "fr": "Dire à quoi sert un tag (vérifier, chercher l'accord) et comment la voix bouge. Construire le tag négatif : reprendre l'auxiliaire, ajouter n't, finir par un pronom. Montrer this/that → it, there, 's = is ou has, et aren't I.",
+        "de": "Zeigen, wozu ein Anhängsel dient (überprüfen, Zustimmung suchen) und wie sich die Stimme bewegt. Das negative Anhängsel bilden: Hilfsverb wiederholen, n't anfügen, mit Pronomen enden. this/that → it, there, 's = is oder has und aren't I zeigen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "It's cold, isn't it?",
+          "translation": { "fr": "Il fait froid, non ?", "de": "Es ist kalt, nicht wahr?" }
+        },
+        {
+          "text": "Your sister can drive, can't she?",
+          "translation": {
+            "fr": "Ta sœur sait conduire, non ?",
+            "de": "Deine Schwester kann Auto fahren, oder?"
+          }
+        },
+        {
+          "text": "She's left, hasn't she?",
+          "translation": { "fr": "Elle est partie, non ?", "de": "Sie ist gegangen, oder?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "French n'est-ce pas and German oder never change, but the English tag changes with the sentence: You're tired, aren't you?",
+          "fr": "N'est-ce pas ne change jamais, mais le tag anglais change avec la phrase : You're tired, aren't you?",
+          "de": "Oder und nicht wahr ändern sich nie, aber das englische Anhängsel richtet sich nach dem Satz: You're tired, aren't you?"
+        },
+        {
+          "en": "After I'm, say aren't I.",
+          "fr": "Après I'm, on dit aren't I.",
+          "de": "Nach I'm sagt man aren't I."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-neg-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-negative-tag", "rule-tag-pronoun"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-neg-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-negative-tag", "rule-tag-pronoun"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-neg-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-negative-tag", "rule-tag-pronoun"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-positive",
+      "title": {
+        "en": "It isn't far, is it? Positive tags",
+        "fr": "It isn't far, is it? Les tags positifs",
+        "de": "It isn't far, is it? Positive Anhängsel"
+      },
+      "ruleIds": ["rule-positive-tag"],
+      "explanationPlan": {
+        "en": "After a negative sentence the tag is positive. Never also makes a sentence negative. Show the polite use for requests: You haven't got a pen, have you?",
+        "fr": "Après une phrase négative, le tag est positif. Never rend aussi la phrase négative. Montrer l'emploi poli pour demander quelque chose : You haven't got a pen, have you?",
+        "de": "Nach einem negativen Satz ist das Anhängsel positiv. Auch never macht den Satz negativ. Den höflichen Gebrauch bei Bitten zeigen: You haven't got a pen, have you?"
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "You can't swim, can you?",
+          "translation": {
+            "fr": "Tu ne sais pas nager, si ?",
+            "de": "Du kannst nicht schwimmen, oder?"
+          }
+        },
+        {
+          "text": "You haven't got a pen, have you?",
+          "translation": {
+            "fr": "Tu n'aurais pas un stylo ?",
+            "de": "Du hast nicht zufällig einen Stift, oder?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Never is already negative, so the tag is positive: She's never angry, is she?",
+          "fr": "Never est déjà négatif, donc le tag est positif : She's never angry, is she?",
+          "de": "Never ist schon negativ, also ist das Anhängsel positiv: She's never angry, is she?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-pos-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-positive-tag"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-pos-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-positive-tag"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-do",
+      "title": {
+        "en": "You live here, don't you? Tags with do",
+        "fr": "You live here, don't you? Les tags avec do",
+        "de": "You live here, don't you? Anhängsel mit do"
+      },
+      "ruleIds": ["rule-do-tag"],
+      "explanationPlan": {
+        "en": "When the positive sentence has no auxiliary, the tag borrows don't, doesn't or didn't. After don't, doesn't or didn't in the sentence, the tag is do, does or did. Point out main verb have: You have a dog, don't you?",
+        "fr": "Quand la phrase positive n'a pas d'auxiliaire, le tag emprunte don't, doesn't ou didn't. Après don't, doesn't ou didn't dans la phrase, le tag est do, does ou did. Signaler have verbe principal : You have a dog, don't you?",
+        "de": "Hat der positive Satz kein Hilfsverb, steht im Anhängsel don't, doesn't oder didn't. Nach don't, doesn't oder didn't im Satz ist das Anhängsel do, does oder did. Auf have als Vollverb hinweisen: You have a dog, don't you?"
+      },
+      "explanationDurationS": 135,
+      "examples": [
+        {
+          "text": "You live here, don't you?",
+          "translation": { "fr": "Tu habites ici, non ?", "de": "Du wohnst hier, oder?" }
+        },
+        {
+          "text": "You didn't call, did you?",
+          "translation": {
+            "fr": "Tu n'as pas appelé, si ?",
+            "de": "Du hast nicht angerufen, oder?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The tag keeps the tense of the sentence: She called, didn't she? (not doesn't she)",
+          "fr": "Le tag garde le temps de la phrase : She called, didn't she? (et non doesn't she)",
+          "de": "Das Anhängsel behält die Zeitform des Satzes: She called, didn't she? (nicht doesn't she)"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-do-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-do-tag"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-do-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-do-tag"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-do-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-do-tag"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-negative",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-negative-tag", "rule-tag-pronoun"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-positive",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-positive-tag"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-do",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-do-tag"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-negative-tag", "rule-positive-tag", "rule-do-tag"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

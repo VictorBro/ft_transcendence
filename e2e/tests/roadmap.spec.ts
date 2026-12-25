@@ -40,7 +40,7 @@ const list = (params = '') => `${course}/lessons${params}`;
 
 /** The playable kinds of French A1: grammar (#146), vocabulary (#147), functions (#149). */
 const KINDS = ['grammar', 'vocabulary', 'functions'] as const;
-/** Reading (#148) plays on French A2: A1 has no reading lesson ready. */
+/** Reading (#148) plays on French A2, on a level of its own. */
 const READING_LEVEL = 'A2';
 
 /**
@@ -385,19 +385,20 @@ test.describe('the roadmap and lesson loop', () => {
   test('a lesson not ready is out of the list, counted as coming soon, and its URL is the 404 page', async ({
     onboarded: page,
   }) => {
-    // The first lesson of the level without its files: #25 of French A1 today.
+    // The first lesson of the level without its files. Once every lesson is
+    // written there is none: no panel, and an id no outline plans is the 404.
     const soonList = await readList(page, '?status=soon');
     const soon = soonList.items.find((card) => !card.ready);
-    expect(soon, 'a Coming soon lesson').toBeDefined();
+    const id = soon?.id ?? `${LANG}-no-such-lesson`;
     const violations = watchConsole(page);
 
     await visit(page, list());
-    await expect(row(page, soon!.id)).toHaveCount(0);
-    await expect(page.locator('details').filter({ hasText: 'coming soon' })).toContainText(
-      `${soonList.total} lesson`,
-    );
+    await expect(row(page, id)).toHaveCount(0);
+    const panel = page.locator('details').filter({ hasText: 'coming soon' });
+    if (soon) await expect(panel).toContainText(`${soonList.total} lesson`);
+    else await expect(panel).toHaveCount(0);
 
-    const response = await page.goto(lessonPath(soon!.id));
+    const response = await page.goto(lessonPath(id));
     expect(response?.status()).toBe(404);
     await expect(page.getByRole('heading', { level: 1, name: 'Page not found' })).toBeVisible();
     await settle(page);

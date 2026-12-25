@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 2,
+  "id": "en-rewording-to-remove-ambiguity",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "By late, we mean after nine: rewording to remove ambiguity",
+  "objective": {
+    "en": "Reword instructions, terms and sensitive messages so that they can be read in one way only.",
+    "fr": "Reformuler des consignes, des conditions et des messages délicats pour qu’ils n’aient qu’une seule lecture possible.",
+    "de": "Anweisungen, Bedingungen und heikle Nachrichten so umformulieren, dass sie nur eine Lesart zulassen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:20:16.617Z",
+    "inputHashes": { "outline": "42f86f423a4ee91a487e04ea5d5ae0fa60b2c97d8bf8d8698c086b093ff10ead" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "The manager of a hall for hire goes through his terms and a delicate email with an editor.",
+    "fr": "Le gérant d’une salle à louer relit ses conditions et un e-mail délicat avec une relectrice.",
+    "de": "Der Leiter eines Mietsaals geht mit einer Lektorin seine Bedingungen und eine heikle E-Mail durch."
+  },
+  "coverageNotes": {
+    "en": "Spotting a second reading (This could be read as), proposing a new wording (It would be clearer to say), closing gaps in terms (For the avoidance of doubt, This applies only where, By late, we mean), fixing dates and limits (up to and including, whichever comes first), and protecting a sensitive message (This is in no way a criticism of).",
+    "fr": "Repérer une seconde lecture (This could be read as), proposer une autre formulation (It would be clearer to say), préciser des conditions (For the avoidance of doubt, This applies only where, By late, we mean), fixer dates et limites (up to and including, whichever comes first) et protéger un message délicat (This is in no way a criticism of).",
+    "de": "Eine zweite Lesart erkennen (This could be read as), eine neue Formulierung vorschlagen (It would be clearer to say), Bedingungen präzisieren (For the avoidance of doubt, This applies only where, By late, we mean), Fristen und Grenzen festlegen (up to and including, whichever comes first) und eine heikle Nachricht absichern (This is in no way a criticism of)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "editor",
+      "label": "the editor",
+      "translation": { "fr": "la relectrice", "de": "die Lektorin" }
+    },
+    {
+      "id": "manager",
+      "label": "the manager",
+      "translation": { "fr": "le gérant", "de": "der Leiter" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "could-be-read-as",
+      "text": "This could be read as",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Cela pourrait être compris comme", "Cela pourrait être interprété comme"],
+        "de": ["Das könnte man verstehen als", "Das könnte verstanden werden als"]
+      },
+      "explanation": {
+        "en": "Points out an unintended reading without blaming the writer. A noun phrase usually follows: a threat, an order.",
+        "fr": "Signale une lecture non voulue sans accuser l’auteur. Un groupe nominal suit en général : a threat, an order.",
+        "de": "Weist auf eine ungewollte Lesart hin, ohne dem Verfasser Vorwürfe zu machen. Meist folgt eine Nominalgruppe: a threat, an order."
+      },
+      "example": {
+        "text": "This could be read as a threat, so let’s soften it.",
+        "translation": {
+          "fr": "Cela pourrait être compris comme une menace, alors adoucissons le ton.",
+          "de": "Das könnte man als Drohung verstehen, also formulieren wir es milder."
+        }
+      }
+    },
+    {
+      "id": "clearer-to-say",
+      "text": "It would be clearer to say",
+      "openEnd": true,
+      "translations": { "fr": ["Il serait plus clair de dire"], "de": ["Es wäre klarer zu sagen"] },
+      "explanation": {
+        "en": "Proposes a better wording tactfully; the new wording follows, often in quotation marks.",
+        "fr": "Propose avec tact une meilleure formulation ; celle-ci suit, souvent entre guillemets.",
+        "de": "Schlägt taktvoll eine bessere Formulierung vor; diese folgt, oft in Anführungszeichen."
+      },
+      "example": {
+        "text": "It would be clearer to say ‘every two weeks’ than ‘biweekly’.",
+        "translation": {
+          "fr": "Il serait plus clair de dire « every two weeks » que « biweekly ».",
+          "de": "Es wäre klarer, „every two weeks“ zu sagen als „biweekly“."
+        }
+      }
+    },
+    {
+      "id": "avoidance-of-doubt",
+      "text": "For the avoidance of doubt",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Afin d’éviter toute ambiguïté", "Pour éviter toute ambiguïté"],
+        "de": ["Um Missverständnisse auszuschließen", "Zur Klarstellung"]
+      },
+      "explanation": {
+        "en": "Formal, typical of contracts and terms: it introduces a statement that rules out a possible misreading. A comma follows.",
+        "fr": "Formel, typique des contrats et des conditions : introduit une phrase qui écarte une mauvaise lecture possible. Une virgule suit.",
+        "de": "Förmlich, typisch für Verträge und Bedingungen: leitet eine Aussage ein, die eine mögliche Fehldeutung ausschließt. Danach steht ein Komma."
+      },
+      "example": {
+        "text": "For the avoidance of doubt, breakfast is not included.",
+        "translation": {
+          "fr": "Afin d’éviter toute ambiguïté, le petit-déjeuner n’est pas compris.",
+          "de": "Um Missverständnisse auszuschließen: Das Frühstück ist nicht inbegriffen."
+        }
+      }
+    },
+    {
+      "id": "applies-only-where",
+      "text": "This applies only where",
+      "openEnd": true,
+      "translations": { "fr": ["Cela ne s’applique que lorsque"], "de": ["Dies gilt nur, wenn"] },
+      "explanation": {
+        "en": "Limits a rule to certain cases. Here where means ‘in cases in which’, not a place; a full clause follows. Formal.",
+        "fr": "Limite une règle à certains cas. Ici, where signifie « dans les cas où », et non un lieu ; une proposition complète suit. Formel.",
+        "de": "Beschränkt eine Regel auf bestimmte Fälle. Where bedeutet hier „in Fällen, in denen“, nicht einen Ort; es folgt ein ganzer Satz. Förmlich."
+      },
+      "example": {
+        "text": "This applies only where both parties agree in writing.",
+        "translation": {
+          "fr": "Cela ne s’applique que lorsque les deux parties donnent leur accord par écrit.",
+          "de": "Dies gilt nur, wenn beide Parteien schriftlich zustimmen."
+        }
+      }
+    },
+    {
+      "id": "by-late-we-mean",
+      "text": "By late, we mean",
+      "openEnd": true,
+      "translations": { "fr": ["Par « tard », nous entendons"], "de": ["Mit „spät“ meinen wir"] },
+      "explanation": {
+        "en": "Pins down a vague word. The pattern is By + word, we mean + exact meaning; you can replace late with any other word.",
+        "fr": "Précise un mot vague. La structure est By + mot, we mean + sens exact ; tu peux remplacer late par un autre mot.",
+        "de": "Legt ein vages Wort fest. Das Muster ist By + Wort, we mean + genaue Bedeutung; du kannst late durch ein anderes Wort ersetzen."
+      },
+      "example": {
+        "text": "By late, we mean after eleven at night.",
+        "translation": {
+          "fr": "Par « tard », nous entendons après 23 heures.",
+          "de": "Mit „spät“ meinen wir nach 23 Uhr."
+        }
+      }
+    },
+    {
+      "id": "up-to-and-including",
+      "text": "up to and including",
+      "openEnd": true,
+      "translations": {
+        "fr": ["jusqu’à … inclus", "jusqu’au … inclus"],
+        "de": ["bis einschließlich"]
+      },
+      "explanation": {
+        "en": "Makes it certain that the last day or item counts; until alone can leave that open.",
+        "fr": "Indique clairement que le dernier jour ou élément compte ; until seul peut laisser un doute.",
+        "de": "Stellt klar, dass der letzte Tag oder Punkt mitzählt; until allein kann das offenlassen."
+      },
+      "example": {
+        "text": "The offer is open up to and including Friday.",
+        "translation": {
+          "fr": "L’offre est valable jusqu’à vendredi inclus.",
+          "de": "Das Angebot gilt bis einschließlich Freitag."
+        }
+      }
+    },
+    {
+      "id": "whichever-comes-first",
+      "text": "whichever comes first",
+      "openEnd": false,
+      "translations": {
+        "fr": ["selon la première éventualité"],
+        "de": ["je nachdem, was zuerst eintritt"]
+      },
+      "explanation": {
+        "en": "After two possible limits, it says that the earlier one counts.",
+        "fr": "Après deux limites possibles, indique que c’est la première atteinte qui compte.",
+        "de": "Sagt nach zwei möglichen Grenzen, dass die zuerst erreichte zählt."
+      },
+      "example": {
+        "text": "The guarantee lasts two years or 20,000 miles, whichever comes first.",
+        "translation": {
+          "fr": "La garantie est valable deux ans ou 20 000 miles, selon la première éventualité.",
+          "de": "Die Garantie gilt zwei Jahre oder 20.000 Meilen, je nachdem, was zuerst eintritt."
+        }
+      }
+    },
+    {
+      "id": "no-way-a-criticism",
+      "text": "This is in no way a criticism of",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Ce n’est en aucun cas une critique de"],
+        "de": ["Das ist in keiner Weise eine Kritik an"]
+      },
+      "explanation": {
+        "en": "Rules out a hurtful reading of a sensitive message. Name the person or the work after of.",
+        "fr": "Écarte une lecture blessante d’un message délicat. Nomme la personne ou le travail après of.",
+        "de": "Schließt eine verletzende Lesart einer heiklen Nachricht aus. Nach of nennst du die Person oder die Arbeit."
+      },
+      "example": {
+        "text": "This is in no way a criticism of your work.",
+        "translation": {
+          "fr": "Ce n’est en aucun cas une critique de ton travail.",
+          "de": "Das ist in keiner Weise eine Kritik an deiner Arbeit."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

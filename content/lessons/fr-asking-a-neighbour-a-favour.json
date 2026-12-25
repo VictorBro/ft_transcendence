@@ -1,0 +1,1471 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-a-neighbour-a-favour",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander un service à un voisin",
+  "objective": {
+    "en": "Ask a neighbour politely for a small favour, accept or refuse, and say thank you.",
+    "fr": "Demander poliment un petit service à un voisin, accepter ou refuser, et remercier.",
+    "de": "Einen Nachbarn höflich um einen kleinen Gefallen bitten, zusagen oder ablehnen und sich bedanken."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:47:41.454Z",
+    "inputHashes": {
+      "outline": "ff7daa11dd590ff2946860a8e1d553cd17e28eb9d350ca9941a73f7c668fef91",
+      "brief": "68a897a40542777926e4b770b96768315c37174d2c187c18d18632341cd18473"
+    }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["colis", "outil", "perceuse", "arroser", "garder", "preter"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "petit-service",
+                "vous-pourriez",
+                "ca-derangerait",
+                "avec-plaisir",
+                "desole-mais",
+                "tres-gentil"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "voisine",
+                  "text": "Bonjour, monsieur Lopez. J’ai un petit service à vous demander.",
+                  "translation": {
+                    "en": "Hello, Mr Lopez. I have a small favour to ask you.",
+                    "de": "Guten Tag, Herr Lopez. Ich möchte Sie um einen kleinen Gefallen bitten."
+                  },
+                  "note": {
+                    "en": "She greets him, then announces her request.",
+                    "fr": "Elle le salue, puis elle annonce sa demande.",
+                    "de": "Sie grüßt ihn und kündigt dann ihre Bitte an."
+                  },
+                  "expressionIds": ["petit-service"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "voisin",
+                  "text": "Bonjour, madame Morel. Oui, je vous écoute.",
+                  "translation": {
+                    "en": "Hello, Mrs Morel. Yes, I’m listening.",
+                    "de": "Guten Tag, Frau Morel. Ja, ich höre."
+                  },
+                  "note": {
+                    "en": "Je vous écoute invites the other person to speak.",
+                    "fr": "Je vous écoute invite l’autre personne à parler.",
+                    "de": "Je vous écoute lädt die andere Person ein zu sprechen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "voisine",
+                  "text": "Je pars en vacances samedi. Est-ce que vous pourriez arroser mes plantes ?",
+                  "translation": {
+                    "en": "I’m going on holiday on Saturday. Could you water my plants?",
+                    "de": "Ich fahre am Samstag in den Urlaub. Könnten Sie meine Pflanzen gießen?"
+                  },
+                  "note": {
+                    "en": "She gives the reason first, then asks. The verb after pourriez is in the infinitive.",
+                    "fr": "Elle donne d’abord la raison, puis elle demande. Le verbe après pourriez est à l’infinitif.",
+                    "de": "Sie nennt zuerst den Grund und bittet dann. Das Verb nach pourriez steht im Infinitiv."
+                  },
+                  "expressionIds": ["vous-pourriez"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "voisin",
+                  "text": "Avec plaisir ! Combien de fois par semaine ?",
+                  "translation": {
+                    "en": "With pleasure! How many times a week?",
+                    "de": "Sehr gern! Wie oft pro Woche?"
+                  },
+                  "note": {
+                    "en": "He accepts, then asks for a detail.",
+                    "fr": "Il accepte, puis il demande un détail.",
+                    "de": "Er sagt zu und fragt dann nach einer Einzelheit."
+                  },
+                  "expressionIds": ["avec-plaisir"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "voisine",
+                  "text": "Deux fois. Et j’attends un colis. Ça vous dérangerait de le garder chez vous ?",
+                  "translation": {
+                    "en": "Twice. And I’m expecting a parcel. Would you mind keeping it at your place?",
+                    "de": "Zweimal. Und ich erwarte ein Paket. Würde es Ihnen etwas ausmachen, es bei sich aufzubewahren?"
+                  },
+                  "note": {
+                    "en": "Le replaces un colis and stands before the infinitive garder.",
+                    "fr": "Le remplace un colis et se place avant l’infinitif garder.",
+                    "de": "Le ersetzt un colis und steht vor dem Infinitiv garder."
+                  },
+                  "expressionIds": ["ca-derangerait"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "voisin",
+                  "text": "Pas du tout. Je suis là toute la semaine.",
+                  "translation": {
+                    "en": "Not at all. I’m here all week.",
+                    "de": "Überhaupt nicht. Ich bin die ganze Woche da."
+                  },
+                  "note": {
+                    "en": "Here Pas du tout means that it is no bother: he accepts.",
+                    "fr": "Ici, Pas du tout veut dire que ça ne le dérange pas : il accepte.",
+                    "de": "Hier heißt Pas du tout, dass es ihn nicht stört: Er sagt zu."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "voisine",
+                  "text": "Merci ! Et pour demain, vous avez une perceuse à me prêter ?",
+                  "translation": {
+                    "en": "Thank you! And for tomorrow, do you have a power drill to lend me?",
+                    "de": "Danke! Und für morgen, haben Sie eine Bohrmaschine, die Sie mir leihen können?"
+                  },
+                  "note": {
+                    "en": "Vous avez … à me prêter ? is a simple way to ask for an object.",
+                    "fr": "Vous avez … à me prêter ? est une façon simple de demander un objet.",
+                    "de": "Vous avez … à me prêter ? ist eine einfache Art, um einen Gegenstand zu bitten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "voisin",
+                  "text": "Je suis désolé, mais ma perceuse est cassée. Demandez à madame Petit.",
+                  "translation": {
+                    "en": "I’m sorry, but my power drill is broken. Ask Mrs Petit.",
+                    "de": "Es tut mir leid, aber meine Bohrmaschine ist kaputt. Fragen Sie Frau Petit."
+                  },
+                  "note": {
+                    "en": "He refuses, gives the reason and suggests another person.",
+                    "fr": "Il refuse, donne la raison et propose une autre personne.",
+                    "de": "Er lehnt ab, nennt den Grund und schlägt eine andere Person vor."
+                  },
+                  "expressionIds": ["desole-mais"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "voisine",
+                  "text": "D’accord. Merci pour tout, c’est très gentil de votre part.",
+                  "translation": {
+                    "en": "All right. Thank you for everything, that’s very kind of you.",
+                    "de": "In Ordnung. Danke für alles, das ist sehr nett von Ihnen."
+                  },
+                  "note": {
+                    "en": "De votre part goes with vous: the kindness comes from him.",
+                    "fr": "De votre part va avec vous : la gentillesse vient de lui.",
+                    "de": "De votre part gehört zu vous: Die Freundlichkeit kommt von ihm."
+                  },
+                  "expressionIds": ["tres-gentil"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "voisin",
+                  "text": "Je vous en prie. Bonnes vacances !",
+                  "translation": {
+                    "en": "You’re welcome. Have a good holiday!",
+                    "de": "Gern geschehen. Schönen Urlaub!"
+                  },
+                  "note": {
+                    "en": "Je vous en prie is a polite answer to merci.",
+                    "fr": "Je vous en prie est une réponse polie à merci.",
+                    "de": "Je vous en prie ist eine höfliche Antwort auf merci."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "petit-service",
+                  "answerExplanation": {
+                    "en": "Un service is a favour here: this sentence announces a request.",
+                    "fr": "Un service est ici une aide : cette phrase annonce une demande.",
+                    "de": "Un service ist hier ein Gefallen: Dieser Satz kündigt eine Bitte an."
+                  }
+                },
+                {
+                  "id": "vous-pourriez",
+                  "answerExplanation": {
+                    "en": "Pourriez comes from pouvoir: a polite request with vous.",
+                    "fr": "Pourriez vient de pouvoir : une demande polie avec vous.",
+                    "de": "Pourriez kommt von pouvoir: eine höfliche Bitte mit vous."
+                  }
+                },
+                {
+                  "id": "ca-derangerait",
+                  "answerExplanation": {
+                    "en": "Déranger means to bother: you ask whether it would be a bother.",
+                    "fr": "Déranger, c’est gêner : tu demandes si ça gêne l’autre personne.",
+                    "de": "Déranger heißt stören: Du fragst, ob es die andere Person stören würde."
+                  }
+                },
+                {
+                  "id": "avec-plaisir",
+                  "answerExplanation": {
+                    "en": "A warm way to accept.",
+                    "fr": "Une façon chaleureuse d’accepter.",
+                    "de": "Eine herzliche Art zuzusagen."
+                  }
+                },
+                {
+                  "id": "desole-mais",
+                  "answerExplanation": {
+                    "en": "A polite way to refuse; the reason comes after mais.",
+                    "fr": "Une façon polie de refuser ; la raison vient après mais.",
+                    "de": "Eine höfliche Art abzulehnen; der Grund steht nach mais."
+                  }
+                },
+                {
+                  "id": "tres-gentil",
+                  "answerExplanation": {
+                    "en": "Said to thank someone who helps you.",
+                    "fr": "On le dit pour remercier quelqu’un qui aide.",
+                    "de": "Damit dankt man jemandem, der hilft."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "colis",
+                  "answerExplanation": {
+                    "en": "The postman brings un colis.",
+                    "fr": "Le facteur apporte un colis.",
+                    "de": "Der Briefträger bringt un colis."
+                  }
+                },
+                {
+                  "id": "outil",
+                  "answerExplanation": {
+                    "en": "You use un outil to repair something.",
+                    "fr": "On utilise un outil pour réparer quelque chose.",
+                    "de": "Man benutzt un outil, um etwas zu reparieren."
+                  }
+                },
+                {
+                  "id": "perceuse",
+                  "answerExplanation": {
+                    "en": "Une perceuse is a tool that makes holes.",
+                    "fr": "Une perceuse est un outil qui fait des trous.",
+                    "de": "Une perceuse ist ein Werkzeug, das Löcher macht."
+                  }
+                },
+                {
+                  "id": "arroser",
+                  "answerExplanation": {
+                    "en": "Arroser means giving water to plants.",
+                    "fr": "Arroser, c’est donner de l’eau aux plantes.",
+                    "de": "Arroser heißt, Pflanzen Wasser zu geben."
+                  }
+                },
+                {
+                  "id": "garder",
+                  "answerExplanation": {
+                    "en": "You can garder a parcel, a key or a cat for a neighbour.",
+                    "fr": "On peut garder un colis, une clé ou un chat pour un voisin.",
+                    "de": "Man kann für einen Nachbarn ein Paket, einen Schlüssel oder eine Katze garder."
+                  }
+                },
+                {
+                  "id": "preter",
+                  "answerExplanation": {
+                    "en": "Prêter means giving something for a while; you get it back later.",
+                    "fr": "Prêter, c’est donner une chose pour un moment ; on la récupère après.",
+                    "de": "Prêter heißt, etwas für eine Weile zu geben; man bekommt es später zurück."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["colis", "outil", "perceuse"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "petit-service",
+              "context": { "roleId": "voisin", "text": "Bonjour, madame. Tout va bien ?" },
+              "roleId": "voisine",
+              "before": "Oui, merci.",
+              "after": "Vous avez cinq minutes ?",
+              "choiceExpressionIds": [
+                "avec-plaisir",
+                "petit-service",
+                "vous-pourriez",
+                "desole-mais"
+              ],
+              "answerExplanation": {
+                "en": "She announces her request, then checks that he has time.",
+                "fr": "Elle annonce sa demande, puis elle vérifie qu’il a le temps.",
+                "de": "Sie kündigt ihre Bitte an und fragt dann, ob er Zeit hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "vous-pourriez",
+              "context": { "roleId": "voisin", "text": "Je vous écoute, madame." },
+              "roleId": "voisine",
+              "before": "Mon vélo est cassé.",
+              "after": "me prêter un outil ?",
+              "choiceExpressionIds": [
+                "vous-pourriez",
+                "desole-mais",
+                "tres-gentil",
+                "petit-service"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive prêter and the question mark call for Est-ce que vous pourriez.",
+                "fr": "L’infinitif prêter et le point d’interrogation demandent Est-ce que vous pourriez.",
+                "de": "Der Infinitiv prêter und das Fragezeichen verlangen Est-ce que vous pourriez."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "ca-derangerait",
+              "context": { "roleId": "voisin", "text": "Vous attendez un colis demain ?" },
+              "roleId": "voisine",
+              "before": "Oui, mais je travaille.",
+              "after": "le garder chez vous ?",
+              "choiceExpressionIds": [
+                "tres-gentil",
+                "desole-mais",
+                "avec-plaisir",
+                "ca-derangerait"
+              ],
+              "answerExplanation": {
+                "en": "She asks a favour: Ça vous dérangerait de + infinitive.",
+                "fr": "Elle demande un service : Ça vous dérangerait de + infinitif.",
+                "de": "Sie bittet um einen Gefallen: Ça vous dérangerait de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "avec-plaisir",
+              "context": {
+                "roleId": "voisine",
+                "text": "Est-ce que vous pourriez garder mon chat ce week-end ?"
+              },
+              "roleId": "voisin",
+              "before": "",
+              "after": "J’adore les chats.",
+              "choiceExpressionIds": [
+                "desole-mais",
+                "vous-pourriez",
+                "avec-plaisir",
+                "ca-derangerait"
+              ],
+              "answerExplanation": {
+                "en": "He loves cats, so he accepts.",
+                "fr": "Il adore les chats, donc il accepte.",
+                "de": "Er liebt Katzen, also sagt er zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "desole-mais",
+              "context": {
+                "roleId": "voisine",
+                "text": "Est-ce que vous pourriez me prêter votre vélo demain ?"
+              },
+              "roleId": "voisin",
+              "before": "",
+              "after": "j’ai besoin de mon vélo demain.",
+              "choiceExpressionIds": [
+                "desole-mais",
+                "avec-plaisir",
+                "vous-pourriez",
+                "tres-gentil"
+              ],
+              "answerExplanation": {
+                "en": "He needs his bike, so he refuses and gives the reason.",
+                "fr": "Il a besoin de son vélo, donc il refuse et donne la raison.",
+                "de": "Er braucht sein Fahrrad, also lehnt er ab und nennt den Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "tres-gentil",
+              "context": { "roleId": "voisin", "text": "Voilà votre colis, madame." },
+              "roleId": "voisine",
+              "before": "Merci beaucoup !",
+              "after": "",
+              "choiceExpressionIds": [
+                "avec-plaisir",
+                "tres-gentil",
+                "ca-derangerait",
+                "desole-mais"
+              ],
+              "answerExplanation": {
+                "en": "He has helped her, so she thanks him.",
+                "fr": "Il l’a aidée, donc elle le remercie.",
+                "de": "Er hat ihr geholfen, also bedankt sie sich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "petit-service",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pardon, j’ai" },
+                { "tokenId": "t2", "text": "un petit service" },
+                { "tokenId": "t3", "text": "à vous" },
+                { "tokenId": "t4", "text": "demander." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Un petit service comes after j’ai; vous stands before the infinitive demander.",
+                "fr": "Un petit service vient après j’ai ; vous se place avant l’infinitif demander.",
+                "de": "Un petit service steht nach j’ai; vous steht vor dem Infinitiv demander."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "vous-pourriez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Est-ce que" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "pourriez" },
+                { "tokenId": "t4", "text": "fermer" },
+                { "tokenId": "t5", "text": "ma fenêtre ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After Est-ce que, the subject vous comes before the verb; then the infinitive.",
+                "fr": "Après Est-ce que, le sujet vous vient avant le verbe ; puis vient l’infinitif.",
+                "de": "Nach Est-ce que steht das Subjekt vous vor dem Verb; danach kommt der Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "ca-derangerait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ça" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "dérangerait" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "m’aider" },
+                { "tokenId": "t6", "text": "dimanche ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Vous stands before dérangerait, and de introduces the infinitive.",
+                "fr": "Vous se place avant dérangerait, et de introduit l’infinitif.",
+                "de": "Vous steht vor dérangerait, und de leitet den Infinitiv ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "avec-plaisir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui," },
+                { "tokenId": "t2", "text": "avec" },
+                { "tokenId": "t3", "text": "plaisir," },
+                { "tokenId": "t4", "text": "madame !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Oui comes first, then avec plaisir, without an article.",
+                "fr": "Oui vient d’abord, puis avec plaisir, sans article.",
+                "de": "Zuerst steht Oui, dann avec plaisir, ohne Artikel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "desole-mais",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je suis" },
+                { "tokenId": "t2", "text": "désolé," },
+                { "tokenId": "t3", "text": "mais" },
+                { "tokenId": "t4", "text": "je ne suis pas" },
+                { "tokenId": "t5", "text": "chez moi" },
+                { "tokenId": "t6", "text": "demain." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the apology, then mais and the reason.",
+                "fr": "D’abord l’excuse, puis mais et la raison.",
+                "de": "Zuerst die Entschuldigung, dann mais und der Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "tres-gentil",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Merci," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "très gentil" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "votre part." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Merci comes first; de votre part ends the sentence.",
+                "fr": "Merci vient d’abord ; de votre part termine la phrase.",
+                "de": "Merci steht am Anfang; de votre part beendet den Satz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "petit-service",
+              "context": { "roleId": "voisin", "text": "Bonjour, madame Morel. Vous allez bien ?" },
+              "roleId": "voisine",
+              "options": [
+                { "optionId": "o1", "text": "Avec plaisir ! À quelle heure ?" },
+                { "optionId": "o2", "text": "Oui, merci. J’ai un petit service à vous demander." },
+                { "optionId": "o3", "text": "Je vous en prie. Bonnes vacances !" },
+                { "optionId": "o4", "text": "Non merci, j’ai déjà une perceuse." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She answers that she is well, then announces her request.",
+                "fr": "Elle répond qu’elle va bien, puis elle annonce sa demande.",
+                "de": "Sie antwortet, dass es ihr gut geht, und kündigt dann ihre Bitte an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "vous-pourriez",
+              "context": { "roleId": "voisin", "text": "Vous partez en vacances demain ?" },
+              "roleId": "voisine",
+              "options": [
+                { "optionId": "o1", "text": "Oui. C’est le colis de madame Petit." },
+                { "optionId": "o2", "text": "Non, ma perceuse ne marche plus." },
+                { "optionId": "o3", "text": "Avec plaisir ! Voilà votre outil." },
+                { "optionId": "o4", "text": "Oui. Est-ce que vous pourriez garder mon chat ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She is leaving, so she asks him to look after her cat.",
+                "fr": "Elle part, donc elle lui demande de garder son chat.",
+                "de": "Sie fährt weg, also bittet sie ihn, auf ihre Katze aufzupassen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "ca-derangerait",
+              "context": { "roleId": "voisin", "text": "Oui, j’ai une perceuse. Pourquoi ?" },
+              "roleId": "voisine",
+              "options": [
+                { "optionId": "o1", "text": "Ça vous dérangerait de me prêter cet outil ?" },
+                { "optionId": "o2", "text": "Parce que j’ai arrosé les plantes." },
+                { "optionId": "o3", "text": "Je suis en vacances depuis lundi." },
+                { "optionId": "o4", "text": "Merci, le colis est arrivé." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She needs the power drill and asks him to lend it.",
+                "fr": "Elle a besoin de la perceuse et lui demande de la prêter.",
+                "de": "Sie braucht die Bohrmaschine und bittet ihn, sie ihr zu leihen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "avec-plaisir",
+              "context": {
+                "roleId": "voisine",
+                "text": "Est-ce que vous pourriez arroser mes plantes samedi ?"
+              },
+              "roleId": "voisin",
+              "options": [
+                { "optionId": "o1", "text": "Merci, c’est très gentil de votre part." },
+                { "optionId": "o2", "text": "Oui, la perceuse est dans la cuisine." },
+                { "optionId": "o3", "text": "Avec plaisir ! Vous me donnez la clé ?" },
+                { "optionId": "o4", "text": "Non, je n’ai pas reçu de colis." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He accepts and asks for the key to go in.",
+                "fr": "Il accepte et demande la clé pour entrer.",
+                "de": "Er sagt zu und bittet um den Schlüssel, um hineinzukommen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "desole-mais",
+              "context": {
+                "roleId": "voisine",
+                "text": "Ça vous dérangerait de me prêter votre voiture ?"
+              },
+              "roleId": "voisin",
+              "options": [
+                { "optionId": "o1", "text": "Avec plaisir ! Je n’ai pas de voiture." },
+                { "optionId": "o2", "text": "Je suis désolé, mais elle est au garage." },
+                { "optionId": "o3", "text": "Merci, vous êtes très gentille." },
+                { "optionId": "o4", "text": "Oui, j’ai arrosé les plantes." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The car is at the garage: he refuses politely.",
+                "fr": "La voiture est au garage : il refuse poliment.",
+                "de": "Das Auto ist in der Werkstatt: Er lehnt höflich ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "tres-gentil",
+              "context": { "roleId": "voisin", "text": "J’ai gardé votre colis. Le voilà." },
+              "roleId": "voisine",
+              "options": [
+                { "optionId": "o1", "text": "Je suis désolée, mais je n’ai pas votre colis." },
+                { "optionId": "o2", "text": "Est-ce que vous pourriez garder un chat ?" },
+                { "optionId": "o3", "text": "Avec plaisir ! Je vous écoute." },
+                { "optionId": "o4", "text": "Oh, merci ! C’est très gentil de votre part." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He gives her the parcel, so she thanks him.",
+                "fr": "Il lui donne le colis, donc elle le remercie.",
+                "de": "Er gibt ihr das Paket, also bedankt sie sich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-colis",
+              "wordId": "colis",
+              "prompt": { "en": "parcel", "de": "Paket" },
+              "accepted": { "answers": ["un colis", "un paquet"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un colis. Un paquet is also possible.",
+                "fr": "Nom masculin : un colis. Un paquet est aussi possible.",
+                "de": "Maskulines Nomen: un colis. Un paquet ist auch möglich."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-outil",
+              "wordId": "outil",
+              "prompt": { "en": "tool", "de": "Werkzeug" },
+              "accepted": { "answers": ["un outil"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un outil.",
+                "fr": "Nom masculin : un outil.",
+                "de": "Maskulines Nomen: un outil."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-perceuse",
+              "wordId": "perceuse",
+              "prompt": { "en": "power drill", "de": "Bohrmaschine" },
+              "accepted": { "answers": ["une perceuse", "une perceuse électrique"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une perceuse.",
+                "fr": "Nom féminin : une perceuse.",
+                "de": "Feminines Nomen: une perceuse."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-arroser",
+              "wordId": "arroser",
+              "prompt": { "en": "to water (plants)", "de": "gießen (Pflanzen)" },
+              "accepted": { "answers": ["arroser"] },
+              "answerExplanation": {
+                "en": "Arroser, with -rr- and one -s-.",
+                "fr": "Arroser, avec deux r et un seul s.",
+                "de": "Arroser, mit zwei r und nur einem s."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-garder",
+              "wordId": "garder",
+              "prompt": {
+                "en": "to keep (a parcel for someone): g…",
+                "de": "aufbewahren (ein Paket für jemanden): g…"
+              },
+              "accepted": { "answers": ["garder"] },
+              "answerExplanation": {
+                "en": "Garder un colis: to keep a parcel for someone.",
+                "fr": "Garder un colis : le conserver pour quelqu’un.",
+                "de": "Garder un colis: ein Paket für jemanden aufbewahren."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-preter",
+              "wordId": "preter",
+              "prompt": { "en": "to lend", "de": "(jemandem etwas) leihen" },
+              "accepted": { "answers": ["prêter"] },
+              "answerExplanation": {
+                "en": "Prêter, with an accent circonflexe on the first e.",
+                "fr": "Prêter, avec un accent circonflexe sur le premier e.",
+                "de": "Prêter, mit einem Accent circonflexe auf dem ersten e."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "vous-pourriez",
+              "context": {
+                "roleId": "voisin",
+                "text": "Bonsoir, madame. Vous avez besoin d’aide ?"
+              },
+              "roleId": "voisine",
+              "tokens": [
+                { "tokenId": "t1", "text": "pourrais" },
+                { "tokenId": "t2", "text": "Est-ce que vous" },
+                { "tokenId": "t3", "text": "me prêter" },
+                { "tokenId": "t5", "text": "me prête" },
+                { "tokenId": "t6", "text": "votre perceuse ?" },
+                { "tokenId": "t7", "text": "pourriez" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t2", "t7", "t3", "t6"]],
+              "answerExplanation": {
+                "en": "Vous goes with pourriez, and the next verb is in the infinitive: prêter.",
+                "fr": "Vous va avec pourriez, et le verbe suivant est à l’infinitif : prêter.",
+                "de": "Zu vous gehört pourriez, und das nächste Verb steht im Infinitiv: prêter."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "ca-derangerait",
+              "context": { "roleId": "voisin", "text": "Vous n’êtes pas chez vous demain ?" },
+              "roleId": "voisine",
+              "tokens": [
+                { "tokenId": "t1", "text": "de" },
+                { "tokenId": "t2", "text": "mon colis ?" },
+                { "tokenId": "t3", "text": "gardez" },
+                { "tokenId": "t4", "text": "dérangerait" },
+                { "tokenId": "t5", "text": "Ça vous" },
+                { "tokenId": "t6", "text": "à" },
+                { "tokenId": "t7", "text": "garder" }
+              ],
+              "distractorTokenIds": ["t3", "t6"],
+              "acceptedOrders": [["t5", "t4", "t1", "t7", "t2"]],
+              "answerExplanation": {
+                "en": "Ça vous dérangerait takes de + infinitive: de garder.",
+                "fr": "Ça vous dérangerait se construit avec de + infinitif : de garder.",
+                "de": "Nach Ça vous dérangerait steht de + Infinitiv: de garder."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "desole-mais",
+              "context": {
+                "roleId": "voisine",
+                "text": "Est-ce que vous pourriez m’aider samedi matin ?"
+              },
+              "roleId": "voisin",
+              "tokens": [
+                { "tokenId": "t1", "text": "désolée, mais" },
+                { "tokenId": "t2", "text": "travaille samedi." },
+                { "tokenId": "t3", "text": "Je suis" },
+                { "tokenId": "t4", "text": "travailler samedi." },
+                { "tokenId": "t5", "text": "désolé, mais" },
+                { "tokenId": "t6", "text": "je" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t3", "t5", "t6", "t2"]],
+              "answerExplanation": {
+                "en": "A man is speaking, so désolé has no final -e; after je the verb is travaille.",
+                "fr": "C’est un homme qui parle, donc désolé n’a pas de -e final ; après je, le verbe est travaille.",
+                "de": "Ein Mann spricht, also hat désolé kein zusätzliches -e am Ende; nach je heißt das Verb travaille."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "tres-gentil",
+              "context": {
+                "roleId": "voisin",
+                "text": "Vos plantes vont bien, madame. Voilà votre clé."
+              },
+              "roleId": "voisine",
+              "tokens": [
+                { "tokenId": "t1", "text": "votre" },
+                { "tokenId": "t2", "text": "à" },
+                { "tokenId": "t3", "text": "très gentil" },
+                { "tokenId": "t4", "text": "part." },
+                { "tokenId": "t5", "text": "Merci beaucoup, c’est" },
+                { "tokenId": "t6", "text": "vos" },
+                { "tokenId": "t7", "text": "de" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t5", "t3", "t7", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is de votre part; part is singular, so votre and not vos.",
+                "fr": "L’expression fixe est de votre part ; part est au singulier, donc votre et pas vos.",
+                "de": "Die feste Wendung ist de votre part; part steht im Singular, also votre und nicht vos."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "voisine",
+                  "before": "Bonsoir, monsieur.",
+                  "translation": {
+                    "en": "Good evening. I have a small favour to ask you.",
+                    "de": "Guten Abend. Ich möchte Sie um einen kleinen Gefallen bitten."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "petit-service",
+                    "accepted": {
+                      "answers": [
+                        "J’ai un petit service à vous demander",
+                        "J’aurais un petit service à vous demander",
+                        "Je voudrais vous demander un petit service",
+                        "J’aimerais vous demander un petit service",
+                        "J’ai une petite faveur à vous demander"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She announces her request: J’ai un petit service à vous demander.",
+                      "fr": "Elle annonce sa demande : J’ai un petit service à vous demander.",
+                      "de": "Sie kündigt ihre Bitte an: J’ai un petit service à vous demander."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "voisin",
+                  "before": "Bonsoir, madame. Qu’est-ce que je peux faire pour vous ?",
+                  "translation": {
+                    "en": "Good evening. What can I do for you?",
+                    "de": "Guten Abend. Was kann ich für Sie tun?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "voisine",
+                  "before": "Je vais chez ma sœur ce week-end.",
+                  "translation": {
+                    "en": "I’m going to my sister’s this weekend. Could you water my flowers?",
+                    "de": "Ich fahre dieses Wochenende zu meiner Schwester. Könnten Sie meine Blumen gießen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "vous-pourriez",
+                    "accepted": {
+                      "answers": ["Est-ce que vous pourriez", "Vous pourriez", "Pourriez-vous"]
+                    },
+                    "answerExplanation": {
+                      "en": "A polite request before an infinitive: Est-ce que vous pourriez arroser … ?",
+                      "fr": "Une demande polie avant un infinitif : Est-ce que vous pourriez arroser … ?",
+                      "de": "Eine höfliche Bitte vor einem Infinitiv: Est-ce que vous pourriez arroser … ?"
+                    }
+                  },
+                  "after": "arroser mes fleurs ?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "voisin",
+                  "before": "",
+                  "translation": {
+                    "en": "With pleasure! I love flowers.",
+                    "de": "Sehr gern! Ich liebe Blumen."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "avec-plaisir",
+                    "accepted": {
+                      "answers": [
+                        "Avec plaisir",
+                        "Avec grand plaisir",
+                        "Volontiers",
+                        "Très volontiers"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He accepts: Avec plaisir ! Volontiers is also possible.",
+                      "fr": "Il accepte : Avec plaisir ! Volontiers est aussi possible.",
+                      "de": "Er sagt zu: Avec plaisir ! Volontiers ist auch möglich."
+                    }
+                  },
+                  "after": "! J’adore les fleurs."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "voisine",
+                  "before": "Merci ! Et vendredi, je travaille.",
+                  "translation": {
+                    "en": "Thank you! And on Friday I’m working. Would you mind keeping a parcel for me?",
+                    "de": "Danke! Und am Freitag arbeite ich. Würde es Ihnen etwas ausmachen, ein Paket für mich aufzubewahren?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "ca-derangerait",
+                    "accepted": {
+                      "answers": [
+                        "Ça vous dérangerait de",
+                        "Est-ce que ça vous dérangerait de",
+                        "Cela vous dérangerait de",
+                        "Est-ce que cela vous dérangerait de",
+                        "Ça ne vous dérangerait pas de",
+                        "Cela ne vous dérangerait pas de",
+                        "Est-ce que ça ne vous dérangerait pas de",
+                        "Cela vous dérangerait-il de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A very polite request: Ça vous dérangerait de + infinitive.",
+                      "fr": "Une demande très polie : Ça vous dérangerait de + infinitif.",
+                      "de": "Eine sehr höfliche Bitte: Ça vous dérangerait de + Infinitiv."
+                    }
+                  },
+                  "after": "garder un colis pour moi ? (déranger)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "voisin",
+                  "before": "",
+                  "translation": {
+                    "en": "I’m sorry, but I’m not here on Friday.",
+                    "de": "Es tut mir leid, aber ich bin am Freitag nicht da."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "desole-mais",
+                    "accepted": {
+                      "answers": [
+                        "Je suis désolé, mais",
+                        "Je suis désolé mais",
+                        "Désolé, mais",
+                        "Désolé mais",
+                        "Je suis vraiment désolé, mais",
+                        "Je suis vraiment désolé mais",
+                        "Je regrette, mais",
+                        "Je regrette mais"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He refuses and gives the reason. A man writes désolé.",
+                      "fr": "Il refuse et donne la raison. Un homme écrit désolé.",
+                      "de": "Er lehnt ab und nennt den Grund. Ein Mann schreibt désolé."
+                    }
+                  },
+                  "after": "je ne suis pas là vendredi."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "voisine",
+                  "before": "Ce n’est pas grave. Je vais demander à mon amie Julie.",
+                  "translation": {
+                    "en": "It doesn’t matter. I’ll ask my friend Julie.",
+                    "de": "Das ist nicht schlimm. Ich werde meine Freundin Julie fragen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "voisin",
+                  "before": "Et pour les fleurs, vous me donnez votre clé ?",
+                  "translation": {
+                    "en": "And for the flowers, will you give me your key?",
+                    "de": "Und für die Blumen, geben Sie mir Ihren Schlüssel?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "voisine",
+                  "before": "Oui, la voilà. Merci beaucoup.",
+                  "translation": {
+                    "en": "Yes, here it is. Thank you very much. That’s very kind of you.",
+                    "de": "Ja, hier ist er. Vielen Dank. Das ist sehr nett von Ihnen."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "tres-gentil",
+                    "accepted": {
+                      "answers": [
+                        "C’est très gentil de votre part",
+                        "C’est très gentil à vous",
+                        "C’est très aimable de votre part",
+                        "C’est très aimable à vous",
+                        "C’est très sympa de votre part",
+                        "Vous êtes très gentil",
+                        "Vous êtes très aimable"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She thanks him for his help: C’est très gentil de votre part.",
+                      "fr": "Elle le remercie pour son aide : C’est très gentil de votre part.",
+                      "de": "Sie dankt ihm für seine Hilfe: C’est très gentil de votre part."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "voisin",
+                  "before": "Je vous en prie. Bon week-end, madame !",
+                  "translation": {
+                    "en": "You’re welcome. Have a good weekend!",
+                    "de": "Gern geschehen. Schönes Wochenende!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

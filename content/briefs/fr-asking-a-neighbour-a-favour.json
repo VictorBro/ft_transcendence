@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-a-neighbour-a-favour",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander un service à un voisin",
+  "objective": {
+    "en": "Ask a neighbour politely for a small favour, accept or refuse, and say thank you.",
+    "fr": "Demander poliment un petit service à un voisin, accepter ou refuser, et remercier.",
+    "de": "Einen Nachbarn höflich um einen kleinen Gefallen bitten, zusagen oder ablehnen und sich bedanken."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:47:41.454Z",
+    "inputHashes": { "outline": "ff7daa11dd590ff2946860a8e1d553cd17e28eb9d350ca9941a73f7c668fef91" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "A woman rings at her neighbour’s door to ask him for a few small favours.",
+    "fr": "Une femme sonne chez son voisin pour lui demander quelques petits services.",
+    "de": "Eine Frau klingelt bei ihrem Nachbarn und bittet ihn um ein paar kleine Gefallen."
+  },
+  "coverageNotes": {
+    "en": "Introducing the request (J’ai un petit service à vous demander), asking (Est-ce que vous pourriez, Ça vous dérangerait de), accepting (Avec plaisir), refusing (Je suis désolé, mais) and thanking (C’est très gentil de votre part). The words cover plants, parcels and tools.",
+    "fr": "Annoncer la demande (J’ai un petit service à vous demander), demander (Est-ce que vous pourriez, Ça vous dérangerait de), accepter (Avec plaisir), refuser (Je suis désolé, mais) et remercier (C’est très gentil de votre part). Les mots couvrent les plantes, les colis et les outils.",
+    "de": "Die Bitte ankündigen (J’ai un petit service à vous demander), bitten (Est-ce que vous pourriez, Ça vous dérangerait de), zusagen (Avec plaisir), ablehnen (Je suis désolé, mais) und danken (C’est très gentil de votre part). Die Wörter betreffen Pflanzen, Pakete und Werkzeug."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "voisine",
+      "label": "la voisine",
+      "translation": { "en": "the neighbour (woman)", "de": "die Nachbarin" }
+    },
+    {
+      "id": "voisin",
+      "label": "le voisin",
+      "translation": { "en": "the neighbour (man)", "de": "der Nachbar" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "petit-service",
+      "text": "J’ai un petit service à vous demander.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I have a small favour to ask you."],
+        "de": ["Ich möchte Sie um einen kleinen Gefallen bitten."]
+      },
+      "explanation": {
+        "en": "Announces a request before you make it. Polite, with vous.",
+        "fr": "Annonce une demande avant de la faire. Poli, avec vous.",
+        "de": "Kündigt eine Bitte an, bevor du sie aussprichst. Höflich, mit vous."
+      },
+      "example": {
+        "text": "Excusez-moi, j’ai un petit service à vous demander.",
+        "translation": {
+          "en": "Excuse me, I have a small favour to ask you.",
+          "de": "Entschuldigung, ich möchte Sie um einen kleinen Gefallen bitten."
+        }
+      }
+    },
+    {
+      "id": "vous-pourriez",
+      "text": "Est-ce que vous pourriez",
+      "openEnd": true,
+      "translations": { "en": ["Could you"], "de": ["Könnten Sie"] },
+      "explanation": {
+        "en": "A polite request with vous. A verb in the infinitive follows: Est-ce que vous pourriez m’aider ?",
+        "fr": "Une demande polie avec vous. Un verbe à l’infinitif suit : Est-ce que vous pourriez m’aider ?",
+        "de": "Eine höfliche Bitte mit vous. Danach steht ein Verb im Infinitiv: Est-ce que vous pourriez m’aider ?"
+      },
+      "example": {
+        "text": "Est-ce que vous pourriez garder ma clé ?",
+        "translation": {
+          "en": "Could you keep my key?",
+          "de": "Könnten Sie meinen Schlüssel aufbewahren?"
+        }
+      }
+    },
+    {
+      "id": "ca-derangerait",
+      "text": "Ça vous dérangerait de",
+      "openEnd": true,
+      "translations": { "en": ["Would you mind"], "de": ["Würde es Ihnen etwas ausmachen"] },
+      "explanation": {
+        "en": "A very polite request with vous, followed by an infinitive. To accept, the other person can say Pas du tout (not at all).",
+        "fr": "Une demande très polie avec vous, suivie d’un infinitif. Pour accepter, l’autre personne peut dire Pas du tout.",
+        "de": "Eine sehr höfliche Bitte mit vous, gefolgt von einem Infinitiv. Zum Zusagen kann die andere Person Pas du tout (überhaupt nicht) sagen."
+      },
+      "example": {
+        "text": "Ça vous dérangerait de fermer la porte ?",
+        "translation": {
+          "en": "Would you mind closing the door?",
+          "de": "Würde es Ihnen etwas ausmachen, die Tür zu schließen?"
+        }
+      }
+    },
+    {
+      "id": "avec-plaisir",
+      "text": "Avec plaisir !",
+      "openEnd": false,
+      "translations": { "en": ["With pleasure!"], "de": ["Sehr gern!"] },
+      "explanation": {
+        "en": "Accepts a request warmly. It works with vous and with tu.",
+        "fr": "Accepte une demande avec chaleur. On peut le dire avec vous et avec tu.",
+        "de": "Sagt herzlich zu. Es passt zu vous und zu tu."
+      },
+      "example": {
+        "text": "Garder votre chat ? Avec plaisir !",
+        "translation": {
+          "en": "Look after your cat? With pleasure!",
+          "de": "Auf Ihre Katze aufpassen? Sehr gern!"
+        }
+      }
+    },
+    {
+      "id": "desole-mais",
+      "text": "Je suis désolé, mais",
+      "openEnd": true,
+      "translations": { "en": ["I’m sorry, but"], "de": ["Es tut mir leid, aber"] },
+      "explanation": {
+        "en": "Refuses politely; the reason follows. A man writes désolé, a woman writes désolée.",
+        "fr": "Refuse poliment ; la raison suit. Un homme écrit désolé, une femme écrit désolée.",
+        "de": "Lehnt höflich ab; danach folgt der Grund. Ein Mann schreibt désolé, eine Frau désolée."
+      },
+      "example": {
+        "text": "Je suis désolé, mais je pars ce soir.",
+        "translation": {
+          "en": "I’m sorry, but I’m leaving this evening.",
+          "de": "Es tut mir leid, aber ich fahre heute Abend weg."
+        }
+      }
+    },
+    {
+      "id": "tres-gentil",
+      "text": "C’est très gentil de votre part.",
+      "openEnd": false,
+      "translations": {
+        "en": ["That’s very kind of you."],
+        "de": ["Das ist sehr nett von Ihnen."]
+      },
+      "explanation": {
+        "en": "Thanks someone for their help, with vous. It often comes after merci.",
+        "fr": "Remercie quelqu’un pour son aide, avec vous. On le dit souvent après merci.",
+        "de": "Dankt jemandem für seine Hilfe, mit vous. Es steht oft nach merci."
+      },
+      "example": {
+        "text": "Merci pour votre aide. C’est très gentil de votre part.",
+        "translation": {
+          "en": "Thank you for your help. That’s very kind of you.",
+          "de": "Danke für Ihre Hilfe. Das ist sehr nett von Ihnen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "colis",
+      "term": "colis",
+      "teachingForm": "un colis",
+      "translations": { "en": ["parcel", "package"], "de": ["Paket"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un colis. The final -s is silent, and the plural is the same: des colis.",
+        "fr": "Nom masculin : un colis. Le -s final est muet, et le pluriel est identique : des colis.",
+        "de": "Maskulines Nomen: un colis. Das -s am Ende ist stumm, und der Plural ist gleich: des colis."
+      },
+      "example": {
+        "text": "Le facteur a apporté un colis.",
+        "translation": {
+          "en": "The postman brought a parcel.",
+          "de": "Der Briefträger hat ein Paket gebracht."
+        }
+      }
+    },
+    {
+      "id": "outil",
+      "term": "outil",
+      "teachingForm": "un outil",
+      "translations": { "en": ["tool"], "de": ["Werkzeug"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un outil. The final -l is silent.",
+        "fr": "Nom masculin : un outil. Le -l final est muet.",
+        "de": "Maskulines Nomen: un outil. Das -l am Ende ist stumm."
+      },
+      "example": {
+        "text": "J’ai besoin d’un outil pour réparer mon vélo.",
+        "translation": {
+          "en": "I need a tool to repair my bike.",
+          "de": "Ich brauche ein Werkzeug, um mein Fahrrad zu reparieren."
+        }
+      }
+    },
+    {
+      "id": "perceuse",
+      "term": "perceuse",
+      "teachingForm": "une perceuse",
+      "translations": { "en": ["power drill", "drill"], "de": ["Bohrmaschine"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une perceuse. This tool makes holes in a wall.",
+        "fr": "Nom féminin : une perceuse. Cet outil fait des trous dans un mur.",
+        "de": "Feminines Nomen: une perceuse. Dieses Werkzeug macht Löcher in eine Wand."
+      },
+      "example": {
+        "text": "La perceuse de mon père fait beaucoup de bruit.",
+        "translation": {
+          "en": "My father’s power drill makes a lot of noise.",
+          "de": "Die Bohrmaschine meines Vaters macht viel Lärm."
+        }
+      }
+    },
+    {
+      "id": "arroser",
+      "term": "arroser",
+      "teachingForm": "arroser",
+      "translations": { "en": ["to water"], "de": ["gießen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Regular -er verb: j’arrose les plantes, I give them water.",
+        "fr": "Verbe régulier en -er : j’arrose les plantes, je leur donne de l’eau.",
+        "de": "Regelmäßiges Verb auf -er: j’arrose les plantes, ich gebe ihnen Wasser."
+      },
+      "example": {
+        "text": "Je dois arroser les plantes ce soir.",
+        "translation": {
+          "en": "I have to water the plants this evening.",
+          "de": "Ich muss heute Abend die Pflanzen gießen."
+        }
+      }
+    },
+    {
+      "id": "garder",
+      "term": "garder",
+      "teachingForm": "garder",
+      "translations": {
+        "en": ["to keep", "to look after"],
+        "de": ["aufbewahren", "aufpassen auf"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Regular -er verb: you keep a parcel for someone, or look after a cat.",
+        "fr": "Verbe régulier en -er : on garde un colis pour quelqu’un, ou on garde un chat.",
+        "de": "Regelmäßiges Verb auf -er: Man bewahrt ein Paket für jemanden auf oder passt auf eine Katze auf."
+      },
+      "example": {
+        "text": "Tu peux garder mon sac cinq minutes ?",
+        "translation": {
+          "en": "Can you keep my bag for five minutes?",
+          "de": "Kannst du fünf Minuten auf meine Tasche aufpassen?"
+        }
+      }
+    },
+    {
+      "id": "preter",
+      "term": "prêter",
+      "teachingForm": "prêter",
+      "translations": { "en": ["to lend"], "de": ["leihen", "verleihen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Regular -er verb, with an accent circonflexe on the first e: prêter quelque chose à quelqu’un.",
+        "fr": "Verbe régulier en -er, avec un accent circonflexe sur le premier e : prêter quelque chose à quelqu’un.",
+        "de": "Regelmäßiges Verb auf -er, mit einem Accent circonflexe auf dem ersten e: prêter quelque chose à quelqu’un."
+      },
+      "example": {
+        "text": "Elle va prêter son vélo à Paul.",
+        "translation": {
+          "en": "She is going to lend her bike to Paul.",
+          "de": "Sie wird Paul ihr Fahrrad leihen."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

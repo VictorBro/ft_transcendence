@@ -1,0 +1,1723 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-arguing-in-writing",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "De la problématique à la conclusion : l’essai argumenté",
+  "objective": {
+    "en": "Write an argued essay: ask the central question, announce the outline, give an example, answer an objection and conclude.",
+    "fr": "Rédiger un essai argumenté : poser la problématique, annoncer le plan, donner un exemple, répondre à une objection et conclure.",
+    "de": "Einen argumentativen Essay schreiben: die Leitfrage stellen, die Gliederung ankündigen, ein Beispiel geben, einen Einwand beantworten und zum Schluss kommen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:55:55.122Z",
+    "inputHashes": {
+      "outline": "bb9b57bee8b01468b9b4cd2502707a427c76d81d7e1d8a7c341f6e7c4a90955b",
+      "brief": "3aee3994416df9a16e0be50fe7a8914e7a1930179f58b05e5799092a51846d1b"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["accroche", "problematique", "plan", "developpement"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "peut-on-affirmer",
+                "nous-verrons",
+                "en-temoigne",
+                "objecter",
+                "il-nen-reste",
+                "au-terme",
+                "reste-a-savoir"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "tuteur",
+                  "text": "Bonjour, Inès. Où en est votre essai sur la gratuité des musées ?",
+                  "translation": {
+                    "en": "Hello, Inès. How is your essay on free museum entry coming along?",
+                    "de": "Guten Tag, Inès. Wie weit sind Sie mit Ihrem Essay über den freien Eintritt in Museen?"
+                  },
+                  "note": {
+                    "en": "Où en est… ? asks how far something has got.",
+                    "fr": "Où en est… ? demande à quel stade se trouve un travail.",
+                    "de": "Où en est… ? fragt nach dem Stand einer Arbeit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "etudiante",
+                  "text": "L’introduction est prête. Ma problématique : « Dès lors, peut-on affirmer que la gratuité démocratise la culture ? »",
+                  "translation": {
+                    "en": "The introduction is ready. My central question: ‘Can it therefore be claimed that free entry makes culture accessible to all?’",
+                    "de": "Die Einleitung ist fertig. Meine Leitfrage: „Kann man also behaupten, dass freier Eintritt die Kultur allen zugänglich macht?“"
+                  },
+                  "note": {
+                    "en": "The inversion peut-on suits a formal written question.",
+                    "fr": "L’inversion peut-on convient à une question écrite soutenue.",
+                    "de": "Die Inversion peut-on passt zu einer gehobenen schriftlichen Frage."
+                  },
+                  "expressionIds": ["peut-on-affirmer"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "tuteur",
+                  "text": "La question est nette. Et comment annoncez-vous le plan ?",
+                  "translation": {
+                    "en": "The question is clear. And how do you announce the outline?",
+                    "de": "Die Frage ist klar. Und wie kündigen Sie die Gliederung an?"
+                  },
+                  "note": {
+                    "en": "The outline comes just after the central question.",
+                    "fr": "Le plan vient juste après la problématique.",
+                    "de": "Die Gliederung folgt direkt auf die Leitfrage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "etudiante",
+                  "text": "« Nous verrons d’abord que le prix freine certains visiteurs, puis que d’autres obstacles subsistent. »",
+                  "translation": {
+                    "en": "‘We shall first see that the price puts some visitors off, then that other obstacles remain.’",
+                    "de": "„Wir werden zunächst sehen, dass der Preis manche Besucher abhält, und dann, dass andere Hindernisse bestehen bleiben.“"
+                  },
+                  "note": {
+                    "en": "D’abord que… puis que…: repeat que before each part.",
+                    "fr": "D’abord que… puis que… : répète que devant chaque partie.",
+                    "de": "D’abord que… puis que…: Wiederhole que vor jedem Teil."
+                  },
+                  "expressionIds": ["nous-verrons"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "tuteur",
+                  "text": "Bien. Quel exemple donnez-vous dans la première partie ?",
+                  "translation": {
+                    "en": "Good. What example do you give in the first part?",
+                    "de": "Gut. Welches Beispiel geben Sie im ersten Teil?"
+                  },
+                  "note": {
+                    "en": "An argument convinces better with a precise example.",
+                    "fr": "Un argument convainc mieux avec un exemple précis.",
+                    "de": "Ein Argument überzeugt mit einem konkreten Beispiel besser."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "etudiante",
+                  "text": "« Le prix compte. En témoigne l’affluence lors des journées gratuites. »",
+                  "translation": {
+                    "en": "‘Price matters. This is shown by the crowds on free days.’",
+                    "de": "„Der Preis zählt. Davon zeugt der Andrang an den Tagen mit freiem Eintritt.“"
+                  },
+                  "note": {
+                    "en": "The subject, l’affluence, follows the verb and is singular: témoigne.",
+                    "fr": "Le sujet, l’affluence, suit le verbe et il est singulier : témoigne.",
+                    "de": "Das Subjekt l’affluence folgt dem Verb und steht im Singular: témoigne."
+                  },
+                  "expressionIds": ["en-temoigne"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "tuteur",
+                  "text": "Pensez aussi à votre lecteur : que pourrait-il vous répondre ?",
+                  "translation": {
+                    "en": "Think of your reader too: what might he say in reply?",
+                    "de": "Denken Sie auch an Ihren Leser: Was könnte er Ihnen entgegnen?"
+                  },
+                  "note": {
+                    "en": "The tutor asks for an opposing argument.",
+                    "fr": "Le tuteur demande un argument adverse.",
+                    "de": "Der Tutor verlangt ein Gegenargument."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "etudiante",
+                  "text": "« On pourrait objecter que la gratuité coûte cher à l’État. »",
+                  "translation": {
+                    "en": "‘One might object that free entry costs the state a lot of money.’",
+                    "de": "„Man könnte einwenden, dass der freie Eintritt den Staat viel Geld kostet.“"
+                  },
+                  "note": {
+                    "en": "The conditional pourrait keeps the objection at a distance.",
+                    "fr": "Le conditionnel pourrait met l’objection à distance.",
+                    "de": "Das Conditionnel pourrait hält den Einwand auf Distanz."
+                  },
+                  "expressionIds": ["objecter"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "tuteur",
+                  "text": "Il faut lui répondre sans nier ce qu’il y a de juste dans cette critique.",
+                  "translation": {
+                    "en": "You must answer him without denying what is fair in this criticism.",
+                    "de": "Sie müssen ihm antworten, ohne zu leugnen, was an dieser Kritik richtig ist."
+                  },
+                  "note": {
+                    "en": "This is the principle of concession: admit, then reply.",
+                    "fr": "C’est le principe de la concession : admettre, puis répondre.",
+                    "de": "Das ist das Prinzip des Zugeständnisses: einräumen, dann antworten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "etudiante",
+                  "text": "« Si cette dépense est réelle, il n’en reste pas moins que la culture est un bien commun. »",
+                  "translation": {
+                    "en": "‘Although this expense is real, the fact remains that culture is a common good.’",
+                    "de": "„Auch wenn diese Ausgabe real ist, so bleibt doch festzuhalten, dass Kultur ein Gemeingut ist.“"
+                  },
+                  "note": {
+                    "en": "Si introduces the point conceded, not a condition.",
+                    "fr": "Si introduit le point concédé, pas une condition.",
+                    "de": "Si leitet das Zugeständnis ein, keine Bedingung."
+                  },
+                  "expressionIds": ["il-nen-reste"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "tuteur",
+                  "text": "Excellente concession. Il ne manque plus que la conclusion.",
+                  "translation": {
+                    "en": "An excellent concession. Only the conclusion is missing now.",
+                    "de": "Ein ausgezeichnetes Zugeständnis. Jetzt fehlt nur noch der Schluss."
+                  },
+                  "note": {
+                    "en": "Il ne manque plus que… names the last thing still missing.",
+                    "fr": "Il ne manque plus que… nomme la dernière chose qui manque.",
+                    "de": "Il ne manque plus que… nennt das Letzte, was noch fehlt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "etudiante",
+                  "text": "« Au terme de cette réflexion, la gratuité apparaît utile, mais insuffisante. Reste à savoir si l’école peut prendre le relais. »",
+                  "translation": {
+                    "en": "‘At the end of this discussion, free entry appears useful but insufficient. It remains to be seen whether schools can take over.’",
+                    "de": "„Am Ende dieser Überlegungen erscheint der freie Eintritt nützlich, aber unzureichend. Bleibt die Frage, ob die Schule hier weitermachen kann.“"
+                  },
+                  "note": {
+                    "en": "First the answer to the central question, then the wider question.",
+                    "fr": "D’abord la réponse à la problématique, puis l’ouverture.",
+                    "de": "Erst die Antwort auf die Leitfrage, dann der Ausblick."
+                  },
+                  "expressionIds": ["au-terme", "reste-a-savoir"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "tuteur",
+                  "text": "C’est solide. Relisez vos transitions et rendez-moi le tout vendredi.",
+                  "translation": {
+                    "en": "That’s solid. Reread your transitions and hand it all in to me on Friday.",
+                    "de": "Das ist solide. Lesen Sie Ihre Überleitungen noch einmal durch und geben Sie mir alles am Freitag ab."
+                  },
+                  "note": {
+                    "en": "A transition links one part of the essay to the next.",
+                    "fr": "Une transition relie une partie de l’essai à la suivante.",
+                    "de": "Eine Überleitung verbindet einen Teil des Essays mit dem nächsten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "etudiante",
+                  "text": "Entendu. Merci pour vos conseils, monsieur !",
+                  "translation": {
+                    "en": "Understood. Thank you for your advice!",
+                    "de": "Verstanden. Vielen Dank für Ihre Ratschläge!"
+                  },
+                  "note": {
+                    "en": "Entendu accepts an instruction politely.",
+                    "fr": "Entendu accepte poliment une consigne.",
+                    "de": "Mit Entendu nimmt man eine Anweisung höflich an."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "peut-on-affirmer",
+                  "answerExplanation": {
+                    "en": "Asks the central question at the end of the introduction.",
+                    "fr": "Pose la problématique à la fin de l’introduction.",
+                    "de": "Stellt am Ende der Einleitung die Leitfrage."
+                  }
+                },
+                {
+                  "id": "nous-verrons",
+                  "answerExplanation": {
+                    "en": "Announces the first part of the outline; puis que… announces the next.",
+                    "fr": "Annonce la première partie du plan ; puis que… annonce la suivante.",
+                    "de": "Kündigt den ersten Teil der Gliederung an; puis que… kündigt den nächsten an."
+                  }
+                },
+                {
+                  "id": "en-temoigne",
+                  "answerExplanation": {
+                    "en": "Introduces an example as proof; the subject follows the verb.",
+                    "fr": "Introduit un exemple comme preuve ; le sujet suit le verbe.",
+                    "de": "Führt ein Beispiel als Beleg ein; das Subjekt folgt dem Verb."
+                  }
+                },
+                {
+                  "id": "objecter",
+                  "answerExplanation": {
+                    "en": "Presents an opposing argument at a distance, in the conditional.",
+                    "fr": "Présente un argument adverse avec distance, au conditionnel.",
+                    "de": "Nennt ein Gegenargument mit Distanz, im Conditionnel."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "il-nen-reste",
+                  "answerExplanation": {
+                    "en": "Maintains your argument after a point you have conceded.",
+                    "fr": "Maintient ton argument après un point concédé.",
+                    "de": "Hält nach einem Zugeständnis an deinem Argument fest."
+                  }
+                },
+                {
+                  "id": "au-terme",
+                  "answerExplanation": {
+                    "en": "Opens the conclusion and introduces your final answer.",
+                    "fr": "Ouvre la conclusion et amène ta réponse finale.",
+                    "de": "Leitet den Schluss und deine abschließende Antwort ein."
+                  }
+                },
+                {
+                  "id": "reste-a-savoir",
+                  "answerExplanation": {
+                    "en": "Opens the debate onto a question that is still unanswered.",
+                    "fr": "Ouvre le débat sur une question encore sans réponse.",
+                    "de": "Öffnet die Debatte für eine noch unbeantwortete Frage."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "accroche",
+                  "answerExplanation": {
+                    "en": "Une accroche catches the reader’s interest at the very start.",
+                    "fr": "Une accroche éveille l’intérêt du lecteur dès le début.",
+                    "de": "Une accroche weckt gleich am Anfang das Interesse des Lesers."
+                  }
+                },
+                {
+                  "id": "problematique",
+                  "answerExplanation": {
+                    "en": "Une problématique is the question the essay answers.",
+                    "fr": "Une problématique est la question à laquelle l’essai répond.",
+                    "de": "Une problématique ist die Frage, die der Essay beantwortet."
+                  }
+                },
+                {
+                  "id": "plan",
+                  "answerExplanation": {
+                    "en": "Un plan gives the order of the parts.",
+                    "fr": "Un plan donne l’ordre des parties.",
+                    "de": "Un plan gibt die Reihenfolge der Teile an."
+                  }
+                },
+                {
+                  "id": "developpement",
+                  "answerExplanation": {
+                    "en": "Un développement stands between the introduction and the conclusion.",
+                    "fr": "Un développement se place entre l’introduction et la conclusion.",
+                    "de": "Un développement steht zwischen Einleitung und Schluss."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["accroche", "problematique", "plan", "developpement"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "peut-on-affirmer",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Quelle problématique avez-vous retenue pour votre essai sur le travail ?"
+              },
+              "roleId": "etudiante",
+              "before": "«",
+              "after": "le télétravail isole les salariés ? »",
+              "choiceExpressionIds": [
+                "nous-verrons",
+                "peut-on-affirmer",
+                "objecter",
+                "il-nen-reste"
+              ],
+              "answerExplanation": {
+                "en": "The question mark calls for a direct question: peut-on… ? The other three make statements.",
+                "fr": "Le point d’interrogation demande une question directe : peut-on… ? Les trois autres expressions affirment.",
+                "de": "Das Fragezeichen verlangt eine direkte Frage: peut-on… ? Die drei anderen Ausdrücke bilden Aussagen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "nous-verrons",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Votre essai porte sur les notes à l’école. Annoncez-moi vos deux parties."
+              },
+              "roleId": "etudiante",
+              "before": "«",
+              "after": "les notes rassurent les familles, puis, dans une seconde partie, qu’elles découragent certains élèves. »",
+              "choiceExpressionIds": ["objecter", "en-temoigne", "nous-verrons", "reste-a-savoir"],
+              "answerExplanation": {
+                "en": "Puis, dans une seconde partie, que… continues an outline begun with nous verrons d’abord que.",
+                "fr": "Puis, dans une seconde partie, que… continue un plan commencé par nous verrons d’abord que.",
+                "de": "Puis, dans une seconde partie, que… setzt eine Gliederung fort, die mit nous verrons d’abord que beginnt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "en-temoigne",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Il manque un exemple après votre première affirmation."
+              },
+              "roleId": "etudiante",
+              "before": "« Le vélo progresse en ville.",
+              "after": "la multiplication des pistes cyclables. »",
+              "choiceExpressionIds": ["reste-a-savoir", "objecter", "nous-verrons", "en-temoigne"],
+              "answerExplanation": {
+                "en": "Only a noun group follows the gap, and it is the subject of témoigne. The other three need a whole clause.",
+                "fr": "Le trou est suivi d’un simple groupe nominal, sujet de témoigne. Les trois autres demandent une proposition entière.",
+                "de": "Auf die Lücke folgt nur eine Nominalgruppe, das Subjekt von témoigne. Die drei anderen brauchen einen ganzen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "objecter",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Vous voulez réduire la place de la voiture. Que diraient vos adversaires ?"
+              },
+              "roleId": "etudiante",
+              "before": "«",
+              "after": "la voiture demeure indispensable à la campagne. À cette critique, nous répondrons que l’offre de bus peut s’y développer. »",
+              "choiceExpressionIds": [
+                "objecter",
+                "peut-on-affirmer",
+                "en-temoigne",
+                "reste-a-savoir"
+              ],
+              "answerExplanation": {
+                "en": "Cette critique refers back to an objection, introduced by on pourrait objecter que.",
+                "fr": "Cette critique renvoie à une objection, introduite par on pourrait objecter que.",
+                "de": "Cette critique verweist auf einen Einwand, eingeleitet mit on pourrait objecter que."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "il-nen-reste",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Lisez-moi la toute dernière phrase de votre développement."
+              },
+              "roleId": "etudiante",
+              "before": "« Si l’examen final rassure les universités,",
+              "after": "le contrôle continu évalue mieux les progrès. »",
+              "choiceExpressionIds": [
+                "en-temoigne",
+                "il-nen-reste",
+                "peut-on-affirmer",
+                "nous-verrons"
+              ],
+              "answerExplanation": {
+                "en": "After si + a conceded point, il n’en reste pas moins que brings in your own argument. Announcing a plan makes no sense at the end of the main body.",
+                "fr": "Après si + un point concédé, il n’en reste pas moins que amène ton propre argument. Annoncer un plan n’a pas de sens à la fin du développement.",
+                "de": "Nach si + Zugeständnis führt il n’en reste pas moins que dein eigenes Argument ein. Eine Gliederung am Ende des Hauptteils anzukündigen, ergibt keinen Sinn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "au-terme",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Comment commence votre conclusion sur le sport de haut niveau ?"
+              },
+              "roleId": "etudiante",
+              "before": "«",
+              "after": ", il apparaît que ses bienfaits l’emportent sur ses risques. »",
+              "choiceExpressionIds": ["peut-on-affirmer", "reste-a-savoir", "au-terme", "objecter"],
+              "answerExplanation": {
+                "en": "The comma follows an introductory phrase. The other three end in que or si and cannot be cut off by this comma.",
+                "fr": "La virgule suit un complément placé en tête. Les trois autres finissent par que ou si et ne peuvent pas être suivies de cette virgule.",
+                "de": "Das Komma folgt auf eine einleitende Wendung. Die drei anderen enden auf que oder si und können nicht vor diesem Komma stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "reste-a-savoir",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Votre bilan est fait. Comment élargissez-vous le débat ?"
+              },
+              "roleId": "etudiante",
+              "before": "«",
+              "after": "cette mesure survivra ou non à la prochaine élection. »",
+              "choiceExpressionIds": [
+                "nous-verrons",
+                "objecter",
+                "peut-on-affirmer",
+                "reste-a-savoir"
+              ],
+              "answerExplanation": {
+                "en": "Ou non goes with an indirect question in si. The other three end in que.",
+                "fr": "Ou non va avec une question indirecte en si. Les trois autres expressions finissent par que.",
+                "de": "Ou non gehört zu einer indirekten Frage mit si. Die drei anderen Ausdrücke enden auf que."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "peut-on-affirmer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dès lors," },
+                { "tokenId": "t2", "text": "peut-on" },
+                { "tokenId": "t3", "text": "affirmer que" },
+                { "tokenId": "t4", "text": "la publicité" },
+                { "tokenId": "t5", "text": "manipule" },
+                { "tokenId": "t6", "text": "les enfants ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Dès lors opens the sentence, then comes the inversion peut-on.",
+                "fr": "Dès lors ouvre la phrase, puis vient l’inversion peut-on.",
+                "de": "Dès lors eröffnet den Satz, dann folgt die Inversion peut-on."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "nous-verrons",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous verrons" },
+                { "tokenId": "t2", "text": "d’abord que" },
+                { "tokenId": "t3", "text": "le tourisme" },
+                { "tokenId": "t4", "text": "crée des emplois," },
+                { "tokenId": "t5", "text": "puis qu’il" },
+                { "tokenId": "t6", "text": "abîme les paysages." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "D’abord que introduces the first part, puis que the second.",
+                "fr": "D’abord que introduit la première partie, puis que la seconde.",
+                "de": "D’abord que leitet den ersten Teil ein, puis que den zweiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "en-temoigne",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le cinéma" },
+                { "tokenId": "t2", "text": "résiste bien :" },
+                { "tokenId": "t3", "text": "en témoigne" },
+                { "tokenId": "t4", "text": "la fréquentation" },
+                { "tokenId": "t5", "text": "des salles" },
+                { "tokenId": "t6", "text": "en été." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The claim comes first, then en témoigne and its subject.",
+                "fr": "L’affirmation vient d’abord, puis en témoigne et son sujet.",
+                "de": "Zuerst kommt die Behauptung, dann en témoigne und sein Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "objecter",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On pourrait" },
+                { "tokenId": "t2", "text": "objecter que" },
+                { "tokenId": "t3", "text": "cette réforme" },
+                { "tokenId": "t4", "text": "coûtera cher" },
+                { "tokenId": "t5", "text": "aux petites communes." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "On pourrait objecter que introduces the whole opposing argument.",
+                "fr": "On pourrait objecter que introduit tout l’argument adverse.",
+                "de": "On pourrait objecter que leitet das ganze Gegenargument ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "il-nen-reste",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si la ville" },
+                { "tokenId": "t2", "text": "attire les jeunes," },
+                { "tokenId": "t3", "text": "il n’en reste" },
+                { "tokenId": "t4", "text": "pas moins que" },
+                { "tokenId": "t5", "text": "la campagne" },
+                { "tokenId": "t6", "text": "les fait rêver." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the point conceded with si, then il n’en reste pas moins que and your argument.",
+                "fr": "D’abord le point concédé avec si, puis il n’en reste pas moins que et ton argument.",
+                "de": "Erst das Zugeständnis mit si, dann il n’en reste pas moins que und dein Argument."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "au-terme",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Au terme" },
+                { "tokenId": "t2", "text": "de cette réflexion," },
+                { "tokenId": "t3", "text": "le télétravail" },
+                { "tokenId": "t4", "text": "apparaît comme" },
+                { "tokenId": "t5", "text": "un progrès" },
+                { "tokenId": "t6", "text": "fragile." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The introductory phrase comes first, then a comma and the final answer.",
+                "fr": "La formule vient en tête, puis une virgule et la réponse finale.",
+                "de": "Die Wendung steht am Anfang, dann folgen ein Komma und die abschließende Antwort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "reste-a-savoir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Reste" },
+                { "tokenId": "t2", "text": "à savoir" },
+                { "tokenId": "t3", "text": "si les citoyens" },
+                { "tokenId": "t4", "text": "accepteront" },
+                { "tokenId": "t5", "text": "ce nouvel impôt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After si, an indirect question keeps the order subject + verb.",
+                "fr": "Après si, la question indirecte garde l’ordre sujet + verbe.",
+                "de": "Nach si behält die indirekte Frage die Reihenfolge Subjekt + Verb."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "peut-on-affirmer",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Votre introduction présente bien le sujet, mais quelle question posez-vous ?"
+              },
+              "roleId": "etudiante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Au terme de cette réflexion, le papier garde l’avantage."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Dès lors, peut-on affirmer que la lecture sur écran fragilise la mémoire ?"
+                },
+                { "optionId": "o3", "text": "En témoigne une enquête menée auprès de lycéens." },
+                {
+                  "optionId": "o4",
+                  "text": "Nous verrons d’abord que l’écran fatigue, puis qu’il distrait."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The tutor wants the central question; the other replies conclude, give an example or announce the outline.",
+                "fr": "Le tuteur attend la problématique ; les autres réponses concluent, donnent un exemple ou annoncent le plan.",
+                "de": "Der Tutor will die Leitfrage hören; die anderen Antworten ziehen ein Fazit, geben ein Beispiel oder kündigen die Gliederung an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "nous-verrons",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Votre question est posée. Et vos deux parties, comment les annoncez-vous ?"
+              },
+              "roleId": "etudiante",
+              "options": [
+                { "optionId": "o1", "text": "Reste à savoir si les éditeurs s’adapteront." },
+                { "optionId": "o2", "text": "En témoigne la vente de tablettes." },
+                {
+                  "optionId": "o3",
+                  "text": "Nous verrons d’abord que l’écran est pratique, puis que le papier aide à se concentrer."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Dès lors, peut-on affirmer que le livre papier disparaîtra ?"
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "D’abord que… puis que… announces two parts.",
+                "fr": "D’abord que… puis que… annonce deux parties.",
+                "de": "D’abord que… puis que… kündigt zwei Teile an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "en-temoigne",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Vous écrivez que les adolescents aiment encore lire. Quel exemple le prouve ?"
+              },
+              "roleId": "etudiante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "En témoigne le succès des clubs de lecture dans les collèges."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "On pourrait objecter que les adolescents lisent peu."
+                },
+                { "optionId": "o3", "text": "Reste à savoir si cette habitude durera." },
+                { "optionId": "o4", "text": "Dès lors, peut-on affirmer que la lecture recule ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "En témoigne introduces a fact that proves the claim.",
+                "fr": "En témoigne introduit un fait qui prouve l’affirmation.",
+                "de": "En témoigne führt eine Tatsache ein, die die Behauptung belegt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "objecter",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Vous défendez le livre papier. Quel argument adverse présentez-vous ?"
+              },
+              "roleId": "etudiante",
+              "options": [
+                { "optionId": "o1", "text": "Reste à savoir si les bibliothèques suivront." },
+                {
+                  "optionId": "o2",
+                  "text": "Au terme de cette réflexion, le livre papier mérite d’être défendu."
+                },
+                { "optionId": "o3", "text": "En témoigne le plaisir de tourner les pages." },
+                {
+                  "optionId": "o4",
+                  "text": "On pourrait objecter que les livres numériques prennent moins de place."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "On pourrait objecter que gives the opponent’s argument, here in favour of digital books.",
+                "fr": "On pourrait objecter que donne l’argument de l’adversaire, ici en faveur du numérique.",
+                "de": "On pourrait objecter que nennt das Argument der Gegenseite, hier zugunsten digitaler Bücher."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "il-nen-reste",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Reconnaissez l’avantage du numérique, puis maintenez votre thèse, en une seule phrase."
+              },
+              "roleId": "etudiante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "On pourrait objecter que le numérique est moins cher."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Si le numérique est pratique, il n’en reste pas moins que le papier favorise la concentration."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Nous verrons d’abord que le numérique est pratique, puis qu’il est économique."
+                },
+                { "optionId": "o4", "text": "En témoigne le prix des livres numériques." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Only this reply both concedes a point (si…) and maintains the thesis.",
+                "fr": "Seule cette réponse concède un point (si…) et maintient la thèse.",
+                "de": "Nur diese Antwort räumt etwas ein (si…) und hält zugleich an der These fest."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "au-terme",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Nous voici à la conclusion. Quelle réponse finale donnez-vous ?"
+              },
+              "roleId": "etudiante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nous verrons d’abord que les deux supports s’opposent."
+                },
+                { "optionId": "o2", "text": "On pourrait objecter que la question est mal posée." },
+                {
+                  "optionId": "o3",
+                  "text": "Au terme de cette réflexion, il apparaît que les deux supports se complètent."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Dès lors, peut-on affirmer que les deux supports se valent ?"
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Au terme de cette réflexion opens the conclusion and gives the answer.",
+                "fr": "Au terme de cette réflexion ouvre la conclusion et donne la réponse.",
+                "de": "Au terme de cette réflexion leitet den Schluss ein und gibt die Antwort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "reste-a-savoir",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Votre bilan est dressé. Sur quelle question encore ouverte finissez-vous ?"
+              },
+              "roleId": "etudiante",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Reste à savoir si l’école saura enseigner les deux formes de lecture."
+                },
+                { "optionId": "o2", "text": "En témoigne le nombre de lecteurs." },
+                { "optionId": "o3", "text": "Nous verrons d’abord que l’école a changé." },
+                { "optionId": "o4", "text": "Au terme de cette réflexion, la réponse est claire." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Reste à savoir si leaves a question open; the other replies ask nothing.",
+                "fr": "Reste à savoir si laisse une question ouverte ; les autres réponses ne posent aucune question.",
+                "de": "Reste à savoir si lässt eine Frage offen; die anderen Antworten stellen keine Frage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-accroche",
+              "wordId": "accroche",
+              "prompt": {
+                "en": "hook, at the start of an essay (ac…)",
+                "de": "Aufhänger, am Anfang eines Essays (ac…)"
+              },
+              "accepted": { "answers": ["une accroche", "l’accroche"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une accroche.",
+                "fr": "Nom féminin : une accroche.",
+                "de": "Feminines Nomen: une accroche."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-problematique",
+              "wordId": "problematique",
+              "prompt": {
+                "en": "central question of an essay (pr…)",
+                "de": "Leitfrage eines Essays (pr…)"
+              },
+              "accepted": { "answers": ["une problématique", "la problématique"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une problématique, although un problème is masculine.",
+                "fr": "Nom féminin : une problématique, alors qu’un problème est masculin.",
+                "de": "Feminines Nomen: une problématique, obwohl un problème maskulin ist."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-plan",
+              "wordId": "plan",
+              "prompt": { "en": "outline of an essay (p…)", "de": "Gliederung eines Essays (p…)" },
+              "accepted": { "answers": ["un plan", "le plan"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un plan.",
+                "fr": "Nom masculin : un plan.",
+                "de": "Maskulines Nomen: un plan."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-developpement",
+              "wordId": "developpement",
+              "prompt": { "en": "main body of an essay (d…)", "de": "Hauptteil eines Essays (d…)" },
+              "accepted": { "answers": ["un développement", "le développement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un développement, with two p’s and one l.",
+                "fr": "Nom masculin : un développement, avec deux p et un seul l.",
+                "de": "Maskulines Nomen: un développement, mit zwei p und nur einem l."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "en-temoigne",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Vous dites que le train de nuit revient à la mode. Quelle preuve en donnez-vous ?"
+              },
+              "roleId": "etudiante",
+              "tokens": [
+                { "tokenId": "t1", "text": "En" },
+                { "tokenId": "t2", "text": "témoigne" },
+                { "tokenId": "t3", "text": "le nombre" },
+                { "tokenId": "t4", "text": "de billets" },
+                { "tokenId": "t5", "text": "vendus cet été." },
+                { "tokenId": "t6", "text": "témoignent" },
+                { "tokenId": "t7", "text": "que" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The subject le nombre is singular, so témoigne; it follows the verb directly, without que.",
+                "fr": "Le sujet le nombre est singulier, donc témoigne ; il suit directement le verbe, sans que.",
+                "de": "Das Subjekt le nombre steht im Singular, daher témoigne; es folgt direkt auf das Verb, ohne que."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "nous-verrons",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Annoncez-moi les deux parties de votre essai sur l’IA et l’écriture."
+              },
+              "roleId": "etudiante",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "verrons" },
+                { "tokenId": "t3", "text": "d’abord que l’IA" },
+                { "tokenId": "t4", "text": "fait gagner du temps," },
+                { "tokenId": "t5", "text": "puis qu’elle" },
+                { "tokenId": "t7", "text": "appauvrit le style." },
+                { "tokenId": "t8", "text": "verrions" },
+                { "tokenId": "t9", "text": "dont elle" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t7"]],
+              "answerExplanation": {
+                "en": "The outline is announced in the future (verrons, not the conditional verrions), and puis takes up que again.",
+                "fr": "Le plan s’annonce au futur (verrons, pas le conditionnel verrions), et puis reprend que.",
+                "de": "Die Gliederung wird im Futur angekündigt (verrons, nicht das Conditionnel verrions), und nach puis wird que wiederholt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "objecter",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Vous proposez de supprimer les notes. Quelle critique anticipez-vous ?"
+              },
+              "roleId": "etudiante",
+              "tokens": [
+                { "tokenId": "t1", "text": "On pourrait" },
+                { "tokenId": "t2", "text": "objecter" },
+                { "tokenId": "t3", "text": "que les notes" },
+                { "tokenId": "t4", "text": "motivent" },
+                { "tokenId": "t5", "text": "certains élèves." },
+                { "tokenId": "t6", "text": "si les notes" },
+                { "tokenId": "t7", "text": "motiver" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Objecter is followed by que + a conjugated verb, not by si or an infinitive here.",
+                "fr": "Ici, objecter est suivi de que + un verbe conjugué, pas de si ni d’un infinitif.",
+                "de": "Auf objecter folgt hier que + ein konjugiertes Verb, nicht si und kein Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "reste-a-savoir",
+              "context": {
+                "roleId": "tuteur",
+                "text": "Sur quelle question ouverte terminez-vous votre essai sur la voiture électrique ?"
+              },
+              "roleId": "etudiante",
+              "tokens": [
+                { "tokenId": "t1", "text": "Reste" },
+                { "tokenId": "t2", "text": "à savoir" },
+                { "tokenId": "t3", "text": "si les ménages" },
+                { "tokenId": "t4", "text": "pourront" },
+                { "tokenId": "t5", "text": "se l’offrir." },
+                { "tokenId": "t6", "text": "que les ménages" },
+                { "tokenId": "t7", "text": "puissent" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "An open question takes si, and this si is followed by the indicative: pourront, not the subjunctive puissent.",
+                "fr": "Une question ouverte demande si, et ce si est suivi de l’indicatif : pourront, pas le subjonctif puissent.",
+                "de": "Eine offene Frage verlangt si, und auf dieses si folgt der Indikativ: pourront, nicht der Subjonctif puissent."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "tuteur",
+                  "before": "Alors, Inès, cet essai sur la semaine de quatre jours ? Lisez-moi votre problématique.",
+                  "translation": {
+                    "en": "So, Inès, how about this essay on the four-day week? Read me your central question.",
+                    "de": "Nun, Inès, was macht der Essay über die Viertagewoche? Lesen Sie mir Ihre Leitfrage vor."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "etudiante",
+                  "before": "«",
+                  "translation": {
+                    "en": "‘Can it therefore be claimed that working less improves productivity?’",
+                    "de": "„Kann man also behaupten, dass weniger Arbeit die Produktivität verbessert?“"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "peut-on-affirmer",
+                    "accepted": {
+                      "answers": [
+                        "Dès lors, peut-on affirmer que",
+                        "Dès lors peut-on affirmer que",
+                        "Peut-on dès lors affirmer que",
+                        "Peut-on, dès lors, affirmer que",
+                        "Peut-on donc affirmer que",
+                        "Peut-on alors affirmer que",
+                        "Peut-on par conséquent affirmer que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The central question: Dès lors, peut-on affirmer que… ?",
+                      "fr": "La problématique : Dès lors, peut-on affirmer que… ?",
+                      "de": "Die Leitfrage: Dès lors, peut-on affirmer que… ?"
+                    }
+                  },
+                  "after": "travailler moins améliore la productivité ? » (affirmer)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "tuteur",
+                  "before": "Très bien. Annoncez ensuite votre plan.",
+                  "translation": {
+                    "en": "Very good. Now announce your outline.",
+                    "de": "Sehr gut. Kündigen Sie nun Ihre Gliederung an."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "etudiante",
+                  "before": "«",
+                  "translation": {
+                    "en": "‘We shall first see that employees benefit from it, then that some sectors are ill suited to it.’",
+                    "de": "„Wir werden zunächst sehen, dass die Beschäftigten davon profitieren, und dann, dass sich manche Branchen schlecht dafür eignen.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "nous-verrons",
+                    "accepted": {
+                      "answers": [
+                        "Nous verrons d’abord que",
+                        "Nous verrons tout d’abord que",
+                        "On verra d’abord que",
+                        "Nous allons d’abord voir que",
+                        "D’abord, nous verrons que",
+                        "Tout d’abord, nous verrons que",
+                        "On verra tout d’abord que",
+                        "Nous allons tout d’abord voir que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Puis que announces the second part, so the first begins with Nous verrons d’abord que.",
+                      "fr": "Puis que annonce la seconde partie ; la première commence donc par Nous verrons d’abord que.",
+                      "de": "Puis que kündigt den zweiten Teil an; der erste beginnt also mit Nous verrons d’abord que."
+                    }
+                  },
+                  "after": "les salariés y gagnent, puis que certains secteurs s’y prêtent mal. » (d’abord)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "tuteur",
+                  "before": "Et quelle objection un chef d’entreprise pourrait-il faire ?",
+                  "translation": {
+                    "en": "And what objection might a company director raise?",
+                    "de": "Und welchen Einwand könnte ein Unternehmer vorbringen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "etudiante",
+                  "before": "«",
+                  "translation": {
+                    "en": "‘One might object that this arrangement puts small teams at a disadvantage.’",
+                    "de": "„Man könnte einwenden, dass diese Organisation kleine Teams benachteiligt.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "objecter",
+                    "accepted": {
+                      "answers": [
+                        "On pourrait objecter que",
+                        "On pourrait nous objecter que",
+                        "On pourrait m’objecter que",
+                        "L’on pourrait objecter que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The opposing argument is introduced by On pourrait objecter que.",
+                      "fr": "L’argument adverse est introduit par On pourrait objecter que.",
+                      "de": "Das Gegenargument wird mit On pourrait objecter que eingeleitet."
+                    }
+                  },
+                  "after": "cette organisation désavantage les petites équipes. »"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "tuteur",
+                  "before": "Répondez-lui, mais reconnaissez d’abord qu’il a en partie raison.",
+                  "translation": {
+                    "en": "Answer him, but first acknowledge that he is partly right.",
+                    "de": "Antworten Sie ihm, aber räumen Sie zuerst ein, dass er teilweise recht hat."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "etudiante",
+                  "before": "« Si la critique est fondée,",
+                  "translation": {
+                    "en": "‘Although the criticism is justified, the fact remains that rest reduces absenteeism.’",
+                    "de": "„Auch wenn die Kritik berechtigt ist, so bleibt doch festzuhalten, dass Erholung die Fehlzeiten verringert.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "il-nen-reste",
+                    "accepted": {
+                      "answers": [
+                        "il n’en reste pas moins que",
+                        "il n’en demeure pas moins que",
+                        "il n’en est pas moins vrai que",
+                        "il n’en reste pas moins vrai que",
+                        "il reste que",
+                        "il demeure que",
+                        "il n’empêche que",
+                        "toujours est-il que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "After the concession with si, il n’en reste pas moins que maintains the thesis.",
+                      "fr": "Après la concession avec si, il n’en reste pas moins que maintient la thèse.",
+                      "de": "Nach dem Zugeständnis mit si hält il n’en reste pas moins que an der These fest."
+                    }
+                  },
+                  "after": "le repos réduit l’absentéisme. »"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "tuteur",
+                  "before": "Voilà une concession efficace. Passez à la conclusion.",
+                  "translation": {
+                    "en": "That’s an effective concession. Move on to the conclusion.",
+                    "de": "Das ist ein wirkungsvolles Zugeständnis. Gehen Sie zum Schluss über."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "etudiante",
+                  "before": "«",
+                  "translation": {
+                    "en": "‘At the end of this discussion, this reform seems desirable, but not everywhere.’",
+                    "de": "„Am Ende dieser Überlegungen erscheint diese Reform wünschenswert, aber nicht überall.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "au-terme",
+                    "accepted": {
+                      "answers": [
+                        "Au terme de cette réflexion",
+                        "À l’issue de cette réflexion",
+                        "Au terme de notre réflexion",
+                        "À l’issue de notre réflexion",
+                        "À la fin de cette réflexion",
+                        "Au terme de ces réflexions",
+                        "Au terme de ma réflexion"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The conclusion opens with Au terme de cette réflexion, before the comma.",
+                      "fr": "La conclusion s’ouvre par Au terme de cette réflexion, avant la virgule.",
+                      "de": "Der Schluss beginnt mit Au terme de cette réflexion, vor dem Komma."
+                    }
+                  },
+                  "after": ", cette réforme semble souhaitable, mais pas partout. » (réflexion)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "tuteur",
+                  "before": "Et votre dernière phrase, celle qui élargit le débat ?",
+                  "translation": {
+                    "en": "And your last sentence, the one that widens the debate?",
+                    "de": "Und Ihr letzter Satz, der die Debatte erweitert?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "etudiante",
+                  "before": "«",
+                  "translation": {
+                    "en": "‘It remains to be seen whether the state should impose it.’",
+                    "de": "„Bleibt die Frage, ob der Staat sie vorschreiben soll.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "reste-a-savoir",
+                    "accepted": {
+                      "answers": [
+                        "Reste à savoir si",
+                        "Il reste à savoir si",
+                        "Reste à déterminer si",
+                        "Il reste à déterminer si",
+                        "Reste à voir si",
+                        "Il reste à voir si"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The full stop shows an indirect question: Reste à savoir si.",
+                      "fr": "Le point final montre une question indirecte : Reste à savoir si.",
+                      "de": "Der Punkt am Ende zeigt eine indirekte Frage: Reste à savoir si."
+                    }
+                  },
+                  "after": "l’État doit l’imposer. »"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

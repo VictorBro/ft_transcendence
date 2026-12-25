@@ -1,0 +1,1625 @@
+{
+  "schemaVersion": 2,
+  "id": "en-seeing-a-doctor-about-a-cold",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Seeing a doctor about a cold",
+  "objective": {
+    "en": "Describe cold or flu symptoms to a doctor, say how long you have had them and understand the advice.",
+    "fr": "Décrire à un médecin les symptômes d’un rhume ou d’une grippe, dire depuis quand tu les as et comprendre ses conseils.",
+    "de": "Einem Arzt Erkältungs- oder Grippesymptome beschreiben, sagen, seit wann du sie hast, und seine Ratschläge verstehen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:16:46.009Z",
+    "inputHashes": {
+      "outline": "a00b334492de69e5f7960a44306a149455bd9da52437fb84073a539743e7b375",
+      "brief": "67f1581eab8a34dde743f71ab8d0ea8bd9d90a3b675a2dc621a4c6d9f867cf53"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["tablet", "chest", "blocked-nose"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "whats-the-matter",
+                "sore-throat-since",
+                "how-long",
+                "cant-sleep",
+                "is-it-serious",
+                "take-two-tablets",
+                "drink-plenty",
+                "come-back-if"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "doctor",
+                  "text": "Good morning, Ms Harris. What’s the matter?",
+                  "translation": {
+                    "fr": "Bonjour, madame Harris. Qu’est-ce qui ne va pas ?",
+                    "de": "Guten Morgen, Frau Harris. Was fehlt Ihnen?"
+                  },
+                  "note": {
+                    "en": "The doctor says hello and asks what is wrong.",
+                    "fr": "Le médecin salue et demande ce qui ne va pas.",
+                    "de": "Der Arzt grüßt und fragt, was nicht stimmt."
+                  },
+                  "expressionIds": ["whats-the-matter"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "patient",
+                  "text": "Good morning, doctor. I’ve had a sore throat since Monday.",
+                  "translation": {
+                    "fr": "Bonjour, docteur. J’ai mal à la gorge depuis lundi.",
+                    "de": "Guten Morgen, Herr Doktor. Ich habe seit Montag Halsschmerzen."
+                  },
+                  "note": {
+                    "en": "It started on Monday and it still hurts: I’ve had … since Monday.",
+                    "fr": "Ça a commencé lundi et ça fait encore mal : I’ve had … since Monday.",
+                    "de": "Es hat am Montag angefangen und tut noch weh: I’ve had … since Monday."
+                  },
+                  "expressionIds": ["sore-throat-since"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "doctor",
+                  "text": "Oh dear. Have you got a blocked nose too?",
+                  "translation": {
+                    "fr": "Oh là là. Vous avez aussi le nez bouché ?",
+                    "de": "Oje. Haben Sie auch eine verstopfte Nase?"
+                  },
+                  "note": {
+                    "en": "Oh dear shows that you are sorry about a problem.",
+                    "fr": "Oh dear montre que tu es désolé pour quelqu’un.",
+                    "de": "Mit Oh dear zeigst du Mitgefühl bei einem Problem."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "patient",
+                  "text": "Yes, and I’ve got a bad cough. I can’t sleep.",
+                  "translation": {
+                    "fr": "Oui, et j’ai une mauvaise toux. Je n’arrive pas à dormir.",
+                    "de": "Ja, und ich habe schlimmen Husten. Ich kann nicht schlafen."
+                  },
+                  "note": {
+                    "en": "I’ve got names a symptom; I can’t says what it stops you doing.",
+                    "fr": "I’ve got nomme un symptôme ; I can’t dit ce qu’il t’empêche de faire.",
+                    "de": "I’ve got nennt ein Symptom; I can’t sagt, was du deshalb nicht tun kannst."
+                  },
+                  "expressionIds": ["cant-sleep"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "doctor",
+                  "text": "How long have you had this cough?",
+                  "translation": {
+                    "fr": "Depuis combien de temps avez-vous cette toux ?",
+                    "de": "Wie lange haben Sie schon diesen Husten?"
+                  },
+                  "note": {
+                    "en": "The doctor wants to know when the cough started.",
+                    "fr": "Le médecin veut savoir quand la toux a commencé.",
+                    "de": "Der Arzt möchte wissen, wann der Husten angefangen hat."
+                  },
+                  "expressionIds": ["how-long"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "patient",
+                  "text": "Since Wednesday. Is it serious?",
+                  "translation": {
+                    "fr": "Depuis mercredi. C’est grave ?",
+                    "de": "Seit Mittwoch. Ist es etwas Ernstes?"
+                  },
+                  "note": {
+                    "en": "Since + a day is enough as a short answer.",
+                    "fr": "Since + un jour suffit comme réponse courte.",
+                    "de": "Since + Tag reicht als kurze Antwort."
+                  },
+                  "expressionIds": ["is-it-serious"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "doctor",
+                  "text": "Let me listen to your chest. No, it’s just a cold.",
+                  "translation": {
+                    "fr": "Je vais écouter votre poitrine. Non, c’est juste un rhume.",
+                    "de": "Ich höre mal Ihre Brust ab. Nein, es ist nur eine Erkältung."
+                  },
+                  "note": {
+                    "en": "Just a cold means: nothing worse than a cold.",
+                    "fr": "Just a cold veut dire : rien de plus grave qu’un rhume.",
+                    "de": "Just a cold heißt: nichts Schlimmeres als eine Erkältung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "patient",
+                  "text": "Oh, good. What can I take for it?",
+                  "translation": {
+                    "fr": "Ah, tant mieux. Qu’est-ce que je peux prendre ?",
+                    "de": "Ah, gut. Was kann ich dagegen nehmen?"
+                  },
+                  "note": {
+                    "en": "Use take, not eat or drink, with medicine: take a tablet.",
+                    "fr": "Pour un médicament, on dit take : take a tablet.",
+                    "de": "Bei Medikamenten sagt man take: take a tablet."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "doctor",
+                  "text": "Take two tablets every four hours. Don’t take more than eight a day.",
+                  "translation": {
+                    "fr": "Prenez deux comprimés toutes les quatre heures. N’en prenez pas plus de huit par jour.",
+                    "de": "Nehmen Sie alle vier Stunden zwei Tabletten. Nehmen Sie nicht mehr als acht am Tag."
+                  },
+                  "note": {
+                    "en": "Every four hours: for example at eight, at twelve and at four.",
+                    "fr": "Every four hours : par exemple à huit heures, à midi et à seize heures.",
+                    "de": "Every four hours: zum Beispiel um acht, um zwölf und um sechzehn Uhr."
+                  },
+                  "expressionIds": ["take-two-tablets"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "patient",
+                  "text": "Two tablets every four hours. OK.",
+                  "translation": {
+                    "fr": "Deux comprimés toutes les quatre heures. D’accord.",
+                    "de": "Alle vier Stunden zwei Tabletten. Okay."
+                  },
+                  "note": {
+                    "en": "Repeat the advice to check that you understand it.",
+                    "fr": "Répète le conseil pour vérifier que tu as bien compris.",
+                    "de": "Wiederhole den Rat, um zu prüfen, ob du ihn verstanden hast."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "doctor",
+                  "text": "And drink plenty of water. Come back if you don’t feel better in a week.",
+                  "translation": {
+                    "fr": "Et buvez beaucoup d’eau. Revenez si vous ne vous sentez pas mieux dans une semaine.",
+                    "de": "Und trinken Sie viel Wasser. Kommen Sie wieder, wenn es Ihnen in einer Woche nicht besser geht."
+                  },
+                  "note": {
+                    "en": "The doctor gives advice with the base verb: drink, come back.",
+                    "fr": "Le médecin donne des conseils avec le verbe à l’impératif : drink, come back.",
+                    "de": "Der Arzt gibt Ratschläge im Imperativ: drink, come back."
+                  },
+                  "expressionIds": ["drink-plenty", "come-back-if"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "patient",
+                  "text": "I will. Thank you, doctor.",
+                  "translation": {
+                    "fr": "D’accord, je le ferai. Merci, docteur.",
+                    "de": "Das mache ich. Danke, Herr Doktor."
+                  },
+                  "note": {
+                    "en": "I will is a short promise to follow the advice.",
+                    "fr": "I will est une courte promesse de suivre le conseil.",
+                    "de": "I will ist ein kurzes Versprechen, den Rat zu befolgen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "whats-the-matter",
+                  "answerExplanation": {
+                    "en": "The doctor asks what is wrong.",
+                    "fr": "Le médecin demande ce qui ne va pas.",
+                    "de": "Der Arzt fragt, was nicht stimmt."
+                  }
+                },
+                {
+                  "id": "sore-throat-since",
+                  "answerExplanation": {
+                    "en": "A sore throat hurts; since gives the day or time it started.",
+                    "fr": "A sore throat, c’est un mal de gorge ; since donne le jour ou le moment où il a commencé.",
+                    "de": "A sore throat sind Halsschmerzen; since nennt den Tag oder Zeitpunkt, an dem sie angefangen haben."
+                  }
+                },
+                {
+                  "id": "how-long",
+                  "answerExplanation": {
+                    "en": "How long asks about the time from the start until now.",
+                    "fr": "How long demande la durée depuis le début jusqu’à maintenant.",
+                    "de": "How long fragt nach der Dauer vom Anfang bis jetzt."
+                  }
+                },
+                {
+                  "id": "cant-sleep",
+                  "answerExplanation": {
+                    "en": "I can’t + verb: it is not possible for you.",
+                    "fr": "I can’t + verbe : ce n’est pas possible pour toi.",
+                    "de": "I can’t + Verb: Es ist dir nicht möglich."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "is-it-serious",
+                  "answerExplanation": {
+                    "en": "You ask if there is a reason to worry.",
+                    "fr": "Tu demandes s’il faut s’inquiéter.",
+                    "de": "Du fragst, ob es Grund zur Sorge gibt."
+                  }
+                },
+                {
+                  "id": "take-two-tablets",
+                  "answerExplanation": {
+                    "en": "Take + how many + every + how often.",
+                    "fr": "Take + la quantité + every + la fréquence.",
+                    "de": "Take + Menge + every + Abstand."
+                  }
+                },
+                {
+                  "id": "drink-plenty",
+                  "answerExplanation": {
+                    "en": "Plenty of means a lot of.",
+                    "fr": "Plenty of veut dire beaucoup de.",
+                    "de": "Plenty of bedeutet viel."
+                  }
+                },
+                {
+                  "id": "come-back-if",
+                  "answerExplanation": {
+                    "en": "Come back means return; if introduces the problem.",
+                    "fr": "Come back veut dire revenir ; if introduit le problème.",
+                    "de": "Come back heißt wiederkommen; if leitet das Problem ein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "tablet",
+                  "answerExplanation": {
+                    "en": "A tablet is a small, hard piece of medicine.",
+                    "fr": "A tablet est un petit médicament dur.",
+                    "de": "A tablet ist ein kleines, festes Medikament."
+                  }
+                },
+                {
+                  "id": "chest",
+                  "answerExplanation": {
+                    "en": "The chest is between the neck and the stomach.",
+                    "fr": "The chest se trouve entre le cou et le ventre.",
+                    "de": "The chest liegt zwischen Hals und Bauch."
+                  }
+                },
+                {
+                  "id": "blocked-nose",
+                  "answerExplanation": {
+                    "en": "With a blocked nose, it is hard to breathe through your nose.",
+                    "fr": "Avec un blocked nose, tu respires mal par le nez.",
+                    "de": "Mit einer blocked nose bekommst du schlecht Luft durch die Nase."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "whats-the-matter",
+              "context": {
+                "roleId": "patient",
+                "text": "Good afternoon, doctor. I don’t feel well."
+              },
+              "roleId": "doctor",
+              "before": "I’m sorry to hear that.",
+              "after": "",
+              "choiceExpressionIds": [
+                "whats-the-matter",
+                "come-back-if",
+                "cant-sleep",
+                "sore-throat-since"
+              ],
+              "answerExplanation": {
+                "en": "She feels ill, so the doctor asks what is wrong.",
+                "fr": "Elle se sent mal, alors le médecin demande ce qui ne va pas.",
+                "de": "Es geht ihr nicht gut, also fragt der Arzt, was ihr fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "sore-throat-since",
+              "context": { "roleId": "doctor", "text": "What’s the matter, Ms Cole?" },
+              "roleId": "patient",
+              "before": "",
+              "after": "Sunday.",
+              "choiceExpressionIds": [
+                "how-long",
+                "sore-throat-since",
+                "come-back-if",
+                "cant-sleep"
+              ],
+              "answerExplanation": {
+                "en": "She names her symptom and the day it started: since Sunday.",
+                "fr": "Elle nomme son symptôme et le jour où il a commencé : since Sunday.",
+                "de": "Sie nennt ihr Symptom und den Tag, an dem es angefangen hat: since Sunday."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "how-long",
+              "context": { "roleId": "patient", "text": "I’ve got a terrible earache, doctor." },
+              "roleId": "doctor",
+              "before": "",
+              "after": "this earache?",
+              "choiceExpressionIds": [
+                "sore-throat-since",
+                "come-back-if",
+                "how-long",
+                "drink-plenty"
+              ],
+              "answerExplanation": {
+                "en": "The question mark and this earache need a question: How long have you had …?",
+                "fr": "Le point d’interrogation et this earache demandent une question : How long have you had … ?",
+                "de": "Das Fragezeichen und this earache verlangen eine Frage: How long have you had …?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "cant-sleep",
+              "context": { "roleId": "doctor", "text": "Do you feel tired?" },
+              "roleId": "patient",
+              "before": "Yes, very tired.",
+              "after": "",
+              "choiceExpressionIds": [
+                "whats-the-matter",
+                "take-two-tablets",
+                "how-long",
+                "cant-sleep"
+              ],
+              "answerExplanation": {
+                "en": "She says why she is tired: she can’t sleep.",
+                "fr": "Elle dit pourquoi elle est fatiguée : elle n’arrive pas à dormir.",
+                "de": "Sie sagt, warum sie müde ist: Sie kann nicht schlafen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "is-it-serious",
+              "context": { "roleId": "doctor", "text": "You’ve got the flu, Ms Cole." },
+              "roleId": "patient",
+              "before": "Oh no!",
+              "after": "",
+              "choiceExpressionIds": [
+                "is-it-serious",
+                "whats-the-matter",
+                "how-long",
+                "drink-plenty"
+              ],
+              "answerExplanation": {
+                "en": "She knows what she has got; now she asks if it is bad.",
+                "fr": "Elle sait ce qu’elle a ; maintenant, elle demande si c’est grave.",
+                "de": "Sie weiß, was sie hat; jetzt fragt sie, ob es schlimm ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "take-two-tablets",
+              "context": { "roleId": "patient", "text": "How often do I take this medicine?" },
+              "roleId": "doctor",
+              "before": "It’s easy.",
+              "after": "",
+              "choiceExpressionIds": [
+                "drink-plenty",
+                "take-two-tablets",
+                "whats-the-matter",
+                "is-it-serious"
+              ],
+              "answerExplanation": {
+                "en": "How often asks for the times: every four hours.",
+                "fr": "How often demande la fréquence : every four hours.",
+                "de": "How often fragt nach der Häufigkeit: every four hours."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "drink-plenty",
+              "context": { "roleId": "patient", "text": "I’ve got a fever. What can I drink?" },
+              "roleId": "doctor",
+              "before": "No coffee today.",
+              "after": "",
+              "choiceExpressionIds": ["take-two-tablets", "how-long", "drink-plenty", "cant-sleep"],
+              "answerExplanation": {
+                "en": "She asks what to drink, so the advice is about water.",
+                "fr": "Elle demande quoi boire : le conseil parle donc d’eau.",
+                "de": "Sie fragt, was sie trinken kann, also geht es im Rat um Wasser."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "come-back-if",
+              "context": { "roleId": "patient", "text": "Thank you, doctor. Goodbye." },
+              "roleId": "doctor",
+              "before": "Goodbye.",
+              "after": "you feel worse.",
+              "choiceExpressionIds": [
+                "how-long",
+                "sore-throat-since",
+                "whats-the-matter",
+                "come-back-if"
+              ],
+              "answerExplanation": {
+                "en": "The doctor says when to visit again: Come back if you feel worse.",
+                "fr": "Le médecin dit quand revenir : Come back if you feel worse.",
+                "de": "Der Arzt sagt, wann sie wiederkommen soll: Come back if you feel worse."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "whats-the-matter",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What’s" },
+                { "tokenId": "t2", "text": "the matter" },
+                { "tokenId": "t3", "text": "with" },
+                { "tokenId": "t4", "text": "your throat?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Use What’s the matter with + the part of the body that hurts.",
+                "fr": "On dit What’s the matter with + la partie du corps qui fait mal.",
+                "de": "Man sagt What’s the matter with + Körperteil, der wehtut."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "sore-throat-since",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’ve" },
+                { "tokenId": "t2", "text": "had" },
+                { "tokenId": "t3", "text": "a sore throat" },
+                { "tokenId": "t4", "text": "since" },
+                { "tokenId": "t5", "text": "last Thursday." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the symptom, then since + the day it started.",
+                "fr": "D’abord le symptôme, puis since + le jour où il a commencé.",
+                "de": "Erst das Symptom, dann since + der Tag, an dem es angefangen hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "how-long",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "How" },
+                { "tokenId": "t2", "text": "long" },
+                { "tokenId": "t3", "text": "have" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "had" },
+                { "tokenId": "t6", "text": "this headache?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In the question, have comes before you: How long have you had …?",
+                "fr": "Dans la question, have vient avant you : How long have you had … ?",
+                "de": "In der Frage steht have vor you: How long have you had …?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "cant-sleep",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "can’t" },
+                { "tokenId": "t3", "text": "sleep" },
+                { "tokenId": "t4", "text": "because of" },
+                { "tokenId": "t5", "text": "my cough." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the problem, then the reason: because of my cough.",
+                "fr": "D’abord le problème, puis la raison : because of my cough.",
+                "de": "Erst das Problem, dann der Grund: because of my cough."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "is-it-serious",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Is" },
+                { "tokenId": "t2", "text": "it" },
+                { "tokenId": "t3", "text": "serious," },
+                { "tokenId": "t4", "text": "doctor?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "In the question, is comes before it.",
+                "fr": "Dans la question, is vient avant it.",
+                "de": "In der Frage steht is vor it."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "take-two-tablets",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Please" },
+                { "tokenId": "t2", "text": "take" },
+                { "tokenId": "t3", "text": "two tablets" },
+                { "tokenId": "t4", "text": "every" },
+                { "tokenId": "t5", "text": "four hours." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First how many, then how often: two tablets every four hours.",
+                "fr": "D’abord la quantité, puis la fréquence : two tablets every four hours.",
+                "de": "Erst die Menge, dann der Abstand: two tablets every four hours."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "drink-plenty",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Stay" },
+                { "tokenId": "t2", "text": "in bed" },
+                { "tokenId": "t3", "text": "and" },
+                { "tokenId": "t4", "text": "drink" },
+                { "tokenId": "t5", "text": "plenty" },
+                { "tokenId": "t6", "text": "of water." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Two pieces of advice joined by and; plenty goes with of.",
+                "fr": "Deux conseils reliés par and ; plenty va avec of.",
+                "de": "Zwei Ratschläge, verbunden mit and; plenty steht mit of."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "come-back-if",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Come" },
+                { "tokenId": "t2", "text": "back" },
+                { "tokenId": "t3", "text": "if" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "can’t" },
+                { "tokenId": "t6", "text": "sleep." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The advice comes first, then if + the problem.",
+                "fr": "Le conseil vient d’abord, puis if + le problème.",
+                "de": "Zuerst der Rat, dann if + das Problem."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "whats-the-matter",
+              "context": { "roleId": "patient", "text": "Good morning, doctor. I feel terrible." },
+              "roleId": "doctor",
+              "options": [
+                { "optionId": "o1", "text": "Oh dear. What’s the matter?" },
+                { "optionId": "o2", "text": "Thank you, doctor." },
+                { "optionId": "o3", "text": "Goodbye. See you next year." },
+                { "optionId": "o4", "text": "Every four hours." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She feels ill, so the doctor asks what is wrong.",
+                "fr": "Elle se sent mal, alors le médecin demande ce qui ne va pas.",
+                "de": "Es geht ihr schlecht, also fragt der Arzt, was ihr fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "sore-throat-since",
+              "context": { "roleId": "doctor", "text": "What’s the matter today?" },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Take two tablets every four hours." },
+                { "optionId": "o2", "text": "I’ve had a sore throat since Saturday." },
+                { "optionId": "o3", "text": "How long have you had it?" },
+                { "optionId": "o4", "text": "Come back if you feel worse." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She describes her symptom. The other three are things a doctor says.",
+                "fr": "Elle décrit son symptôme. Les trois autres phrases sont celles d’un médecin.",
+                "de": "Sie beschreibt ihr Symptom. Die drei anderen Sätze sagt ein Arzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "how-long",
+              "context": { "roleId": "patient", "text": "I’ve got a rash on my arm, doctor." },
+              "roleId": "doctor",
+              "options": [
+                { "optionId": "o1", "text": "Since yesterday morning." },
+                { "optionId": "o2", "text": "It’s on Monday." },
+                { "optionId": "o3", "text": "How long have you had it?" },
+                { "optionId": "o4", "text": "Thank you, doctor." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The doctor hears the symptom and asks when it started.",
+                "fr": "Le médecin entend le symptôme et demande depuis quand elle l’a.",
+                "de": "Der Arzt hört das Symptom und fragt, seit wann sie es hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "cant-sleep",
+              "context": { "roleId": "doctor", "text": "How are your nights at the moment?" },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Two tablets, please." },
+                { "optionId": "o2", "text": "What’s the matter?" },
+                { "optionId": "o3", "text": "Drink plenty of water." },
+                { "optionId": "o4", "text": "Very bad. I can’t sleep." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The doctor asks about her nights, so she talks about sleep.",
+                "fr": "Le médecin parle de ses nuits, alors elle parle du sommeil.",
+                "de": "Der Arzt fragt nach ihren Nächten, also spricht sie über den Schlaf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "is-it-serious",
+              "context": { "roleId": "doctor", "text": "I think you’ve got the flu." },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "How long have you had it?" },
+                { "optionId": "o2", "text": "Oh dear. Is it serious?" },
+                { "optionId": "o3", "text": "What’s the matter?" },
+                { "optionId": "o4", "text": "Come back if it hurts." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She is worried and asks if the flu is serious.",
+                "fr": "Elle est inquiète et demande si la grippe est grave.",
+                "de": "Sie macht sich Sorgen und fragt, ob die Grippe etwas Ernstes ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "take-two-tablets",
+              "context": { "roleId": "patient", "text": "How many tablets do I take?" },
+              "roleId": "doctor",
+              "options": [
+                { "optionId": "o1", "text": "Take two tablets every four hours." },
+                { "optionId": "o2", "text": "Drink plenty of water." },
+                { "optionId": "o3", "text": "Since last night." },
+                { "optionId": "o4", "text": "No, it’s just a cold." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "How many asks for a number: two tablets.",
+                "fr": "How many demande un nombre : two tablets.",
+                "de": "How many fragt nach einer Zahl: two tablets."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "drink-plenty",
+              "context": { "roleId": "patient", "text": "Can I go to work with this fever?" },
+              "roleId": "doctor",
+              "options": [
+                { "optionId": "o1", "text": "Since Monday." },
+                { "optionId": "o2", "text": "Every four hours." },
+                { "optionId": "o3", "text": "No. Stay at home and drink plenty of water." },
+                { "optionId": "o4", "text": "It’s a blocked nose." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Can I …? needs yes or no; the doctor says no and gives advice.",
+                "fr": "Can I … ? demande un oui ou un non ; le médecin dit non et donne un conseil.",
+                "de": "Can I …? verlangt ein Ja oder Nein; der Arzt sagt nein und gibt einen Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "come-back-if",
+              "context": { "roleId": "patient", "text": "Do I have to see you again?" },
+              "roleId": "doctor",
+              "options": [
+                { "optionId": "o1", "text": "I’ve had it since Friday." },
+                { "optionId": "o2", "text": "What’s the matter?" },
+                { "optionId": "o3", "text": "Two tablets, please." },
+                { "optionId": "o4", "text": "Come back if you still feel ill on Friday." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks about another visit; the doctor says when to come back.",
+                "fr": "Elle demande s’il faut une autre visite ; le médecin dit quand revenir.",
+                "de": "Sie fragt nach einem weiteren Besuch; der Arzt sagt, wann sie wiederkommen soll."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tablet",
+              "wordId": "tablet",
+              "prompt": { "fr": "comprimé", "de": "Tablette" },
+              "accepted": { "answers": ["tablet", "a tablet", "pill", "a pill"] },
+              "answerExplanation": {
+                "en": "A tablet is a small, hard piece of medicine. Pill is also correct.",
+                "fr": "A tablet est un petit médicament dur. Pill est aussi correct.",
+                "de": "A tablet ist ein kleines, festes Medikament. Pill ist auch richtig."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-chest",
+              "wordId": "chest",
+              "prompt": {
+                "fr": "poitrine (là où sont les poumons)",
+                "de": "Brust (dort, wo die Lunge ist)"
+              },
+              "accepted": { "answers": ["chest", "the chest", "a chest"] },
+              "answerExplanation": {
+                "en": "The doctor listens to your chest when you cough.",
+                "fr": "Le médecin écoute your chest quand tu tousses.",
+                "de": "Der Arzt hört your chest ab, wenn du hustest."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-blocked-nose",
+              "wordId": "blocked-nose",
+              "prompt": { "fr": "nez bouché", "de": "verstopfte Nase" },
+              "accepted": {
+                "answers": [
+                  "blocked nose",
+                  "a blocked nose",
+                  "stuffy nose",
+                  "a stuffy nose",
+                  "stuffed-up nose",
+                  "a stuffed-up nose",
+                  "blocked-up nose",
+                  "a blocked-up nose"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Blocked describes the nose and comes before it: a blocked nose.",
+                "fr": "Blocked décrit le nez et se place avant nose : a blocked nose.",
+                "de": "Blocked beschreibt die Nase und steht vor nose: a blocked nose."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "sore-throat-since",
+              "context": { "roleId": "doctor", "text": "Hello, Ms Bell. What’s the matter?" },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’ve" },
+                { "tokenId": "t2", "text": "had" },
+                { "tokenId": "t3", "text": "a sore throat" },
+                { "tokenId": "t4", "text": "since" },
+                { "tokenId": "t5", "text": "Tuesday." },
+                { "tokenId": "t6", "text": "have" },
+                { "tokenId": "t7", "text": "on" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "I’ve goes with had, and since gives the day it started.",
+                "fr": "I’ve va avec had, et since donne le jour où ça a commencé.",
+                "de": "I’ve steht mit had, und since nennt den Tag, an dem es angefangen hat."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "how-long",
+              "context": {
+                "roleId": "patient",
+                "text": "I’ve got a headache and a fever, doctor."
+              },
+              "roleId": "doctor",
+              "tokens": [
+                { "tokenId": "t1", "text": "How" },
+                { "tokenId": "t2", "text": "long" },
+                { "tokenId": "t3", "text": "have" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "had" },
+                { "tokenId": "t6", "text": "this fever?" },
+                { "tokenId": "t7", "text": "has" },
+                { "tokenId": "t8", "text": "did" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "With you, use have, not has; did does not go with had.",
+                "fr": "Avec you, on emploie have, pas has ; did ne va pas avec had.",
+                "de": "Bei you steht have, nicht has; did passt nicht zu had."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "cant-sleep",
+              "context": { "roleId": "doctor", "text": "Why are you so tired?" },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "can’t" },
+                { "tokenId": "t3", "text": "sleep at night." },
+                { "tokenId": "t4", "text": "to sleep at night." },
+                { "tokenId": "t5", "text": "doesn’t" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "After can’t, the verb has no to; doesn’t does not go with I.",
+                "fr": "Après can’t, le verbe est sans to ; doesn’t ne va pas avec I.",
+                "de": "Nach can’t steht das Verb ohne to; doesn’t passt nicht zu I."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "come-back-if",
+              "context": { "roleId": "patient", "text": "Do I have to see you again, doctor?" },
+              "roleId": "doctor",
+              "tokens": [
+                { "tokenId": "t1", "text": "Come back" },
+                { "tokenId": "t2", "text": "if" },
+                { "tokenId": "t3", "text": "the cough" },
+                { "tokenId": "t4", "text": "gets" },
+                { "tokenId": "t5", "text": "worse." },
+                { "tokenId": "t6", "text": "get" },
+                { "tokenId": "t7", "text": "will get" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After if, use the present simple here: the cough gets, with -s.",
+                "fr": "Après if, on emploie ici le présent simple : the cough gets, avec -s.",
+                "de": "Nach if steht hier das Present Simple: the cough gets, mit -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the word in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise le mot entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende das Wort in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "doctor",
+                  "before": "Good afternoon, Ms Bell.",
+                  "translation": {
+                    "fr": "Bonjour, madame Bell. Qu’est-ce qui ne va pas ?",
+                    "de": "Guten Tag, Frau Bell. Was fehlt Ihnen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "whats-the-matter",
+                    "accepted": {
+                      "answers": [
+                        "What’s the matter",
+                        "What is the matter",
+                        "What seems to be the matter"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The doctor asks what is wrong: What’s the matter?",
+                      "fr": "Le médecin demande ce qui ne va pas : What’s the matter?",
+                      "de": "Der Arzt fragt, was ihr fehlt: What’s the matter?"
+                    }
+                  },
+                  "after": "? (matter)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "patient",
+                  "before": "",
+                  "translation": {
+                    "fr": "J’ai mal à la gorge depuis vendredi.",
+                    "de": "Ich habe seit Freitag Halsschmerzen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "sore-throat-since",
+                    "accepted": {
+                      "answers": [
+                        "I’ve had a sore throat since",
+                        "I have had a sore throat since",
+                        "My throat has been sore since",
+                        "My throat’s been sore since"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "It started on Friday and still hurts: I’ve had a sore throat since Friday.",
+                      "fr": "Ça a commencé vendredi et ça fait encore mal : I’ve had a sore throat since Friday.",
+                      "de": "Es hat am Freitag angefangen und tut noch weh: I’ve had a sore throat since Friday."
+                    }
+                  },
+                  "after": "Friday. (sore)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "doctor",
+                  "before": "I see. And how are your nights?",
+                  "translation": {
+                    "fr": "Je vois. Et comment sont vos nuits ?",
+                    "de": "Ich verstehe. Und wie sind Ihre Nächte?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "patient",
+                  "before": "Terrible!",
+                  "translation": {
+                    "fr": "Affreuses ! Je n’arrive pas à dormir.",
+                    "de": "Furchtbar! Ich kann nicht schlafen."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "cant-sleep",
+                    "accepted": {
+                      "answers": [
+                        "I can’t sleep",
+                        "I cannot sleep",
+                        "I can not sleep",
+                        "I can’t get to sleep",
+                        "I cannot get to sleep"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "I can’t + verb without to: I can’t sleep.",
+                      "fr": "I can’t + verbe sans to : I can’t sleep.",
+                      "de": "I can’t + Verb ohne to: I can’t sleep."
+                    }
+                  },
+                  "after": ". (can’t)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "doctor",
+                  "before": "Let me look at your throat. Yes, it’s very red.",
+                  "translation": {
+                    "fr": "Je vais regarder votre gorge. Oui, elle est très rouge.",
+                    "de": "Ich sehe mir mal Ihren Hals an. Ja, er ist sehr rot."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "patient",
+                  "before": "Oh no!",
+                  "translation": {
+                    "fr": "Oh non ! C’est grave ?",
+                    "de": "Oh nein! Ist es etwas Ernstes?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "is-it-serious",
+                    "accepted": {
+                      "answers": [
+                        "Is it serious",
+                        "Is this serious",
+                        "Is that serious",
+                        "Is it something serious",
+                        "Is it anything serious"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks if there is a reason to worry: Is it serious?",
+                      "fr": "Elle demande s’il faut s’inquiéter : Is it serious?",
+                      "de": "Sie fragt, ob es Grund zur Sorge gibt: Is it serious?"
+                    }
+                  },
+                  "after": "? (serious)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "doctor",
+                  "before": "No, it’s just a cold.",
+                  "translation": {
+                    "fr": "Non, c’est juste un rhume. Prenez deux comprimés toutes les quatre heures.",
+                    "de": "Nein, es ist nur eine Erkältung. Nehmen Sie alle vier Stunden zwei Tabletten."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "take-two-tablets",
+                    "accepted": {
+                      "answers": [
+                        "Take two tablets every four hours",
+                        "Take 2 tablets every 4 hours",
+                        "Take two tablets every 4 hours",
+                        "Take 2 tablets every four hours"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Take + how many + every + how often: Take two tablets every four hours.",
+                      "fr": "Take + la quantité + every + la fréquence : Take two tablets every four hours.",
+                      "de": "Take + Menge + every + Abstand: Take two tablets every four hours."
+                    }
+                  },
+                  "after": ". (tablets)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "patient",
+                  "before": "OK. And what can I drink?",
+                  "translation": {
+                    "fr": "D’accord. Et qu’est-ce que je peux boire ?",
+                    "de": "Okay. Und was kann ich trinken?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "doctor",
+                  "before": "Tea is fine.",
+                  "translation": {
+                    "fr": "Le thé, c’est bien. Buvez beaucoup d’eau.",
+                    "de": "Tee ist gut. Trinken Sie viel Wasser."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "drink-plenty",
+                    "accepted": { "answers": ["Drink plenty of water"] },
+                    "answerExplanation": {
+                      "en": "Plenty goes with of: Drink plenty of water.",
+                      "fr": "Plenty va avec of : Drink plenty of water.",
+                      "de": "Plenty steht mit of: Drink plenty of water."
+                    }
+                  },
+                  "after": ". (plenty)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "patient",
+                  "before": "Thank you, doctor. Goodbye!",
+                  "translation": {
+                    "fr": "Merci, docteur. Au revoir !",
+                    "de": "Danke, Herr Doktor. Auf Wiedersehen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

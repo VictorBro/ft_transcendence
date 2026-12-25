@@ -218,23 +218,23 @@ footer{font-size:12px;color:var(--text-muted);margin-top:8px;line-height:1.6}
 <div class="ms-head">
 <div class="num">Milestone 2 · due 1 December 2026</div>
 <h2>Course Roadmap and Lessons</h2>
-<p>The course page and the lessons: the daily goal page, the all lessons page with advanced search, the four lesson pages (grammar, vocabulary, functions, reading), a discussion with the LLM tutor before each exam, results scored on the server, the streak, level completion and gamification (XP, a daily challenge, 16 achievements). Replanned in #137: a lesson follows the prototype's model and is authored offline. All 3,990 outline entries are seeded as lesson rows; 216 are ready, the first 12 of each language and level, and the others show as "Coming soon". Everything is on main except this documentation pass (#152). Modules it brings: the LLM interface (major), advanced search and gamification (minors).</p>
+<p>The course page and the lessons: the daily goal page, the all lessons page with advanced search, the four lesson pages (grammar, vocabulary, functions, reading), a discussion with the LLM tutor before each exam, results scored on the server, the streak, level completion and gamification (XP, a daily challenge, 16 achievements). Replanned in #137: a lesson follows the prototype's model and is authored offline. All 3,990 outline entries are seeded as lesson rows, and all are ready. Everything is on main except this documentation pass (#152). Modules it brings: the LLM interface (major), advanced search and gamification (minors).</p>
 <div class="prog"><div class="bar" role="progressbar" aria-label="Milestone 2 issues closed" aria-valuemin="0" aria-valuemax="45" aria-valuenow="44"><span style="width:97.8%"></span></div><span class="prog-t">44 of 45 issues closed</span></div>
 <a class="ms-link" href="https://github.com/VictorBro/ft_transcendence/milestone/2"><i class="ti ti-brand-github" aria-hidden="true"></i>Open milestone 2 on GitHub<i class="ti ti-arrow-up-right" aria-hidden="true"></i></a>
 </div>
 <div class="ms-body">
 <!-- How a lesson works (Milestone 2, as built). Every figure here is taken from content/ and the code on main:
-     3,990 outline entries, 216 ready lessons (12 per language and level), the four kinds and their players,
+     3,990 outline entries, all of them ready lessons, the four kinds and their players,
      the five page roles of the plan, and the discussion route. content/lessons.md is the prose version. -->
 <h3>How a lesson works</h3>
 <!-- The ladder from planned to playable: each step is a subset of the one before. -->
 <div class="ladder" role="list" aria-label="From outline entry to ready lesson">
 <div class="rung" role="listitem"><b>3,990</b><span>outline entries</span><small>content/outlines, 1,330 per language</small></div>
 <div class="rung" role="listitem"><b>3,990</b><span>seeded Lesson rows</span><small>one per entry, written by db:seed</small></div>
-<div class="rung" role="listitem"><b>216</b><span>authored lessons</span><small>content/briefs (216) and content/lessons (108, every kind but vocabulary)</small></div>
-<div class="rung now" role="listitem"><b>216</b><span>ready to play</span><small>Lesson.ready: files exist and validate. The first 12 of each of the 18 languages and levels</small></div>
+<div class="rung" role="listitem"><b>3,990</b><span>authored lessons</span><small>content/briefs (3,990) and content/lessons (2,052, every kind but vocabulary)</small></div>
+<div class="rung now" role="listitem"><b>3,990</b><span>ready to play</span><small>Lesson.ready: files exist and validate. Every entry of the 18 outlines</small></div>
 </div>
-<p class="note">Authored offline and committed; the seed only reads them. Nothing generates a lesson at runtime, at deploy time or in the tooling image. Ready by kind: 108 vocabulary, 61 grammar, 26 functions, 21 reading. The other 3,774 rows are listed as "Coming soon".</p>
+<p class="note">Authored offline and committed; the seed only reads them. Nothing generates a lesson at runtime, at deploy time or in the tooling image. Ready by kind: 1,938 vocabulary, 762 grammar, 444 functions, 846 reading. An entry added without files would be listed as "Coming soon".</p>
 
 <!-- The learner's path through one attempt: the five page roles of buildPlan, in order. -->
 <div class="flow lflow" role="group" aria-label="The pages of one lesson attempt">

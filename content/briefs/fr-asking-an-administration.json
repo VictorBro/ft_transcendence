@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-an-administration",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Quels justificatifs faut-il ? Se renseigner au guichet",
+  "objective": {
+    "en": "Ask a public office about a procedure, the documents to provide and the waiting time, and find out what to do if a document is missing.",
+    "fr": "Se renseigner sur une démarche, les pièces à fournir et les délais, et demander quoi faire si un document manque.",
+    "de": "Sich bei einem Amt über ein Verfahren, die nötigen Unterlagen und die Fristen informieren und fragen, was man tut, wenn ein Dokument fehlt."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:28:46.999Z",
+    "inputHashes": { "outline": "888d2382b9c9ce45d47ca4a35a6dd83bf3bca609c78df0de00c4f612be40b8a9" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "At the town hall, a woman asks an official about a procedure; he explains what she has to provide.",
+    "fr": "À la mairie, une usagère se renseigne sur une démarche ; un agent lui explique ce qu’elle doit fournir.",
+    "de": "Im Rathaus erkundigt sich eine Bürgerin nach einem Verfahren; ein Mitarbeiter erklärt ihr, was sie vorlegen muss."
+  },
+  "coverageNotes": {
+    "en": "The procedure (Je voudrais me renseigner sur, Quelle est la démarche pour), the documents (Quels justificatifs faut-il ?, Est-ce qu’une copie suffit ?), the waiting time (Il faut compter combien de temps ?) and a missing document (Et si je n’ai pas, Il vous manque).",
+    "fr": "La démarche (Je voudrais me renseigner sur, Quelle est la démarche pour), les pièces (Quels justificatifs faut-il ?, Est-ce qu’une copie suffit ?), les délais (Il faut compter combien de temps ?) et le document manquant (Et si je n’ai pas, Il vous manque).",
+    "de": "Das Verfahren (Je voudrais me renseigner sur, Quelle est la démarche pour), die Unterlagen (Quels justificatifs faut-il ?, Est-ce qu’une copie suffit ?), die Dauer (Il faut compter combien de temps ?) und ein fehlendes Dokument (Et si je n’ai pas, Il vous manque)."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic paperwork words: un dossier, un formulaire, un justificatif, une pièce d’identité.",
+      "fr": "Les mots de base des démarches : un dossier, un formulaire, un justificatif, une pièce d’identité.",
+      "de": "Grundwörter für Behördengänge: un dossier, un formulaire, un justificatif, une pièce d’identité."
+    }
+  ],
+  "roles": [
+    {
+      "id": "agent",
+      "label": "l’agent",
+      "translation": { "en": "the official", "de": "der Mitarbeiter" }
+    },
+    {
+      "id": "usagere",
+      "label": "l’usagère",
+      "translation": { "en": "the member of the public", "de": "die Bürgerin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "me-renseigner",
+      "text": "Je voudrais me renseigner sur",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like some information about"],
+        "de": ["Ich möchte mich informieren über"]
+      },
+      "explanation": {
+        "en": "A polite way to open the conversation at a counter: Je voudrais me renseigner sur + noun.",
+        "fr": "Une façon polie de commencer au guichet : Je voudrais me renseigner sur + nom.",
+        "de": "Ein höflicher Einstieg am Schalter: Je voudrais me renseigner sur + Nomen."
+      },
+      "example": {
+        "text": "Je voudrais me renseigner sur le renouvellement du passeport.",
+        "translation": {
+          "en": "I would like some information about renewing a passport.",
+          "de": "Ich möchte mich über die Verlängerung des Reisepasses informieren."
+        }
+      }
+    },
+    {
+      "id": "quelle-demarche",
+      "text": "Quelle est la démarche pour",
+      "openEnd": true,
+      "translations": { "en": ["What is the procedure for"], "de": ["Wie muss ich vorgehen, um"] },
+      "explanation": {
+        "en": "Asks what steps to take. Here it is followed by an infinitive: pour changer, pour obtenir.",
+        "fr": "Pour demander les étapes à suivre. Ici, un infinitif suit : pour changer, pour obtenir.",
+        "de": "Fragt nach den nötigen Schritten. Hier folgt ein Infinitiv: pour changer, pour obtenir."
+      },
+      "example": {
+        "text": "Quelle est la démarche pour changer d’adresse ?",
+        "translation": {
+          "en": "What is the procedure for changing my address?",
+          "de": "Wie muss ich vorgehen, um meine Adresse zu ändern?"
+        }
+      }
+    },
+    {
+      "id": "quels-justificatifs",
+      "text": "Quels justificatifs faut-il ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What supporting documents are needed?"],
+        "de": ["Welche Nachweise braucht man?"]
+      },
+      "explanation": {
+        "en": "Asks which documents to provide. The inversion faut-il is rather formal; in speech you also hear Il faut quels justificatifs ?",
+        "fr": "Pour demander les pièces à fournir. L’inversion faut-il est plutôt soignée ; à l’oral, on entend aussi Il faut quels justificatifs ?",
+        "de": "Fragt nach den nötigen Unterlagen. Die Inversion faut-il ist eher förmlich; mündlich hört man auch Il faut quels justificatifs ?"
+      },
+      "example": {
+        "text": "Quels justificatifs faut-il pour cette demande ?",
+        "translation": {
+          "en": "What supporting documents are needed for this application?",
+          "de": "Welche Nachweise braucht man für diesen Antrag?"
+        }
+      }
+    },
+    {
+      "id": "copie-suffit",
+      "text": "Est-ce qu’une copie suffit ?",
+      "openEnd": false,
+      "translations": { "en": ["Is a copy enough?"], "de": ["Reicht eine Kopie?"] },
+      "explanation": {
+        "en": "Checks whether you can bring a copy instead of the original. Suffit comes from suffire.",
+        "fr": "Pour vérifier si tu peux apporter une copie à la place de l’original. Suffit vient de suffire.",
+        "de": "So klärst du, ob du statt des Originals eine Kopie mitbringen kannst. Suffit kommt von suffire."
+      },
+      "example": {
+        "text": "Pour le diplôme, est-ce qu’une copie suffit ?",
+        "translation": {
+          "en": "For the diploma, is a copy enough?",
+          "de": "Reicht für das Diplom eine Kopie?"
+        }
+      }
+    },
+    {
+      "id": "si-je-nai-pas",
+      "text": "Et si je n’ai pas",
+      "openEnd": true,
+      "translations": { "en": ["And what if I don’t have"], "de": ["Und wenn ich … nicht habe"] },
+      "explanation": {
+        "en": "Asks what to do if a document is missing. After this si, use the present, not the future.",
+        "fr": "Pour demander quoi faire si un document manque. Après ce si, on met le présent, pas le futur.",
+        "de": "Fragt, was zu tun ist, wenn ein Dokument fehlt. Nach diesem si steht das Präsens, nicht das Futur."
+      },
+      "example": {
+        "text": "Et si je n’ai pas l’original ?",
+        "translation": {
+          "en": "And what if I don’t have the original?",
+          "de": "Und wenn ich das Original nicht habe?"
+        }
+      }
+    },
+    {
+      "id": "il-vous-manque",
+      "text": "Il vous manque",
+      "openEnd": true,
+      "translations": { "en": ["You are missing"], "de": ["Ihnen fehlt"] },
+      "explanation": {
+        "en": "The official says what is missing from your file (vous). Il is impersonal, so manque stays singular.",
+        "fr": "L’agent dit ce qui manque dans ton dossier (vous). Il est impersonnel : manque reste au singulier.",
+        "de": "Der Mitarbeiter sagt, was in deinen Unterlagen fehlt (vous). Il ist unpersönlich, daher bleibt manque im Singular."
+      },
+      "example": {
+        "text": "Il vous manque un justificatif de domicile.",
+        "translation": {
+          "en": "You are missing a proof of address.",
+          "de": "Ihnen fehlt ein Wohnsitznachweis."
+        }
+      }
+    },
+    {
+      "id": "combien-de-temps",
+      "text": "Il faut compter combien de temps ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How long should I allow?"],
+        "de": ["Mit welcher Dauer muss man rechnen?"]
+      },
+      "explanation": {
+        "en": "Asks about the waiting time. Compter means “to allow” here. More formal: Combien de temps faut-il compter ?",
+        "fr": "Pour demander le délai. Compter veut dire ici « prévoir ». Plus soigné : Combien de temps faut-il compter ?",
+        "de": "Fragt nach der Wartezeit. Compter heißt hier „einplanen“. Förmlicher: Combien de temps faut-il compter ?"
+      },
+      "example": {
+        "text": "Il faut compter combien de temps pour un passeport ?",
+        "translation": {
+          "en": "How long should I allow for a passport?",
+          "de": "Mit welcher Dauer muss man bei einem Reisepass rechnen?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "demarche",
+      "term": "démarche",
+      "teachingForm": "une démarche",
+      "translations": { "en": ["administrative procedure"], "de": ["Behördengang"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: something you do to obtain a document or a right.",
+        "fr": "Nom féminin : ce que tu fais pour obtenir un document ou un droit.",
+        "de": "Feminines Nomen: was du unternimmst, um ein Dokument oder ein Recht zu erhalten."
+      },
+      "example": {
+        "text": "Cette démarche est gratuite.",
+        "translation": {
+          "en": "This procedure is free of charge.",
+          "de": "Dieser Behördengang ist kostenlos."
+        }
+      }
+    },
+    {
+      "id": "guichet",
+      "term": "guichet",
+      "teachingForm": "un guichet",
+      "translations": { "en": ["counter (in an office)"], "de": ["Schalter (im Amt)"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the place where an official serves you.",
+        "fr": "Nom masculin : l’endroit où un agent te reçoit.",
+        "de": "Maskulines Nomen: der Ort, an dem dich ein Mitarbeiter bedient."
+      },
+      "example": {
+        "text": "Adressez-vous au guichet numéro trois.",
+        "translation": {
+          "en": "Please go to counter number three.",
+          "de": "Wenden Sie sich an Schalter Nummer drei."
+        }
+      }
+    },
+    {
+      "id": "delai",
+      "term": "délai",
+      "teachingForm": "un délai",
+      "translations": { "en": ["time needed or allowed"], "de": ["Frist"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the time something takes, or the time you are given. It is not a “delay” in the sense of lateness.",
+        "fr": "Nom masculin : le temps nécessaire, ou le temps qu’on te donne. Ce n’est pas un retard.",
+        "de": "Maskulines Nomen: die nötige Zeit oder die Zeit, die man dir gibt. Es bedeutet nicht Verspätung."
+      },
+      "example": {
+        "text": "Le délai est de trois semaines environ.",
+        "translation": {
+          "en": "The time needed is about three weeks.",
+          "de": "Die Frist beträgt ungefähr drei Wochen."
+        }
+      }
+    },
+    {
+      "id": "attestation",
+      "term": "attestation",
+      "teachingForm": "une attestation",
+      "translations": { "en": ["certificate, written statement"], "de": ["Bescheinigung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a document that confirms a fact, such as your insurance or your address.",
+        "fr": "Nom féminin : un document qui confirme un fait, par exemple ton assurance ou ton adresse.",
+        "de": "Feminines Nomen: ein Dokument, das etwas bestätigt, zum Beispiel deine Versicherung oder deine Adresse."
+      },
+      "example": {
+        "text": "Mon assureur m’a envoyé une attestation par mail.",
+        "translation": {
+          "en": "My insurer sent me a certificate by email.",
+          "de": "Mein Versicherer hat mir eine Bescheinigung per E-Mail geschickt."
+        }
+      }
+    },
+    {
+      "id": "recepisse",
+      "term": "récépissé",
+      "teachingForm": "un récépissé",
+      "translations": { "en": ["receipt for an application"], "de": ["Empfangsbestätigung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the paper that proves you handed in your application.",
+        "fr": "Nom masculin : le papier qui prouve que tu as déposé ta demande.",
+        "de": "Maskulines Nomen: das Papier, das beweist, dass du deinen Antrag abgegeben hast."
+      },
+      "example": {
+        "text": "Gardez bien le récépissé de votre demande.",
+        "translation": {
+          "en": "Keep the receipt for your application safe.",
+          "de": "Bewahren Sie die Empfangsbestätigung für Ihren Antrag gut auf."
+        }
+      }
+    },
+    {
+      "id": "fournir",
+      "term": "fournir",
+      "teachingForm": "fournir",
+      "translations": { "en": ["to provide (a document)"], "de": ["(ein Dokument) einreichen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb conjugated like finir: je fournis, vous fournissez. You provide the documents you are asked for.",
+        "fr": "Verbe conjugué comme finir : je fournis, vous fournissez. Tu fournis les pièces qu’on te demande.",
+        "de": "Verb, konjugiert wie finir: je fournis, vous fournissez. Du reichst die verlangten Unterlagen ein."
+      },
+      "example": {
+        "text": "Vous devez fournir deux photos d’identité.",
+        "translation": {
+          "en": "You have to provide two passport photos.",
+          "de": "Sie müssen zwei Passfotos einreichen."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1584 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-handling-a-trick-question",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Répondre à une question piège",
+  "objective": {
+    "en": "Answer a trick question by rejecting what it takes for granted, then reframe it and reply on the substance without seeming to dodge.",
+    "fr": "Répondre à une question piège en refusant ses présupposés, puis la recadrer et répondre sur le fond sans paraître esquiver.",
+    "de": "Auf eine Fangfrage antworten, indem du ihre Voraussetzungen zurückweist, sie neu fasst und in der Sache antwortest, ohne auszuweichen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:35:00.540Z",
+    "inputHashes": {
+      "outline": "a424898d4f5a4681e5a744ee2be6b1a5fbbf9976dc86dabb02d635045481603e",
+      "brief": "9b70bb290656dd82485e5bd5c15240a9b055d182d8baac6778e602a38cb880e0"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["presuppose", "premisse", "amalgame", "tendancieux"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "suppose-que",
+                "pas-le-cas",
+                "vraie-question",
+                "recuse-alternative",
+                "loin-de-moi",
+                "sur-le-fond"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "journaliste",
+                  "text": "Madame la directrice, pourquoi abandonnez-vous les usagers les plus fragiles ?",
+                  "translation": {
+                    "en": "Director, why are you abandoning the most vulnerable users?",
+                    "de": "Frau Direktorin, warum lassen Sie die schwächsten Nutzer im Stich?"
+                  },
+                  "note": {
+                    "en": "The trap: pourquoi takes the abandonment for granted.",
+                    "fr": "Le piège : pourquoi tient l’abandon pour acquis.",
+                    "de": "Die Falle: pourquoi setzt das Im-Stich-Lassen als gegeben voraus."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "directrice",
+                  "text": "Votre question suppose que le service public abandonne les plus fragiles, or ce n’est pas le cas.",
+                  "translation": {
+                    "en": "Your question assumes that the public service is abandoning the most vulnerable, but that is not the case.",
+                    "de": "Ihre Frage setzt voraus, dass der öffentliche Dienst die Schwächsten im Stich lässt, das ist aber nicht der Fall."
+                  },
+                  "note": {
+                    "en": "Two moves: she names the assumption, then rejects it.",
+                    "fr": "Deux temps : elle nomme le présupposé, puis le refuse.",
+                    "de": "Zwei Schritte: Sie benennt die Voraussetzung und weist sie dann zurück."
+                  },
+                  "expressionIds": ["suppose-que", "pas-le-cas"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "journaliste",
+                  "text": "Vous jouez sur les mots : douze guichets ferment bel et bien.",
+                  "translation": {
+                    "en": "You are playing with words: twelve counters really are closing.",
+                    "de": "Das ist Wortklauberei: Zwölf Schalter schließen tatsächlich."
+                  },
+                  "note": {
+                    "en": "Bel et bien insists that the fact is real.",
+                    "fr": "Bel et bien insiste sur la réalité du fait.",
+                    "de": "Bel et bien betont, dass etwas wirklich so ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "directrice",
+                  "text": "Loin de moi l’idée d’esquiver la question. Douze guichets ferment, c’est exact.",
+                  "translation": {
+                    "en": "Far be it from me to dodge the question. Twelve counters are closing, that is correct.",
+                    "de": "Es liegt mir fern, der Frage auszuweichen. Zwölf Schalter schließen, das stimmt."
+                  },
+                  "note": {
+                    "en": "She proves it at once by admitting the accurate fact.",
+                    "fr": "Elle le prouve aussitôt en reconnaissant le fait exact.",
+                    "de": "Sie beweist es sofort, indem sie die richtige Tatsache einräumt."
+                  },
+                  "expressionIds": ["loin-de-moi"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "journaliste",
+                  "text": "Alors, incompétence ou cynisme ?",
+                  "translation": {
+                    "en": "So, incompetence or cynicism?",
+                    "de": "Also, Unfähigkeit oder Zynismus?"
+                  },
+                  "note": {
+                    "en": "A false dilemma: either answer would condemn her.",
+                    "fr": "Un faux dilemme : les deux réponses la condamneraient.",
+                    "de": "Ein falsches Dilemma: Beide Antworten würden sie belasten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "directrice",
+                  "text": "Je récuse cette alternative. Elle écarte d’emblée toute autre explication.",
+                  "translation": {
+                    "en": "I reject that either/or choice. It rules out any other explanation from the start.",
+                    "de": "Dieses Entweder-oder weise ich zurück. Es schließt jede andere Erklärung von vornherein aus."
+                  },
+                  "note": {
+                    "en": "She says why she refuses the choice, so she does not seem to flee.",
+                    "fr": "Elle dit pourquoi elle refuse le choix : elle ne semble donc pas fuir.",
+                    "de": "Sie begründet ihre Ablehnung und wirkt so nicht ausweichend."
+                  },
+                  "expressionIds": ["recuse-alternative"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "journaliste",
+                  "text": "Laquelle, par exemple ?",
+                  "translation": { "en": "Which one, for example?", "de": "Welche zum Beispiel?" },
+                  "note": {
+                    "en": "Laquelle stands for explication, a feminine noun.",
+                    "fr": "Laquelle reprend explication, un nom féminin.",
+                    "de": "Laquelle steht für explication, ein feminines Nomen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "directrice",
+                  "text": "Pour vous répondre sur le fond, ces guichets recevaient moins de cinq personnes par jour.",
+                  "translation": {
+                    "en": "To answer you on the substance, these counters were seeing fewer than five people a day.",
+                    "de": "Um Ihnen in der Sache zu antworten: Diese Schalter hatten weniger als fünf Besucher am Tag."
+                  },
+                  "note": {
+                    "en": "A figure follows: that is what makes the formula credible.",
+                    "fr": "Un chiffre suit : c’est ce qui rend la formule crédible.",
+                    "de": "Es folgt eine Zahl: Das macht die Formel glaubwürdig."
+                  },
+                  "expressionIds": ["sur-le-fond"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "journaliste",
+                  "text": "Et ces cinq personnes, que deviennent-elles ?",
+                  "translation": {
+                    "en": "And what becomes of those five people?",
+                    "de": "Und was wird aus diesen fünf Menschen?"
+                  },
+                  "note": {
+                    "en": "This time the question is fair and calls for a direct answer.",
+                    "fr": "Cette fois, la question est légitime et appelle une réponse directe.",
+                    "de": "Diesmal ist die Frage berechtigt und verlangt eine direkte Antwort."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "directrice",
+                  "text": "La vraie question, me semble-t-il, est de savoir comment aller vers elles. Deux bus sillonneront le département dès mars.",
+                  "translation": {
+                    "en": "The real question, it seems to me, is how to reach out to them. Two buses will travel around the department from March.",
+                    "de": "Die eigentliche Frage ist, wie mir scheint, wie wir auf sie zugehen. Ab März werden zwei Busse durch das Departement fahren."
+                  },
+                  "note": {
+                    "en": "She reframes, then gives a concrete measure.",
+                    "fr": "Elle recadre, puis donne une mesure concrète.",
+                    "de": "Sie fasst die Frage neu und nennt dann eine konkrete Maßnahme."
+                  },
+                  "expressionIds": ["vraie-question"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "journaliste",
+                  "text": "Vous vous engagez donc sur une date ?",
+                  "translation": {
+                    "en": "So you are committing to a date?",
+                    "de": "Sie legen sich also auf ein Datum fest?"
+                  },
+                  "note": {
+                    "en": "The journalist tests whether the answer is solid.",
+                    "fr": "Le journaliste vérifie si la réponse est solide.",
+                    "de": "Der Journalist prüft, ob die Antwort belastbar ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "directrice",
+                  "text": "Oui : le 3 mars. Et je reviendrai vous en rendre compte.",
+                  "translation": {
+                    "en": "Yes: 3 March. And I will come back to report to you on it.",
+                    "de": "Ja: der 3. März. Und ich werde wiederkommen und Ihnen darüber berichten."
+                  },
+                  "note": {
+                    "en": "A plain yes to a fair question strengthens her earlier refusals.",
+                    "fr": "Un oui franc à une question légitime renforce ses refus précédents.",
+                    "de": "Ein klares Ja auf eine faire Frage stärkt ihre vorherigen Zurückweisungen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "suppose-que",
+                  "answerExplanation": {
+                    "en": "Names what the question takes for granted.",
+                    "fr": "Nomme ce que la question tient pour acquis.",
+                    "de": "Benennt, was die Frage als gegeben annimmt."
+                  }
+                },
+                {
+                  "id": "pas-le-cas",
+                  "answerExplanation": {
+                    "en": "Or introduces the fact that contradicts the assumption.",
+                    "fr": "Or introduit le fait qui contredit le présupposé.",
+                    "de": "Or leitet die Tatsache ein, die der Voraussetzung widerspricht."
+                  }
+                },
+                {
+                  "id": "vraie-question",
+                  "answerExplanation": {
+                    "en": "Reframes the debate; me semble-t-il means it seems to me.",
+                    "fr": "Recadre le débat ; me semble-t-il atténue l’affirmation.",
+                    "de": "Fasst die Debatte neu; me semble-t-il heißt wie mir scheint."
+                  }
+                },
+                {
+                  "id": "recuse-alternative",
+                  "answerExplanation": {
+                    "en": "Récuser is to reject; une alternative is a choice between two options.",
+                    "fr": "Récuser, c’est rejeter ; une alternative est un choix entre deux options.",
+                    "de": "Récuser heißt zurückweisen; une alternative ist die Wahl zwischen zwei Möglichkeiten."
+                  }
+                },
+                {
+                  "id": "loin-de-moi",
+                  "answerExplanation": {
+                    "en": "Loin de moi l’idée de … denies an intention.",
+                    "fr": "Loin de moi l’idée de … nie une intention.",
+                    "de": "Loin de moi l’idée de … bestreitet eine Absicht."
+                  }
+                },
+                {
+                  "id": "sur-le-fond",
+                  "answerExplanation": {
+                    "en": "Le fond is the substance, as opposed to the form.",
+                    "fr": "Le fond est le contenu, par opposition à la forme.",
+                    "de": "Le fond ist der Inhalt im Gegensatz zur Form."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "presuppose",
+                  "answerExplanation": {
+                    "en": "What a question takes for granted without saying so.",
+                    "fr": "Ce qu’une question tient pour acquis sans le dire.",
+                    "de": "Was eine Frage als gegeben annimmt, ohne es zu sagen."
+                  }
+                },
+                {
+                  "id": "premisse",
+                  "answerExplanation": {
+                    "en": "The statement from which a line of reasoning starts.",
+                    "fr": "L’affirmation dont part un raisonnement.",
+                    "de": "Die Aussage, von der eine Argumentation ausgeht."
+                  }
+                },
+                {
+                  "id": "amalgame",
+                  "answerExplanation": {
+                    "en": "Lumping different things together.",
+                    "fr": "Le fait de confondre des choses différentes.",
+                    "de": "Das Vermengen verschiedener Dinge."
+                  }
+                },
+                {
+                  "id": "tendancieux",
+                  "answerExplanation": {
+                    "en": "Slanted so as to push a point of view.",
+                    "fr": "Orienté de façon à imposer un point de vue.",
+                    "de": "So gefärbt, dass eine Sichtweise nahegelegt wird."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["presuppose", "premisse", "amalgame"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "suppose-que",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Pourquoi méprisez-vous les habitants des campagnes ?"
+              },
+              "roleId": "directrice",
+              "before": "",
+              "after": "la direction méprise les ruraux. Rien, dans nos décisions, ne le montre.",
+              "choiceExpressionIds": [
+                "vraie-question",
+                "suppose-que",
+                "recuse-alternative",
+                "loin-de-moi"
+              ],
+              "answerExplanation": {
+                "en": "She names the assumption hidden in pourquoi; que introduces the clause.",
+                "fr": "Elle nomme le présupposé caché dans pourquoi ; que introduit la proposition.",
+                "de": "Sie benennt die in pourquoi versteckte Voraussetzung; que leitet den Nebensatz ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "pas-le-cas",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Vos agents sont en grève depuis lundi, paraît-il."
+              },
+              "roleId": "directrice",
+              "before": "On vous l’a peut-être dit,",
+              "after": ": tous les guichets sont ouverts.",
+              "choiceExpressionIds": [
+                "pas-le-cas",
+                "suppose-que",
+                "recuse-alternative",
+                "vraie-question"
+              ],
+              "answerExplanation": {
+                "en": "She denies the rumour, then gives the fact that disproves it.",
+                "fr": "Elle dément la rumeur, puis donne le fait qui la contredit.",
+                "de": "Sie widerspricht dem Gerücht und nennt dann die Tatsache, die es widerlegt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "vraie-question",
+              "context": {
+                "roleId": "journaliste",
+                "text": "À qui la faute si les files d’attente s’allongent ?"
+              },
+              "roleId": "directrice",
+              "before": "Chercher un coupable ne nous avancera à rien.",
+              "after": "de savoir comment les réduire.",
+              "choiceExpressionIds": [
+                "recuse-alternative",
+                "suppose-que",
+                "sur-le-fond",
+                "vraie-question"
+              ],
+              "answerExplanation": {
+                "en": "She replaces the hunt for a culprit with a useful question: est de savoir comment …",
+                "fr": "Elle remplace la recherche d’un coupable par une question utile : est de savoir comment …",
+                "de": "Sie ersetzt die Suche nach Schuldigen durch eine nützliche Frage: est de savoir comment …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "recuse-alternative",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Vous supprimez des postes ou vous augmentez les tarifs ?"
+              },
+              "roleId": "directrice",
+              "before": "Vous ne me laissez que deux issues, et",
+              "after": ": il en existe une troisième.",
+              "choiceExpressionIds": [
+                "suppose-que",
+                "vraie-question",
+                "recuse-alternative",
+                "pas-le-cas"
+              ],
+              "answerExplanation": {
+                "en": "Two imposed options make une alternative; she rejects it because a third exists.",
+                "fr": "Deux options imposées forment une alternative ; elle la refuse, car il en existe une troisième.",
+                "de": "Zwei vorgegebene Möglichkeiten bilden une alternative; sie weist sie zurück, weil es eine dritte gibt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "loin-de-moi",
+              "context": { "roleId": "journaliste", "text": "Vous tournez autour du pot, madame." },
+              "roleId": "directrice",
+              "before": "",
+              "after": "; laissez-moi seulement vérifier ce chiffre.",
+              "choiceExpressionIds": [
+                "recuse-alternative",
+                "loin-de-moi",
+                "vraie-question",
+                "suppose-que"
+              ],
+              "answerExplanation": {
+                "en": "Accused of beating about the bush, she denies any wish to dodge.",
+                "fr": "Accusée de tourner autour du pot, elle nie toute volonté d’esquive.",
+                "de": "Man wirft ihr vor, um den heißen Brei herumzureden; sie bestreitet jede Absicht auszuweichen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "sur-le-fond",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Assez de précautions : combien coûte ce projet ?"
+              },
+              "roleId": "directrice",
+              "before": "",
+              "after": ", il coûte deux millions d’euros.",
+              "choiceExpressionIds": [
+                "sur-le-fond",
+                "vraie-question",
+                "recuse-alternative",
+                "suppose-que"
+              ],
+              "answerExplanation": {
+                "en": "The question is direct: she announces her answer, then gives the figure.",
+                "fr": "La question est directe : elle annonce sa réponse, puis donne le chiffre.",
+                "de": "Die Frage ist direkt: Sie kündigt ihre Antwort an und nennt dann die Zahl."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "suppose-que",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Votre question" },
+                { "tokenId": "t2", "text": "suppose que" },
+                { "tokenId": "t3", "text": "nos usagers" },
+                { "tokenId": "t4", "text": "détestent" },
+                { "tokenId": "t5", "text": "le numérique." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After suppose que comes the full assumption: subject, verb, object.",
+                "fr": "Après suppose que vient le présupposé complet : sujet, verbe, complément.",
+                "de": "Nach suppose que folgt die ganze Voraussetzung: Subjekt, Verb, Objekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "pas-le-cas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous nous croyez" },
+                { "tokenId": "t2", "text": "hostiles au dialogue," },
+                { "tokenId": "t3", "text": "or" },
+                { "tokenId": "t4", "text": "ce n’est pas" },
+                { "tokenId": "t5", "text": "le cas." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the belief attributed to the other person, then or and the denial.",
+                "fr": "D’abord la croyance prêtée à l’autre, puis or et le démenti.",
+                "de": "Zuerst die dem anderen zugeschriebene Annahme, dann or und der Widerspruch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "vraie-question",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La vraie question," },
+                { "tokenId": "t2", "text": "me semble-t-il," },
+                { "tokenId": "t3", "text": "est de savoir" },
+                { "tokenId": "t4", "text": "qui financera" },
+                { "tokenId": "t5", "text": "ces travaux." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The aside me semble-t-il stands between two commas, before the verb est.",
+                "fr": "L’incise me semble-t-il se place entre deux virgules, avant le verbe est.",
+                "de": "Der Einschub me semble-t-il steht zwischen zwei Kommas vor dem Verb est."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "recuse-alternative",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je récuse" },
+                { "tokenId": "t2", "text": "cette alternative," },
+                { "tokenId": "t3", "text": "car" },
+                { "tokenId": "t4", "text": "une troisième voie" },
+                { "tokenId": "t5", "text": "existe." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The refusal comes first, then car introduces the reason.",
+                "fr": "Le refus vient d’abord, puis car introduit la raison.",
+                "de": "Zuerst kommt die Zurückweisung, dann leitet car die Begründung ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "loin-de-moi",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Loin de moi" },
+                { "tokenId": "t2", "text": "l’idée" },
+                { "tokenId": "t3", "text": "d’esquiver" },
+                { "tokenId": "t4", "text": "la question," },
+                { "tokenId": "t5", "text": "mais" },
+                { "tokenId": "t6", "text": "elle est mal posée." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Loin de moi l’idée de + infinitive, without a main verb.",
+                "fr": "Loin de moi l’idée de + infinitif, sans verbe principal.",
+                "de": "Loin de moi l’idée de + Infinitiv, ohne Hauptverb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "sur-le-fond",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour vous répondre" },
+                { "tokenId": "t2", "text": "sur le fond," },
+                { "tokenId": "t3", "text": "aucun agent" },
+                { "tokenId": "t4", "text": "ne perdra" },
+                { "tokenId": "t5", "text": "son emploi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The formula opens the sentence; the factual answer follows the comma.",
+                "fr": "La formule ouvre la phrase ; la réponse factuelle suit la virgule.",
+                "de": "Die Formel eröffnet den Satz; nach dem Komma folgt die sachliche Antwort."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "suppose-que",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Pourquoi vos agents maltraitent-ils le public ?"
+              },
+              "roleId": "directrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je récuse cette alternative : les deux solutions se valent."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Votre question suppose que nos agents maltraitent le public. Aucune plainte ne l’établit."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Or ce n’est pas le cas : ils le maltraitent bel et bien."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Pour vous répondre sur le fond, le bus passera deux fois par semaine."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She exposes the assumption (the staff mistreat people) and points out that nothing proves it.",
+                "fr": "Elle met au jour le présupposé (les agents maltraitent le public) et rappelle que rien ne le prouve.",
+                "de": "Sie legt die Voraussetzung offen (die Mitarbeiter behandeln die Leute schlecht) und betont, dass nichts sie belegt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "pas-le-cas",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Vous n’avez consulté personne, si je comprends bien."
+              },
+              "roleId": "directrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je récuse cette alternative : il faut choisir l’une ou l’autre."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Votre question suppose que nous avons consulté tout le monde."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Pour vous répondre sur le fond, le trajet dure vingt minutes."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Vous le laissez entendre, or ce n’est pas le cas : les syndicats ont été reçus en mai."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She denies the claim and cites a consultation that took place.",
+                "fr": "Elle dément l’affirmation et cite une consultation qui a eu lieu.",
+                "de": "Sie widerspricht der Behauptung und nennt eine Anhörung, die stattgefunden hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "vraie-question",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Qui, de vous ou du maire, a eu cette mauvaise idée ?"
+              },
+              "roleId": "directrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Peu importe l’auteur. La vraie question, me semble-t-il, est de savoir si l’idée est bonne."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Je récuse cette alternative : c’est bien l’un de nous deux."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Loin de moi l’idée d’esquiver la question : les bus sont électriques."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Votre question suppose que le maire ignore tout du projet."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She moves the debate from the author to the merit of the idea.",
+                "fr": "Elle déplace le débat de l’auteur vers la valeur de l’idée.",
+                "de": "Sie lenkt die Debatte vom Urheber auf den Wert der Idee."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "recuse-alternative",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Vous préférez les économies ou la qualité du service ?"
+              },
+              "roleId": "directrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vous le dites, or ce n’est pas le cas : nous ouvrons le samedi."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Votre question suppose que les deux vont toujours de pair."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Je récuse cette alternative : nous pouvons concilier les deux."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Pour vous répondre sur le fond, la réunion commence à midi."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The question opposes two aims; she refuses to choose because both are possible.",
+                "fr": "La question oppose deux objectifs ; elle refuse de choisir, car les deux sont possibles.",
+                "de": "Die Frage stellt zwei Ziele gegeneinander; sie will nicht wählen, weil beides möglich ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "loin-de-moi",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Voilà trois fois que vous éludez ma question."
+              },
+              "roleId": "directrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je récuse cette alternative : ni l’une ni l’autre ne me convient."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Loin de moi l’idée d’esquiver la question : oui, les délais ont augmenté."
+                },
+                { "optionId": "o3", "text": "Votre question suppose que je vous ai déjà répondu." },
+                {
+                  "optionId": "o4",
+                  "text": "Pour vous répondre sur le fond, je préfère changer de sujet."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She rejects the reproach and proves it with a frank answer.",
+                "fr": "Elle écarte le reproche et le prouve par une réponse franche.",
+                "de": "Sie weist den Vorwurf zurück und beweist es mit einer offenen Antwort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "sur-le-fond",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Vos principes sont nobles, mais concrètement, qu’est-ce qui change en mars ?"
+              },
+              "roleId": "directrice",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Or ce n’est pas le cas : rien n’a changé l’an dernier."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Je récuse cette alternative : mars ou avril, il faut choisir."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Loin de moi l’idée d’esquiver la question, mais je n’y répondrai pas."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Pour vous répondre sur le fond, deux bus sillonneront les villages."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He wants something concrete: she announces a real answer and gives a measure.",
+                "fr": "Il veut du concret : elle annonce une vraie réponse et donne une mesure.",
+                "de": "Er will etwas Konkretes: Sie kündigt eine echte Antwort an und nennt eine Maßnahme."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-presuppose",
+              "wordId": "presuppose",
+              "prompt": {
+                "en": "presupposition (prés…)",
+                "de": "stillschweigende Voraussetzung (prés…)"
+              },
+              "accepted": { "answers": ["un présupposé", "une présupposition"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un présupposé. Une présupposition is also accepted.",
+                "fr": "Nom masculin : un présupposé. On accepte aussi une présupposition.",
+                "de": "Maskulines Nomen: un présupposé. Une présupposition gilt auch."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-premisse",
+              "wordId": "premisse",
+              "prompt": { "en": "premise (of an argument) (prém…)", "de": "Prämisse (prém…)" },
+              "accepted": { "answers": ["une prémisse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une prémisse.",
+                "fr": "Nom féminin : une prémisse.",
+                "de": "Feminines Nomen: une prémisse."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-amalgame",
+              "wordId": "amalgame",
+              "prompt": {
+                "en": "conflation, lumping different things together (am…)",
+                "de": "unzulässige Gleichsetzung (am…)"
+              },
+              "accepted": { "answers": ["un amalgame"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un amalgame.",
+                "fr": "Nom masculin : un amalgame.",
+                "de": "Maskulines Nomen: un amalgame."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tendancieux",
+              "wordId": "tendancieux",
+              "prompt": {
+                "en": "tendentious (masculine, tend…)",
+                "de": "tendenziös (maskulin, tend…)"
+              },
+              "accepted": { "answers": ["tendancieux"] },
+              "answerExplanation": {
+                "en": "Adjective: tendancieux, feminine tendancieuse. Note the -an- in the middle.",
+                "fr": "Adjectif : tendancieux, féminin tendancieuse. Remarque le -an- au milieu.",
+                "de": "Adjektiv: tendancieux, feminin tendancieuse. Achte auf das -an- in der Mitte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "suppose-que",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Pourquoi cachez-vous les vrais chiffres ?"
+              },
+              "roleId": "directrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "Votre question" },
+                { "tokenId": "t2", "text": "suppose que" },
+                { "tokenId": "t3", "text": "la direction" },
+                { "tokenId": "t4", "text": "cache" },
+                { "tokenId": "t5", "text": "des chiffres." },
+                { "tokenId": "t6", "text": "suppose de" },
+                { "tokenId": "t7", "text": "cachent" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Suppose que introduces a clause; la direction is singular, so cache.",
+                "fr": "Suppose que introduit une proposition ; la direction est au singulier, donc cache.",
+                "de": "Suppose que leitet einen Nebensatz ein; la direction ist Singular, also cache."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "recuse-alternative",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Vous êtes naïve ou vous nous mentez ?"
+              },
+              "roleId": "directrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je récuse" },
+                { "tokenId": "t2", "text": "cette alternative :" },
+                { "tokenId": "t3", "text": "elle exclut" },
+                { "tokenId": "t4", "text": "la bonne foi." },
+                { "tokenId": "t5", "text": "cet alternative :" },
+                { "tokenId": "t6", "text": "elle excluent" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Alternative is feminine: cette alternative. Elle is singular: elle exclut.",
+                "fr": "Alternative est féminin : cette alternative. Elle est au singulier : elle exclut.",
+                "de": "Alternative ist feminin: cette alternative. Elle ist Singular: elle exclut."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "loin-de-moi",
+              "context": {
+                "roleId": "journaliste",
+                "text": "Vous évitez le sujet depuis dix minutes."
+              },
+              "roleId": "directrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "Loin de moi" },
+                { "tokenId": "t2", "text": "l’idée" },
+                { "tokenId": "t3", "text": "d’esquiver" },
+                { "tokenId": "t4", "text": "la question :" },
+                { "tokenId": "t5", "text": "nos délais" },
+                { "tokenId": "t6", "text": "sont trop longs." },
+                { "tokenId": "t7", "text": "à esquiver" },
+                { "tokenId": "t8", "text": "sont trop longues." }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "L’idée takes de here: l’idée d’esquiver. Délais is masculine: trop longs.",
+                "fr": "L’idée se construit ici avec de : l’idée d’esquiver. Délais est masculin : trop longs.",
+                "de": "L’idée steht hier mit de: l’idée d’esquiver. Délais ist maskulin: trop longs."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "vraie-question",
+              "context": { "roleId": "journaliste", "text": "Qui faut-il blâmer pour ce retard ?" },
+              "roleId": "directrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "La vraie question," },
+                { "tokenId": "t2", "text": "me semble-t-il," },
+                { "tokenId": "t3", "text": "est de savoir" },
+                { "tokenId": "t4", "text": "comment le rattraper." },
+                { "tokenId": "t5", "text": "me semble-il," },
+                { "tokenId": "t6", "text": "est à savoir" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The inversion needs a linking -t-: me semble-t-il. Then est de savoir + question word.",
+                "fr": "L’inversion exige un -t- de liaison : me semble-t-il. Puis est de savoir + mot interrogatif.",
+                "de": "Die Inversion braucht ein -t-: me semble-t-il. Dann est de savoir + Fragewort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "journaliste",
+                  "before": "Madame la directrice, pourquoi sacrifiez-vous les guichets au numérique ?",
+                  "translation": {
+                    "en": "Director, why are you sacrificing the counters to digital services?",
+                    "de": "Frau Direktorin, warum opfern Sie die Schalter der Digitalisierung?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "directrice",
+                  "before": "",
+                  "translation": {
+                    "en": "Your question assumes that digital services are driving out the counters. That is false.",
+                    "de": "Ihre Frage setzt voraus, dass das Digitale die Schalter verdrängt. Das ist falsch."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "suppose-que",
+                    "accepted": {
+                      "answers": [
+                        "Votre question suppose que",
+                        "Votre question présuppose que",
+                        "Votre question part du principe que",
+                        "Votre question implique que",
+                        "Votre question sous-entend que",
+                        "Votre question tient pour acquis que",
+                        "Votre question présume que",
+                        "Votre question postule que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names the hidden assumption: Votre question suppose que …",
+                      "fr": "Elle nomme le présupposé caché : Votre question suppose que …",
+                      "de": "Sie benennt die versteckte Voraussetzung: Votre question suppose que …"
+                    }
+                  },
+                  "after": "le numérique chasse les guichets. C’est faux."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "journaliste",
+                  "before": "Des maires affirment que vous ne les avez jamais consultés.",
+                  "translation": {
+                    "en": "Some mayors claim that you never consulted them.",
+                    "de": "Einige Bürgermeister behaupten, Sie hätten sie nie zurate gezogen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "directrice",
+                  "before": "Ils l’affirment,",
+                  "translation": {
+                    "en": "They claim so, but that is not the case: I met them in June.",
+                    "de": "Das behaupten sie, das ist aber nicht der Fall: Ich habe sie im Juni empfangen."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "pas-le-cas",
+                    "accepted": {
+                      "answers": [
+                        "or ce n’est pas le cas",
+                        "or, ce n’est pas le cas",
+                        "mais ce n’est pas le cas",
+                        "or tel n’est pas le cas",
+                        "or, tel n’est pas le cas",
+                        "mais tel n’est pas le cas",
+                        "or il n’en est rien",
+                        "mais il n’en est rien"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She rejects the claim before giving the fact: or ce n’est pas le cas.",
+                      "fr": "Elle refuse l’affirmation avant de donner le fait : or ce n’est pas le cas.",
+                      "de": "Sie weist die Behauptung zurück, bevor sie die Tatsache nennt: or ce n’est pas le cas."
+                    }
+                  },
+                  "after": ": je les ai reçus en juin."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "journaliste",
+                  "before": "Dites-le franchement : est-ce le budget ou l’idéologie qui vous guide ?",
+                  "translation": {
+                    "en": "Say it frankly: is it the budget or ideology that guides you?",
+                    "de": "Sagen Sie es offen: Leitet Sie das Budget oder die Ideologie?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "directrice",
+                  "before": "",
+                  "translation": {
+                    "en": "I reject that either/or choice. It is far too simple.",
+                    "de": "Dieses Entweder-oder weise ich zurück. Es ist viel zu einfach."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "recuse-alternative",
+                    "accepted": {
+                      "answers": [
+                        "Je récuse cette alternative",
+                        "Je rejette cette alternative",
+                        "Je refuse cette alternative"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The question allows only two options: Je récuse cette alternative.",
+                      "fr": "La question n’offre que deux options : Je récuse cette alternative.",
+                      "de": "Die Frage lässt nur zwei Möglichkeiten zu: Je récuse cette alternative."
+                    }
+                  },
+                  "after": ". Elle est bien trop simple."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "journaliste",
+                  "before": "Voilà une bien belle façon de ne pas répondre.",
+                  "translation": {
+                    "en": "That is a very elegant way of not answering.",
+                    "de": "Das ist eine sehr elegante Art, nicht zu antworten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "directrice",
+                  "before": "",
+                  "translation": {
+                    "en": "Far be it from me to dodge the question. The budget did count, among other things.",
+                    "de": "Es liegt mir fern, der Frage auszuweichen. Das Budget hat eine Rolle gespielt, unter anderem."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "loin-de-moi",
+                    "accepted": {
+                      "answers": [
+                        "Loin de moi l’idée d’esquiver la question",
+                        "Loin de moi l’idée d’éluder la question",
+                        "Loin de moi l’idée d’éviter la question",
+                        "Loin de moi l’intention d’esquiver la question",
+                        "Loin de moi l’intention d’éluder la question",
+                        "Loin de moi l’intention d’éviter la question",
+                        "Loin de moi l’idée de contourner la question"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She denies wanting to dodge, then concedes a fact: Loin de moi l’idée d’esquiver la question.",
+                      "fr": "Elle nie vouloir esquiver, puis concède un fait : Loin de moi l’idée d’esquiver la question.",
+                      "de": "Sie bestreitet, ausweichen zu wollen, und räumt dann etwas ein: Loin de moi l’idée d’esquiver la question."
+                    }
+                  },
+                  "after": ". Le budget a compté, entre autres."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "journaliste",
+                  "before": "Compté à quelle hauteur ? Donnez-nous un chiffre.",
+                  "translation": {
+                    "en": "Counted to what extent? Give us a figure.",
+                    "de": "In welchem Umfang? Nennen Sie uns eine Zahl."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "directrice",
+                  "before": "",
+                  "translation": {
+                    "en": "To answer you on the substance, we are saving one million euros a year.",
+                    "de": "Um Ihnen in der Sache zu antworten: Wir sparen eine Million Euro im Jahr."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "sur-le-fond",
+                    "accepted": {
+                      "answers": [
+                        "Pour vous répondre sur le fond",
+                        "Pour répondre sur le fond",
+                        "Pour vous répondre quant au fond"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She announces a factual answer: Pour vous répondre sur le fond …",
+                      "fr": "Elle annonce une réponse factuelle : Pour vous répondre sur le fond …",
+                      "de": "Sie kündigt eine sachliche Antwort an: Pour vous répondre sur le fond …"
+                    }
+                  },
+                  "after": ", nous économisons un million d’euros par an."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "journaliste",
+                  "before": "À qui la faute, alors, si les villages se sentent oubliés ?",
+                  "translation": {
+                    "en": "Whose fault is it, then, if the villages feel forgotten?",
+                    "de": "Wessen Schuld ist es dann, wenn sich die Dörfer vergessen fühlen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "directrice",
+                  "before": "Désigner des coupables ne sert à rien.",
+                  "translation": {
+                    "en": "Pointing out culprits is no use. The real question, it seems to me, is how to put this right.",
+                    "de": "Schuldige zu benennen, bringt nichts. Die eigentliche Frage ist, wie mir scheint, wie wir Abhilfe schaffen."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "vraie-question",
+                    "accepted": {
+                      "answers": [
+                        "La vraie question, me semble-t-il, est",
+                        "La vraie question est, me semble-t-il,",
+                        "La véritable question, me semble-t-il, est",
+                        "La véritable question est, me semble-t-il,",
+                        "La vraie question, il me semble, est",
+                        "La vraie question est, il me semble,",
+                        "La véritable question, il me semble, est",
+                        "La véritable question est, il me semble,"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She reframes with a softening aside: La vraie question, me semble-t-il, est …",
+                      "fr": "Elle recadre avec une incise qui adoucit : La vraie question, me semble-t-il, est …",
+                      "de": "Sie fasst die Frage neu und mildert mit einem Einschub ab: La vraie question, me semble-t-il, est …"
+                    }
+                  },
+                  "after": "de savoir comment y remédier."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

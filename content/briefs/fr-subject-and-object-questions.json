@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-subject-and-object-questions",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Qu'est-ce qui, qui est-ce que : sujet ou complément ?",
+  "objective": {
+    "en": "Choose between qui est-ce qui, qui est-ce que, qu'est-ce qui and qu'est-ce que, depending on whether you ask about the subject or the object.",
+    "fr": "Choisir entre qui est-ce qui, qui est-ce que, qu'est-ce qui et qu'est-ce que selon qu'on interroge sur le sujet ou le complément.",
+    "de": "Zwischen qui est-ce qui, qui est-ce que, qu'est-ce qui und qu'est-ce que wählen, je nachdem, ob man nach dem Subjekt oder dem Objekt fragt."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:47:36.156Z",
+    "inputHashes": { "outline": "c995ea7d2f53693516bdcfaf756b8c621bcca7c63f78858ded4fe875c7c0c628" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers the four long question forms for a subject or a direct object. Leaves out questions with a preposition (à qui, de quoi), inversion and indirect questions.",
+    "fr": "Couvre les quatre formes longues pour le sujet et le complément d'objet direct. Exclut les questions avec préposition (à qui, de quoi), l'inversion et les questions indirectes.",
+    "de": "Behandelt die vier langen Frageformen für Subjekt und direktes Objekt. Ausgeschlossen sind Fragen mit Präposition (à qui, de quoi), Inversion und indirekte Fragen."
+  },
+  "prerequisites": [
+    {
+      "en": "Simple questions with qui and qu'est-ce que",
+      "fr": "Les questions simples avec qui et qu'est-ce que",
+      "de": "Einfache Fragen mit qui und qu'est-ce que"
+    },
+    {
+      "en": "The relative pronouns qui and que",
+      "fr": "Les pronoms relatifs qui et que",
+      "de": "Die Relativpronomen qui und que"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-subject",
+      "summary": {
+        "en": "To ask about the subject, the form ends in qui and the verb is in the 3rd person singular: Qu'est-ce qui se passe ?",
+        "fr": "Pour interroger sur le sujet, la forme finit par qui et le verbe est à la 3e personne du singulier : Qu'est-ce qui se passe ?",
+        "de": "Fragt man nach dem Subjekt, endet die Form auf qui und das Verb steht in der 3. Person Singular: Qu'est-ce qui se passe ?"
+      }
+    },
+    {
+      "id": "rule-object",
+      "summary": {
+        "en": "To ask about the direct object, the form ends in que (qu' before a vowel sound), followed by the subject: Qui est-ce que tu as invité ?",
+        "fr": "Pour interroger sur le complément d'objet direct, la forme finit par que (qu' devant un son de voyelle), suivi du sujet : Qui est-ce que tu as invité ?",
+        "de": "Fragt man nach dem direkten Objekt, endet die Form auf que (qu' vor Vokallaut), danach folgt das Subjekt: Qui est-ce que tu as invité ?"
+      }
+    },
+    {
+      "id": "rule-person-thing",
+      "summary": {
+        "en": "The beginning shows what you ask about: qui est-ce for a person, qu'est-ce for a thing or an event.",
+        "fr": "Le début montre sur quoi on interroge : qui est-ce pour une personne, qu'est-ce pour une chose ou un événement.",
+        "de": "Der Anfang zeigt, wonach man fragt: qui est-ce nach einer Person, qu'est-ce nach einer Sache oder einem Ereignis."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-subject",
+      "title": {
+        "en": "Asking about the subject: qui est-ce qui, qu'est-ce qui",
+        "fr": "Interroger sur le sujet : qui est-ce qui, qu'est-ce qui",
+        "de": "Nach dem Subjekt fragen: qui est-ce qui, qu'est-ce qui"
+      },
+      "ruleIds": ["rule-subject", "rule-person-thing"],
+      "explanationPlan": {
+        "en": "Present qui est-ce qui (person) and qu'est-ce qui (thing) as subjects. Show that the verb follows in the 3rd person singular. Compare with the short form qui.",
+        "fr": "Présenter qui est-ce qui (personne) et qu'est-ce qui (chose) comme sujets. Montrer que le verbe suit à la 3e personne du singulier. Comparer avec la forme courte qui.",
+        "de": "Qui est-ce qui (Person) und qu'est-ce qui (Sache) als Subjekt vorstellen. Zeigen, dass das Verb in der 3. Person Singular folgt. Mit der Kurzform qui vergleichen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Qu'est-ce qui se passe ?",
+          "translation": { "en": "What's happening?", "de": "Was ist los?" }
+        },
+        {
+          "text": "Qui est-ce qui a appelé ?",
+          "translation": { "en": "Who called?", "de": "Wer hat angerufen?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The verb stays singular even when the answer is plural: Qui est-ce qui veut du café ? – Nous !",
+          "fr": "Le verbe reste au singulier même si la réponse est au pluriel : Qui est-ce qui veut du café ? – Nous !",
+          "de": "Das Verb bleibt im Singular, auch wenn die Antwort im Plural steht: Qui est-ce qui veut du café ? – Nous !"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-subject-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-subject", "rule-person-thing"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-subject-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-subject", "rule-person-thing"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-object",
+      "title": {
+        "en": "Asking about the object: qui est-ce que, qu'est-ce que",
+        "fr": "Interroger sur le complément : qui est-ce que, qu'est-ce que",
+        "de": "Nach dem Objekt fragen: qui est-ce que, qu'est-ce que"
+      },
+      "ruleIds": ["rule-object", "rule-person-thing"],
+      "explanationPlan": {
+        "en": "Present qui est-ce que (person) and qu'est-ce que (thing) as direct objects. Show that a subject follows que, and that que becomes qu' before a vowel sound.",
+        "fr": "Présenter qui est-ce que (personne) et qu'est-ce que (chose) comme compléments d'objet direct. Montrer qu'un sujet suit que, et que que devient qu' devant un son de voyelle.",
+        "de": "Qui est-ce que (Person) und qu'est-ce que (Sache) als direktes Objekt vorstellen. Zeigen, dass nach que ein Subjekt folgt und que vor einem Vokallaut zu qu' wird."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Qu'est-ce que tu prépares ?",
+          "translation": { "en": "What are you making?", "de": "Was bereitest du zu?" }
+        },
+        {
+          "text": "Qui est-ce que tu as invité ?",
+          "translation": { "en": "Who did you invite?", "de": "Wen hast du eingeladen?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Que is shortened before a vowel sound, qui is not: qu'est-ce qu'elle fait, but qui est-ce qui arrive.",
+          "fr": "Que s'élide devant un son de voyelle, qui ne s'élide pas : qu'est-ce qu'elle fait, mais qui est-ce qui arrive.",
+          "de": "Que wird vor einem Vokallaut verkürzt, qui nicht: qu'est-ce qu'elle fait, aber qui est-ce qui arrive."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-object-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-object", "rule-person-thing"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-object-gap",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-object"],
+          "estimatedDurationS": 45
+        }
+      ]
+    },
+    {
+      "id": "block-choose",
+      "title": {
+        "en": "Choosing between the four forms",
+        "fr": "Choisir entre les quatre formes",
+        "de": "Zwischen den vier Formen wählen"
+      },
+      "ruleIds": ["rule-subject", "rule-object", "rule-person-thing"],
+      "explanationPlan": {
+        "en": "Give a two-step method: person or thing for the beginning, subject or object for the end. Warn about vous and nous, which can be subject or object. Mention qu'est-ce qu'il se passe.",
+        "fr": "Donner une méthode en deux étapes : personne ou chose pour le début, sujet ou complément pour la fin. Attirer l'attention sur vous et nous, sujets ou compléments. Signaler qu'est-ce qu'il se passe.",
+        "de": "Eine Methode in zwei Schritten geben: Person oder Sache für den Anfang, Subjekt oder Objekt für das Ende. Auf vous und nous hinweisen, die Subjekt oder Objekt sein können. Qu'est-ce qu'il se passe erwähnen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Qu'est-ce qui vous amuse ?",
+          "translation": { "en": "What amuses you?", "de": "Was amüsiert euch?" }
+        },
+        {
+          "text": "Qu'est-ce que vous faites ?",
+          "translation": { "en": "What are you doing?", "de": "Was macht ihr?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Vous before the verb is not always the subject: in Qu'est-ce qui vous amuse ? it is the object.",
+          "fr": "Vous devant le verbe n'est pas toujours sujet : dans Qu'est-ce qui vous amuse ?, il est complément.",
+          "de": "Vous vor dem Verb ist nicht immer Subjekt: In Qu'est-ce qui vous amuse ? ist es Objekt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-choose-gap",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-subject", "rule-object", "rule-person-thing"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-choose-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 5,
+          "ruleIds": ["rule-subject", "rule-object", "rule-person-thing"],
+          "estimatedDurationS": 125
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-subject", "rule-object", "rule-person-thing"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-endings",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-subject", "rule-object"],
+        "estimatedDurationS": 45,
+        "timeLimitS": 75
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-subject", "rule-object", "rule-person-thing"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

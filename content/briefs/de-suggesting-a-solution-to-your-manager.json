@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 2,
+  "id": "de-suggesting-a-solution-to-your-manager",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Der Chefin ein Problem schildern und eine Lösung vorschlagen",
+  "objective": {
+    "en": "Write to your manager about a problem at work, describe its consequences, suggest a solution and ask politely for a reply.",
+    "fr": "Écrire à ta supérieure pour exposer un problème au travail, décrire ses conséquences, proposer une solution et demander poliment une réponse.",
+    "de": "Der Vorgesetzten schriftlich ein Problem im Arbeitsalltag schildern, die Folgen nennen, eine Lösung vorschlagen und höflich um Antwort bitten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:29:19.354Z",
+    "inputHashes": { "outline": "81630f79fc80fb149b41f3d0810b64e944f3ed0fdce580d3d332e3cd52fe6aab" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "An employee writes to her manager about a problem at work and suggests a solution; the manager answers her messages.",
+    "fr": "Une employée écrit à sa supérieure au sujet d’un problème au travail et propose une solution ; la supérieure répond à ses messages.",
+    "de": "Eine Mitarbeiterin schreibt ihrer Chefin über ein Problem bei der Arbeit und schlägt eine Lösung vor; die Chefin beantwortet ihre Nachrichten."
+  },
+  "coverageNotes": {
+    "en": "Opening the message (Ich wende mich an Sie), describing the problem (In letzter Zeit kommt es häufig vor) and its consequences (Das führt dazu), suggesting a solution (Mein Vorschlag wäre), giving a reason for it (Das hätte den Vorteil), asking for agreement and for a reply. The shift rota and the four-week plan of the outline are in the model dialogue.",
+    "fr": "Ouvrir le message (Ich wende mich an Sie), décrire le problème (In letzter Zeit kommt es häufig vor) et ses conséquences (Das führt dazu), proposer une solution (Mein Vorschlag wäre), la justifier (Das hätte den Vorteil), demander un accord et une réponse. Le planning des équipes et le plan de quatre semaines sont dans le dialogue modèle.",
+    "de": "Die Nachricht eröffnen (Ich wende mich an Sie), das Problem (In letzter Zeit kommt es häufig vor) und die Folgen (Das führt dazu) schildern, eine Lösung vorschlagen (Mein Vorschlag wäre), sie begründen (Das hätte den Vorteil), um Zustimmung und um Antwort bitten. Der Schichtplan und der Plan für vier Wochen stehen im Modelldialog."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "mitarbeiterin",
+      "label": "die Mitarbeiterin",
+      "translation": { "en": "the employee", "fr": "l’employée" }
+    },
+    {
+      "id": "chefin",
+      "label": "die Chefin",
+      "translation": { "en": "the manager", "fr": "la supérieure" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "wende-mich",
+      "text": "Ich wende mich an Sie",
+      "openEnd": true,
+      "translations": {
+        "en": ["I am contacting you", "I am writing to you"],
+        "fr": ["Je m’adresse à vous", "Je me tourne vers vous"]
+      },
+      "explanation": {
+        "en": "A formal opening (Sie) that says why you are writing. It is often followed by a clause with weil.",
+        "fr": "Une ouverture formelle (Sie) pour dire pourquoi tu écris. Elle est souvent suivie d’une proposition avec weil.",
+        "de": "Ein formeller Einstieg (Sie), mit dem du sagst, warum du schreibst. Oft folgt ein Nebensatz mit weil."
+      },
+      "example": {
+        "text": "Ich wende mich an Sie, weil wir im Lager zu wenig Personal haben.",
+        "translation": {
+          "en": "I am contacting you because we have too few staff in the warehouse.",
+          "fr": "Je m’adresse à vous parce que nous manquons de personnel à l’entrepôt."
+        }
+      }
+    },
+    {
+      "id": "kommt-vor",
+      "text": "In letzter Zeit kommt es häufig vor",
+      "openEnd": true,
+      "translations": {
+        "en": ["Lately it has often happened", "Recently it has often happened"],
+        "fr": ["Ces derniers temps, il arrive souvent"]
+      },
+      "explanation": {
+        "en": "Describes a repeated problem factually, without blaming anyone. Continue with a clause with dass.",
+        "fr": "Décrit un problème répété de façon objective, sans accuser personne. Continue avec une proposition avec dass.",
+        "de": "Beschreibt ein wiederkehrendes Problem sachlich, ohne jemanden zu beschuldigen. Danach folgt ein Nebensatz mit dass."
+      },
+      "example": {
+        "text": "In letzter Zeit kommt es häufig vor, dass Lieferungen zu spät eintreffen.",
+        "translation": {
+          "en": "Lately it has often happened that deliveries arrive too late.",
+          "fr": "Ces derniers temps, il arrive souvent que des livraisons arrivent trop tard."
+        }
+      }
+    },
+    {
+      "id": "fuehrt-dazu",
+      "text": "Das führt dazu",
+      "openEnd": true,
+      "translations": {
+        "en": ["This means", "This leads to the fact"],
+        "fr": ["Cela a pour conséquence", "Cela fait"]
+      },
+      "explanation": {
+        "en": "Names the consequence of the problem you have just described. Continue with a clause with dass.",
+        "fr": "Nomme la conséquence du problème que tu viens de décrire. Continue avec une proposition avec dass.",
+        "de": "Nennt die Folge des Problems, das du gerade beschrieben hast. Danach folgt ein Nebensatz mit dass."
+      },
+      "example": {
+        "text": "Das führt dazu, dass wir Kunden vertrösten müssen.",
+        "translation": {
+          "en": "This means that we have to put customers off.",
+          "fr": "Cela a pour conséquence que nous devons faire patienter des clients."
+        }
+      }
+    },
+    {
+      "id": "vorschlag",
+      "text": "Mein Vorschlag wäre",
+      "openEnd": true,
+      "translations": { "en": ["My suggestion would be"], "fr": ["Ma proposition serait"] },
+      "explanation": {
+        "en": "Introduces your solution. The Konjunktiv II wäre makes it sound more tentative and polite than ist. A noun in the nominative can follow.",
+        "fr": "Introduit ta solution. Le Konjunktiv II wäre est plus prudent et plus poli que ist. Un nom au nominatif peut suivre.",
+        "de": "Leitet deine Lösung ein. Der Konjunktiv II wäre klingt vorsichtiger und höflicher als ist. Danach kann ein Nomen im Nominativ stehen."
+      },
+      "example": {
+        "text": "Mein Vorschlag wäre ein fester Termin pro Woche.",
+        "translation": {
+          "en": "My suggestion would be one fixed appointment per week.",
+          "fr": "Ma proposition serait un rendez-vous fixe par semaine."
+        }
+      }
+    },
+    {
+      "id": "vorteil",
+      "text": "Das hätte den Vorteil",
+      "openEnd": true,
+      "translations": { "en": ["That would have the advantage"], "fr": ["Cela aurait l’avantage"] },
+      "explanation": {
+        "en": "Gives a reason for your suggestion by naming its benefit. Continue with a clause with dass.",
+        "fr": "Justifie ta proposition en nommant son avantage. Continue avec une proposition avec dass.",
+        "de": "Begründet deinen Vorschlag, indem du den Nutzen nennst. Danach folgt ein Nebensatz mit dass."
+      },
+      "example": {
+        "text": "Das hätte den Vorteil, dass niemand allein arbeiten muss.",
+        "translation": {
+          "en": "That would have the advantage that nobody has to work alone.",
+          "fr": "Cela aurait l’avantage que personne ne doive travailler seul."
+        }
+      }
+    },
+    {
+      "id": "einverstanden",
+      "text": "Wären Sie damit einverstanden?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Would you agree to that?", "Would you be happy with that?"],
+        "fr": ["Seriez-vous d’accord ?", "Est-ce que cela vous conviendrait ?"]
+      },
+      "explanation": {
+        "en": "Asks politely for agreement (Sie) and leaves the decision to your manager.",
+        "fr": "Demande poliment un accord (Sie) et laisse la décision à ta supérieure.",
+        "de": "Bittet höflich um Zustimmung (Sie) und überlässt der Chefin die Entscheidung."
+      },
+      "example": {
+        "text": "Ich würde gern später anfangen. Wären Sie damit einverstanden?",
+        "translation": {
+          "en": "I would like to start later. Would you agree to that?",
+          "fr": "J’aimerais commencer plus tard. Seriez-vous d’accord ?"
+        }
+      }
+    },
+    {
+      "id": "rueckmeldung",
+      "text": "Über eine kurze Rückmeldung würde ich mich freuen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I would appreciate a short reply.", "I would be glad of a short reply."],
+        "fr": ["Un bref retour me ferait plaisir."]
+      },
+      "explanation": {
+        "en": "A polite sentence for the end of a formal message: you ask for an answer without putting on pressure.",
+        "fr": "Une phrase polie pour la fin d’un message formel : tu demandes une réponse sans mettre la pression.",
+        "de": "Ein höflicher Satz für das Ende einer formellen Nachricht: Du bittest um Antwort, ohne Druck zu machen."
+      },
+      "example": {
+        "text": "Den Entwurf finden Sie im Anhang. Über eine kurze Rückmeldung würde ich mich freuen.",
+        "translation": {
+          "en": "You will find the draft attached. I would appreciate a short reply.",
+          "fr": "Vous trouverez le projet en pièce jointe. Un bref retour me ferait plaisir."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "schichtplan",
+      "term": "Schichtplan",
+      "teachingForm": "der Schichtplan",
+      "translations": { "en": ["shift rota", "shift schedule"], "fr": ["planning des équipes"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: it shows who works when. Plural: die Schichtpläne.",
+        "fr": "Nom masculin : il indique qui travaille quand. Pluriel : die Schichtpläne.",
+        "de": "Maskulines Nomen: Er zeigt, wer wann arbeitet. Plural: die Schichtpläne."
+      },
+      "example": {
+        "text": "Der Schichtplan für Mai hängt in der Küche.",
+        "translation": {
+          "en": "The shift rota for May is up in the kitchen.",
+          "fr": "Le planning des équipes de mai est affiché dans la cuisine."
+        }
+      }
+    },
+    {
+      "id": "engpass",
+      "term": "Engpass",
+      "teachingForm": "der Engpass",
+      "translations": {
+        "en": ["bottleneck", "temporary shortage"],
+        "fr": ["goulot d’étranglement", "pénurie passagère"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a time when staff or material is short. Plural: die Engpässe.",
+        "fr": "Nom masculin : une période où le personnel ou le matériel manque. Pluriel : die Engpässe.",
+        "de": "Maskulines Nomen: eine Zeit, in der Personal oder Material knapp ist. Plural: die Engpässe."
+      },
+      "example": {
+        "text": "Im Dezember gab es beim Personal einen Engpass.",
+        "translation": {
+          "en": "In December there was a staffing bottleneck.",
+          "fr": "En décembre, il y a eu un goulot d’étranglement au niveau du personnel."
+        }
+      }
+    },
+    {
+      "id": "uebergabe",
+      "term": "Übergabe",
+      "teachingForm": "die Übergabe",
+      "translations": { "en": ["handover"], "fr": ["passation", "transmission des consignes"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: at a change of shift, one team passes on information to the next.",
+        "fr": "Nom féminin : au changement d’équipe, une équipe transmet les informations à la suivante.",
+        "de": "Feminines Nomen: Beim Schichtwechsel gibt ein Team Informationen an das nächste weiter."
+      },
+      "example": {
+        "text": "Bei der Übergabe besprechen wir offene Aufgaben.",
+        "translation": {
+          "en": "At the handover we discuss open tasks.",
+          "fr": "Lors de la passation, nous discutons des tâches en cours."
+        }
+      }
+    },
+    {
+      "id": "testphase",
+      "term": "Testphase",
+      "teachingForm": "die Testphase",
+      "translations": {
+        "en": ["trial phase", "trial period"],
+        "fr": ["phase de test", "période de test"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a limited time in which you try out something new.",
+        "fr": "Nom féminin : une durée limitée pendant laquelle on essaie quelque chose de nouveau.",
+        "de": "Feminines Nomen: eine begrenzte Zeit, in der man etwas Neues ausprobiert."
+      },
+      "example": {
+        "text": "Nach der Testphase entscheiden wir gemeinsam.",
+        "translation": {
+          "en": "After the trial phase we will decide together.",
+          "fr": "Après la phase de test, nous déciderons ensemble."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

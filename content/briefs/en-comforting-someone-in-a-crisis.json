@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 2,
+  "id": "en-comforting-someone-in-a-crisis",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "No empty phrases: comforting someone in a crisis",
+  "objective": {
+    "en": "Comfort someone face to face after a shock such as a serious diagnosis: acknowledge the pain, offer practical help and avoid empty phrases.",
+    "fr": "Réconforter quelqu’un en face à face après un choc, comme un diagnostic grave : reconnaître sa douleur, proposer une aide concrète et éviter les phrases creuses.",
+    "de": "Jemanden nach einem Schock, etwa einer schweren Diagnose, im persönlichen Gespräch trösten: den Schmerz anerkennen, konkrete Hilfe anbieten und leere Floskeln vermeiden."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:23:54.392Z",
+    "inputHashes": { "outline": "22d95b34233dd94ca7264eec83838840934ec86961b8db60e85b92f935ea5267" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "Ruth has just been given a serious diagnosis; her friend Daniel comes round to be with her.",
+    "fr": "Ruth vient d’apprendre un diagnostic grave ; son ami Daniel vient chez elle pour être à ses côtés.",
+    "de": "Ruth hat gerade eine schwere Diagnose bekommen; ihr Freund Daniel kommt vorbei, um bei ihr zu sein."
+  },
+  "coverageNotes": {
+    "en": "The three phrases of the intent (I can’t imagine how hard this is, I’m here whenever you want to talk, Take all the time you need), plus allowing any emotion, admitting you have no answers and making a concrete offer. Empty phrases appear as wrong replies in the listening step.",
+    "fr": "Les trois phrases de l’objectif (I can’t imagine how hard this is, I’m here whenever you want to talk, Take all the time you need), et aussi : accepter toutes les émotions, admettre qu’on n’a pas de réponse, proposer une aide concrète. Les phrases creuses servent de mauvaises réponses dans l’étape d’écoute.",
+    "de": "Die drei Sätze der Vorgabe (I can’t imagine how hard this is, I’m here whenever you want to talk, Take all the time you need), dazu: jedes Gefühl zulassen, zugeben, dass man keine Antworten hat, und konkrete Hilfe anbieten. Leere Floskeln erscheinen beim Hören als falsche Antworten."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "friend", "label": "the friend", "translation": { "fr": "l’ami", "de": "der Freund" } },
+    {
+      "id": "patient",
+      "label": "the patient",
+      "translation": { "fr": "la patiente", "de": "die Patientin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "cant-imagine",
+      "text": "I can’t imagine how hard this is",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je ne peux pas imaginer à quel point c’est dur"],
+        "de": ["Ich kann mir nicht vorstellen, wie schwer das ist"]
+      },
+      "explanation": {
+        "en": "Acknowledges the pain without claiming to share it. It is safer than I know how you feel, which can sound presumptuous.",
+        "fr": "Reconnaît la douleur sans prétendre la partager. C’est plus prudent que I know how you feel, qui peut sembler présomptueux.",
+        "de": "Erkennt den Schmerz an, ohne zu behaupten, ihn zu teilen. Das ist sicherer als I know how you feel, was anmaßend klingen kann."
+      },
+      "example": {
+        "text": "I can’t imagine how hard this is for all of you.",
+        "translation": {
+          "fr": "Je ne peux pas imaginer à quel point c’est dur pour vous tous.",
+          "de": "Ich kann mir nicht vorstellen, wie schwer das für euch alle ist."
+        }
+      }
+    },
+    {
+      "id": "here-to-talk",
+      "text": "I’m here whenever you want to talk",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je suis là quand tu voudras parler"],
+        "de": ["Ich bin da, wann immer du reden möchtest"]
+      },
+      "explanation": {
+        "en": "Offers to listen and leaves the moment to the other person. Whenever takes the pressure off.",
+        "fr": "Propose d’écouter et laisse l’autre choisir le moment. Whenever enlève toute pression.",
+        "de": "Bietet an zuzuhören und überlässt der anderen Person den Zeitpunkt. Whenever nimmt den Druck heraus."
+      },
+      "example": {
+        "text": "You needn’t explain anything now. I’m here whenever you want to talk.",
+        "translation": {
+          "fr": "Tu n’as rien à expliquer maintenant. Je suis là quand tu voudras parler.",
+          "de": "Du musst jetzt nichts erklären. Ich bin da, wann immer du reden möchtest."
+        }
+      }
+    },
+    {
+      "id": "take-time",
+      "text": "Take all the time you need",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Prends tout le temps qu’il te faut"],
+        "de": ["Nimm dir alle Zeit, die du brauchst"]
+      },
+      "explanation": {
+        "en": "Removes the pressure to react, decide or recover quickly. It suits both friends and colleagues.",
+        "fr": "Enlève la pression de réagir, de décider ou d’aller mieux vite. Convient aux amis comme aux collègues.",
+        "de": "Nimmt den Druck, schnell zu reagieren, zu entscheiden oder sich zu erholen. Passt bei Freunden und bei Kollegen."
+      },
+      "example": {
+        "text": "Take all the time you need. Nobody is waiting for an answer.",
+        "translation": {
+          "fr": "Prends tout le temps qu’il te faut. Personne n’attend de réponse.",
+          "de": "Nimm dir alle Zeit, die du brauchst. Niemand wartet auf eine Antwort."
+        }
+      }
+    },
+    {
+      "id": "brave-face",
+      "text": "You don’t have to put on a brave face",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Tu n’as pas besoin de faire bonne figure"],
+        "de": ["Du musst dich nicht tapfer geben"]
+      },
+      "explanation": {
+        "en": "Gives someone permission to stop hiding their distress. To put on a brave face is to look cheerful when you are not.",
+        "fr": "Permet à quelqu’un de ne plus cacher sa détresse. To put on a brave face, c’est avoir l’air d’aller bien quand ça ne va pas.",
+        "de": "Erlaubt jemandem, seinen Kummer nicht länger zu verbergen. To put on a brave face heißt, fröhlich zu wirken, obwohl man es nicht ist."
+      },
+      "example": {
+        "text": "You don’t have to put on a brave face at home.",
+        "translation": {
+          "fr": "Tu n’as pas besoin de faire bonne figure à la maison.",
+          "de": "Zu Hause musst du dich nicht tapfer geben."
+        }
+      }
+    },
+    {
+      "id": "no-right-way",
+      "text": "There’s no right way to feel",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Il n’y a pas de bonne façon de réagir"],
+        "de": ["Bei Gefühlen gibt es kein Richtig oder Falsch"]
+      },
+      "explanation": {
+        "en": "Reassures someone who is worried by their own reaction: anger, numbness, even laughter.",
+        "fr": "Rassure quelqu’un que sa propre réaction inquiète : la colère, l’engourdissement, même le rire.",
+        "de": "Beruhigt jemanden, den die eigene Reaktion verunsichert: Wut, Taubheit, sogar Lachen."
+      },
+      "example": {
+        "text": "Cry, shout, say nothing: there’s no right way to feel.",
+        "translation": {
+          "fr": "Pleure, crie, ne dis rien : il n’y a pas de bonne façon de réagir.",
+          "de": "Weine, schrei, sag nichts: Bei Gefühlen gibt es kein Richtig oder Falsch."
+        }
+      }
+    },
+    {
+      "id": "wont-pretend",
+      "text": "I won’t pretend",
+      "openEnd": true,
+      "translations": { "fr": ["Je ne vais pas faire semblant"], "de": ["Ich werde nicht so tun"] },
+      "explanation": {
+        "en": "Admits honestly what you cannot know or fix. It is followed by to + verb or by a clause: I won’t pretend it’s easy.",
+        "fr": "Admet honnêtement ce que tu ne peux ni savoir ni résoudre. Suivi de to + verbe ou d’une proposition : I won’t pretend it’s easy.",
+        "de": "Gibt ehrlich zu, was du nicht wissen oder lösen kannst. Danach steht to + Verb oder ein Nebensatz: I won’t pretend it’s easy."
+      },
+      "example": {
+        "text": "I won’t pretend this will be easy.",
+        "translation": {
+          "fr": "Je ne vais pas faire semblant de croire que ce sera facile.",
+          "de": "Ich werde nicht so tun, als würde das einfach."
+        }
+      }
+    },
+    {
+      "id": "would-it-help",
+      "text": "Would it help if I",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Est-ce que ça t’aiderait si je"],
+        "de": ["Würde es dir helfen, wenn ich"]
+      },
+      "explanation": {
+        "en": "Makes a concrete offer that is easy to accept or refuse, unlike the vague Let me know if you need anything. The verb after I is in the past simple.",
+        "fr": "Fait une offre concrète, facile à accepter ou à refuser, contrairement au vague Let me know if you need anything. Le verbe après I est au past simple.",
+        "de": "Macht ein konkretes Angebot, das man leicht annehmen oder ablehnen kann, anders als das vage Let me know if you need anything. Das Verb nach I steht im Past Simple."
+      },
+      "example": {
+        "text": "Would it help if I picked the children up from school?",
+        "translation": {
+          "fr": "Est-ce que ça t’aiderait si j’allais chercher les enfants à l’école ?",
+          "de": "Würde es dir helfen, wenn ich die Kinder von der Schule abhole?"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -5,10 +5,8 @@ import { expect, levelChoice, ONBOARDED_COURSE, placeCourse, test } from '../sup
 
 /**
  * The level complete card of the course home (#86), apart from today.spec.ts:
- * on the default rate limit this one test takes minutes, nearly all of it
- * waiting for the next window. Its own file sorts mid-suite, so the tests after
- * it run beside it instead of the run ending on it alone. CI raises the limit
- * (see the e2e workflow), and it takes seconds.
+ * it plays a whole level through the API. Its own file sorts mid-suite, so the
+ * tests after it run beside it instead of the run ending on it alone.
  */
 
 interface Card {
@@ -36,12 +34,13 @@ test('the level complete card starts the next level', async ({
   freshLearner: page,
   browserName,
 }) => {
-  // Some six hundred pages through the API (24 ready A1 lessons), which
-  // allows a learner 100 requests a minute by default: minutes of waiting, and
-  // no engine in the path.
+  // Some three thousand pages through the API for the 120 lessons of A1. It
+  // allows a learner 100 requests a minute by default, half an hour of waiting:
+  // only a stack with the limit raised, as in the e2e workflow, runs this.
+  test.skip(browserName !== 'chromium', 'API play: the engine adds nothing');
   test.skip(
-    browserName !== 'chromium',
-    'API play: the engine adds nothing, the rate limit minutes',
+    Number(process.env.RATE_LIMIT_PER_MINUTE || 100) < 10_000,
+    'needs RATE_LIMIT_PER_MINUTE raised, for the stack and for the suite',
   );
   test.setTimeout(12 * 60_000);
   const lang = ONBOARDED_COURSE.lang;
@@ -49,7 +48,8 @@ test('the level complete card starts the next level', async ({
 
   // Today offers only ready lessons, never one done today, a few at a time:
   // finishing what it offers until it offers nothing passes the level.
-  for (let round = 0; round < 20; round += 1) {
+  const { total: lessons } = (await readToday(page, lang)).progress;
+  for (let round = 0; round < lessons; round += 1) {
     const { proposed, extra } = await readToday(page, lang);
     if (proposed.length === 0 && extra.length === 0) {
       break;

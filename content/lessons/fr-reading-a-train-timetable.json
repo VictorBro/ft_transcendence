@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-train-timetable",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire un horaire de train",
+  "objective": {
+    "en": "Read a train departures board and find the departure time, the arrival time, the platform and the delays.",
+    "fr": "Lire un tableau des départs et trouver l’heure de départ, l’heure d’arrivée, la voie et les retards.",
+    "de": "Eine Abfahrtstafel lesen und Abfahrtszeit, Ankunftszeit, Gleis und Verspätungen finden."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:27:13.989Z",
+    "inputHashes": {
+      "outline": "2603e7cab1d8d3b0652f3327d2b2a09c24c7285ac0663b48a8d625494fa370d1",
+      "brief": "36f1db8746cc470d1bd61c7711ec0c68e8e837c7c149619b9332886f5f776d2f"
+    }
+  },
+  "kind": "reading",
+  "theme": "travel",
+  "genre": "timetable",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Gare de Lyon Part-Dieu : départs",
+      "meta": ["Lundi matin", "Il est 7 h 55"],
+      "paragraphs": [
+        "Annecy\nDépart : 8 h 12\nArrivée : 10 h 10\nVoie B\nRetard : 10 min",
+        "Grenoble\nDépart : 8 h 16\nArrivée : 9 h 40\nVoie E\nÀ l’heure",
+        "Dijon\nDépart : 8 h 30\nArrivée : 10 h 30\nVoie H\nÀ l’heure",
+        "Marseille\nDépart : 9 h 06\nArrivée : 10 h 50\nVoie K\nRetard : 20 min",
+        "Les portes ferment 2 minutes avant le départ."
+      ],
+      "highlights": [
+        { "keywordId": "le-depart", "text": "Départ" },
+        { "keywordId": "l-arrivee", "text": "Arrivée" },
+        { "keywordId": "la-voie", "text": "Voie" },
+        { "keywordId": "le-retard", "text": "Retard" },
+        { "keywordId": "a-l-heure", "text": "À l’heure" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Horaires Nantes – Paris",
+      "meta": ["Samedi"],
+      "paragraphs": [
+        "Train du matin\nDépart : 9 h 05\nArrivée : 11 h 15\nVoie 4\nÀ l’heure",
+        "Train du soir\nDépart : 18 h 20\nArrivée : 20 h 35\nVoie 2\nRetard : 15 min"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["le-depart", "l-arrivee", "la-voie", "le-retard", "a-l-heure"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["le-depart", "l-arrivee", "la-voie", "le-retard", "a-l-heure"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Quel est ce document ?",
+              "options": [
+                { "optionId": "o1", "text": "Un billet de train" },
+                { "optionId": "o2", "text": "Un tableau des départs" },
+                { "optionId": "o3", "text": "Le programme d’un cinéma" },
+                { "optionId": "o4", "text": "Une carte postale" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The document lists several trains with their times and platforms: it is a departures board. A ticket is for one journey and shows a price.",
+                "fr": "Le document donne plusieurs trains avec leurs heures et leurs voies : c’est un tableau des départs. Un billet est pour un voyage et indique un prix.",
+                "de": "Das Dokument nennt mehrere Züge mit Zeiten und Gleisen: Es ist eine Abfahrtstafel. Eine Fahrkarte gilt für eine Reise und zeigt einen Preis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-departure",
+              "question": "À quelle heure part le train pour Dijon ?",
+              "options": [
+                { "optionId": "o1", "text": "8 h 16" },
+                { "optionId": "o2", "text": "10 h 30" },
+                { "optionId": "o3", "text": "8 h 30" },
+                { "optionId": "o4", "text": "9 h 06" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Under Dijon, you read Départ : 8 h 30, and the train is à l’heure. 10 h 30 is its arrival.",
+                "fr": "Sous Dijon, tu lis Départ : 8 h 30, et le train est à l’heure. 10 h 30, c’est l’arrivée.",
+                "de": "Unter Dijon steht Départ : 8 h 30, und der Zug ist à l’heure (pünktlich). 10 h 30 ist die Ankunft."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-arrival",
+              "question": "À quelle heure arrive le train pour Grenoble ?",
+              "options": [
+                { "optionId": "o1", "text": "9 h 40" },
+                { "optionId": "o2", "text": "8 h 16" },
+                { "optionId": "o3", "text": "10 h 10" },
+                { "optionId": "o4", "text": "10 h 50" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Under Grenoble, you read Arrivée : 9 h 40. 8 h 16 is its departure.",
+                "fr": "Sous Grenoble, tu lis Arrivée : 9 h 40. 8 h 16, c’est le départ.",
+                "de": "Unter Grenoble steht Arrivée : 9 h 40. 8 h 16 ist die Abfahrt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-platform",
+              "question": "Quelle est la voie du train pour Marseille ?",
+              "options": [
+                { "optionId": "o1", "text": "La voie B" },
+                { "optionId": "o2", "text": "La voie E" },
+                { "optionId": "o3", "text": "La voie H" },
+                { "optionId": "o4", "text": "La voie K" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Under Marseille, you read Voie K. B is for Annecy, E for Grenoble and H for Dijon.",
+                "fr": "Sous Marseille, tu lis Voie K. La voie B est pour Annecy, la voie E pour Grenoble et la voie H pour Dijon.",
+                "de": "Unter Marseille steht Voie K. B ist für Annecy, E für Grenoble und H für Dijon."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-delay",
+              "statement": "Le train pour Annecy a 20 minutes de retard.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: under Annecy, you read Retard : 10 min. The Marseille train is the one that is 20 minutes late.",
+                "fr": "Faux : sous Annecy, tu lis Retard : 10 min. C’est le train pour Marseille qui a 20 minutes de retard.",
+                "de": "Falsch: Unter Annecy steht Retard : 10 min. Der Zug nach Marseille hat 20 Minuten Verspätung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Which train really leaves first? Add the delays, then put the trains in order, from first to last.",
+            "fr": "Quel train part vraiment en premier ? Ajoute les retards, puis mets les trains dans l’ordre, du premier au dernier.",
+            "de": "Welcher Zug fährt wirklich zuerst ab? Rechne die Verspätungen dazu und ordne dann die Züge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Le train pour Dijon" },
+                { "pieceId": "p2", "text": "Le train pour Annecy" },
+                { "pieceId": "p4", "text": "Le train pour Marseille" },
+                { "pieceId": "p1", "text": "Le train pour Grenoble" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "Grenoble leaves at 8 h 16. Annecy is 10 minutes late: 8 h 12 becomes 8 h 22. Dijon leaves at 8 h 30. Marseille is 20 minutes late: 9 h 06 becomes 9 h 26.",
+                "fr": "Grenoble part à 8 h 16. Annecy a 10 minutes de retard : 8 h 12 devient 8 h 22. Dijon part à 8 h 30. Marseille a 20 minutes de retard : 9 h 06 devient 9 h 26.",
+                "de": "Grenoble fährt um 8 h 16 ab. Annecy hat 10 Minuten Verspätung: Aus 8 h 12 wird 8 h 22. Dijon fährt um 8 h 30 ab. Marseille hat 20 Minuten Verspätung: Aus 9 h 06 wird 9 h 26."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 128,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-departure",
+              "question": "À quelle heure part le train du matin ?",
+              "options": [
+                { "optionId": "o1", "text": "11 h 15" },
+                { "optionId": "o2", "text": "9 h 05" },
+                { "optionId": "o3", "text": "9 h 15" },
+                { "optionId": "o4", "text": "18 h 20" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "For the morning train, you read Départ : 9 h 05, and it is on time.",
+                "fr": "Pour le train du matin, tu lis Départ : 9 h 05, et il est à l’heure.",
+                "de": "Beim Zug am Morgen steht Départ : 9 h 05, und er ist pünktlich."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-arrival",
+              "question": "À quelle heure le train du matin arrive-t-il à Paris ?",
+              "options": [
+                { "optionId": "o1", "text": "9 h 05" },
+                { "optionId": "o2", "text": "20 h 35" },
+                { "optionId": "o3", "text": "11 h 05" },
+                { "optionId": "o4", "text": "11 h 15" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "For the morning train, you read Arrivée : 11 h 15. 20 h 35 is for the evening train.",
+                "fr": "Pour le train du matin, tu lis Arrivée : 11 h 15. 20 h 35, c’est pour le train du soir.",
+                "de": "Beim Zug am Morgen steht Arrivée : 11 h 15. 20 h 35 gehört zum Zug am Abend."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-platform",
+              "question": "Quelle est la voie du train du soir ?",
+              "options": [
+                { "optionId": "o1", "text": "La voie 2" },
+                { "optionId": "o2", "text": "La voie 4" },
+                { "optionId": "o3", "text": "La voie 15" },
+                { "optionId": "o4", "text": "La voie 18" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "For the evening train, you read Voie 2. Voie 4 is for the morning train.",
+                "fr": "Pour le train du soir, tu lis Voie 2. La voie 4 est pour le train du matin.",
+                "de": "Beim Zug am Abend steht Voie 2. Voie 4 ist für den Zug am Morgen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-on-time",
+              "statement": "Le train du matin est en retard.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the morning train is à l’heure (on time). The evening train is late.",
+                "fr": "Faux : le train du matin est à l’heure. C’est le train du soir qui est en retard.",
+                "de": "Falsch: Der Zug am Morgen ist à l’heure (pünktlich). Der Zug am Abend hat Verspätung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-real-time",
+              "question": "Avec le retard, à quelle heure part le train du soir ?",
+              "options": [
+                { "optionId": "o1", "text": "18 h 15" },
+                { "optionId": "o2", "text": "18 h 20" },
+                { "optionId": "o3", "text": "18 h 35" },
+                { "optionId": "o4", "text": "20 h 35" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The departure is at 18 h 20 and the delay is 15 minutes, so the train leaves at 18 h 35.",
+                "fr": "Le départ est à 18 h 20 et le retard est de 15 minutes : le train part donc à 18 h 35.",
+                "de": "Die Abfahrt ist um 18 h 20 und die Verspätung beträgt 15 Minuten: Der Zug fährt also um 18 h 35 ab."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1479 @@
+{
+  "schemaVersion": 2,
+  "id": "en-buying-a-train-ticket",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Buying a train ticket",
+  "objective": {
+    "en": "Buy a train ticket at the station and ask about times, changes, journey time and platforms.",
+    "fr": "Acheter un billet de train à la gare et demander l’heure, les changements, la durée du trajet et le quai.",
+    "de": "Am Bahnhof eine Fahrkarte kaufen und nach Uhrzeit, Umsteigen, Fahrtdauer und Gleis fragen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:12:58.476Z",
+    "inputHashes": {
+      "outline": "207c29355ef5b46aaee7f40f3701b7b319e935f6e3e91f78464462bad5f4acfd",
+      "brief": "8a4d9dc357f2a7ed171cd97708d060456ef5c4108e8d39c5aa16dd5aea40fbc2"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["ticket-office", "railcard", "direct-train", "window-seat"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "single-or-return",
+                "a-return-to",
+                "whens-the-next-train",
+                "do-i-have-to-change",
+                "how-long-does-it-take",
+                "which-platform"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "clerk",
+                  "text": "Good morning. Where would you like to go?",
+                  "translation": {
+                    "fr": "Bonjour. Où voulez-vous aller ?",
+                    "de": "Guten Morgen. Wohin möchten Sie fahren?"
+                  },
+                  "note": {
+                    "en": "The clerk greets the passenger and asks where she is going.",
+                    "fr": "Le guichetier salue la voyageuse et demande où elle va.",
+                    "de": "Der Mitarbeiter begrüßt die Reisende und fragt nach dem Ziel."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "passenger",
+                  "text": "Good morning. A ticket to York, please.",
+                  "translation": {
+                    "fr": "Bonjour. Un billet pour York, s’il vous plaît.",
+                    "de": "Guten Morgen. Eine Fahrkarte nach York, bitte."
+                  },
+                  "note": {
+                    "en": "Use to before the place you are going to.",
+                    "fr": "On met to devant la ville où l’on va.",
+                    "de": "Vor dem Ziel steht to."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "clerk",
+                  "text": "Single or return?",
+                  "translation": {
+                    "fr": "Aller simple ou aller-retour ?",
+                    "de": "Einfach oder hin und zurück?"
+                  },
+                  "note": {
+                    "en": "In American English, people say one-way or round trip.",
+                    "fr": "En anglais américain, on dit one-way ou round trip.",
+                    "de": "Im amerikanischen Englisch sagt man one-way oder round trip."
+                  },
+                  "expressionIds": ["single-or-return"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "passenger",
+                  "text": "A return to York, please. I’m coming back on Sunday.",
+                  "translation": {
+                    "fr": "Un aller-retour pour York, s’il vous plaît. Je reviens dimanche.",
+                    "de": "Eine Rückfahrkarte nach York, bitte. Ich komme am Sonntag zurück."
+                  },
+                  "note": {
+                    "en": "She is coming back, so she needs a return.",
+                    "fr": "Elle revient, donc il lui faut un aller-retour.",
+                    "de": "Sie kommt zurück, also braucht sie eine Rückfahrkarte."
+                  },
+                  "expressionIds": ["a-return-to"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "clerk",
+                  "text": "OK. Have you got a railcard?",
+                  "translation": {
+                    "fr": "D’accord. Vous avez une carte de réduction ?",
+                    "de": "In Ordnung. Haben Sie eine Ermäßigungskarte?"
+                  },
+                  "note": {
+                    "en": "With a railcard, the ticket can be cheaper.",
+                    "fr": "Avec une railcard, le billet peut être moins cher.",
+                    "de": "Mit einer railcard kann die Fahrkarte billiger sein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "passenger",
+                  "text": "No, I haven’t. When’s the next train?",
+                  "translation": {
+                    "fr": "Non. Quand part le prochain train ?",
+                    "de": "Nein. Wann fährt der nächste Zug?"
+                  },
+                  "note": {
+                    "en": "When’s is short for When is.",
+                    "fr": "When’s est la forme courte de When is.",
+                    "de": "When’s ist die Kurzform von When is."
+                  },
+                  "expressionIds": ["whens-the-next-train"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "clerk",
+                  "text": "It’s at 10.15. That’s £42, please.",
+                  "translation": {
+                    "fr": "Il est à 10 h 15. Ça fait 42 livres, s’il vous plaît.",
+                    "de": "Um 10.15 Uhr. Das macht 42 Pfund, bitte."
+                  },
+                  "note": {
+                    "en": "Say the time as ten fifteen.",
+                    "fr": "L’heure se lit ten fifteen.",
+                    "de": "Die Uhrzeit liest man ten fifteen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "passenger",
+                  "text": "Here you are. Do I have to change?",
+                  "translation": {
+                    "fr": "Voilà. Est-ce que je dois changer ?",
+                    "de": "Bitte schön. Muss ich umsteigen?"
+                  },
+                  "note": {
+                    "en": "She pays, then asks if she needs a second train.",
+                    "fr": "Elle paie, puis demande s’il lui faut un deuxième train.",
+                    "de": "Sie bezahlt und fragt dann, ob sie einen zweiten Zug braucht."
+                  },
+                  "expressionIds": ["do-i-have-to-change"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "clerk",
+                  "text": "Yes, you have to change at Leeds.",
+                  "translation": {
+                    "fr": "Oui, vous devez changer à Leeds.",
+                    "de": "Ja, Sie müssen in Leeds umsteigen."
+                  },
+                  "note": {
+                    "en": "Use change at + the station.",
+                    "fr": "On dit change at + la gare.",
+                    "de": "Man sagt change at + Bahnhof."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "passenger",
+                  "text": "I see. How long does it take?",
+                  "translation": {
+                    "fr": "Je vois. Combien de temps dure le trajet ?",
+                    "de": "Verstehe. Wie lange dauert die Fahrt?"
+                  },
+                  "note": {
+                    "en": "This question is about the journey time, not the departure time.",
+                    "fr": "La question porte sur la durée du trajet, pas sur l’heure de départ.",
+                    "de": "Die Frage betrifft die Fahrtdauer, nicht die Abfahrtszeit."
+                  },
+                  "expressionIds": ["how-long-does-it-take"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "clerk",
+                  "text": "It takes about two hours.",
+                  "translation": {
+                    "fr": "Il faut environ deux heures.",
+                    "de": "Es dauert ungefähr zwei Stunden."
+                  },
+                  "note": {
+                    "en": "It takes + a length of time answers the question.",
+                    "fr": "It takes + une durée répond à la question.",
+                    "de": "It takes + Zeitdauer beantwortet die Frage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "passenger",
+                  "text": "And which platform does it leave from?",
+                  "translation": {
+                    "fr": "Et de quel quai part-il ?",
+                    "de": "Und von welchem Gleis fährt er ab?"
+                  },
+                  "note": {
+                    "en": "It is the train. Don’t forget from at the end.",
+                    "fr": "It désigne le train. N’oublie pas from à la fin.",
+                    "de": "It ist der Zug. Vergiss from am Ende nicht."
+                  },
+                  "expressionIds": ["which-platform"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "clerk",
+                  "text": "Platform 4. Here’s your ticket. Have a good journey!",
+                  "translation": {
+                    "fr": "Quai 4. Voici votre billet. Bon voyage !",
+                    "de": "Gleis 4. Hier ist Ihre Fahrkarte. Gute Reise!"
+                  },
+                  "note": {
+                    "en": "Have a good journey! is a friendly wish before a trip.",
+                    "fr": "Have a good journey! est un souhait aimable avant un voyage.",
+                    "de": "Have a good journey! ist ein freundlicher Wunsch vor einer Reise."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "passenger",
+                  "text": "Thank you. Goodbye!",
+                  "translation": { "fr": "Merci. Au revoir !", "de": "Danke. Auf Wiedersehen!" },
+                  "note": {
+                    "en": "She thanks him and goes to her train.",
+                    "fr": "Elle le remercie et va prendre son train.",
+                    "de": "Sie bedankt sich und geht zu ihrem Zug."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "single-or-return",
+                  "answerExplanation": {
+                    "en": "A single is one way; a return is there and back.",
+                    "fr": "Single : l’aller seulement ; return : l’aller et le retour.",
+                    "de": "Single: nur hin; return: hin und zurück."
+                  }
+                },
+                {
+                  "id": "a-return-to",
+                  "answerExplanation": {
+                    "en": "A return to + the place: you ask for a ticket there and back.",
+                    "fr": "A return to + la ville : tu demandes un billet aller-retour.",
+                    "de": "A return to + Ort: Du möchtest eine Fahrkarte hin und zurück."
+                  }
+                },
+                {
+                  "id": "whens-the-next-train",
+                  "answerExplanation": {
+                    "en": "When asks for a time; the next train is the first one after now.",
+                    "fr": "When demande un moment ; next veut dire prochain.",
+                    "de": "When fragt nach dem Zeitpunkt; next heißt nächster."
+                  }
+                },
+                {
+                  "id": "do-i-have-to-change",
+                  "answerExplanation": {
+                    "en": "Change means change trains here.",
+                    "fr": "Ici, change veut dire changer de train.",
+                    "de": "Change heißt hier umsteigen."
+                  }
+                },
+                {
+                  "id": "how-long-does-it-take",
+                  "answerExplanation": {
+                    "en": "How long asks about the length of time.",
+                    "fr": "How long demande la durée.",
+                    "de": "How long fragt nach der Dauer."
+                  }
+                },
+                {
+                  "id": "which-platform",
+                  "answerExplanation": {
+                    "en": "The platform is where you get on the train.",
+                    "fr": "Platform est le quai où tu montes dans le train.",
+                    "de": "Platform ist das Gleis, an dem du einsteigst."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "ticket-office",
+                  "answerExplanation": {
+                    "en": "You buy tickets at the ticket office.",
+                    "fr": "On achète des billets au ticket office.",
+                    "de": "Am ticket office kauft man Fahrkarten."
+                  }
+                },
+                {
+                  "id": "railcard",
+                  "answerExplanation": {
+                    "en": "Rail is about trains: a railcard makes tickets cheaper.",
+                    "fr": "Rail concerne les trains : une railcard rend les billets moins chers.",
+                    "de": "Rail hat mit Zügen zu tun: Mit einer railcard sind Fahrkarten billiger."
+                  }
+                },
+                {
+                  "id": "direct-train",
+                  "answerExplanation": {
+                    "en": "On a direct train you don’t have to change.",
+                    "fr": "Dans un direct train, tu n’as pas besoin de changer.",
+                    "de": "In einem direct train musst du nicht umsteigen."
+                  }
+                },
+                {
+                  "id": "window-seat",
+                  "answerExplanation": {
+                    "en": "Window + seat: a seat next to the window.",
+                    "fr": "Window (fenêtre) + seat (place) : une place à côté de la fenêtre.",
+                    "de": "Window (Fenster) + seat (Platz): ein Platz am Fenster."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "single-or-return",
+              "context": { "roleId": "passenger", "text": "Hello. A ticket to Bristol, please." },
+              "roleId": "clerk",
+              "before": "Certainly.",
+              "after": "",
+              "choiceExpressionIds": [
+                "how-long-does-it-take",
+                "single-or-return",
+                "do-i-have-to-change",
+                "which-platform"
+              ],
+              "answerExplanation": {
+                "en": "The clerk needs to know which ticket she wants. The other questions are the passenger’s.",
+                "fr": "Le guichetier doit savoir quel billet elle veut. Les autres questions sont celles de la voyageuse.",
+                "de": "Der Mitarbeiter muss wissen, welche Fahrkarte sie möchte. Die anderen Fragen stellt die Reisende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "a-return-to",
+              "context": { "roleId": "clerk", "text": "Good afternoon. Can I help you?" },
+              "roleId": "passenger",
+              "before": "",
+              "after": "Bristol, please.",
+              "choiceExpressionIds": [
+                "single-or-return",
+                "whens-the-next-train",
+                "a-return-to",
+                "how-long-does-it-take"
+              ],
+              "answerExplanation": {
+                "en": "She asks for a ticket: A return to + the place + please.",
+                "fr": "Elle demande un billet : A return to + la ville + please.",
+                "de": "Sie möchte eine Fahrkarte: A return to + Ort + please."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "whens-the-next-train",
+              "context": {
+                "roleId": "clerk",
+                "text": "I’m sorry, there’s no train at half past nine today."
+              },
+              "roleId": "passenger",
+              "before": "Oh no!",
+              "after": "I hope it’s soon.",
+              "choiceExpressionIds": [
+                "whens-the-next-train",
+                "how-long-does-it-take",
+                "single-or-return",
+                "do-i-have-to-change"
+              ],
+              "answerExplanation": {
+                "en": "I hope it’s soon shows that she asks for a time.",
+                "fr": "I hope it’s soon montre qu’elle demande une heure.",
+                "de": "I hope it’s soon zeigt, dass sie nach der Uhrzeit fragt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "do-i-have-to-change",
+              "context": {
+                "roleId": "clerk",
+                "text": "The next train is at 11.20 from platform 2. It takes an hour."
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "I’d like a direct train because I’ve got two big bags.",
+              "choiceExpressionIds": [
+                "which-platform",
+                "whens-the-next-train",
+                "how-long-does-it-take",
+                "do-i-have-to-change"
+              ],
+              "answerExplanation": {
+                "en": "She already knows the time, the platform and the journey time. She wants a train without a change.",
+                "fr": "Elle connaît déjà l’heure, le quai et la durée. Elle veut un train sans changement.",
+                "de": "Uhrzeit, Gleis und Dauer kennt sie schon. Sie möchte einen Zug ohne Umsteigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "how-long-does-it-take",
+              "context": {
+                "roleId": "clerk",
+                "text": "The next train is at 11.20 from platform 2. It’s a direct train."
+              },
+              "roleId": "passenger",
+              "before": "Great.",
+              "after": "",
+              "choiceExpressionIds": [
+                "do-i-have-to-change",
+                "how-long-does-it-take",
+                "which-platform",
+                "whens-the-next-train"
+              ],
+              "answerExplanation": {
+                "en": "The clerk gives the time, the platform and says it is direct. Only the journey time is missing here.",
+                "fr": "Le guichetier donne l’heure et le quai, et dit que le train est direct. Ici, il manque la durée du trajet.",
+                "de": "Der Mitarbeiter nennt Uhrzeit und Gleis und sagt, dass der Zug direkt fährt. Hier fehlt die Fahrtdauer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "which-platform",
+              "context": {
+                "roleId": "clerk",
+                "text": "The next train is at 14.05. It’s direct and it takes forty minutes."
+              },
+              "roleId": "passenger",
+              "before": "Thank you.",
+              "after": "",
+              "choiceExpressionIds": [
+                "how-long-does-it-take",
+                "whens-the-next-train",
+                "which-platform",
+                "do-i-have-to-change"
+              ],
+              "answerExplanation": {
+                "en": "She knows the time and the journey time, and that it is direct. She still needs the platform.",
+                "fr": "Elle connaît l’heure et la durée, et sait que le train est direct. Il lui manque le quai.",
+                "de": "Sie kennt Uhrzeit und Dauer und weiß, dass der Zug direkt fährt. Ihr fehlt noch das Gleis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "single-or-return",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Is" },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "single" },
+                { "tokenId": "t4", "text": "or" },
+                { "tokenId": "t5", "text": "return?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In the question, is comes before that. Then come the two kinds of ticket.",
+                "fr": "Dans la question, is vient avant that. Ensuite viennent les deux types de billet.",
+                "de": "In der Frage steht is vor that. Dann kommen die zwei Arten von Fahrkarten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "a-return-to",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d like" },
+                { "tokenId": "t2", "text": "a return" },
+                { "tokenId": "t3", "text": "to" },
+                { "tokenId": "t4", "text": "Cambridge," },
+                { "tokenId": "t5", "text": "please." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "You can put I’d like before a return to + the place.",
+                "fr": "Tu peux mettre I’d like devant a return to + la ville.",
+                "de": "Vor a return to + Ort kannst du I’d like setzen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "whens-the-next-train",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "When’s" },
+                { "tokenId": "t2", "text": "the" },
+                { "tokenId": "t3", "text": "next" },
+                { "tokenId": "t4", "text": "train" },
+                { "tokenId": "t5", "text": "to Brighton?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "When’s comes first; next stands before train.",
+                "fr": "When’s vient en premier ; next se place devant train.",
+                "de": "When’s steht am Anfang; next steht vor train."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "do-i-have-to-change",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Do" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "have to" },
+                { "tokenId": "t4", "text": "change" },
+                { "tokenId": "t5", "text": "at Leeds?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The question with have to starts with do: Do I have to …?",
+                "fr": "La question avec have to commence par do : Do I have to … ?",
+                "de": "Die Frage mit have to beginnt mit do: Do I have to …?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "how-long-does-it-take",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "How long" },
+                { "tokenId": "t2", "text": "does" },
+                { "tokenId": "t3", "text": "it" },
+                { "tokenId": "t4", "text": "take" },
+                { "tokenId": "t5", "text": "to get there?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After How long come does + it + take.",
+                "fr": "Après How long viennent does + it + take.",
+                "de": "Nach How long kommen does + it + take."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "which-platform",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Which" },
+                { "tokenId": "t2", "text": "platform" },
+                { "tokenId": "t3", "text": "does" },
+                { "tokenId": "t4", "text": "it" },
+                { "tokenId": "t5", "text": "leave" },
+                { "tokenId": "t6", "text": "from today?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Which platform comes first, and from stays after leave.",
+                "fr": "Which platform vient en premier, et from reste après leave.",
+                "de": "Which platform steht am Anfang, und from bleibt hinter leave."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "single-or-return",
+              "context": {
+                "roleId": "passenger",
+                "text": "Hello. I’d like a ticket to Oxford, please."
+              },
+              "roleId": "clerk",
+              "options": [
+                { "optionId": "o1", "text": "It takes two hours." },
+                { "optionId": "o2", "text": "Of course. Single or return?" },
+                { "optionId": "o3", "text": "Yes, you have to change at Reading." },
+                { "optionId": "o4", "text": "It leaves from platform 6." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks for a ticket, so the clerk asks which kind. The other replies answer different questions.",
+                "fr": "Elle demande un billet, donc le guichetier demande lequel. Les autres réponses vont avec d’autres questions.",
+                "de": "Sie möchte eine Fahrkarte, also fragt der Mitarbeiter, welche. Die anderen Antworten gehören zu anderen Fragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "a-return-to",
+              "context": { "roleId": "clerk", "text": "Good evening. Where would you like to go?" },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "A return to Oxford, please." },
+                { "optionId": "o2", "text": "No, I haven’t got a railcard." },
+                { "optionId": "o3", "text": "At half past six, please." },
+                { "optionId": "o4", "text": "Which platform does it leave from?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Where asks for a place: she says the ticket and the place.",
+                "fr": "Where demande un lieu : elle dit le billet et la ville.",
+                "de": "Where fragt nach einem Ort: Sie nennt die Fahrkarte und das Ziel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "whens-the-next-train",
+              "context": {
+                "roleId": "clerk",
+                "text": "I’m sorry, there’s no train at quarter past five today."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Great, that’s my train." },
+                { "optionId": "o2", "text": "Yes, a window seat, please." },
+                { "optionId": "o3", "text": "No, I haven’t got a railcard." },
+                { "optionId": "o4", "text": "Oh dear. When’s the next train?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She can’t take that train, so she asks about the next one.",
+                "fr": "Elle ne peut pas prendre ce train, donc elle demande le prochain.",
+                "de": "Diesen Zug kann sie nicht nehmen, also fragt sie nach dem nächsten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "do-i-have-to-change",
+              "context": {
+                "roleId": "clerk",
+                "text": "This train doesn’t go to Oxford. It stops at Reading."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Oh good, it’s a direct train." },
+                { "optionId": "o2", "text": "Yes, a window seat, please." },
+                { "optionId": "o3", "text": "So do I have to change?" },
+                { "optionId": "o4", "text": "Single or return?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The train doesn’t go to Oxford, so she asks if she needs a second train.",
+                "fr": "Le train ne va pas à Oxford, donc elle demande s’il lui faut un deuxième train.",
+                "de": "Der Zug fährt nicht nach Oxford, also fragt sie, ob sie einen zweiten Zug braucht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "how-long-does-it-take",
+              "context": {
+                "roleId": "clerk",
+                "text": "The next train to Oxford is at ten past eight, but it’s very slow."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "When’s the next train?" },
+                { "optionId": "o2", "text": "Oh. How long does it take?" },
+                { "optionId": "o3", "text": "Single or return?" },
+                { "optionId": "o4", "text": "Good, I like fast trains." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The train is slow, so she asks about the journey time. She already knows when it leaves.",
+                "fr": "Le train est lent, donc elle demande la durée du trajet. Elle sait déjà quand il part.",
+                "de": "Der Zug ist langsam, also fragt sie nach der Fahrtdauer. Die Abfahrtszeit kennt sie schon."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "which-platform",
+              "context": {
+                "roleId": "clerk",
+                "text": "Here’s your ticket. Your train leaves in five minutes!"
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Quick! Which platform does it leave from?" },
+                { "optionId": "o2", "text": "Good, I’ve got an hour for lunch." },
+                { "optionId": "o3", "text": "A ticket to Oxford, please." },
+                { "optionId": "o4", "text": "Single or return?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She has her ticket and little time: she needs the platform.",
+                "fr": "Elle a son billet et peu de temps : il lui faut le quai.",
+                "de": "Sie hat ihre Fahrkarte und wenig Zeit: Sie braucht das Gleis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ticket-office",
+              "wordId": "ticket-office",
+              "prompt": { "fr": "guichet (à la gare)", "de": "Fahrkartenschalter" },
+              "accepted": {
+                "answers": [
+                  "ticket office",
+                  "ticket counter",
+                  "ticket desk",
+                  "ticket window",
+                  "booking office"
+                ]
+              },
+              "answerExplanation": {
+                "en": "The ticket office is where a person sells you a ticket.",
+                "fr": "Le ticket office est l’endroit où une personne te vend un billet.",
+                "de": "Am ticket office verkauft dir jemand eine Fahrkarte."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-railcard",
+              "wordId": "railcard",
+              "prompt": {
+                "fr": "carte de réduction pour le train (r…)",
+                "de": "Ermäßigungskarte für die Bahn (r…)"
+              },
+              "accepted": { "answers": ["railcard", "rail card"] },
+              "answerExplanation": {
+                "en": "Rail + card, written as one word: railcard.",
+                "fr": "Rail + card, en un seul mot : railcard.",
+                "de": "Rail + card, in einem Wort: railcard."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-direct-train",
+              "wordId": "direct-train",
+              "prompt": { "fr": "train direct", "de": "direkter Zug" },
+              "accepted": { "answers": ["direct train", "through train"] },
+              "answerExplanation": {
+                "en": "The adjective comes before the noun: direct train.",
+                "fr": "L’adjectif se place devant le nom : direct train.",
+                "de": "Das Adjektiv steht vor dem Nomen: direct train."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-window-seat",
+              "wordId": "window-seat",
+              "prompt": { "fr": "place côté fenêtre", "de": "Fensterplatz" },
+              "accepted": {
+                "answers": ["window seat", "seat by the window", "seat next to the window"]
+              },
+              "answerExplanation": {
+                "en": "Window comes first, then seat: window seat.",
+                "fr": "D’abord window, puis seat : window seat.",
+                "de": "Erst window, dann seat: window seat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "single-or-return",
+              "context": { "roleId": "passenger", "text": "Two tickets to Cardiff, please." },
+              "roleId": "clerk",
+              "tokens": [
+                { "tokenId": "t1", "text": "them" },
+                { "tokenId": "t2", "text": "Are" },
+                { "tokenId": "t3", "text": "single or return?" },
+                { "tokenId": "t4", "text": "Do" },
+                { "tokenId": "t5", "text": "they" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t2", "t5", "t3"]],
+              "answerExplanation": {
+                "en": "The question uses the verb be: Are they …? They is the subject; them is not.",
+                "fr": "La question utilise le verbe be : Are they … ? They est le sujet, pas them.",
+                "de": "Die Frage steht mit be: Are they …? They ist das Subjekt, nicht them."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "a-return-to",
+              "context": {
+                "roleId": "clerk",
+                "text": "Good morning. Where are you travelling today?"
+              },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "at" },
+                { "tokenId": "t2", "text": "I’d like a return" },
+                { "tokenId": "t3", "text": "Cardiff, please." },
+                { "tokenId": "t5", "text": "to" },
+                { "tokenId": "t6", "text": "in" }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t2", "t5", "t3"]],
+              "answerExplanation": {
+                "en": "Use to for the place you are going to, not at or in.",
+                "fr": "Pour la destination, on utilise to, pas at ni in.",
+                "de": "Für das Ziel steht to, nicht at oder in."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "how-long-does-it-take",
+              "context": {
+                "roleId": "clerk",
+                "text": "The train to Cardiff is slower on Sundays."
+              },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "does" },
+                { "tokenId": "t2", "text": "far" },
+                { "tokenId": "t3", "text": "How" },
+                { "tokenId": "t4", "text": "take on Sundays?" },
+                { "tokenId": "t5", "text": "is" },
+                { "tokenId": "t6", "text": "long" },
+                { "tokenId": "t7", "text": "it" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t3", "t6", "t1", "t7", "t4"]],
+              "answerExplanation": {
+                "en": "How long asks about time; how far asks about distance. With take, the question needs does.",
+                "fr": "How long demande une durée, how far une distance. Avec take, la question a besoin de does.",
+                "de": "How long fragt nach der Dauer, how far nach der Entfernung. Mit take braucht die Frage does."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "do-i-have-to-change",
+              "context": {
+                "roleId": "clerk",
+                "text": "There’s a train to Cardiff at quarter past twelve."
+              },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "have" },
+                { "tokenId": "t2", "text": "Does" },
+                { "tokenId": "t4", "text": "I" },
+                { "tokenId": "t5", "text": "must" },
+                { "tokenId": "t6", "text": "Do" },
+                { "tokenId": "t7", "text": "to change at Bristol?" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t6", "t4", "t1", "t7"]],
+              "answerExplanation": {
+                "en": "With I, the question starts with Do, not Does. Must does not go with do or to.",
+                "fr": "Avec I, la question commence par Do, pas Does. Must ne s’emploie ni avec do ni avec to.",
+                "de": "Mit I beginnt die Frage mit Do, nicht mit Does. Must steht nicht mit do oder to."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "clerk",
+                  "before": "Good afternoon. Can I help you?",
+                  "translation": {
+                    "fr": "Bonjour. Je peux vous aider ?",
+                    "de": "Guten Tag. Kann ich Ihnen helfen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "passenger",
+                  "before": "Hello.",
+                  "translation": {
+                    "fr": "Bonjour. Un aller-retour pour Newcastle, s’il vous plaît.",
+                    "de": "Guten Tag. Eine Rückfahrkarte nach Newcastle, bitte."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "a-return-to",
+                    "accepted": {
+                      "answers": [
+                        "A return to",
+                        "A return ticket to",
+                        "One return to",
+                        "One return ticket to"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for a ticket there and back: A return to + the place.",
+                      "fr": "Elle demande un billet aller-retour : A return to + la ville.",
+                      "de": "Sie möchte eine Fahrkarte hin und zurück: A return to + Ort."
+                    }
+                  },
+                  "after": "Newcastle, please. (return)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "clerk",
+                  "before": "Of course. Have you got a railcard?",
+                  "translation": {
+                    "fr": "Bien sûr. Vous avez une carte de réduction ?",
+                    "de": "Natürlich. Haben Sie eine Ermäßigungskarte?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "passenger",
+                  "before": "Yes, here it is.",
+                  "translation": {
+                    "fr": "Oui, la voici. Quand part le prochain train pour Newcastle ?",
+                    "de": "Ja, hier ist sie. Wann fährt der nächste Zug nach Newcastle?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "whens-the-next-train",
+                    "accepted": { "answers": ["When’s the next train", "When is the next train"] },
+                    "answerExplanation": {
+                      "en": "She asks for the time: When’s (or When is) the next train?",
+                      "fr": "Elle demande l’heure : When’s (ou When is) the next train?",
+                      "de": "Sie fragt nach der Uhrzeit: When’s (oder When is) the next train?"
+                    }
+                  },
+                  "after": "to Newcastle? (when, is)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "clerk",
+                  "before": "It’s at 3.40. It’s a fast train.",
+                  "translation": {
+                    "fr": "Il est à 15 h 40. C’est un train rapide.",
+                    "de": "Um 15.40 Uhr. Es ist ein schneller Zug."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "passenger",
+                  "before": "Great.",
+                  "translation": {
+                    "fr": "Super. Combien de temps dure le trajet ?",
+                    "de": "Super. Wie lange dauert die Fahrt?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "how-long-does-it-take",
+                    "accepted": {
+                      "answers": [
+                        "How long does it take",
+                        "How long will it take",
+                        "How long does the journey take",
+                        "How long will the journey take",
+                        "How long does the train take",
+                        "How long will the train take",
+                        "How long does the trip take",
+                        "How long will the trip take"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about the journey time: How long does it take?",
+                      "fr": "Elle demande la durée du trajet : How long does it take?",
+                      "de": "Sie fragt nach der Fahrtdauer: How long does it take?"
+                    }
+                  },
+                  "after": "? (long, take)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "clerk",
+                  "before": "About three hours.",
+                  "translation": { "fr": "Environ trois heures.", "de": "Ungefähr drei Stunden." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "passenger",
+                  "before": "That’s fine.",
+                  "translation": {
+                    "fr": "C’est bien. Est-ce que je dois changer ?",
+                    "de": "Das ist gut. Muss ich umsteigen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "do-i-have-to-change",
+                    "accepted": {
+                      "answers": [
+                        "Do I have to change",
+                        "Do I have to change trains",
+                        "Will I have to change",
+                        "Will I have to change trains"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks if she needs a second train: Do I have to change?",
+                      "fr": "Elle demande s’il lui faut un deuxième train : Do I have to change?",
+                      "de": "Sie fragt, ob sie einen zweiten Zug braucht: Do I have to change?"
+                    }
+                  },
+                  "after": "? (have to)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "clerk",
+                  "before": "No, you don’t. It’s a direct train.",
+                  "translation": {
+                    "fr": "Non. C’est un train direct.",
+                    "de": "Nein. Es ist ein direkter Zug."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "passenger",
+                  "before": "Good.",
+                  "translation": {
+                    "fr": "Bien. De quel quai part-il ?",
+                    "de": "Gut. Von welchem Gleis fährt er ab?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "which-platform",
+                    "accepted": {
+                      "answers": [
+                        "Which platform does it leave from",
+                        "Which platform does the train leave from",
+                        "From which platform does it leave",
+                        "From which platform does the train leave"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks where to get on: Which platform does it leave from?",
+                      "fr": "Elle demande où prendre le train : Which platform does it leave from?",
+                      "de": "Sie fragt, wo sie einsteigt: Which platform does it leave from?"
+                    }
+                  },
+                  "after": "? (which, does, leave)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "clerk",
+                  "before": "Platform 8. That’s £65, please.",
+                  "translation": {
+                    "fr": "Du quai 8. Ça fait 65 livres, s’il vous plaît.",
+                    "de": "Von Gleis 8. Das macht 65 Pfund, bitte."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "passenger",
+                  "before": "Here you are. Thank you for your help.",
+                  "translation": {
+                    "fr": "Voilà. Merci pour votre aide.",
+                    "de": "Bitte schön. Danke für Ihre Hilfe."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-holiday-postcard",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Urlaubspostkarte lesen",
+  "objective": {
+    "en": "Read a holiday postcard, recognise the greeting and the closing, and find out where the person is, who with, and what the weather is like.",
+    "fr": "Lire une carte postale de vacances, reconnaître la formule de début et celle de fin, et trouver où est la personne, avec qui, et quel temps il fait.",
+    "de": "Eine Postkarte aus dem Urlaub lesen, Anrede und Gruß erkennen und finden, wo die Person ist, mit wem und wie das Wetter ist."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:21:37.429Z",
+    "inputHashes": {
+      "outline": "d21191604bc8bc1add1ae87242f3c49474aeb21589f943856ec5dad0de8fcbf3",
+      "brief": "4596318e7f11d8782e9d8c7abb548f0bcfef21c6e07aa2dc8a0a8f11a44ba8ae"
+    }
+  },
+  "kind": "reading",
+  "theme": "weather",
+  "genre": "postcard",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": null,
+      "meta": ["12. Juli", "An: Anna Weber, Köln"],
+      "paragraphs": [
+        "Liebe Anna,",
+        "ich bin auf der Insel Rügen! Ich mache hier Urlaub mit meiner Schwester Lena. Unser Hotel ist klein, aber sehr schön.",
+        "Das Wetter ist super: Die Sonne scheint und es ist warm. Am Vormittag gehen wir an den Strand, am Nachmittag ins Café. Und wie ist das Wetter in Köln? Regnet es?",
+        "Am Sonntag bin ich wieder zu Hause. Bis bald!",
+        "Viele Grüße\nSophie"
+      ],
+      "highlights": [
+        { "keywordId": "liebe-anna", "text": "Liebe Anna" },
+        { "keywordId": "die-insel", "text": "Insel" },
+        { "keywordId": "die-sonne-scheint", "text": "Die Sonne scheint" },
+        { "keywordId": "der-strand", "text": "Strand" },
+        { "keywordId": "bis-bald", "text": "Bis bald" },
+        { "keywordId": "viele-gruesse", "text": "Viele Grüße" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["3. Februar", "An: Tom Becker, Hamburg"],
+      "paragraphs": [
+        "Hallo Tom,",
+        "ich bin mit meinen Freunden in den Bergen in Österreich. Es schneit und es ist sehr kalt, aber wir fahren jeden Tag Ski. Das macht Spaß!",
+        "Bis bald\nJan"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "liebe-anna",
+                "die-insel",
+                "die-sonne-scheint",
+                "der-strand",
+                "bis-bald",
+                "viele-gruesse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "liebe-anna",
+                "die-insel",
+                "die-sonne-scheint",
+                "der-strand",
+                "bis-bald",
+                "viele-gruesse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "author",
+              "question": "Wer schreibt die Karte?",
+              "options": [
+                { "optionId": "o1", "text": "Anna aus Köln" },
+                { "optionId": "o2", "text": "Lena aus dem Urlaub" },
+                { "optionId": "o3", "text": "Sophie aus dem Urlaub" },
+                { "optionId": "o4", "text": "Das Hotel auf Rügen" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The writer’s name is at the end, under Viele Grüße: Sophie. Anna gets the card, and Lena is Sophie’s sister.",
+                "fr": "Le nom de la personne qui écrit est à la fin, sous Viele Grüße : Sophie. Anna reçoit la carte et Lena est la sœur de Sophie.",
+                "de": "Der Name steht am Ende, unter Viele Grüße: Sophie. Anna bekommt die Karte und Lena ist Sophies Schwester."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-place",
+              "question": "Wo ist Sophie?",
+              "options": [
+                { "optionId": "o1", "text": "Auf einer Insel" },
+                { "optionId": "o2", "text": "In den Bergen" },
+                { "optionId": "o3", "text": "In Köln" },
+                { "optionId": "o4", "text": "Zu Hause" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Sophie writes: ich bin auf der Insel Rügen. Anna is the one in Köln, and Sophie is not home again until Sunday.",
+                "fr": "Sophie écrit : ich bin auf der Insel Rügen. C’est Anna qui est à Köln (Cologne), et Sophie ne rentre chez elle que dimanche.",
+                "de": "Sophie schreibt: ich bin auf der Insel Rügen. In Köln ist Anna, und Sophie ist erst am Sonntag wieder zu Hause."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-with",
+              "question": "Mit wem ist Sophie im Urlaub?",
+              "options": [
+                { "optionId": "o1", "text": "Mit ihrer Freundin Anna" },
+                { "optionId": "o2", "text": "Mit ihren Eltern" },
+                { "optionId": "o3", "text": "Mit ihrem Mann" },
+                { "optionId": "o4", "text": "Mit ihrer Schwester" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Look for mit: Ich mache hier Urlaub mit meiner Schwester Lena. Anna is not there; she gets the card.",
+                "fr": "Cherche le mot mit : Ich mache hier Urlaub mit meiner Schwester Lena. Anna n’est pas là : elle reçoit la carte.",
+                "de": "Such das Wort mit: Ich mache hier Urlaub mit meiner Schwester Lena. Anna ist nicht da, sie bekommt die Karte."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-weather",
+              "statement": "Auf Rügen regnet es.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: on Rügen, die Sonne scheint und es ist warm. Regnet es? is Sophie’s question about Cologne.",
+                "fr": "Faux : à Rügen, die Sonne scheint und es ist warm. Regnet es? est la question de Sophie sur Cologne.",
+                "de": "Falsch: Auf Rügen scheint die Sonne und es ist warm. Regnet es? ist Sophies Frage zum Wetter in Köln."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-closing",
+              "question": "Was schreibt Sophie am Ende der Karte?",
+              "options": [
+                { "optionId": "o1", "text": "Guten Tag" },
+                { "optionId": "o2", "text": "Viele Grüße" },
+                { "optionId": "o3", "text": "Liebe Anna" },
+                { "optionId": "o4", "text": "Gute Nacht" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Viele Grüße is the closing, just above the name Sophie. Liebe Anna is the greeting at the start.",
+                "fr": "Viele Grüße est la formule de fin, juste au-dessus du nom Sophie. Liebe Anna est la formule du début.",
+                "de": "Viele Grüße ist der Gruß am Ende, direkt über dem Namen Sophie. Liebe Anna ist die Anrede am Anfang."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Das Wetter: Sonne" },
+                { "pieceId": "p2", "text": "Der Ort: die Insel Rügen" },
+                { "pieceId": "p5", "text": "Der Gruß: Viele Grüße" },
+                { "pieceId": "p1", "text": "Die Anrede: Liebe Anna" },
+                { "pieceId": "p3", "text": "Mit wem? Mit Lena" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The card starts with the greeting (Liebe Anna). Then come the place (Insel Rügen), the person with her (Lena) and the weather (die Sonne scheint). The closing (Viele Grüße) is at the end.",
+                "fr": "La carte commence par la formule de début (Liebe Anna). Ensuite viennent le lieu (Insel Rügen), la personne avec elle (Lena) et le temps (die Sonne scheint). La formule de fin (Viele Grüße) est à la fin.",
+                "de": "Die Karte beginnt mit der Anrede (Liebe Anna). Dann kommen der Ort (Insel Rügen), die Person (Lena) und das Wetter (die Sonne scheint). Der Gruß (Viele Grüße) steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 130,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-greeting",
+              "question": "Wie beginnt die Karte?",
+              "options": [
+                { "optionId": "o1", "text": "Lieber Tom" },
+                { "optionId": "o2", "text": "Hallo Jan" },
+                { "optionId": "o3", "text": "Bis bald" },
+                { "optionId": "o4", "text": "Hallo Tom" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The greeting is Hallo Tom. Jan is the writer, and Bis bald comes at the end.",
+                "fr": "La formule de début est Hallo Tom. Jan est celui qui écrit, et Bis bald vient à la fin.",
+                "de": "Die Anrede ist Hallo Tom. Jan schreibt die Karte, und Bis bald steht am Ende."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-place",
+              "question": "Wo macht Jan Urlaub?",
+              "options": [
+                { "optionId": "o1", "text": "Am Strand" },
+                { "optionId": "o2", "text": "In den Bergen" },
+                { "optionId": "o3", "text": "In Hamburg" },
+                { "optionId": "o4", "text": "Auf einer Insel" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Jan is in den Bergen in Österreich, in the mountains in Austria. Hamburg is in Tom’s address.",
+                "fr": "Jan est in den Bergen in Österreich, à la montagne en Autriche. Hamburg est dans l’adresse de Tom.",
+                "de": "Jan ist in den Bergen in Österreich. Hamburg steht in der Adresse von Tom."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-with",
+              "question": "Mit wem macht Jan Urlaub?",
+              "options": [
+                { "optionId": "o1", "text": "Mit seinen Freunden" },
+                { "optionId": "o2", "text": "Mit seiner Schwester" },
+                { "optionId": "o3", "text": "Mit Tom" },
+                { "optionId": "o4", "text": "Mit seinen Eltern" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Jan writes: ich bin mit meinen Freunden in den Bergen. Tom is not there; he gets the card.",
+                "fr": "Jan écrit : ich bin mit meinen Freunden in den Bergen. Tom n’est pas là : il reçoit la carte.",
+                "de": "Jan schreibt: ich bin mit meinen Freunden in den Bergen. Tom ist nicht da, er bekommt die Karte."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-weather",
+              "question": "Wie ist das Wetter in Österreich?",
+              "options": [
+                { "optionId": "o1", "text": "Warm, mit Sonne" },
+                { "optionId": "o2", "text": "Warm, mit Regen" },
+                { "optionId": "o3", "text": "Kalt, mit Schnee" },
+                { "optionId": "o4", "text": "Kalt, mit Regen" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Es schneit und es ist sehr kalt: it is snowing and very cold.",
+                "fr": "Es schneit und es ist sehr kalt : il neige et il fait très froid.",
+                "de": "Auf der Karte steht: Es schneit und es ist sehr kalt."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-ski",
+              "statement": "Jan und seine Freunde fahren jeden Tag Ski.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: wir fahren jeden Tag Ski. Here wir means Jan and his friends.",
+                "fr": "Vrai : wir fahren jeden Tag Ski. Ici, wir veut dire Jan et ses amis.",
+                "de": "Richtig: wir fahren jeden Tag Ski. Wir, das sind hier Jan und seine Freunde."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

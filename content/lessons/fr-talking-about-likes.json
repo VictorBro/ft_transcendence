@@ -1,0 +1,1649 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-talking-about-likes",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Dire ce qu’on aime",
+  "objective": {
+    "en": "Say what you like and don’t like, ask a friend about their tastes, and react to what they say.",
+    "fr": "Dire ce qu’on aime ou non, demander ses goûts à un ami et réagir à ses réponses.",
+    "de": "Sagen, was du magst und nicht magst, einen Freund nach seinen Vorlieben fragen und darauf reagieren."
+  },
+  "estimatedMinutes": 25,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:54:14.326Z",
+    "inputHashes": {
+      "outline": "1558723399325cb1bfbb659e9d470c2a2f5ae74d47484fef0f5e40a332c03e26",
+      "brief": "3516f9a64081567a907e53dc704054a7fb4c6a8597e7c5e43ed614d30e88f6a7"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["film", "serie", "chanson", "concert"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 108,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "tu-aimes",
+                "jaime",
+                "jadore",
+                "je-naime-pas",
+                "beaucoup",
+                "un-peu",
+                "pas-du-tout",
+                "moi-aussi",
+                "moi-non"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "lea",
+                  "text": "Salut, Hugo ! Tu aimes le cinéma ?",
+                  "translation": {
+                    "en": "Hi, Hugo! Do you like the cinema?",
+                    "de": "Hallo, Hugo! Magst du das Kino?"
+                  },
+                  "note": {
+                    "en": "Tu aimes … ? asks a friend about their tastes.",
+                    "fr": "Tu aimes … ? demande ses goûts à un ami.",
+                    "de": "Mit Tu aimes … ? fragst du einen Freund nach seinen Vorlieben."
+                  },
+                  "expressionIds": ["tu-aimes"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "hugo",
+                  "text": "Oui, beaucoup ! J’aime les films d’action. Et toi ?",
+                  "translation": {
+                    "en": "Yes, a lot! I like action films. And you?",
+                    "de": "Ja, sehr! Ich mag Actionfilme. Und du?"
+                  },
+                  "note": {
+                    "en": "Et toi ? sends the question back.",
+                    "fr": "Et toi ? renvoie la question.",
+                    "de": "Et toi ? gibt die Frage zurück."
+                  },
+                  "expressionIds": ["beaucoup", "jaime"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "lea",
+                  "text": "Moi aussi. Et j’adore danser !",
+                  "translation": {
+                    "en": "Me too. And I love dancing!",
+                    "de": "Ich auch. Und ich liebe es, zu tanzen!"
+                  },
+                  "note": {
+                    "en": "After j’adore, the second verb stays in the infinitive: danser.",
+                    "fr": "Après j’adore, le deuxième verbe reste à l’infinitif : danser.",
+                    "de": "Nach j’adore bleibt das zweite Verb im Infinitiv: danser."
+                  },
+                  "expressionIds": ["moi-aussi", "jadore"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "hugo",
+                  "text": "Moi non. Je n’aime pas danser.",
+                  "translation": {
+                    "en": "Not me. I don’t like dancing.",
+                    "de": "Ich nicht. Ich tanze nicht gern."
+                  },
+                  "note": {
+                    "en": "Moi non: Léa loves dancing, Hugo doesn’t.",
+                    "fr": "Moi non : Léa adore danser, mais pas Hugo.",
+                    "de": "Moi non: Léa liebt das Tanzen, Hugo nicht."
+                  },
+                  "expressionIds": ["moi-non", "je-naime-pas"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "lea",
+                  "text": "Ah bon ? Tu aimes la musique ?",
+                  "translation": {
+                    "en": "Really? Do you like music?",
+                    "de": "Ach so? Magst du Musik?"
+                  },
+                  "note": {
+                    "en": "Ah bon ? shows that you are a little surprised.",
+                    "fr": "Ah bon ? montre que tu es un peu surpris.",
+                    "de": "Ah bon ? zeigt, dass du ein wenig überrascht bist."
+                  },
+                  "expressionIds": ["tu-aimes"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "hugo",
+                  "text": "Oui, un peu. J’aime les chansons françaises.",
+                  "translation": {
+                    "en": "Yes, a little. I like French songs.",
+                    "de": "Ja, ein bisschen. Ich mag französische Lieder."
+                  },
+                  "note": {
+                    "en": "To talk about songs in general, French uses les.",
+                    "fr": "Pour parler des chansons en général, on emploie les.",
+                    "de": "Für Lieder allgemein steht im Französischen les."
+                  },
+                  "expressionIds": ["un-peu", "jaime"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "lea",
+                  "text": "Et le sport ? Tu aimes le sport ?",
+                  "translation": {
+                    "en": "What about sport? Do you like sport?",
+                    "de": "Und Sport? Magst du Sport?"
+                  },
+                  "note": {
+                    "en": "Et + a noun moves on to a new topic.",
+                    "fr": "Et + un nom : on passe à un nouveau sujet.",
+                    "de": "Mit Et + Nomen wechselst du das Thema."
+                  },
+                  "expressionIds": ["tu-aimes"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "hugo",
+                  "text": "Non, pas du tout ! J’aime les séries.",
+                  "translation": {
+                    "en": "No, not at all! I like TV series.",
+                    "de": "Nein, überhaupt nicht! Ich mag Fernsehserien."
+                  },
+                  "note": {
+                    "en": "Pas du tout is much stronger than a simple non.",
+                    "fr": "Pas du tout est beaucoup plus fort qu’un simple non.",
+                    "de": "Pas du tout ist viel stärker als ein einfaches non."
+                  },
+                  "expressionIds": ["pas-du-tout", "jaime"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "lea",
+                  "text": "Moi aussi ! J’adore les séries.",
+                  "translation": {
+                    "en": "Me too! I love TV series.",
+                    "de": "Ich auch! Ich liebe Fernsehserien."
+                  },
+                  "note": {
+                    "en": "Léa agrees, and j’adore is even stronger than j’aime.",
+                    "fr": "Léa est d’accord, et j’adore est encore plus fort que j’aime.",
+                    "de": "Léa stimmt zu, und j’adore ist noch stärker als j’aime."
+                  },
+                  "expressionIds": ["moi-aussi", "jadore"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "hugo",
+                  "text": "Super ! On regarde une série samedi ?",
+                  "translation": {
+                    "en": "Great! Shall we watch a TV series on Saturday?",
+                    "de": "Super! Schauen wir am Samstag eine Serie?"
+                  },
+                  "note": {
+                    "en": "They like the same thing, so Hugo suggests doing it together.",
+                    "fr": "Ils aiment la même chose : Hugo propose de la faire ensemble.",
+                    "de": "Sie mögen dasselbe, also schlägt Hugo vor, es zusammen zu machen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "tu-aimes",
+                  "answerExplanation": {
+                    "en": "Tu: you are asking a friend.",
+                    "fr": "Tu : tu poses la question à un ami.",
+                    "de": "Tu: Du fragst einen Freund."
+                  }
+                },
+                {
+                  "id": "jaime",
+                  "answerExplanation": {
+                    "en": "J’aime says what you like.",
+                    "fr": "J’aime dit ce que tu aimes.",
+                    "de": "J’aime sagt, was du magst."
+                  }
+                },
+                {
+                  "id": "jadore",
+                  "answerExplanation": {
+                    "en": "J’adore is stronger than J’aime.",
+                    "fr": "J’adore est plus fort que J’aime.",
+                    "de": "J’adore ist stärker als J’aime."
+                  }
+                },
+                {
+                  "id": "je-naime-pas",
+                  "answerExplanation": {
+                    "en": "N’ … pas around the verb makes it negative.",
+                    "fr": "N’ … pas autour du verbe donne le sens négatif.",
+                    "de": "N’ … pas um das Verb herum verneint den Satz."
+                  }
+                },
+                {
+                  "id": "beaucoup",
+                  "answerExplanation": {
+                    "en": "Beaucoup: you really like it.",
+                    "fr": "Beaucoup : tu aimes vraiment.",
+                    "de": "Beaucoup: Du magst es wirklich."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "un-peu",
+                  "answerExplanation": {
+                    "en": "Un peu: you like it, but not a lot.",
+                    "fr": "Un peu : tu aimes, mais pas beaucoup.",
+                    "de": "Un peu: Du magst es, aber nicht sehr."
+                  }
+                },
+                {
+                  "id": "pas-du-tout",
+                  "answerExplanation": {
+                    "en": "Pas du tout is a strong no.",
+                    "fr": "Pas du tout est un non très fort.",
+                    "de": "Pas du tout ist ein starkes Nein."
+                  }
+                },
+                {
+                  "id": "moi-aussi",
+                  "answerExplanation": {
+                    "en": "Aussi: you like the same thing.",
+                    "fr": "Aussi : tu aimes la même chose.",
+                    "de": "Aussi: Du magst dasselbe."
+                  }
+                },
+                {
+                  "id": "moi-non",
+                  "answerExplanation": {
+                    "en": "Non: your friend likes it, you don’t.",
+                    "fr": "Non : ton ami aime ça, mais pas toi.",
+                    "de": "Non: Dein Freund mag es, du nicht."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "film",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un film.",
+                    "fr": "Nom masculin : un film.",
+                    "de": "Maskulines Nomen: un film."
+                  }
+                },
+                {
+                  "id": "serie",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une série.",
+                    "fr": "Nom féminin : une série.",
+                    "de": "Feminines Nomen: une série."
+                  }
+                },
+                {
+                  "id": "chanson",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une chanson.",
+                    "fr": "Nom féminin : une chanson.",
+                    "de": "Feminines Nomen: une chanson."
+                  }
+                },
+                {
+                  "id": "concert",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un concert.",
+                    "fr": "Nom masculin : un concert.",
+                    "de": "Maskulines Nomen: un concert."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["film", "serie", "chanson", "concert"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "tu-aimes",
+              "context": { "roleId": "lea", "text": "J’adore danser." },
+              "roleId": "hugo",
+              "before": "",
+              "after": "aussi la musique ?",
+              "choiceExpressionIds": ["tu-aimes", "moi-aussi", "beaucoup", "je-naime-pas"],
+              "answerExplanation": {
+                "en": "Hugo asks Léa a question about her tastes: Tu aimes … ?",
+                "fr": "Hugo pose une question à Léa sur ses goûts : Tu aimes … ?",
+                "de": "Hugo fragt Léa nach ihren Vorlieben: Tu aimes … ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "jaime",
+              "context": { "roleId": "lea", "text": "Tu aimes les chansons françaises ?" },
+              "roleId": "hugo",
+              "before": "Oui !",
+              "after": "beaucoup les chansons françaises.",
+              "choiceExpressionIds": ["je-naime-pas", "jaime", "tu-aimes", "moi-non"],
+              "answerExplanation": {
+                "en": "After Oui, Hugo says what he likes: J’aime.",
+                "fr": "Après Oui, Hugo dit ce qu’il aime : J’aime.",
+                "de": "Nach Oui sagt Hugo, was er mag: J’aime."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "jadore",
+              "context": { "roleId": "hugo", "text": "Tu aimes chanter ?" },
+              "roleId": "lea",
+              "before": "Oui, beaucoup !",
+              "after": "chanter !",
+              "choiceExpressionIds": ["je-naime-pas", "tu-aimes", "jadore", "pas-du-tout"],
+              "answerExplanation": {
+                "en": "Léa likes singing a lot: J’adore + infinitive.",
+                "fr": "Léa aime beaucoup chanter : J’adore + infinitif.",
+                "de": "Léa singt sehr gern: J’adore + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "je-naime-pas",
+              "context": { "roleId": "lea", "text": "Tu aimes le sport ?" },
+              "roleId": "hugo",
+              "before": "Non.",
+              "after": "le sport.",
+              "choiceExpressionIds": ["jaime", "jadore", "tu-aimes", "je-naime-pas"],
+              "answerExplanation": {
+                "en": "After Non, the sentence is negative: Je n’aime pas.",
+                "fr": "Après Non, la phrase est négative : Je n’aime pas.",
+                "de": "Nach Non ist der Satz verneint: Je n’aime pas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "beaucoup",
+              "context": { "roleId": "hugo", "text": "Tu aimes la photo ?" },
+              "roleId": "lea",
+              "before": "Oui !",
+              "after": ". C’est super !",
+              "choiceExpressionIds": ["pas-du-tout", "beaucoup", "moi-non", "je-naime-pas"],
+              "answerExplanation": {
+                "en": "Oui and C’est super show that she likes it: Beaucoup.",
+                "fr": "Oui et C’est super montrent qu’elle aime ça : Beaucoup.",
+                "de": "Oui und C’est super zeigen, dass sie es mag: Beaucoup."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "un-peu",
+              "context": { "roleId": "lea", "text": "Tu aimes beaucoup le ski ?" },
+              "roleId": "hugo",
+              "before": "Non.",
+              "after": "seulement.",
+              "choiceExpressionIds": ["un-peu", "beaucoup", "pas-du-tout", "moi-aussi"],
+              "answerExplanation": {
+                "en": "Not a lot, just a little: Un peu seulement.",
+                "fr": "Pas beaucoup, juste un peu : Un peu seulement.",
+                "de": "Nicht sehr, nur ein bisschen: Un peu seulement."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "pas-du-tout",
+              "context": { "roleId": "hugo", "text": "Tu aimes cuisiner ?" },
+              "roleId": "lea",
+              "before": "Non !",
+              "after": "!",
+              "choiceExpressionIds": ["beaucoup", "jadore", "pas-du-tout", "moi-aussi"],
+              "answerExplanation": {
+                "en": "Pas du tout makes Non stronger. The others are positive.",
+                "fr": "Pas du tout renforce Non. Les autres expressions sont positives.",
+                "de": "Pas du tout verstärkt Non. Die anderen Ausdrücke sind positiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "moi-aussi",
+              "context": { "roleId": "lea", "text": "J’adore voyager." },
+              "roleId": "hugo",
+              "before": "",
+              "after": "! J’aime beaucoup voyager.",
+              "choiceExpressionIds": ["moi-non", "pas-du-tout", "je-naime-pas", "moi-aussi"],
+              "answerExplanation": {
+                "en": "They both like travelling: Moi aussi.",
+                "fr": "Ils aiment voyager tous les deux : Moi aussi.",
+                "de": "Beide reisen gern: Moi aussi."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-9",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-9",
+              "expressionId": "moi-non",
+              "context": { "roleId": "hugo", "text": "J’aime la randonnée." },
+              "roleId": "lea",
+              "before": "",
+              "after": ". Je n’aime pas la randonnée.",
+              "choiceExpressionIds": ["moi-aussi", "moi-non", "beaucoup", "tu-aimes"],
+              "answerExplanation": {
+                "en": "Hugo likes hiking, Léa doesn’t: Moi non.",
+                "fr": "Hugo aime la randonnée, mais pas Léa : Moi non.",
+                "de": "Hugo mag Wandern, Léa nicht: Moi non."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "tu-aimes",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "aimes" },
+                { "tokenId": "t3", "text": "les" },
+                { "tokenId": "t4", "text": "jeux vidéo ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The order is the same as in a statement: tu + verb + noun.",
+                "fr": "L’ordre est le même que dans une affirmation : tu + verbe + nom.",
+                "de": "Die Wortstellung ist wie im Aussagesatz: tu + Verb + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "jaime",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’aime" },
+                { "tokenId": "t2", "text": "regarder" },
+                { "tokenId": "t3", "text": "des" },
+                { "tokenId": "t4", "text": "séries." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "J’aime + infinitive, then what you watch.",
+                "fr": "J’aime + infinitif, puis ce que tu regardes.",
+                "de": "J’aime + Infinitiv, dann das, was du anschaust."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "jadore",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’adore" },
+                { "tokenId": "t2", "text": "chanter" },
+                { "tokenId": "t3", "text": "avec" },
+                { "tokenId": "t4", "text": "ma sœur." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "J’adore + infinitive, then with whom.",
+                "fr": "J’adore + infinitif, puis avec qui.",
+                "de": "J’adore + Infinitiv, dann mit wem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "je-naime-pas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "n’aime" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "le" },
+                { "tokenId": "t5", "text": "tennis." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Pas comes right after the verb, and the article stays le.",
+                "fr": "Pas vient juste après le verbe, et l’article reste le.",
+                "de": "Pas steht direkt nach dem Verb, und der Artikel bleibt le."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "beaucoup",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’aime" },
+                { "tokenId": "t2", "text": "beaucoup" },
+                { "tokenId": "t3", "text": "la" },
+                { "tokenId": "t4", "text": "natation." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Beaucoup comes after the verb, before the noun.",
+                "fr": "Beaucoup se place après le verbe, avant le nom.",
+                "de": "Beaucoup steht nach dem Verb und vor dem Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "un-peu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui," },
+                { "tokenId": "t2", "text": "j’aime" },
+                { "tokenId": "t3", "text": "un" },
+                { "tokenId": "t4", "text": "peu" },
+                { "tokenId": "t5", "text": "danser." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Un peu comes after j’aime, before the infinitive.",
+                "fr": "Un peu se place après j’aime, avant l’infinitif.",
+                "de": "Un peu steht nach j’aime und vor dem Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "pas-du-tout",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "n’aime" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "du" },
+                { "tokenId": "t5", "text": "tout" },
+                { "tokenId": "t6", "text": "cuisiner." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Pas du tout takes the place of pas, after the verb.",
+                "fr": "Pas du tout prend la place de pas, après le verbe.",
+                "de": "Pas du tout steht an der Stelle von pas, nach dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "moi-aussi",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Moi" },
+                { "tokenId": "t2", "text": "aussi," },
+                { "tokenId": "t3", "text": "j’aime" },
+                { "tokenId": "t4", "text": "la" },
+                { "tokenId": "t5", "text": "photo." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Moi aussi first, then the full sentence.",
+                "fr": "Moi aussi d’abord, puis la phrase complète.",
+                "de": "Zuerst Moi aussi, dann der ganze Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-9",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-9",
+              "expressionId": "moi-non",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Léa" },
+                { "tokenId": "t2", "text": "aime" },
+                { "tokenId": "t3", "text": "le football," },
+                { "tokenId": "t4", "text": "moi" },
+                { "tokenId": "t5", "text": "non." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First what Léa likes, then the contrast: moi non.",
+                "fr": "D’abord ce que Léa aime, puis le contraste : moi non.",
+                "de": "Erst das, was Léa mag, dann der Gegensatz: moi non."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "tu-aimes",
+              "context": { "roleId": "hugo", "text": "Je n’aime pas le football." },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Oui, un peu." },
+                { "optionId": "o2", "text": "Tu aimes le tennis ?" },
+                { "optionId": "o3", "text": "Moi aussi, j’aime le football." },
+                { "optionId": "o4", "text": "Oui, beaucoup !" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Hugo doesn’t like football, so Léa asks about another sport.",
+                "fr": "Hugo n’aime pas le football : Léa demande s’il aime un autre sport.",
+                "de": "Hugo mag Fußball nicht, also fragt Léa nach einem anderen Sport."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "jaime",
+              "context": { "roleId": "lea", "text": "Tu aimes lire ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Oui, j’aime les livres." },
+                { "optionId": "o2", "text": "Non, j’adore lire." },
+                { "optionId": "o3", "text": "Oui, je n’aime pas lire." },
+                { "optionId": "o4", "text": "Oui, tu aimes lire." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Oui goes with j’aime, and Hugo speaks about himself.",
+                "fr": "Oui va avec j’aime, et Hugo parle de lui.",
+                "de": "Oui passt zu j’aime, und Hugo spricht von sich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "jadore",
+              "context": { "roleId": "hugo", "text": "Tu aimes le cinéma ?" },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Non, j’aime beaucoup le cinéma." },
+                { "optionId": "o2", "text": "Oui, pas du tout." },
+                { "optionId": "o3", "text": "Oui, tu adores les films." },
+                { "optionId": "o4", "text": "Oui, j’adore les films !" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Oui goes with j’adore: Léa loves films.",
+                "fr": "Oui va avec j’adore : Léa aime énormément les films.",
+                "de": "Oui passt zu j’adore: Léa liebt Filme."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "je-naime-pas",
+              "context": { "roleId": "lea", "text": "Tu aimes les jeux vidéo ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Non, beaucoup !" },
+                { "optionId": "o2", "text": "Oui, pas du tout." },
+                { "optionId": "o3", "text": "Non, je n’aime pas les jeux vidéo." },
+                { "optionId": "o4", "text": "Non, j’adore les jeux vidéo." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Non goes with je n’aime pas. The other replies contradict themselves.",
+                "fr": "Non va avec je n’aime pas. Les autres réponses se contredisent.",
+                "de": "Non passt zu je n’aime pas. Die anderen Antworten widersprechen sich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "beaucoup",
+              "context": { "roleId": "hugo", "text": "Tu aimes chanter ?" },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Non, j’aime chanter." },
+                { "optionId": "o2", "text": "Oui, beaucoup !" },
+                { "optionId": "o3", "text": "Oui, pas du tout." },
+                { "optionId": "o4", "text": "Oui, je n’aime pas chanter." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Oui, beaucoup ! is a short, positive answer.",
+                "fr": "Oui, beaucoup ! est une réponse courte et positive.",
+                "de": "Oui, beaucoup ! ist eine kurze, positive Antwort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "un-peu",
+              "context": { "roleId": "lea", "text": "Tu aimes danser ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Oui, un peu." },
+                { "optionId": "o2", "text": "Non, beaucoup." },
+                { "optionId": "o3", "text": "Oui, moi non." },
+                { "optionId": "o4", "text": "Oui, tu danses." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Hugo likes dancing, but not a lot: Oui, un peu.",
+                "fr": "Hugo aime danser, mais pas beaucoup : Oui, un peu.",
+                "de": "Hugo tanzt gern, aber nicht sehr: Oui, un peu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "pas-du-tout",
+              "context": { "roleId": "hugo", "text": "Tu aimes la natation ?" },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Oui, pas du tout." },
+                { "optionId": "o2", "text": "Non, moi aussi." },
+                { "optionId": "o3", "text": "Non, pas du tout." },
+                { "optionId": "o4", "text": "Non, j’adore la natation." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Pas du tout goes with Non.",
+                "fr": "Pas du tout va avec Non.",
+                "de": "Pas du tout passt zu Non."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "moi-aussi",
+              "context": { "roleId": "lea", "text": "J’adore les séries !" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Moi aussi ! Je n’aime pas les séries." },
+                { "optionId": "o2", "text": "Moi non ! J’aime beaucoup les séries." },
+                { "optionId": "o3", "text": "Moi non ! J’adore les séries." },
+                { "optionId": "o4", "text": "Moi aussi ! J’aime beaucoup les séries." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Moi aussi goes with a positive sentence: both like TV series.",
+                "fr": "Moi aussi va avec une phrase positive : ils aiment les séries tous les deux.",
+                "de": "Moi aussi passt zu einem positiven Satz: Beide mögen Fernsehserien."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-9",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-9",
+              "expressionId": "moi-non",
+              "context": { "roleId": "hugo", "text": "J’aime la photo." },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Moi aussi. Je n’aime pas la photo." },
+                { "optionId": "o2", "text": "Moi non. Je n’aime pas la photo." },
+                { "optionId": "o3", "text": "Moi non. J’adore la photo." },
+                { "optionId": "o4", "text": "Moi aussi. Pas du tout !" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Moi non goes with je n’aime pas: Léa’s tastes are different.",
+                "fr": "Moi non va avec je n’aime pas : Léa a d’autres goûts.",
+                "de": "Moi non passt zu je n’aime pas: Léa hat andere Vorlieben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-film",
+              "wordId": "film",
+              "prompt": { "en": "film", "de": "Film" },
+              "accepted": { "answers": ["un film", "le film"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un film.",
+                "fr": "Nom masculin : un film.",
+                "de": "Maskulines Nomen: un film."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-serie",
+              "wordId": "serie",
+              "prompt": { "en": "TV series", "de": "Fernsehserie" },
+              "accepted": {
+                "answers": [
+                  "une série",
+                  "la série",
+                  "une série télé",
+                  "la série télé",
+                  "une série télévisée",
+                  "la série télévisée",
+                  "une série TV",
+                  "la série TV"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: une série, with an accent aigu.",
+                "fr": "Nom féminin : une série, avec un accent aigu.",
+                "de": "Feminines Nomen: une série, mit Accent aigu."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-chanson",
+              "wordId": "chanson",
+              "prompt": { "en": "song (pop, rock)", "de": "Lied (Pop, Rock)" },
+              "accepted": { "answers": ["une chanson", "la chanson"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une chanson.",
+                "fr": "Nom féminin : une chanson.",
+                "de": "Feminines Nomen: une chanson."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-concert",
+              "wordId": "concert",
+              "prompt": { "en": "concert", "de": "Konzert" },
+              "accepted": { "answers": ["un concert", "le concert"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un concert.",
+                "fr": "Nom masculin : un concert.",
+                "de": "Maskulines Nomen: un concert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "tu-aimes",
+              "context": { "roleId": "hugo", "text": "J’adore la musique." },
+              "roleId": "lea",
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "aimes" },
+                { "tokenId": "t3", "text": "les" },
+                { "tokenId": "t4", "text": "concerts ?" },
+                { "tokenId": "t5", "text": "aime" },
+                { "tokenId": "t6", "text": "des" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Tu aimes ends in -s, and after aimer you use les for concerts in general.",
+                "fr": "Tu aimes prend un -s, et après aimer on dit les pour les concerts en général.",
+                "de": "Tu aimes endet auf -s, und nach aimer steht les für Konzerte allgemein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "je-naime-pas",
+              "context": { "roleId": "lea", "text": "Tu aimes le ski ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non, je" },
+                { "tokenId": "t2", "text": "n’aime" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "le ski." },
+                { "tokenId": "t5", "text": "ne" },
+                { "tokenId": "t6", "text": "aime" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Aime starts with a vowel, so ne becomes n’: je n’aime pas.",
+                "fr": "Aime commence par une voyelle, donc ne devient n’ : je n’aime pas.",
+                "de": "Aime beginnt mit einem Vokal, deshalb wird ne zu n’: je n’aime pas."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "jadore",
+              "context": { "roleId": "hugo", "text": "Tu aimes la musique ?" },
+              "roleId": "lea",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, j’adore" },
+                { "tokenId": "t2", "text": "écouter" },
+                { "tokenId": "t3", "text": "des" },
+                { "tokenId": "t4", "text": "chansons." },
+                { "tokenId": "t5", "text": "écoute" },
+                { "tokenId": "t6", "text": "une" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After j’adore, the verb is in the infinitive: écouter. Chansons is plural, so des.",
+                "fr": "Après j’adore, le verbe est à l’infinitif : écouter. Chansons est au pluriel, donc des.",
+                "de": "Nach j’adore steht der Infinitiv: écouter. Chansons ist Plural, also des."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "jaime",
+              "context": { "roleId": "lea", "text": "Tu aimes les films ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, j’aime" },
+                { "tokenId": "t2", "text": "aller" },
+                { "tokenId": "t3", "text": "au" },
+                { "tokenId": "t4", "text": "cinéma." },
+                { "tokenId": "t5", "text": "vais" },
+                { "tokenId": "t6", "text": "à" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "J’aime + infinitive: aller. And à + le becomes au.",
+                "fr": "J’aime + infinitif : aller. Et à + le devient au.",
+                "de": "J’aime + Infinitiv: aller. Und à + le wird zu au."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "hugo",
+                  "before": "Léa,",
+                  "translation": {
+                    "en": "Léa, do you like photography?",
+                    "de": "Léa, magst du Fotografie?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "tu-aimes",
+                    "accepted": {
+                      "answers": ["tu aimes", "aimes-tu", "est-ce que tu aimes", "tu aimes bien"]
+                    },
+                    "answerExplanation": {
+                      "en": "Hugo asks a friend about her tastes: tu aimes … ?",
+                      "fr": "Hugo demande ses goûts à une amie : tu aimes … ?",
+                      "de": "Hugo fragt eine Freundin nach ihren Vorlieben: tu aimes … ?"
+                    }
+                  },
+                  "after": "la photo ?"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "lea",
+                  "before": "Oui,",
+                  "translation": { "en": "Yes, a lot! And you?", "de": "Ja, sehr! Und du?" },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "beaucoup",
+                    "accepted": { "answers": ["beaucoup"] },
+                    "answerExplanation": {
+                      "en": "Léa really likes it: beaucoup.",
+                      "fr": "Léa aime vraiment ça : beaucoup.",
+                      "de": "Léa mag es wirklich: beaucoup."
+                    }
+                  },
+                  "after": "! Et toi ?"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "hugo",
+                  "before": "",
+                  "translation": {
+                    "en": "Me too! I have a camera.",
+                    "de": "Ich auch! Ich habe einen Fotoapparat."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "moi-aussi",
+                    "accepted": { "answers": ["Moi aussi"] },
+                    "answerExplanation": {
+                      "en": "Hugo likes the same thing: Moi aussi.",
+                      "fr": "Hugo aime la même chose : Moi aussi.",
+                      "de": "Hugo mag dasselbe: Moi aussi."
+                    }
+                  },
+                  "after": "! J’ai un appareil photo."
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "lea",
+                  "before": "Super ! Et le sport, tu aimes ?",
+                  "translation": {
+                    "en": "Great! And sport, do you like it?",
+                    "de": "Super! Und Sport, magst du das?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "hugo",
+                  "before": "Oui,",
+                  "translation": {
+                    "en": "Yes, a little. I like cycling.",
+                    "de": "Ja, ein bisschen. Ich mag Radfahren."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "un-peu",
+                    "accepted": { "answers": ["un peu", "un petit peu"] },
+                    "answerExplanation": {
+                      "en": "He likes sport, but not a lot: un peu.",
+                      "fr": "Il aime le sport, mais pas beaucoup : un peu.",
+                      "de": "Er mag Sport, aber nicht sehr: un peu."
+                    }
+                  },
+                  "after": ". J’aime le vélo."
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "lea",
+                  "before": "",
+                  "translation": {
+                    "en": "Not me. I don’t like cycling.",
+                    "de": "Ich nicht. Ich mag Radfahren nicht."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "moi-non",
+                    "accepted": { "answers": ["Moi non", "Moi pas", "Pas moi"] },
+                    "answerExplanation": {
+                      "en": "Hugo likes cycling, Léa doesn’t: Moi non.",
+                      "fr": "Hugo aime le vélo, mais pas Léa : Moi non.",
+                      "de": "Hugo mag Radfahren, Léa nicht: Moi non."
+                    }
+                  },
+                  "after": ". Je n’aime pas le vélo."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "hugo",
+                  "before": "Et les jeux vidéo, tu aimes ?",
+                  "translation": {
+                    "en": "And video games, do you like them?",
+                    "de": "Und Videospiele, magst du die?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "lea",
+                  "before": "Non,",
+                  "translation": {
+                    "en": "No, not at all! But I like concerts.",
+                    "de": "Nein, überhaupt nicht! Aber ich mag Konzerte."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "pas-du-tout",
+                    "accepted": { "answers": ["pas du tout", "absolument pas"] },
+                    "answerExplanation": {
+                      "en": "A strong no: pas du tout.",
+                      "fr": "Un non très fort : pas du tout.",
+                      "de": "Ein starkes Nein: pas du tout."
+                    }
+                  },
+                  "after": "! Mais j’aime les concerts."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "hugo",
+                  "before": "J’adore les concerts !",
+                  "translation": { "en": "I love concerts!", "de": "Ich liebe Konzerte!" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "lea",
+                  "before": "Super ! Il y a un concert samedi.",
+                  "translation": {
+                    "en": "Great! There’s a concert on Saturday.",
+                    "de": "Super! Am Samstag gibt es ein Konzert."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 2,
+  "id": "de-separable-or-inseparable",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Trennbar oder untrennbar?",
+  "objective": {
+    "en": "Use the stress of a verb to tell whether its prefix is separable (er gibt zurück) or inseparable (er empfiehlt).",
+    "fr": "Reconnaître à l’accent tonique si le préfixe d’un verbe est séparable (er gibt zurück) ou inséparable (er empfiehlt).",
+    "de": "An der Betonung erkennen, ob die Vorsilbe eines Verbs trennbar ist (er gibt zurück) oder untrennbar (er empfiehlt)."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:13:35.021Z",
+    "inputHashes": { "outline": "cf5b94333b394b97177230fa207544a5fd1890cc3730f7ea745cdd4645823ba4" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers stressed separable and unstressed inseparable prefixes in main clauses in the present. Excludes prefixes that can be either (durch-, über-, um-, unter-), the past participle and the infinitive with zu.",
+    "fr": "Couvre les préfixes accentués séparables et les préfixes inaccentués inséparables dans la principale au présent. Exclut les préfixes mixtes (durch-, über-, um-, unter-), le participe II et l’infinitif avec zu.",
+    "de": "Behandelt betonte trennbare und unbetonte untrennbare Vorsilben im Hauptsatz im Präsens. Ausgeschlossen sind Vorsilben, die beides sein können (durch-, über-, um-, unter-), das Partizip II und der Infinitiv mit zu."
+  },
+  "prerequisites": [
+    {
+      "en": "Word order with common separable verbs: Ich stehe um sieben Uhr auf.",
+      "fr": "L’ordre des mots avec les verbes séparables courants : Ich stehe um sieben Uhr auf.",
+      "de": "Die Wortstellung bei häufigen trennbaren Verben: Ich stehe um sieben Uhr auf."
+    },
+    {
+      "en": "Present tense of verbs with a vowel change: er gibt, er vergisst",
+      "fr": "Le présent des verbes à changement de voyelle : er gibt, er vergisst",
+      "de": "Präsens der Verben mit Vokalwechsel: er gibt, er vergisst"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-stressed-separable",
+      "summary": {
+        "en": "Stressed prefixes such as ab-, ein- and zurück- separate and go to the end of the main clause: er gibt das Buch zurück.",
+        "fr": "Les préfixes accentués comme ab-, ein- et zurück- se séparent et vont à la fin de la principale : er gibt das Buch zurück.",
+        "de": "Betonte Vorsilben wie ab-, ein- und zurück- trennen sich und stehen am Ende des Hauptsatzes: er gibt das Buch zurück."
+      }
+    },
+    {
+      "id": "rule-unstressed-inseparable",
+      "summary": {
+        "en": "The unstressed prefixes be-, emp-, ent-, er-, ge-, ver- and zer- never separate: er empfiehlt den Fisch.",
+        "fr": "Les préfixes inaccentués be-, emp-, ent-, er-, ge-, ver- et zer- ne se séparent jamais : er empfiehlt den Fisch.",
+        "de": "Die unbetonten Vorsilben be-, emp-, ent-, er-, ge-, ver- und zer- trennen sich nie: er empfiehlt den Fisch."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-stressed",
+      "title": {
+        "en": "Stressed prefix: separable",
+        "fr": "Préfixe accentué : séparable",
+        "de": "Betonte Vorsilbe: trennbar"
+      },
+      "ruleIds": ["rule-stressed-separable"],
+      "explanationPlan": {
+        "en": "Show the stress test: say the verb aloud. If the prefix is stressed, it separates and goes to the end of the main clause. Recall that the verb stays in one piece after a modal verb and in a subordinate clause.",
+        "fr": "Présenter le test de l’accent : dire le verbe à voix haute. Si le préfixe est accentué, il se sépare et va à la fin de la principale. Rappeler que le verbe reste en un mot après un verbe de modalité et dans une subordonnée.",
+        "de": "Den Betonungstest zeigen: das Verb laut sprechen. Ist die Vorsilbe betont, trennt sie sich und steht am Ende des Hauptsatzes. Daran erinnern, dass das Verb nach einem Modalverb und im Nebensatz zusammenbleibt."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Er gibt das Buch zurück.",
+          "translation": { "en": "He is returning the book.", "fr": "Il rend le livre." }
+        },
+        {
+          "text": "Ich rufe dich heute Abend an.",
+          "translation": { "en": "I’ll call you this evening.", "fr": "Je t’appelle ce soir." }
+        },
+        {
+          "text": "Er muss das Buch zurückgeben.",
+          "translation": { "en": "He has to return the book.", "fr": "Il doit rendre le livre." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not leave the prefix on the verb in a main clause: not er zurückgibt das Buch, but er gibt das Buch zurück.",
+          "fr": "Ne laisse pas le préfixe collé au verbe dans la principale : non pas er zurückgibt das Buch, mais er gibt das Buch zurück.",
+          "de": "Lass die Vorsilbe im Hauptsatz nicht am Verb: nicht er zurückgibt das Buch, sondern er gibt das Buch zurück."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-sep-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-stressed-separable"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-sep-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-stressed-separable"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-sep-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-stressed-separable"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-unstressed",
+      "title": {
+        "en": "Unstressed prefix: inseparable",
+        "fr": "Préfixe inaccentué : inséparable",
+        "de": "Unbetonte Vorsilbe: untrennbar"
+      },
+      "ruleIds": ["rule-stressed-separable", "rule-unstressed-inseparable"],
+      "explanationPlan": {
+        "en": "List be-, emp-, ent-, er-, ge-, ver-, zer-: unstressed and never separated. Contrast them with the stressed prefixes. Point out that ge- in geben is part of the stem.",
+        "fr": "Énumérer be-, emp-, ent-, er-, ge-, ver-, zer- : inaccentués et jamais séparés. Les opposer aux préfixes accentués. Signaler que ge- dans geben fait partie du radical.",
+        "de": "be-, emp-, ent-, er-, ge-, ver-, zer- nennen: unbetont und nie getrennt. Sie den betonten Vorsilben gegenüberstellen. Darauf hinweisen, dass ge- in geben zum Stamm gehört."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Der Kellner empfiehlt die Suppe.",
+          "translation": {
+            "en": "The waiter recommends the soup.",
+            "fr": "Le serveur recommande la soupe."
+          }
+        },
+        {
+          "text": "Ich bezahle die Getränke.",
+          "translation": { "en": "I’m paying for the drinks.", "fr": "Je paie les boissons." }
+        },
+        {
+          "text": "Vorsicht, die Tasse zerbricht leicht!",
+          "translation": {
+            "en": "Careful, the cup breaks easily!",
+            "fr": "Attention, la tasse se casse facilement !"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Not every verb that starts with ge- or be- has a prefix: in geben and beten these letters belong to the stem.",
+          "fr": "Tous les verbes qui commencent par ge- ou be- n’ont pas de préfixe : dans geben et beten, ces lettres font partie du radical.",
+          "de": "Nicht jedes Verb mit ge- oder be- am Anfang hat eine Vorsilbe: Bei geben und beten gehören diese Buchstaben zum Stamm."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-mix-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 2,
+          "ruleIds": ["rule-stressed-separable", "rule-unstressed-inseparable"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-mix-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-stressed-separable", "rule-unstressed-inseparable"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-mix-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-stressed-separable", "rule-unstressed-inseparable"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-mix-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-stressed-separable", "rule-unstressed-inseparable"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "empfehlen", "translations": { "en": "to recommend", "fr": "recommander" } },
+    {
+      "infinitive": "zerbrechen",
+      "translations": { "en": "to break (into pieces)", "fr": "se casser, se briser" }
+    }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-separable",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-stressed-separable"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-mixed",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-stressed-separable", "rule-unstressed-inseparable"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-stressed-separable", "rule-unstressed-inseparable"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

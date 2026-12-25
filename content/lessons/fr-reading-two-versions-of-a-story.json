@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-two-versions-of-a-story",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Repérer une fausse information",
+  "objective": {
+    "en": "Read two articles about the same event, spot the clues that make one of them doubtful (source, headline, figures) and say which one is reliable.",
+    "fr": "Lire deux articles sur le même événement, repérer les indices qui rendent l’un douteux (source, titre, chiffres) et dire lequel est fiable.",
+    "de": "Zwei Artikel über dasselbe Ereignis lesen, Hinweise erkennen, die einen davon zweifelhaft machen (Quelle, Überschrift, Zahlen), und sagen, welcher zuverlässig ist."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:33:57.611Z",
+    "inputHashes": {
+      "outline": "7af5655e4c54eb459d1e4a153651549d9741d515414de3bff0a077f1447895e6",
+      "brief": "f8a69d7aeca99f7c26fbbcd34bbc6a45b03dabbbb8d9bcad26bca615e62867d5"
+    }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "La piscine de Valmont : deux versions",
+      "meta": ["Dossier « Vérifier l’information »"],
+      "paragraphs": [
+        "Voici deux articles sur le même événement. Un seul est fiable : comparez les sources, les titres et les chiffres.",
+        "Article A\nInfoChoc, par « Admin »",
+        "SCANDALE : LA PISCINE EMPOISONNE TOUTE LA VILLE !!!",
+        "C’est une honte ! Des milliers de personnes sont tombées malades après une baignade à la piscine de Valmont. Selon un témoin qui veut rester anonyme, l’eau était verte et plusieurs enfants sont entre la vie et la mort. La piscine ne rouvrira jamais, mais la mairie prétend que tout va bien. Les médias vous cachent la vérité : partagez vite cet article avant qu’il disparaisse !",
+        "Article B\nLe Courrier de Valmont, mercredi 12 mars, par Claire Morel",
+        "Piscine municipale : douze baigneurs malades, fermeture d’une semaine",
+        "Douze personnes ont eu mal aux yeux et à la gorge lundi, après une baignade à la piscine municipale. Elles ont vu un médecin, mais aucune n’est restée à l’hôpital. L’Agence régionale de santé a confirmé le nombre de malades. D’après la mairie, une machine en panne a mis trop de chlore dans l’eau.",
+        "« La piscine reçoit environ 300 personnes par jour. Nous avons prévenu tous les baigneurs de lundi », explique la directrice, Nadia Benali. Le bassin est fermé depuis mardi pour réparation et devrait rouvrir mardi prochain. Les résultats des analyses de l’eau seront publiés sur le site de la mairie."
+      ],
+      "highlights": [
+        { "keywordId": "source", "text": "sources" },
+        { "keywordId": "fiable", "text": "fiable" },
+        { "keywordId": "chiffre", "text": "chiffres" },
+        { "keywordId": "temoin", "text": "témoin" },
+        { "keywordId": "cacher", "text": "cachent" },
+        { "keywordId": "confirmer", "text": "a confirmé" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Les bus de Rochebelle : que croire ?",
+      "meta": [],
+      "paragraphs": [
+        "Texte 1\nBuzzExpress, par « Toto75 »",
+        "INCROYABLE : LES BUS GRATUITS À VIE !!!\nC’est fini, plus personne ne paiera le bus ! Un ami de la maire nous a tout raconté. Chaque habitant va même recevoir 1 000 euros ! Partagez vite, les journaux n’en parlent pas !",
+        "Texte 2\nLa Gazette de Rochebelle, 4 juin, par Karim Lefèvre",
+        "Bus gratuits le samedi cet été\nLes bus seront gratuits tous les samedis de juillet et d’août. Le conseil municipal a voté cette mesure lundi, par 21 voix contre 8. « Nous voulons aider les commerces du centre », explique la maire, Hélène Roussel. Le reste de la semaine, le ticket coûtera toujours 1,50 euro."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["source", "fiable", "chiffre", "temoin", "cacher", "confirmer"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["source", "fiable", "chiffre", "temoin", "cacher", "confirmer"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 145,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 125
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Quel est le but de ce dossier ?",
+              "options": [
+                { "optionId": "o1", "text": "Donner les horaires et les tarifs d’une piscine" },
+                { "optionId": "o2", "text": "Apprendre à reconnaître un article fiable" },
+                { "optionId": "o3", "text": "Expliquer comment entretenir une piscine" },
+                {
+                  "optionId": "o4",
+                  "text": "Demander aux habitants de voter pour une nouvelle piscine"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The introduction says it: Un seul est fiable : comparez les sources, les titres et les chiffres. The pool is only the example.",
+                "fr": "L’introduction le dit : Un seul est fiable : comparez les sources, les titres et les chiffres. La piscine n’est que l’exemple.",
+                "de": "Die Einleitung sagt es: Un seul est fiable : comparez les sources, les titres et les chiffres. Das Schwimmbad ist nur das Beispiel."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-source",
+              "question": "Quel indice sur l’auteur rend l’article A douteux ?",
+              "options": [
+                { "optionId": "o1", "text": "Il est signé par la directrice de la piscine." },
+                { "optionId": "o2", "text": "Il est signé par Claire Morel." },
+                { "optionId": "o3", "text": "Il est signé « Admin », sans vrai nom." },
+                { "optionId": "o4", "text": "Il est signé par la mairie de Valmont." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "“Admin” is not a real name: nobody takes responsibility for the article. Claire Morel signs article B.",
+                "fr": "« Admin » n’est pas un vrai nom : personne ne prend la responsabilité de l’article. Claire Morel signe l’article B.",
+                "de": "„Admin“ ist kein richtiger Name: Niemand übernimmt die Verantwortung für den Artikel. Claire Morel hat Artikel B geschrieben."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-headline",
+              "question": "Comment est le titre de l’article A ?",
+              "options": [
+                { "optionId": "o1", "text": "Il exagère pour faire peur." },
+                { "optionId": "o2", "text": "Il donne le nombre exact de malades." },
+                { "optionId": "o3", "text": "Il cite les paroles d’un médecin." },
+                { "optionId": "o4", "text": "Il annonce la durée de la fermeture." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Capitals, three exclamation marks and TOUTE LA VILLE: the headline plays on fear. The headline of article B gives the number of people ill and the length of the closure.",
+                "fr": "Des majuscules, trois points d’exclamation et TOUTE LA VILLE : le titre joue sur la peur. C’est le titre de l’article B qui donne le nombre de malades et la durée de la fermeture.",
+                "de": "Großbuchstaben, drei Ausrufezeichen und TOUTE LA VILLE: Die Überschrift spielt mit der Angst. Die Zahl der Kranken und die Dauer der Schließung stehen in der Überschrift von Artikel B."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-figures",
+              "question": "Quelle information de l’article B rend le chiffre « des milliers » peu crédible ?",
+              "options": [
+                { "optionId": "o1", "text": "La piscine était déjà fermée lundi." },
+                { "optionId": "o2", "text": "La mairie a compté 300 malades." },
+                { "optionId": "o3", "text": "Les malades sont restés à l’hôpital." },
+                { "optionId": "o4", "text": "La piscine reçoit environ 300 personnes par jour." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "With about 300 visitors a day, there cannot be thousands of people ill after Monday’s swim. Article B counts twelve.",
+                "fr": "Avec environ 300 visiteurs par jour, il ne peut pas y avoir des milliers de malades après la baignade de lundi. L’article B en compte douze.",
+                "de": "Bei etwa 300 Besuchern am Tag kann es nach dem Baden am Montag nicht Tausende Kranke geben. Artikel B nennt zwölf."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-reliable",
+              "statement": "L’article B est plus fiable : une agence de santé confirme le nombre de malades.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: L’Agence régionale de santé a confirmé le nombre de malades. Article A relies on one anonymous witness.",
+                "fr": "Vrai : L’Agence régionale de santé a confirmé le nombre de malades. L’article A s’appuie sur un seul témoin anonyme.",
+                "de": "Richtig: L’Agence régionale de santé a confirmé le nombre de malades. Artikel A stützt sich auf einen einzigen anonymen Zeugen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "La mairie explique la cause du problème." },
+                { "pieceId": "p2", "text": "Le site demande de partager l’article." },
+                { "pieceId": "p5", "text": "La directrice parle du nombre de visiteurs." },
+                { "pieceId": "p1", "text": "Un témoin anonyme décrit l’eau de la piscine." },
+                { "pieceId": "p3", "text": "La journaliste donne le nombre de malades." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Article A: the witness, then the call to share. Article B: twelve people ill, then the broken machine, then the 300 visitors a day.",
+                "fr": "Article A : le témoin, puis l’appel au partage. Article B : les douze malades, puis la machine en panne, puis les 300 visiteurs par jour.",
+                "de": "Artikel A: der Zeuge, dann der Aufruf zum Teilen. Artikel B: die zwölf Kranken, dann die defekte Maschine, dann die 300 Besucher pro Tag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 162,
+          "timeLimitS": 245,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-source",
+              "question": "D’où vient l’information du texte 1 ?",
+              "options": [
+                { "optionId": "o1", "text": "De la maire elle-même" },
+                { "optionId": "o2", "text": "D’un ami de la maire, dont on ne connaît pas le nom" },
+                { "optionId": "o3", "text": "D’un vote du conseil municipal" },
+                { "optionId": "o4", "text": "D’un journaliste de La Gazette" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Un ami de la maire nous a tout raconté: the text does not say who this friend is, so nobody can check.",
+                "fr": "Un ami de la maire nous a tout raconté : le texte ne dit pas qui est cet ami, donc on ne peut pas vérifier.",
+                "de": "Un ami de la maire nous a tout raconté: Der Text sagt nicht, wer dieser Freund ist, also kann man es nicht überprüfen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "D’après le texte 2, quand les bus seront-ils gratuits ?",
+              "options": [
+                { "optionId": "o1", "text": "Tous les jours, toute l’année" },
+                { "optionId": "o2", "text": "Tous les jours, en juillet et en août" },
+                { "optionId": "o3", "text": "Le lundi, en juin" },
+                { "optionId": "o4", "text": "Le samedi, en juillet et en août" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Les bus seront gratuits tous les samedis de juillet et d’août. Monday is the day of the vote.",
+                "fr": "Les bus seront gratuits tous les samedis de juillet et d’août. Lundi est le jour du vote.",
+                "de": "Les bus seront gratuits tous les samedis de juillet et d’août. Montag ist der Tag der Abstimmung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-doubt",
+              "question": "Quel détail rend le texte 1 douteux ?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Il promet 1 000 euros à chaque habitant, sans preuve."
+                },
+                { "optionId": "o2", "text": "Il donne le résultat exact d’un vote." },
+                { "optionId": "o3", "text": "Il cite la maire avec son nom." },
+                { "optionId": "o4", "text": "Il précise le prix du ticket." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "A huge promise with no proof is a warning sign. The vote, the mayor’s name and the ticket price are in text 2.",
+                "fr": "Une promesse énorme sans preuve doit t’alerter. Le vote, le nom de la maire et le prix du ticket sont dans le texte 2.",
+                "de": "Ein riesiges Versprechen ohne Beweis ist ein Warnzeichen. Die Abstimmung, der Name der Bürgermeisterin und der Ticketpreis stehen in Text 2."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-price",
+              "statement": "Selon le texte 2, le ticket coûtera plus cher du lundi au vendredi.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: le ticket coûtera toujours 1,50 euro. Here toujours means still: the price does not change.",
+                "fr": "Faux : le ticket coûtera toujours 1,50 euro. Ici, toujours veut dire encore : le prix ne change pas.",
+                "de": "Falsch: le ticket coûtera toujours 1,50 euro. Hier heißt toujours „immer noch“: Der Preis ändert sich nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-reliable",
+              "question": "Quel texte est le plus fiable, et pourquoi ?",
+              "options": [
+                { "optionId": "o1", "text": "Le texte 1, car les journaux n’en parlent pas." },
+                { "optionId": "o2", "text": "Le texte 1, car beaucoup de gens le partagent." },
+                {
+                  "optionId": "o3",
+                  "text": "Le texte 2, car il est daté, signé et cite la maire."
+                },
+                { "optionId": "o4", "text": "Le texte 2, car son titre est en majuscules." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Text 2 gives a date, a journalist’s name, a precise vote and a quote from the mayor. The headline in capitals is in text 1.",
+                "fr": "Le texte 2 donne une date, le nom d’un journaliste, un vote précis et une citation de la maire. Le titre en majuscules est dans le texte 1.",
+                "de": "Text 2 nennt ein Datum, den Namen eines Journalisten, eine genaue Abstimmung und ein Zitat der Bürgermeisterin. Die Überschrift in Großbuchstaben steht in Text 1."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

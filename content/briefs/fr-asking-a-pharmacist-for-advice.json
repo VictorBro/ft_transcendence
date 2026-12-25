@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-a-pharmacist-for-advice",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander conseil au pharmacien",
+  "objective": {
+    "en": "Explain your symptoms to a pharmacist, say when they started and understand how to take the medicine.",
+    "fr": "Expliquer tes symptômes au pharmacien, dire depuis quand tu les as et comprendre comment prendre le médicament.",
+    "de": "Dem Apotheker deine Symptome erklären, sagen, seit wann du sie hast, und verstehen, wie du das Medikament nimmst."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:18:47.986Z",
+    "inputHashes": { "outline": "4c90bdb4fac7a3964d8af97091bb6d6260e31da2acb192f601223154391f9847" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A customer feels ill and asks the pharmacist for advice at the counter.",
+    "fr": "Une cliente est malade et demande conseil au pharmacien, au comptoir.",
+    "de": "Eine Kundin ist krank und fragt den Apotheker an der Theke um Rat."
+  },
+  "coverageNotes": {
+    "en": "Explaining symptoms (Vous avez quelque chose pour, Je n’arrête pas de), saying since when (Vous avez ça depuis quand ?, Ça a commencé), understanding the dose (J’en prends combien par jour ?, Vous en prenez) and the final advice (Si ça ne va pas mieux).",
+    "fr": "Expliquer ses symptômes (Vous avez quelque chose pour, Je n’arrête pas de), dire depuis quand (Vous avez ça depuis quand ?, Ça a commencé), comprendre la dose (J’en prends combien par jour ?, Vous en prenez) et le dernier conseil (Si ça ne va pas mieux).",
+    "de": "Symptome erklären (Vous avez quelque chose pour, Je n’arrête pas de), sagen, seit wann (Vous avez ça depuis quand ?, Ça a commencé), die Dosis verstehen (J’en prends combien par jour ?, Vous en prenez) und den letzten Rat (Si ça ne va pas mieux)."
+  },
+  "prerequisites": [
+    {
+      "en": "Common illnesses, symptoms and pharmacy words.",
+      "fr": "Les mots courants des maladies, des symptômes et de la pharmacie.",
+      "de": "Häufige Wörter zu Krankheiten, Symptomen und Apotheke."
+    },
+    {
+      "en": "The pronoun en with a quantity: j’en prends trois.",
+      "fr": "Le pronom en avec une quantité : j’en prends trois.",
+      "de": "Das Pronomen en mit einer Menge: j’en prends trois."
+    }
+  ],
+  "roles": [
+    {
+      "id": "pharmacien",
+      "label": "le pharmacien",
+      "translation": { "en": "the pharmacist", "de": "der Apotheker" }
+    },
+    {
+      "id": "cliente",
+      "label": "la cliente",
+      "translation": { "en": "the customer", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "quelque-chose-pour",
+      "text": "Vous avez quelque chose pour",
+      "openEnd": true,
+      "translations": { "en": ["Do you have something for"], "de": ["Haben Sie etwas gegen"] },
+      "explanation": {
+        "en": "Asks for a medicine when you don’t know its name: add the problem, such as le rhume (vous).",
+        "fr": "Pour demander un médicament sans connaître son nom : ajoute le problème, par exemple le rhume (vous).",
+        "de": "So fragst du nach einem Medikament, dessen Namen du nicht kennst: Ergänze das Problem, zum Beispiel le rhume (vous)."
+      },
+      "example": {
+        "text": "Vous avez quelque chose pour le mal de dos ?",
+        "translation": {
+          "en": "Do you have something for back pain?",
+          "de": "Haben Sie etwas gegen Rückenschmerzen?"
+        }
+      }
+    },
+    {
+      "id": "je-narrete-pas-de",
+      "text": "Je n’arrête pas de",
+      "openEnd": true,
+      "translations": { "en": ["I can’t stop"], "de": ["Ich muss ständig"] },
+      "explanation": {
+        "en": "For a symptom that keeps coming back: add an infinitive, such as tousser.",
+        "fr": "Pour un symptôme qui revient tout le temps : ajoute un infinitif, par exemple tousser.",
+        "de": "Für ein Symptom, das immer wiederkommt: Ergänze einen Infinitiv, zum Beispiel tousser."
+      },
+      "example": {
+        "text": "Je n’arrête pas de tousser au travail.",
+        "translation": {
+          "en": "I can’t stop coughing at work.",
+          "de": "Ich muss bei der Arbeit ständig husten."
+        }
+      }
+    },
+    {
+      "id": "depuis-quand",
+      "text": "Vous avez ça depuis quand ?",
+      "openEnd": false,
+      "translations": { "en": ["How long have you had this?"], "de": ["Seit wann haben Sie das?"] },
+      "explanation": {
+        "en": "The pharmacist asks when the problem started. French uses the present tense here (vous).",
+        "fr": "Le pharmacien demande quand le problème a commencé. Le verbe est au présent (vous).",
+        "de": "Der Apotheker fragt, wann das Problem angefangen hat. Das Verb steht im Präsens (vous)."
+      },
+      "example": {
+        "text": "Vous êtes tout rouge ! Vous avez ça depuis quand ?",
+        "translation": {
+          "en": "You’re all red! How long have you had this?",
+          "de": "Sie sind ja ganz rot! Seit wann haben Sie das?"
+        }
+      }
+    },
+    {
+      "id": "ca-a-commence",
+      "text": "Ça a commencé",
+      "openEnd": true,
+      "translations": { "en": ["It started"], "de": ["Es hat angefangen"] },
+      "explanation": {
+        "en": "Says when the symptoms began: add a moment, such as hier or il y a deux jours.",
+        "fr": "Pour dire quand les symptômes sont arrivés : ajoute un moment, par exemple hier ou il y a deux jours.",
+        "de": "So sagst du, wann die Symptome angefangen haben: Ergänze einen Zeitpunkt, zum Beispiel hier oder il y a deux jours."
+      },
+      "example": {
+        "text": "Ça a commencé dimanche, après le dîner.",
+        "translation": {
+          "en": "It started on Sunday, after dinner.",
+          "de": "Es hat am Sonntag nach dem Abendessen angefangen."
+        }
+      }
+    },
+    {
+      "id": "jen-prends-combien",
+      "text": "J’en prends combien par jour ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How many do I take a day?"],
+        "de": ["Wie viele nehme ich pro Tag?"]
+      },
+      "explanation": {
+        "en": "Asks for the dose. En replaces the medicine: des comprimés, des pastilles.",
+        "fr": "Pour demander la dose. En remplace le médicament : des comprimés, des pastilles.",
+        "de": "So fragst du nach der Dosis. En ersetzt das Medikament: des comprimés, des pastilles."
+      },
+      "example": {
+        "text": "Et ces comprimés, j’en prends combien par jour ?",
+        "translation": {
+          "en": "And these tablets, how many do I take a day?",
+          "de": "Und diese Tabletten, wie viele nehme ich pro Tag?"
+        }
+      }
+    },
+    {
+      "id": "vous-en-prenez",
+      "text": "Vous en prenez",
+      "openEnd": true,
+      "translations": { "en": ["You take (some of them)"], "de": ["Sie nehmen davon"] },
+      "explanation": {
+        "en": "The pharmacist gives the dose: a number follows, un for un comprimé, une for une pastille (vous).",
+        "fr": "Le pharmacien donne la dose : un nombre suit, un pour un comprimé, une pour une pastille (vous).",
+        "de": "Der Apotheker nennt die Dosis: Danach steht eine Zahl, un für un comprimé, une für une pastille (vous)."
+      },
+      "example": {
+        "text": "Vous en prenez un matin et soir.",
+        "translation": {
+          "en": "You take one in the morning and one in the evening.",
+          "de": "Sie nehmen morgens und abends eine."
+        }
+      }
+    },
+    {
+      "id": "si-ca-ne-va-pas-mieux",
+      "text": "Si ça ne va pas mieux",
+      "openEnd": true,
+      "translations": { "en": ["If it’s not getting better"], "de": ["Wenn es nicht besser wird"] },
+      "explanation": {
+        "en": "Introduces advice in case the medicine doesn’t help enough. Mieux is the comparative of bien.",
+        "fr": "Pour introduire un conseil si le médicament n’aide pas assez. Mieux est le comparatif de bien.",
+        "de": "Leitet einen Rat ein, falls das Medikament nicht genug hilft. Mieux ist der Komparativ von bien."
+      },
+      "example": {
+        "text": "Si ça ne va pas mieux jeudi, téléphonez au médecin.",
+        "translation": {
+          "en": "If it’s not getting better by Thursday, phone the doctor.",
+          "de": "Wenn es bis Donnerstag nicht besser wird, rufen Sie den Arzt an."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "mal-de-gorge",
+      "term": "mal de gorge",
+      "teachingForm": "un mal de gorge",
+      "translations": { "en": ["sore throat"], "de": ["Halsschmerzen"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un mal de gorge. You can also say j’ai mal à la gorge.",
+        "fr": "Nom masculin : un mal de gorge. On dit aussi j’ai mal à la gorge.",
+        "de": "Maskulines Nomen: un mal de gorge. Man sagt auch j’ai mal à la gorge."
+      },
+      "example": {
+        "text": "Ce sirop est bon pour le mal de gorge.",
+        "translation": {
+          "en": "This syrup is good for a sore throat.",
+          "de": "Dieser Sirup ist gut gegen Halsschmerzen."
+        }
+      }
+    },
+    {
+      "id": "toux",
+      "term": "toux",
+      "teachingForm": "une toux",
+      "translations": { "en": ["cough"], "de": ["Husten"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une toux. The verb is tousser.",
+        "fr": "Nom féminin : une toux. Le verbe est tousser.",
+        "de": "Feminines Nomen: une toux. Das Verb ist tousser."
+      },
+      "example": {
+        "text": "Elle a une toux sèche.",
+        "translation": { "en": "She has a dry cough.", "de": "Sie hat einen trockenen Husten." }
+      }
+    },
+    {
+      "id": "pastille",
+      "term": "pastille",
+      "teachingForm": "une pastille",
+      "translations": { "en": ["lozenge"], "de": ["Lutschtablette"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une pastille. You let it melt in your mouth.",
+        "fr": "Nom féminin : une pastille. On la laisse fondre dans la bouche.",
+        "de": "Feminines Nomen: une pastille. Man lässt sie im Mund zergehen."
+      },
+      "example": {
+        "text": "Je prends une pastille pour la gorge.",
+        "translation": {
+          "en": "I’m taking a throat lozenge.",
+          "de": "Ich nehme eine Lutschtablette für den Hals."
+        }
+      }
+    },
+    {
+      "id": "goutte",
+      "term": "goutte",
+      "teachingForm": "une goutte",
+      "translations": { "en": ["drop"], "de": ["Tropfen"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une goutte. Used for liquid medicine, for the eyes or the nose for example.",
+        "fr": "Nom féminin : une goutte. Pour un médicament liquide, par exemple pour les yeux ou le nez.",
+        "de": "Feminines Nomen: une goutte. Für flüssige Medikamente, zum Beispiel für Augen oder Nase."
+      },
+      "example": {
+        "text": "Mettez une goutte dans chaque œil.",
+        "translation": {
+          "en": "Put one drop in each eye.",
+          "de": "Geben Sie einen Tropfen in jedes Auge."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

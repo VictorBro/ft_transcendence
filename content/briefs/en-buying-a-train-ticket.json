@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 2,
+  "id": "en-buying-a-train-ticket",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Buying a train ticket",
+  "objective": {
+    "en": "Buy a train ticket at the station and ask about times, changes, journey time and platforms.",
+    "fr": "Acheter un billet de train à la gare et demander l’heure, les changements, la durée du trajet et le quai.",
+    "de": "Am Bahnhof eine Fahrkarte kaufen und nach Uhrzeit, Umsteigen, Fahrtdauer und Gleis fragen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:12:58.476Z",
+    "inputHashes": { "outline": "207c29355ef5b46aaee7f40f3701b7b319e935f6e3e91f78464462bad5f4acfd" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A passenger buys a ticket at a railway station; the ticket clerk answers her questions.",
+    "fr": "Une voyageuse achète un billet à la gare ; le guichetier répond à ses questions.",
+    "de": "Eine Reisende kauft am Bahnhof eine Fahrkarte; der Mitarbeiter am Schalter beantwortet ihre Fragen."
+  },
+  "coverageNotes": {
+    "en": "Buying the ticket (Single or return?, A return to …), times (When’s the next train?, How long does it take?), changes (Do I have to change?) and platforms (Which platform does it leave from?).",
+    "fr": "Acheter le billet (Single or return?, A return to …), les horaires (When’s the next train?, How long does it take?), les changements (Do I have to change?) et les quais (Which platform does it leave from?).",
+    "de": "Die Fahrkarte kaufen (Single or return?, A return to …), Zeiten (When’s the next train?, How long does it take?), Umsteigen (Do I have to change?) und Gleise (Which platform does it leave from?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Telling the time and saying prices.",
+      "fr": "Dire l’heure et les prix.",
+      "de": "Uhrzeiten und Preise nennen."
+    },
+    {
+      "en": "Have to and don’t have to.",
+      "fr": "Have to et don’t have to.",
+      "de": "Have to und don’t have to."
+    }
+  ],
+  "roles": [
+    {
+      "id": "clerk",
+      "label": "the ticket clerk",
+      "translation": { "fr": "le guichetier", "de": "der Mitarbeiter am Schalter" }
+    },
+    {
+      "id": "passenger",
+      "label": "the passenger",
+      "translation": { "fr": "la voyageuse", "de": "die Reisende" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "single-or-return",
+      "text": "Single or return?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Aller simple ou aller-retour ?"],
+        "de": ["Einfach oder hin und zurück?"]
+      },
+      "explanation": {
+        "en": "The clerk asks which ticket you want. A single is one way; a return is there and back.",
+        "fr": "Le guichetier demande quel billet tu veux. Single : l’aller seulement ; return : l’aller et le retour.",
+        "de": "Der Mitarbeiter fragt, welche Fahrkarte du möchtest. Single: nur hin; return: hin und zurück."
+      },
+      "example": {
+        "text": "A ticket to Oxford? Single or return?",
+        "translation": {
+          "fr": "Un billet pour Oxford ? Aller simple ou aller-retour ?",
+          "de": "Eine Fahrkarte nach Oxford? Einfach oder hin und zurück?"
+        }
+      }
+    },
+    {
+      "id": "a-return-to",
+      "text": "A return to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Un aller-retour pour"],
+        "de": ["Eine Rückfahrkarte nach", "Einmal hin und zurück nach"]
+      },
+      "explanation": {
+        "en": "A short way to ask for a ticket: A return to + the place + please. It is polite with please.",
+        "fr": "Une façon courte de demander un billet : A return to + la ville + please. Avec please, c’est poli.",
+        "de": "So bittest du kurz um eine Fahrkarte: A return to + Ort + please. Mit please ist es höflich."
+      },
+      "example": {
+        "text": "A return to York, please.",
+        "translation": {
+          "fr": "Un aller-retour pour York, s’il vous plaît.",
+          "de": "Eine Rückfahrkarte nach York, bitte."
+        }
+      }
+    },
+    {
+      "id": "whens-the-next-train",
+      "text": "When’s the next train?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Quand part le prochain train ?", "À quelle heure est le prochain train ?"],
+        "de": ["Wann fährt der nächste Zug?"]
+      },
+      "explanation": {
+        "en": "Asks for the time of the next train. When’s is short for When is. You can add to + the place.",
+        "fr": "Pour demander l’heure du prochain train. When’s est la forme courte de When is. Tu peux ajouter to + la ville.",
+        "de": "Fragt nach der Uhrzeit des nächsten Zuges. When’s ist die Kurzform von When is. Du kannst to + Ort ergänzen."
+      },
+      "example": {
+        "text": "When’s the next train to Bath?",
+        "translation": {
+          "fr": "Quand part le prochain train pour Bath ?",
+          "de": "Wann fährt der nächste Zug nach Bath?"
+        }
+      }
+    },
+    {
+      "id": "do-i-have-to-change",
+      "text": "Do I have to change?",
+      "openEnd": false,
+      "translations": { "fr": ["Est-ce que je dois changer ?"], "de": ["Muss ich umsteigen?"] },
+      "explanation": {
+        "en": "Asks if you need to take a second train. Here, change means change trains.",
+        "fr": "Pour demander s’il faut prendre un deuxième train. Ici, change veut dire changer de train.",
+        "de": "Fragt, ob du einen zweiten Zug nehmen musst. Change heißt hier umsteigen."
+      },
+      "example": {
+        "text": "Do I have to change, or is it a direct train?",
+        "translation": {
+          "fr": "Est-ce que je dois changer, ou est-ce que c’est un train direct ?",
+          "de": "Muss ich umsteigen, oder ist das ein direkter Zug?"
+        }
+      }
+    },
+    {
+      "id": "how-long-does-it-take",
+      "text": "How long does it take?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Combien de temps dure le trajet ?", "Combien de temps ça prend ?"],
+        "de": ["Wie lange dauert die Fahrt?", "Wie lange dauert es?"]
+      },
+      "explanation": {
+        "en": "Asks about the length of the journey in time. The answer often starts with It takes or About.",
+        "fr": "Pour demander la durée du trajet. La réponse commence souvent par It takes ou About.",
+        "de": "Fragt nach der Dauer der Fahrt. Die Antwort beginnt oft mit It takes oder About."
+      },
+      "example": {
+        "text": "How long does it take by train?",
+        "translation": {
+          "fr": "Combien de temps dure le trajet en train ?",
+          "de": "Wie lange dauert es mit dem Zug?"
+        }
+      }
+    },
+    {
+      "id": "which-platform",
+      "text": "Which platform does it leave from?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["De quel quai part-il ?"],
+        "de": ["Von welchem Gleis fährt er ab?"]
+      },
+      "explanation": {
+        "en": "Asks where to get on the train. It is the train; from stays at the end of the question.",
+        "fr": "Pour demander où prendre le train. It désigne le train ; from reste à la fin de la question.",
+        "de": "Fragt, wo du in den Zug einsteigst. It ist der Zug; from bleibt am Ende der Frage."
+      },
+      "example": {
+        "text": "And the London train? Which platform does it leave from?",
+        "translation": {
+          "fr": "Et le train de Londres ? De quel quai part-il ?",
+          "de": "Und der Zug nach London? Von welchem Gleis fährt er ab?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "ticket-office",
+      "term": "ticket office",
+      "teachingForm": "ticket office",
+      "translations": { "fr": ["guichet"], "de": ["Fahrkartenschalter"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The place in a station where a person sells you a ticket.",
+        "fr": "L’endroit de la gare où une personne te vend un billet.",
+        "de": "Der Ort im Bahnhof, an dem dir jemand eine Fahrkarte verkauft."
+      },
+      "example": {
+        "text": "The ticket office opens at seven.",
+        "translation": {
+          "fr": "Le guichet ouvre à sept heures.",
+          "de": "Der Fahrkartenschalter öffnet um sieben Uhr."
+        }
+      }
+    },
+    {
+      "id": "railcard",
+      "term": "railcard",
+      "teachingForm": "railcard",
+      "translations": {
+        "fr": ["carte de réduction pour le train"],
+        "de": ["Ermäßigungskarte für die Bahn"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A card that makes many train tickets cheaper in Britain.",
+        "fr": "Une carte qui rend beaucoup de billets de train moins chers en Grande-Bretagne.",
+        "de": "Eine Karte, mit der viele Fahrkarten in Großbritannien billiger sind."
+      },
+      "example": {
+        "text": "I’ve got a railcard, so my ticket is cheaper.",
+        "translation": {
+          "fr": "J’ai une carte de réduction, donc mon billet est moins cher.",
+          "de": "Ich habe eine Ermäßigungskarte, also ist meine Fahrkarte billiger."
+        }
+      }
+    },
+    {
+      "id": "direct-train",
+      "term": "direct train",
+      "teachingForm": "direct train",
+      "translations": { "fr": ["train direct"], "de": ["direkter Zug"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A train that takes you to your station without a change.",
+        "fr": "Un train qui t’emmène à ta gare sans changement.",
+        "de": "Ein Zug, der dich ohne Umsteigen an dein Ziel bringt."
+      },
+      "example": {
+        "text": "There’s a direct train to London at nine.",
+        "translation": {
+          "fr": "Il y a un train direct pour Londres à neuf heures.",
+          "de": "Um neun Uhr gibt es einen direkten Zug nach London."
+        }
+      }
+    },
+    {
+      "id": "window-seat",
+      "term": "window seat",
+      "teachingForm": "window seat",
+      "translations": { "fr": ["place côté fenêtre"], "de": ["Fensterplatz"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A seat next to the window.",
+        "fr": "Une place à côté de la fenêtre.",
+        "de": "Ein Platz am Fenster."
+      },
+      "example": {
+        "text": "I’d like a window seat, please.",
+        "translation": {
+          "fr": "Je voudrais une place côté fenêtre, s’il vous plaît.",
+          "de": "Ich hätte gern einen Fensterplatz, bitte."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

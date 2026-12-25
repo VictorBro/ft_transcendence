@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-public-signs",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading signs in public places",
+  "objective": {
+    "en": "Read short signs in a station and a shop to know where to go, how to open the door, what is closed and what is not allowed.",
+    "fr": "Lire de courts panneaux dans une gare et un magasin pour savoir où aller, comment ouvrir la porte, ce qui est fermé et ce qui est interdit.",
+    "de": "Kurze Schilder in einem Bahnhof und einem Geschäft lesen und verstehen, wohin man geht, wie die Tür aufgeht, was geschlossen und was verboten ist."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:07:13.132Z",
+    "inputHashes": {
+      "outline": "470fcdd0276382c286bbabab4e4d93ffb4caf4bf805995fa7734f94347974643",
+      "brief": "92d4772076508f77018d456573a0016b4301485182ac7f20016d4dc5a51f98e6"
+    }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "sign",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Millbrook Station",
+      "meta": [],
+      "paragraphs": [
+        "Way in\nPush",
+        "Tickets\nOpen every day, 6 am to 10 pm",
+        "No smoking in the station",
+        "Toilets\nDownstairs, next to the café",
+        "Lift to platforms 2 and 3\nNo bikes in the lift",
+        "Station Café\nClosed on Sundays",
+        "Way out to Park Street\nPull"
+      ],
+      "highlights": [
+        { "keywordId": "push", "text": "Push" },
+        { "keywordId": "no-smoking", "text": "No smoking" },
+        { "keywordId": "lift", "text": "Lift" },
+        { "keywordId": "closed", "text": "Closed" },
+        { "keywordId": "way-out", "text": "Way out" },
+        { "keywordId": "pull", "text": "Pull" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Green’s Bookshop",
+      "meta": [],
+      "paragraphs": [
+        "Way in\nPull",
+        "Lift closed today\nPlease use the stairs",
+        "Toilets on floor 2, next to the children’s books",
+        "No food or drink in the shop",
+        "Way out\nPush"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["way-out", "push", "pull", "lift", "closed", "no-smoking"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["way-out", "push", "pull", "lift", "closed", "no-smoking"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 40
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "What are these texts?",
+              "options": [
+                { "optionId": "o1", "text": "Messages from a friend" },
+                { "optionId": "o2", "text": "Signs in a station" },
+                { "optionId": "o3", "text": "A menu in a café" },
+                { "optionId": "o4", "text": "A page from a book" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The texts are very short: “Way in”, “Push”, “Toilets”. They are signs, and the title is “Millbrook Station”.",
+                "fr": "Les textes sont très courts : « Way in », « Push », « Toilets ». Ce sont des panneaux, et le titre est « Millbrook Station ».",
+                "de": "Die Texte sind sehr kurz: „Way in“, „Push“, „Toilets“. Es sind Schilder, und der Titel ist „Millbrook Station“."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-door",
+              "question": "You are in the street, at the way in. What do you do?",
+              "options": [
+                { "optionId": "o1", "text": "Pull the door" },
+                { "optionId": "o2", "text": "Take the lift" },
+                { "optionId": "o3", "text": "Push the door" },
+                { "optionId": "o4", "text": "Go downstairs" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The sign says “Way in – Push”. “Pull” is on the door at the way out.",
+                "fr": "Le panneau dit « Way in – Push ». « Pull » est sur la porte de la sortie.",
+                "de": "Auf dem Schild steht „Way in – Push“. „Pull“ steht an der Tür am Ausgang."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-lift",
+              "question": "Where does the lift go?",
+              "options": [
+                { "optionId": "o1", "text": "To platforms 2 and 3" },
+                { "optionId": "o2", "text": "To the café" },
+                { "optionId": "o3", "text": "To the toilets" },
+                { "optionId": "o4", "text": "To Park Street" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The sign says “Lift to platforms 2 and 3”. For Park Street, follow “Way out”.",
+                "fr": "Le panneau dit « Lift to platforms 2 and 3 ». Pour Park Street, suis « Way out ».",
+                "de": "Auf dem Schild steht „Lift to platforms 2 and 3“. Zur Park Street folgst du „Way out“."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-rule",
+              "question": "What is not OK in the station?",
+              "options": [
+                { "optionId": "o1", "text": "Coffee" },
+                { "optionId": "o2", "text": "Dogs" },
+                { "optionId": "o3", "text": "Phones" },
+                { "optionId": "o4", "text": "Cigarettes" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "“No smoking in the station” means no cigarettes. The signs say nothing against coffee, dogs or phones.",
+                "fr": "« No smoking in the station » veut dire : pas de cigarettes. Les panneaux n’interdisent ni le café, ni les chiens, ni les téléphones.",
+                "de": "„No smoking in the station“ bedeutet: keine Zigaretten. Kaffee, Hunde und Handys verbieten die Schilder nicht."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-cafe",
+              "statement": "The Station Café is open on Sundays.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the sign says “Closed on Sundays”. It is the ticket sign that says “Open every day”.",
+                "fr": "Faux : le panneau dit « Closed on Sundays ». C’est le panneau des billets qui dit « Open every day ».",
+                "de": "Falsch: Auf dem Schild steht „Closed on Sundays“. „Open every day“ steht auf dem Schild für die Fahrkarten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What do the signs tell you? Put the information in order, from the first sign to the last.",
+            "fr": "Que disent les panneaux ? Remets les informations dans l’ordre, du premier panneau au dernier.",
+            "de": "Was sagen die Schilder? Bring die Informationen in die Reihenfolge, vom ersten Schild bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Where the toilets are" },
+                { "pieceId": "p5", "text": "The door to Park Street" },
+                { "pieceId": "p1", "text": "The door into the station" },
+                { "pieceId": "p4", "text": "The lift to the trains" },
+                { "pieceId": "p2", "text": "When you can buy a ticket" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The signs go from “Way in” to “Tickets”, “Toilets”, “Lift to platforms 2 and 3” and, at the end, “Way out to Park Street”.",
+                "fr": "Les panneaux vont de « Way in » à « Tickets », « Toilets », « Lift to platforms 2 and 3 » et, à la fin, « Way out to Park Street ».",
+                "de": "Die Schilder gehen von „Way in“ über „Tickets“, „Toilets“ und „Lift to platforms 2 and 3“ bis zu „Way out to Park Street“ am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 125,
+          "timeLimitS": 190,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-in",
+              "question": "How do you open the door to go into the bookshop?",
+              "options": [
+                { "optionId": "o1", "text": "You push it." },
+                { "optionId": "o2", "text": "You pull it." },
+                { "optionId": "o3", "text": "You use a key." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The sign says “Way in – Pull”. You push the door at the way out.",
+                "fr": "Le panneau dit « Way in – Pull ». On pousse la porte à la sortie.",
+                "de": "Auf dem Schild steht „Way in – Pull“. Am Ausgang drückt man die Tür."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-stairs",
+              "question": "You want to go up to floor 2 today. What do you do?",
+              "options": [
+                { "optionId": "o1", "text": "Take the lift" },
+                { "optionId": "o2", "text": "Follow the way out sign" },
+                { "optionId": "o3", "text": "Use the stairs" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "“Lift closed today. Please use the stairs.” The way out takes you to the street.",
+                "fr": "« Lift closed today. Please use the stairs. » La sortie mène à la rue.",
+                "de": "„Lift closed today. Please use the stairs.“ Der Ausgang führt auf die Straße."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-toilets",
+              "question": "What is next to the toilets?",
+              "options": [
+                { "optionId": "o1", "text": "The children’s books" },
+                { "optionId": "o2", "text": "The way in" },
+                { "optionId": "o3", "text": "The café" },
+                { "optionId": "o4", "text": "The way out" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The sign says “Toilets on floor 2, next to the children’s books”.",
+                "fr": "Le panneau dit « Toilets on floor 2, next to the children’s books ».",
+                "de": "Auf dem Schild steht „Toilets on floor 2, next to the children’s books“."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-food",
+              "statement": "It is OK to eat a sandwich in the bookshop.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: “No food or drink in the shop” means you do not eat or drink there.",
+                "fr": "Faux : « No food or drink in the shop » veut dire qu’il est interdit d’y manger et d’y boire.",
+                "de": "Falsch: „No food or drink in the shop“ bedeutet, dass Essen und Trinken dort verboten sind."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-out",
+              "statement": "You push the door to leave the bookshop.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the sign says “Way out – Push”.",
+                "fr": "Vrai : le panneau dit « Way out – Push ».",
+                "de": "Richtig: Auf dem Schild steht „Way out – Push“."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

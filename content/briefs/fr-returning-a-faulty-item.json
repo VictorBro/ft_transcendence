@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-returning-a-faulty-item",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Rapporter un article au magasin",
+  "objective": {
+    "en": "Return a faulty item to a shop, explain what is wrong and ask for an exchange or a refund.",
+    "fr": "Rapporter un article défectueux au magasin, expliquer ce qui ne va pas et demander un échange ou un remboursement.",
+    "de": "Einen defekten Artikel ins Geschäft zurückbringen, das Problem erklären und um Umtausch oder Erstattung bitten."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:39:37.871Z",
+    "inputHashes": { "outline": "f1678a3fe42cc512fa2c49d514ec3de6ac3c3eb109c74751da217e4bd11fdd82" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer brings a faulty item back to the shop; the shop assistant helps her.",
+    "fr": "Une cliente rapporte un article défectueux au magasin ; le vendeur l’aide.",
+    "de": "Eine Kundin bringt einen defekten Artikel ins Geschäft zurück; der Verkäufer hilft ihr."
+  },
+  "coverageNotes": {
+    "en": "Returning an item (Je voudrais rapporter), explaining the fault (Il ne marche plus, Il manque), the shop assistant’s questions (Quel est le problème ?, Vous avez le ticket de caisse ?), asking for an exchange (Je peux l’échanger ?) or a refund (Vous pouvez me rembourser ?).",
+    "fr": "Rapporter un article (Je voudrais rapporter), expliquer le défaut (Il ne marche plus, Il manque), les questions du vendeur (Quel est le problème ?, Vous avez le ticket de caisse ?), demander un échange (Je peux l’échanger ?) ou un remboursement (Vous pouvez me rembourser ?).",
+    "de": "Einen Artikel zurückbringen (Je voudrais rapporter), den Mangel erklären (Il ne marche plus, Il manque), die Fragen des Verkäufers (Quel est le problème ?, Vous avez le ticket de caisse ?), um Umtausch (Je peux l’échanger ?) oder Erstattung (Vous pouvez me rembourser ?) bitten."
+  },
+  "prerequisites": [
+    {
+      "en": "The negation ne… plus",
+      "fr": "La négation ne… plus",
+      "de": "Die Verneinung ne… plus"
+    },
+    {
+      "en": "The object pronouns le, la, l’",
+      "fr": "Les pronoms compléments le, la, l’",
+      "de": "Die Objektpronomen le, la, l’"
+    }
+  ],
+  "roles": [
+    {
+      "id": "vendeur",
+      "label": "le vendeur",
+      "translation": { "en": "the shop assistant", "de": "der Verkäufer" }
+    },
+    {
+      "id": "cliente",
+      "label": "la cliente",
+      "translation": { "en": "the customer", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "je-voudrais-rapporter",
+      "text": "Je voudrais rapporter",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like to return"],
+        "de": ["Ich möchte … zurückgeben", "Ich möchte … zurückbringen"]
+      },
+      "explanation": {
+        "en": "The polite way to start: Je voudrais rapporter + the item you bring back.",
+        "fr": "La façon polie de commencer : Je voudrais rapporter + l’article que tu rends.",
+        "de": "Der höfliche Einstieg: Je voudrais rapporter + der Artikel, den du zurückbringst."
+      },
+      "example": {
+        "text": "Bonjour, je voudrais rapporter ce grille-pain.",
+        "translation": {
+          "en": "Hello, I would like to return this toaster.",
+          "de": "Guten Tag, ich möchte diesen Toaster zurückgeben."
+        }
+      }
+    },
+    {
+      "id": "quel-est-le-probleme",
+      "text": "Quel est le problème ?",
+      "openEnd": false,
+      "translations": { "en": ["What is the problem?"], "de": ["Was ist das Problem?"] },
+      "explanation": {
+        "en": "The shop assistant asks what is wrong. Problème is masculine, so: quel.",
+        "fr": "Le vendeur demande ce qui ne va pas. Problème est masculin, donc : quel.",
+        "de": "Der Verkäufer fragt, was nicht stimmt. Problème ist maskulin, deshalb: quel."
+      },
+      "example": {
+        "text": "Vous voulez rapporter ce réveil ? Quel est le problème ?",
+        "translation": {
+          "en": "You want to return this alarm clock? What is the problem?",
+          "de": "Sie möchten diesen Wecker zurückgeben? Was ist das Problem?"
+        }
+      }
+    },
+    {
+      "id": "il-ne-marche-plus",
+      "text": "Il ne marche plus.",
+      "openEnd": false,
+      "translations": {
+        "en": ["It doesn’t work any more."],
+        "de": ["Er funktioniert nicht mehr.", "Es funktioniert nicht mehr."]
+      },
+      "explanation": {
+        "en": "Says that a device has stopped working. For a feminine noun, say elle: Elle ne marche plus.",
+        "fr": "Pour dire qu’un appareil est en panne. Avec un nom féminin, dis elle : Elle ne marche plus.",
+        "de": "Sagt, dass ein Gerät kaputt ist. Bei einem femininen Nomen sagst du elle: Elle ne marche plus."
+      },
+      "example": {
+        "text": "J’ai acheté ce réveil hier. Il ne marche plus.",
+        "translation": {
+          "en": "I bought this alarm clock yesterday. It doesn’t work any more.",
+          "de": "Ich habe diesen Wecker gestern gekauft. Er funktioniert nicht mehr."
+        }
+      }
+    },
+    {
+      "id": "il-manque",
+      "text": "Il manque",
+      "openEnd": true,
+      "translations": { "en": ["… is missing"], "de": ["Es fehlt"] },
+      "explanation": {
+        "en": "Il manque + what is not there. Here il is impersonal: the verb stays singular, even before a plural.",
+        "fr": "Il manque + ce qui n’est pas là. Ici, il est impersonnel : le verbe reste au singulier, même devant un pluriel.",
+        "de": "Il manque + das, was fehlt. Il ist hier unpersönlich: Das Verb bleibt im Singular, auch vor einem Plural."
+      },
+      "example": {
+        "text": "Il manque un bouton sur cette chemise.",
+        "translation": {
+          "en": "A button is missing on this shirt.",
+          "de": "An diesem Hemd fehlt ein Knopf."
+        }
+      }
+    },
+    {
+      "id": "vous-avez-le-ticket",
+      "text": "Vous avez le ticket de caisse ?",
+      "openEnd": false,
+      "translations": { "en": ["Do you have the receipt?"], "de": ["Haben Sie den Kassenbon?"] },
+      "explanation": {
+        "en": "The shop assistant asks for proof of purchase, politely (vous).",
+        "fr": "Le vendeur demande la preuve d’achat, poliment (vous).",
+        "de": "Der Verkäufer fragt höflich nach dem Kaufbeleg (vous)."
+      },
+      "example": {
+        "text": "Pour un échange, vous avez le ticket de caisse ?",
+        "translation": {
+          "en": "For an exchange, do you have the receipt?",
+          "de": "Haben Sie für einen Umtausch den Kassenbon?"
+        }
+      }
+    },
+    {
+      "id": "je-peux-lechanger",
+      "text": "Je peux l’échanger ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can I exchange it?"],
+        "de": ["Kann ich ihn umtauschen?", "Kann ich es umtauschen?", "Kann ich sie umtauschen?"]
+      },
+      "explanation": {
+        "en": "Asks to swap the item for another one. L’ replaces the item, masculine or feminine.",
+        "fr": "Pour demander un autre article à la place. L’ remplace l’article, masculin ou féminin.",
+        "de": "Bittet um einen anderen Artikel als Ersatz. L’ steht für den Artikel, maskulin oder feminin."
+      },
+      "example": {
+        "text": "Ce pull est trop petit. Je peux l’échanger ?",
+        "translation": {
+          "en": "This jumper is too small. Can I exchange it?",
+          "de": "Dieser Pullover ist zu klein. Kann ich ihn umtauschen?"
+        }
+      }
+    },
+    {
+      "id": "vous-pouvez-me-rembourser",
+      "text": "Vous pouvez me rembourser ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can you give me a refund?", "Can you refund me?"],
+        "de": ["Können Sie mir das Geld zurückgeben?", "Können Sie mir das Geld erstatten?"]
+      },
+      "explanation": {
+        "en": "Asks for your money back, politely (vous). Me stands before the infinitive.",
+        "fr": "Pour demander ton argent, poliment (vous). Me se place devant l’infinitif.",
+        "de": "Bittet höflich um das Geld (vous). Me steht vor dem Infinitiv."
+      },
+      "example": {
+        "text": "Je ne veux pas d’autre modèle. Vous pouvez me rembourser ?",
+        "translation": {
+          "en": "I don’t want another model. Can you give me a refund?",
+          "de": "Ich möchte kein anderes Modell. Können Sie mir das Geld zurückgeben?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "ticket-de-caisse",
+      "term": "ticket de caisse",
+      "teachingForm": "un ticket de caisse",
+      "translations": { "en": ["receipt", "till receipt"], "de": ["Kassenbon", "Kassenzettel"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un ticket de caisse. The paper you get when you pay in a shop.",
+        "fr": "Nom masculin : un ticket de caisse. Le papier qu’on te donne quand tu paies au magasin.",
+        "de": "Maskulines Nomen: un ticket de caisse. Der Zettel, den du beim Bezahlen im Geschäft bekommst."
+      },
+      "example": {
+        "text": "J’ai gardé le ticket de caisse.",
+        "translation": { "en": "I kept the receipt.", "de": "Ich habe den Kassenbon aufgehoben." }
+      }
+    },
+    {
+      "id": "defaut",
+      "term": "défaut",
+      "teachingForm": "un défaut",
+      "translations": { "en": ["fault", "defect"], "de": ["Mangel", "Fehler"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un défaut. Something wrong with a product.",
+        "fr": "Nom masculin : un défaut. Quelque chose qui ne va pas sur un produit.",
+        "de": "Maskulines Nomen: un défaut. Etwas, das an einem Produkt nicht stimmt."
+      },
+      "example": {
+        "text": "Ce sac a un défaut.",
+        "translation": { "en": "This bag has a fault.", "de": "Diese Tasche hat einen Mangel." }
+      }
+    },
+    {
+      "id": "rayure",
+      "term": "rayure",
+      "teachingForm": "une rayure",
+      "translations": { "en": ["scratch"], "de": ["Kratzer"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une rayure. A mark on a screen or another surface.",
+        "fr": "Nom féminin : une rayure. Une marque sur un écran ou une autre surface.",
+        "de": "Feminines Nomen: une rayure. Eine Spur auf einem Bildschirm oder einer anderen Oberfläche."
+      },
+      "example": {
+        "text": "Il y a une rayure sur l’écran.",
+        "translation": {
+          "en": "There is a scratch on the screen.",
+          "de": "Auf dem Bildschirm ist ein Kratzer."
+        }
+      }
+    },
+    {
+      "id": "garantie",
+      "term": "garantie",
+      "teachingForm": "une garantie",
+      "translations": { "en": ["guarantee", "warranty"], "de": ["Garantie"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une garantie. An item can be sous garantie (under guarantee).",
+        "fr": "Nom féminin : une garantie. Un article peut être sous garantie.",
+        "de": "Feminines Nomen: une garantie. Ein Artikel kann sous garantie sein (Garantie haben)."
+      },
+      "example": {
+        "text": "La garantie dure deux ans.",
+        "translation": {
+          "en": "The guarantee lasts two years.",
+          "de": "Die Garantie gilt zwei Jahre."
+        }
+      }
+    },
+    {
+      "id": "remboursement",
+      "term": "remboursement",
+      "teachingForm": "un remboursement",
+      "translations": { "en": ["refund"], "de": ["Rückerstattung", "Erstattung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un remboursement. It comes from the verb rembourser.",
+        "fr": "Nom masculin : un remboursement. Il vient du verbe rembourser.",
+        "de": "Maskulines Nomen: un remboursement. Es kommt vom Verb rembourser."
+      },
+      "example": {
+        "text": "Je voudrais un remboursement, s’il vous plaît.",
+        "translation": {
+          "en": "I would like a refund, please.",
+          "de": "Ich hätte gern eine Rückerstattung, bitte."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

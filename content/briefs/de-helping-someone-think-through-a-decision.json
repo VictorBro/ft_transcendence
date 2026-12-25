@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "id": "de-helping-someone-think-through-a-decision",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Jemandem helfen, eine Entscheidung zu durchdenken",
+  "objective": {
+    "en": "Support someone through a hard decision about care or treatment with open questions, without steering them.",
+    "fr": "Accompagner quelqu’un dans une décision difficile de soins ou de traitement par des questions ouvertes, sans l’orienter.",
+    "de": "Jemanden mit offenen Fragen durch eine schwere Entscheidung über Pflege oder Behandlung begleiten, ohne ihn zu lenken."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:55:51.520Z",
+    "inputHashes": { "outline": "f4fa7a27b260439449176d540976414089a197d5220759694c5dbe536c93cbec" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A son has to decide how his seriously ill mother will be cared for; a close friend helps him think it through.",
+    "fr": "Un fils doit décider de la prise en charge de sa mère gravement malade ; une amie proche l’aide à y réfléchir.",
+    "de": "Ein Sohn muss entscheiden, wie seine schwer kranke Mutter versorgt wird; eine enge Freundin hilft ihm beim Nachdenken."
+  },
+  "coverageNotes": {
+    "en": "Weighing both sides (Was spricht für dich dafür, was dagegen?), looking ahead (Wie würdest du dich in einem Jahr damit fühlen?, Angenommen), finding the main worry, naming conditions, reflecting back what was said, and leaving the other person free and unhurried.",
+    "fr": "Peser les deux côtés (Was spricht für dich dafür, was dagegen?), se projeter (Wie würdest du dich in einem Jahr damit fühlen?, Angenommen), trouver l’inquiétude principale, nommer des conditions, reformuler ce qui a été dit, laisser l’autre libre et sans pression.",
+    "de": "Beide Seiten abwägen (Was spricht für dich dafür, was dagegen?), vorausdenken (Wie würdest du dich in einem Jahr damit fühlen?, Angenommen), die größte Sorge finden, Bedingungen benennen, Gehörtes spiegeln und dem anderen Freiheit und Zeit lassen."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "freundin",
+      "label": "die Freundin",
+      "translation": { "en": "the friend", "fr": "l’amie" }
+    },
+    { "id": "sohn", "label": "der Sohn", "translation": { "en": "the son", "fr": "le fils" } }
+  ],
+  "expressions": [
+    {
+      "id": "dafuer-dagegen",
+      "text": "Was spricht für dich dafür, was dagegen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What speaks for it in your view, and what against?"],
+        "fr": ["Qu’est-ce qui, pour toi, plaide pour, et qu’est-ce qui plaide contre ?"]
+      },
+      "explanation": {
+        "en": "Opens up both sides equally. Für dich makes clear that the other person’s own view counts. Informal (du).",
+        "fr": "Ouvre les deux côtés à égalité. Für dich montre que c’est le point de vue de l’autre qui compte. Informel (du).",
+        "de": "Öffnet beide Seiten gleichermaßen. Für dich zeigt, dass die Sicht des anderen zählt. Informell (du)."
+      },
+      "example": {
+        "text": "Du könntest ihn zu Hause pflegen. Was spricht für dich dafür, was dagegen?",
+        "translation": {
+          "en": "You could care for him at home. What speaks for it in your view, and what against?",
+          "fr": "Tu pourrais t’occuper de lui à la maison. Qu’est-ce qui, pour toi, plaide pour, et qu’est-ce qui plaide contre ?"
+        }
+      }
+    },
+    {
+      "id": "in-einem-jahr",
+      "text": "Wie würdest du dich in einem Jahr damit fühlen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How would you feel about it a year from now?"],
+        "fr": ["Comment te sentirais-tu par rapport à cela dans un an ?"]
+      },
+      "explanation": {
+        "en": "Invites the other person to look back from the future. The Konjunktiv II keeps the question hypothetical. Informal (du).",
+        "fr": "Invite l’autre à se projeter dans l’avenir. Le Konjunktiv II garde la question hypothétique. Informel (du).",
+        "de": "Lädt dazu ein, sich in die Zukunft zu versetzen. Der Konjunktiv II hält die Frage hypothetisch. Informell (du)."
+      },
+      "example": {
+        "text": "Stell dir vor, du sagst Nein. Wie würdest du dich in einem Jahr damit fühlen?",
+        "translation": {
+          "en": "Imagine you say no. How would you feel about it a year from now?",
+          "fr": "Imagine que tu dises non. Comment te sentirais-tu par rapport à cela dans un an ?"
+        }
+      }
+    },
+    {
+      "id": "angenommen",
+      "text": "Angenommen",
+      "openEnd": true,
+      "translations": { "en": ["Suppose", "Supposing"], "fr": ["Supposons que", "Admettons que"] },
+      "explanation": {
+        "en": "Introduces a scenario to think through without claiming that it will happen. A comma follows. Neutral in tone.",
+        "fr": "Introduit un scénario à examiner sans affirmer qu’il se produira. Une virgule suit. Registre neutre.",
+        "de": "Leitet ein Szenario zum Durchspielen ein, ohne zu behaupten, dass es eintritt. Danach steht ein Komma. Neutral im Ton."
+      },
+      "example": {
+        "text": "Angenommen, die Behandlung schlägt an: Wie ginge es dann weiter?",
+        "translation": {
+          "en": "Suppose the treatment works: what would happen next?",
+          "fr": "Supposons que le traitement fasse effet : quelle serait la suite ?"
+        }
+      }
+    },
+    {
+      "id": "zu-denken",
+      "text": "Was gibt dir am meisten zu denken?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What gives you the most pause?", "What worries you most?"],
+        "fr": ["Qu’est-ce qui te préoccupe le plus ?"]
+      },
+      "explanation": {
+        "en": "Helps to find the main concern among many. Jemandem zu denken geben means to make someone thoughtful or uneasy. Informal (du).",
+        "fr": "Aide à trouver l’inquiétude principale parmi d’autres. Jemandem zu denken geben : rendre quelqu’un songeur ou inquiet. Informel (du).",
+        "de": "Hilft, unter vielen Sorgen die wichtigste zu finden. Jemandem zu denken geben heißt: jemanden nachdenklich oder besorgt machen. Informell (du)."
+      },
+      "example": {
+        "text": "Von allem, was der Arzt gesagt hat: Was gibt dir am meisten zu denken?",
+        "translation": {
+          "en": "Of everything the doctor said, what gives you the most pause?",
+          "fr": "De tout ce que le médecin a dit, qu’est-ce qui te préoccupe le plus ?"
+        }
+      }
+    },
+    {
+      "id": "nicht-draengen",
+      "text": "Ich will dich zu nichts drängen",
+      "openEnd": false,
+      "translations": {
+        "en": ["I don’t want to push you into anything"],
+        "fr": ["Je ne veux te pousser à rien"]
+      },
+      "explanation": {
+        "en": "Makes clear that the decision stays with the other person. Jemanden zu etwas drängen: to push someone into something. Informal (du).",
+        "fr": "Montre clairement que la décision appartient à l’autre. Jemanden zu etwas drängen : pousser quelqu’un à quelque chose. Informel (du).",
+        "de": "Macht klar, dass die Entscheidung beim anderen bleibt. Die Wendung lautet: jemanden zu etwas drängen. Informell (du)."
+      },
+      "example": {
+        "text": "Ich will dich zu nichts drängen, ich höre dir einfach zu.",
+        "translation": {
+          "en": "I don’t want to push you into anything; I’m simply listening.",
+          "fr": "Je ne veux te pousser à rien, je t’écoute, tout simplement."
+        }
+      }
+    },
+    {
+      "id": "heraushoeren",
+      "text": "Ich höre da heraus",
+      "openEnd": true,
+      "translations": {
+        "en": ["What I’m hearing is"],
+        "fr": ["Ce que j’entends dans tes paroles, c’est"]
+      },
+      "explanation": {
+        "en": "Reflects back something said between the lines, usually with a dass clause. It offers a reading that the other person can correct.",
+        "fr": "Renvoie à l’autre ce qu’il dit entre les lignes, le plus souvent avec dass. C’est une interprétation qu’il peut corriger.",
+        "de": "Spiegelt, was zwischen den Zeilen steht, meist mit einem dass-Satz. Es ist eine Deutung, die der andere korrigieren kann."
+      },
+      "example": {
+        "text": "Ich höre da heraus, dass du dich schon fast entschieden hast.",
+        "translation": {
+          "en": "What I’m hearing is that you have almost made up your mind.",
+          "fr": "Ce que j’entends dans tes paroles, c’est que tu t’es déjà presque décidé."
+        }
+      }
+    },
+    {
+      "id": "gegeben-sein",
+      "text": "Was müsste gegeben sein",
+      "openEnd": true,
+      "translations": {
+        "en": ["What would have to be in place"],
+        "fr": ["Quelles conditions faudrait-il réunir"]
+      },
+      "explanation": {
+        "en": "Asks about the conditions for a solution, usually followed by damit. It turns a flat no into something to explore. Slightly formal in style.",
+        "fr": "Interroge sur les conditions d’une solution, le plus souvent suivi de damit. Un non catégorique devient une piste à explorer. Style un peu soutenu.",
+        "de": "Fragt nach den Bedingungen für eine Lösung, meist mit damit fortgesetzt. So wird aus einem Nein etwas, worüber man nachdenken kann. Leicht gehoben."
+      },
+      "example": {
+        "text": "Was müsste gegeben sein, damit du dich mit dieser Lösung wohlfühlst?",
+        "translation": {
+          "en": "What would have to be in place for you to feel comfortable with this solution?",
+          "fr": "Quelles conditions faudrait-il réunir pour que tu te sentes à l’aise avec cette solution ?"
+        }
+      }
+    },
+    {
+      "id": "sacken-lassen",
+      "text": "Lass das ruhig erst einmal sacken",
+      "openEnd": false,
+      "translations": {
+        "en": ["Feel free to let that sink in first"],
+        "fr": ["Prends d’abord le temps de digérer tout ça"]
+      },
+      "explanation": {
+        "en": "Takes the pressure off after a lot of news. Etwas sacken lassen is colloquial; ruhig makes the request encouraging. Informal (du).",
+        "fr": "Enlève la pression après beaucoup d’informations. Etwas sacken lassen est familier ; ruhig rend l’invitation encourageante. Informel (du).",
+        "de": "Nimmt nach vielen Neuigkeiten den Druck heraus. Etwas sacken lassen ist umgangssprachlich; ruhig macht die Aufforderung ermutigend. Informell (du)."
+      },
+      "example": {
+        "text": "Das war ein langes Gespräch. Lass das ruhig erst einmal sacken.",
+        "translation": {
+          "en": "That was a long conversation. Feel free to let that sink in first.",
+          "fr": "C’était une longue conversation. Prends d’abord le temps de digérer tout ça."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "zwiespalt",
+      "term": "Zwiespalt",
+      "teachingForm": "der Zwiespalt",
+      "translations": { "en": ["inner conflict"], "fr": ["conflit intérieur"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: being torn between two feelings or duties. Common: in einem Zwiespalt stecken.",
+        "fr": "Nom masculin : le fait d’être partagé entre deux sentiments ou devoirs. Courant : in einem Zwiespalt stecken.",
+        "de": "Maskulines Nomen: das Hin-und-her-gerissen-Sein zwischen zwei Gefühlen oder Pflichten. Häufig: in einem Zwiespalt stecken."
+      },
+      "example": {
+        "text": "Er steckt in einem Zwiespalt zwischen Beruf und Pflege.",
+        "translation": {
+          "en": "He is caught in an inner conflict between his job and caring for a relative.",
+          "fr": "Il est pris dans un conflit intérieur entre son travail et les soins à un proche."
+        }
+      }
+    },
+    {
+      "id": "tragweite",
+      "term": "Tragweite",
+      "teachingForm": "die Tragweite",
+      "translations": { "en": ["far-reaching significance"], "fr": ["portée"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: how far the consequences of a decision reach. Common: von großer Tragweite.",
+        "fr": "Nom féminin : l’étendue des conséquences d’une décision. Courant : von großer Tragweite.",
+        "de": "Feminines Nomen: wie weit die Folgen einer Entscheidung reichen. Häufig: von großer Tragweite."
+      },
+      "example": {
+        "text": "Über die Tragweite dieses Schritts war sie sich im Klaren.",
+        "translation": {
+          "en": "She was aware of the far-reaching significance of this step.",
+          "fr": "Elle était consciente de la portée de cette démarche."
+        }
+      }
+    },
+    {
+      "id": "bedenkzeit",
+      "term": "Bedenkzeit",
+      "teachingForm": "die Bedenkzeit",
+      "translations": { "en": ["time to think it over"], "fr": ["délai de réflexion"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the time you are given before you must decide. Common: um Bedenkzeit bitten.",
+        "fr": "Nom féminin : le temps accordé avant de devoir décider. Courant : um Bedenkzeit bitten.",
+        "de": "Feminines Nomen: die Zeit, die man vor einer Entscheidung bekommt. Häufig: um Bedenkzeit bitten."
+      },
+      "example": {
+        "text": "Die Klinik räumt uns drei Tage Bedenkzeit ein.",
+        "translation": {
+          "en": "The hospital is giving us three days to think it over.",
+          "fr": "La clinique nous accorde un délai de réflexion de trois jours."
+        }
+      }
+    },
+    {
+      "id": "pflichtgefuehl",
+      "term": "Pflichtgefühl",
+      "teachingForm": "das Pflichtgefühl",
+      "translations": { "en": ["sense of duty"], "fr": ["sens du devoir"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Gefühl. Common: etwas aus Pflichtgefühl tun.",
+        "fr": "Nom neutre, comme das Gefühl. Courant : etwas aus Pflichtgefühl tun.",
+        "de": "Neutrales Nomen, wie das Gefühl. Häufig: etwas aus Pflichtgefühl tun."
+      },
+      "example": {
+        "text": "Aus reinem Pflichtgefühl sollte niemand pflegen.",
+        "translation": {
+          "en": "Nobody should be a carer purely out of a sense of duty.",
+          "fr": "Personne ne devrait s’occuper d’un proche par pur sens du devoir."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

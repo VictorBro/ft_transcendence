@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-talking-about-likes",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Dire ce qu’on aime",
+  "objective": {
+    "en": "Say what you like and don’t like, ask a friend about their tastes, and react to what they say.",
+    "fr": "Dire ce qu’on aime ou non, demander ses goûts à un ami et réagir à ses réponses.",
+    "de": "Sagen, was du magst und nicht magst, einen Freund nach seinen Vorlieben fragen und darauf reagieren."
+  },
+  "estimatedMinutes": 25,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:54:14.326Z",
+    "inputHashes": { "outline": "1558723399325cb1bfbb659e9d470c2a2f5ae74d47484fef0f5e40a332c03e26" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Léa and Hugo, two classmates, talk about what they like in their free time.",
+    "fr": "Léa et Hugo, deux camarades de classe, parlent de leurs goûts et de leurs loisirs.",
+    "de": "Léa und Hugo gehen in dieselbe Klasse und reden darüber, was sie in ihrer Freizeit mögen."
+  },
+  "coverageNotes": {
+    "en": "Saying what you like or not (J’aime, J’adore, Je n’aime pas), asking about tastes (Tu aimes … ?), giving the degree (Beaucoup, Un peu, Pas du tout) and reacting (Moi aussi, Moi non). Four new nouns give things to talk about.",
+    "fr": "Dire ce qu’on aime ou non (J’aime, J’adore, Je n’aime pas), demander les goûts (Tu aimes … ?), donner le degré (Beaucoup, Un peu, Pas du tout) et réagir (Moi aussi, Moi non). Quatre noms nouveaux donnent des sujets de conversation.",
+    "de": "Sagen, was man mag oder nicht (J’aime, J’adore, Je n’aime pas), nach Vorlieben fragen (Tu aimes … ?), den Grad angeben (Beaucoup, Un peu, Pas du tout) und reagieren (Moi aussi, Moi non). Vier neue Nomen liefern Gesprächsstoff."
+  },
+  "prerequisites": [
+    {
+      "en": "Verbs in -er in the present",
+      "fr": "Les verbes en -er au présent",
+      "de": "Verben auf -er im Präsens"
+    },
+    {
+      "en": "The negation ne … pas",
+      "fr": "La négation ne … pas",
+      "de": "Die Verneinung ne … pas"
+    },
+    { "en": "Names of hobbies", "fr": "Les noms de loisirs", "de": "Bezeichnungen für Hobbys" }
+  ],
+  "roles": [
+    { "id": "lea", "label": "Léa", "translation": { "en": "Léa", "de": "Léa" } },
+    { "id": "hugo", "label": "Hugo", "translation": { "en": "Hugo", "de": "Hugo" } }
+  ],
+  "expressions": [
+    {
+      "id": "tu-aimes",
+      "text": "Tu aimes",
+      "openEnd": true,
+      "translations": { "en": ["Do you like"], "de": ["Magst du"] },
+      "explanation": {
+        "en": "Asks a friend about their tastes (tu). Your voice goes up at the end.",
+        "fr": "Pour demander ses goûts à un ami (tu). La voix monte à la fin.",
+        "de": "Fragt einen Freund nach seinen Vorlieben (tu). Die Stimme geht am Ende nach oben."
+      },
+      "example": {
+        "text": "Tu aimes la photo ?",
+        "translation": { "en": "Do you like photography?", "de": "Magst du Fotografie?" }
+      }
+    },
+    {
+      "id": "jaime",
+      "text": "J’aime",
+      "openEnd": true,
+      "translations": { "en": ["I like"], "de": ["Ich mag"] },
+      "explanation": {
+        "en": "Says what you like: J’aime + le, la, les and a noun, or + a verb in the infinitive.",
+        "fr": "Pour dire ce que tu aimes : J’aime + le, la, les et un nom, ou + un verbe à l’infinitif.",
+        "de": "Sagt, was du magst: J’aime + le, la, les und ein Nomen oder + ein Verb im Infinitiv."
+      },
+      "example": {
+        "text": "J’aime le cinéma.",
+        "translation": { "en": "I like the cinema.", "de": "Ich mag das Kino." }
+      }
+    },
+    {
+      "id": "jadore",
+      "text": "J’adore",
+      "openEnd": true,
+      "translations": { "en": ["I love"], "de": ["Ich liebe"] },
+      "explanation": {
+        "en": "Stronger than J’aime: you like it very much.",
+        "fr": "Plus fort que J’aime : tu aimes énormément.",
+        "de": "Stärker als J’aime: Du magst es sehr."
+      },
+      "example": {
+        "text": "J’adore danser.",
+        "translation": { "en": "I love dancing.", "de": "Ich liebe es, zu tanzen." }
+      }
+    },
+    {
+      "id": "je-naime-pas",
+      "text": "Je n’aime pas",
+      "openEnd": true,
+      "translations": { "en": ["I don’t like"], "de": ["Ich mag … nicht"] },
+      "explanation": {
+        "en": "Says what you don’t like: n’ before the verb, pas after it.",
+        "fr": "Pour dire ce que tu n’aimes pas : n’ avant le verbe, pas après.",
+        "de": "Sagt, was du nicht magst: n’ vor dem Verb, pas danach."
+      },
+      "example": {
+        "text": "Je n’aime pas le football.",
+        "translation": { "en": "I don’t like football.", "de": "Ich mag Fußball nicht." }
+      }
+    },
+    {
+      "id": "beaucoup",
+      "text": "Beaucoup",
+      "openEnd": false,
+      "translations": { "en": ["A lot"], "de": ["Sehr", "Viel"] },
+      "explanation": {
+        "en": "A short answer when you like something a lot. In a sentence, it follows the verb: J’aime beaucoup lire.",
+        "fr": "Une réponse courte quand tu aimes vraiment. Dans une phrase, il suit le verbe : J’aime beaucoup lire.",
+        "de": "Eine kurze Antwort, wenn du etwas sehr magst. Im Satz steht es nach dem Verb: J’aime beaucoup lire."
+      },
+      "example": {
+        "text": "Tu aimes la musique ? – Oui, beaucoup !",
+        "translation": {
+          "en": "Do you like music? – Yes, a lot!",
+          "de": "Magst du Musik? – Ja, sehr!"
+        }
+      }
+    },
+    {
+      "id": "un-peu",
+      "text": "Un peu",
+      "openEnd": false,
+      "translations": { "en": ["A little", "A bit"], "de": ["Ein bisschen", "Ein wenig"] },
+      "explanation": {
+        "en": "A short answer when you like something, but not a lot.",
+        "fr": "Une réponse courte quand tu aimes, mais pas beaucoup.",
+        "de": "Eine kurze Antwort, wenn du etwas magst, aber nicht sehr."
+      },
+      "example": {
+        "text": "Tu aimes cuisiner ? – Un peu.",
+        "translation": {
+          "en": "Do you like cooking? – A little.",
+          "de": "Kochst du gern? – Ein bisschen."
+        }
+      }
+    },
+    {
+      "id": "pas-du-tout",
+      "text": "Pas du tout",
+      "openEnd": false,
+      "translations": { "en": ["Not at all"], "de": ["Überhaupt nicht", "Gar nicht"] },
+      "explanation": {
+        "en": "A strong no. With friends, add a smile: it is very direct.",
+        "fr": "Un non très fort. Avec des amis, ajoute un sourire : c’est très direct.",
+        "de": "Ein starkes Nein. Unter Freunden hilft ein Lächeln: Es ist sehr direkt."
+      },
+      "example": {
+        "text": "Tu aimes le ski ? – Non, pas du tout.",
+        "translation": {
+          "en": "Do you like skiing? – No, not at all.",
+          "de": "Magst du Skifahren? – Nein, überhaupt nicht."
+        }
+      }
+    },
+    {
+      "id": "moi-aussi",
+      "text": "Moi aussi",
+      "openEnd": false,
+      "translations": { "en": ["Me too"], "de": ["Ich auch"] },
+      "explanation": {
+        "en": "Your friend says J’aime … and you like it as well.",
+        "fr": "Ton ami dit J’aime … et tu aimes ça comme lui.",
+        "de": "Dein Freund sagt J’aime … und du magst es ebenfalls."
+      },
+      "example": {
+        "text": "J’aime voyager. – Moi aussi !",
+        "translation": { "en": "I like travelling. – Me too!", "de": "Ich reise gern. – Ich auch!" }
+      }
+    },
+    {
+      "id": "moi-non",
+      "text": "Moi non",
+      "openEnd": false,
+      "translations": { "en": ["Not me", "I don’t"], "de": ["Ich nicht"] },
+      "explanation": {
+        "en": "Your friend says J’aime … but you don’t like it.",
+        "fr": "Ton ami dit J’aime … mais toi, tu n’aimes pas ça.",
+        "de": "Dein Freund sagt J’aime … aber du magst es nicht."
+      },
+      "example": {
+        "text": "J’adore la randonnée. – Moi non.",
+        "translation": { "en": "I love hiking. – Not me.", "de": "Ich liebe Wandern. – Ich nicht." }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "film",
+      "term": "film",
+      "teachingForm": "un film",
+      "translations": { "en": ["film"], "de": ["Film"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un film. To talk about films in general: les films.",
+        "fr": "Nom masculin : un film. Pour parler des films en général : les films.",
+        "de": "Maskulines Nomen: un film. Für Filme allgemein: les films."
+      },
+      "example": {
+        "text": "Le film est super.",
+        "translation": { "en": "The film is great.", "de": "Der Film ist super." }
+      }
+    },
+    {
+      "id": "serie",
+      "term": "série",
+      "teachingForm": "une série",
+      "translations": { "en": ["TV series"], "de": ["Fernsehserie", "Serie"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une série, with an accent aigu on the first e.",
+        "fr": "Nom féminin : une série, avec un accent aigu sur le premier e.",
+        "de": "Feminines Nomen: une série, mit Accent aigu auf dem ersten e."
+      },
+      "example": {
+        "text": "C’est une série française.",
+        "translation": {
+          "en": "It’s a French TV series.",
+          "de": "Das ist eine französische Fernsehserie."
+        }
+      }
+    },
+    {
+      "id": "chanson",
+      "term": "chanson",
+      "teachingForm": "une chanson",
+      "translations": { "en": ["song"], "de": ["Lied", "Song"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une chanson. It is related to the verb chanter.",
+        "fr": "Nom féminin : une chanson. Il est de la famille du verbe chanter.",
+        "de": "Feminines Nomen: une chanson. Es ist mit dem Verb chanter verwandt."
+      },
+      "example": {
+        "text": "La chanson est très belle.",
+        "translation": { "en": "The song is very beautiful.", "de": "Das Lied ist sehr schön." }
+      }
+    },
+    {
+      "id": "concert",
+      "term": "concert",
+      "teachingForm": "un concert",
+      "translations": { "en": ["concert"], "de": ["Konzert"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un concert. You don’t hear the final t.",
+        "fr": "Nom masculin : un concert. On n’entend pas le t final.",
+        "de": "Maskulines Nomen: un concert. Das t am Ende hört man nicht."
+      },
+      "example": {
+        "text": "Il y a un concert ce soir.",
+        "translation": {
+          "en": "There is a concert this evening.",
+          "de": "Heute Abend gibt es ein Konzert."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

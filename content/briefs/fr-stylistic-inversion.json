@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-stylistic-inversion",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reste une question, telle est la difficulté : l'inversion stylistique",
+  "objective": {
+    "en": "Recognise and use the stylistic inversion of formal writing: reste une question, à cela s'ajoute…, ainsi naquit…, telle est la difficulté, rares sont ceux qui…",
+    "fr": "Reconnaître et employer l'inversion stylistique de l'écrit : reste une question, à cela s'ajoute…, ainsi naquit…, telle est la difficulté, rares sont ceux qui…",
+    "de": "Die stilistische Inversion der Schriftsprache erkennen und verwenden: reste une question, à cela s'ajoute…, ainsi naquit…, telle est la difficulté, rares sont ceux qui…"
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:30:51.417Z",
+    "inputHashes": { "outline": "0d3a8fc780cda00b63b7a7be87e2b0d8c279746bf62a69c2bd4038d558fd1a92" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers inversion of a noun subject after an opening verb, complement or adjective. Excludes questions, reporting clauses and pronoun inversion after peut-être.",
+    "fr": "Couvre l'inversion du sujet nominal après un verbe, un complément ou un attribut en tête. Exclut les questions, les incises et l'inversion du pronom après peut-être.",
+    "de": "Behandelt die Inversion des nominalen Subjekts nach Verb, Ergänzung oder Prädikativ am Satzanfang. Ohne Fragen, Redeeinschübe und Pronomen-Inversion nach peut-être."
+  },
+  "prerequisites": [
+    {
+      "en": "The passé simple, including naquit and vint",
+      "fr": "Le passé simple, y compris naquit et vint",
+      "de": "Das Passé simple, auch naquit und vint"
+    },
+    {
+      "en": "Pronoun inversion in writing: peut-être viendra-t-il",
+      "fr": "L'inversion du pronom à l'écrit : peut-être viendra-t-il",
+      "de": "Die Pronomen-Inversion in der Schriftsprache: peut-être viendra-t-il"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-verb-first",
+      "summary": {
+        "en": "A verb of existence, arrival or succession can open the sentence: Reste une question. Vint la crise.",
+        "fr": "Un verbe d'existence, d'arrivée ou de succession peut ouvrir la phrase : Reste une question. Vint la crise.",
+        "de": "Ein Verb des Vorhandenseins, Eintretens oder Folgens kann den Satz eröffnen: Reste une question. Vint la crise."
+      }
+    },
+    {
+      "id": "rule-complement-first",
+      "summary": {
+        "en": "After an opening complement or ainsi, the verb can come before the noun subject: À cela s'ajoute un doute.",
+        "fr": "Après un complément ou ainsi en tête, le verbe peut précéder le sujet nominal : À cela s'ajoute un doute.",
+        "de": "Nach einer Ergänzung oder ainsi am Satzanfang kann das Verb vor dem nominalen Subjekt stehen: À cela s'ajoute un doute."
+      }
+    },
+    {
+      "id": "rule-attribute-first",
+      "summary": {
+        "en": "An adjective or tel can open the sentence, followed by être and the subject: Telle est la difficulté.",
+        "fr": "Un adjectif attribut ou tel peut ouvrir la phrase, suivi d'être et du sujet : Telle est la difficulté.",
+        "de": "Ein prädikatives Adjektiv oder tel kann den Satz eröffnen, gefolgt von être und dem Subjekt: Telle est la difficulté."
+      }
+    },
+    {
+      "id": "rule-agreement",
+      "summary": {
+        "en": "The verb and the opening adjective agree with the subject that follows.",
+        "fr": "Le verbe et l'attribut placé en tête s'accordent avec le sujet qui suit.",
+        "de": "Das Verb und das vorangestellte Adjektiv richten sich nach dem folgenden Subjekt."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-verb",
+      "title": {
+        "en": "The verb opens the sentence",
+        "fr": "Le verbe ouvre la phrase",
+        "de": "Das Verb eröffnet den Satz"
+      },
+      "ruleIds": ["rule-verb-first", "rule-agreement"],
+      "explanationPlan": {
+        "en": "Define stylistic inversion and its effect. Present rester, venir, suivre, arriver at the head of the sentence, agreement with the following subject and the tolerated singular reste.",
+        "fr": "Définir l'inversion stylistique et son effet. Présenter rester, venir, suivre, arriver en tête de phrase, l'accord avec le sujet qui suit et le singulier toléré de reste.",
+        "de": "Die stilistische Inversion und ihre Wirkung erklären. Rester, venir, suivre, arriver am Satzanfang, die Angleichung an das folgende Subjekt und den geduldeten Singular reste vorstellen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Reste une question.",
+          "translation": { "en": "One question remains.", "de": "Bleibt noch eine Frage." }
+        },
+        {
+          "text": "Vinrent ensuite les années de crise.",
+          "translation": {
+            "en": "Then came the years of crisis.",
+            "de": "Dann kamen die Krisenjahre."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not leave the verb in the singular when a plural subject follows: Viennent ensuite les témoignages.",
+          "fr": "Ne laisse pas le verbe au singulier quand un sujet pluriel suit : Viennent ensuite les témoignages.",
+          "de": "Lass das Verb nicht im Singular, wenn ein Subjekt im Plural folgt: Viennent ensuite les témoignages."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-verb-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-first", "rule-agreement"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-verb-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-verb-first"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-verb-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-verb-first", "rule-agreement"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-complement",
+      "title": {
+        "en": "À cela s'ajoute, ainsi naquit: a complement opens the sentence",
+        "fr": "À cela s'ajoute, ainsi naquit : un complément ouvre la phrase",
+        "de": "À cela s'ajoute, ainsi naquit: Eine Ergänzung eröffnet den Satz"
+      },
+      "ruleIds": ["rule-complement-first", "rule-agreement"],
+      "explanationPlan": {
+        "en": "Show the order complement + verb + noun subject after à cela, de là, ainsi and complements of place. Warn against adding a pronoun to the verb.",
+        "fr": "Montrer l'ordre complément + verbe + sujet nominal après à cela, de là, ainsi et les compléments de lieu. Mettre en garde contre l'ajout d'un pronom après le verbe.",
+        "de": "Die Folge Ergänzung + Verb + nominales Subjekt nach à cela, de là, ainsi und Ortsangaben zeigen. Vor einem zusätzlichen Pronomen nach dem Verb warnen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "À cela s'ajoute un manque de moyens.",
+          "translation": {
+            "en": "Added to this is a lack of resources.",
+            "de": "Hinzu kommt ein Mangel an Mitteln."
+          }
+        },
+        {
+          "text": "Ainsi naquit le cinéma parlant.",
+          "translation": {
+            "en": "Thus talking pictures were born.",
+            "de": "So entstand der Tonfilm."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not add a pronoun when the noun subject follows the verb: Ainsi naquit le projet, not naquit-il le projet.",
+          "fr": "N'ajoute pas de pronom quand le sujet nominal suit le verbe : Ainsi naquit le projet, et non naquit-il le projet.",
+          "de": "Füge kein Pronomen hinzu, wenn das nominale Subjekt dem Verb folgt: Ainsi naquit le projet, nicht naquit-il le projet."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-compl-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-complement-first", "rule-agreement"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-compl-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-complement-first", "rule-agreement"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-compl-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-complement-first", "rule-agreement"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-attribute",
+      "title": {
+        "en": "Telle est, rares sont: an adjective opens the sentence",
+        "fr": "Telle est, rares sont : l'attribut ouvre la phrase",
+        "de": "Telle est, rares sont: Das Adjektiv eröffnet den Satz"
+      },
+      "ruleIds": ["rule-attribute-first", "rule-agreement"],
+      "explanationPlan": {
+        "en": "Present tel est, rares sont ceux qui, nombreux sont. Show the double agreement of adjective and verb, then the plural verb after ceux qui.",
+        "fr": "Présenter tel est, rares sont ceux qui, nombreux sont. Montrer le double accord de l'attribut et du verbe, puis le verbe au pluriel après ceux qui.",
+        "de": "Tel est, rares sont ceux qui, nombreux sont vorstellen. Die doppelte Angleichung von Adjektiv und Verb zeigen, dann das Verb im Plural nach ceux qui."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Telle est la difficulté.",
+          "translation": { "en": "Such is the difficulty.", "de": "Das ist die Schwierigkeit." }
+        },
+        {
+          "text": "Rares sont ceux qui l'admettent.",
+          "translation": { "en": "Few are those who admit it.", "de": "Nur wenige geben es zu." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Tel agrees with the noun that follows: telle est la difficulté, tels sont les faits.",
+          "fr": "Tel s'accorde avec le nom qui suit : telle est la difficulté, tels sont les faits.",
+          "de": "Tel richtet sich nach dem folgenden Nomen: telle est la difficulté, tels sont les faits."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-attr-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-attribute-first", "rule-agreement"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-attr-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-attribute-first"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-attr-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-attribute-first", "rule-agreement"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-attr-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-attribute-first", "rule-agreement"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-verbs",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-verb-first", "rule-complement-first", "rule-agreement"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-attributes",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-attribute-first", "rule-agreement"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-verb-first", "rule-complement-first", "rule-attribute-first"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 140
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

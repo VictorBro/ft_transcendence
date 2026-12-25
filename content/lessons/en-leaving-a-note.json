@@ -1,0 +1,1177 @@
+{
+  "schemaVersion": 2,
+  "id": "en-leaving-a-note",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Leaving a note: I’m at the gym, back at six",
+  "objective": {
+    "en": "Leave a short note to say where you are, when you will be back and where dinner is.",
+    "fr": "Laisser un petit mot pour dire où tu es, quand tu rentres et où est le dîner.",
+    "de": "Eine kurze Notiz hinterlassen: wo du bist, wann du zurück bist und wo das Abendessen ist."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:02:06.865Z",
+    "inputHashes": {
+      "outline": "529c55bb327ca37cce4c2890f4b229e92547a54d111174a0b02e2c738a26e61d",
+      "brief": "c9b29c9351f56c18099c3450f520047e0d3f82cae0fd1429b847b1974435e058"
+    }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["note", "gym", "fridge", "microwave"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["im-at", "back-at", "your-dinner", "call-me", "see-you-tonight"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 116,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mother",
+                  "text": "Hi Ben. I’m at the gym.",
+                  "translation": {
+                    "fr": "Coucou Ben. Je suis à la salle de sport.",
+                    "de": "Hallo Ben. Ich bin im Fitnessstudio."
+                  },
+                  "note": {
+                    "en": "The note starts with Hi + the name. Then say where you are.",
+                    "fr": "Le petit mot commence par Hi + le prénom. Dis ensuite où tu es.",
+                    "de": "Die Notiz beginnt mit Hi + Name. Dann sagst du, wo du bist."
+                  },
+                  "expressionIds": ["im-at"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "son",
+                  "text": "Hi Mum. I’m at the library. Back at five.",
+                  "translation": {
+                    "fr": "Coucou Maman. Je suis à la bibliothèque. De retour à cinq heures.",
+                    "de": "Hallo Mama. Ich bin in der Bibliothek. Zurück um fünf."
+                  },
+                  "note": {
+                    "en": "Two short facts: the place, then the time.",
+                    "fr": "Deux informations courtes : le lieu, puis l’heure.",
+                    "de": "Zwei kurze Informationen: erst der Ort, dann die Uhrzeit."
+                  },
+                  "expressionIds": ["im-at", "back-at"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mother",
+                  "text": "I’m at work now. Your dinner is in the fridge.",
+                  "translation": {
+                    "fr": "Je suis au travail maintenant. Ton dîner est dans le frigo.",
+                    "de": "Ich bin jetzt bei der Arbeit. Dein Abendessen ist im Kühlschrank."
+                  },
+                  "note": {
+                    "en": "Say at work, without the.",
+                    "fr": "On dit at work, sans the.",
+                    "de": "Man sagt at work, ohne the."
+                  },
+                  "expressionIds": ["im-at", "your-dinner"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "son",
+                  "text": "Thanks for dinner, Mum! I’m at Tom’s house. Back at eight.",
+                  "translation": {
+                    "fr": "Merci pour le dîner, Maman ! Je suis chez Tom. De retour à huit heures.",
+                    "de": "Danke für das Abendessen, Mama! Ich bin bei Tom. Zurück um acht."
+                  },
+                  "note": {
+                    "en": "At Tom’s house: at + the person’s name + ’s house.",
+                    "fr": "At Tom’s house : at + le prénom + ’s house, pour dire « chez ».",
+                    "de": "At Tom’s house: at + Name + ’s house heißt „bei Tom“."
+                  },
+                  "expressionIds": ["im-at", "back-at"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mother",
+                  "text": "That’s fine, Ben. Call me if you need anything.",
+                  "translation": {
+                    "fr": "D’accord, Ben. Appelle-moi si tu as besoin de quelque chose.",
+                    "de": "In Ordnung, Ben. Ruf mich an, wenn du etwas brauchst."
+                  },
+                  "note": {
+                    "en": "Ben’s mother offers her help.",
+                    "fr": "La mère de Ben propose son aide.",
+                    "de": "Bens Mutter bietet ihre Hilfe an."
+                  },
+                  "expressionIds": ["call-me"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "son",
+                  "text": "Good morning, Mum. I’m at school. Back at four.",
+                  "translation": {
+                    "fr": "Bonjour Maman. Je suis à l’école. De retour à quatre heures.",
+                    "de": "Guten Morgen, Mama. Ich bin in der Schule. Zurück um vier."
+                  },
+                  "note": {
+                    "en": "It is a new day. Say at school, without the.",
+                    "fr": "C’est un nouveau jour. On dit at school, sans the.",
+                    "de": "Es ist ein neuer Tag. Man sagt at school, ohne the."
+                  },
+                  "expressionIds": ["im-at", "back-at"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mother",
+                  "text": "I’m at the supermarket. Back at six. Your dinner is in the microwave.",
+                  "translation": {
+                    "fr": "Je suis au supermarché. De retour à six heures. Ton dîner est dans le micro-ondes.",
+                    "de": "Ich bin im Supermarkt. Zurück um sechs. Dein Abendessen ist in der Mikrowelle."
+                  },
+                  "note": {
+                    "en": "A complete note: the place, the time and the dinner.",
+                    "fr": "Un petit mot complet : le lieu, l’heure et le dîner.",
+                    "de": "Eine vollständige Notiz: Ort, Uhrzeit und Abendessen."
+                  },
+                  "expressionIds": ["im-at", "back-at", "your-dinner"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "son",
+                  "text": "Thank you, Mum. See you tonight.",
+                  "translation": {
+                    "fr": "Merci, Maman. À ce soir.",
+                    "de": "Danke, Mama. Bis heute Abend."
+                  },
+                  "note": {
+                    "en": "See you tonight. is a friendly way to end the note.",
+                    "fr": "See you tonight. termine le petit mot de façon amicale.",
+                    "de": "See you tonight. ist ein freundlicher Schluss für die Notiz."
+                  },
+                  "expressionIds": ["see-you-tonight"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "im-at",
+                  "answerExplanation": {
+                    "en": "I’m at + a place says where you are.",
+                    "fr": "I’m at + un lieu dit où tu es.",
+                    "de": "I’m at + Ort sagt, wo du bist."
+                  }
+                },
+                {
+                  "id": "back-at",
+                  "answerExplanation": {
+                    "en": "Back at + a time says when you will be home again.",
+                    "fr": "Back at + une heure dit quand tu rentres.",
+                    "de": "Back at + Uhrzeit sagt, wann du wieder da bist."
+                  }
+                },
+                {
+                  "id": "your-dinner",
+                  "answerExplanation": {
+                    "en": "Your dinner is in + a place says where the food is.",
+                    "fr": "Your dinner is in + un endroit dit où est le repas.",
+                    "de": "Your dinner is in + Ort sagt, wo das Essen ist."
+                  }
+                },
+                {
+                  "id": "call-me",
+                  "answerExplanation": {
+                    "en": "Call me means: phone me. It offers help.",
+                    "fr": "Call me veut dire : téléphone-moi. On propose son aide.",
+                    "de": "Call me heißt: Ruf mich an. Man bietet Hilfe an."
+                  }
+                },
+                {
+                  "id": "see-you-tonight",
+                  "answerExplanation": {
+                    "en": "Tonight is this evening, so you will meet again today.",
+                    "fr": "Tonight veut dire ce soir : vous vous retrouvez aujourd’hui.",
+                    "de": "Tonight heißt heute Abend: Ihr seht euch heute wieder."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "note",
+                  "answerExplanation": {
+                    "en": "A note is a short written message.",
+                    "fr": "Note : un court message écrit.",
+                    "de": "Note: eine kurze schriftliche Nachricht."
+                  }
+                },
+                {
+                  "id": "gym",
+                  "answerExplanation": {
+                    "en": "You do exercise at the gym.",
+                    "fr": "On fait de l’exercice dans une gym.",
+                    "de": "In einem gym trainiert man."
+                  }
+                },
+                {
+                  "id": "fridge",
+                  "answerExplanation": {
+                    "en": "The fridge keeps food cold.",
+                    "fr": "Le fridge garde les aliments au froid.",
+                    "de": "Der fridge hält Lebensmittel kalt."
+                  }
+                },
+                {
+                  "id": "microwave",
+                  "answerExplanation": {
+                    "en": "The microwave makes food hot.",
+                    "fr": "Le microwave réchauffe les aliments.",
+                    "de": "Die microwave macht Essen warm."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "im-at",
+              "context": { "roleId": "son", "text": "Hi Mum. Where are you?" },
+              "roleId": "mother",
+              "before": "",
+              "after": "the supermarket.",
+              "choiceExpressionIds": ["im-at", "your-dinner", "call-me", "see-you-tonight"],
+              "answerExplanation": {
+                "en": "Ben asks where she is: I’m at + the place.",
+                "fr": "Ben demande où elle est : I’m at + le lieu.",
+                "de": "Ben fragt, wo sie ist: I’m at + Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "back-at",
+              "context": { "roleId": "mother", "text": "What time are you home today, Ben?" },
+              "roleId": "son",
+              "before": "",
+              "after": "five o’clock.",
+              "choiceExpressionIds": ["im-at", "back-at", "your-dinner", "call-me"],
+              "answerExplanation": {
+                "en": "Five o’clock is a time: Back at + the time.",
+                "fr": "Five o’clock est une heure : Back at + l’heure.",
+                "de": "Five o’clock ist eine Uhrzeit: Back at + Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "your-dinner",
+              "context": { "roleId": "son", "text": "Hi Mum. I’m home and I’m hungry!" },
+              "roleId": "mother",
+              "before": "",
+              "after": "the microwave. It’s hot!",
+              "choiceExpressionIds": ["back-at", "call-me", "your-dinner", "see-you-tonight"],
+              "answerExplanation": {
+                "en": "Ben is hungry, so she says where his dinner is.",
+                "fr": "Ben a faim : elle lui dit où est son dîner.",
+                "de": "Ben hat Hunger: Sie sagt ihm, wo sein Abendessen ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "call-me",
+              "context": { "roleId": "son", "text": "I’m at home with Lily today, Mum." },
+              "roleId": "mother",
+              "before": "That’s fine. My phone is on.",
+              "after": "",
+              "choiceExpressionIds": ["im-at", "back-at", "your-dinner", "call-me"],
+              "answerExplanation": {
+                "en": "Her phone is on, so Ben can call. The other choices are not complete sentences.",
+                "fr": "Son téléphone est allumé : Ben peut appeler. Les autres choix ne sont pas des phrases complètes.",
+                "de": "Ihr Handy ist an, also kann Ben anrufen. Die anderen Ausdrücke sind keine vollständigen Sätze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "see-you-tonight",
+              "context": { "roleId": "mother", "text": "I’m at work today. Back at seven." },
+              "roleId": "son",
+              "before": "OK, Mum.",
+              "after": "",
+              "choiceExpressionIds": ["back-at", "see-you-tonight", "im-at", "your-dinner"],
+              "answerExplanation": {
+                "en": "She is back this evening: See you tonight. The other choices are not complete sentences.",
+                "fr": "Elle rentre ce soir : See you tonight. Les autres choix ne sont pas des phrases complètes.",
+                "de": "Sie ist heute Abend zurück: See you tonight. Die anderen Ausdrücke sind keine vollständigen Sätze."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "im-at",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "at" },
+                { "tokenId": "t3", "text": "the" },
+                { "tokenId": "t4", "text": "library" },
+                { "tokenId": "t5", "text": "with Tom." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "I’m at comes first, then the place, then the person.",
+                "fr": "D’abord I’m at, puis le lieu, puis la personne.",
+                "de": "Zuerst I’m at, dann der Ort, dann die Person."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "back-at",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Back" },
+                { "tokenId": "t2", "text": "at" },
+                { "tokenId": "t3", "text": "seven" },
+                { "tokenId": "t4", "text": "with" },
+                { "tokenId": "t5", "text": "pizza." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Back at is followed by the time.",
+                "fr": "Back at est suivi de l’heure.",
+                "de": "Nach Back at steht die Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "your-dinner",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Your" },
+                { "tokenId": "t2", "text": "dinner" },
+                { "tokenId": "t3", "text": "is" },
+                { "tokenId": "t4", "text": "in" },
+                { "tokenId": "t5", "text": "the fridge." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the thing (your dinner), then is, then the place.",
+                "fr": "D’abord la chose (your dinner), puis is, puis l’endroit.",
+                "de": "Zuerst die Sache (your dinner), dann is, dann der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "call-me",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Call" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "if" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "need" },
+                { "tokenId": "t6", "text": "anything." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Call me comes first here, then if + you need.",
+                "fr": "Ici, Call me vient d’abord, puis if + you need.",
+                "de": "Hier steht zuerst Call me, dann if + you need."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "see-you-tonight",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bye for now" },
+                { "tokenId": "t2", "text": "and" },
+                { "tokenId": "t3", "text": "see" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "tonight." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Say goodbye first, then see you + when.",
+                "fr": "D’abord l’au revoir, puis see you + le moment.",
+                "de": "Zuerst der Abschied, dann see you + Zeitpunkt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "im-at",
+              "context": { "roleId": "son", "text": "Hello Mum. Where are you?" },
+              "roleId": "mother",
+              "options": [
+                { "optionId": "o1", "text": "Back at eight." },
+                { "optionId": "o2", "text": "I’m at the gym." },
+                { "optionId": "o3", "text": "Your dinner is in the fridge." },
+                { "optionId": "o4", "text": "Good night, Ben." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Where asks for a place: I’m at the gym.",
+                "fr": "Where demande un lieu : I’m at the gym.",
+                "de": "Where fragt nach einem Ort: I’m at the gym."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "back-at",
+              "context": { "roleId": "mother", "text": "Hi Ben. What time are you home tonight?" },
+              "roleId": "son",
+              "options": [
+                { "optionId": "o1", "text": "I’m at school." },
+                { "optionId": "o2", "text": "It’s in the fridge." },
+                { "optionId": "o3", "text": "Back at nine, Mum." },
+                { "optionId": "o4", "text": "Call me if you need anything." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "What time asks for a clock time: Back at nine.",
+                "fr": "What time demande l’heure : Back at nine.",
+                "de": "What time fragt nach der Uhrzeit: Back at nine."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "your-dinner",
+              "context": { "roleId": "son", "text": "Hi Mum. Where is my dinner?" },
+              "roleId": "mother",
+              "options": [
+                { "optionId": "o1", "text": "Your dinner is in the microwave." },
+                { "optionId": "o2", "text": "I’m at the supermarket." },
+                { "optionId": "o3", "text": "Back at seven." },
+                { "optionId": "o4", "text": "See you tonight." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Ben asks where his dinner is, so she names the place.",
+                "fr": "Ben demande où est son dîner : elle dit l’endroit.",
+                "de": "Ben fragt, wo sein Abendessen ist: Sie nennt den Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "call-me",
+              "context": { "roleId": "son", "text": "I’m at home with my sister tonight." },
+              "roleId": "mother",
+              "options": [
+                { "optionId": "o1", "text": "I’m fine, thank you." },
+                { "optionId": "o2", "text": "It’s seven o’clock." },
+                { "optionId": "o3", "text": "Nice to meet you." },
+                { "optionId": "o4", "text": "Good! Call me if you need anything." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The children are at home without her, so she offers help by phone.",
+                "fr": "Les enfants sont à la maison sans elle : elle propose son aide par téléphone.",
+                "de": "Die Kinder sind ohne sie zu Hause: Sie bietet Hilfe am Telefon an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "see-you-tonight",
+              "context": { "roleId": "mother", "text": "Bye, Ben. I’m home at seven tonight." },
+              "roleId": "son",
+              "options": [
+                { "optionId": "o1", "text": "Nice to meet you, Mum." },
+                { "optionId": "o2", "text": "OK, bye. See you tonight." },
+                { "optionId": "o3", "text": "It’s in the fridge." },
+                { "optionId": "o4", "text": "Good morning, Mum." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She says goodbye and is home this evening: See you tonight.",
+                "fr": "Elle dit au revoir et rentre ce soir : See you tonight.",
+                "de": "Sie verabschiedet sich und ist heute Abend zu Hause: See you tonight."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-note",
+              "wordId": "note",
+              "prompt": { "fr": "petit mot, court message écrit (n…)", "de": "Notiz, Zettel (n…)" },
+              "accepted": { "answers": ["note", "a note"] },
+              "answerExplanation": {
+                "en": "A note is a short written message.",
+                "fr": "Note : un court message écrit.",
+                "de": "Note: eine kurze schriftliche Nachricht."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gym",
+              "wordId": "gym",
+              "prompt": { "fr": "salle de sport (g…)", "de": "Fitnessstudio (g…)" },
+              "accepted": { "answers": ["gym", "a gym", "gymnasium", "a gymnasium"] },
+              "answerExplanation": {
+                "en": "You do exercise at the gym.",
+                "fr": "On fait de l’exercice dans une gym.",
+                "de": "In einem gym trainiert man."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fridge",
+              "wordId": "fridge",
+              "prompt": { "fr": "frigo", "de": "Kühlschrank" },
+              "accepted": { "answers": ["fridge", "a fridge", "refrigerator", "a refrigerator"] },
+              "answerExplanation": {
+                "en": "Fridge is the everyday word; refrigerator is also correct.",
+                "fr": "Fridge est le mot courant ; refrigerator est correct aussi.",
+                "de": "Fridge ist das Alltagswort; refrigerator ist auch richtig."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-microwave",
+              "wordId": "microwave",
+              "prompt": { "fr": "micro-ondes", "de": "Mikrowelle" },
+              "accepted": {
+                "answers": ["microwave", "a microwave", "microwave oven", "a microwave oven"]
+              },
+              "answerExplanation": {
+                "en": "The microwave makes food hot.",
+                "fr": "Le microwave réchauffe les aliments.",
+                "de": "Die microwave macht Essen warm."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "im-at",
+              "context": { "roleId": "son", "text": "Where are you, Mum?" },
+              "roleId": "mother",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "at" },
+                { "tokenId": "t3", "text": "work today." },
+                { "tokenId": "t4", "text": "on" },
+                { "tokenId": "t5", "text": "My" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "I’m at + work. On does not go with work here, and My needs a noun.",
+                "fr": "I’m at + work. On ne va pas avec work ici, et My demande un nom.",
+                "de": "I’m at + work. On passt hier nicht zu work, und My braucht ein Nomen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "back-at",
+              "context": { "roleId": "mother", "text": "What time are you home, Ben?" },
+              "roleId": "son",
+              "tokens": [
+                { "tokenId": "t1", "text": "Back" },
+                { "tokenId": "t2", "text": "at" },
+                { "tokenId": "t3", "text": "half past four." },
+                { "tokenId": "t4", "text": "in" },
+                { "tokenId": "t5", "text": "on" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Use at before a clock time, not in or on.",
+                "fr": "Devant l’heure, on met at, pas in ni on.",
+                "de": "Vor der Uhrzeit steht at, nicht in oder on."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "your-dinner",
+              "context": { "roleId": "son", "text": "I’m hungry, Mum!" },
+              "roleId": "mother",
+              "tokens": [
+                { "tokenId": "t1", "text": "Your" },
+                { "tokenId": "t2", "text": "dinner" },
+                { "tokenId": "t3", "text": "is" },
+                { "tokenId": "t4", "text": "in" },
+                { "tokenId": "t5", "text": "the microwave, Ben." },
+                { "tokenId": "t6", "text": "You" },
+                { "tokenId": "t7", "text": "at" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Your goes before a noun, and the food is inside the microwave: in.",
+                "fr": "Your se place devant un nom, et le repas est à l’intérieur du micro-ondes : in.",
+                "de": "Your steht vor einem Nomen, und das Essen ist innen in der Mikrowelle: in."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "call-me",
+              "context": { "roleId": "son", "text": "I’m at home with my sister today." },
+              "roleId": "mother",
+              "tokens": [
+                { "tokenId": "t1", "text": "Call" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "if" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "need" },
+                { "tokenId": "t6", "text": "anything, Ben." },
+                { "tokenId": "t7", "text": "my" },
+                { "tokenId": "t8", "text": "needs" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Call me, not my; and you need has no -s.",
+                "fr": "Call me, pas my ; et you need ne prend pas de -s.",
+                "de": "Call me, nicht my; und you need hat kein -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": 246,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "mother",
+                  "before": "Good morning, Ben.",
+                  "translation": {
+                    "fr": "Bonjour Ben. Je suis au travail.",
+                    "de": "Guten Morgen, Ben. Ich bin bei der Arbeit."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "im-at",
+                    "accepted": { "answers": ["I’m at", "I am at"] },
+                    "answerExplanation": {
+                      "en": "She says where she is: I’m at work.",
+                      "fr": "Elle dit où elle est : I’m at work.",
+                      "de": "Sie sagt, wo sie ist: I’m at work."
+                    }
+                  },
+                  "after": "work."
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "son",
+                  "before": "Hi Mum. I’m at the park with Tom.",
+                  "translation": {
+                    "fr": "Coucou Maman. Je suis au parc avec Tom.",
+                    "de": "Hallo Mama. Ich bin mit Tom im Park."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "mother",
+                  "before": "That’s nice. What time are you home?",
+                  "translation": {
+                    "fr": "C’est bien. À quelle heure es-tu à la maison ?",
+                    "de": "Schön. Um wie viel Uhr bist du zu Hause?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "son",
+                  "before": "",
+                  "translation": {
+                    "fr": "De retour à cinq heures et demie.",
+                    "de": "Zurück um halb sechs."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "back-at",
+                    "accepted": {
+                      "answers": [
+                        "Back at",
+                        "I’ll be back at",
+                        "I will be back at",
+                        "Be back at",
+                        "I’m back at",
+                        "I am back at",
+                        "Home at",
+                        "I’ll be home at"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Back at + the time. The full form I’ll be back at is also correct.",
+                      "fr": "Back at + l’heure. La forme complète I’ll be back at est correcte aussi.",
+                      "de": "Back at + Uhrzeit. Die volle Form I’ll be back at ist auch richtig."
+                    }
+                  },
+                  "after": "half past five."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "mother",
+                  "before": "Good.",
+                  "translation": {
+                    "fr": "Bien. Ton dîner est dans le frigo.",
+                    "de": "Gut. Dein Abendessen ist im Kühlschrank."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "your-dinner",
+                    "accepted": {
+                      "answers": [
+                        "Your dinner is in",
+                        "Your dinner’s in",
+                        "Your supper is in",
+                        "Your supper’s in",
+                        "Your tea is in",
+                        "Your tea’s in"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She says where the food is: Your dinner is in the fridge.",
+                      "fr": "Elle dit où est le repas : Your dinner is in the fridge.",
+                      "de": "Sie sagt, wo das Essen ist: Your dinner is in the fridge."
+                    }
+                  },
+                  "after": "the fridge."
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "son",
+                  "before": "Thank you, Mum! Is Dad at home today?",
+                  "translation": {
+                    "fr": "Merci, Maman ! Est-ce que Papa est à la maison aujourd’hui ?",
+                    "de": "Danke, Mama! Ist Papa heute zu Hause?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "mother",
+                  "before": "No, he’s at the gym.",
+                  "translation": {
+                    "fr": "Non, il est à la salle de sport. Appelle-moi si tu as besoin de quelque chose.",
+                    "de": "Nein, er ist im Fitnessstudio. Ruf mich an, wenn du etwas brauchst."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "call-me",
+                    "accepted": {
+                      "answers": [
+                        "Call me if you need anything",
+                        "Call me if you need something",
+                        "If you need anything, call me",
+                        "If you need something, call me",
+                        "Give me a call if you need anything",
+                        "Give me a call if you need something",
+                        "If you need anything, give me a call",
+                        "If you need something, give me a call"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She offers help by phone: Call me if you need anything.",
+                      "fr": "Elle propose son aide par téléphone : Call me if you need anything.",
+                      "de": "Sie bietet Hilfe am Telefon an: Call me if you need anything."
+                    }
+                  },
+                  "after": ". (call)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "son",
+                  "before": "Thanks, Mum.",
+                  "translation": {
+                    "fr": "Merci, Maman. À ce soir.",
+                    "de": "Danke, Mama. Bis heute Abend."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "see-you-tonight",
+                    "accepted": {
+                      "answers": [
+                        "See you tonight",
+                        "See you this evening",
+                        "I’ll see you tonight",
+                        "I’ll see you this evening",
+                        "See you later tonight"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Ben ends his note: See you tonight.",
+                      "fr": "Ben termine son petit mot : See you tonight.",
+                      "de": "Ben beendet seine Notiz: See you tonight."
+                    }
+                  },
+                  "after": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

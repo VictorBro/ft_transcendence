@@ -1,0 +1,1605 @@
+{
+  "schemaVersion": 2,
+  "id": "de-questioning-the-evidence-behind-a-claim",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Die Belege für eine Behauptung hinterfragen",
+  "objective": {
+    "en": "Question the evidence behind a health claim critically but politely: ask about sources, sample size and control groups, and point out hasty conclusions.",
+    "fr": "Interroger de façon critique mais polie les preuves d’une affirmation sur la santé : sources, taille de l’échantillon, groupe témoin, conclusions hâtives.",
+    "de": "Die Belege für eine Gesundheitsbehauptung kritisch und höflich hinterfragen: nach Quellen, Stichprobe und Kontrollgruppe fragen und voreilige Schlüsse ansprechen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:52:13.980Z",
+    "inputHashes": {
+      "outline": "6cbece50eea87e7d761cd91fda159abd7ba258835596c29ae1fcd2992b18e637",
+      "brief": "3eb65d6a3907f2c99dc8ad2236752b48524e1c7922028287e235325c6a4d74ee"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": [
+                "stoerfaktor",
+                "scheinkorrelation",
+                "interessenkonflikt",
+                "studiendesign",
+                "belastbar"
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "nachhaken",
+                "stuetzt",
+                "stichprobe",
+                "kontrollgruppe",
+                "ausschliessen",
+                "korrelation",
+                "replizieren"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "moderatorin",
+                  "text": "Sie schreiben, kaltes Duschen stärke das Immunsystem. Worauf stützt sich diese Aussage?",
+                  "translation": {
+                    "en": "You write that cold showers strengthen the immune system. What is this statement based on?",
+                    "fr": "Vous écrivez que les douches froides renforcent le système immunitaire. Sur quoi repose cette affirmation ?"
+                  },
+                  "note": {
+                    "en": "She first reports the claim in the Konjunktiv I (stärke) and so keeps her distance from it.",
+                    "fr": "Elle rapporte d’abord l’affirmation au Konjunktiv I (stärke) et garde ainsi ses distances.",
+                    "de": "Sie gibt die Behauptung zuerst im Konjunktiv I wieder (stärke) und wahrt so Distanz."
+                  },
+                  "expressionIds": ["stuetzt"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "autor",
+                  "text": "Auf eine Umfrage, in der Kaltduscher deutlich seltener über Erkältungen klagten.",
+                  "translation": {
+                    "en": "On a survey in which people who take cold showers complained of colds far less often.",
+                    "fr": "Sur une enquête dans laquelle les adeptes des douches froides se plaignaient nettement moins souvent de rhumes."
+                  },
+                  "note": {
+                    "en": "The answer takes up the auf of worauf: auf eine Umfrage.",
+                    "fr": "La réponse reprend le auf de worauf : auf eine Umfrage.",
+                    "de": "Die Antwort greift das auf aus worauf wieder auf: auf eine Umfrage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "moderatorin",
+                  "text": "Das klingt zunächst beeindruckend. Wie groß war die Stichprobe?",
+                  "translation": {
+                    "en": "That sounds impressive at first. How large was the sample?",
+                    "fr": "Cela semble impressionnant à première vue. Quelle était la taille de l’échantillon ?"
+                  },
+                  "note": {
+                    "en": "Zunächst (at first) signals politely that doubts remain.",
+                    "fr": "Zunächst (à première vue) signale poliment que des doutes subsistent.",
+                    "de": "Zunächst deutet höflich an, dass Zweifel bleiben."
+                  },
+                  "expressionIds": ["stichprobe"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "autor",
+                  "text": "Befragt wurden 42 Personen, allesamt Mitglieder eines Fitnessstudios.",
+                  "translation": {
+                    "en": "42 people were surveyed, all of them members of a gym.",
+                    "fr": "42 personnes ont été interrogées, toutes membres d’une salle de sport."
+                  },
+                  "note": {
+                    "en": "A small and one-sided sample: gym members are not typical of the population.",
+                    "fr": "Un échantillon petit et peu varié : les membres d’une salle de sport ne représentent pas toute la population.",
+                    "de": "Eine kleine und einseitige Stichprobe: Mitglieder eines Fitnessstudios stehen nicht für die ganze Bevölkerung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "moderatorin",
+                  "text": "Wenn ich da kurz nachhaken darf: Gab es eine Kontrollgruppe?",
+                  "translation": {
+                    "en": "If I may just pick up on that: was there a control group?",
+                    "fr": "Si je peux me permettre de revenir là-dessus : y avait-il un groupe témoin ?"
+                  },
+                  "note": {
+                    "en": "The polite opening softens the critical question that follows.",
+                    "fr": "L’entrée en matière polie adoucit la question critique qui suit.",
+                    "de": "Der höfliche Einstieg mildert die kritische Frage, die folgt."
+                  },
+                  "expressionIds": ["nachhaken", "kontrollgruppe"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "autor",
+                  "text": "Nein, es war eine reine Befragung. Der Zusammenhang war allerdings eindeutig.",
+                  "translation": {
+                    "en": "No, it was purely a survey. The link was clear, though.",
+                    "fr": "Non, c’était une simple enquête. Le lien était toutefois évident."
+                  },
+                  "note": {
+                    "en": "He concedes the point, then defends himself with allerdings.",
+                    "fr": "Il concède le point, puis se défend avec allerdings.",
+                    "de": "Er räumt den Punkt ein und verteidigt sich dann mit allerdings."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "moderatorin",
+                  "text": "Das bestreite ich gar nicht, aber Korrelation ist nicht gleich Kausalität.",
+                  "translation": {
+                    "en": "I don’t dispute that at all, but correlation does not equal causation.",
+                    "fr": "Je ne le conteste pas du tout, mais corrélation n’est pas causalité."
+                  },
+                  "note": {
+                    "en": "She accepts the data but not the conclusion drawn from them.",
+                    "fr": "Elle accepte les données, mais pas la conclusion qu’il en tire.",
+                    "de": "Sie akzeptiert die Daten, aber nicht den Schluss daraus."
+                  },
+                  "expressionIds": ["korrelation"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "autor",
+                  "text": "Da haben Sie recht. Trotzdem halte ich die Wirkung für plausibel.",
+                  "translation": {
+                    "en": "You are right there. Even so, I consider the effect plausible.",
+                    "fr": "Là, vous avez raison. Je trouve malgré tout l’effet plausible."
+                  },
+                  "note": {
+                    "en": "Plausible is weaker than proven: he is already softening his claim.",
+                    "fr": "Plausible est plus faible que prouvé : il atténue déjà son affirmation.",
+                    "de": "Plausibel ist schwächer als bewiesen: Er schwächt seine Behauptung schon ab."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "moderatorin",
+                  "text": "Lässt sich ausschließen, dass diese Leute ohnehin gesünder leben?",
+                  "translation": {
+                    "en": "Can it be ruled out that these people live more healthily anyway?",
+                    "fr": "Peut-on exclure que ces personnes aient de toute façon une vie plus saine ?"
+                  },
+                  "note": {
+                    "en": "She names a possible confounding factor as a question, not as an accusation.",
+                    "fr": "Elle évoque un possible facteur de confusion sous forme de question, sans accuser.",
+                    "de": "Sie nennt einen möglichen Störfaktor als Frage, nicht als Vorwurf."
+                  },
+                  "expressionIds": ["ausschliessen"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "autor",
+                  "text": "Nein, das lässt sich nicht ausschließen. Der Lebensstil wurde nicht erfasst.",
+                  "translation": {
+                    "en": "No, that cannot be ruled out. Lifestyle was not recorded.",
+                    "fr": "Non, on ne peut pas l’exclure. Le mode de vie n’a pas été pris en compte."
+                  },
+                  "note": {
+                    "en": "Erfassen here means to record data.",
+                    "fr": "Erfassen signifie ici relever des données.",
+                    "de": "Erfassen heißt hier: Daten aufnehmen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "moderatorin",
+                  "text": "Und eine letzte Frage: Ließ sich der Befund replizieren?",
+                  "translation": {
+                    "en": "And one last question: could the finding be replicated?",
+                    "fr": "Et une dernière question : le résultat a-t-il pu être répliqué ?"
+                  },
+                  "note": {
+                    "en": "A finding carries more weight when other studies confirm it.",
+                    "fr": "Un résultat a plus de poids quand d’autres études le confirment.",
+                    "de": "Ein Befund hat mehr Gewicht, wenn andere Studien ihn bestätigen."
+                  },
+                  "expressionIds": ["replizieren"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "autor",
+                  "text": "Bislang nicht. In der nächsten Auflage werde ich das vorsichtiger formulieren.",
+                  "translation": {
+                    "en": "Not so far. In the next edition I will word that more cautiously.",
+                    "fr": "Pas jusqu’à présent. Dans la prochaine édition, je formulerai cela avec plus de prudence."
+                  },
+                  "note": {
+                    "en": "Polite, factual questions allow him to give way without losing face.",
+                    "fr": "Des questions polies et factuelles lui permettent de céder sans perdre la face.",
+                    "de": "Höfliche, sachliche Fragen erlauben ihm, ohne Gesichtsverlust einzulenken."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "nachhaken",
+                  "answerExplanation": {
+                    "en": "Politely announces a critical follow-up question.",
+                    "fr": "Annonce poliment une question critique.",
+                    "de": "Kündigt höflich eine kritische Rückfrage an."
+                  }
+                },
+                {
+                  "id": "stuetzt",
+                  "answerExplanation": {
+                    "en": "Asks for the evidence: sich stützen auf means to be based on.",
+                    "fr": "Demande les preuves : sich stützen auf signifie reposer sur.",
+                    "de": "Fragt nach den Belegen: Sich stützen auf heißt, auf etwas zu beruhen."
+                  }
+                },
+                {
+                  "id": "stichprobe",
+                  "answerExplanation": {
+                    "en": "Die Stichprobe is the group of people studied.",
+                    "fr": "Die Stichprobe est le groupe de personnes étudiées.",
+                    "de": "Die Stichprobe ist die Gruppe der untersuchten Personen."
+                  }
+                },
+                {
+                  "id": "kontrollgruppe",
+                  "answerExplanation": {
+                    "en": "Die Kontrollgruppe is the group used for comparison.",
+                    "fr": "Die Kontrollgruppe est le groupe qui sert de comparaison.",
+                    "de": "Die Kontrollgruppe ist die Gruppe, die zum Vergleich dient."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ausschliessen",
+                  "answerExplanation": {
+                    "en": "Suggests another explanation; a dass clause follows.",
+                    "fr": "Suggère une autre explication ; une proposition avec dass suit.",
+                    "de": "Bringt eine andere Erklärung ins Spiel; es folgt ein dass-Satz."
+                  }
+                },
+                {
+                  "id": "korrelation",
+                  "answerExplanation": {
+                    "en": "A link between two things does not by itself prove a cause.",
+                    "fr": "Un lien entre deux choses ne prouve pas à lui seul une cause.",
+                    "de": "Ein Zusammenhang allein beweist noch keine Ursache."
+                  }
+                },
+                {
+                  "id": "replizieren",
+                  "answerExplanation": {
+                    "en": "Replizieren means to obtain the same result again in a new study.",
+                    "fr": "Replizieren signifie obtenir de nouveau le même résultat dans une autre étude.",
+                    "de": "Replizieren heißt, in einer neuen Studie wieder dasselbe Ergebnis zu erhalten."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "stoerfaktor",
+                  "answerExplanation": {
+                    "en": "Der Störfaktor distorts the link being examined.",
+                    "fr": "Der Störfaktor fausse le lien examiné.",
+                    "de": "Der Störfaktor verzerrt den untersuchten Zusammenhang."
+                  }
+                },
+                {
+                  "id": "scheinkorrelation",
+                  "answerExplanation": {
+                    "en": "Schein- means apparent: the link does not rest on cause and effect.",
+                    "fr": "Schein- signifie apparent : le lien ne repose pas sur une relation de cause à effet.",
+                    "de": "Schein- heißt nur scheinbar: Der Zusammenhang beruht nicht auf Ursache und Wirkung."
+                  }
+                },
+                {
+                  "id": "interessenkonflikt",
+                  "answerExplanation": {
+                    "en": "For example, when a manufacturer pays for the study of its own product.",
+                    "fr": "Par exemple, quand un fabricant paie l’étude de son propre produit.",
+                    "de": "Zum Beispiel, wenn ein Hersteller die Studie zum eigenen Produkt bezahlt."
+                  }
+                },
+                {
+                  "id": "studiendesign",
+                  "answerExplanation": {
+                    "en": "Das Studiendesign is the way a study is set up.",
+                    "fr": "Das Studiendesign est la manière dont une étude est conçue.",
+                    "de": "Das Studiendesign ist die Art, wie eine Studie angelegt ist."
+                  }
+                },
+                {
+                  "id": "belastbar",
+                  "answerExplanation": {
+                    "en": "Belastbare Daten are solid enough to support a conclusion.",
+                    "fr": "Belastbare Daten : des données assez solides pour fonder une conclusion.",
+                    "de": "Belastbare Daten sind so solide, dass sie einen Schluss tragen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["stoerfaktor", "scheinkorrelation", "interessenkonflikt", "studiendesign"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "stuetzt",
+              "context": {
+                "roleId": "autor",
+                "text": "Zimt senkt den Blutzucker zuverlässiger als jedes Medikament."
+              },
+              "roleId": "moderatorin",
+              "before": "Das ist eine gewagte These.",
+              "after": "Auf eigene Messungen oder auf veröffentlichte Studien?",
+              "choiceExpressionIds": ["stichprobe", "stuetzt", "replizieren", "kontrollgruppe"],
+              "answerExplanation": {
+                "en": "The two suggestions with auf answer the question worauf?",
+                "fr": "Les deux propositions avec auf répondent à la question worauf ?",
+                "de": "Die beiden Vorschläge mit auf passen zur Frage worauf?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "stichprobe",
+              "context": {
+                "roleId": "autor",
+                "text": "An der Erhebung haben mehrere Kliniken teilgenommen."
+              },
+              "roleId": "moderatorin",
+              "before": "",
+              "after": "Eine Handvoll Patienten oder mehrere Hundert?",
+              "choiceExpressionIds": ["kontrollgruppe", "stuetzt", "stichprobe", "replizieren"],
+              "answerExplanation": {
+                "en": "A handful or several hundred: she is asking about the number of patients.",
+                "fr": "Une poignée ou plusieurs centaines : elle demande le nombre de patients.",
+                "de": "Eine Handvoll oder mehrere Hundert: Sie fragt nach der Zahl der Patienten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "kontrollgruppe",
+              "context": {
+                "roleId": "autor",
+                "text": "Nach vier Wochen mit dem Präparat ging es den Teilnehmenden deutlich besser."
+              },
+              "roleId": "moderatorin",
+              "before": "",
+              "after": "Ohne einen Vergleich mit Unbehandelten sagt das nämlich wenig aus.",
+              "choiceExpressionIds": ["kontrollgruppe", "stichprobe", "replizieren", "stuetzt"],
+              "answerExplanation": {
+                "en": "The comparison with untreated people is the job of the control group.",
+                "fr": "La comparaison avec des personnes non traitées est le rôle du groupe témoin.",
+                "de": "Den Vergleich mit Unbehandelten ermöglicht die Kontrollgruppe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "nachhaken",
+              "context": {
+                "roleId": "autor",
+                "text": "Das steht so in jeder seriösen Fachzeitschrift."
+              },
+              "roleId": "moderatorin",
+              "before": "",
+              "after": "in welcher zum Beispiel?",
+              "choiceExpressionIds": [
+                "ausschliessen",
+                "korrelation",
+                "kontrollgruppe",
+                "nachhaken"
+              ],
+              "answerExplanation": {
+                "en": "The short question continues after the colon, so it needs the polite opening.",
+                "fr": "La courte question suit les deux-points : il faut donc l’entrée en matière polie.",
+                "de": "Die kurze Frage schließt an den Doppelpunkt an, also passt der höfliche Einstieg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ausschliessen",
+              "context": {
+                "roleId": "autor",
+                "text": "Wer Nahrungsergänzungsmittel nimmt, lebt nachweislich länger."
+              },
+              "roleId": "moderatorin",
+              "before": "",
+              "after": "vor allem Wohlhabende dazu greifen, die ohnehin länger leben?",
+              "choiceExpressionIds": ["nachhaken", "ausschliessen", "stuetzt", "korrelation"],
+              "answerExplanation": {
+                "en": "The verb greifen comes at the end of its clause: a dass clause is needed.",
+                "fr": "Le verbe greifen est à la fin de sa proposition : il faut une proposition avec dass.",
+                "de": "Das Verb greifen steht am Ende seines Teilsatzes: Nötig ist ein dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "korrelation",
+              "context": {
+                "roleId": "autor",
+                "text": "Wo mehr Olivenöl verzehrt wird, gibt es weniger Herzinfarkte. Also schützt das Öl."
+              },
+              "roleId": "moderatorin",
+              "before": "Der Schluss ist verlockend, aber es gilt die alte Regel:",
+              "after": "",
+              "choiceExpressionIds": ["stuetzt", "stichprobe", "korrelation", "ausschliessen"],
+              "answerExplanation": {
+                "en": "A rule is a statement, not a question: a link does not prove a cause.",
+                "fr": "Une règle est une affirmation, pas une question : un lien ne prouve pas une cause.",
+                "de": "Eine Regel ist eine Aussage, keine Frage: Ein Zusammenhang beweist keine Ursache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "replizieren",
+              "context": {
+                "roleId": "autor",
+                "text": "Das Ergebnis stammt aus einer Studie von 2009."
+              },
+              "roleId": "moderatorin",
+              "before": "",
+              "after": "Oder ist es bei dieser einen Untersuchung geblieben?",
+              "choiceExpressionIds": ["replizieren", "stichprobe", "stuetzt", "kontrollgruppe"],
+              "answerExplanation": {
+                "en": "The alternative is a single study, so she is asking about a repeat of it.",
+                "fr": "L’autre possibilité est une étude unique : elle demande donc si on l’a répétée.",
+                "de": "Die Alternative ist eine einzige Untersuchung, also fragt sie nach einer Wiederholung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "nachhaken",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wenn" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "da kurz" },
+                { "tokenId": "t4", "text": "nachhaken" },
+                { "tokenId": "t5", "text": "darf:" },
+                { "tokenId": "t6", "text": "Wer hat" },
+                { "tokenId": "t7", "text": "daran" },
+                { "tokenId": "t8", "text": "teilgenommen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "In the wenn clause, darf comes last; the question follows after the colon.",
+                "fr": "Dans la proposition avec wenn, darf est à la fin ; la question suit les deux-points.",
+                "de": "Im wenn-Satz steht darf am Ende; nach dem Doppelpunkt folgt die Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "stuetzt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Worauf" },
+                { "tokenId": "t2", "text": "stützt sich" },
+                { "tokenId": "t3", "text": "diese" },
+                { "tokenId": "t4", "text": "Aussage" },
+                { "tokenId": "t5", "text": "in Ihrem" },
+                { "tokenId": "t6", "text": "Buch?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Worauf opens the question, the verb follows directly.",
+                "fr": "Worauf ouvre la question, le verbe suit directement.",
+                "de": "Worauf leitet die Frage ein, das Verb folgt direkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "stichprobe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "groß" },
+                { "tokenId": "t3", "text": "war" },
+                { "tokenId": "t4", "text": "die Stichprobe" },
+                { "tokenId": "t5", "text": "in dieser Erhebung?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Wie groß belongs together and comes before the verb.",
+                "fr": "Wie groß forme un tout et précède le verbe.",
+                "de": "Wie groß gehört zusammen und steht vor dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "kontrollgruppe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Gab" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "eine" },
+                { "tokenId": "t4", "text": "Kontrollgruppe," },
+                { "tokenId": "t5", "text": "die" },
+                { "tokenId": "t6", "text": "ein Placebo" },
+                { "tokenId": "t7", "text": "erhielt?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The relative clause follows Kontrollgruppe and ends with its verb.",
+                "fr": "La proposition relative suit Kontrollgruppe et se termine par son verbe.",
+                "de": "Der Relativsatz folgt auf Kontrollgruppe und endet mit seinem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ausschliessen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Lässt" },
+                { "tokenId": "t2", "text": "sich" },
+                { "tokenId": "t3", "text": "ausschließen," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Placeboeffekt" },
+                { "tokenId": "t6", "text": "dahintersteckt?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The yes-no question begins with the verb; the dass clause ends with its verb.",
+                "fr": "La question fermée commence par le verbe ; la proposition avec dass se termine par le sien.",
+                "de": "Die Ja-Nein-Frage beginnt mit dem Verb; der dass-Satz endet mit seinem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "korrelation",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Auch hier" },
+                { "tokenId": "t2", "text": "gilt:" },
+                { "tokenId": "t3", "text": "Korrelation" },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "nicht gleich" },
+                { "tokenId": "t6", "text": "Kausalität." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The set phrase follows the colon; both nouns stand without an article.",
+                "fr": "La formule figée suit les deux-points ; les deux noms sont sans article.",
+                "de": "Die feste Formel folgt auf den Doppelpunkt; beide Nomen stehen ohne Artikel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "replizieren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ließ sich" },
+                { "tokenId": "t2", "text": "der Befund" },
+                { "tokenId": "t3", "text": "replizieren," },
+                { "tokenId": "t4", "text": "etwa in" },
+                { "tokenId": "t5", "text": "einem anderen" },
+                { "tokenId": "t6", "text": "Labor?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The infinitive replizieren closes the question; the example with etwa is added after the comma.",
+                "fr": "L’infinitif replizieren clôt la question ; l’exemple avec etwa s’ajoute après la virgule.",
+                "de": "Der Infinitiv replizieren schließt die Frage ab; das Beispiel mit etwa folgt nach dem Komma."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "stuetzt",
+              "context": {
+                "roleId": "autor",
+                "text": "In meinem Buch steht, Ingwer helfe gegen Migräne."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Sie raten also davon ab, bei Migräne Ingwer zu nehmen."
+                },
+                { "optionId": "o2", "text": "Interessant. Worauf stützt sich diese Aussage?" },
+                { "optionId": "o3", "text": "Schade, dass Migräne in Ihrem Buch nicht vorkommt." },
+                { "optionId": "o4", "text": "Dann löst Ingwer Ihrer Ansicht nach Migräne aus." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks for the evidence; the other replies misstate what he said.",
+                "fr": "Elle demande les preuves ; les autres réponses déforment ses propos.",
+                "de": "Sie fragt nach den Belegen; die anderen Antworten geben seine Worte falsch wieder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "stichprobe",
+              "context": {
+                "roleId": "autor",
+                "text": "Wir haben Freiwillige aus einer einzigen Klinik befragt."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Dann war die Studie ja international angelegt." },
+                { "optionId": "o2", "text": "Sie haben also auf eine Befragung verzichtet." },
+                { "optionId": "o3", "text": "Demnach stammen die Daten aus mehreren Kliniken." },
+                { "optionId": "o4", "text": "Wie groß war die Stichprobe denn?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He has not said how many people took part; the other replies contradict him.",
+                "fr": "Il n’a pas dit combien de personnes ont participé ; les autres réponses le contredisent.",
+                "de": "Er hat nicht gesagt, wie viele Personen teilnahmen; die anderen Antworten widersprechen seinen Angaben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "kontrollgruppe",
+              "context": {
+                "roleId": "autor",
+                "text": "Nach der Kur schliefen die Teilnehmer deutlich besser."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Gab es eine Kontrollgruppe ohne Kur?" },
+                { "optionId": "o2", "text": "Dann hat die Kur den Schlaf also verschlechtert." },
+                { "optionId": "o3", "text": "Schade, dass sich beim Schlaf nichts verändert hat." },
+                { "optionId": "o4", "text": "Warum haben Sie den Schlaf nicht untersucht?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks for a comparison; the other replies contradict what he said.",
+                "fr": "Elle demande une comparaison ; les autres réponses contredisent ses propos.",
+                "de": "Sie fragt nach einem Vergleich; die anderen Antworten widersprechen seiner Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "nachhaken",
+              "context": {
+                "roleId": "autor",
+                "text": "Das haben mehrere unabhängige Studien bestätigt."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Wieso gibt es dazu bislang nur eine Studie?" },
+                { "optionId": "o2", "text": "Bedauerlich, dass niemand das bestätigen konnte." },
+                {
+                  "optionId": "o3",
+                  "text": "Wenn ich da kurz nachhaken darf: Welche Studien meinen Sie?"
+                },
+                { "optionId": "o4", "text": "Dann steht die Bestätigung also noch aus." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She politely asks which studies he means; the other replies ignore that there are several confirmations.",
+                "fr": "Elle demande poliment de quelles études il parle ; les autres réponses ignorent qu’il y a plusieurs confirmations.",
+                "de": "Sie fragt höflich, welche Studien gemeint sind; die anderen Antworten übergehen, dass es mehrere Bestätigungen gibt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ausschliessen",
+              "context": {
+                "roleId": "autor",
+                "text": "Wer täglich meditiert, hat einen niedrigeren Blutdruck."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Also treibt Meditation den Blutdruck in die Höhe." },
+                {
+                  "optionId": "o2",
+                  "text": "Lässt sich ausschließen, dass Meditierende sich auch mehr bewegen?"
+                },
+                { "optionId": "o3", "text": "Sie sehen da also keinerlei Zusammenhang." },
+                {
+                  "optionId": "o4",
+                  "text": "Warum haben Meditierende denn einen höheren Blutdruck?"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She suggests exercise as another explanation; the other replies get his statement wrong.",
+                "fr": "Elle propose l’activité physique comme autre explication ; les autres réponses déforment son affirmation.",
+                "de": "Sie bringt Bewegung als andere Erklärung ins Spiel; die anderen Antworten verdrehen seine Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "korrelation",
+              "context": {
+                "roleId": "autor",
+                "text": "Vieltelefonierer schlafen schlechter. Das Handy ist also schuld."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Sie halten das Handy demnach für harmlos." },
+                { "optionId": "o2", "text": "Dann schlafen Vieltelefonierer also besser." },
+                { "optionId": "o3", "text": "Gut, dass Sie die Ursache offenlassen." },
+                { "optionId": "o4", "text": "Vorsicht, Korrelation ist nicht gleich Kausalität." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He turns a link into a cause; the other replies do not match what he said.",
+                "fr": "Il fait d’un lien une cause ; les autres réponses ne correspondent pas à ses propos.",
+                "de": "Er macht aus einem Zusammenhang eine Ursache; die anderen Antworten passen nicht zu seiner Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "replizieren",
+              "context": {
+                "roleId": "autor",
+                "text": "Unsere Pilotstudie hat die Wirkung klar gezeigt."
+              },
+              "roleId": "moderatorin",
+              "options": [
+                { "optionId": "o1", "text": "Das tut mir leid. Woran ist sie gescheitert?" },
+                { "optionId": "o2", "text": "Dann haben Sie die Pilotstudie also abgebrochen." },
+                { "optionId": "o3", "text": "Ließ sich der Befund replizieren?" },
+                { "optionId": "o4", "text": "Warum wollten Sie keine Pilotstudie durchführen?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "After a first study, she asks whether the result was confirmed; the other replies contradict him.",
+                "fr": "Après une première étude, elle demande si le résultat a été confirmé ; les autres réponses le contredisent.",
+                "de": "Nach einer ersten Studie fragt sie, ob sich das Ergebnis bestätigt hat; die anderen Antworten widersprechen ihm."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given in brackets.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données entre parenthèses.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben stehen in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-stoerfaktor",
+              "wordId": "stoerfaktor",
+              "prompt": {
+                "en": "confounding factor (Störf…)",
+                "fr": "facteur de confusion (Störf…)"
+              },
+              "accepted": { "answers": ["der Störfaktor"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Störfaktor.",
+                "fr": "Nom masculin : der Störfaktor.",
+                "de": "Maskulines Nomen: der Störfaktor."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-scheinkorrelation",
+              "wordId": "scheinkorrelation",
+              "prompt": {
+                "en": "spurious correlation (Sch…)",
+                "fr": "corrélation fallacieuse (Sch…)"
+              },
+              "accepted": { "answers": ["die Scheinkorrelation"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Scheinkorrelation. Abstract nouns in -ion are feminine.",
+                "fr": "Nom féminin : die Scheinkorrelation. Les noms abstraits en -ion sont féminins.",
+                "de": "Feminines Nomen: die Scheinkorrelation. Abstrakta auf -ion sind feminin."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-interessenkonflikt",
+              "wordId": "interessenkonflikt",
+              "prompt": {
+                "en": "conflict of interest (Int…konf…)",
+                "fr": "conflit d’intérêts (Int…konf…)"
+              },
+              "accepted": { "answers": ["der Interessenkonflikt", "der Interessenskonflikt"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Interessenkonflikt.",
+                "fr": "Nom masculin : der Interessenkonflikt.",
+                "de": "Maskulines Nomen: der Interessenkonflikt."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-studiendesign",
+              "wordId": "studiendesign",
+              "prompt": { "en": "study design (Studiend…)", "fr": "plan d’étude (Studiend…)" },
+              "accepted": { "answers": ["das Studiendesign"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Studiendesign.",
+                "fr": "Nom neutre : das Studiendesign.",
+                "de": "Neutrales Nomen: das Studiendesign."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-belastbar",
+              "wordId": "belastbar",
+              "prompt": {
+                "en": "robust, of data (bela…)",
+                "fr": "solide, pour des données (bela…)"
+              },
+              "accepted": { "answers": ["belastbar"] },
+              "answerExplanation": {
+                "en": "Belastbar describes data that can support a conclusion.",
+                "fr": "Belastbar qualifie des données qui peuvent fonder une conclusion.",
+                "de": "Belastbar nennt man Daten, die einen Schluss tragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "nachhaken",
+              "context": { "roleId": "autor", "text": "Das Präparat ist klinisch getestet." },
+              "roleId": "moderatorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wenn" },
+                { "tokenId": "t2", "text": "ich da kurz" },
+                { "tokenId": "t3", "text": "nachhaken darf:" },
+                { "tokenId": "t4", "text": "Wer" },
+                { "tokenId": "t5", "text": "hat es" },
+                { "tokenId": "t6", "text": "getestet?" },
+                { "tokenId": "t7", "text": "darf nachhaken:" },
+                { "tokenId": "t8", "text": "nachzuhaken darf:" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After wenn, the conjugated verb darf comes last; dürfen takes the infinitive without zu.",
+                "fr": "Après wenn, le verbe conjugué darf est à la fin ; dürfen se construit avec l’infinitif sans zu.",
+                "de": "Nach wenn steht das konjugierte Verb darf am Ende; dürfen steht mit Infinitiv ohne zu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "ausschliessen",
+              "context": {
+                "roleId": "autor",
+                "text": "Seit der Umstellung haben meine Patienten kaum noch Beschwerden."
+              },
+              "roleId": "moderatorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Lässt sich" },
+                { "tokenId": "t2", "text": "ausschließen," },
+                { "tokenId": "t3", "text": "dass" },
+                { "tokenId": "t4", "text": "sie" },
+                { "tokenId": "t5", "text": "Medikamente" },
+                { "tokenId": "t6", "text": "nahmen?" },
+                { "tokenId": "t7", "text": "Lassen sich" },
+                { "tokenId": "t8", "text": "auszuschließen," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The dass clause is the subject, so the verb is singular: lässt. Sich lassen takes the infinitive without zu.",
+                "fr": "La proposition avec dass est le sujet, donc le verbe est au singulier : lässt. Sich lassen se construit avec l’infinitif sans zu.",
+                "de": "Der dass-Satz ist das Subjekt, also steht das Verb im Singular: lässt. Sich lassen steht mit Infinitiv ohne zu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "korrelation",
+              "context": {
+                "roleId": "autor",
+                "text": "Frühaufsteher sind gesünder, also macht frühes Aufstehen gesund."
+              },
+              "roleId": "moderatorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dabei gilt doch: Korrelation" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "nicht" },
+                { "tokenId": "t4", "text": "gleich Kausalität." },
+                { "tokenId": "t5", "text": "sind" },
+                { "tokenId": "t6", "text": "gleiche Kausalität." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Korrelation is singular, so ist; gleich has no ending here.",
+                "fr": "Korrelation est au singulier, donc ist ; gleich n’a pas de terminaison ici.",
+                "de": "Korrelation steht im Singular, also ist; gleich hat hier keine Endung."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "replizieren",
+              "context": {
+                "roleId": "autor",
+                "text": "Der Effekt ist in unserem Labor eindeutig nachgewiesen worden."
+              },
+              "roleId": "moderatorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ließ sich" },
+                { "tokenId": "t2", "text": "der Befund" },
+                { "tokenId": "t3", "text": "replizieren," },
+                { "tokenId": "t4", "text": "als andere Teams" },
+                { "tokenId": "t5", "text": "ihn prüften?" },
+                { "tokenId": "t6", "text": "repliziert," },
+                { "tokenId": "t7", "text": "ihm prüften?" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Sich lassen takes the infinitive (replizieren); prüfen takes the accusative (ihn).",
+                "fr": "Sich lassen se construit avec l’infinitif (replizieren) ; prüfen demande l’accusatif (ihn).",
+                "de": "Sich lassen steht mit Infinitiv (replizieren); prüfen verlangt den Akkusativ (ihn)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "autor",
+                  "before": "Selleriesaft entlastet die Leber. Das zeige ich in meinem neuen Buch.",
+                  "translation": {
+                    "en": "Celery juice eases the strain on the liver. I show that in my new book.",
+                    "fr": "Le jus de céleri soulage le foie. Je le montre dans mon nouveau livre."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "moderatorin",
+                  "before": "Eine mutige Behauptung.",
+                  "translation": {
+                    "en": "A bold claim. What is this statement based on?",
+                    "fr": "Une affirmation audacieuse. Sur quoi repose-t-elle ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-stuetzt",
+                    "expressionId": "stuetzt",
+                    "accepted": {
+                      "answers": [
+                        "Worauf stützt sich diese Aussage",
+                        "Worauf stützt sich diese Aussage?",
+                        "Worauf stützt diese Aussage sich",
+                        "Worauf stützt sich die Aussage",
+                        "Worauf stützt sich Ihre Aussage"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Sich stützen auf becomes worauf in a question about things: Worauf stützt sich diese Aussage?",
+                      "fr": "Sich stützen auf donne worauf dans une question sur une chose : Worauf stützt sich diese Aussage?",
+                      "de": "Aus sich stützen auf wird in der Frage nach Sachen worauf: Worauf stützt sich diese Aussage?"
+                    }
+                  },
+                  "after": "? (sich stützen, Aussage)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "autor",
+                  "before": "Auf Blutwerte, die ich in meiner Praxis erhoben habe.",
+                  "translation": {
+                    "en": "On blood values that I collected in my practice.",
+                    "fr": "Sur des analyses de sang que j’ai réalisées dans mon cabinet."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "moderatorin",
+                  "before": "Verstehe.",
+                  "translation": {
+                    "en": "I see. How large was the sample?",
+                    "fr": "Je vois. Quelle était la taille de l’échantillon ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-stichprobe",
+                    "expressionId": "stichprobe",
+                    "accepted": {
+                      "answers": [
+                        "Wie groß war die Stichprobe",
+                        "Wie groß war die Stichprobe?",
+                        "Wie groß war denn die Stichprobe",
+                        "Wie groß war Ihre Stichprobe"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks how many people were studied: Wie groß war die Stichprobe?",
+                      "fr": "Elle demande combien de personnes ont été étudiées : Wie groß war die Stichprobe?",
+                      "de": "Sie fragt, wie viele Personen untersucht wurden: Wie groß war die Stichprobe?"
+                    }
+                  },
+                  "after": "? (groß, Stichprobe)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "autor",
+                  "before": "Achtzehn Personen, die den Saft vier Wochen lang getrunken haben.",
+                  "translation": {
+                    "en": "Eighteen people who drank the juice for four weeks.",
+                    "fr": "Dix-huit personnes qui ont bu le jus pendant quatre semaines."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "moderatorin",
+                  "before": "Das ist überschaubar.",
+                  "translation": {
+                    "en": "That is a modest number. Was there a control group?",
+                    "fr": "C’est assez modeste. Y avait-il un groupe témoin ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-kontrollgruppe",
+                    "expressionId": "kontrollgruppe",
+                    "accepted": {
+                      "answers": [
+                        "Gab es eine Kontrollgruppe",
+                        "Gab es eine Kontrollgruppe?",
+                        "Gab es denn eine Kontrollgruppe",
+                        "Gab es auch eine Kontrollgruppe",
+                        "Gab es eine Vergleichsgruppe"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Es gibt in the Präteritum, with the accusative: Gab es eine Kontrollgruppe?",
+                      "fr": "Es gibt au Präteritum, avec l’accusatif : Gab es eine Kontrollgruppe?",
+                      "de": "Es gibt im Präteritum, mit Akkusativ: Gab es eine Kontrollgruppe?"
+                    }
+                  },
+                  "after": "? (es gibt, Präteritum)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "autor",
+                  "before": "Nein, aber die Leberwerte haben sich bei fast allen verbessert.",
+                  "translation": {
+                    "en": "No, but the liver values improved in almost all of them.",
+                    "fr": "Non, mais les valeurs hépatiques se sont améliorées chez presque tous."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "moderatorin",
+                  "before": "Das mag sein, aber",
+                  "translation": {
+                    "en": "That may be, but correlation does not equal causation.",
+                    "fr": "C’est possible, mais corrélation n’est pas causalité."
+                  },
+                  "gap": {
+                    "gapId": "gap-korrelation",
+                    "expressionId": "korrelation",
+                    "accepted": {
+                      "answers": [
+                        "Korrelation ist nicht gleich Kausalität",
+                        "Korrelation ist nicht gleich Kausalität."
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The set phrase has no articles: Korrelation ist nicht gleich Kausalität.",
+                      "fr": "La formule figée n’a pas d’article : Korrelation ist nicht gleich Kausalität.",
+                      "de": "Die feste Formel steht ohne Artikel: Korrelation ist nicht gleich Kausalität."
+                    }
+                  },
+                  "after": ". (sein, nicht gleich)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "autor",
+                  "before": "Zugegeben, die Daten sind noch nicht belastbar. Eine größere Studie ist geplant.",
+                  "translation": {
+                    "en": "Admittedly, the data are not robust yet. A larger study is planned.",
+                    "fr": "J’admets que les données ne sont pas encore solides. Une étude plus vaste est prévue."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "moderatorin",
+                  "before": "Dann laden wir Sie gern wieder ein, sobald die Ergebnisse vorliegen.",
+                  "translation": {
+                    "en": "Then we will gladly invite you again as soon as the results are available.",
+                    "fr": "Alors nous vous réinviterons volontiers dès que les résultats seront disponibles."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

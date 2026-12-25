@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-hotel-booking-confirmation",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a hotel booking confirmation",
+  "objective": {
+    "en": "Read a hotel booking confirmation email and find the dates, the room, the price, the check-in time and the last day you can cancel for free.",
+    "fr": "Lire l’e-mail de confirmation d’une réservation d’hôtel et retrouver les dates, la chambre, le prix, l’heure d’arrivée et le dernier jour pour annuler gratuitement.",
+    "de": "Eine Buchungsbestätigung von einem Hotel lesen und die Daten, das Zimmer, den Preis, die Check-in-Zeit und den letzten Tag für eine kostenlose Stornierung finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:07:44.564Z",
+    "inputHashes": {
+      "outline": "3b21c0c0f0a4d1ab755a373c4e19ae74549dfc612954f32bd77e2e9937523653",
+      "brief": "f39cdd645858dd83147ec95dbc14284a1f4bca3ea098485ce0791149c7a2ae71"
+    }
+  },
+  "kind": "reading",
+  "theme": "travel",
+  "genre": "email",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Your booking is confirmed",
+      "meta": ["From: Seaview Hotel, Brighton", "To: Emma Clarke", "Date: Tuesday 6 April"],
+      "paragraphs": [
+        "Dear Emma,",
+        "Thank you for your booking at the Seaview Hotel. We are happy to confirm your stay.",
+        "Arrival: Friday 14 May\nDeparture: Monday 17 May (3 nights)\nRoom: one double room with a sea view\nPrice: £285 in total, breakfast included",
+        "Check-in is from 3 p.m. If you arrive earlier, you can leave your bags at reception. On your last day, please check out before 11 a.m.",
+        "You can cancel for free until Monday 10 May. After that date, you pay for the first night (£95). You don’t need to pay now: you can pay by card when you arrive.",
+        "We look forward to meeting you!\nDaniel Reed\nReservations"
+      ],
+      "highlights": [
+        { "keywordId": "stay", "text": "stay" },
+        { "keywordId": "in-total", "text": "in total" },
+        { "keywordId": "included", "text": "included" },
+        { "keywordId": "cancel", "text": "cancel" },
+        { "keywordId": "for-free", "text": "for free" },
+        { "keywordId": "until", "text": "until" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Booking confirmation",
+      "meta": ["From: Thistle Hostel, Edinburgh", "To: Lucas Martin"],
+      "paragraphs": [
+        "Hi Lucas,\nYour booking is confirmed!",
+        "Dates: Thursday 8 July to Saturday 10 July (2 nights)\nRoom: one bed in a room for six people\nPrice: £56 in total. Breakfast is not included, but you can buy it for £6.",
+        "Check-in is from 2 p.m. to 10 p.m. You can cancel for free until Tuesday 6 July.",
+        "See you soon!\nThe Thistle Hostel team"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["stay", "in-total", "included", "cancel", "for-free", "until"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["stay", "in-total", "included", "cancel", "for-free", "until"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 105,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 85
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why does the hotel write to Emma?",
+              "options": [
+                { "optionId": "o1", "text": "To say that the hotel is full" },
+                { "optionId": "o2", "text": "To confirm her booking" },
+                { "optionId": "o3", "text": "To change the dates of her stay" },
+                { "optionId": "o4", "text": "To ask her for a review" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says it: Your booking is confirmed. The email then gives the details of her stay.",
+                "fr": "Le titre le dit : Your booking is confirmed. L’e-mail donne ensuite les détails de son séjour.",
+                "de": "Der Titel sagt es: Your booking is confirmed. Danach nennt die E-Mail die Einzelheiten ihres Aufenthalts."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-dates",
+              "question": "When is Emma’s stay at the hotel?",
+              "options": [
+                { "optionId": "o1", "text": "From 6 April to 10 May" },
+                { "optionId": "o2", "text": "From 10 May to 14 May" },
+                { "optionId": "o3", "text": "From 14 May to 17 May" },
+                { "optionId": "o4", "text": "From 10 May to 17 May" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Look at Arrival: Friday 14 May and Departure: Monday 17 May. 6 April is the date of the email, and 10 May is the last day to cancel for free.",
+                "fr": "Regarde Arrival: Friday 14 May et Departure: Monday 17 May. Le 6 avril est la date de l’e-mail et le 10 mai, le dernier jour pour annuler gratuitement.",
+                "de": "Sieh dir Arrival: Friday 14 May und Departure: Monday 17 May an. Der 6. April ist das Datum der E-Mail, und der 10. Mai ist der letzte Tag für eine kostenlose Stornierung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-room-price",
+              "question": "What does Emma get for £285?",
+              "options": [
+                { "optionId": "o1", "text": "A double room for three nights, with breakfast" },
+                { "optionId": "o2", "text": "A double room for three nights, without breakfast" },
+                { "optionId": "o3", "text": "A double room for one night, with breakfast" },
+                { "optionId": "o4", "text": "A single room for three nights, with breakfast" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "It is one double room, and £285 in total is the price for all 3 nights. Breakfast included means that she doesn’t pay extra for breakfast.",
+                "fr": "C’est one double room, et £285 in total est le prix des 3 nuits. Breakfast included veut dire qu’elle ne paie pas de supplément pour le petit-déjeuner.",
+                "de": "Es ist one double room, und £285 in total ist der Preis für alle 3 Nächte. Breakfast included heißt, dass sie für das Frühstück nichts extra zahlt."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-check-in",
+              "statement": "The email says that Emma can check in at 1 p.m. on Friday.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Check-in is from 3 p.m. Before that, she can only leave her bags at reception.",
+                "fr": "Faux : Check-in is from 3 p.m. Avant 15 h, elle peut seulement laisser ses bagages à la réception.",
+                "de": "Falsch: Check-in is from 3 p.m. Vorher kann sie nur ihr Gepäck an der Rezeption lassen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-cancel",
+              "question": "Emma wants to cancel and pay nothing. What is the last day she can do this?",
+              "options": [
+                { "optionId": "o1", "text": "Tuesday 11 May" },
+                { "optionId": "o2", "text": "Friday 14 May" },
+                { "optionId": "o3", "text": "Monday 17 May" },
+                { "optionId": "o4", "text": "Monday 10 May" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "You can cancel for free until Monday 10 May. From 11 May, she pays £95 for the first night.",
+                "fr": "You can cancel for free until Monday 10 May. À partir du 11 mai, elle paie 95 £ pour la première nuit.",
+                "de": "You can cancel for free until Monday 10 May. Ab dem 11. Mai zahlt sie 95 £ für die erste Nacht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Imagine that Emma gets to the hotel at 1 p.m. on 14 May. Use the email to put the events in order, from first to last.",
+            "fr": "Imagine qu’Emma arrive à l’hôtel à 13 h le 14 mai. À l’aide de l’e-mail, remets les événements dans l’ordre, du premier au dernier.",
+            "de": "Stell dir vor, Emma kommt am 14. Mai um 13 Uhr im Hotel an. Bring die Ereignisse mithilfe der E-Mail in die richtige Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Emma checks in and goes to her room." },
+                { "pieceId": "p2", "text": "It is the last day to cancel for free." },
+                { "pieceId": "p5", "text": "Emma checks out of the hotel." },
+                { "pieceId": "p1", "text": "The hotel sends Emma a confirmation email." },
+                { "pieceId": "p3", "text": "Emma arrives early and leaves her bags at reception." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The email is from 6 April and free cancellation ends on 10 May. On 14 May, Emma leaves her bags first, because check-in is from 3 p.m. She checks out on 17 May.",
+                "fr": "L’e-mail date du 6 avril et l’annulation gratuite se termine le 10 mai. Le 14 mai, Emma laisse d’abord ses bagages, car le check-in commence à 15 h. Elle quitte l’hôtel le 17 mai.",
+                "de": "Die E-Mail ist vom 6. April, und die kostenlose Stornierung endet am 10. Mai. Am 14. Mai lässt Emma zuerst ihr Gepäck an der Rezeption, denn der Check-in beginnt um 15 Uhr. Am 17. Mai checkt sie aus."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-leave",
+              "question": "When does Lucas’s stay end?",
+              "options": [
+                { "optionId": "o1", "text": "On Tuesday 6 July" },
+                { "optionId": "o2", "text": "On Saturday 10 July" },
+                { "optionId": "o3", "text": "On Thursday 8 July" },
+                { "optionId": "o4", "text": "On Friday 9 July" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The dates are Thursday 8 July to Saturday 10 July. He arrives on the first date and leaves on the second.",
+                "fr": "Les dates sont Thursday 8 July to Saturday 10 July. Il arrive à la première date et part à la deuxième.",
+                "de": "Die Daten sind Thursday 8 July to Saturday 10 July. Am ersten Datum kommt er an, am zweiten reist er ab."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-room",
+              "question": "What kind of room is Lucas’s bed in?",
+              "options": [
+                { "optionId": "o1", "text": "A single room" },
+                { "optionId": "o2", "text": "A double room" },
+                { "optionId": "o3", "text": "A room for four people" },
+                { "optionId": "o4", "text": "A room for six people" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The email says: one bed in a room for six people. Lucas books one bed, not the whole room.",
+                "fr": "L’e-mail dit : one bed in a room for six people. Lucas réserve un lit, pas toute la chambre.",
+                "de": "In der E-Mail steht: one bed in a room for six people. Lucas bucht ein Bett, nicht das ganze Zimmer."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-price",
+              "question": "How much do the two nights cost in total, without breakfast?",
+              "options": [
+                { "optionId": "o1", "text": "£56" },
+                { "optionId": "o2", "text": "£62" },
+                { "optionId": "o3", "text": "£112" },
+                { "optionId": "o4", "text": "£28" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "£56 in total is the price for both nights. Breakfast is not included: it costs £6 more.",
+                "fr": "£56 in total est le prix des deux nuits. Le petit-déjeuner n’est pas compris : il coûte 6 £ de plus.",
+                "de": "£56 in total ist der Preis für beide Nächte. Das Frühstück ist nicht inbegriffen: Es kostet 6 £ extra."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-check-in",
+              "statement": "Lucas can check in at 9 p.m. on Thursday.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Check-in is from 2 p.m. to 10 p.m., so 9 p.m. is not too late.",
+                "fr": "Vrai : Check-in is from 2 p.m. to 10 p.m., donc 21 h n’est pas trop tard.",
+                "de": "Richtig: Check-in is from 2 p.m. to 10 p.m., also ist 21 Uhr nicht zu spät."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cancel",
+              "question": "What is the last day Lucas can cancel for free?",
+              "options": [
+                { "optionId": "o1", "text": "Wednesday 7 July" },
+                { "optionId": "o2", "text": "Thursday 8 July" },
+                { "optionId": "o3", "text": "Tuesday 6 July" },
+                { "optionId": "o4", "text": "Saturday 10 July" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "You can cancel for free until Tuesday 6 July. That is two days before he arrives.",
+                "fr": "You can cancel for free until Tuesday 6 July. C’est deux jours avant son arrivée.",
+                "de": "You can cancel for free until Tuesday 6 July. Das ist zwei Tage vor seiner Ankunft."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1448 @@
+{
+  "schemaVersion": 2,
+  "id": "en-asking-a-neighbour-for-a-favour",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Asking a neighbour for a favour",
+  "objective": {
+    "en": "Ask a neighbour for a favour, borrow something, say yes or no to a request and offer help in return.",
+    "fr": "Demander un service à un voisin, emprunter quelque chose, accepter ou refuser une demande et proposer ton aide en retour.",
+    "de": "Einen Nachbarn um einen Gefallen bitten, etwas ausleihen, auf Bitten mit Ja oder Nein antworten und selbst Hilfe anbieten."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:41:04.046Z",
+    "inputHashes": {
+      "outline": "1defe68aafbd6bf3793aec20943270464c86127379d6269b3b86d409802049d9",
+      "brief": "c0f3e7c08c76ae1fc283374c4df9a4c8cfad41cf1bd7ecbb278823e23f70ef97"
+    }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["ladder", "drill", "spare-key", "feed", "lend"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "do-me-a-favour",
+                "could-you",
+                "can-i-borrow",
+                "sure-no-problem",
+                "sorry-i-cant",
+                "let-me-know"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "emma",
+                  "text": "Hi, Tom. Can you do me a favour?",
+                  "translation": {
+                    "fr": "Salut, Tom. Tu peux me rendre un service ?",
+                    "de": "Hallo, Tom. Kannst du mir einen Gefallen tun?"
+                  },
+                  "note": {
+                    "en": "Emma asks for a favour before she explains it.",
+                    "fr": "Emma demande un service avant de l’expliquer.",
+                    "de": "Emma bittet um einen Gefallen, bevor sie ihn erklärt."
+                  },
+                  "expressionIds": ["do-me-a-favour"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "tom",
+                  "text": "Maybe! What do you need?",
+                  "translation": {
+                    "fr": "Peut-être ! De quoi as-tu besoin ?",
+                    "de": "Vielleicht! Was brauchst du?"
+                  },
+                  "note": {
+                    "en": "Tom wants to know more before he says yes.",
+                    "fr": "Tom veut en savoir plus avant de dire oui.",
+                    "de": "Tom möchte mehr wissen, bevor er Ja sagt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "emma",
+                  "text": "I’m going on holiday on Friday. Could you water my plants while I’m away?",
+                  "translation": {
+                    "fr": "Je pars en vacances vendredi. Est-ce que tu pourrais arroser mes plantes pendant mon absence ?",
+                    "de": "Ich fahre am Freitag in den Urlaub. Könntest du meine Pflanzen gießen, während ich weg bin?"
+                  },
+                  "note": {
+                    "en": "Could you + verb: water, not to water. Away means not at home.",
+                    "fr": "Could you + verbe : water, pas to water. Away veut dire absent de chez soi.",
+                    "de": "Could you + Verb: water, nicht to water. Away heißt nicht zu Hause."
+                  },
+                  "expressionIds": ["could-you"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "tom",
+                  "text": "Sure, no problem. How often do they need water?",
+                  "translation": {
+                    "fr": "Bien sûr, pas de problème. Elles ont besoin d’eau tous les combien ?",
+                    "de": "Klar, kein Problem. Wie oft brauchen sie Wasser?"
+                  },
+                  "note": {
+                    "en": "Tom says yes and asks a useful question.",
+                    "fr": "Tom dit oui et pose une question utile.",
+                    "de": "Tom sagt Ja und stellt eine nützliche Frage."
+                  },
+                  "expressionIds": ["sure-no-problem"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "emma",
+                  "text": "Twice a week. Could you feed my cat, too?",
+                  "translation": {
+                    "fr": "Deux fois par semaine. Est-ce que tu pourrais aussi nourrir mon chat ?",
+                    "de": "Zweimal pro Woche. Könntest du auch meine Katze füttern?"
+                  },
+                  "note": {
+                    "en": "Too at the end adds a second request.",
+                    "fr": "Too à la fin ajoute une deuxième demande.",
+                    "de": "Too am Ende fügt eine zweite Bitte hinzu."
+                  },
+                  "expressionIds": ["could-you"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "tom",
+                  "text": "I’m sorry, I can’t. Cats make me ill.",
+                  "translation": {
+                    "fr": "Je suis désolé, je ne peux pas. Les chats me rendent malade.",
+                    "de": "Es tut mir leid, ich kann nicht. Katzen machen mich krank."
+                  },
+                  "note": {
+                    "en": "Tom says no politely and gives a reason.",
+                    "fr": "Tom refuse poliment et donne une raison.",
+                    "de": "Tom lehnt höflich ab und nennt einen Grund."
+                  },
+                  "expressionIds": ["sorry-i-cant"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "emma",
+                  "text": "That’s OK. I can ask my sister. Here’s my spare key.",
+                  "translation": {
+                    "fr": "Ce n’est pas grave. Je peux demander à ma sœur. Voici ma clé de rechange.",
+                    "de": "Das macht nichts. Ich kann meine Schwester fragen. Hier ist mein Ersatzschlüssel."
+                  },
+                  "note": {
+                    "en": "That’s OK is a friendly answer when someone says no.",
+                    "fr": "That’s OK est une réponse sympathique quand quelqu’un refuse.",
+                    "de": "That’s OK ist eine freundliche Antwort, wenn jemand Nein sagt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "tom",
+                  "text": "Thanks. Can I borrow your ladder this weekend?",
+                  "translation": {
+                    "fr": "Merci. Est-ce que je peux emprunter ton échelle ce week-end ?",
+                    "de": "Danke. Kann ich mir dieses Wochenende deine Leiter leihen?"
+                  },
+                  "note": {
+                    "en": "Now Tom asks for something. He will give the ladder back.",
+                    "fr": "Maintenant, c’est Tom qui demande quelque chose. Il rendra l’échelle.",
+                    "de": "Jetzt bittet Tom um etwas. Er gibt die Leiter wieder zurück."
+                  },
+                  "expressionIds": ["can-i-borrow"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "emma",
+                  "text": "Of course! I can lend you my drill, too. Let me know if you need anything.",
+                  "translation": {
+                    "fr": "Bien sûr ! Je peux aussi te prêter ma perceuse. Dis-moi si tu as besoin de quelque chose.",
+                    "de": "Natürlich! Ich kann dir auch meine Bohrmaschine leihen. Sag mir Bescheid, wenn du etwas brauchst."
+                  },
+                  "note": {
+                    "en": "Emma offers help in return. She lends, Tom borrows.",
+                    "fr": "Emma propose son aide en retour. Elle prête (lend), Tom emprunte (borrow).",
+                    "de": "Emma bietet selbst Hilfe an. Sie gibt etwas (lend), Tom leiht es sich (borrow)."
+                  },
+                  "expressionIds": ["let-me-know"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "tom",
+                  "text": "Thanks, Emma. Have a great holiday!",
+                  "translation": {
+                    "fr": "Merci, Emma. Passe de très bonnes vacances !",
+                    "de": "Danke, Emma. Schönen Urlaub!"
+                  },
+                  "note": {
+                    "en": "A friendly way to end the conversation.",
+                    "fr": "Une façon sympathique de finir la conversation.",
+                    "de": "Ein freundliches Ende für das Gespräch."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "do-me-a-favour",
+                  "answerExplanation": {
+                    "en": "Say this first, before you explain what you need.",
+                    "fr": "Dis-le d’abord, avant d’expliquer ce qu’il te faut.",
+                    "de": "Sag das zuerst, bevor du erklärst, was du brauchst."
+                  }
+                },
+                {
+                  "id": "could-you",
+                  "answerExplanation": {
+                    "en": "A polite request: Could you + verb without to.",
+                    "fr": "Une demande polie : Could you + verbe sans to.",
+                    "de": "Eine höfliche Bitte: Could you + Verb ohne to."
+                  }
+                },
+                {
+                  "id": "can-i-borrow",
+                  "answerExplanation": {
+                    "en": "You want to use something and then give it back.",
+                    "fr": "Tu veux utiliser un objet, puis le rendre.",
+                    "de": "Du möchtest etwas benutzen und dann zurückgeben."
+                  }
+                },
+                {
+                  "id": "sure-no-problem",
+                  "answerExplanation": {
+                    "en": "A friendly yes to a request.",
+                    "fr": "Un oui amical à une demande.",
+                    "de": "Ein freundliches Ja zu einer Bitte."
+                  }
+                },
+                {
+                  "id": "sorry-i-cant",
+                  "answerExplanation": {
+                    "en": "A polite no when someone asks you to do something.",
+                    "fr": "Un non poli quand on te demande de faire quelque chose.",
+                    "de": "Ein höfliches Nein, wenn dich jemand um etwas bittet."
+                  }
+                },
+                {
+                  "id": "let-me-know",
+                  "answerExplanation": {
+                    "en": "Offers your help for later. Let me know means tell me.",
+                    "fr": "Pour proposer ton aide pour plus tard. Let me know veut dire dis-moi.",
+                    "de": "Damit bietest du Hilfe für später an. Let me know heißt sag mir Bescheid."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "ladder",
+                  "answerExplanation": {
+                    "en": "You climb a ladder to reach high places.",
+                    "fr": "On monte sur une échelle pour atteindre un endroit en hauteur.",
+                    "de": "Man steigt auf eine Leiter, um hohe Stellen zu erreichen."
+                  }
+                },
+                {
+                  "id": "drill",
+                  "answerExplanation": {
+                    "en": "A drill makes holes.",
+                    "fr": "Une perceuse fait des trous.",
+                    "de": "Eine Bohrmaschine macht Löcher."
+                  }
+                },
+                {
+                  "id": "spare-key",
+                  "answerExplanation": {
+                    "en": "A spare key is a second key.",
+                    "fr": "Une clé de rechange est une deuxième clé.",
+                    "de": "Ein Ersatzschlüssel ist ein zweiter Schlüssel."
+                  }
+                },
+                {
+                  "id": "feed",
+                  "answerExplanation": {
+                    "en": "To feed an animal is to give it food.",
+                    "fr": "Nourrir un animal, c’est lui donner à manger.",
+                    "de": "Ein Tier zu füttern heißt, ihm Futter zu geben."
+                  }
+                },
+                {
+                  "id": "lend",
+                  "answerExplanation": {
+                    "en": "The person who gives lends; the person who takes borrows.",
+                    "fr": "La personne qui donne prête (lend) ; celle qui prend emprunte (borrow).",
+                    "de": "Wer etwas gibt, verleiht es (lend); wer es nimmt, leiht es sich (borrow)."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "do-me-a-favour",
+              "context": { "roleId": "tom", "text": "Hi, Emma. Are you OK?" },
+              "roleId": "emma",
+              "before": "Yes, thanks, but I need some help.",
+              "after": "",
+              "choiceExpressionIds": [
+                "do-me-a-favour",
+                "sure-no-problem",
+                "sorry-i-cant",
+                "can-i-borrow"
+              ],
+              "answerExplanation": {
+                "en": "Emma needs help, so she asks for a favour.",
+                "fr": "Emma a besoin d’aide, donc elle demande un service.",
+                "de": "Emma braucht Hilfe, also bittet sie um einen Gefallen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "could-you",
+              "context": { "roleId": "tom", "text": "What can I do for you?" },
+              "roleId": "emma",
+              "before": "",
+              "after": "feed my fish on Sunday?",
+              "choiceExpressionIds": [
+                "can-i-borrow",
+                "could-you",
+                "let-me-know",
+                "sure-no-problem"
+              ],
+              "answerExplanation": {
+                "en": "Could you is followed by a verb: feed. After Can I borrow you need a thing.",
+                "fr": "Could you est suivi d’un verbe : feed. Après Can I borrow, il faut un objet.",
+                "de": "Nach Could you steht ein Verb: feed. Nach Can I borrow steht eine Sache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "can-i-borrow",
+              "context": { "roleId": "emma", "text": "Hi, Tom. What do you need?" },
+              "roleId": "tom",
+              "before": "",
+              "after": "your drill for an hour?",
+              "choiceExpressionIds": [
+                "could-you",
+                "do-me-a-favour",
+                "can-i-borrow",
+                "sorry-i-cant"
+              ],
+              "answerExplanation": {
+                "en": "Tom wants to use the drill for a short time: Can I borrow + thing.",
+                "fr": "Tom veut utiliser la perceuse un moment : Can I borrow + objet.",
+                "de": "Tom möchte die Bohrmaschine kurz benutzen: Can I borrow + Sache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "sure-no-problem",
+              "context": { "roleId": "emma", "text": "Could you take a parcel for me tomorrow?" },
+              "roleId": "tom",
+              "before": "",
+              "after": "I’m at home all day tomorrow.",
+              "choiceExpressionIds": [
+                "sorry-i-cant",
+                "sure-no-problem",
+                "could-you",
+                "can-i-borrow"
+              ],
+              "answerExplanation": {
+                "en": "Tom is at home, so he can say yes.",
+                "fr": "Tom est chez lui, donc il peut dire oui.",
+                "de": "Tom ist zu Hause, also kann er Ja sagen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "sorry-i-cant",
+              "context": { "roleId": "tom", "text": "Could you lend me your ladder today?" },
+              "roleId": "emma",
+              "before": "",
+              "after": "My brother has it this week.",
+              "choiceExpressionIds": [
+                "sure-no-problem",
+                "do-me-a-favour",
+                "could-you",
+                "sorry-i-cant"
+              ],
+              "answerExplanation": {
+                "en": "Emma hasn’t got the ladder now, so she says no and gives the reason.",
+                "fr": "Emma n’a pas l’échelle en ce moment, donc elle dit non et donne la raison.",
+                "de": "Emma hat die Leiter gerade nicht, also sagt sie Nein und nennt den Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "let-me-know",
+              "context": { "roleId": "emma", "text": "Thanks for your help with my plants, Tom!" },
+              "roleId": "tom",
+              "before": "You’re welcome.",
+              "after": "I’m always happy to help.",
+              "choiceExpressionIds": [
+                "sorry-i-cant",
+                "do-me-a-favour",
+                "let-me-know",
+                "can-i-borrow"
+              ],
+              "answerExplanation": {
+                "en": "Tom is happy to help, so he offers more help.",
+                "fr": "Tom est content d’aider, donc il propose encore son aide.",
+                "de": "Tom hilft gern, also bietet er weitere Hilfe an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "do-me-a-favour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Hi, Ben." },
+                { "tokenId": "t2", "text": "Can" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "do" },
+                { "tokenId": "t5", "text": "me" },
+                { "tokenId": "t6", "text": "a favour?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The person comes before the favour: do me a favour.",
+                "fr": "La personne vient avant le service : do me a favour.",
+                "de": "Die Person steht vor dem Gefallen: do me a favour."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "could-you",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "feed" },
+                { "tokenId": "t4", "text": "my dog" },
+                { "tokenId": "t5", "text": "on Monday?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Could you, then the verb, then the object and the day.",
+                "fr": "Could you, puis le verbe, puis le complément et le jour.",
+                "de": "Could you, dann das Verb, dann das Objekt und der Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "can-i-borrow",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Can" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "borrow" },
+                { "tokenId": "t4", "text": "your" },
+                { "tokenId": "t5", "text": "garden chairs" },
+                { "tokenId": "t6", "text": "on Sunday?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In the question, can comes before I. The thing follows borrow.",
+                "fr": "Dans la question, can vient avant I. L’objet suit borrow.",
+                "de": "In der Frage steht can vor I. Die Sache folgt auf borrow."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "sure-no-problem",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sure," },
+                { "tokenId": "t2", "text": "no" },
+                { "tokenId": "t3", "text": "problem. I" },
+                { "tokenId": "t4", "text": "can" },
+                { "tokenId": "t5", "text": "do it" },
+                { "tokenId": "t6", "text": "tonight." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Say yes first, then say when you can help.",
+                "fr": "Dis d’abord oui, puis dis quand tu peux aider.",
+                "de": "Sag zuerst Ja und dann, wann du helfen kannst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "sorry-i-cant",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "sorry," },
+                { "tokenId": "t3", "text": "I" },
+                { "tokenId": "t4", "text": "can’t. We’re" },
+                { "tokenId": "t5", "text": "away" },
+                { "tokenId": "t6", "text": "on Saturday." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Say sorry first, then no, then the reason.",
+                "fr": "Excuse-toi d’abord, puis dis non, puis donne la raison.",
+                "de": "Entschuldige dich zuerst, sag dann Nein und nenne den Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "let-me-know",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Let" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "know" },
+                { "tokenId": "t4", "text": "if" },
+                { "tokenId": "t5", "text": "you need" },
+                { "tokenId": "t6", "text": "anything" },
+                { "tokenId": "t7", "text": "tomorrow." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Let me know comes first, then if + you need.",
+                "fr": "Let me know vient d’abord, puis if + you need.",
+                "de": "Zuerst kommt Let me know, dann if + you need."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "sure-no-problem",
+              "context": { "roleId": "emma", "text": "Could you water my flowers this weekend?" },
+              "roleId": "tom",
+              "options": [
+                { "optionId": "o1", "text": "Thanks, that’s very kind of you." },
+                { "optionId": "o2", "text": "Sure, no problem. I’m here all weekend." },
+                { "optionId": "o3", "text": "Yes, I can borrow them." },
+                { "optionId": "o4", "text": "You’re welcome. They’re very nice." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Emma asks for help, and Tom says yes.",
+                "fr": "Emma demande de l’aide, et Tom dit oui.",
+                "de": "Emma bittet um Hilfe, und Tom sagt Ja."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "sorry-i-cant",
+              "context": { "roleId": "tom", "text": "Could you help me with my fence on Sunday?" },
+              "roleId": "emma",
+              "options": [
+                { "optionId": "o1", "text": "Sure, no problem. I’m busy all day." },
+                { "optionId": "o2", "text": "Yes, please. I need some help." },
+                { "optionId": "o3", "text": "I’m sorry, I can’t. I’m working on Sunday." },
+                { "optionId": "o4", "text": "You’re welcome. It’s a nice fence." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Emma says no politely, and her reason fits.",
+                "fr": "Emma refuse poliment, et sa raison convient.",
+                "de": "Emma lehnt höflich ab, und ihr Grund passt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "do-me-a-favour",
+              "context": { "roleId": "tom", "text": "Hi, Emma! How are you?" },
+              "roleId": "emma",
+              "options": [
+                { "optionId": "o1", "text": "Fine, thanks. Can you do me a favour?" },
+                { "optionId": "o2", "text": "Sure, no problem. You can have it." },
+                { "optionId": "o3", "text": "You’re welcome. Any time." },
+                { "optionId": "o4", "text": "I’m sorry, I can’t. I’m at work." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Emma answers How are you? and then asks for a favour.",
+                "fr": "Emma répond à How are you?, puis demande un service.",
+                "de": "Emma antwortet auf How are you? und bittet dann um einen Gefallen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "could-you",
+              "context": { "roleId": "tom", "text": "How can I help you?" },
+              "roleId": "emma",
+              "options": [
+                { "optionId": "o1", "text": "Let me know if you need anything." },
+                { "optionId": "o2", "text": "Sure, I can help you." },
+                { "optionId": "o3", "text": "You’re welcome, Tom." },
+                { "optionId": "o4", "text": "Could you feed my rabbit tomorrow?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Tom offers help, so Emma says what she needs.",
+                "fr": "Tom propose son aide, donc Emma dit ce qu’il lui faut.",
+                "de": "Tom bietet Hilfe an, also sagt Emma, was sie braucht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "can-i-borrow",
+              "context": { "roleId": "emma", "text": "What do you need for the job, Tom?" },
+              "roleId": "tom",
+              "options": [
+                { "optionId": "o1", "text": "A ladder. Can I lend yours?" },
+                { "optionId": "o2", "text": "A ladder. Can I borrow yours?" },
+                { "optionId": "o3", "text": "A ladder. You can borrow mine." },
+                { "optionId": "o4", "text": "Here you are. It’s my ladder." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Tom needs Emma’s ladder, so he asks to borrow it. Emma is the one who lends.",
+                "fr": "Tom a besoin de l’échelle d’Emma, donc il demande à l’emprunter (borrow). C’est Emma qui prête (lend).",
+                "de": "Tom braucht Emmas Leiter, also möchte er sie sich leihen (borrow). Emma ist die, die sie verleiht (lend)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "let-me-know",
+              "context": {
+                "roleId": "emma",
+                "text": "Thanks for the ladder, Tom. You’re very kind."
+              },
+              "roleId": "tom",
+              "options": [
+                { "optionId": "o1", "text": "Yes, please. Can I borrow it?" },
+                { "optionId": "o2", "text": "I’m sorry, I can’t. I’m busy." },
+                { "optionId": "o3", "text": "No problem. Let me know if you need anything." },
+                { "optionId": "o4", "text": "Yes, I do. It’s in the shed." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Emma says thank you, and Tom offers more help.",
+                "fr": "Emma remercie Tom, et il propose encore son aide.",
+                "de": "Emma bedankt sich, und Tom bietet weitere Hilfe an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into English. The first letters help you.",
+            "fr": "Traduis chaque mot en anglais. Les premières lettres t’aident.",
+            "de": "Übersetze jedes Wort ins Englische. Die ersten Buchstaben helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ladder",
+              "wordId": "ladder",
+              "prompt": {
+                "fr": "échelle (pour monter) : l…",
+                "de": "Leiter (zum Hochsteigen): l…"
+              },
+              "accepted": { "answers": ["ladder", "a ladder", "the ladder"] },
+              "answerExplanation": {
+                "en": "You climb a ladder to reach high places.",
+                "fr": "On monte sur une échelle (ladder) pour atteindre un endroit en hauteur.",
+                "de": "Man steigt auf eine Leiter (ladder), um hohe Stellen zu erreichen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-drill",
+              "wordId": "drill",
+              "prompt": { "fr": "perceuse : d…", "de": "Bohrmaschine: d…" },
+              "accepted": { "answers": ["drill", "a drill", "the drill"] },
+              "answerExplanation": {
+                "en": "A drill makes holes.",
+                "fr": "Une perceuse (drill) fait des trous.",
+                "de": "Eine Bohrmaschine (drill) macht Löcher."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-spare-key",
+              "wordId": "spare-key",
+              "prompt": { "fr": "clé de rechange : sp… k…", "de": "Ersatzschlüssel: sp… k…" },
+              "accepted": { "answers": ["spare key", "a spare key", "the spare key"] },
+              "answerExplanation": {
+                "en": "A spare key is a second key.",
+                "fr": "Une clé de rechange (spare key) est une deuxième clé.",
+                "de": "Ein Ersatzschlüssel (spare key) ist ein zweiter Schlüssel."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-feed",
+              "wordId": "feed",
+              "prompt": { "fr": "nourrir (un animal) : f…", "de": "füttern (ein Tier): f…" },
+              "accepted": { "answers": ["feed", "to feed"] },
+              "answerExplanation": {
+                "en": "To feed an animal is to give it food.",
+                "fr": "Nourrir un animal (feed), c’est lui donner à manger.",
+                "de": "Ein Tier zu füttern (feed) heißt, ihm Futter zu geben."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-lend",
+              "wordId": "lend",
+              "prompt": {
+                "fr": "prêter (quelque chose à quelqu’un) : le…",
+                "de": "leihen (jemandem etwas geben): le…"
+              },
+              "accepted": { "answers": ["lend", "to lend"] },
+              "answerExplanation": {
+                "en": "The person who gives lends; the person who takes borrows.",
+                "fr": "La personne qui donne prête (lend) ; celle qui prend emprunte (borrow).",
+                "de": "Wer etwas gibt, verleiht es (lend); wer es nimmt, leiht es sich (borrow)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "sure-no-problem",
+              "context": {
+                "roleId": "emma",
+                "text": "Could you open the door for the electrician on Monday?"
+              },
+              "roleId": "tom",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sure," },
+                { "tokenId": "t2", "text": "no" },
+                { "tokenId": "t3", "text": "problem. I’m" },
+                { "tokenId": "t4", "text": "at home on Monday." },
+                { "tokenId": "t5", "text": "none" },
+                { "tokenId": "t6", "text": "any" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Before a noun we say no: no problem. None and any don’t fit here.",
+                "fr": "Devant un nom, on dit no : no problem. None et any ne conviennent pas ici.",
+                "de": "Vor einem Nomen sagt man no: no problem. None und any passen hier nicht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "sorry-i-cant",
+              "context": { "roleId": "emma", "text": "Could you feed my cat at six this evening?" },
+              "roleId": "tom",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "sorry, I" },
+                { "tokenId": "t3", "text": "can’t. My" },
+                { "tokenId": "t4", "text": "train is late." },
+                { "tokenId": "t5", "text": "don’t. My" },
+                { "tokenId": "t6", "text": "train are late." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "To say no to Could you …? we use can’t, not don’t. One train: is.",
+                "fr": "Pour dire non à Could you …?, on utilise can’t, pas don’t. Un seul train : is.",
+                "de": "Um zu Could you …? Nein zu sagen, benutzt man can’t, nicht don’t. Ein Zug: is."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "let-me-know",
+              "context": { "roleId": "tom", "text": "Thanks, Emma. I’ve got your ladder now." },
+              "roleId": "emma",
+              "tokens": [
+                { "tokenId": "t1", "text": "Let" },
+                { "tokenId": "t2", "text": "me" },
+                { "tokenId": "t3", "text": "know" },
+                { "tokenId": "t4", "text": "if you" },
+                { "tokenId": "t5", "text": "need" },
+                { "tokenId": "t6", "text": "anything else." },
+                { "tokenId": "t7", "text": "my" },
+                { "tokenId": "t8", "text": "needs" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Let is followed by me, and you goes with need, without -s.",
+                "fr": "Let est suivi de me, et you va avec need, sans -s.",
+                "de": "Nach let steht me, und zu you gehört need ohne -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "could-you",
+              "context": { "roleId": "tom", "text": "What do you need, Emma?" },
+              "roleId": "emma",
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "water" },
+                { "tokenId": "t4", "text": "my tomatoes on Friday?" },
+                { "tokenId": "t5", "text": "to water" },
+                { "tokenId": "t6", "text": "watering" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After Could you the verb has no to and no -ing: water.",
+                "fr": "Après Could you, le verbe n’a ni to ni -ing : water.",
+                "de": "Nach Could you steht das Verb ohne to und ohne -ing: water."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "can-i-borrow",
+              "context": { "roleId": "emma", "text": "Hi, Tom. Is everything OK?" },
+              "roleId": "tom",
+              "tokens": [
+                { "tokenId": "t1", "text": "Not really. Can" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "borrow" },
+                { "tokenId": "t4", "text": "your iron?" },
+                { "tokenId": "t5", "text": "lend" },
+                { "tokenId": "t6", "text": "to borrow" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Tom takes the iron, so he borrows it; Emma lends it. After can there is no to.",
+                "fr": "Tom prend le fer, donc il l’emprunte (borrow) ; Emma le prête (lend). Après can, pas de to.",
+                "de": "Tom nimmt das Bügeleisen, also leiht er es sich (borrow); Emma verleiht es (lend). Nach can steht kein to."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "do-me-a-favour",
+              "context": { "roleId": "tom", "text": "Good morning, Emma!" },
+              "roleId": "emma",
+              "tokens": [
+                { "tokenId": "t1", "text": "Morning, Tom. Can" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "do" },
+                { "tokenId": "t4", "text": "me a favour?" },
+                { "tokenId": "t5", "text": "make" },
+                { "tokenId": "t6", "text": "to me a favour?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "We do someone a favour: do, not make, and me without to.",
+                "fr": "On dit do someone a favour : do, pas make, et me sans to.",
+                "de": "Man sagt do someone a favour: do, nicht make, und me ohne to."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 168,
+          "timeLimitS": 252,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "emma",
+                  "before": "Hi, Tom. How are things?",
+                  "translation": {
+                    "fr": "Salut, Tom. Comment ça va ?",
+                    "de": "Hallo, Tom. Wie geht’s?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "tom",
+                  "before": "Good, thanks.",
+                  "translation": {
+                    "fr": "Bien, merci. Tu peux me rendre un service ?",
+                    "de": "Gut, danke. Kannst du mir einen Gefallen tun?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "do-me-a-favour",
+                    "accepted": {
+                      "answers": [
+                        "Can you do me a favour",
+                        "Can you do me a favor",
+                        "Can you please do me a favour",
+                        "Can you do a favour for me",
+                        "Please can you do me a favour"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Tom asks for a favour first: Can you do me a favour?",
+                      "fr": "Tom demande d’abord un service : Can you do me a favour?",
+                      "de": "Tom bittet zuerst um einen Gefallen: Can you do me a favour?"
+                    }
+                  },
+                  "after": "? (can, do, favour)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "emma",
+                  "before": "Of course. What is it?",
+                  "translation": {
+                    "fr": "Bien sûr. Qu’est-ce que c’est ?",
+                    "de": "Natürlich. Worum geht es?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "tom",
+                  "before": "I’m in Leeds this weekend.",
+                  "translation": {
+                    "fr": "Je suis à Leeds ce week-end. Est-ce que tu pourrais nourrir mes oiseaux samedi ?",
+                    "de": "Ich bin dieses Wochenende in Leeds. Könntest du am Samstag meine Vögel füttern?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "could-you",
+                    "accepted": {
+                      "answers": [
+                        "Could you",
+                        "Could you please",
+                        "Please could you",
+                        "Could you possibly"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A polite request: Could you + feed.",
+                      "fr": "Une demande polie : Could you + feed.",
+                      "de": "Eine höfliche Bitte: Could you + feed."
+                    }
+                  },
+                  "after": "feed my birds on Saturday? (could)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "emma",
+                  "before": "Yes, that’s fine. When do they eat?",
+                  "translation": {
+                    "fr": "Oui, ça me va. Quand est-ce qu’ils mangent ?",
+                    "de": "Ja, das geht. Wann fressen sie?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "tom",
+                  "before": "At eight in the morning. Here’s my spare key.",
+                  "translation": {
+                    "fr": "À huit heures du matin. Voici ma clé de rechange.",
+                    "de": "Um acht Uhr morgens. Hier ist mein Ersatzschlüssel."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "emma",
+                  "before": "Great. I need some help, too.",
+                  "translation": {
+                    "fr": "Super. Moi aussi, j’ai besoin d’aide. Est-ce que je peux emprunter ta perceuse demain ?",
+                    "de": "Super. Ich brauche auch Hilfe. Kann ich mir morgen deine Bohrmaschine leihen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "can-i-borrow",
+                    "accepted": {
+                      "answers": ["Can I borrow", "Can I please borrow", "Please can I borrow"]
+                    },
+                    "answerExplanation": {
+                      "en": "Emma wants to use the drill and give it back: Can I borrow.",
+                      "fr": "Emma veut utiliser la perceuse, puis la rendre : Can I borrow.",
+                      "de": "Emma möchte die Bohrmaschine benutzen und zurückgeben: Can I borrow."
+                    }
+                  },
+                  "after": "your drill tomorrow? (can, borrow)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "tom",
+                  "before": "Yes, it’s in my shed. You can take it now.",
+                  "translation": {
+                    "fr": "Oui, elle est dans mon abri de jardin. Tu peux la prendre maintenant.",
+                    "de": "Ja, sie ist in meinem Gartenschuppen. Du kannst sie jetzt mitnehmen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "emma",
+                  "before": "Thanks, Tom. That’s very kind of you.",
+                  "translation": {
+                    "fr": "Merci, Tom. C’est très gentil de ta part.",
+                    "de": "Danke, Tom. Das ist sehr nett von dir."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "tom",
+                  "before": "You’re welcome.",
+                  "translation": {
+                    "fr": "De rien. Dis-moi si tu as besoin de quelque chose.",
+                    "de": "Gern geschehen. Sag mir Bescheid, wenn du etwas brauchst."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "let-me-know",
+                    "accepted": {
+                      "answers": [
+                        "Let me know if you need anything",
+                        "Let me know if you need something",
+                        "Just let me know if you need anything",
+                        "Please let me know if you need anything",
+                        "Just let me know if you need something",
+                        "Please let me know if you need something",
+                        "If you need anything, let me know",
+                        "If you need something, let me know"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Tom offers more help: Let me know if you need anything.",
+                      "fr": "Tom propose encore son aide : Let me know if you need anything.",
+                      "de": "Tom bietet weitere Hilfe an: Let me know if you need anything."
+                    }
+                  },
+                  "after": ". (let, know, if, need)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "emma",
+                  "before": "Thanks. Have a nice weekend!",
+                  "translation": {
+                    "fr": "Merci. Bon week-end !",
+                    "de": "Danke. Schönes Wochenende!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

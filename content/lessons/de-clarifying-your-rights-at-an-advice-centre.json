@@ -1,0 +1,1538 @@
+{
+  "schemaVersion": 2,
+  "id": "de-clarifying-your-rights-at-an-advice-centre",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Im Beratungsgespräch die eigenen Rechte klären",
+  "objective": {
+    "en": "Describe your situation at an advice centre, find out what you are entitled to and ask what you have to prove.",
+    "fr": "Décrire ta situation dans un centre de conseil, savoir à quoi tu as droit et demander ce que tu dois justifier.",
+    "de": "In einer Beratungsstelle die eigene Lage schildern, Ansprüche klären und nach den nötigen Nachweisen fragen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:36:34.062Z",
+    "inputHashes": {
+      "outline": "2519aeb6b8ba4508e0a6ad458b6fb662c6fd950a2dcac4e0cf37806cf122c25d",
+      "brief": "360b2cb07905b20f47658aa20b3d54cfc4f4bca73214215b3c21cef476e7712f"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": [
+                "beratungsstelle",
+                "voraussetzung",
+                "zuschuss",
+                "einkommensnachweis",
+                "nettoeinkommen"
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "es-geht-um",
+                "moeglichkeiten",
+                "anspruch",
+                "haengt-ab",
+                "nachweisen",
+                "wenden"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "beraterin",
+                  "text": "Guten Tag, Herr Aydin. Was führt Sie zu uns?",
+                  "translation": {
+                    "en": "Hello, Mr Aydin. What brings you to us?",
+                    "fr": "Bonjour, monsieur Aydin. Qu’est-ce qui vous amène ?"
+                  },
+                  "note": {
+                    "en": "Was führt Sie zu uns? is a friendly, formal way to open the conversation.",
+                    "fr": "Was führt Sie zu uns? est une façon aimable et formelle d’ouvrir l’entretien.",
+                    "de": "Was führt Sie zu uns? eröffnet das Gespräch freundlich und förmlich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "ratsuchender",
+                  "text": "Guten Tag. Es geht um Folgendes: Meine Arbeitsstunden sind gekürzt worden, und jetzt kann ich die Miete kaum noch bezahlen.",
+                  "translation": {
+                    "en": "Hello. It’s about the following: my working hours have been cut, and now I can hardly pay the rent any more.",
+                    "fr": "Bonjour. Voici de quoi il s’agit : mes heures de travail ont été réduites et maintenant, je n’arrive presque plus à payer le loyer."
+                  },
+                  "note": {
+                    "en": "After the colon come the facts: what happened and what problem it causes.",
+                    "fr": "Après les deux-points viennent les faits : ce qui s’est passé et le problème qui en résulte.",
+                    "de": "Nach dem Doppelpunkt kommen die Fakten: was passiert ist und welches Problem daraus entsteht."
+                  },
+                  "expressionIds": ["es-geht-um"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "beraterin",
+                  "text": "Das tut mir leid. Wie viele Personen leben in Ihrem Haushalt?",
+                  "translation": {
+                    "en": "I’m sorry to hear that. How many people live in your household?",
+                    "fr": "J’en suis désolée. Combien de personnes vivent dans votre foyer ?"
+                  },
+                  "note": {
+                    "en": "The size of the household matters for many benefits.",
+                    "fr": "La taille du foyer compte pour beaucoup d’aides.",
+                    "de": "Die Größe des Haushalts ist für viele Leistungen wichtig."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "ratsuchender",
+                  "text": "Wir sind zu dritt: meine Frau, unsere Tochter und ich. Welche Möglichkeiten habe ich in dieser Lage?",
+                  "translation": {
+                    "en": "There are three of us: my wife, our daughter and me. What are my options in this situation?",
+                    "fr": "Nous sommes trois : ma femme, notre fille et moi. Quelles sont mes possibilités dans cette situation ?"
+                  },
+                  "note": {
+                    "en": "You can add in dieser Lage or in diesem Fall to the question.",
+                    "fr": "Tu peux ajouter in dieser Lage ou in diesem Fall à la question.",
+                    "de": "Du kannst die Frage mit in dieser Lage oder in diesem Fall ergänzen."
+                  },
+                  "expressionIds": ["moeglichkeiten"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "beraterin",
+                  "text": "Für Haushalte mit geringem Einkommen gibt es zum Beispiel einen Zuschuss zur Miete, das Wohngeld.",
+                  "translation": {
+                    "en": "For households with a low income there is, for example, a subsidy towards the rent: housing benefit.",
+                    "fr": "Pour les foyers à faible revenu, il existe par exemple une subvention pour le loyer : l’allocation logement."
+                  },
+                  "note": {
+                    "en": "Zuschuss zu + dative: money towards something.",
+                    "fr": "Zuschuss zu + datif : une aide pour quelque chose.",
+                    "de": "Zuschuss zu + Dativ: Geld für einen Teil der Kosten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "ratsuchender",
+                  "text": "Habe ich Anspruch auf Wohngeld, obwohl ich noch arbeite?",
+                  "translation": {
+                    "en": "Am I entitled to housing benefit even though I’m still working?",
+                    "fr": "Est-ce que j’ai droit à l’allocation logement bien que je travaille encore ?"
+                  },
+                  "note": {
+                    "en": "Anspruch auf + the benefit. Add the detail you are unsure about.",
+                    "fr": "Anspruch auf + l’aide. Ajoute le détail qui te fait douter.",
+                    "de": "Anspruch auf + die Leistung. Ergänze das Detail, bei dem du unsicher bist."
+                  },
+                  "expressionIds": ["anspruch"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "beraterin",
+                  "text": "Das hängt davon ab, wie hoch Ihr Einkommen und Ihre Miete sind. Dass Sie arbeiten, ist kein Hindernis.",
+                  "translation": {
+                    "en": "That depends on how high your income and your rent are. The fact that you work is not an obstacle.",
+                    "fr": "Cela dépend du montant de vos revenus et de votre loyer. Le fait que vous travailliez n’est pas un obstacle."
+                  },
+                  "note": {
+                    "en": "Davon points ahead to the clause wie hoch …, where the verb is at the end.",
+                    "fr": "Davon annonce la subordonnée wie hoch …, où le verbe est à la fin.",
+                    "de": "Davon weist auf den Nebensatz wie hoch … hin; dort steht das Verb am Ende."
+                  },
+                  "expressionIds": ["haengt-ab"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "ratsuchender",
+                  "text": "Verstehe. Was muss ich dafür nachweisen?",
+                  "translation": {
+                    "en": "I see. What do I need to prove for that?",
+                    "fr": "Je vois. Que dois-je justifier pour cela ?"
+                  },
+                  "note": {
+                    "en": "Dafür means: in order to get the housing benefit.",
+                    "fr": "Dafür signifie ici : pour obtenir l’allocation logement.",
+                    "de": "Dafür heißt hier: um das Wohngeld zu bekommen."
+                  },
+                  "expressionIds": ["nachweisen"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "beraterin",
+                  "text": "Vor allem Ihr Einkommen und die Höhe Ihrer Miete. Sie brauchen also Einkommensnachweise und Ihren Mietvertrag.",
+                  "translation": {
+                    "en": "Above all your income and the amount of your rent. So you need proof of income and your tenancy agreement.",
+                    "fr": "Surtout vos revenus et le montant de votre loyer. Il vous faut donc des justificatifs de revenus et votre contrat de location."
+                  },
+                  "note": {
+                    "en": "First what has to be proved, then the documents that prove it.",
+                    "fr": "D’abord ce qu’il faut prouver, puis les documents qui le prouvent.",
+                    "de": "Erst das, was man belegen muss, dann die passenden Unterlagen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "ratsuchender",
+                  "text": "Gut. Und an wen muss ich mich wenden?",
+                  "translation": {
+                    "en": "Good. And who do I need to contact?",
+                    "fr": "Bien. Et à qui dois-je m’adresser ?"
+                  },
+                  "note": {
+                    "en": "The preposition an comes before the question word: an wen.",
+                    "fr": "La préposition an se place devant le mot interrogatif : an wen.",
+                    "de": "Die Präposition an steht vor dem Fragewort: an wen."
+                  },
+                  "expressionIds": ["wenden"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "beraterin",
+                  "text": "An die Wohngeldbehörde Ihrer Stadt. Stellen Sie den Antrag möglichst bald, denn das Geld wird in der Regel erst ab dem Monat der Antragstellung gezahlt.",
+                  "translation": {
+                    "en": "The housing benefit office of your town. Apply as soon as possible, because the money is generally only paid from the month of application.",
+                    "fr": "Au service des allocations logement de votre ville. Faites la demande le plus tôt possible, car l’argent n’est en général versé qu’à partir du mois de la demande."
+                  },
+                  "note": {
+                    "en": "The answer repeats the preposition: An die Wohngeldbehörde.",
+                    "fr": "La réponse reprend la préposition : An die Wohngeldbehörde.",
+                    "de": "Die Antwort nimmt die Präposition wieder auf: An die Wohngeldbehörde."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "ratsuchender",
+                  "text": "Dann kümmere ich mich gleich darum. Vielen Dank für die Beratung!",
+                  "translation": {
+                    "en": "Then I’ll see to it straight away. Thank you very much for the advice!",
+                    "fr": "Alors je m’en occupe tout de suite. Merci beaucoup pour vos conseils !"
+                  },
+                  "note": {
+                    "en": "He says what he will do next and thanks the adviser.",
+                    "fr": "Il dit ce qu’il va faire ensuite et remercie la conseillère.",
+                    "de": "Er nennt den nächsten Schritt und bedankt sich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "es-geht-um",
+                  "answerExplanation": {
+                    "en": "Introduces your situation before you give the details.",
+                    "fr": "Introduit ta situation avant les détails.",
+                    "de": "Leitet deine Schilderung ein, bevor die Einzelheiten kommen."
+                  }
+                },
+                {
+                  "id": "moeglichkeiten",
+                  "answerExplanation": {
+                    "en": "Die Möglichkeit is an option: you ask what you can do.",
+                    "fr": "Die Möglichkeit est une possibilité : tu demandes ce que tu peux faire.",
+                    "de": "Du fragst, was du in deiner Lage tun kannst."
+                  }
+                },
+                {
+                  "id": "anspruch",
+                  "answerExplanation": {
+                    "en": "Anspruch auf + accusative: a legal right to something.",
+                    "fr": "Anspruch auf + accusatif : un droit légal à quelque chose.",
+                    "de": "Anspruch auf + Akkusativ: ein Recht auf etwas."
+                  }
+                },
+                {
+                  "id": "haengt-ab",
+                  "answerExplanation": {
+                    "en": "Abhängen von means to depend on; davon points to what follows.",
+                    "fr": "Abhängen von signifie dépendre de ; davon annonce la suite.",
+                    "de": "Abhängen von nennt eine Bedingung; davon weist auf das Folgende hin."
+                  }
+                },
+                {
+                  "id": "nachweisen",
+                  "answerExplanation": {
+                    "en": "Nachweisen means to prove, usually with documents.",
+                    "fr": "Nachweisen signifie prouver, en général avec des documents.",
+                    "de": "Nachweisen heißt belegen, meist mit Unterlagen."
+                  }
+                },
+                {
+                  "id": "wenden",
+                  "answerExplanation": {
+                    "en": "Sich wenden an + accusative: to contact the right person or office.",
+                    "fr": "Sich wenden an + accusatif : s’adresser à la bonne personne ou au bon service.",
+                    "de": "Sich wenden an + Akkusativ: die zuständige Person oder Stelle ansprechen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "beratungsstelle",
+                  "answerExplanation": {
+                    "en": "Beratung (advice) + Stelle (office).",
+                    "fr": "Beratung (conseil) + Stelle (service).",
+                    "de": "Beratung + Stelle: Dort bekommt man Rat."
+                  }
+                },
+                {
+                  "id": "voraussetzung",
+                  "answerExplanation": {
+                    "en": "Something that must be the case first.",
+                    "fr": "Ce qui doit d’abord être rempli.",
+                    "de": "Etwas, das zuerst erfüllt sein muss."
+                  }
+                },
+                {
+                  "id": "zuschuss",
+                  "answerExplanation": {
+                    "en": "Money that covers part of a cost.",
+                    "fr": "De l’argent qui couvre une partie d’un coût.",
+                    "de": "Geld, das einen Teil der Kosten deckt."
+                  }
+                },
+                {
+                  "id": "einkommensnachweis",
+                  "answerExplanation": {
+                    "en": "Einkommen (income) + Nachweis (proof).",
+                    "fr": "Einkommen (revenu) + Nachweis (justificatif).",
+                    "de": "Einkommen + Nachweis: Das Dokument zeigt, was man verdient."
+                  }
+                },
+                {
+                  "id": "nettoeinkommen",
+                  "answerExplanation": {
+                    "en": "What is left of your income after deductions.",
+                    "fr": "Ce qui reste du revenu après les prélèvements.",
+                    "de": "Was vom Einkommen nach den Abzügen übrig bleibt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": [
+                "beratungsstelle",
+                "voraussetzung",
+                "zuschuss",
+                "einkommensnachweis",
+                "nettoeinkommen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "es-geht-um",
+              "context": { "roleId": "beraterin", "text": "Wie kann ich Ihnen helfen?" },
+              "roleId": "ratsuchender",
+              "before": "",
+              "after": ": Mein Vermieter hat mir gekündigt, und ich finde keine neue Wohnung.",
+              "choiceExpressionIds": ["anspruch", "es-geht-um", "nachweisen", "wenden"],
+              "answerExplanation": {
+                "en": "He introduces his situation; the details follow the colon.",
+                "fr": "Il introduit sa situation ; les détails suivent les deux-points.",
+                "de": "Er leitet seine Schilderung ein; nach dem Doppelpunkt folgen die Einzelheiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "moeglichkeiten",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Ihr Arbeitsvertrag läuft also Ende des Monats aus."
+              },
+              "roleId": "ratsuchender",
+              "before": "Ja, leider.",
+              "after": "Oder kann ich gar nichts tun?",
+              "choiceExpressionIds": ["nachweisen", "es-geht-um", "moeglichkeiten", "anspruch"],
+              "answerExplanation": {
+                "en": "Oder kann ich gar nichts tun? shows that he is asking about his options.",
+                "fr": "Oder kann ich gar nichts tun? montre qu’il demande quelles sont ses possibilités.",
+                "de": "Oder kann ich gar nichts tun? zeigt, dass er nach seinen Möglichkeiten fragt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "anspruch",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Sie ziehen Ihre Kinder also allein groß."
+              },
+              "roleId": "ratsuchender",
+              "before": "Ja.",
+              "after": "Kinderzuschlag, wenn ich nur wenig verdiene?",
+              "choiceExpressionIds": ["anspruch", "wenden", "moeglichkeiten", "es-geht-um"],
+              "answerExplanation": {
+                "en": "The name of a benefit follows: Anspruch auf Kinderzuschlag.",
+                "fr": "Le nom d’une aide suit : Anspruch auf Kinderzuschlag.",
+                "de": "Es folgt der Name einer Leistung: Anspruch auf Kinderzuschlag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "haengt-ab",
+              "context": {
+                "roleId": "ratsuchender",
+                "text": "Wie viel Geld würde ich denn bekommen?"
+              },
+              "roleId": "beraterin",
+              "before": "",
+              "after": ", wie viele Personen in Ihrem Haushalt leben.",
+              "choiceExpressionIds": ["es-geht-um", "nachweisen", "anspruch", "haengt-ab"],
+              "answerExplanation": {
+                "en": "The adviser names the condition in a clause with wie viele.",
+                "fr": "La conseillère donne la condition dans une subordonnée avec wie viele.",
+                "de": "Die Beraterin nennt die Bedingung in einem Nebensatz mit wie viele."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nachweisen",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Sie können einen Antrag auf Wohngeld stellen."
+              },
+              "roleId": "ratsuchender",
+              "before": "Das klingt gut.",
+              "after": "Reicht mein Mietvertrag, oder brauche ich noch andere Unterlagen?",
+              "choiceExpressionIds": ["moeglichkeiten", "nachweisen", "wenden", "haengt-ab"],
+              "answerExplanation": {
+                "en": "The next question is about documents, so he asks what he has to prove.",
+                "fr": "La question suivante porte sur les documents : il demande donc ce qu’il doit justifier.",
+                "de": "Die nächste Frage betrifft Unterlagen, also fragt er, was er belegen muss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "wenden",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Dafür sind wir hier leider nicht zuständig."
+              },
+              "roleId": "ratsuchender",
+              "before": "Schade.",
+              "after": "Ist vielleicht das Sozialamt zuständig?",
+              "choiceExpressionIds": ["nachweisen", "es-geht-um", "wenden", "anspruch"],
+              "answerExplanation": {
+                "en": "This office is not responsible, so he asks who is.",
+                "fr": "Ce service n’est pas compétent : il demande donc lequel l’est.",
+                "de": "Diese Stelle ist nicht zuständig, also fragt er nach der richtigen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "es-geht-um",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Es" },
+                { "tokenId": "t2", "text": "geht" },
+                { "tokenId": "t3", "text": "um" },
+                { "tokenId": "t4", "text": "Folgendes:" },
+                { "tokenId": "t5", "text": "Meine Miete" },
+                { "tokenId": "t6", "text": "wurde" },
+                { "tokenId": "t7", "text": "erhöht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The introduction ends with a colon, then comes the problem.",
+                "fr": "L’introduction se termine par deux-points, puis vient le problème.",
+                "de": "Die Einleitung endet mit einem Doppelpunkt, dann kommt das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "moeglichkeiten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Welche" },
+                { "tokenId": "t2", "text": "Möglichkeiten" },
+                { "tokenId": "t3", "text": "habe" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "als" },
+                { "tokenId": "t6", "text": "Mieter?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Welche Möglichkeiten takes the first position, then the verb and the subject.",
+                "fr": "Welche Möglichkeiten occupe la première position, puis viennent le verbe et le sujet.",
+                "de": "Welche Möglichkeiten steht auf Position 1, dann folgen Verb und Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "anspruch",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Habe" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "Anspruch" },
+                { "tokenId": "t4", "text": "auf" },
+                { "tokenId": "t5", "text": "finanzielle" },
+                { "tokenId": "t6", "text": "Unterstützung?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "A yes/no question starts with the verb; auf comes straight after Anspruch.",
+                "fr": "Une question fermée commence par le verbe ; auf suit directement Anspruch.",
+                "de": "Die Ja-Nein-Frage beginnt mit dem Verb; auf steht direkt nach Anspruch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "haengt-ab",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "hängt" },
+                { "tokenId": "t3", "text": "davon" },
+                { "tokenId": "t4", "text": "ab," },
+                { "tokenId": "t5", "text": "wie hoch" },
+                { "tokenId": "t6", "text": "Ihre Miete" },
+                { "tokenId": "t7", "text": "ist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The prefix ab closes the main clause; in the clause with wie hoch the verb is at the end.",
+                "fr": "Le préfixe ab ferme la principale ; dans la subordonnée avec wie hoch, le verbe est à la fin.",
+                "de": "Die Vorsilbe ab schließt den Hauptsatz; im Nebensatz mit wie hoch steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "nachweisen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "dafür" },
+                { "tokenId": "t5", "text": "nachweisen," },
+                { "tokenId": "t6", "text": "wenn ich" },
+                { "tokenId": "t7", "text": "allein" },
+                { "tokenId": "t8", "text": "wohne?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The infinitive nachweisen closes the main clause, then the wenn clause follows.",
+                "fr": "L’infinitif nachweisen ferme la principale, puis vient la subordonnée avec wenn.",
+                "de": "Der Infinitiv nachweisen schließt den Hauptsatz, dann folgt der wenn-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "wenden",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "An" },
+                { "tokenId": "t2", "text": "wen" },
+                { "tokenId": "t3", "text": "muss" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "mich" },
+                { "tokenId": "t6", "text": "wenden," },
+                { "tokenId": "t7", "text": "wenn ich" },
+                { "tokenId": "t8", "text": "Hilfe" },
+                { "tokenId": "t9", "text": "brauche?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "An wen comes first; the reflexive pronoun mich follows the subject ich.",
+                "fr": "An wen vient en premier ; le pronom réfléchi mich suit le sujet ich.",
+                "de": "An wen steht am Anfang; das Reflexivpronomen mich folgt auf das Subjekt ich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "es-geht-um",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Erzählen Sie mal, was ist denn passiert?"
+              },
+              "roleId": "ratsuchender",
+              "options": [
+                { "optionId": "o1", "text": "An wen muss ich mich wenden?" },
+                {
+                  "optionId": "o2",
+                  "text": "Es geht um Folgendes: Ich habe meine Stelle verloren."
+                },
+                { "optionId": "o3", "text": "Vielen Dank für Ihre Auskunft." },
+                { "optionId": "o4", "text": "Das hängt davon ab, wie viel Sie verdienen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks what happened, so he describes his situation.",
+                "fr": "Elle demande ce qui s’est passé : il décrit donc sa situation.",
+                "de": "Sie fragt, was passiert ist, also schildert er seine Lage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "moeglichkeiten",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Ihr Einkommen ist für das Wohngeld leider zu hoch."
+              },
+              "roleId": "ratsuchender",
+              "options": [
+                { "optionId": "o1", "text": "Schön, dass ich das Geld bekomme." },
+                { "optionId": "o2", "text": "Das hängt davon ab, wie hoch Ihre Miete ist." },
+                {
+                  "optionId": "o3",
+                  "text": "Wir sind zu dritt: meine Frau, unsere Tochter und ich."
+                },
+                { "optionId": "o4", "text": "Schade. Welche Möglichkeiten habe ich sonst noch?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Housing benefit is ruled out, so he asks about other options.",
+                "fr": "L’allocation logement est exclue : il demande donc d’autres possibilités.",
+                "de": "Wohngeld kommt nicht infrage, also fragt er nach anderen Möglichkeiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "anspruch",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Sie pflegen also seit einem Jahr Ihre Mutter."
+              },
+              "roleId": "ratsuchender",
+              "options": [
+                { "optionId": "o1", "text": "Ja, genau. Habe ich Anspruch auf Unterstützung?" },
+                { "optionId": "o2", "text": "Ja, an die Wohngeldbehörde." },
+                { "optionId": "o3", "text": "Dann brauchen Sie Ihren Mietvertrag." },
+                { "optionId": "o4", "text": "Nein, der Antrag liegt auf dem Tisch." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He confirms his situation and asks what he is entitled to.",
+                "fr": "Il confirme sa situation et demande à quoi il a droit.",
+                "de": "Er bestätigt seine Lage und fragt nach seinem Anspruch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "haengt-ab",
+              "context": {
+                "roleId": "ratsuchender",
+                "text": "Lohnt sich ein Antrag in meinem Fall überhaupt?"
+              },
+              "roleId": "beraterin",
+              "options": [
+                { "optionId": "o1", "text": "Guten Tag, was führt Sie zu uns?" },
+                { "optionId": "o2", "text": "An die Wohngeldbehörde Ihrer Stadt." },
+                {
+                  "optionId": "o3",
+                  "text": "Das hängt davon ab, wie viel Sie im Monat verdienen."
+                },
+                { "optionId": "o4", "text": "Was muss ich dafür nachweisen?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She cannot say yes or no yet: it depends on his income.",
+                "fr": "Elle ne peut pas encore dire oui ou non : cela dépend de ses revenus.",
+                "de": "Sie kann noch nicht Ja oder Nein sagen: Es kommt auf sein Einkommen an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "nachweisen",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Den Zuschuss bekommen Sie nur unter bestimmten Voraussetzungen."
+              },
+              "roleId": "ratsuchender",
+              "options": [
+                { "optionId": "o1", "text": "Schön, dann bekommt ihn ja jeder." },
+                { "optionId": "o2", "text": "Aha. Was muss ich dafür nachweisen?" },
+                { "optionId": "o3", "text": "In der Beratungsstelle am Bahnhof." },
+                { "optionId": "o4", "text": "Ja, meine Tochter ist acht Jahre alt." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "There are requirements, so he asks what he has to prove.",
+                "fr": "Il y a des conditions : il demande donc ce qu’il doit justifier.",
+                "de": "Es gibt Voraussetzungen, also fragt er, was er belegen muss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "wenden",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Den Antrag können Sie leider nicht bei uns stellen."
+              },
+              "roleId": "ratsuchender",
+              "options": [
+                { "optionId": "o1", "text": "Gut, dann gebe ich ihn gleich bei Ihnen ab." },
+                { "optionId": "o2", "text": "Super, dann unterschreibe ich ihn hier bei Ihnen." },
+                { "optionId": "o3", "text": "Ach so. An wen muss ich mich wenden?" },
+                { "optionId": "o4", "text": "Mein Nettoeinkommen liegt bei 1800 Euro." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "It is the wrong office, so he asks for the right one.",
+                "fr": "Ce n’est pas le bon service : il demande donc lequel est le bon.",
+                "de": "Es ist die falsche Stelle, also fragt er nach der richtigen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beratungsstelle",
+              "wordId": "beratungsstelle",
+              "prompt": {
+                "en": "the advice centre (Beratungss…)",
+                "fr": "le centre de conseil (Beratungss…)"
+              },
+              "accepted": { "answers": ["die Beratungsstelle"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Stelle: die Beratungsstelle.",
+                "fr": "Nom féminin, comme die Stelle : die Beratungsstelle.",
+                "de": "Feminines Nomen wie die Stelle: die Beratungsstelle."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-voraussetzung",
+              "wordId": "voraussetzung",
+              "prompt": {
+                "en": "the requirement (Voraus…)",
+                "fr": "la condition requise (Voraus…)"
+              },
+              "accepted": { "answers": ["die Voraussetzung"] },
+              "answerExplanation": {
+                "en": "Feminine noun ending in -ung: die Voraussetzung.",
+                "fr": "Nom féminin en -ung : die Voraussetzung.",
+                "de": "Feminines Nomen auf -ung: die Voraussetzung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zuschuss",
+              "wordId": "zuschuss",
+              "prompt": { "en": "the subsidy (Zusch…)", "fr": "la subvention (Zusch…)" },
+              "accepted": { "answers": ["der Zuschuss"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Zuschuss, plural die Zuschüsse.",
+                "fr": "Nom masculin : der Zuschuss, pluriel die Zuschüsse.",
+                "de": "Maskulines Nomen: der Zuschuss, Plural die Zuschüsse."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-einkommensnachweis",
+              "wordId": "einkommensnachweis",
+              "prompt": {
+                "en": "the proof of income (Einkommensn…)",
+                "fr": "le justificatif de revenus (Einkommensn…)"
+              },
+              "accepted": { "answers": ["der Einkommensnachweis"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Nachweis: der Einkommensnachweis.",
+                "fr": "Nom masculin, comme der Nachweis : der Einkommensnachweis.",
+                "de": "Maskulines Nomen wie der Nachweis: der Einkommensnachweis."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nettoeinkommen",
+              "wordId": "nettoeinkommen",
+              "prompt": { "en": "the net income (Nettoei…)", "fr": "le revenu net (Nettoei…)" },
+              "accepted": { "answers": ["das Nettoeinkommen"] },
+              "answerExplanation": {
+                "en": "Neuter noun, like das Einkommen: das Nettoeinkommen.",
+                "fr": "Nom neutre, comme das Einkommen : das Nettoeinkommen.",
+                "de": "Neutrales Nomen wie das Einkommen: das Nettoeinkommen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "anspruch",
+              "context": { "roleId": "beraterin", "text": "Ihre Frau erwartet also ein Kind." },
+              "roleId": "ratsuchender",
+              "tokens": [
+                { "tokenId": "t1", "text": "für" },
+                { "tokenId": "t2", "text": "Habe" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "Anspruch" },
+                { "tokenId": "t5", "text": "auf" },
+                { "tokenId": "t6", "text": "Elternzeit?" },
+                { "tokenId": "t7", "text": "zu" }
+              ],
+              "distractorTokenIds": ["t1", "t7"],
+              "acceptedOrders": [["t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Anspruch takes the preposition auf, not für or zu.",
+                "fr": "Anspruch se construit avec la préposition auf, pas avec für ni zu.",
+                "de": "Anspruch steht mit der Präposition auf, nicht mit für oder zu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "haengt-ab",
+              "context": {
+                "roleId": "ratsuchender",
+                "text": "Bekomme ich den Zuschuss auch als Student?"
+              },
+              "roleId": "beraterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "daran" },
+                { "tokenId": "t3", "text": "hängt" },
+                { "tokenId": "t4", "text": "davon" },
+                { "tokenId": "t5", "text": "ab," },
+                { "tokenId": "t6", "text": "ob Sie" },
+                { "tokenId": "t7", "text": "BAföG" },
+                { "tokenId": "t8", "text": "bekommen." },
+                { "tokenId": "t9", "text": "dass Sie" }
+              ],
+              "distractorTokenIds": ["t2", "t9"],
+              "acceptedOrders": [["t1", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Abhängen takes von, so davon. The point is still open, so the clause starts with ob, not dass.",
+                "fr": "Abhängen se construit avec von, donc davon. Le point est encore ouvert : la subordonnée commence par ob, pas par dass.",
+                "de": "Abhängen steht mit von, also davon. Der Punkt ist noch offen, deshalb steht ob und nicht dass."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "nachweisen",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Für diese Leistung gibt es strenge Voraussetzungen."
+              },
+              "roleId": "ratsuchender",
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "mich" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "dafür nachweisen," },
+                { "tokenId": "t7", "text": "und bis wann?" },
+                { "tokenId": "t8", "text": "darauf nachweisen," }
+              ],
+              "distractorTokenIds": ["t3", "t8"],
+              "acceptedOrders": [["t1", "t2", "t4", "t5", "t7"]],
+              "answerExplanation": {
+                "en": "Dafür refers to für diese Leistung. Nachweisen is not reflexive here, so mich does not fit.",
+                "fr": "Dafür renvoie à für diese Leistung. Nachweisen n’est pas réfléchi ici, donc mich ne convient pas.",
+                "de": "Dafür bezieht sich auf für diese Leistung. Nachweisen ist hier nicht reflexiv, also passt mich nicht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "wenden",
+              "context": {
+                "roleId": "beraterin",
+                "text": "Mit dieser Frage sind Sie bei uns leider falsch."
+              },
+              "roleId": "ratsuchender",
+              "tokens": [
+                { "tokenId": "t1", "text": "An" },
+                { "tokenId": "t2", "text": "wem" },
+                { "tokenId": "t3", "text": "wen" },
+                { "tokenId": "t4", "text": "muss" },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "mich" },
+                { "tokenId": "t7", "text": "mir" },
+                { "tokenId": "t8", "text": "wenden," },
+                { "tokenId": "t9", "text": "wenn es" },
+                { "tokenId": "t10", "text": "um meine Rente" },
+                { "tokenId": "t11", "text": "geht?" }
+              ],
+              "distractorTokenIds": ["t2", "t7"],
+              "acceptedOrders": [["t1", "t3", "t4", "t5", "t6", "t8", "t9", "t10", "t11"]],
+              "answerExplanation": {
+                "en": "Sich wenden an takes the accusative: an wen. The reflexive pronoun is accusative too: mich.",
+                "fr": "Sich wenden an demande l’accusatif : an wen. Le pronom réfléchi est aussi à l’accusatif : mich.",
+                "de": "Sich wenden an verlangt den Akkusativ: an wen. Auch das Reflexivpronomen steht im Akkusativ: mich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "beraterin",
+                  "before": "Guten Morgen, Herr Novak. Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Good morning, Mr Novak. What can I do for you?",
+                    "fr": "Bonjour, monsieur Novak. Que puis-je faire pour vous ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "ratsuchender",
+                  "before": "Guten Morgen.",
+                  "translation": {
+                    "en": "Good morning. It’s about the following: we have three children, and our money no longer lasts the month.",
+                    "fr": "Bonjour. Voici de quoi il s’agit : nous avons trois enfants et notre argent ne suffit plus pour le mois."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "es-geht-um",
+                    "accepted": {
+                      "answers": [
+                        "Es geht um Folgendes",
+                        "Es geht um das Folgende",
+                        "Es handelt sich um Folgendes"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He introduces his situation: Es geht um Folgendes, with a capital F.",
+                      "fr": "Il introduit sa situation : Es geht um Folgendes, avec un F majuscule.",
+                      "de": "Er leitet seine Schilderung ein: Es geht um Folgendes, mit großem F."
+                    }
+                  },
+                  "after": ": Wir haben drei Kinder, und unser Geld reicht nicht mehr für den Monat."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "beraterin",
+                  "before": "Arbeiten Sie und Ihre Frau beide?",
+                  "translation": {
+                    "en": "Do you and your wife both work?",
+                    "fr": "Vous et votre femme, vous travaillez tous les deux ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "ratsuchender",
+                  "before": "Nein, zurzeit arbeite nur ich.",
+                  "translation": {
+                    "en": "No, at the moment only I work. What options do I have in this case?",
+                    "fr": "Non, en ce moment, je suis le seul à travailler. Quelles possibilités ai-je dans ce cas ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "moeglichkeiten",
+                    "accepted": {
+                      "answers": [
+                        "Welche Möglichkeiten habe ich",
+                        "Was für Möglichkeiten habe ich",
+                        "Welche Optionen habe ich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks what he can do: Welche Möglichkeiten habe ich in diesem Fall?",
+                      "fr": "Il demande ce qu’il peut faire : Welche Möglichkeiten habe ich in diesem Fall?",
+                      "de": "Er fragt, was er tun kann: Welche Möglichkeiten habe ich in diesem Fall?"
+                    }
+                  },
+                  "after": "in diesem Fall?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "beraterin",
+                  "before": "Neben dem Kindergeld gibt es für Familien mit kleinem Einkommen den Kinderzuschlag.",
+                  "translation": {
+                    "en": "Besides child benefit, there is the child supplement for families with a small income.",
+                    "fr": "En plus des allocations familiales, il existe le supplément pour enfant, destiné aux familles à petit revenu."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "ratsuchender",
+                  "before": "Davon habe ich noch nie gehört.",
+                  "translation": {
+                    "en": "I’ve never heard of that. Am I entitled to this supplement?",
+                    "fr": "Je n’en ai jamais entendu parler. Est-ce que j’ai droit à ce supplément ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "anspruch",
+                    "accepted": {
+                      "answers": [
+                        "Habe ich Anspruch auf",
+                        "Habe ich einen Anspruch auf",
+                        "Habe ich ein Recht auf",
+                        "Hab ich Anspruch auf"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks about his right: Habe ich Anspruch auf + accusative.",
+                      "fr": "Il demande s’il y a droit : Habe ich Anspruch auf + accusatif.",
+                      "de": "Er fragt nach seinem Recht: Habe ich Anspruch auf + Akkusativ."
+                    }
+                  },
+                  "after": "diesen Zuschlag?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "beraterin",
+                  "before": "",
+                  "translation": {
+                    "en": "That depends on what you earn and how high your housing costs are.",
+                    "fr": "Cela dépend de ce que vous gagnez et du montant de vos frais de logement."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "haengt-ab",
+                    "accepted": {
+                      "answers": [
+                        "Das hängt davon ab",
+                        "Es hängt davon ab",
+                        "Dies hängt davon ab",
+                        "Das kommt darauf an",
+                        "Es kommt darauf an",
+                        "Das kommt drauf an",
+                        "Es kommt drauf an"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names the conditions: Das hängt davon ab, was … (or: Das kommt darauf an).",
+                      "fr": "Elle donne les conditions : Das hängt davon ab, was … (ou : Das kommt darauf an).",
+                      "de": "Sie nennt die Bedingungen: Das hängt davon ab, was … (oder: Das kommt darauf an)."
+                    }
+                  },
+                  "after": ", was Sie verdienen und wie hoch Ihre Wohnkosten sind."
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "ratsuchender",
+                  "before": "Gut.",
+                  "translation": {
+                    "en": "Good. What do I need to prove for that?",
+                    "fr": "Bien. Que dois-je justifier pour cela ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "nachweisen",
+                    "accepted": {
+                      "answers": [
+                        "Was muss ich dafür nachweisen",
+                        "Was muss ich dazu nachweisen",
+                        "Was muss ich dafür belegen",
+                        "Was muss ich dafür alles nachweisen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks what he has to prove: Was muss ich dafür nachweisen?",
+                      "fr": "Il demande ce qu’il doit justifier : Was muss ich dafür nachweisen?",
+                      "de": "Er fragt, was er belegen muss: Was muss ich dafür nachweisen?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "beraterin",
+                  "before": "Vor allem Ihr Einkommen und Ihre Wohnkosten. Den Antrag stellen Sie aber nicht bei uns.",
+                  "translation": {
+                    "en": "Above all your income and your housing costs. But you don’t submit the application to us.",
+                    "fr": "Surtout vos revenus et vos frais de logement. Mais ce n’est pas chez nous que vous déposez la demande."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "ratsuchender",
+                  "before": "Das wusste ich nicht.",
+                  "translation": {
+                    "en": "I didn’t know that. Who do I need to contact?",
+                    "fr": "Je ne le savais pas. À qui dois-je m’adresser ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "wenden",
+                    "accepted": {
+                      "answers": [
+                        "An wen muss ich mich wenden",
+                        "An wen muss ich mich denn wenden",
+                        "An wen muss ich mich dann wenden",
+                        "An wen soll ich mich wenden",
+                        "Wen muss ich kontaktieren",
+                        "Mit wem muss ich Kontakt aufnehmen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for the right office: An wen muss ich mich wenden?",
+                      "fr": "Il demande quel est le bon service : An wen muss ich mich wenden?",
+                      "de": "Er fragt nach der zuständigen Stelle: An wen muss ich mich wenden?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "beraterin",
+                  "before": "An die Familienkasse. Sie können den Antrag auch online stellen.",
+                  "translation": {
+                    "en": "The family benefits office. You can also apply online.",
+                    "fr": "À la caisse d’allocations familiales. Vous pouvez aussi faire la demande en ligne."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "ratsuchender",
+                  "before": "Das mache ich noch heute. Herzlichen Dank!",
+                  "translation": {
+                    "en": "I’ll do that today. Thank you very much!",
+                    "fr": "Je le fais aujourd’hui même. Merci beaucoup !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

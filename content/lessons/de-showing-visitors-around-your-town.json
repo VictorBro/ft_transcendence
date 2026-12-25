@@ -1,0 +1,1613 @@
+{
+  "schemaVersion": 2,
+  "id": "de-showing-visitors-around-your-town",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Gäste durch die eigene Stadt führen",
+  "objective": {
+    "en": "Guide a group politely through your town, point out the sights and tell the stories behind them.",
+    "fr": "Guider poliment un groupe dans ta ville, montrer les curiosités et raconter leur histoire.",
+    "de": "Eine Gruppe höflich durch die eigene Stadt führen, Sehenswürdigkeiten zeigen und Hintergründe erzählen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:55:23.536Z",
+    "inputHashes": {
+      "outline": "2e765f7c801f5810b637c948ef5313d87c77f138529a0a5826242842df3b5bca",
+      "brief": "cf667e733d50261f1e845694d90370291aaf0d182516636112672dcea2f2ec7a"
+    }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["rundgang", "fassade", "gasse", "stadttor"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "wir-stehen-vor",
+                "zu-ihrer-linken",
+                "das-gebaeude-stammt-aus",
+                "was-viele-nicht-wissen",
+                "der-legende-nach",
+                "haben-sie-dazu-noch-fragen",
+                "wenn-sie-mir-folgen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "fuehrerin",
+                  "text": "Herzlich willkommen zu unserem Rundgang! Wir stehen vor dem alten Rathaus, das im 16. Jahrhundert gebaut wurde.",
+                  "translation": {
+                    "en": "Welcome to our walking tour! We are standing in front of the old town hall, which was built in the 16th century.",
+                    "fr": "Bienvenue à notre visite à pied ! Nous nous trouvons devant l’ancien hôtel de ville, qui a été construit au XVIe siècle."
+                  },
+                  "note": {
+                    "en": "The relative clause adds the date straight away: das … gebaut wurde.",
+                    "fr": "La relative ajoute tout de suite la date : das … gebaut wurde.",
+                    "de": "Der Relativsatz ergänzt gleich die Bauzeit: das … gebaut wurde."
+                  },
+                  "expressionIds": ["wir-stehen-vor"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "besucher",
+                  "text": "Es sieht sehr gut erhalten aus. Ist es wirklich so alt?",
+                  "translation": {
+                    "en": "It looks very well preserved. Is it really that old?",
+                    "fr": "Il a l’air très bien conservé. Est-il vraiment si vieux ?"
+                  },
+                  "note": {
+                    "en": "Gut erhalten means still in good condition.",
+                    "fr": "Gut erhalten signifie encore en bon état.",
+                    "de": "Gut erhalten bedeutet: noch in gutem Zustand."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "fuehrerin",
+                  "text": "Ja, nur die Fassade ist neuer. Was viele nicht wissen: Im Keller war früher ein Gefängnis.",
+                  "translation": {
+                    "en": "Yes, only the façade is newer. What many people don’t know: there used to be a prison in the cellar.",
+                    "fr": "Oui, seule la façade est plus récente. Ce que beaucoup de gens ignorent : il y avait autrefois une prison dans la cave."
+                  },
+                  "note": {
+                    "en": "After the colon comes a complete main clause with the surprising fact.",
+                    "fr": "Après les deux points vient une phrase complète avec le fait surprenant.",
+                    "de": "Nach dem Doppelpunkt folgt ein ganzer Hauptsatz mit der Überraschung."
+                  },
+                  "expressionIds": ["was-viele-nicht-wissen"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "besucher",
+                  "text": "Das hätte ich nicht gedacht! Kann man den Keller besichtigen?",
+                  "translation": {
+                    "en": "I would never have thought that! Can you visit the cellar?",
+                    "fr": "Je ne l’aurais pas cru ! Peut-on visiter la cave ?"
+                  },
+                  "note": {
+                    "en": "Das hätte ich nicht gedacht! shows surprise.",
+                    "fr": "Das hätte ich nicht gedacht! exprime la surprise.",
+                    "de": "Das hätte ich nicht gedacht! drückt Überraschung aus."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "fuehrerin",
+                  "text": "Ja, jeden Samstag. Haben Sie dazu noch Fragen?",
+                  "translation": {
+                    "en": "Yes, every Saturday. Do you have any more questions about that?",
+                    "fr": "Oui, tous les samedis. Avez-vous encore des questions à ce sujet ?"
+                  },
+                  "note": {
+                    "en": "The guide checks for questions before she moves on.",
+                    "fr": "La guide demande s’il y a des questions avant de continuer.",
+                    "de": "Die Stadtführerin fragt nach, bevor sie weitergeht."
+                  },
+                  "expressionIds": ["haben-sie-dazu-noch-fragen"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "besucher",
+                  "text": "Nein, im Moment nicht. Wohin gehen wir als Nächstes?",
+                  "translation": {
+                    "en": "No, not at the moment. Where are we going next?",
+                    "fr": "Non, pas pour le moment. Où allons-nous ensuite ?"
+                  },
+                  "note": {
+                    "en": "Als Nächstes means next in a sequence; Nächstes has a capital letter.",
+                    "fr": "Als Nächstes signifie ensuite, à l’étape suivante ; Nächstes prend une majuscule.",
+                    "de": "Als Nächstes nennt den folgenden Schritt; Nächstes schreibt man groß."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "fuehrerin",
+                  "text": "Durch diese Gasse zum Marktplatz. Wenn Sie mir bitte folgen würden.",
+                  "translation": {
+                    "en": "Through this narrow street to the market square. If you would please follow me.",
+                    "fr": "Par cette ruelle, vers la place du marché. Si vous voulez bien me suivre."
+                  },
+                  "note": {
+                    "en": "This wenn-clause stands alone: it is a polite request, not a condition.",
+                    "fr": "Cette phrase avec wenn est employée seule : c’est une demande polie, pas une condition.",
+                    "de": "Dieser wenn-Satz steht allein: Er ist eine höfliche Bitte, keine Bedingung."
+                  },
+                  "expressionIds": ["wenn-sie-mir-folgen"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "besucher",
+                  "text": "Gern. Was ist das für ein schönes Haus dort drüben?",
+                  "translation": {
+                    "en": "Gladly. What is that beautiful house over there?",
+                    "fr": "Volontiers. Quelle est cette belle maison là-bas ?"
+                  },
+                  "note": {
+                    "en": "Was ist das für ein …? asks what kind of thing something is.",
+                    "fr": "Was ist das für ein …? demande de quel genre de chose il s’agit.",
+                    "de": "Mit Was ist das für ein …? fragt man nach der Art einer Sache."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "fuehrerin",
+                  "text": "Zu Ihrer Linken sehen Sie die alte Apotheke. Das Gebäude stammt aus dem 17. Jahrhundert.",
+                  "translation": {
+                    "en": "On your left you can see the old pharmacy. The building dates from the 17th century.",
+                    "fr": "Sur votre gauche, vous voyez l’ancienne pharmacie. Le bâtiment date du XVIIe siècle."
+                  },
+                  "note": {
+                    "en": "First she points out the sight, then she says how old it is.",
+                    "fr": "Elle montre d’abord le lieu, puis elle indique son époque.",
+                    "de": "Zuerst zeigt sie das Haus, dann nennt sie sein Alter."
+                  },
+                  "expressionIds": ["zu-ihrer-linken", "das-gebaeude-stammt-aus"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "besucher",
+                  "text": "Und warum sitzt eine Katze aus Stein auf dem Dach?",
+                  "translation": {
+                    "en": "And why is there a stone cat sitting on the roof?",
+                    "fr": "Et pourquoi y a-t-il un chat en pierre assis sur le toit ?"
+                  },
+                  "note": {
+                    "en": "Aus Stein names the material.",
+                    "fr": "Aus Stein indique la matière.",
+                    "de": "Aus Stein nennt das Material."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "fuehrerin",
+                  "text": "Der Legende nach hat eine Katze die Bewohner vor einem Feuer gewarnt.",
+                  "translation": {
+                    "en": "According to legend, a cat warned the residents about a fire.",
+                    "fr": "Selon la légende, un chat a averti les habitants d’un incendie."
+                  },
+                  "note": {
+                    "en": "Der Legende nach fills the first position, so the verb hat comes next.",
+                    "fr": "Der Legende nach occupe la première position, donc le verbe hat vient juste après.",
+                    "de": "Der Legende nach steht auf Position 1, deshalb folgt sofort das Verb hat."
+                  },
+                  "expressionIds": ["der-legende-nach"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "besucher",
+                  "text": "Was für eine schöne Geschichte! Vielen Dank für die Führung.",
+                  "translation": {
+                    "en": "What a lovely story! Thank you very much for the tour.",
+                    "fr": "Quelle belle histoire ! Merci beaucoup pour la visite."
+                  },
+                  "note": {
+                    "en": "A friendly way to thank a guide.",
+                    "fr": "Une façon aimable de remercier une guide.",
+                    "de": "So bedankt man sich freundlich bei einer Stadtführerin."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "wir-stehen-vor",
+                  "answerExplanation": {
+                    "en": "Vor means in front of; here it takes the dative.",
+                    "fr": "Vor signifie devant ; ici, il est suivi du datif.",
+                    "de": "Vor nennt den Ort und steht hier mit Dativ."
+                  }
+                },
+                {
+                  "id": "zu-ihrer-linken",
+                  "answerExplanation": {
+                    "en": "Zu Ihrer Linken is the formal way to say on your left.",
+                    "fr": "Zu Ihrer Linken est la façon formelle de dire sur votre gauche.",
+                    "de": "Zu Ihrer Linken ist die formelle Variante von links von Ihnen."
+                  }
+                },
+                {
+                  "id": "das-gebaeude-stammt-aus",
+                  "answerExplanation": {
+                    "en": "Stammen aus gives the period something comes from.",
+                    "fr": "Stammen aus indique l’époque d’origine.",
+                    "de": "Stammen aus nennt die Entstehungszeit."
+                  }
+                },
+                {
+                  "id": "was-viele-nicht-wissen",
+                  "answerExplanation": {
+                    "en": "Announces a surprising fact.",
+                    "fr": "Annonce un fait surprenant.",
+                    "de": "Kündigt etwas Überraschendes an."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "der-legende-nach",
+                  "answerExplanation": {
+                    "en": "Nach means according to here and stands after the noun.",
+                    "fr": "Ici, nach signifie selon et se place après le nom.",
+                    "de": "Nach bedeutet hier laut und steht hinter dem Nomen."
+                  }
+                },
+                {
+                  "id": "haben-sie-dazu-noch-fragen",
+                  "answerExplanation": {
+                    "en": "Dazu means about that, noch means more here.",
+                    "fr": "Dazu signifie à ce sujet, noch signifie encore.",
+                    "de": "Dazu bedeutet: zu diesem Thema."
+                  }
+                },
+                {
+                  "id": "wenn-sie-mir-folgen",
+                  "answerExplanation": {
+                    "en": "Folgen means to follow and takes the dative: mir.",
+                    "fr": "Folgen signifie suivre et se construit avec le datif : mir.",
+                    "de": "Folgen steht mit Dativ: mir."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "rundgang",
+                  "answerExplanation": {
+                    "en": "Der Rundgang contains Gang, from gehen: you go on foot.",
+                    "fr": "Der Rundgang contient Gang, de gehen : on se déplace à pied.",
+                    "de": "In der Rundgang steckt Gang, von gehen: Man ist zu Fuß unterwegs."
+                  }
+                },
+                {
+                  "id": "fassade",
+                  "answerExplanation": {
+                    "en": "Die Fassade is the outer front of a building.",
+                    "fr": "Die Fassade est la face extérieure d’un bâtiment.",
+                    "de": "Die Fassade ist die äußere Vorderseite eines Gebäudes."
+                  }
+                },
+                {
+                  "id": "gasse",
+                  "answerExplanation": {
+                    "en": "Die Gasse is narrower than a normal street.",
+                    "fr": "Die Gasse est plus étroite qu’une rue normale.",
+                    "de": "Die Gasse ist enger als eine normale Straße."
+                  }
+                },
+                {
+                  "id": "stadttor",
+                  "answerExplanation": {
+                    "en": "Das Stadttor = die Stadt + das Tor (gate).",
+                    "fr": "Das Stadttor = die Stadt + das Tor (la grande porte).",
+                    "de": "Das Stadttor = die Stadt + das Tor."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["rundgang", "fassade", "gasse", "stadttor"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "wir-stehen-vor",
+              "context": {
+                "roleId": "besucher",
+                "text": "Was ist das für ein großes Gebäude hier?"
+              },
+              "roleId": "fuehrerin",
+              "before": "",
+              "after": "dem ehemaligen Kloster, das heute ein Museum ist.",
+              "choiceExpressionIds": [
+                "wir-stehen-vor",
+                "zu-ihrer-linken",
+                "was-viele-nicht-wissen",
+                "der-legende-nach"
+              ],
+              "answerExplanation": {
+                "en": "The dative dem Kloster fits vor. Zu Ihrer Linken sehen Sie would need the accusative das Kloster.",
+                "fr": "Le datif dem Kloster va avec vor. Zu Ihrer Linken sehen Sie demanderait l’accusatif das Kloster.",
+                "de": "Der Dativ dem Kloster passt zu vor. Nach Zu Ihrer Linken sehen Sie stünde der Akkusativ das Kloster."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "zu-ihrer-linken",
+              "context": { "roleId": "besucher", "text": "Gibt es hier auch eine Kirche?" },
+              "roleId": "fuehrerin",
+              "before": "Ja.",
+              "after": "die kleine Nikolaikirche mit ihrem schiefen Turm.",
+              "choiceExpressionIds": [
+                "das-gebaeude-stammt-aus",
+                "zu-ihrer-linken",
+                "wir-stehen-vor",
+                "der-legende-nach"
+              ],
+              "answerExplanation": {
+                "en": "Die kleine Nikolaikirche is the accusative object of sehen. Vor and aus would need the dative here.",
+                "fr": "Die kleine Nikolaikirche est le complément à l’accusatif de sehen. Vor et aus demanderaient ici le datif.",
+                "de": "Die kleine Nikolaikirche ist das Akkusativobjekt zu sehen. Nach vor und aus stünde hier der Dativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "das-gebaeude-stammt-aus",
+              "context": { "roleId": "besucher", "text": "Wie alt ist die Bibliothek?" },
+              "roleId": "fuehrerin",
+              "before": "",
+              "after": "dem Jahr 1890.",
+              "choiceExpressionIds": [
+                "wir-stehen-vor",
+                "der-legende-nach",
+                "das-gebaeude-stammt-aus",
+                "zu-ihrer-linken"
+              ],
+              "answerExplanation": {
+                "en": "He asks about the age: stammt aus + dative gives the year.",
+                "fr": "Il demande l’âge du bâtiment : stammt aus + datif donne l’année.",
+                "de": "Er fragt nach dem Alter: Stammt aus + Dativ nennt das Jahr."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "was-viele-nicht-wissen",
+              "context": {
+                "roleId": "besucher",
+                "text": "Dieses kleine Haus sieht ganz normal aus."
+              },
+              "roleId": "fuehrerin",
+              "before": "",
+              "after": ": Hier wurde eine berühmte Malerin geboren.",
+              "choiceExpressionIds": [
+                "zu-ihrer-linken",
+                "das-gebaeude-stammt-aus",
+                "wir-stehen-vor",
+                "was-viele-nicht-wissen"
+              ],
+              "answerExplanation": {
+                "en": "The colon and the complete sentence after it go with Was viele nicht wissen.",
+                "fr": "Les deux points et la phrase complète qui suit vont avec Was viele nicht wissen.",
+                "de": "Der Doppelpunkt und der ganze Satz danach passen zu Was viele nicht wissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "der-legende-nach",
+              "context": {
+                "roleId": "besucher",
+                "text": "Warum heißt der Brunnen Teufelsbrunnen?"
+              },
+              "roleId": "fuehrerin",
+              "before": "",
+              "after": "hat der Teufel hier einmal seinen Hut verloren.",
+              "choiceExpressionIds": [
+                "was-viele-nicht-wissen",
+                "der-legende-nach",
+                "zu-ihrer-linken",
+                "wir-stehen-vor"
+              ],
+              "answerExplanation": {
+                "en": "The verb hat follows directly, so the gap needs Der Legende nach in first position.",
+                "fr": "Le verbe hat suit directement : il faut donc Der Legende nach en première position.",
+                "de": "Das Verb hat folgt direkt, also steht Der Legende nach auf Position 1."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "haben-sie-dazu-noch-fragen",
+              "context": {
+                "roleId": "besucher",
+                "text": "Die Geschichte vom großen Stadtbrand war sehr interessant."
+              },
+              "roleId": "fuehrerin",
+              "before": "Das freut mich.",
+              "after": "Dann beantworte ich sie gern, bevor wir weitergehen.",
+              "choiceExpressionIds": [
+                "wenn-sie-mir-folgen",
+                "was-viele-nicht-wissen",
+                "haben-sie-dazu-noch-fragen",
+                "der-legende-nach"
+              ],
+              "answerExplanation": {
+                "en": "Sie in the next sentence refers to the questions she will answer.",
+                "fr": "Dans la phrase suivante, sie renvoie aux questions auxquelles elle va répondre.",
+                "de": "Sie im nächsten Satz bezieht sich auf die Fragen, die sie beantwortet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "wenn-sie-mir-folgen",
+              "context": {
+                "roleId": "besucher",
+                "text": "Danke, wir haben keine Fragen mehr. Wohin gehen wir jetzt?"
+              },
+              "roleId": "fuehrerin",
+              "before": "Zum Stadttor.",
+              "after": "",
+              "choiceExpressionIds": [
+                "haben-sie-dazu-noch-fragen",
+                "wenn-sie-mir-folgen",
+                "zu-ihrer-linken",
+                "der-legende-nach"
+              ],
+              "answerExplanation": {
+                "en": "There are no more questions, so she asks the group to come along.",
+                "fr": "Il n’y a plus de questions, donc elle invite le groupe à la suivre.",
+                "de": "Es gibt keine Fragen mehr, also bittet sie die Gruppe mitzukommen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "wir-stehen-vor",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "stehen" },
+                { "tokenId": "t3", "text": "vor" },
+                { "tokenId": "t4", "text": "dem Stadttor," },
+                { "tokenId": "t5", "text": "das" },
+                { "tokenId": "t6", "text": "um 1400" },
+                { "tokenId": "t7", "text": "gebaut" },
+                { "tokenId": "t8", "text": "wurde." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "In the relative clause the conjugated verb wurde goes to the end.",
+                "fr": "Dans la relative, le verbe conjugué wurde se place à la fin.",
+                "de": "Im Relativsatz steht das konjugierte Verb wurde am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "zu-ihrer-linken",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Zu" },
+                { "tokenId": "t2", "text": "Ihrer" },
+                { "tokenId": "t3", "text": "Linken" },
+                { "tokenId": "t4", "text": "sehen" },
+                { "tokenId": "t5", "text": "Sie" },
+                { "tokenId": "t6", "text": "den schönsten Brunnen" },
+                { "tokenId": "t7", "text": "der Stadt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The place comes first, then the verb sehen and the subject Sie.",
+                "fr": "Le lieu vient d’abord, puis le verbe sehen et le sujet Sie.",
+                "de": "Zuerst steht der Ort, dann das Verb sehen und das Subjekt Sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "das-gebaeude-stammt-aus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "Gebäude" },
+                { "tokenId": "t3", "text": "stammt" },
+                { "tokenId": "t4", "text": "aus" },
+                { "tokenId": "t5", "text": "dem 19. Jahrhundert" },
+                { "tokenId": "t6", "text": "und" },
+                { "tokenId": "t7", "text": "steht" },
+                { "tokenId": "t8", "text": "unter Denkmalschutz." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "First the age, then a second fact joined with und. The subject is not repeated.",
+                "fr": "D’abord l’époque, puis une deuxième information reliée par und. Le sujet n’est pas répété.",
+                "de": "Zuerst das Alter, dann eine zweite Information mit und. Das Subjekt wird nicht wiederholt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "was-viele-nicht-wissen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "viele" },
+                { "tokenId": "t3", "text": "nicht" },
+                { "tokenId": "t4", "text": "wissen:" },
+                { "tokenId": "t5", "text": "In diesem Haus" },
+                { "tokenId": "t6", "text": "lebte" },
+                { "tokenId": "t7", "text": "ein berühmter" },
+                { "tokenId": "t8", "text": "Komponist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "After the colon a new main clause begins, with the verb in second position.",
+                "fr": "Après les deux points commence une nouvelle phrase, avec le verbe en deuxième position.",
+                "de": "Nach dem Doppelpunkt beginnt ein neuer Hauptsatz mit dem Verb auf Position 2."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "der-legende-nach",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Der" },
+                { "tokenId": "t2", "text": "Legende" },
+                { "tokenId": "t3", "text": "nach" },
+                { "tokenId": "t4", "text": "spukt" },
+                { "tokenId": "t5", "text": "es" },
+                { "tokenId": "t6", "text": "nachts" },
+                { "tokenId": "t7", "text": "in diesem Turm." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Nach stands after Legende, and the verb spukt follows directly.",
+                "fr": "Nach se place après Legende, et le verbe spukt suit directement.",
+                "de": "Nach steht hinter Legende, und das Verb spukt folgt direkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "haben-sie-dazu-noch-fragen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Haben" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "dazu noch" },
+                { "tokenId": "t4", "text": "Fragen" },
+                { "tokenId": "t5", "text": "oder" },
+                { "tokenId": "t6", "text": "gehen" },
+                { "tokenId": "t7", "text": "wir" },
+                { "tokenId": "t8", "text": "weiter?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Both parts are yes/no questions, so the verb comes before the subject each time.",
+                "fr": "Les deux parties sont des questions fermées : le verbe précède chaque fois le sujet.",
+                "de": "Beide Teile sind Ja-Nein-Fragen, deshalb steht das Verb jeweils vor dem Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "wenn-sie-mir-folgen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wenn" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "mir bitte" },
+                { "tokenId": "t4", "text": "folgen" },
+                { "tokenId": "t5", "text": "würden." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In a wenn-clause würden goes to the very end, after the infinitive folgen.",
+                "fr": "Dans la phrase avec wenn, würden se place tout à la fin, après l’infinitif folgen.",
+                "de": "Im wenn-Satz steht würden ganz am Ende, nach dem Infinitiv folgen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "wir-stehen-vor",
+              "context": {
+                "roleId": "besucher",
+                "text": "Entschuldigung, wo sind wir hier gerade?"
+              },
+              "roleId": "fuehrerin",
+              "options": [
+                { "optionId": "o1", "text": "Der Rundgang dauert zwei Stunden." },
+                { "optionId": "o2", "text": "Wir stehen vor dem ehemaligen Bahnhof." },
+                { "optionId": "o3", "text": "Haben Sie dazu noch Fragen?" },
+                { "optionId": "o4", "text": "Das Gebäude stammt aus dem 18. Jahrhundert." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks where they are, so she names the place.",
+                "fr": "Il demande où ils se trouvent, donc elle nomme le lieu.",
+                "de": "Er fragt nach dem Ort, also nennt sie ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "zu-ihrer-linken",
+              "context": { "roleId": "besucher", "text": "Wo ist denn das berühmte Theater?" },
+              "roleId": "fuehrerin",
+              "options": [
+                { "optionId": "o1", "text": "Das Gebäude stammt aus dem Jahr 1820." },
+                { "optionId": "o2", "text": "Im Theater arbeiten zwanzig Schauspieler." },
+                { "optionId": "o3", "text": "Zu Ihrer Linken sehen Sie den Haupteingang." },
+                { "optionId": "o4", "text": "Haben Sie dazu noch Fragen?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The question is wo: she shows him where to look.",
+                "fr": "La question porte sur le lieu (wo) : elle lui montre où regarder.",
+                "de": "Die Frage lautet wo: Sie zeigt ihm, wohin er schauen soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "das-gebaeude-stammt-aus",
+              "context": { "roleId": "besucher", "text": "Wann wurde dieses Krankenhaus gebaut?" },
+              "roleId": "fuehrerin",
+              "options": [
+                { "optionId": "o1", "text": "Das Gebäude stammt aus dem Jahr 1905." },
+                { "optionId": "o2", "text": "Wir stehen vor dem Krankenhaus." },
+                { "optionId": "o3", "text": "Das Krankenhaus hat 200 Betten." },
+                { "optionId": "o4", "text": "Der Legende nach spukt es hier." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Wann asks for a time: only this reply gives a year.",
+                "fr": "Wann demande une date : cette réponse est la seule à donner une année.",
+                "de": "Wann fragt nach der Zeit: Nur diese Antwort nennt ein Jahr."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "was-viele-nicht-wissen",
+              "context": {
+                "roleId": "besucher",
+                "text": "Gibt es über diesen Platz etwas Überraschendes zu erzählen?"
+              },
+              "roleId": "fuehrerin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, der Rundgang beginnt um zehn Uhr." },
+                { "optionId": "o2", "text": "Haben Sie dazu noch Fragen?" },
+                { "optionId": "o3", "text": "Ja, dort drüben können Sie parken." },
+                {
+                  "optionId": "o4",
+                  "text": "Was viele nicht wissen: Hier war früher ein Friedhof."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He wants to hear something surprising: she tells a little-known fact.",
+                "fr": "Il veut entendre quelque chose de surprenant : elle raconte un fait peu connu.",
+                "de": "Er möchte etwas Überraschendes hören: Sie erzählt etwas wenig Bekanntes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "der-legende-nach",
+              "context": { "roleId": "besucher", "text": "Woher kommt der Name Drachengasse?" },
+              "roleId": "fuehrerin",
+              "options": [
+                { "optionId": "o1", "text": "Die Gasse ist nur zwei Meter breit." },
+                { "optionId": "o2", "text": "Der Legende nach lebte hier einmal ein Drache." },
+                { "optionId": "o3", "text": "Das Gebäude stammt aus dem 15. Jahrhundert." },
+                { "optionId": "o4", "text": "Zu Ihrer Linken sehen Sie das Stadttor." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The story of the dragon (der Drache) explains the name.",
+                "fr": "L’histoire du dragon (der Drache) explique le nom.",
+                "de": "Die Geschichte vom Drachen erklärt den Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "haben-sie-dazu-noch-fragen",
+              "context": {
+                "roleId": "besucher",
+                "text": "Danke, jetzt verstehe ich die Geschichte der Stadtmauer besser."
+              },
+              "roleId": "fuehrerin",
+              "options": [
+                { "optionId": "o1", "text": "Nein, der Rundgang ist kostenlos." },
+                { "optionId": "o2", "text": "Guten Morgen und herzlich willkommen!" },
+                { "optionId": "o3", "text": "Sehr schön. Haben Sie dazu noch Fragen?" },
+                { "optionId": "o4", "text": "Doch, die Gasse ist sehr eng." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She is pleased and checks whether anything about the wall is still unclear.",
+                "fr": "Elle est contente et demande s’il reste des questions sur les remparts.",
+                "de": "Sie freut sich und fragt, ob zur Stadtmauer noch etwas offen ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "wenn-sie-mir-folgen",
+              "context": { "roleId": "besucher", "text": "Können wir jetzt den Turm besichtigen?" },
+              "roleId": "fuehrerin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, natürlich. Wenn Sie mir bitte folgen würden." },
+                { "optionId": "o2", "text": "Ja, der Rundgang war gestern." },
+                { "optionId": "o3", "text": "Nein, die Fassade ist neu." },
+                { "optionId": "o4", "text": "Der Legende nach war hier ein See." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She agrees and politely asks the group to come with her.",
+                "fr": "Elle accepte et invite poliment le groupe à la suivre.",
+                "de": "Sie stimmt zu und bittet die Gruppe höflich mitzukommen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rundgang",
+              "wordId": "rundgang",
+              "prompt": { "en": "walking tour (Ru…)", "fr": "visite à pied (Ru…)" },
+              "accepted": { "answers": ["der Rundgang"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Rundgang.",
+                "fr": "Nom masculin : der Rundgang.",
+                "de": "Maskulines Nomen: der Rundgang."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fassade",
+              "wordId": "fassade",
+              "prompt": { "en": "façade (Fa…)", "fr": "façade (Fa…)" },
+              "accepted": { "answers": ["die Fassade"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Fassade, with ss in German.",
+                "fr": "Nom féminin : die Fassade, avec ss en allemand.",
+                "de": "Feminines Nomen: die Fassade, mit ss."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gasse",
+              "wordId": "gasse",
+              "prompt": { "en": "narrow street, alley (Ga…)", "fr": "ruelle (Ga…)" },
+              "accepted": { "answers": ["die Gasse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Gasse.",
+                "fr": "Nom féminin : die Gasse.",
+                "de": "Feminines Nomen: die Gasse."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-stadttor",
+              "wordId": "stadttor",
+              "prompt": { "en": "town gate (St…)", "fr": "porte de la ville (St…)" },
+              "accepted": { "answers": ["das Stadttor"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Stadttor, with tt because Stadt and Tor meet.",
+                "fr": "Nom neutre : das Stadttor, avec tt car Stadt et Tor se rejoignent.",
+                "de": "Neutrales Nomen: das Stadttor, mit tt, weil Stadt und Tor zusammentreffen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "wir-stehen-vor",
+              "context": { "roleId": "besucher", "text": "Vor welchem Gebäude sind wir jetzt?" },
+              "roleId": "fuehrerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wir" },
+                { "tokenId": "t2", "text": "stehen" },
+                { "tokenId": "t3", "text": "vor" },
+                { "tokenId": "t4", "text": "dem Schloss," },
+                { "tokenId": "t5", "text": "das" },
+                { "tokenId": "t6", "text": "1720 gebaut" },
+                { "tokenId": "t7", "text": "wurde." },
+                { "tokenId": "t8", "text": "das Schloss," },
+                { "tokenId": "t9", "text": "hat." }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Stehen vor takes the dative (dem Schloss), and the passive needs wurde, not hat.",
+                "fr": "Stehen vor demande le datif (dem Schloss), et le passif se forme avec wurde, pas avec hat.",
+                "de": "Stehen vor verlangt den Dativ (dem Schloss), und das Passiv braucht wurde, nicht hat."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "zu-ihrer-linken",
+              "context": { "roleId": "besucher", "text": "Wo ist denn das Stadtmuseum?" },
+              "roleId": "fuehrerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Zu" },
+                { "tokenId": "t2", "text": "Ihrer" },
+                { "tokenId": "t3", "text": "Linken" },
+                { "tokenId": "t4", "text": "sehen Sie" },
+                { "tokenId": "t5", "text": "den Eingang des Museums." },
+                { "tokenId": "t6", "text": "Ihre" },
+                { "tokenId": "t7", "text": "der Eingang des Museums." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Zu takes the dative (Ihrer Linken), sehen the accusative (den Eingang).",
+                "fr": "Zu demande le datif (Ihrer Linken), sehen l’accusatif (den Eingang).",
+                "de": "Zu verlangt den Dativ (Ihrer Linken), sehen den Akkusativ (den Eingang)."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "der-legende-nach",
+              "context": { "roleId": "besucher", "text": "Warum steht hier ein Löwe aus Stein?" },
+              "roleId": "fuehrerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Der" },
+                { "tokenId": "t2", "text": "Legende" },
+                { "tokenId": "t3", "text": "nach" },
+                { "tokenId": "t4", "text": "hat ein Löwe" },
+                { "tokenId": "t5", "text": "die Stadt" },
+                { "tokenId": "t6", "text": "gerettet." },
+                { "tokenId": "t7", "text": "Den" },
+                { "tokenId": "t8", "text": "ist ein Löwe" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Nach takes the dative (der Legende), and retten forms the Perfekt with haben.",
+                "fr": "Nach demande le datif (der Legende), et retten forme son parfait avec haben.",
+                "de": "Nach verlangt den Dativ (der Legende), und retten bildet das Perfekt mit haben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "das-gebaeude-stammt-aus",
+              "context": { "roleId": "besucher", "text": "Wie alt ist die Oper?" },
+              "roleId": "fuehrerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "Gebäude" },
+                { "tokenId": "t3", "text": "stammt" },
+                { "tokenId": "t4", "text": "aus" },
+                { "tokenId": "t5", "text": "dem 19. Jahrhundert." },
+                { "tokenId": "t6", "text": "von" },
+                { "tokenId": "t7", "text": "das 19. Jahrhundert." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With a period, stammen goes with aus + dative: aus dem 19. Jahrhundert.",
+                "fr": "Pour une époque, stammen se construit avec aus + datif : aus dem 19. Jahrhundert.",
+                "de": "Bei einer Epoche steht stammen mit aus + Dativ: aus dem 19. Jahrhundert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "fuehrerin",
+                  "before": "Herzlich willkommen!",
+                  "translation": {
+                    "en": "Welcome! We are standing in front of the old customs house, which was built in 1650.",
+                    "fr": "Bienvenue ! Nous nous trouvons devant l’ancienne maison de la douane, qui a été construite en 1650."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "wir-stehen-vor",
+                    "accepted": {
+                      "answers": [
+                        "Wir stehen vor",
+                        "Wir stehen hier vor",
+                        "Hier stehen wir vor",
+                        "Wir stehen gerade vor",
+                        "Wir stehen jetzt vor"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She presents the sight in front of the group: Wir stehen vor + dative.",
+                      "fr": "Elle présente le monument devant le groupe : Wir stehen vor + datif.",
+                      "de": "Sie stellt das Gebäude vor der Gruppe vor: Wir stehen vor + Dativ."
+                    }
+                  },
+                  "after": "dem alten Zollhaus, das 1650 gebaut wurde. (stehen)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "besucher",
+                  "before": "Es ist größer, als ich dachte. Wohnt hier noch jemand?",
+                  "translation": {
+                    "en": "It’s bigger than I thought. Does anyone still live here?",
+                    "fr": "Elle est plus grande que je ne pensais. Quelqu’un y habite encore ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "fuehrerin",
+                  "before": "Nein, heute ist darin ein Café.",
+                  "translation": {
+                    "en": "No, there’s a café in it today.",
+                    "fr": "Non, aujourd’hui, elle abrite un café."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "besucher",
+                  "before": "Und was ist das dort am Fluss?",
+                  "translation": {
+                    "en": "And what is that over there by the river?",
+                    "fr": "Et qu’est-ce que c’est, là-bas, au bord de la rivière ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "fuehrerin",
+                  "before": "",
+                  "translation": {
+                    "en": "On your left you can see the old stone bridge.",
+                    "fr": "Sur votre gauche, vous voyez le vieux pont de pierre."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "zu-ihrer-linken",
+                    "accepted": {
+                      "answers": [
+                        "Zu Ihrer Linken sehen Sie",
+                        "Sie sehen zu Ihrer Linken",
+                        "Zur Linken sehen Sie",
+                        "Sie sehen zur Linken"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She points to the left, formally: Zu Ihrer Linken sehen Sie + accusative.",
+                      "fr": "Elle montre la gauche, de façon formelle : Zu Ihrer Linken sehen Sie + accusatif.",
+                      "de": "Sie zeigt formell nach links: Zu Ihrer Linken sehen Sie + Akkusativ."
+                    }
+                  },
+                  "after": "die alte Steinbrücke. (zu, Linken, sehen)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "besucher",
+                  "before": "Die Brücke sieht sehr stabil aus.",
+                  "translation": {
+                    "en": "The bridge looks very solid.",
+                    "fr": "Le pont a l’air très solide."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "fuehrerin",
+                  "before": "Das ist sie auch.",
+                  "translation": {
+                    "en": "And so it is. What many people don’t know: there is a secret passage under the bridge.",
+                    "fr": "Il l’est, en effet. Ce que beaucoup de gens ignorent : il y a un passage secret sous le pont."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "was-viele-nicht-wissen",
+                    "accepted": {
+                      "answers": [
+                        "Was viele nicht wissen",
+                        "Was viele Leute nicht wissen",
+                        "Was viele Menschen nicht wissen",
+                        "Was nicht viele wissen",
+                        "Was viele gar nicht wissen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She announces a surprising fact: Was viele nicht wissen, then a colon.",
+                      "fr": "Elle annonce un fait surprenant : Was viele nicht wissen, puis deux points.",
+                      "de": "Sie kündigt etwas Überraschendes an: Was viele nicht wissen, dann ein Doppelpunkt."
+                    }
+                  },
+                  "after": ": Unter der Brücke gibt es einen geheimen Gang. (was, viele, wissen)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "besucher",
+                  "before": "Wirklich? Wohin führt der Gang denn?",
+                  "translation": {
+                    "en": "Really? Where does the passage lead?",
+                    "fr": "Vraiment ? Où mène donc ce passage ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "fuehrerin",
+                  "before": "Direkt ins Schloss.",
+                  "translation": {
+                    "en": "Straight to the castle. Do you have any more questions about that?",
+                    "fr": "Directement au château. Avez-vous encore des questions à ce sujet ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "haben-sie-dazu-noch-fragen",
+                    "accepted": {
+                      "answers": [
+                        "Haben Sie dazu noch Fragen",
+                        "Haben Sie noch Fragen dazu",
+                        "Haben Sie dazu noch weitere Fragen",
+                        "Haben Sie noch weitere Fragen dazu",
+                        "Haben Sie dazu noch irgendwelche Fragen",
+                        "Haben Sie noch irgendwelche Fragen dazu"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She lets the group ask questions about the passage: Haben Sie dazu noch Fragen?",
+                      "fr": "Elle laisse le groupe poser des questions sur le passage : Haben Sie dazu noch Fragen?",
+                      "de": "Sie gibt Gelegenheit für Fragen zum Gang: Haben Sie dazu noch Fragen?"
+                    }
+                  },
+                  "after": "? (haben, dazu, noch, Fragen)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "besucher",
+                  "before": "Nein, danke. Können wir das Schloss auch besichtigen?",
+                  "translation": {
+                    "en": "No, thank you. Can we visit the castle too?",
+                    "fr": "Non, merci. Pouvons-nous aussi visiter le château ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "fuehrerin",
+                  "before": "Aber sicher.",
+                  "translation": {
+                    "en": "But of course. If you would please follow me.",
+                    "fr": "Mais bien sûr. Si vous voulez bien me suivre."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "wenn-sie-mir-folgen",
+                    "accepted": {
+                      "answers": [
+                        "Wenn Sie mir bitte folgen würden",
+                        "Wenn Sie mir folgen würden",
+                        "Wenn Sie bitte mir folgen würden",
+                        "Wenn Sie mir dann bitte folgen würden",
+                        "Wenn Sie mir jetzt bitte folgen würden"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She politely asks the group to come along, with würden at the end.",
+                      "fr": "Elle invite poliment le groupe à la suivre, avec würden à la fin.",
+                      "de": "Sie bittet die Gruppe höflich mitzukommen, mit würden am Ende."
+                    }
+                  },
+                  "after": ". (wenn, folgen, würden)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "besucher",
+                  "before": "Sehr gern! Ich freue mich schon darauf.",
+                  "translation": {
+                    "en": "With pleasure! I’m looking forward to it.",
+                    "fr": "Avec grand plaisir ! Je m’en réjouis déjà."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

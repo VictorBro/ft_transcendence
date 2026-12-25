@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-implying-without-saying",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Faire passer un message sans le dire",
+  "objective": {
+    "en": "Hint at a reproach, a refusal or a request without stating it, and notice when someone does the same to you.",
+    "fr": "Faire comprendre un reproche, un refus ou une demande sans les formuler, et repérer quand l’autre fait de même.",
+    "de": "Einen Vorwurf, eine Absage oder eine Bitte nur andeuten und merken, wenn dein Gegenüber dasselbe tut."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:05:10.820Z",
+    "inputHashes": { "outline": "f7799f01cc1dda93c1e28e6194c395624f796e27744b4e9d334d96a9a0918162" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Claire looks after the family’s country house on her own; she drops hints to her brother Antoine, who dodges them.",
+    "fr": "Claire s’occupe seule de la maison de campagne familiale ; elle le fait sentir à son frère Antoine, qui esquive.",
+    "de": "Claire kümmert sich allein um das Landhaus der Familie; sie lässt es ihren Bruder Antoine spüren, der ausweicht."
+  },
+  "coverageNotes": {
+    "en": "Veiled request (Ce serait bien que quelqu’un), veiled reproach or criticism (Il y en a qui, Je dis ça, je dis rien, C’est toi qui vois), veiled refusal (Ce n’est pas que je ne veuille pas, mais; Je vais voir ce que je peux faire), and spotting a hint (Dois-je comprendre que, Tu essaies de me dire quelque chose ?). The words name what is left unsaid.",
+    "fr": "Demande voilée (Ce serait bien que quelqu’un), reproche ou critique voilés (Il y en a qui, Je dis ça, je dis rien, C’est toi qui vois), refus voilé (Ce n’est pas que je ne veuille pas, mais ; Je vais voir ce que je peux faire), et repérage du message (Dois-je comprendre que, Tu essaies de me dire quelque chose ?). Les mots servent à nommer l’implicite.",
+    "de": "Versteckte Bitte (Ce serait bien que quelqu’un), versteckter Vorwurf oder Kritik (Il y en a qui, Je dis ça, je dis rien, C’est toi qui vois), versteckte Absage (Ce n’est pas que je ne veuille pas, mais; Je vais voir ce que je peux faire) und das Erkennen einer Andeutung (Dois-je comprendre que, Tu essaies de me dire quelque chose ?). Die Wörter benennen das Unausgesprochene."
+  },
+  "prerequisites": [
+    {
+      "en": "The present subjunctive, including irregular forms.",
+      "fr": "Le subjonctif présent, y compris les formes irrégulières.",
+      "de": "Der Subjonctif Präsens, auch die unregelmäßigen Formen."
+    }
+  ],
+  "roles": [
+    {
+      "id": "soeur",
+      "label": "la sœur",
+      "translation": { "en": "the sister", "de": "die Schwester" }
+    },
+    {
+      "id": "frere",
+      "label": "le frère",
+      "translation": { "en": "the brother", "de": "der Bruder" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ce-serait-bien",
+      "text": "Ce serait bien que quelqu’un",
+      "openEnd": true,
+      "translations": {
+        "en": ["It would be nice if someone"],
+        "de": ["Es wäre schön, wenn jemand"]
+      },
+      "explanation": {
+        "en": "A request in disguise: “someone” often means the person listening. The verb that follows is in the subjunctive.",
+        "fr": "Une demande déguisée : « quelqu’un » désigne souvent la personne qui écoute. Le verbe qui suit est au subjonctif.",
+        "de": "Eine versteckte Bitte: Mit „jemand“ ist oft die Person gemeint, die zuhört. Das folgende Verb steht im Subjonctif."
+      },
+      "example": {
+        "text": "Ce serait bien que quelqu’un descende les poubelles.",
+        "translation": {
+          "en": "It would be nice if someone took the bins down.",
+          "de": "Es wäre schön, wenn jemand den Müll runterbringen würde."
+        }
+      }
+    },
+    {
+      "id": "il-y-en-a-qui",
+      "text": "Il y en a qui",
+      "openEnd": true,
+      "translations": { "en": ["Some people"], "de": ["Manche Leute"] },
+      "explanation": {
+        "en": "A veiled reproach: you talk about “some people”, but the listener can recognise themselves. Informal; the verb is plural.",
+        "fr": "Un reproche voilé : tu parles de « certains », mais l’autre peut se reconnaître. Plutôt familier ; le verbe est au pluriel.",
+        "de": "Ein versteckter Vorwurf: Du sprichst von „manchen“, aber dein Gegenüber kann sich wiedererkennen. Eher umgangssprachlich; das Verb steht im Plural."
+      },
+      "example": {
+        "text": "Il y en a qui ne font jamais la vaisselle.",
+        "translation": {
+          "en": "Some people never do the washing-up.",
+          "de": "Manche Leute spülen nie das Geschirr."
+        }
+      }
+    },
+    {
+      "id": "je-dis-ca",
+      "text": "Je dis ça, je dis rien.",
+      "openEnd": false,
+      "translations": { "en": ["Just saying."], "de": ["Ich mein ja nur."] },
+      "explanation": {
+        "en": "Said after a pointed remark, as if to take it back while making sure it is heard. Informal: ne is usually dropped.",
+        "fr": "Se dit après une remarque appuyée, comme pour la retirer tout en la faisant entendre. Familier : le ne tombe en général.",
+        "de": "Sagt man nach einer spitzen Bemerkung, als wollte man sie zurücknehmen, obwohl sie ankommen soll. Umgangssprachlich: Das ne fällt meist weg."
+      },
+      "example": {
+        "text": "Ton train part dans vingt minutes. Je dis ça, je dis rien.",
+        "translation": {
+          "en": "Your train leaves in twenty minutes. Just saying.",
+          "de": "Dein Zug fährt in zwanzig Minuten. Ich mein ja nur."
+        }
+      }
+    },
+    {
+      "id": "ce-nest-pas-que",
+      "text": "Ce n’est pas que je ne veuille pas, mais",
+      "openEnd": true,
+      "translations": {
+        "en": ["It’s not that I don’t want to, but"],
+        "de": ["Es ist nicht so, dass ich nicht will, aber"]
+      },
+      "explanation": {
+        "en": "Announces a refusal without saying no: the reason after mais does the job. Ce n’est pas que takes the subjunctive (veuille).",
+        "fr": "Annonce un refus sans dire non : la raison donnée après mais suffit. Ce n’est pas que demande le subjonctif (veuille).",
+        "de": "Kündigt eine Absage an, ohne Nein zu sagen: Der Grund nach mais genügt. Nach ce n’est pas que steht der Subjonctif (veuille)."
+      },
+      "example": {
+        "text": "Ce n’est pas que je ne veuille pas, mais j’ai déjà quelque chose ce soir-là.",
+        "translation": {
+          "en": "It’s not that I don’t want to, but I already have something on that evening.",
+          "de": "Es ist nicht so, dass ich nicht will, aber ich habe an dem Abend schon etwas vor."
+        }
+      }
+    },
+    {
+      "id": "je-vais-voir",
+      "text": "Je vais voir ce que je peux faire.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll see what I can do."],
+        "de": ["Ich schaue mal, was ich tun kann."]
+      },
+      "explanation": {
+        "en": "Promises nothing. Depending on the tone, it can be sincere or a polite way of not saying no.",
+        "fr": "Ne promet rien. Selon le ton, c’est sincère ou c’est une façon polie de ne pas dire non.",
+        "de": "Verspricht nichts. Je nach Ton ist es ehrlich gemeint oder eine höfliche Art, nicht Nein zu sagen."
+      },
+      "example": {
+        "text": "Pour samedi, je vais voir ce que je peux faire.",
+        "translation": {
+          "en": "As for Saturday, I’ll see what I can do.",
+          "de": "Wegen Samstag schaue ich mal, was ich tun kann."
+        }
+      }
+    },
+    {
+      "id": "cest-toi-qui-vois",
+      "text": "C’est toi qui vois.",
+      "openEnd": false,
+      "translations": { "en": ["It’s up to you."], "de": ["Das musst du selbst wissen."] },
+      "explanation": {
+        "en": "Leaves the decision to the other person, often hinting that you disagree. With vous: C’est vous qui voyez.",
+        "fr": "Laisse l’autre décider, souvent en laissant entendre que tu n’es pas d’accord. Avec vous : C’est vous qui voyez.",
+        "de": "Überlässt dem anderen die Entscheidung und deutet oft an, dass du nicht einverstanden bist. Mit vous: C’est vous qui voyez."
+      },
+      "example": {
+        "text": "Tu veux vraiment lui prêter ta voiture ? C’est toi qui vois.",
+        "translation": {
+          "en": "Do you really want to lend him your car? It’s up to you.",
+          "de": "Willst du ihm wirklich dein Auto leihen? Das musst du selbst wissen."
+        }
+      }
+    },
+    {
+      "id": "dois-je-comprendre",
+      "text": "Dois-je comprendre que",
+      "openEnd": true,
+      "translations": { "en": ["Am I to understand that"], "de": ["Soll das heißen, dass"] },
+      "explanation": {
+        "en": "Puts the other person’s hint into plain words. The inversion is formal; between close friends or family it sounds pointed or teasing.",
+        "fr": "Dit tout haut ce que l’autre laisse entendre. L’inversion est soutenue ; entre proches, elle sonne piquante ou taquine.",
+        "de": "Spricht aus, was der andere nur andeutet. Die Inversion ist gehoben; unter Vertrauten klingt sie spitz oder neckend."
+      },
+      "example": {
+        "text": "Dois-je comprendre que tu ne viendras pas ?",
+        "translation": {
+          "en": "Am I to understand that you won’t be coming?",
+          "de": "Soll das heißen, dass du nicht kommst?"
+        }
+      }
+    },
+    {
+      "id": "tu-essaies",
+      "text": "Tu essaies de me dire quelque chose ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Are you trying to tell me something?"],
+        "de": ["Willst du mir damit etwas sagen?"]
+      },
+      "explanation": {
+        "en": "Shows you have noticed a hint and invites the other person to speak plainly. Used with someone you call tu.",
+        "fr": "Montre que tu as repéré l’allusion et invite l’autre à parler franchement. S’emploie avec quelqu’un que tu tutoies.",
+        "de": "Zeigt, dass du die Anspielung bemerkt hast, und fordert zum Klartext auf. Für Leute, die du duzt."
+      },
+      "example": {
+        "text": "Tu regardes ta montre depuis dix minutes. Tu essaies de me dire quelque chose ?",
+        "translation": {
+          "en": "You’ve been looking at your watch for ten minutes. Are you trying to tell me something?",
+          "de": "Du schaust seit zehn Minuten auf die Uhr. Willst du mir damit etwas sagen?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "sous-entendu",
+      "term": "sous-entendu",
+      "teachingForm": "un sous-entendu",
+      "translations": {
+        "en": ["veiled hint", "innuendo"],
+        "de": ["versteckte Andeutung", "Anspielung"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: what someone lets you understand without saying it. Plural: des sous-entendus.",
+        "fr": "Nom masculin : ce qu’on laisse comprendre sans le dire. Pluriel : des sous-entendus.",
+        "de": "Maskulines Nomen: was man zu verstehen gibt, ohne es zu sagen. Plural: des sous-entendus."
+      },
+      "example": {
+        "text": "Sa réponse était pleine de sous-entendus.",
+        "translation": {
+          "en": "His answer was full of veiled hints.",
+          "de": "Seine Antwort war voller versteckter Andeutungen."
+        }
+      }
+    },
+    {
+      "id": "non-dit",
+      "term": "non-dit",
+      "teachingForm": "un non-dit",
+      "translations": {
+        "en": ["unspoken issue", "thing left unsaid"],
+        "de": ["etwas Unausgesprochenes"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: something people avoid talking about. Plural: des non-dits.",
+        "fr": "Nom masculin : ce dont on évite de parler. Pluriel : des non-dits.",
+        "de": "Maskulines Nomen: etwas, worüber man lieber nicht spricht. Plural: des non-dits."
+      },
+      "example": {
+        "text": "Il y a trop de non-dits dans cette famille.",
+        "translation": {
+          "en": "There are too many things left unsaid in this family.",
+          "de": "In dieser Familie bleibt zu vieles unausgesprochen."
+        }
+      }
+    },
+    {
+      "id": "pique",
+      "term": "pique",
+      "teachingForm": "une pique",
+      "translations": { "en": ["dig", "cutting remark"], "de": ["Seitenhieb", "Stichelei"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a small hurtful remark. You say lancer une pique à quelqu’un.",
+        "fr": "Nom féminin : une petite remarque blessante. On dit lancer une pique à quelqu’un.",
+        "de": "Feminines Nomen: eine kleine verletzende Bemerkung. Man sagt lancer une pique à quelqu’un."
+      },
+      "example": {
+        "text": "Elle lui a lancé une pique sur ses retards.",
+        "translation": {
+          "en": "She had a dig at him about his lateness.",
+          "de": "Sie hat ihm einen Seitenhieb wegen seiner Verspätungen verpasst."
+        }
+      }
+    },
+    {
+      "id": "insinuer",
+      "term": "insinuer",
+      "teachingForm": "insinuer",
+      "translations": { "en": ["to insinuate"], "de": ["unterschwellig andeuten", "unterstellen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb: to suggest something unpleasant without saying it openly.",
+        "fr": "Verbe : suggérer quelque chose de désagréable sans le dire ouvertement.",
+        "de": "Verb: etwas Unangenehmes andeuten, ohne es offen zu sagen."
+      },
+      "example": {
+        "text": "Qu’est-ce que tu veux insinuer par là ?",
+        "translation": {
+          "en": "What are you trying to insinuate by that?",
+          "de": "Was willst du damit andeuten?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

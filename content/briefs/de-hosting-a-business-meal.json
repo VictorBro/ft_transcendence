@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "de-hosting-a-business-meal",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Geschäftsessen als Gastgeber gestalten",
+  "objective": {
+    "en": "Host a business meal: recommend a dish, propose a toast, steer the conversation between small talk and business, and pick up the bill gracefully.",
+    "fr": "Recevoir lors d’un repas d’affaires : recommander un plat, porter un toast, mener la conversation et régler l’addition avec élégance.",
+    "de": "Bei einem Geschäftsessen etwas empfehlen, einen Toast ausbringen, das Gespräch lenken und die Rechnung stilvoll übernehmen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:26:52.782Z",
+    "inputHashes": { "outline": "c290d21785266272a5755620446aeec32f11e91163310f08d2f7d525d7e9f367" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "Ms Lindner has invited a business partner to a restaurant; she looks after her guest and steers the conversation.",
+    "fr": "Mme Lindner a invité un partenaire commercial au restaurant ; elle s’occupe de son hôte et mène la conversation.",
+    "de": "Frau Lindner hat einen Geschäftspartner ins Restaurant eingeladen; sie kümmert sich um ihren Gast und lenkt das Gespräch."
+  },
+  "coverageNotes": {
+    "en": "Looking after the guest (Darf ich Ihnen etwas empfehlen?, Greifen Sie bitte zu!), the toast (Auf eine gute Zusammenarbeit!), steering the conversation (Das Geschäftliche hat Zeit bis zum Dessert., Um auf Ihr Angebot zurückzukommen …), paying (Die Rechnung übernehmen selbstverständlich wir.) and a polite reaction from the guest (Da schließe ich mich gern an.).",
+    "fr": "S’occuper de l’invité (Darf ich Ihnen etwas empfehlen?, Greifen Sie bitte zu!), le toast (Auf eine gute Zusammenarbeit!), mener la conversation (Das Geschäftliche hat Zeit bis zum Dessert., Um auf Ihr Angebot zurückzukommen …), payer (Die Rechnung übernehmen selbstverständlich wir.) et une réaction polie de l’invité (Da schließe ich mich gern an.).",
+    "de": "Sich um den Gast kümmern (Darf ich Ihnen etwas empfehlen?, Greifen Sie bitte zu!), der Toast (Auf eine gute Zusammenarbeit!), das Gespräch lenken (Das Geschäftliche hat Zeit bis zum Dessert., Um auf Ihr Angebot zurückzukommen …), bezahlen (Die Rechnung übernehmen selbstverständlich wir.) und eine höfliche Reaktion des Gastes (Da schließe ich mich gern an.)."
+  },
+  "prerequisites": [
+    {
+      "en": "Ordering in a restaurant and basic vocabulary of fine dining.",
+      "fr": "Commander au restaurant et vocabulaire de base de la grande cuisine.",
+      "de": "Im Restaurant bestellen und Grundwortschatz der gehobenen Küche."
+    }
+  ],
+  "roles": [
+    {
+      "id": "gastgeberin",
+      "label": "die Gastgeberin",
+      "translation": { "en": "the host", "fr": "l’hôtesse" }
+    },
+    { "id": "gast", "label": "der Gast", "translation": { "en": "the guest", "fr": "l’invité" } }
+  ],
+  "expressions": [
+    {
+      "id": "empfehlen",
+      "text": "Darf ich Ihnen etwas empfehlen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["May I recommend something to you?", "May I recommend something?"],
+        "fr": [
+          "Puis-je vous recommander quelque chose ?",
+          "Puis-je vous conseiller quelque chose ?"
+        ]
+      },
+      "explanation": {
+        "en": "A courteous offer of help with the menu (formal, Sie). You then name a dish.",
+        "fr": "Une façon courtoise d’aider à choisir un plat (formel, Sie). On nomme ensuite un plat.",
+        "de": "Ein höfliches Angebot, bei der Wahl zu helfen (formell, Sie). Danach nennt man ein Gericht."
+      },
+      "example": {
+        "text": "Darf ich Ihnen etwas empfehlen? Der Spargel ist gerade besonders gut.",
+        "translation": {
+          "en": "May I recommend something to you? The asparagus is particularly good at the moment.",
+          "fr": "Puis-je vous recommander quelque chose ? Les asperges sont particulièrement bonnes en ce moment."
+        }
+      }
+    },
+    {
+      "id": "anschliessen",
+      "text": "Da schließe ich mich gern an.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll gladly do the same.", "I’ll happily join you in that."],
+        "fr": ["Je me joins volontiers à vous.", "Je vous suis volontiers."]
+      },
+      "explanation": {
+        "en": "You follow someone’s choice or suggestion, for example by ordering the same dish. From sich anschließen.",
+        "fr": "Tu suis le choix ou la proposition de quelqu’un, par exemple en commandant le même plat. Du verbe sich anschließen.",
+        "de": "Du folgst der Wahl oder dem Vorschlag eines anderen, bestellst zum Beispiel dasselbe Gericht. Von sich anschließen."
+      },
+      "example": {
+        "text": "Sie nehmen das Menü? Da schließe ich mich gern an.",
+        "translation": {
+          "en": "You’re having the set menu? I’ll gladly do the same.",
+          "fr": "Vous prenez le menu ? Je me joins volontiers à vous."
+        }
+      }
+    },
+    {
+      "id": "zugreifen",
+      "text": "Greifen Sie bitte zu!",
+      "openEnd": false,
+      "translations": {
+        "en": ["Please help yourself!", "Please help yourselves!"],
+        "fr": ["Servez-vous, je vous en prie !"]
+      },
+      "explanation": {
+        "en": "Invites guests to take some of the food on the table (formal, Sie). From zugreifen.",
+        "fr": "Invite les convives à se servir de ce qui est sur la table (formel, Sie). Du verbe zugreifen.",
+        "de": "Lädt die Gäste ein, sich vom Essen auf dem Tisch zu nehmen (formell, Sie). Von zugreifen."
+      },
+      "example": {
+        "text": "Die Vorspeisen sind für alle da. Greifen Sie bitte zu!",
+        "translation": {
+          "en": "The starters are for everyone. Please help yourselves!",
+          "fr": "Les entrées sont pour tout le monde. Servez-vous, je vous en prie !"
+        }
+      }
+    },
+    {
+      "id": "zusammenarbeit",
+      "text": "Auf eine gute Zusammenarbeit!",
+      "openEnd": false,
+      "translations": {
+        "en": ["Here’s to a good working relationship!", "To a good working relationship!"],
+        "fr": ["À une bonne collaboration !"]
+      },
+      "explanation": {
+        "en": "A classic business toast: auf + accusative names what you are drinking to.",
+        "fr": "Un toast classique en affaires : auf + accusatif indique à quoi l’on trinque.",
+        "de": "Ein klassischer Toast im Geschäftsleben: auf + Akkusativ nennt, worauf man trinkt."
+      },
+      "example": {
+        "text": "Ich freue mich auf das Projekt. Auf eine gute Zusammenarbeit!",
+        "translation": {
+          "en": "I’m looking forward to the project. Here’s to a good working relationship!",
+          "fr": "Je me réjouis de ce projet. À une bonne collaboration !"
+        }
+      }
+    },
+    {
+      "id": "geschaeftliches",
+      "text": "Das Geschäftliche hat Zeit bis zum Dessert.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Business can wait until dessert."],
+        "fr": ["Les affaires peuvent attendre le dessert."]
+      },
+      "explanation": {
+        "en": "A friendly way to postpone business talk and keep the conversation light for now.",
+        "fr": "Une façon aimable de remettre les affaires à plus tard et de garder une conversation légère pour l’instant.",
+        "de": "Damit verschiebst du geschäftliche Themen freundlich und hältst das Gespräch vorerst locker."
+      },
+      "example": {
+        "text": "Erzählen Sie doch von Ihrer Reise. Das Geschäftliche hat Zeit bis zum Dessert.",
+        "translation": {
+          "en": "Do tell me about your trip. Business can wait until dessert.",
+          "fr": "Parlez-moi donc de votre voyage. Les affaires peuvent attendre le dessert."
+        }
+      }
+    },
+    {
+      "id": "zurueckkommen",
+      "text": "Um auf Ihr Angebot zurückzukommen",
+      "openEnd": true,
+      "translations": {
+        "en": ["To come back to your offer", "Coming back to your offer"],
+        "fr": ["Pour en revenir à votre offre"]
+      },
+      "explanation": {
+        "en": "Leads the conversation back to a topic: auf + accusative + zurückkommen. A colon and a full sentence can follow.",
+        "fr": "Ramène la conversation à un sujet : auf + accusatif + zurückkommen. Un deux-points et une phrase complète peuvent suivre.",
+        "de": "Führt das Gespräch zu einem Thema zurück: auf + Akkusativ + zurückkommen. Danach können ein Doppelpunkt und ein ganzer Satz folgen."
+      },
+      "example": {
+        "text": "Um auf Ihr Angebot zurückzukommen: Wie lange gilt es noch?",
+        "translation": {
+          "en": "To come back to your offer: how long is it still valid?",
+          "fr": "Pour en revenir à votre offre : jusqu’à quand est-elle valable ?"
+        }
+      }
+    },
+    {
+      "id": "rechnung",
+      "text": "Die Rechnung übernehmen selbstverständlich wir.",
+      "openEnd": false,
+      "translations": {
+        "en": ["We will of course take care of the bill.", "The bill is on us, of course."],
+        "fr": [
+          "C’est bien entendu nous qui réglons l’addition.",
+          "Nous réglons bien entendu l’addition."
+        ]
+      },
+      "explanation": {
+        "en": "The host pays on behalf of the company. Wir at the end is stressed: we pay, not you.",
+        "fr": "L’hôte paie au nom de l’entreprise. Placé à la fin, wir est accentué : c’est nous qui payons, pas vous.",
+        "de": "Der Gastgeber zahlt im Namen der Firma. Das wir am Ende ist betont: Wir zahlen, nicht Sie."
+      },
+      "example": {
+        "text": "Stecken Sie Ihre Karte wieder ein. Die Rechnung übernehmen selbstverständlich wir.",
+        "translation": {
+          "en": "Put your card away. We will of course take care of the bill.",
+          "fr": "Rangez votre carte. C’est bien entendu nous qui réglons l’addition."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "geschaeftsessen",
+      "term": "Geschäftsessen",
+      "teachingForm": "das Geschäftsessen",
+      "translations": { "en": ["business meal"], "fr": ["repas d’affaires"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Essen: das Geschäftsessen.",
+        "fr": "Nom neutre, comme das Essen : das Geschäftsessen.",
+        "de": "Neutrales Nomen wie das Essen: das Geschäftsessen."
+      },
+      "example": {
+        "text": "Das Geschäftsessen findet am Donnerstag statt.",
+        "translation": {
+          "en": "The business meal is taking place on Thursday.",
+          "fr": "Le repas d’affaires a lieu jeudi."
+        }
+      }
+    },
+    {
+      "id": "tischgespraech",
+      "term": "Tischgespräch",
+      "teachingForm": "das Tischgespräch",
+      "translations": {
+        "en": ["table conversation", "conversation at table"],
+        "fr": ["conversation à table"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Gespräch: das Tischgespräch.",
+        "fr": "Nom neutre, comme das Gespräch : das Tischgespräch.",
+        "de": "Neutrales Nomen wie das Gespräch: das Tischgespräch."
+      },
+      "example": {
+        "text": "Ein gutes Tischgespräch beginnt mit einem leichten Thema.",
+        "translation": {
+          "en": "A good table conversation starts with a light topic.",
+          "fr": "Une bonne conversation à table commence par un sujet léger."
+        }
+      }
+    },
+    {
+      "id": "bewirtungsbeleg",
+      "term": "Bewirtungsbeleg",
+      "teachingForm": "der Bewirtungsbeleg",
+      "translations": {
+        "en": ["business entertainment receipt"],
+        "fr": ["justificatif de repas d’affaires"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Beleg. It documents the costs of a business meal for the accounts.",
+        "fr": "Nom masculin, comme der Beleg. Il justifie les frais d’un repas d’affaires pour la comptabilité.",
+        "de": "Maskulines Nomen wie der Beleg. Er weist die Kosten eines Geschäftsessens für die Buchhaltung nach."
+      },
+      "example": {
+        "text": "Könnten Sie mir bitte einen Bewirtungsbeleg ausstellen?",
+        "translation": {
+          "en": "Could you please make me out a business entertainment receipt?",
+          "fr": "Pourriez-vous m’établir un justificatif de repas d’affaires, s’il vous plaît ?"
+        }
+      }
+    },
+    {
+      "id": "bewirten",
+      "term": "bewirten",
+      "teachingForm": "bewirten",
+      "translations": {
+        "en": ["to entertain (with food and drink)", "to wine and dine"],
+        "fr": ["régaler (des invités)"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb with the accusative: Gäste bewirten means to offer guests food and drink.",
+        "fr": "Verbe avec l’accusatif : Gäste bewirten signifie offrir à manger et à boire à des invités.",
+        "de": "Verb mit Akkusativ: Gäste bewirten heißt, ihnen Essen und Getränke anzubieten."
+      },
+      "example": {
+        "text": "Wir möchten unsere Gäste aus Lyon angemessen bewirten.",
+        "translation": {
+          "en": "We would like to entertain our guests from Lyon in a fitting manner.",
+          "fr": "Nous aimerions régaler comme il se doit nos invités de Lyon."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

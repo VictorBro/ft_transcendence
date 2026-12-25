@@ -1,0 +1,1771 @@
+{
+  "schemaVersion": 2,
+  "id": "de-chairing-a-meeting",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Besprechung moderieren",
+  "objective": {
+    "en": "Chair a meeting: guide people through the agenda, give someone the floor, stop digressions, watch the time and sum up.",
+    "fr": "Animer une réunion : suivre l’ordre du jour, donner la parole, arrêter les digressions, surveiller le temps et résumer.",
+    "de": "Eine Sitzung leiten: durch die Tagesordnung führen, das Wort erteilen, Abschweifungen stoppen, auf die Zeit achten und zusammenfassen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:08:05.335Z",
+    "inputHashes": {
+      "outline": "07fa076466e0c37e0e2b8ac3ef6e954e00650ec5e5eebbd4fd87e408ee99637b",
+      "brief": "c6bcf7f27fbf3965377963d81353a14721dbc909d80495cf52c5e10fff071e32"
+    }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["wortmeldung", "abschweifung", "einwand", "schlusswort"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "ich-schlage-vor",
+                "das-wort-hat",
+                "beim-thema-bleiben",
+                "zu-weit-fuehren",
+                "spaeter-zurueck",
+                "damit-kommen-wir",
+                "uns-bleiben",
+                "kurz-zusammen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "leiterin",
+                  "text": "Guten Morgen zusammen. Auf der Tagesordnung stehen drei Punkte: Umzug, Budget und Parkplätze. Ich schlage vor, wir gehen sie der Reihe nach durch.",
+                  "translation": {
+                    "en": "Good morning, everyone. There are three items on the agenda: the move, the budget and parking. I suggest we go through them one by one.",
+                    "fr": "Bonjour à tous. Trois points sont à l’ordre du jour : le déménagement, le budget et les places de parking. Je propose que nous les passions en revue l’un après l’autre."
+                  },
+                  "note": {
+                    "en": "After Ich schlage vor, spoken German often uses a main clause with the verb in second position.",
+                    "fr": "Après Ich schlage vor, l’allemand parlé emploie souvent une principale, avec le verbe en deuxième position.",
+                    "de": "Nach Ich schlage vor steht mündlich oft ein Hauptsatz mit dem Verb auf Position 2."
+                  },
+                  "expressionIds": ["ich-schlage-vor"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "teilnehmer",
+                  "text": "Einverstanden. Zum Umzug würde ich gern etwas sagen.",
+                  "translation": {
+                    "en": "Agreed. I’d like to say something about the move.",
+                    "fr": "D’accord. J’aimerais dire quelque chose au sujet du déménagement."
+                  },
+                  "note": {
+                    "en": "Zum Umzug at the start names the subject straight away.",
+                    "fr": "Zum Umzug en tête de phrase annonce tout de suite le sujet.",
+                    "de": "Zum Umzug am Satzanfang nennt sofort das Thema."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "leiterin",
+                  "text": "Gern. Das Wort hat Herr Kern.",
+                  "translation": {
+                    "en": "Of course. Mr Kern has the floor.",
+                    "fr": "Volontiers. La parole est à M. Kern."
+                  },
+                  "note": {
+                    "en": "A formal phrase: the chair speaks to the whole group, not only to Mr Kern.",
+                    "fr": "Une formule officielle : la présidente s’adresse à tout le groupe, pas seulement à M. Kern.",
+                    "de": "Eine förmliche Wendung: Die Leiterin spricht zur ganzen Runde, nicht nur zu Herrn Kern."
+                  },
+                  "expressionIds": ["das-wort-hat"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "teilnehmer",
+                  "text": "Danke. Die neuen Büros sind ab Mai bezugsfertig. Die Kantine dort ist übrigens eine Zumutung!",
+                  "translation": {
+                    "en": "Thank you. The new offices will be ready to move into from May. The canteen there is appalling, by the way!",
+                    "fr": "Merci. Les nouveaux bureaux seront prêts à partir de mai. La cantine là-bas est d’ailleurs une horreur !"
+                  },
+                  "note": {
+                    "en": "Übrigens often introduces a digression.",
+                    "fr": "Übrigens introduit souvent une digression.",
+                    "de": "Übrigens leitet oft eine Abschweifung ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "leiterin",
+                  "text": "Das mag sein, aber die Kantine steht heute nicht zur Debatte. Lassen Sie uns beim Thema bleiben.",
+                  "translation": {
+                    "en": "That may be, but the canteen is not up for discussion today. Let’s stay on topic.",
+                    "fr": "C’est possible, mais la cantine n’est pas à l’ordre du jour. Restons dans le sujet."
+                  },
+                  "note": {
+                    "en": "Das mag sein acknowledges the remark before the chair stops it.",
+                    "fr": "Das mag sein reconnaît la remarque avant que la présidente y coupe court.",
+                    "de": "Das mag sein erkennt die Bemerkung an, bevor die Leiterin sie stoppt."
+                  },
+                  "expressionIds": ["beim-thema-bleiben"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "teilnehmer",
+                  "text": "Na gut. Soll ich dann die Mietverträge im Einzelnen erläutern?",
+                  "translation": {
+                    "en": "All right. Shall I explain the leases in detail, then?",
+                    "fr": "Bon, d’accord. Dois-je alors expliquer les contrats de location en détail ?"
+                  },
+                  "note": {
+                    "en": "Im Einzelnen means in detail, point by point.",
+                    "fr": "Im Einzelnen signifie en détail, point par point.",
+                    "de": "Im Einzelnen bedeutet: ausführlich, Punkt für Punkt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "leiterin",
+                  "text": "Nein, danke. Das würde hier zu weit führen. Die Unterlagen liegen ja allen vor.",
+                  "translation": {
+                    "en": "No, thank you. That would take us too far here. Everyone has the documents, after all.",
+                    "fr": "Non, merci. Cela nous mènerait trop loin ici. Tout le monde a les documents, après tout."
+                  },
+                  "note": {
+                    "en": "She gives a reason, so the refusal does not sound abrupt.",
+                    "fr": "Elle donne une raison : le refus ne paraît donc pas brusque.",
+                    "de": "Sie nennt einen Grund, deshalb klingt die Ablehnung nicht schroff."
+                  },
+                  "expressionIds": ["zu-weit-fuehren"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "teilnehmer",
+                  "text": "Einen Einwand habe ich aber: Es gibt dort viel zu wenige Parkplätze.",
+                  "translation": {
+                    "en": "I do have one objection, though: there are far too few parking spaces there.",
+                    "fr": "J’ai tout de même une objection : il y a beaucoup trop peu de places de parking là-bas."
+                  },
+                  "note": {
+                    "en": "Einen Einwand comes first for emphasis; it is in the accusative.",
+                    "fr": "Einen Einwand est en tête pour insister ; il est à l’accusatif.",
+                    "de": "Einen Einwand steht zur Betonung vorn; es ist ein Akkusativ."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "leiterin",
+                  "text": "Darauf kommen wir später zurück. Damit kommen wir zu Punkt zwei, dem Budget.",
+                  "translation": {
+                    "en": "We’ll come back to that later. That brings us to item two, the budget.",
+                    "fr": "Nous y reviendrons plus tard. Cela nous amène au point deux, le budget."
+                  },
+                  "note": {
+                    "en": "Dem Budget is in the dative, like Punkt zwei after zu.",
+                    "fr": "Dem Budget est au datif, comme Punkt zwei après zu.",
+                    "de": "Dem Budget steht im Dativ, genau wie Punkt zwei nach zu."
+                  },
+                  "expressionIds": ["spaeter-zurueck", "damit-kommen-wir"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "teilnehmer",
+                  "text": "Haben wir dafür überhaupt noch genug Zeit?",
+                  "translation": {
+                    "en": "Do we even have enough time left for that?",
+                    "fr": "Avons-nous seulement encore assez de temps pour cela ?"
+                  },
+                  "note": {
+                    "en": "Überhaupt expresses doubt in this question.",
+                    "fr": "Überhaupt exprime un doute dans cette question.",
+                    "de": "Überhaupt drückt in dieser Frage Zweifel aus."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "leiterin",
+                  "text": "Uns bleiben zehn Minuten, das reicht. Gibt es Wortmeldungen zum Budget?",
+                  "translation": {
+                    "en": "We have ten minutes left, that’s enough. Would anyone like to speak on the budget?",
+                    "fr": "Il nous reste dix minutes, cela suffit. Quelqu’un souhaite-t-il prendre la parole sur le budget ?"
+                  },
+                  "note": {
+                    "en": "Bleiben is plural because zehn Minuten is the subject.",
+                    "fr": "Bleiben est au pluriel, car zehn Minuten est le sujet.",
+                    "de": "Bleiben steht im Plural, weil zehn Minuten das Subjekt ist."
+                  },
+                  "expressionIds": ["uns-bleiben"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "teilnehmer",
+                  "text": "Nein, keine. Die Parkplätze müssten wir dann aber auf nächste Woche verschieben.",
+                  "translation": {
+                    "en": "No, none. But then we would have to postpone parking until next week.",
+                    "fr": "Non, personne. Mais il faudrait alors reporter la question du parking à la semaine prochaine."
+                  },
+                  "note": {
+                    "en": "Müssten makes the proposal more cautious than müssen.",
+                    "fr": "Müssten rend la proposition plus prudente que müssen.",
+                    "de": "Müssten macht den Vorschlag vorsichtiger als müssen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "leiterin",
+                  "text": "Gut. Ich fasse kurz zusammen: Wir ziehen im Mai um, das Budget steht, und über die Parkplätze sprechen wir nächste Woche.",
+                  "translation": {
+                    "en": "Good. I’ll sum up briefly: we are moving in May, the budget is settled, and we’ll talk about parking next week.",
+                    "fr": "Bien. Je résume brièvement : nous déménageons en mai, le budget est fixé et nous parlerons du parking la semaine prochaine."
+                  },
+                  "note": {
+                    "en": "Das Budget steht means that the budget is settled.",
+                    "fr": "Das Budget steht signifie que le budget est fixé.",
+                    "de": "Das Budget steht bedeutet: Es ist endgültig festgelegt."
+                  },
+                  "expressionIds": ["kurz-zusammen"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "teilnehmer",
+                  "text": "Dem habe ich nichts hinzuzufügen. Vielen Dank!",
+                  "translation": {
+                    "en": "I have nothing to add to that. Thank you very much!",
+                    "fr": "Je n’ai rien à ajouter à cela. Merci beaucoup !"
+                  },
+                  "note": {
+                    "en": "A formal way to agree with a summary.",
+                    "fr": "Une façon soutenue d’approuver un résumé.",
+                    "de": "Eine formelle Art, einer Zusammenfassung zuzustimmen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ich-schlage-vor",
+                  "answerExplanation": {
+                    "en": "From vorschlagen (to suggest): it proposes how to proceed.",
+                    "fr": "De vorschlagen (proposer) : on propose une démarche.",
+                    "de": "Von vorschlagen: Du schlägst ein Vorgehen vor."
+                  }
+                },
+                {
+                  "id": "das-wort-hat",
+                  "answerExplanation": {
+                    "en": "Das Wort haben means to have the floor.",
+                    "fr": "Das Wort haben signifie avoir la parole.",
+                    "de": "Wer das Wort hat, darf sprechen."
+                  }
+                },
+                {
+                  "id": "beim-thema-bleiben",
+                  "answerExplanation": {
+                    "en": "Beim Thema bleiben is the opposite of digressing.",
+                    "fr": "Beim Thema bleiben est le contraire de s’écarter du sujet.",
+                    "de": "Beim Thema bleiben ist das Gegenteil von abschweifen."
+                  }
+                },
+                {
+                  "id": "zu-weit-fuehren",
+                  "answerExplanation": {
+                    "en": "Zu weit führen: to go into more detail than the situation allows.",
+                    "fr": "Zu weit führen : entrer dans plus de détails que la situation ne le permet.",
+                    "de": "Zu weit führen: mehr Einzelheiten bringen, als die Situation erlaubt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "spaeter-zurueck",
+                  "answerExplanation": {
+                    "en": "Auf etwas zurückkommen means to come back to something.",
+                    "fr": "Auf etwas zurückkommen signifie revenir sur quelque chose.",
+                    "de": "Auf etwas zurückkommen heißt, ein Thema später wieder aufzugreifen."
+                  }
+                },
+                {
+                  "id": "damit-kommen-wir",
+                  "answerExplanation": {
+                    "en": "It leads from a finished item to the next one.",
+                    "fr": "La formule fait passer d’un point terminé au suivant.",
+                    "de": "Die Wendung leitet von einem erledigten Punkt zum nächsten über."
+                  }
+                },
+                {
+                  "id": "uns-bleiben",
+                  "answerExplanation": {
+                    "en": "Uns is a dative: literally, minutes remain to us.",
+                    "fr": "Uns est un datif : mot à mot, des minutes nous restent.",
+                    "de": "Uns ist ein Dativ: Die Minuten bleiben uns."
+                  }
+                },
+                {
+                  "id": "kurz-zusammen",
+                  "answerExplanation": {
+                    "en": "Zusammenfassen is separable: ich fasse … zusammen.",
+                    "fr": "Zusammenfassen est séparable : ich fasse … zusammen.",
+                    "de": "Zusammenfassen ist trennbar: ich fasse … zusammen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "wortmeldung",
+                  "answerExplanation": {
+                    "en": "From sich zu Wort melden (to ask to speak).",
+                    "fr": "De sich zu Wort melden (demander la parole).",
+                    "de": "Von sich zu Wort melden."
+                  }
+                },
+                {
+                  "id": "abschweifung",
+                  "answerExplanation": {
+                    "en": "From abschweifen (to wander off the subject).",
+                    "fr": "De abschweifen (s’écarter du sujet).",
+                    "de": "Von abschweifen (vom Thema abkommen)."
+                  }
+                },
+                {
+                  "id": "einwand",
+                  "answerExplanation": {
+                    "en": "An argument against a proposal; plural die Einwände.",
+                    "fr": "Un argument contre une proposition ; pluriel die Einwände.",
+                    "de": "Ein Argument gegen einen Vorschlag; Plural die Einwände."
+                  }
+                },
+                {
+                  "id": "schlusswort",
+                  "answerExplanation": {
+                    "en": "Der Schluss (the end) + das Wort (the word).",
+                    "fr": "Der Schluss (la fin) + das Wort (le mot).",
+                    "de": "Der Schluss + das Wort."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["wortmeldung", "abschweifung", "einwand", "schlusswort"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "ich-schlage-vor",
+              "context": { "roleId": "teilnehmer", "text": "Womit fangen wir heute an?" },
+              "roleId": "leiterin",
+              "before": "",
+              "after": ", wir beginnen mit dem dringendsten Punkt.",
+              "choiceExpressionIds": [
+                "damit-kommen-wir",
+                "ich-schlage-vor",
+                "uns-bleiben",
+                "das-wort-hat"
+              ],
+              "answerExplanation": {
+                "en": "She proposes a starting point, and a main clause follows the comma.",
+                "fr": "Elle propose un point de départ, et une principale suit la virgule.",
+                "de": "Sie schlägt einen Anfang vor, und nach dem Komma folgt ein Hauptsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "das-wort-hat",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ich würde gern über die Umfrage berichten."
+              },
+              "roleId": "leiterin",
+              "before": "Sehr gern.",
+              "after": "zunächst Herr Kern.",
+              "choiceExpressionIds": [
+                "uns-bleiben",
+                "kurz-zusammen",
+                "das-wort-hat",
+                "ich-schlage-vor"
+              ],
+              "answerExplanation": {
+                "en": "He wants to speak, so she gives him the floor.",
+                "fr": "Il veut parler : elle lui donne donc la parole.",
+                "de": "Er möchte sprechen, also erteilt sie ihm das Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "beim-thema-bleiben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Kennen Sie eigentlich schon das neue Lokal am Markt?"
+              },
+              "roleId": "leiterin",
+              "before": "Das Lokal steht überhaupt nicht auf der Tagesordnung.",
+              "after": "",
+              "choiceExpressionIds": [
+                "beim-thema-bleiben",
+                "spaeter-zurueck",
+                "das-wort-hat",
+                "kurz-zusammen"
+              ],
+              "answerExplanation": {
+                "en": "The restaurant is not on the agenda at all, so she returns to the subject rather than promising to discuss it later.",
+                "fr": "Le restaurant n’est pas du tout à l’ordre du jour : elle revient donc au sujet au lieu de promettre d’en parler plus tard.",
+                "de": "Das Lokal steht gar nicht auf der Tagesordnung, also kehrt sie zum Thema zurück, statt es für später anzukündigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "zu-weit-fuehren",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Soll ich alle vierzig Klauseln des Vertrags einzeln vorlesen?"
+              },
+              "roleId": "leiterin",
+              "before": "Der Vertrag ist zwar unser Thema, aber vierzig Klauseln?",
+              "after": "",
+              "choiceExpressionIds": [
+                "uns-bleiben",
+                "beim-thema-bleiben",
+                "damit-kommen-wir",
+                "zu-weit-fuehren"
+              ],
+              "answerExplanation": {
+                "en": "The contract is the subject; it is the amount of detail that goes too far.",
+                "fr": "Le contrat est bien le sujet ; c’est la quantité de détails qui va trop loin.",
+                "de": "Der Vertrag ist das Thema; nur die vielen Einzelheiten führen zu weit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "spaeter-zurueck",
+              "context": { "roleId": "teilnehmer", "text": "Und was ist mit den Parkplätzen?" },
+              "roleId": "leiterin",
+              "before": "Die besprechen wir unter Punkt vier ausführlich.",
+              "after": "",
+              "choiceExpressionIds": [
+                "zu-weit-fuehren",
+                "spaeter-zurueck",
+                "das-wort-hat",
+                "ich-schlage-vor"
+              ],
+              "answerExplanation": {
+                "en": "Parking will be discussed in detail, only later.",
+                "fr": "Le parking sera discuté en détail, mais plus tard.",
+                "de": "Die Parkplätze werden ausführlich besprochen, nur eben später."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "damit-kommen-wir",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Zu Punkt eins habe ich keine Fragen mehr."
+              },
+              "roleId": "leiterin",
+              "before": "Wunderbar.",
+              "after": "Punkt zwei, dem Budget.",
+              "choiceExpressionIds": [
+                "das-wort-hat",
+                "uns-bleiben",
+                "damit-kommen-wir",
+                "kurz-zusammen"
+              ],
+              "answerExplanation": {
+                "en": "Item one is finished, so she moves on. The dative dem Budget goes with zu.",
+                "fr": "Le point un est terminé, elle passe donc au suivant. Le datif dem Budget va avec zu.",
+                "de": "Punkt eins ist erledigt, also leitet sie über. Der Dativ dem Budget passt zu zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "uns-bleiben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Wie viel Zeit haben wir eigentlich noch?"
+              },
+              "roleId": "leiterin",
+              "before": "",
+              "after": "noch zwanzig Minuten.",
+              "choiceExpressionIds": [
+                "uns-bleiben",
+                "ich-schlage-vor",
+                "damit-kommen-wir",
+                "das-wort-hat"
+              ],
+              "answerExplanation": {
+                "en": "He asks about the time, and she says how much is left.",
+                "fr": "Il demande combien de temps il reste, et elle le lui dit.",
+                "de": "Er fragt nach der Zeit, und sie sagt, wie viel übrig ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "kurz-zusammen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Könnten Sie die Ergebnisse noch einmal nennen?"
+              },
+              "roleId": "leiterin",
+              "before": "Natürlich.",
+              "after": ": Der Termin steht, und die Kosten sind gedeckt.",
+              "choiceExpressionIds": [
+                "damit-kommen-wir",
+                "das-wort-hat",
+                "uns-bleiben",
+                "kurz-zusammen"
+              ],
+              "answerExplanation": {
+                "en": "The results follow after the colon, so she is summing up.",
+                "fr": "Les résultats suivent les deux-points : elle résume donc.",
+                "de": "Nach dem Doppelpunkt folgen die Ergebnisse, sie fasst also zusammen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "ich-schlage-vor",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich schlage" },
+                { "tokenId": "t2", "text": "vor," },
+                { "tokenId": "t3", "text": "wir" },
+                { "tokenId": "t4", "text": "beginnen" },
+                { "tokenId": "t5", "text": "mit dem" },
+                { "tokenId": "t6", "text": "Budget." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After the comma comes a main clause: wir, then the verb.",
+                "fr": "Après la virgule vient une principale : wir, puis le verbe.",
+                "de": "Nach dem Komma folgt ein Hauptsatz: erst wir, dann das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "das-wort-hat",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das Wort" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "nun" },
+                { "tokenId": "t4", "text": "die Vertreterin" },
+                { "tokenId": "t5", "text": "des Betriebsrats." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Das Wort is the object in first position; the person who may speak is the subject and comes after the verb.",
+                "fr": "Das Wort est l’objet, en première position ; la personne qui peut parler est le sujet et vient après le verbe.",
+                "de": "Das Wort ist das Objekt im Vorfeld; die Person, die sprechen darf, ist das Subjekt und steht nach dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "beim-thema-bleiben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Lassen" },
+                { "tokenId": "t2", "text": "Sie uns" },
+                { "tokenId": "t3", "text": "beim Thema" },
+                { "tokenId": "t4", "text": "bleiben," },
+                { "tokenId": "t5", "text": "sonst" },
+                { "tokenId": "t6", "text": "werden wir" },
+                { "tokenId": "t7", "text": "nicht fertig." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The infinitive bleiben ends the first clause; after sonst the verb comes directly.",
+                "fr": "L’infinitif bleiben termine la première proposition ; après sonst, le verbe suit directement.",
+                "de": "Der Infinitiv bleiben schließt den ersten Satz ab; nach sonst folgt direkt das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "zu-weit-fuehren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Eine ausführliche" },
+                { "tokenId": "t2", "text": "Analyse" },
+                { "tokenId": "t3", "text": "wäre möglich," },
+                { "tokenId": "t4", "text": "aber" },
+                { "tokenId": "t5", "text": "das würde" },
+                { "tokenId": "t6", "text": "hier" },
+                { "tokenId": "t7", "text": "zu weit" },
+                { "tokenId": "t8", "text": "führen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Würde is in second position and the infinitive führen at the end.",
+                "fr": "Würde est en deuxième position et l’infinitif führen à la fin.",
+                "de": "Würde steht auf Position 2, der Infinitiv führen am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "spaeter-zurueck",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Die Frage" },
+                { "tokenId": "t2", "text": "ist berechtigt," },
+                { "tokenId": "t3", "text": "aber" },
+                { "tokenId": "t4", "text": "darauf kommen" },
+                { "tokenId": "t5", "text": "wir später" },
+                { "tokenId": "t6", "text": "zurück." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Zurückkommen is separable, so zurück goes to the end.",
+                "fr": "Zurückkommen est séparable : zurück va donc à la fin.",
+                "de": "Zurückkommen ist trennbar, deshalb steht zurück am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "damit-kommen-wir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Damit" },
+                { "tokenId": "t2", "text": "kommen" },
+                { "tokenId": "t3", "text": "wir" },
+                { "tokenId": "t4", "text": "zu" },
+                { "tokenId": "t5", "text": "den Terminen" },
+                { "tokenId": "t6", "text": "für das" },
+                { "tokenId": "t7", "text": "nächste Quartal." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Damit comes first, so the verb stands before wir; zu takes the dative den Terminen.",
+                "fr": "Damit est en tête : le verbe précède donc wir ; zu est suivi du datif den Terminen.",
+                "de": "Damit steht vorn, deshalb kommt das Verb vor wir; nach zu steht der Dativ den Terminen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "uns-bleiben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Uns" },
+                { "tokenId": "t2", "text": "bleiben" },
+                { "tokenId": "t3", "text": "nur noch" },
+                { "tokenId": "t4", "text": "fünf Minuten" },
+                { "tokenId": "t5", "text": "für den" },
+                { "tokenId": "t6", "text": "letzten Punkt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The dative uns comes first, then the verb, then the time that is left.",
+                "fr": "Le datif uns vient en tête, puis le verbe, puis le temps qui reste.",
+                "de": "Der Dativ uns steht vorn, dann folgen das Verb und die übrige Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "kurz-zusammen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich fasse" },
+                { "tokenId": "t2", "text": "kurz" },
+                { "tokenId": "t3", "text": "zusammen:" },
+                { "tokenId": "t4", "text": "Wir" },
+                { "tokenId": "t5", "text": "verschieben" },
+                { "tokenId": "t6", "text": "den Umzug" },
+                { "tokenId": "t7", "text": "auf Juni." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the announcement with zusammen at its end, then the result after the colon.",
+                "fr": "D’abord l’annonce, avec zusammen à la fin, puis le résultat après les deux-points.",
+                "de": "Erst die Ankündigung mit zusammen am Ende, dann nach dem Doppelpunkt das Ergebnis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "ich-schlage-vor",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Guten Morgen! In welcher Reihenfolge gehen wir heute vor?"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Uns bleiben noch fünf Minuten." },
+                { "optionId": "o2", "text": "Ich schlage vor, wir fangen mit den Finanzen an." },
+                { "optionId": "o3", "text": "Das würde hier zu weit führen." },
+                { "optionId": "o4", "text": "Ich fasse kurz zusammen: Alle sind einverstanden." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about the order of the items, and she proposes where to start.",
+                "fr": "Il demande l’ordre des points, et elle propose par où commencer.",
+                "de": "Er fragt nach der Reihenfolge, und sie schlägt einen Anfang vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "das-wort-hat",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Frau Yilmaz meldet sich schon seit einer Weile."
+              },
+              "roleId": "leiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Danke für den Hinweis. Das würde hier zu weit führen."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Danke für den Hinweis. Ich fasse kurz zusammen: Der Termin steht."
+                },
+                { "optionId": "o3", "text": "Danke für den Hinweis. Das Wort hat Frau Yilmaz." },
+                {
+                  "optionId": "o4",
+                  "text": "Danke für den Hinweis. Ich schlage vor, Herr Kern schreibt das Protokoll."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ms Yilmaz wants to speak, so she is given the floor.",
+                "fr": "Mme Yilmaz veut parler : on lui donne donc la parole.",
+                "de": "Frau Yilmaz möchte sprechen, also bekommt sie das Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "beim-thema-bleiben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Da fällt mir ein: Wie war eigentlich Ihr Urlaub?"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Sehr schön, aber lassen Sie uns beim Thema bleiben." },
+                { "optionId": "o2", "text": "Sehr schön, aber das Wort hat mein Urlaub." },
+                {
+                  "optionId": "o3",
+                  "text": "Sehr schön, aber ich fasse kurz zusammen: Das Budget fehlt."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Sehr schön, aber ich schlage vor, Sie schreiben das Protokoll."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The holiday is a digression: she answers briefly and returns to the subject.",
+                "fr": "Les vacances sont une digression : elle répond brièvement et revient au sujet.",
+                "de": "Der Urlaub ist eine Abschweifung: Sie antwortet knapp und kehrt zum Thema zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "zu-weit-fuehren",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Soll ich die Geschichte des Projekts von Anfang an erzählen?"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, bitte alles, uns bleiben nur noch zwei Minuten." },
+                {
+                  "optionId": "o2",
+                  "text": "Nein, ich schlage vor, Sie erzählen alles von Anfang an."
+                },
+                { "optionId": "o3", "text": "Nein, damit kommen wir zu Ihrer langen Erzählung." },
+                { "optionId": "o4", "text": "Lieber nicht, das würde hier zu weit führen." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She politely turns down the long story; the other replies contradict themselves.",
+                "fr": "Elle refuse poliment le long récit ; les autres réponses se contredisent.",
+                "de": "Sie lehnt die lange Geschichte höflich ab; die anderen Antworten widersprechen sich selbst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "spaeter-zurueck",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Wir müssen unbedingt noch über die Urlaubsplanung sprechen!"
+              },
+              "roleId": "leiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das ist Punkt fünf. Das Wort hat die Urlaubsplanung."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Das ist Punkt fünf. Darauf kommen wir später zurück."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Das ist Punkt fünf. Uns bleiben noch vierzehn Urlaubstage."
+                },
+                { "optionId": "o4", "text": "Das ist Punkt fünf. Damit kommen wir zu Punkt eins." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Holiday planning is a later item, so she postpones it.",
+                "fr": "Le planning des congés est un point ultérieur : elle le remet donc à plus tard.",
+                "de": "Die Urlaubsplanung ist erst später dran, also verschiebt sie das Thema."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "damit-kommen-wir",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Von mir aus können wir Punkt drei abschließen."
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Gut. Dann bleiben wir noch lange bei Punkt drei." },
+                { "optionId": "o2", "text": "Gut. Das Wort hat Punkt vier." },
+                { "optionId": "o3", "text": "Gut. Damit kommen wir zu Punkt vier." },
+                { "optionId": "o4", "text": "Gut. Uns bleiben noch zwei Stunden für Punkt drei." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Item three is finished, so item four comes next.",
+                "fr": "Le point trois est terminé, on passe donc au point quatre.",
+                "de": "Punkt drei ist erledigt, also folgt Punkt vier."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "uns-bleiben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Schaffen wir die letzten beiden Punkte noch?"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, uns bleiben noch fünfzehn Minuten." },
+                { "optionId": "o2", "text": "Ja, das würde hier zu weit führen." },
+                { "optionId": "o3", "text": "Nein, uns bleiben noch drei Stunden." },
+                { "optionId": "o4", "text": "Ja, das Wort hat Herr Kern." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Fifteen minutes are left, which is why the answer is yes.",
+                "fr": "Il reste quinze minutes, c’est pourquoi la réponse est oui.",
+                "de": "Fünfzehn Minuten sind noch übrig, deshalb lautet die Antwort ja."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "kurz-zusammen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ich habe den Faden verloren. Was haben wir denn nun beschlossen?"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Damit kommen wir zu Punkt zwei." },
+                { "optionId": "o2", "text": "Lassen Sie uns beim Thema bleiben." },
+                { "optionId": "o3", "text": "Uns bleiben noch zehn Minuten." },
+                {
+                  "optionId": "o4",
+                  "text": "Ich fasse kurz zusammen: Wir stellen zwei neue Leute ein."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks what was decided, so she sums up the result.",
+                "fr": "Il demande ce qui a été décidé : elle résume donc le résultat.",
+                "de": "Er fragt nach dem Beschluss, also fasst sie das Ergebnis zusammen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-wortmeldung",
+              "wordId": "wortmeldung",
+              "prompt": { "en": "request to speak (Wortm…)", "fr": "demande de parole (Wortm…)" },
+              "accepted": { "answers": ["die Wortmeldung"] },
+              "answerExplanation": {
+                "en": "Feminine noun in -ung: die Wortmeldung.",
+                "fr": "Nom féminin en -ung : die Wortmeldung.",
+                "de": "Feminines Nomen auf -ung: die Wortmeldung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-abschweifung",
+              "wordId": "abschweifung",
+              "prompt": { "en": "digression (Absch…)", "fr": "digression (Absch…)" },
+              "accepted": { "answers": ["die Abschweifung"] },
+              "answerExplanation": {
+                "en": "Feminine noun in -ung: die Abschweifung.",
+                "fr": "Nom féminin en -ung : die Abschweifung.",
+                "de": "Feminines Nomen auf -ung: die Abschweifung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-einwand",
+              "wordId": "einwand",
+              "prompt": { "en": "objection (Einwa…)", "fr": "objection (Einwa…)" },
+              "accepted": { "answers": ["der Einwand"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Einwand.",
+                "fr": "Nom masculin : der Einwand.",
+                "de": "Maskulines Nomen: der Einwand."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schlusswort",
+              "wordId": "schlusswort",
+              "prompt": { "en": "closing words (Schlussw…)", "fr": "mot de la fin (Schlussw…)" },
+              "accepted": { "answers": ["das Schlusswort", "die Schlussworte"] },
+              "answerExplanation": {
+                "en": "Neuter noun, like das Wort: das Schlusswort.",
+                "fr": "Nom neutre, comme das Wort : das Schlusswort.",
+                "de": "Neutrales Nomen wie das Wort: das Schlusswort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "beim-thema-bleiben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Haben Sie gestern eigentlich das Länderspiel gesehen?"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Lassen" },
+                { "tokenId": "t2", "text": "Sie uns" },
+                { "tokenId": "t3", "text": "beim Thema" },
+                { "tokenId": "t4", "text": "bleiben und" },
+                { "tokenId": "t5", "text": "Punkt zwei" },
+                { "tokenId": "t6", "text": "abschließen." },
+                { "tokenId": "t7", "text": "Sie wir" },
+                { "tokenId": "t8", "text": "zum Thema" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Lassen Sie takes the accusative uns, and bleiben goes with beim Thema.",
+                "fr": "Lassen Sie est suivi de l’accusatif uns, et bleiben se construit avec beim Thema.",
+                "de": "Nach Lassen Sie steht der Akkusativ uns, und zu bleiben gehört beim Thema."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "zu-weit-fuehren",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Soll ich den gesamten Prüfbericht vorlesen?"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "würde hier" },
+                { "tokenId": "t3", "text": "zu weit" },
+                { "tokenId": "t4", "text": "führen, denn" },
+                { "tokenId": "t5", "text": "er hat" },
+                { "tokenId": "t6", "text": "neunzig Seiten." },
+                { "tokenId": "t7", "text": "wurde hier" },
+                { "tokenId": "t8", "text": "zu fern" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The Konjunktiv II würde, with an umlaut, goes with the infinitive führen; the fixed phrase is zu weit führen.",
+                "fr": "Le Konjunktiv II würde, avec un umlaut, va avec l’infinitif führen ; l’expression figée est zu weit führen.",
+                "de": "Der Konjunktiv II würde, mit Umlaut, steht mit dem Infinitiv führen; die feste Wendung heißt zu weit führen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "spaeter-zurueck",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Und wer übernimmt die Kosten für den Umzug?"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Darauf" },
+                { "tokenId": "t2", "text": "kommen wir" },
+                { "tokenId": "t3", "text": "später zurück," },
+                { "tokenId": "t4", "text": "wenn" },
+                { "tokenId": "t5", "text": "das Budget" },
+                { "tokenId": "t6", "text": "an der Reihe" },
+                { "tokenId": "t7", "text": "ist." },
+                { "tokenId": "t8", "text": "Daran" },
+                { "tokenId": "t9", "text": "wir kommen" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Zurückkommen takes auf, hence darauf; the verb then comes before wir.",
+                "fr": "Zurückkommen se construit avec auf, d’où darauf ; le verbe précède ensuite wir.",
+                "de": "Zurückkommen steht mit auf, daher darauf; danach kommt das Verb vor wir."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "kurz-zusammen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Könnten Sie die Beschlüsse bitte noch einmal wiederholen?"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich fasse" },
+                { "tokenId": "t2", "text": "kurz zusammen:" },
+                { "tokenId": "t3", "text": "Das Budget" },
+                { "tokenId": "t4", "text": "steht," },
+                { "tokenId": "t5", "text": "der Termin" },
+                { "tokenId": "t6", "text": "ist noch offen." },
+                { "tokenId": "t7", "text": "kurz zusammenfassen:" },
+                { "tokenId": "t8", "text": "stehen," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The separable verb splits: ich fasse … zusammen. Das Budget is singular, so the verb is steht.",
+                "fr": "Le verbe séparable se divise : ich fasse … zusammen. Das Budget est au singulier, donc le verbe est steht.",
+                "de": "Das trennbare Verb teilt sich: ich fasse … zusammen. Das Budget ist Singular, also steht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets, in the present tense.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses, au présent.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern, im Präsens."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "leiterin",
+                  "before": "Guten Tag zusammen. Heute planen wir das Sommerfest.",
+                  "translation": {
+                    "en": "Hello, everyone. Today we are planning the summer party. I suggest we set the date first.",
+                    "fr": "Bonjour à tous. Aujourd’hui, nous préparons la fête d’été. Je propose que nous fixions d’abord la date."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "ich-schlage-vor",
+                    "accepted": { "answers": ["Ich schlage vor", "Ich schlage Ihnen vor"] },
+                    "answerExplanation": {
+                      "en": "Vorschlagen is separable: Ich schlage vor, wir …",
+                      "fr": "Vorschlagen est séparable : Ich schlage vor, wir …",
+                      "de": "Vorschlagen ist trennbar: Ich schlage vor, wir …"
+                    }
+                  },
+                  "after": ", wir legen zuerst das Datum fest. (ich, vorschlagen)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "teilnehmer",
+                  "before": "Gute Idee. Ich hätte da schon einen Termin im Kopf.",
+                  "translation": {
+                    "en": "Good idea. I already have a date in mind.",
+                    "fr": "Bonne idée. J’ai déjà une date en tête."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "leiterin",
+                  "before": "Wunderbar.",
+                  "translation": {
+                    "en": "Wonderful. The floor goes to Mr Kern.",
+                    "fr": "Parfait. La parole est à M. Kern."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "das-wort-hat",
+                    "accepted": {
+                      "answers": ["Das Wort hat", "Das Wort hat jetzt", "Das Wort hat nun"]
+                    },
+                    "answerExplanation": {
+                      "en": "The chair gives him the floor: Das Wort hat + name.",
+                      "fr": "La présidente lui donne la parole : Das Wort hat + nom.",
+                      "de": "Die Leiterin erteilt ihm das Wort: Das Wort hat + Name."
+                    }
+                  },
+                  "after": "Herr Kern. (das Wort, haben)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "teilnehmer",
+                  "before": "Ich bin für den zwölften Juni. Da ist der Saal noch frei.",
+                  "translation": {
+                    "en": "I’m in favour of the twelfth of June. The hall is still free then.",
+                    "fr": "Je suis pour le douze juin. La salle est encore libre ce jour-là."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "leiterin",
+                  "before": "Gibt es Einwände gegen den zwölften Juni?",
+                  "translation": {
+                    "en": "Are there any objections to the twelfth of June?",
+                    "fr": "Y a-t-il des objections au douze juin ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "teilnehmer",
+                  "before": "Offenbar nicht. Das Datum ist also geklärt.",
+                  "translation": {
+                    "en": "Apparently not. So the date is settled.",
+                    "fr": "Apparemment non. La date est donc fixée."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "leiterin",
+                  "before": "Sehr gut.",
+                  "translation": {
+                    "en": "Very good. That brings us to item two, the programme.",
+                    "fr": "Très bien. Cela nous amène au point deux, le programme."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "damit-kommen-wir",
+                    "accepted": {
+                      "answers": [
+                        "Damit kommen wir zu",
+                        "Damit kommen wir jetzt zu",
+                        "Damit kommen wir nun zu",
+                        "Wir kommen damit zu"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Item one is finished: Damit kommen wir zu + dative.",
+                      "fr": "Le point un est terminé : Damit kommen wir zu + datif.",
+                      "de": "Punkt eins ist erledigt: Damit kommen wir zu + Dativ."
+                    }
+                  },
+                  "after": "Punkt zwei, dem Programm. (damit, wir, kommen)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "teilnehmer",
+                  "before": "Dafür brauchen wir bestimmt eine ganze Stunde.",
+                  "translation": {
+                    "en": "We’ll surely need a whole hour for that.",
+                    "fr": "Il nous faudra sûrement une heure entière pour cela."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "leiterin",
+                  "before": "So lange geht es leider nicht.",
+                  "translation": {
+                    "en": "Unfortunately, we can’t take that long. We have fifteen minutes left.",
+                    "fr": "Malheureusement, nous ne pouvons pas y passer autant de temps. Il nous reste quinze minutes."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "uns-bleiben",
+                    "accepted": {
+                      "answers": [
+                        "Uns bleiben",
+                        "Es bleiben uns",
+                        "Uns bleiben nur",
+                        "Es bleiben uns nur",
+                        "Uns bleiben jetzt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Fünfzehn Minuten is a plural subject: Uns bleiben.",
+                      "fr": "Fünfzehn Minuten est un sujet pluriel : Uns bleiben.",
+                      "de": "Fünfzehn Minuten ist ein Subjekt im Plural: Uns bleiben."
+                    }
+                  },
+                  "after": "noch fünfzehn Minuten. (uns, bleiben)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "teilnehmer",
+                  "before": "Dann bereite ich bis Montag einen Entwurf vor.",
+                  "translation": {
+                    "en": "Then I’ll prepare a draft by Monday.",
+                    "fr": "Alors je prépare une ébauche d’ici lundi."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "leiterin",
+                  "before": "Sehr freundlich. Möchten Sie heute auch das Schlusswort sprechen?",
+                  "translation": {
+                    "en": "That’s very kind. Would you also like to say the closing words today?",
+                    "fr": "C’est très aimable. Voulez-vous aussi prononcer le mot de la fin aujourd’hui ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "teilnehmer",
+                  "before": "Gern. Vielen Dank für die konzentrierte Diskussion!",
+                  "translation": {
+                    "en": "Gladly. Thank you all for the focused discussion!",
+                    "fr": "Volontiers. Merci à tous pour cette discussion efficace !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

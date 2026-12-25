@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-an-appointment-letter-from-an-office",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Einladung vom Amt lesen",
+  "objective": {
+    "en": "Read a letter from an office that invites you to an appointment, and find the date, the time, the room and the documents to bring.",
+    "fr": "Lire une lettre d’une administration qui t’invite à un rendez-vous et trouver la date, l’heure, le bureau et les documents à apporter.",
+    "de": "Einen Brief vom Amt mit einer Einladung zu einem Termin lesen und Datum, Uhrzeit, Zimmer und die nötigen Unterlagen finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:55:57.544Z",
+    "inputHashes": {
+      "outline": "4e3997f87b99f200622715f31ab6156310a6fa4ee3126aabbd4146487348121f",
+      "brief": "f8c38ab07b7cbbe9bb0b060164d5e59b0a61b0fc5b9a0d2a56946bb2da664769"
+    }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "letter",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Einladung zu einem Termin",
+      "meta": [
+        "Jobcenter Neustadt, Lindenstraße 12",
+        "An: Herrn Daniel Becker",
+        "Neustadt, 2. März 2027"
+      ],
+      "paragraphs": [
+        "Sehr geehrter Herr Becker,",
+        "wir möchten mit Ihnen über Ihre Arbeitssuche sprechen. Deshalb laden wir Sie zu einem Termin ein:",
+        "Tag: Donnerstag, 18. März\nUhrzeit: 10:30 Uhr\nOrt: Zimmer 214, 2. Stock\nIhre Beraterin: Frau Yilmaz",
+        "Bitte bringen Sie diese Unterlagen mit:\nPersonalausweis oder Reisepass\nMeldebescheinigung\nLebenslauf",
+        "Melden Sie sich bitte zuerst am Empfang im Erdgeschoss. Dort bekommen Sie eine Nummer. Warten Sie dann vor Zimmer 214, bis Frau Yilmaz Sie ruft.",
+        "Können Sie nicht kommen? Dann rufen Sie uns bitte bis zum 15. März an: Telefon 555 01 20.",
+        "Mit freundlichen Grüßen\nS. Yilmaz\nJobcenter Neustadt"
+      ],
+      "highlights": [
+        { "keywordId": "termin", "text": "Termin" },
+        { "keywordId": "unterlagen", "text": "Unterlagen" },
+        { "keywordId": "personalausweis", "text": "Personalausweis" },
+        { "keywordId": "meldebescheinigung", "text": "Meldebescheinigung" },
+        { "keywordId": "sich-melden", "text": "Melden Sie sich" },
+        { "keywordId": "empfang", "text": "Empfang" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Ihr Termin im Bürgeramt",
+      "meta": ["Bürgeramt Neustadt, Rathausplatz 3", "Neustadt, 22. März 2027"],
+      "paragraphs": [
+        "Sehr geehrte Frau Hoffmann,",
+        "Sie möchten einen neuen Personalausweis beantragen. Ihr Termin ist am Dienstag, 6. April, um 14:15 Uhr in Zimmer 8.",
+        "Bitte bringen Sie Ihren alten Ausweis und Ihre Geburtsurkunde mit. Kommen Sie bitte zehn Minuten früher. Sie können nur mit Karte bezahlen.",
+        "Mit freundlichen Grüßen\nIhr Bürgeramt"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "termin",
+                "unterlagen",
+                "personalausweis",
+                "meldebescheinigung",
+                "sich-melden",
+                "empfang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "termin",
+                "unterlagen",
+                "personalausweis",
+                "meldebescheinigung",
+                "sich-melden",
+                "empfang"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 100,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 80
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum schreibt das Jobcenter an Herrn Becker?",
+              "options": [
+                { "optionId": "o1", "text": "Er hat einen Termin vergessen." },
+                { "optionId": "o2", "text": "Er soll zu einem Gespräch kommen." },
+                { "optionId": "o3", "text": "Er hat eine neue Arbeit bekommen." },
+                { "optionId": "o4", "text": "Er muss eine Rechnung bezahlen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says Einladung zu einem Termin, and the letter says wir möchten mit Ihnen … sprechen: the office wants to talk to him.",
+                "fr": "Le titre dit Einladung zu einem Termin, et la lettre dit wir möchten mit Ihnen … sprechen : le Jobcenter veut lui parler.",
+                "de": "Der Titel ist Einladung zu einem Termin, und im Brief steht: wir möchten mit Ihnen … sprechen. Das Jobcenter will mit ihm reden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "Wann hat Herr Becker den Termin?",
+              "options": [
+                { "optionId": "o1", "text": "Am 2. März um 10:30 Uhr" },
+                { "optionId": "o2", "text": "Am 15. März um 10:30 Uhr" },
+                { "optionId": "o3", "text": "Am 18. März um 10:30 Uhr" },
+                { "optionId": "o4", "text": "Am 18. März um 12 Uhr" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Tag: Donnerstag, 18. März, Uhrzeit: 10:30 Uhr. 2 March is the date of the letter, 15 March the last day to phone, and 12 is the house number.",
+                "fr": "Tag: Donnerstag, 18. März, Uhrzeit: 10:30 Uhr. Le 2 mars est la date de la lettre, le 15 mars le dernier jour pour téléphoner, et 12 le numéro de la rue.",
+                "de": "Tag: Donnerstag, 18. März, Uhrzeit: 10:30 Uhr. Der 2. März ist das Datum des Briefs, der 15. März der letzte Tag für einen Anruf, und 12 ist die Hausnummer."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-room",
+              "question": "In welchem Zimmer ist das Gespräch?",
+              "options": [
+                { "optionId": "o1", "text": "In Zimmer 214" },
+                { "optionId": "o2", "text": "In Zimmer 12" },
+                { "optionId": "o3", "text": "In Zimmer 120" },
+                { "optionId": "o4", "text": "In Zimmer 2" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Ort: Zimmer 214, 2. Stock. The 2 is the floor, and 12 is the house number in Lindenstraße.",
+                "fr": "Ort: Zimmer 214, 2. Stock. Le 2 indique l’étage, et 12 est le numéro dans la Lindenstraße.",
+                "de": "Ort: Zimmer 214, 2. Stock. Die 2 ist der Stock, und 12 ist die Hausnummer in der Lindenstraße."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-documents",
+              "question": "Welches Dokument soll Herr Becker mitbringen?",
+              "options": [
+                { "optionId": "o1", "text": "Den Mietvertrag" },
+                { "optionId": "o2", "text": "Die Geburtsurkunde" },
+                { "optionId": "o3", "text": "Den Führerschein" },
+                { "optionId": "o4", "text": "Die Meldebescheinigung" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The list has three points: identity card or passport, Meldebescheinigung and CV. A tenancy agreement, birth certificate or driving licence is not on it.",
+                "fr": "La liste a trois points : carte d’identité ou passeport, Meldebescheinigung et CV. Le bail, l’acte de naissance et le permis de conduire n’y sont pas.",
+                "de": "Auf der Liste stehen drei Punkte: Personalausweis oder Reisepass, Meldebescheinigung und Lebenslauf. Mietvertrag, Geburtsurkunde (Papier über die Geburt) und Führerschein stehen dort nicht."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-cancel",
+              "statement": "Wenn Herr Becker nicht kommen kann, soll er eine E-Mail schreiben.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: rufen Sie uns bitte bis zum 15. März an means he should phone, by 15 March at the latest.",
+                "fr": "Faux : rufen Sie uns bitte bis zum 15. März an veut dire qu’il doit téléphoner, au plus tard le 15 mars.",
+                "de": "Falsch: Im Brief steht rufen Sie uns bitte bis zum 15. März an. Er soll also anrufen, spätestens am 15. März."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What does Herr Becker do at the job centre on 18 March? Put the steps in order, from first to last.",
+            "fr": "Que fait Herr Becker au Jobcenter le 18 mars ? Remets les étapes dans l’ordre, de la première à la dernière.",
+            "de": "Was macht Herr Becker am 18. März im Jobcenter? Bring die Schritte in die richtige Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Er wartet vor Zimmer 214." },
+                { "pieceId": "p1", "text": "Er meldet sich am Empfang." },
+                { "pieceId": "p4", "text": "Er spricht mit Frau Yilmaz über seine Arbeitssuche." },
+                { "pieceId": "p2", "text": "Er bekommt eine Nummer." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First reception (zuerst am Empfang), where he gets a number (Dort bekommen Sie …). Then he waits (Warten Sie dann …) until Frau Yilmaz calls him, and the conversation begins.",
+                "fr": "D’abord l’accueil (zuerst am Empfang), où il reçoit un numéro (Dort bekommen Sie …). Ensuite il attend (Warten Sie dann …) que Frau Yilmaz l’appelle, et l’entretien commence.",
+                "de": "Zuerst geht er zum Empfang (zuerst am Empfang), dort bekommt er eine Nummer (Dort bekommen Sie …). Dann wartet er (Warten Sie dann …), bis Frau Yilmaz ihn ruft, und das Gespräch beginnt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 141,
+          "timeLimitS": 215,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-why",
+              "question": "Warum hat Frau Hoffmann einen Termin im Bürgeramt?",
+              "options": [
+                { "optionId": "o1", "text": "Sie hat eine neue Adresse." },
+                { "optionId": "o2", "text": "Sie möchte einen neuen Personalausweis." },
+                { "optionId": "o3", "text": "Sie braucht eine Meldebescheinigung." },
+                { "optionId": "o4", "text": "Sie sucht eine Arbeit." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Sie möchten einen neuen Personalausweis beantragen: she wants to apply for a new identity card.",
+                "fr": "Sie möchten einen neuen Personalausweis beantragen : elle veut demander une nouvelle carte d’identité.",
+                "de": "Im Brief steht: Sie möchten einen neuen Personalausweis beantragen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "Wann beginnt der Termin von Frau Hoffmann?",
+              "options": [
+                { "optionId": "o1", "text": "Am 6. April um 14:15 Uhr" },
+                { "optionId": "o2", "text": "Am 22. März um 14:15 Uhr" },
+                { "optionId": "o3", "text": "Am 6. April um 8 Uhr" },
+                { "optionId": "o4", "text": "Am 22. März um 8 Uhr" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Ihr Termin ist am Dienstag, 6. April, um 14:15 Uhr. 22 March is the date of the letter, and 8 is the room.",
+                "fr": "Ihr Termin ist am Dienstag, 6. April, um 14:15 Uhr. Le 22 mars est la date de la lettre, et 8 est le numéro du bureau.",
+                "de": "Ihr Termin ist am Dienstag, 6. April, um 14:15 Uhr. Der 22. März ist das Datum des Briefs, und 8 ist das Zimmer."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-room",
+              "question": "In welches Zimmer soll Frau Hoffmann gehen?",
+              "options": [
+                { "optionId": "o1", "text": "In Zimmer 3" },
+                { "optionId": "o2", "text": "In Zimmer 6" },
+                { "optionId": "o3", "text": "In Zimmer 10" },
+                { "optionId": "o4", "text": "In Zimmer 8" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The letter says in Zimmer 8. 3 is the house number, 6 the day in April, and ten the number of minutes she should come early.",
+                "fr": "La lettre dit in Zimmer 8. 3 est le numéro de la place, 6 le jour en avril, et dix le nombre de minutes d’avance.",
+                "de": "Im Brief steht in Zimmer 8. 3 ist die Hausnummer, 6 der Tag im April, und zehn Minuten soll sie früher kommen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-documents",
+              "question": "Was soll Frau Hoffmann mitbringen?",
+              "options": [
+                { "optionId": "o1", "text": "Den Reisepass und den Lebenslauf" },
+                { "optionId": "o2", "text": "Den alten Ausweis und den Mietvertrag" },
+                { "optionId": "o3", "text": "Den alten Ausweis und die Geburtsurkunde" },
+                { "optionId": "o4", "text": "Die Meldebescheinigung und die Geburtsurkunde" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Bitte bringen Sie Ihren alten Ausweis und Ihre Geburtsurkunde mit: her old identity card and her birth certificate.",
+                "fr": "Bitte bringen Sie Ihren alten Ausweis und Ihre Geburtsurkunde mit : son ancienne carte d’identité et son acte de naissance.",
+                "de": "Im Brief steht: Bitte bringen Sie Ihren alten Ausweis und Ihre Geburtsurkunde mit."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-pay",
+              "statement": "Frau Hoffmann kann im Bürgeramt bar bezahlen.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Sie können nur mit Karte bezahlen means that only card payment is possible, not cash.",
+                "fr": "Faux : Sie können nur mit Karte bezahlen veut dire qu’on peut payer seulement par carte, pas en espèces.",
+                "de": "Falsch: Sie können nur mit Karte bezahlen heißt, dass man dort nicht mit Bargeld bezahlen kann."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

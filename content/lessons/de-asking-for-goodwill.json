@@ -1,0 +1,1590 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-for-goodwill",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Um Kulanz bitten",
+  "objective": {
+    "en": "Ask a shop for a goodwill gesture when the warranty or the rules no longer help you, and understand the reply.",
+    "fr": "Demander un geste commercial quand la garantie ou les règles ne jouent plus, et comprendre la réponse.",
+    "de": "Um Entgegenkommen bitten, wenn Garantie oder Regeln nicht mehr greifen, und die Antwort verstehen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:28:42.031Z",
+    "inputHashes": {
+      "outline": "fdd98757dc6a0d0e610159881866fbadf24c578b7f94f368050070aa9b22826a",
+      "brief": "132d7d62f190c779ad4680ade26bef4700be67d41a5490dc3afcb4fdc081a7b3"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["kulanz", "gutschrift", "kostenvoranschlag", "stammkundin"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "mir-ist-klar",
+                "keinen-anspruch",
+                "seit-jahren-kundin",
+                "aus-kulanz",
+                "dankbar-wenn",
+                "haende-gebunden",
+                "ausnahmsweise-anbieten"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "filialleiter",
+                  "text": "Guten Tag. Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Hello. What can I do for you?",
+                    "fr": "Bonjour. Que puis-je faire pour vous ?"
+                  },
+                  "note": {
+                    "en": "A formal, friendly opening in a shop.",
+                    "fr": "Une entrée en matière polie et aimable dans un magasin.",
+                    "de": "Eine förmliche, freundliche Eröffnung im Geschäft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kundin",
+                  "text": "Guten Tag. Mein Kaffeevollautomat ist kaputt. Mir ist klar, dass die Garantie vor sechs Wochen abgelaufen ist.",
+                  "translation": {
+                    "en": "Hello. My coffee machine is broken. I realise that the warranty ran out six weeks ago.",
+                    "fr": "Bonjour. Ma machine à café est en panne. J’ai bien conscience que la garantie a expiré il y a six semaines."
+                  },
+                  "note": {
+                    "en": "She names the problem herself. That sounds honest and forestalls the objection.",
+                    "fr": "Elle nomme elle-même le problème. Cela paraît honnête et devance l’objection.",
+                    "de": "Sie nennt das Problem selbst. Das wirkt ehrlich und nimmt den Einwand vorweg."
+                  },
+                  "expressionIds": ["mir-ist-klar"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "filialleiter",
+                  "text": "Das stimmt leider. Eine kostenlose Reparatur ist damit eigentlich nicht mehr möglich.",
+                  "translation": {
+                    "en": "Unfortunately that’s right. So a free repair is not really possible any more.",
+                    "fr": "C’est exact, malheureusement. Une réparation gratuite n’est donc en principe plus possible."
+                  },
+                  "note": {
+                    "en": "Eigentlich leaves the door slightly open: this is the rule, but there may be exceptions.",
+                    "fr": "Eigentlich laisse la porte entrouverte : c’est la règle, mais il peut y avoir des exceptions.",
+                    "de": "Eigentlich lässt eine Tür offen: Das ist die Regel, aber Ausnahmen sind denkbar."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kundin",
+                  "text": "Ich habe zwar keinen Anspruch darauf, aber das Gerät hat fast 900 Euro gekostet. Könnten Sie mir aus Kulanz entgegenkommen?",
+                  "translation": {
+                    "en": "I’m not entitled to it, but the machine cost almost 900 euros. Could you help me out as a gesture of goodwill?",
+                    "fr": "Je n’y ai pas droit, certes, mais l’appareil a coûté près de 900 euros. Pourriez-vous faire un geste commercial ?"
+                  },
+                  "note": {
+                    "en": "Darauf refers to the free repair. After the concession and the argument comes the request.",
+                    "fr": "Darauf renvoie à la réparation gratuite. Après la concession et l’argument vient la demande.",
+                    "de": "Darauf bezieht sich auf die kostenlose Reparatur. Nach Zugeständnis und Argument folgt die Bitte."
+                  },
+                  "expressionIds": ["keinen-anspruch", "aus-kulanz"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "filialleiter",
+                  "text": "Ich verstehe Ihren Ärger, aber der Hersteller lehnt solche Fälle ab. Da sind mir leider die Hände gebunden.",
+                  "translation": {
+                    "en": "I understand your frustration, but the manufacturer rejects cases like this. I’m afraid my hands are tied.",
+                    "fr": "Je comprends votre agacement, mais le fabricant refuse ce genre de cas. Malheureusement, j’ai les mains liées."
+                  },
+                  "note": {
+                    "en": "He shows understanding first, then refuses by pointing to the manufacturer.",
+                    "fr": "Il montre d’abord de la compréhension, puis refuse en renvoyant au fabricant.",
+                    "de": "Er zeigt erst Verständnis und lehnt dann mit Verweis auf den Hersteller ab."
+                  },
+                  "expressionIds": ["haende-gebunden"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kundin",
+                  "text": "Das ist schade. Ich bin seit Jahren Kundin bei Ihnen und habe hier auch meine Waschmaschine gekauft.",
+                  "translation": {
+                    "en": "That’s a pity. I’ve been a customer of yours for years and I bought my washing machine here too.",
+                    "fr": "C’est dommage. Je suis cliente chez vous depuis des années et j’ai aussi acheté mon lave-linge ici."
+                  },
+                  "note": {
+                    "en": "She stays calm and backs up her loyalty with a concrete example.",
+                    "fr": "Elle reste calme et illustre sa fidélité par un exemple concret.",
+                    "de": "Sie bleibt ruhig und belegt ihre Treue mit einem konkreten Beispiel."
+                  },
+                  "expressionIds": ["seit-jahren-kundin"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "filialleiter",
+                  "text": "Das sehe ich hier im System. Haben Sie schon einen Kostenvoranschlag?",
+                  "translation": {
+                    "en": "I can see that here in the system. Do you already have a cost estimate?",
+                    "fr": "Je le vois ici dans le système. Avez-vous déjà un devis ?"
+                  },
+                  "note": {
+                    "en": "The question shows that he is now looking for a solution.",
+                    "fr": "La question montre qu’il cherche maintenant une solution.",
+                    "de": "Die Frage zeigt, dass er jetzt nach einer Lösung sucht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kundin",
+                  "text": "Ja, die Reparatur soll 240 Euro kosten. Ich wäre Ihnen sehr dankbar, wenn Sie wenigstens einen Teil davon übernehmen könnten.",
+                  "translation": {
+                    "en": "Yes, the repair is supposed to cost 240 euros. I would be very grateful if you could cover at least part of it.",
+                    "fr": "Oui, la réparation devrait coûter 240 euros. Je vous serais très reconnaissante si vous pouviez en prendre au moins une partie en charge."
+                  },
+                  "note": {
+                    "en": "With wenigstens einen Teil she asks for less and makes it easier to say yes.",
+                    "fr": "Avec wenigstens einen Teil, elle demande moins et facilite un oui.",
+                    "de": "Mit wenigstens einen Teil verlangt sie weniger und macht ein Ja leichter."
+                  },
+                  "expressionIds": ["dankbar-wenn"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "filialleiter",
+                  "text": "Gut, Sie sind ja Stammkundin. Ausnahmsweise kann ich Ihnen anbieten, die Hälfte der Kosten zu übernehmen.",
+                  "translation": {
+                    "en": "All right, you are a regular customer, after all. As an exception, I can offer to cover half the costs.",
+                    "fr": "Bon, vous êtes une cliente fidèle, après tout. À titre exceptionnel, je peux vous proposer de prendre la moitié des frais en charge."
+                  },
+                  "note": {
+                    "en": "Ausnahmsweise makes it clear that she cannot count on this next time.",
+                    "fr": "Ausnahmsweise indique clairement qu’elle ne pourra pas compter là-dessus la prochaine fois.",
+                    "de": "Ausnahmsweise macht klar, dass sie beim nächsten Mal nicht damit rechnen kann."
+                  },
+                  "expressionIds": ["ausnahmsweise-anbieten"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kundin",
+                  "text": "Das ist wirklich sehr entgegenkommend von Ihnen. Vielen Dank!",
+                  "translation": {
+                    "en": "That’s really very obliging of you. Thank you very much!",
+                    "fr": "C’est vraiment très arrangeant de votre part. Merci beaucoup !"
+                  },
+                  "note": {
+                    "en": "The adjective entgegenkommend praises someone who has met you halfway.",
+                    "fr": "L’adjectif entgegenkommend salue quelqu’un qui a fait un pas vers toi.",
+                    "de": "Mit dem Adjektiv entgegenkommend lobst du jemanden, der dir einen Schritt entgegengekommen ist."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "mir-ist-klar",
+                  "answerExplanation": {
+                    "en": "You admit the weak point of your case before you ask.",
+                    "fr": "Tu reconnais le point faible de ton dossier avant de demander.",
+                    "de": "Du räumst den Schwachpunkt deines Anliegens ein, bevor du bittest."
+                  }
+                },
+                {
+                  "id": "keinen-anspruch",
+                  "answerExplanation": {
+                    "en": "Zwar concedes the legal point, aber introduces your argument.",
+                    "fr": "Zwar concède le point juridique, aber introduit ton argument.",
+                    "de": "Mit zwar räumst du die Rechtslage ein, mit aber folgt dein Argument."
+                  }
+                },
+                {
+                  "id": "seit-jahren-kundin",
+                  "answerExplanation": {
+                    "en": "You mention your loyalty as an argument; seit goes with the present tense here.",
+                    "fr": "Tu rappelles ta fidélité comme argument ; seit s’emploie ici avec le présent.",
+                    "de": "Du führst deine Treue als Argument an; seit steht hier mit dem Präsens."
+                  }
+                },
+                {
+                  "id": "aus-kulanz",
+                  "answerExplanation": {
+                    "en": "Aus Kulanz means voluntarily, without a legal obligation.",
+                    "fr": "Aus Kulanz signifie volontairement, sans obligation légale.",
+                    "de": "Aus Kulanz bedeutet freiwillig, ohne rechtliche Pflicht."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "dankbar-wenn",
+                  "answerExplanation": {
+                    "en": "A formal way to ask for something specific.",
+                    "fr": "Une façon soutenue de demander quelque chose de précis.",
+                    "de": "Eine förmliche Art, um etwas Konkretes zu bitten."
+                  }
+                },
+                {
+                  "id": "haende-gebunden",
+                  "answerExplanation": {
+                    "en": "A polite refusal: the rules leave the speaker no choice.",
+                    "fr": "Un refus poli : les règles ne laissent pas le choix.",
+                    "de": "Eine höfliche Absage: Die Regeln lassen keine Wahl."
+                  }
+                },
+                {
+                  "id": "ausnahmsweise-anbieten",
+                  "answerExplanation": {
+                    "en": "The shop makes an offer that goes beyond the rules.",
+                    "fr": "Le magasin fait une offre qui va au-delà des règles.",
+                    "de": "Das Geschäft macht ein Angebot, das über die Regeln hinausgeht."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "kulanz",
+                  "answerExplanation": {
+                    "en": "What a company does for a customer without being obliged to.",
+                    "fr": "Ce qu’une entreprise fait pour un client sans y être obligée.",
+                    "de": "Was eine Firma freiwillig für Kunden tut."
+                  }
+                },
+                {
+                  "id": "gutschrift",
+                  "answerExplanation": {
+                    "en": "An amount credited to you instead of being paid out.",
+                    "fr": "Une somme portée à ton crédit au lieu d’être versée.",
+                    "de": "Ein Betrag, der dir gutgeschrieben statt ausgezahlt wird."
+                  }
+                },
+                {
+                  "id": "kostenvoranschlag",
+                  "answerExplanation": {
+                    "en": "It states in advance roughly how much a repair will cost.",
+                    "fr": "Il indique à l’avance le coût approximatif d’une réparation.",
+                    "de": "Er gibt vorab an, wie viel eine Reparatur ungefähr kosten wird."
+                  }
+                },
+                {
+                  "id": "stammkundin",
+                  "answerExplanation": {
+                    "en": "A woman who regularly buys from the same shop.",
+                    "fr": "Une femme qui achète régulièrement dans le même magasin.",
+                    "de": "Eine Frau, die regelmäßig im selben Geschäft kauft."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["kulanz", "gutschrift", "kostenvoranschlag", "stammkundin"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-page-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-1",
+              "expressionId": "mir-ist-klar",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Die Rückgabefrist ist am Montag abgelaufen."
+              },
+              "roleId": "kundin",
+              "before": "",
+              "after": "ich die Frist verpasst habe.",
+              "choiceExpressionIds": [
+                "mir-ist-klar",
+                "keinen-anspruch",
+                "dankbar-wenn",
+                "ausnahmsweise-anbieten"
+              ],
+              "answerExplanation": {
+                "en": "She admits a fact. Habe stands at the end, so a clause with dass fits.",
+                "fr": "Elle reconnaît un fait. Habe est à la fin : il faut donc une proposition avec dass.",
+                "de": "Sie räumt eine Tatsache ein. Habe steht am Ende, also passt ein Nebensatz mit dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-2",
+              "expressionId": "keinen-anspruch",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Eine Erstattung ist nach vier Wochen nicht mehr vorgesehen."
+              },
+              "roleId": "kundin",
+              "before": "",
+              "after": "vielleicht ist ja eine Gutschrift möglich.",
+              "choiceExpressionIds": [
+                "dankbar-wenn",
+                "keinen-anspruch",
+                "mir-ist-klar",
+                "ausnahmsweise-anbieten"
+              ],
+              "answerExplanation": {
+                "en": "A main clause follows, with the verb in second position: that works after aber.",
+                "fr": "Une proposition principale suit, avec le verbe en deuxième position : cela convient après aber.",
+                "de": "Es folgt ein Hauptsatz mit dem Verb auf Position 2: Das passt nach aber."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-3",
+              "expressionId": "seit-jahren-kundin",
+              "context": { "roleId": "filialleiter", "text": "Kaufen Sie öfter bei uns ein?" },
+              "roleId": "kundin",
+              "before": "Ja, natürlich.",
+              "after": "und habe noch nie etwas reklamiert.",
+              "choiceExpressionIds": [
+                "haende-gebunden",
+                "mir-ist-klar",
+                "seit-jahren-kundin",
+                "dankbar-wenn"
+              ],
+              "answerExplanation": {
+                "en": "She answers the question about her purchases; ich is also the subject of habe.",
+                "fr": "Elle répond à la question sur ses achats ; ich est aussi le sujet de habe.",
+                "de": "Sie antwortet auf die Frage nach ihren Einkäufen; ich ist auch das Subjekt von habe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-4",
+              "expressionId": "aus-kulanz",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Der Schaden ist leider erst nach Ablauf der Garantie aufgetreten."
+              },
+              "roleId": "kundin",
+              "before": "Das weiß ich, aber der Koffer ist fast neu.",
+              "after": "",
+              "choiceExpressionIds": [
+                "ausnahmsweise-anbieten",
+                "haende-gebunden",
+                "dankbar-wenn",
+                "aus-kulanz"
+              ],
+              "answerExplanation": {
+                "en": "After her argument, the customer makes her request as a complete question.",
+                "fr": "Après son argument, la cliente formule sa demande dans une question complète.",
+                "de": "Nach ihrem Argument äußert die Kundin ihre Bitte als vollständige Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-5",
+              "expressionId": "dankbar-wenn",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Ich kann Ihnen heute noch nichts versprechen."
+              },
+              "roleId": "kundin",
+              "before": "Das verstehe ich.",
+              "after": "Sie mit der Zentrale sprechen könnten.",
+              "choiceExpressionIds": [
+                "keinen-anspruch",
+                "dankbar-wenn",
+                "seit-jahren-kundin",
+                "ausnahmsweise-anbieten"
+              ],
+              "answerExplanation": {
+                "en": "Könnten at the end shows a subordinate clause: wenn introduces the polite request.",
+                "fr": "Könnten à la fin signale une subordonnée : wenn introduit la demande polie.",
+                "de": "Könnten am Ende zeigt einen Nebensatz an: Wenn leitet die höfliche Bitte ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-6",
+              "expressionId": "haende-gebunden",
+              "context": {
+                "roleId": "kundin",
+                "text": "Können Sie nicht doch eine Ausnahme machen?"
+              },
+              "roleId": "filialleiter",
+              "before": "Nein, die Vorgaben der Zentrale sind eindeutig.",
+              "after": ".",
+              "choiceExpressionIds": [
+                "haende-gebunden",
+                "seit-jahren-kundin",
+                "keinen-anspruch",
+                "ausnahmsweise-anbieten"
+              ],
+              "answerExplanation": {
+                "en": "He refuses because head office has decided: he has no choice.",
+                "fr": "Il refuse parce que la direction a tranché : il n’a pas le choix.",
+                "de": "Er lehnt ab, weil die Zentrale es so vorgibt: Er hat keine Wahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-7",
+              "expressionId": "ausnahmsweise-anbieten",
+              "context": { "roleId": "kundin", "text": "Gibt es denn gar keine Möglichkeit?" },
+              "roleId": "filialleiter",
+              "before": "Doch.",
+              "after": "die Versandkosten zu übernehmen.",
+              "choiceExpressionIds": [
+                "mir-ist-klar",
+                "dankbar-wenn",
+                "ausnahmsweise-anbieten",
+                "keinen-anspruch"
+              ],
+              "answerExplanation": {
+                "en": "Doch announces a solution, and the infinitive with zu depends on anbieten.",
+                "fr": "Doch annonce une solution, et l’infinitif avec zu dépend de anbieten.",
+                "de": "Doch kündigt eine Lösung an, und der Infinitiv mit zu hängt von anbieten ab."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "mir-ist-klar",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mir" },
+                { "tokenId": "t2", "text": "ist klar," },
+                { "tokenId": "t3", "text": "dass" },
+                { "tokenId": "t4", "text": "die Garantie" },
+                { "tokenId": "t5", "text": "nicht mehr gilt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After dass, the verb gilt goes to the end.",
+                "fr": "Après dass, le verbe gilt va à la fin.",
+                "de": "Nach dass steht das Verb gilt am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "keinen-anspruch",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich habe" },
+                { "tokenId": "t2", "text": "zwar" },
+                { "tokenId": "t3", "text": "keinen Anspruch darauf," },
+                { "tokenId": "t4", "text": "aber" },
+                { "tokenId": "t5", "text": "Fragen" },
+                { "tokenId": "t6", "text": "kostet nichts." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Zwar stands in the concession, aber opens the counter-argument: there is no harm in asking.",
+                "fr": "Zwar se place dans la concession, aber ouvre le contre-argument : demander ne coûte rien.",
+                "de": "Zwar steht im Zugeständnis, aber eröffnet das Gegenargument."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "seit-jahren-kundin",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich bin seit Jahren" },
+                { "tokenId": "t2", "text": "Kundin bei Ihnen" },
+                { "tokenId": "t3", "text": "und" },
+                { "tokenId": "t4", "text": "empfehle Sie" },
+                { "tokenId": "t5", "text": "gern weiter." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the loyalty, then a second verb with the same subject: empfehle … weiter.",
+                "fr": "D’abord la fidélité, puis un second verbe avec le même sujet : empfehle … weiter.",
+                "de": "Erst die Treue, dann ein zweites Verb mit demselben Subjekt: empfehle … weiter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "aus-kulanz",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Eine" },
+                { "tokenId": "t2", "text": "Frage noch:" },
+                { "tokenId": "t3", "text": "Könnten Sie mir" },
+                { "tokenId": "t4", "text": "aus Kulanz" },
+                { "tokenId": "t5", "text": "entgegenkommen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The colon announces the question; the infinitive entgegenkommen closes it.",
+                "fr": "Les deux-points annoncent la question ; l’infinitif entgegenkommen la termine.",
+                "de": "Der Doppelpunkt kündigt die Frage an; der Infinitiv entgegenkommen schließt sie ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "dankbar-wenn",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich wäre" },
+                { "tokenId": "t2", "text": "Ihnen" },
+                { "tokenId": "t3", "text": "sehr dankbar," },
+                { "tokenId": "t4", "text": "wenn" },
+                { "tokenId": "t5", "text": "Sie" },
+                { "tokenId": "t6", "text": "eine Ausnahme machen" },
+                { "tokenId": "t7", "text": "könnten." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Dankbar takes the dative Ihnen; in the wenn clause, könnten comes last.",
+                "fr": "Dankbar demande le datif Ihnen ; dans la proposition en wenn, könnten vient en dernier.",
+                "de": "Dankbar steht mit dem Dativ Ihnen; im wenn-Satz kommt könnten zuletzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "haende-gebunden",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich verstehe Sie," },
+                { "tokenId": "t2", "text": "aber" },
+                { "tokenId": "t3", "text": "da sind mir leider" },
+                { "tokenId": "t4", "text": "die Hände" },
+                { "tokenId": "t5", "text": "gebunden." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Understanding first, then the refusal; the participle gebunden stands at the end.",
+                "fr": "D’abord la compréhension, puis le refus ; le participe gebunden est à la fin.",
+                "de": "Erst das Verständnis, dann die Absage; das Partizip gebunden steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "ausnahmsweise-anbieten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ausnahmsweise" },
+                { "tokenId": "t2", "text": "kann ich Ihnen" },
+                { "tokenId": "t3", "text": "anbieten," },
+                { "tokenId": "t4", "text": "das Gerät" },
+                { "tokenId": "t5", "text": "kostenlos zu prüfen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After Ausnahmsweise the verb kann comes second; the infinitive with zu ends the sentence.",
+                "fr": "Après Ausnahmsweise, le verbe kann vient en deuxième position ; l’infinitif avec zu termine la phrase.",
+                "de": "Nach Ausnahmsweise steht das Verb kann auf Position 2; der Infinitiv mit zu beendet den Satz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "mir-ist-klar",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Ihre Garantie ist aber schon im Mai abgelaufen."
+              },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Da sind mir leider die Hände gebunden." },
+                { "optionId": "o2", "text": "Ja, mir ist klar, dass ich spät dran bin." },
+                { "optionId": "o3", "text": "Gern geschehen. Kommen Sie bald wieder!" },
+                { "optionId": "o4", "text": "Dann überweise ich Ihnen den Betrag." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She admits that she is late. The other replies would come from the shop.",
+                "fr": "Elle reconnaît qu’elle arrive tard. Les autres réponses viendraient du magasin.",
+                "de": "Sie räumt ein, dass sie spät kommt. Die anderen Antworten kämen vom Geschäft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "keinen-anspruch",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Auf Ersatz haben Sie nach drei Jahren keinen Anspruch mehr."
+              },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Schön, dann nehme ich den Ersatz gleich mit." },
+                {
+                  "optionId": "o2",
+                  "text": "Ausnahmsweise kann ich Ihnen anbieten, den Ersatz zu bezahlen."
+                },
+                { "optionId": "o3", "text": "Haben Sie den Kaufbeleg dabei?" },
+                {
+                  "optionId": "o4",
+                  "text": "Stimmt, ich habe zwar keinen Anspruch darauf, aber ein kleiner Rabatt würde mir schon helfen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She accepts the legal position and then suggests something smaller.",
+                "fr": "Elle accepte la situation juridique, puis propose quelque chose de plus modeste.",
+                "de": "Sie akzeptiert die Rechtslage und schlägt dann etwas Kleineres vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "seit-jahren-kundin",
+              "context": { "roleId": "filialleiter", "text": "Waren Sie schon einmal bei uns?" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Aber ja, ich bin seit Jahren Kundin bei Ihnen." },
+                { "optionId": "o2", "text": "Nein, die Garantie ist abgelaufen." },
+                { "optionId": "o3", "text": "Da sind mir leider die Hände gebunden." },
+                { "optionId": "o4", "text": "Nein, den Kostenvoranschlag habe ich nicht dabei." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks about earlier visits; only this reply is about them.",
+                "fr": "Il demande si elle est déjà venue ; seule cette réponse en parle.",
+                "de": "Er fragt nach früheren Besuchen; nur diese Antwort geht darauf ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "aus-kulanz",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Die Reparatur kostet 180 Euro, und die Garantie greift nicht mehr."
+              },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Prima, dann ist die Reparatur ja kostenlos." },
+                {
+                  "optionId": "o2",
+                  "text": "Ausnahmsweise kann ich Ihnen anbieten, 90 Euro zu übernehmen."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Das ist viel Geld. Könnten Sie mir aus Kulanz entgegenkommen?"
+                },
+                { "optionId": "o4", "text": "Gut, dann greift die Garantie also noch." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The warranty no longer applies, so she can only ask for goodwill.",
+                "fr": "La garantie ne joue plus : elle ne peut que demander un geste commercial.",
+                "de": "Die Garantie greift nicht mehr, also kann sie nur um Kulanz bitten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "dankbar-wenn",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Ich müsste erst mit der Geschäftsleitung sprechen."
+              },
+              "roleId": "kundin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vielen Dank, dass Sie schon mit ihr gesprochen haben."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ich wäre Ihnen sehr dankbar, wenn Sie das tun würden."
+                },
+                { "optionId": "o3", "text": "Da sind mir leider die Hände gebunden." },
+                {
+                  "optionId": "o4",
+                  "text": "Gern, ich sage Ihnen morgen, wie ich entschieden habe."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He has not spoken to the management yet; she politely asks him to do so.",
+                "fr": "Il n’a pas encore parlé à la direction ; elle lui demande poliment de le faire.",
+                "de": "Er hat noch nicht mit der Geschäftsleitung gesprochen; sie bittet ihn höflich darum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "haende-gebunden",
+              "context": {
+                "roleId": "kundin",
+                "text": "Könnten Sie die Gebühr nicht einfach streichen?"
+              },
+              "roleId": "filialleiter",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ich wäre Ihnen sehr dankbar, wenn Sie sie streichen würden."
+                },
+                { "optionId": "o2", "text": "Ja, ich bin seit Jahren Kundin bei Ihnen." },
+                { "optionId": "o3", "text": "Mir ist klar, dass Sie das nicht tun müssen." },
+                { "optionId": "o4", "text": "Nein, da sind mir leider die Hände gebunden." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The branch manager politely refuses. The other replies would come from the customer.",
+                "fr": "Le directeur refuse poliment. Les autres réponses viendraient de la cliente.",
+                "de": "Der Filialleiter lehnt höflich ab. Die anderen Antworten kämen von der Kundin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "ausnahmsweise-anbieten",
+              "context": {
+                "roleId": "kundin",
+                "text": "Die Sohle ist kurz nach Ablauf der Umtauschfrist gebrochen. Können Sie mir helfen?"
+              },
+              "roleId": "filialleiter",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ausnahmsweise kann ich Ihnen anbieten, die Schuhe umzutauschen."
+                },
+                { "optionId": "o2", "text": "Könnten Sie mir aus Kulanz entgegenkommen?" },
+                { "optionId": "o3", "text": "Ich bin seit Jahren Kundin bei Ihnen." },
+                { "optionId": "o4", "text": "Ja, ich wäre Ihnen sehr dankbar, wenn das ginge." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The branch manager makes an exception. The other replies would come from the customer.",
+                "fr": "Le directeur fait une exception. Les autres réponses viendraient de la cliente.",
+                "de": "Der Filialleiter macht eine Ausnahme. Die anderen Antworten kämen von der Kundin."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kulanz",
+              "wordId": "kulanz",
+              "prompt": {
+                "en": "goodwill (of a company towards a customer: K…)",
+                "fr": "geste commercial (d’une entreprise envers un client : K…)"
+              },
+              "accepted": { "answers": ["die Kulanz"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Kulanz.",
+                "fr": "Nom féminin : die Kulanz.",
+                "de": "Feminines Nomen: die Kulanz."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gutschrift",
+              "wordId": "gutschrift",
+              "prompt": {
+                "en": "credit note (an amount credited to you, not a voucher: G…)",
+                "fr": "avoir (somme portée à ton crédit, pas un bon d’achat : G…)"
+              },
+              "accepted": { "answers": ["die Gutschrift"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Schrift: die Gutschrift.",
+                "fr": "Nom féminin, comme die Schrift : die Gutschrift.",
+                "de": "Feminines Nomen wie die Schrift: die Gutschrift."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kostenvoranschlag",
+              "wordId": "kostenvoranschlag",
+              "prompt": {
+                "en": "cost estimate (for a repair: K…)",
+                "fr": "devis (pour une réparation : K…)"
+              },
+              "accepted": {
+                "answers": ["der Kostenvoranschlag", "der Kostenanschlag", "die Kostenschätzung"]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: der Kostenvoranschlag.",
+                "fr": "Nom masculin : der Kostenvoranschlag.",
+                "de": "Maskulines Nomen: der Kostenvoranschlag."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-stammkundin",
+              "wordId": "stammkundin",
+              "prompt": {
+                "en": "regular customer (a woman, in a shop: S…)",
+                "fr": "cliente fidèle (d’un magasin : S…)"
+              },
+              "accepted": { "answers": ["die Stammkundin"] },
+              "answerExplanation": {
+                "en": "Feminine noun in -in: die Stammkundin.",
+                "fr": "Nom féminin en -in : die Stammkundin.",
+                "de": "Feminines Nomen auf -in: die Stammkundin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "keinen-anspruch",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Einen kostenlosen Ersatz sehen unsere Regeln nicht vor."
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich habe zwar" },
+                { "tokenId": "t2", "text": "keinen Anspruch" },
+                { "tokenId": "t3", "text": "darauf," },
+                { "tokenId": "t4", "text": "aber" },
+                { "tokenId": "t5", "text": "das Gerät" },
+                { "tokenId": "t6", "text": "ist fast neu." },
+                { "tokenId": "t7", "text": "kein Anspruch" },
+                { "tokenId": "t8", "text": "darüber," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Haben takes the accusative (keinen Anspruch), and Anspruch goes with auf: darauf.",
+                "fr": "Haben demande l’accusatif (keinen Anspruch), et Anspruch se construit avec auf : darauf.",
+                "de": "Haben steht mit Akkusativ (keinen Anspruch), und Anspruch verlangt auf: darauf."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "seit-jahren-kundin",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Kennen Sie unser Geschäft denn schon länger?"
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja, ich bin seit" },
+                { "tokenId": "t2", "text": "Jahren" },
+                { "tokenId": "t3", "text": "Kundin bei" },
+                { "tokenId": "t4", "text": "Ihnen." },
+                { "tokenId": "t5", "text": "Jahre" },
+                { "tokenId": "t6", "text": "Sie." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Seit and bei both take the dative: seit Jahren, bei Ihnen.",
+                "fr": "Seit et bei demandent tous deux le datif : seit Jahren, bei Ihnen.",
+                "de": "Seit und bei stehen beide mit Dativ: seit Jahren, bei Ihnen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "ausnahmsweise-anbieten",
+              "context": {
+                "roleId": "kundin",
+                "text": "Könnten Sie mir wenigstens einen Teil der Kosten erlassen?"
+              },
+              "roleId": "filialleiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ausnahmsweise kann" },
+                { "tokenId": "t2", "text": "ich Ihnen" },
+                { "tokenId": "t3", "text": "anbieten," },
+                { "tokenId": "t4", "text": "auf die Arbeitskosten" },
+                { "tokenId": "t5", "text": "zu verzichten." },
+                { "tokenId": "t6", "text": "ich Sie" },
+                { "tokenId": "t7", "text": "verzichten." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Anbieten takes the dative Ihnen and is followed by an infinitive with zu.",
+                "fr": "Anbieten demande le datif Ihnen et est suivi d’un infinitif avec zu.",
+                "de": "Anbieten steht mit dem Dativ Ihnen, danach folgt ein Infinitiv mit zu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "aus-kulanz",
+              "context": {
+                "roleId": "filialleiter",
+                "text": "Für die Reparatur müssten wir Ihnen 150 Euro berechnen."
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Verstehe. Könnten Sie" },
+                { "tokenId": "t2", "text": "mir aus" },
+                { "tokenId": "t3", "text": "Kulanz" },
+                { "tokenId": "t4", "text": "entgegenkommen?" },
+                { "tokenId": "t5", "text": "mich aus" },
+                { "tokenId": "t6", "text": "entgegennehmen?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Entgegenkommen takes the dative mir; entgegennehmen means to accept or receive something.",
+                "fr": "Entgegenkommen demande le datif mir ; entgegennehmen signifie recevoir ou accepter quelque chose.",
+                "de": "Entgegenkommen steht mit dem Dativ mir; entgegennehmen bedeutet, etwas anzunehmen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "filialleiter",
+                  "before": "Guten Tag. Wie kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Hello. How can I help you?",
+                    "fr": "Bonjour. Comment puis-je vous aider ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kundin",
+                  "before": "Guten Tag. Ich möchte diese Jacke zurückgeben.",
+                  "translation": {
+                    "en": "Hello. I’d like to return this jacket. I realise that the return period is over.",
+                    "fr": "Bonjour. Je voudrais rendre cette veste. J’ai bien conscience que le délai de retour est dépassé."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "mir-ist-klar",
+                    "accepted": {
+                      "answers": [
+                        "Mir ist klar, dass",
+                        "Es ist mir klar, dass",
+                        "Mir ist schon klar, dass",
+                        "Mir ist natürlich klar, dass"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She admits the weak point first: Mir ist klar, dass + verb at the end.",
+                      "fr": "Elle reconnaît d’abord le point faible : Mir ist klar, dass + verbe à la fin.",
+                      "de": "Sie räumt zuerst den Schwachpunkt ein: Mir ist klar, dass + Verb am Ende."
+                    }
+                  },
+                  "after": "die Rückgabefrist vorbei ist. (klar)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "filialleiter",
+                  "before": "Ja, sie ist vor zehn Tagen abgelaufen. Eigentlich nehmen wir dann nichts mehr zurück.",
+                  "translation": {
+                    "en": "Yes, it ended ten days ago. We don’t normally take anything back after that.",
+                    "fr": "Oui, il a expiré il y a dix jours. En principe, nous ne reprenons plus rien ensuite."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kundin",
+                  "before": "Das ist schade.",
+                  "translation": {
+                    "en": "That’s a pity. I’ve been a customer of yours for years and have bought a lot here.",
+                    "fr": "C’est dommage. Je suis cliente chez vous depuis des années et j’ai déjà beaucoup acheté ici."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "seit-jahren-kundin",
+                    "accepted": {
+                      "answers": [
+                        "Ich bin seit Jahren Kundin bei Ihnen",
+                        "Ich bin schon seit Jahren Kundin bei Ihnen",
+                        "Ich bin seit Jahren bei Ihnen Kundin",
+                        "Ich bin schon seit Jahren bei Ihnen Kundin",
+                        "Ich bin bei Ihnen seit Jahren Kundin",
+                        "Ich bin bei Ihnen schon seit Jahren Kundin",
+                        "Seit Jahren bin ich Kundin bei Ihnen",
+                        "Seit Jahren bin ich bei Ihnen Kundin"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She mentions her loyalty, in the present tense: Ich bin seit Jahren Kundin bei Ihnen.",
+                      "fr": "Elle rappelle sa fidélité, au présent : Ich bin seit Jahren Kundin bei Ihnen.",
+                      "de": "Sie verweist auf ihre Treue, im Präsens: Ich bin seit Jahren Kundin bei Ihnen."
+                    }
+                  },
+                  "after": "und habe hier schon viel gekauft. (Kundin, bei)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "filialleiter",
+                  "before": "Das glaube ich Ihnen gern, aber unsere Regeln sind streng.",
+                  "translation": {
+                    "en": "I’m sure you have, but our rules are strict. I’m afraid my hands are tied.",
+                    "fr": "Je vous crois volontiers, mais nos règles sont strictes. Malheureusement, j’ai les mains liées."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "haende-gebunden",
+                    "accepted": {
+                      "answers": [
+                        "Da sind mir leider die Hände gebunden",
+                        "Mir sind da leider die Hände gebunden",
+                        "Leider sind mir da die Hände gebunden",
+                        "Leider sind mir die Hände gebunden",
+                        "Mir sind leider die Hände gebunden",
+                        "Da sind mir die Hände leider gebunden",
+                        "Hier sind mir leider die Hände gebunden",
+                        "Leider sind mir hier die Hände gebunden"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He refuses politely and points to the rules: Da sind mir leider die Hände gebunden.",
+                      "fr": "Il refuse poliment en invoquant les règles : Da sind mir leider die Hände gebunden.",
+                      "de": "Er lehnt höflich mit Verweis auf die Regeln ab: Da sind mir leider die Hände gebunden."
+                    }
+                  },
+                  "after": ". (leider, Hände)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kundin",
+                  "before": "Könnte ich stattdessen vielleicht eine Gutschrift bekommen?",
+                  "translation": {
+                    "en": "Could I perhaps have a credit note instead?",
+                    "fr": "Pourrais-je éventuellement avoir un avoir à la place ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "filialleiter",
+                  "before": "Das kann ich nicht allein entscheiden. Dafür müsste ich die Zentrale fragen.",
+                  "translation": {
+                    "en": "I can’t decide that on my own. I would have to ask head office.",
+                    "fr": "Je ne peux pas en décider seul. Il faudrait que je demande au siège."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kundin",
+                  "before": "",
+                  "translation": {
+                    "en": "I would be very grateful if you could give them a quick call.",
+                    "fr": "Je vous serais très reconnaissante si vous pouviez les appeler rapidement."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "dankbar-wenn",
+                    "accepted": {
+                      "answers": [
+                        "Ich wäre Ihnen sehr dankbar, wenn",
+                        "Ich wäre sehr dankbar, wenn",
+                        "Ich wäre Ihnen wirklich sehr dankbar, wenn",
+                        "Da wäre ich Ihnen sehr dankbar, wenn"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A formal, specific request: Ich wäre Ihnen sehr dankbar, wenn + könnten at the end.",
+                      "fr": "Une demande soutenue et précise : Ich wäre Ihnen sehr dankbar, wenn + könnten à la fin.",
+                      "de": "Eine förmliche, konkrete Bitte: Ich wäre Ihnen sehr dankbar, wenn + könnten am Ende."
+                    }
+                  },
+                  "after": "Sie dort kurz anrufen könnten. (Ihnen, sehr dankbar)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "filialleiter",
+                  "before": "So, die Zentrale ist einverstanden. Sie bekommen eine Gutschrift über 80 Euro.",
+                  "translation": {
+                    "en": "Right, head office has agreed. You’ll get a credit note for 80 euros.",
+                    "fr": "Voilà, le siège est d’accord. Vous recevrez un avoir de 80 euros."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kundin",
+                  "before": "Das ist sehr freundlich von Ihnen. Vielen Dank für Ihre Mühe!",
+                  "translation": {
+                    "en": "That’s very kind of you. Thank you very much for your trouble!",
+                    "fr": "C’est très aimable de votre part. Merci beaucoup pour votre peine !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

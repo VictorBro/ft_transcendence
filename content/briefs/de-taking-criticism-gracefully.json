@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "de-taking-criticism-gracefully",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Kritik gelassen annehmen",
+  "objective": {
+    "en": "Take harsh criticism of your own work without becoming defensive, ask what lies behind it and pick out what is useful.",
+    "fr": "Accueillir une critique sévère de ton travail sans te mettre sur la défensive, demander ce qui la motive et en retenir l’utile.",
+    "de": "Harte Kritik an der eigenen Arbeit annehmen, ohne in die Defensive zu gehen, gezielt nachfragen und das Nützliche herausfiltern."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:03:04.533Z",
+    "inputHashes": { "outline": "17b6722ba37e52a9b2064aa6a24062deb55d876e2fed6bb13fdd28426727e444" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "At a publishing house, an editor tells an author bluntly what is wrong with his manuscript; he listens and asks questions.",
+    "fr": "Dans une maison d’édition, une éditrice dit sans détour à un auteur ce qui ne va pas dans son manuscrit ; il écoute et pose des questions.",
+    "de": "In einem Verlag sagt eine Lektorin einem Autor unverblümt, was an seinem Manuskript nicht stimmt; er hört zu und fragt nach."
+  },
+  "coverageNotes": {
+    "en": "Receiving the criticism (Danke, dass Sie das so offen sagen; Das muss ich erst einmal sacken lassen), conceding a point (Da ist etwas dran; Das war mir so nicht bewusst; Den Schuh ziehe ich mir an), asking for specifics (Was genau hat Sie nicht überzeugt?; Woran machen Sie das fest?) and keeping what is useful (Ich nehme aus dem Gespräch mit, dass).",
+    "fr": "Accueillir la critique (Danke, dass Sie das so offen sagen ; Das muss ich erst einmal sacken lassen), reconnaître un point (Da ist etwas dran ; Das war mir so nicht bewusst ; Den Schuh ziehe ich mir an), demander des précisions (Was genau hat Sie nicht überzeugt? ; Woran machen Sie das fest?) et retenir l’utile (Ich nehme aus dem Gespräch mit, dass).",
+    "de": "Die Kritik entgegennehmen (Danke, dass Sie das so offen sagen; Das muss ich erst einmal sacken lassen), etwas einräumen (Da ist etwas dran; Das war mir so nicht bewusst; Den Schuh ziehe ich mir an), nachfragen (Was genau hat Sie nicht überzeugt?; Woran machen Sie das fest?) und das Nützliche festhalten (Ich nehme aus dem Gespräch mit, dass)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "lektorin",
+      "label": "die Lektorin",
+      "translation": { "en": "the editor", "fr": "l’éditrice" }
+    },
+    { "id": "autor", "label": "der Autor", "translation": { "en": "the author", "fr": "l’auteur" } }
+  ],
+  "expressions": [
+    {
+      "id": "danke-offen",
+      "text": "Danke, dass Sie das so offen sagen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Thank you for being so frank."],
+        "fr": ["Merci de me le dire aussi franchement."]
+      },
+      "explanation": {
+        "en": "Acknowledges the other person’s honesty before you respond to the content. Formal (Sie).",
+        "fr": "Salue la franchise de l’autre avant de répondre sur le fond. Formel (Sie).",
+        "de": "Würdigt die Ehrlichkeit des Gegenübers, bevor du auf den Inhalt eingehst. Formell (Sie)."
+      },
+      "example": {
+        "text": "Das ist hart, aber danke, dass Sie das so offen sagen.",
+        "translation": {
+          "en": "That’s harsh, but thank you for being so frank.",
+          "fr": "C’est dur, mais merci de me le dire aussi franchement."
+        }
+      }
+    },
+    {
+      "id": "etwas-dran",
+      "text": "Da ist etwas dran.",
+      "openEnd": false,
+      "translations": {
+        "en": ["There’s something in that.", "There’s some truth in that."],
+        "fr": ["Il y a du vrai là-dedans."]
+      },
+      "explanation": {
+        "en": "Concedes that a criticism is at least partly justified, without agreeing with everything.",
+        "fr": "Reconnaît qu’une critique est au moins en partie fondée, sans tout approuver.",
+        "de": "Räumt ein, dass eine Kritik zumindest teilweise berechtigt ist, ohne allem zuzustimmen."
+      },
+      "example": {
+        "text": "Sie finden den Titel zu brav? Da ist etwas dran.",
+        "translation": {
+          "en": "You find the title too tame? There’s something in that.",
+          "fr": "Vous trouvez le titre trop sage ? Il y a du vrai là-dedans."
+        }
+      }
+    },
+    {
+      "id": "was-genau",
+      "text": "Was genau hat Sie nicht überzeugt?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What exactly didn’t convince you?"],
+        "fr": ["Qu’est-ce qui ne vous a pas convaincu, au juste ?"]
+      },
+      "explanation": {
+        "en": "Turns a sweeping judgement into concrete points you can work on. Formal (Sie).",
+        "fr": "Transforme un jugement global en points concrets sur lesquels travailler. Formel (Sie).",
+        "de": "Macht aus einem Pauschalurteil konkrete Punkte, an denen du arbeiten kannst. Formell (Sie)."
+      },
+      "example": {
+        "text": "Sie haben das Buch weggelegt. Was genau hat Sie nicht überzeugt?",
+        "translation": {
+          "en": "You put the book down. What exactly didn’t convince you?",
+          "fr": "Vous avez abandonné le livre. Qu’est-ce qui ne vous a pas convaincu, au juste ?"
+        }
+      }
+    },
+    {
+      "id": "woran-fest",
+      "text": "Woran machen Sie das fest?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What are you basing that on?"],
+        "fr": ["Sur quoi vous fondez-vous pour dire cela ?"]
+      },
+      "explanation": {
+        "en": "Asks for the evidence behind an impression: etwas an + dative festmachen. Keep your tone curious, or it may sound like a challenge.",
+        "fr": "Demande sur quels indices repose une impression : etwas an + datif festmachen. Garde un ton curieux, sinon cela peut sonner comme un défi.",
+        "de": "Fragt nach den Belegen für einen Eindruck: etwas an + Dativ festmachen. Bleib im Ton neugierig, sonst kann es herausfordernd klingen."
+      },
+      "example": {
+        "text": "Der Stil wirkt altmodisch? Woran machen Sie das fest?",
+        "translation": {
+          "en": "The style seems old-fashioned? What are you basing that on?",
+          "fr": "Le style paraît démodé ? Sur quoi vous fondez-vous pour dire cela ?"
+        }
+      }
+    },
+    {
+      "id": "nicht-bewusst",
+      "text": "Das war mir so nicht bewusst.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I hadn’t realised that."],
+        "fr": ["Je n’en avais pas vraiment conscience."]
+      },
+      "explanation": {
+        "en": "Admits a blind spot calmly. The word so softens it: not in this form, not this clearly.",
+        "fr": "Reconnaît calmement un angle mort. Le mot so nuance : pas sous cette forme, pas aussi clairement.",
+        "de": "Gibt gelassen einen blinden Fleck zu. Das Wort so schwächt ab: nicht in dieser Form, nicht so deutlich."
+      },
+      "example": {
+        "text": "Der Ton klingt belehrend? Das war mir so nicht bewusst.",
+        "translation": {
+          "en": "The tone sounds preachy? I hadn’t realised that.",
+          "fr": "Le ton paraît moralisateur ? Je n’en avais pas vraiment conscience."
+        }
+      }
+    },
+    {
+      "id": "schuh",
+      "text": "Den Schuh ziehe ich mir an.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll take the blame for that one.", "That one’s on me."],
+        "fr": ["Là, je reconnais que c’est ma faute."]
+      },
+      "explanation": {
+        "en": "Idiom, rather informal: you accept that a reproach applies to you. Literally: I put that shoe on.",
+        "fr": "Expression imagée, plutôt familière : tu admets qu’un reproche te concerne. Littéralement : j’enfile cette chaussure.",
+        "de": "Redewendung, eher locker: Du erkennst an, dass ein Vorwurf dich zu Recht trifft."
+      },
+      "example": {
+        "text": "Die Quellen fehlen, ja. Den Schuh ziehe ich mir an.",
+        "translation": {
+          "en": "The sources are missing, yes. I’ll take the blame for that one.",
+          "fr": "Les sources manquent, oui. Là, je reconnais que c’est ma faute."
+        }
+      }
+    },
+    {
+      "id": "sacken-lassen",
+      "text": "Das muss ich erst einmal sacken lassen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I need to let that sink in first."],
+        "fr": ["Il faut d’abord que je digère tout ça."]
+      },
+      "explanation": {
+        "en": "Buys time instead of answering in the heat of the moment. Rather informal, but fine with people you address as Sie.",
+        "fr": "Permet de gagner du temps au lieu de répondre à chaud. Plutôt familier, mais possible avec quelqu’un que tu vouvoies.",
+        "de": "Verschafft dir Zeit, statt im Affekt zu antworten. Eher locker, aber auch beim Siezen möglich."
+      },
+      "example": {
+        "text": "Das war viel auf einmal. Das muss ich erst einmal sacken lassen.",
+        "translation": {
+          "en": "That was a lot at once. I need to let that sink in first.",
+          "fr": "Ça fait beaucoup d’un coup. Il faut d’abord que je digère tout ça."
+        }
+      }
+    },
+    {
+      "id": "nehme-mit",
+      "text": "Ich nehme aus dem Gespräch mit, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["What I take away from this conversation is that"],
+        "fr": ["Ce que je retiens de cette conversation, c’est que"]
+      },
+      "explanation": {
+        "en": "Sums up what is useful in the criticism. The dass clause follows, with its verb at the end.",
+        "fr": "Résume ce que la critique a d’utile. Suit une subordonnée en dass, avec le verbe à la fin.",
+        "de": "Fasst das Nützliche an der Kritik zusammen. Es folgt ein dass-Satz mit dem Verb am Ende."
+      },
+      "example": {
+        "text": "Ich nehme aus dem Gespräch mit, dass die Dialoge zu lang sind.",
+        "translation": {
+          "en": "What I take away from this conversation is that the dialogues are too long.",
+          "fr": "Ce que je retiens de cette conversation, c’est que les dialogues sont trop longs."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "denkanstoss",
+      "term": "Denkanstoß",
+      "teachingForm": "der Denkanstoß",
+      "translations": { "en": ["food for thought"], "fr": ["piste de réflexion"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "A remark that sets you thinking. Masculine like der Anstoß; plural: die Denkanstöße.",
+        "fr": "Une remarque qui fait réfléchir. Masculin comme der Anstoß ; pluriel : die Denkanstöße.",
+        "de": "Eine Bemerkung, die zum Nachdenken anregt. Maskulin wie der Anstoß; Plural: die Denkanstöße."
+      },
+      "example": {
+        "text": "Ihr Kommentar war ein wertvoller Denkanstoß.",
+        "translation": {
+          "en": "Your comment was valuable food for thought.",
+          "fr": "Votre commentaire a été une piste de réflexion précieuse."
+        }
+      }
+    },
+    {
+      "id": "schwachstelle",
+      "term": "Schwachstelle",
+      "teachingForm": "die Schwachstelle",
+      "translations": { "en": ["weak point"], "fr": ["point faible"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "The part of a piece of work that does not hold up. Feminine like die Stelle.",
+        "fr": "La partie d’un travail qui ne tient pas. Féminin comme die Stelle.",
+        "de": "Der Teil einer Arbeit, der nicht trägt. Feminin wie die Stelle."
+      },
+      "example": {
+        "text": "Die Schwachstelle des Romans ist der Schluss.",
+        "translation": {
+          "en": "The novel’s weak point is the ending.",
+          "fr": "Le point faible du roman, c’est la fin."
+        }
+      }
+    },
+    {
+      "id": "abwehrreflex",
+      "term": "Abwehrreflex",
+      "teachingForm": "der Abwehrreflex",
+      "translations": { "en": ["defensive reflex"], "fr": ["réflexe de défense"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "The impulse to justify yourself at once. Masculine like der Reflex.",
+        "fr": "L’impulsion de se justifier aussitôt. Masculin comme der Reflex.",
+        "de": "Der Impuls, sich sofort zu rechtfertigen. Maskulin wie der Reflex."
+      },
+      "example": {
+        "text": "Mein erster Abwehrreflex war schnell verflogen.",
+        "translation": {
+          "en": "My initial defensive reflex soon passed.",
+          "fr": "Mon premier réflexe de défense s’est vite dissipé."
+        }
+      }
+    },
+    {
+      "id": "fingerspitzengefuehl",
+      "term": "Fingerspitzengefühl",
+      "teachingForm": "das Fingerspitzengefühl",
+      "translations": { "en": ["tact"], "fr": ["doigté"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "A sure feel for delicate situations. Neuter like das Gefühl; normally used in the singular.",
+        "fr": "Le sens des situations délicates. Neutre comme das Gefühl ; s’emploie normalement au singulier.",
+        "de": "Das sichere Gespür für heikle Situationen. Neutrum wie das Gefühl; normalerweise nur im Singular."
+      },
+      "example": {
+        "text": "Harte Kritik verlangt Fingerspitzengefühl.",
+        "translation": {
+          "en": "Harsh criticism calls for tact.",
+          "fr": "Une critique sévère demande du doigté."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

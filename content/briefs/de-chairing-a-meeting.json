@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "id": "de-chairing-a-meeting",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Besprechung moderieren",
+  "objective": {
+    "en": "Chair a meeting: guide people through the agenda, give someone the floor, stop digressions, watch the time and sum up.",
+    "fr": "Animer une réunion : suivre l’ordre du jour, donner la parole, arrêter les digressions, surveiller le temps et résumer.",
+    "de": "Eine Sitzung leiten: durch die Tagesordnung führen, das Wort erteilen, Abschweifungen stoppen, auf die Zeit achten und zusammenfassen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:08:05.335Z",
+    "inputHashes": { "outline": "07fa076466e0c37e0e2b8ac3ef6e954e00650ec5e5eebbd4fd87e408ee99637b" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "Ms Brandt chairs a team meeting; Mr Kern takes part and likes to wander off the subject.",
+    "fr": "Mme Brandt anime une réunion d’équipe ; M. Kern y participe et s’écarte volontiers du sujet.",
+    "de": "Frau Brandt leitet eine Teambesprechung; Herr Kern nimmt teil und schweift gern ab."
+  },
+  "coverageNotes": {
+    "en": "Opening and structuring (Ich schlage vor, Damit kommen wir zu), giving the floor (Das Wort hat), stopping digressions (Lassen Sie uns beim Thema bleiben, Das würde hier zu weit führen, Darauf kommen wir später zurück), managing time (Uns bleiben) and summing up (Ich fasse kurz zusammen).",
+    "fr": "Ouvrir et structurer (Ich schlage vor, Damit kommen wir zu), donner la parole (Das Wort hat), arrêter les digressions (Lassen Sie uns beim Thema bleiben, Das würde hier zu weit führen, Darauf kommen wir später zurück), gérer le temps (Uns bleiben) et résumer (Ich fasse kurz zusammen).",
+    "de": "Eröffnen und gliedern (Ich schlage vor, Damit kommen wir zu), das Wort erteilen (Das Wort hat), Abschweifungen stoppen (Lassen Sie uns beim Thema bleiben, Das würde hier zu weit führen, Darauf kommen wir später zurück), auf die Zeit achten (Uns bleiben) und zusammenfassen (Ich fasse kurz zusammen)."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic vocabulary of formal meetings, such as die Tagesordnung.",
+      "fr": "Le vocabulaire de base des réunions formelles, comme die Tagesordnung.",
+      "de": "Grundwortschatz zu formellen Sitzungen, etwa die Tagesordnung."
+    }
+  ],
+  "roles": [
+    {
+      "id": "leiterin",
+      "label": "die Sitzungsleiterin",
+      "translation": { "en": "the chair", "fr": "la présidente de séance" }
+    },
+    {
+      "id": "teilnehmer",
+      "label": "der Teilnehmer",
+      "translation": { "en": "the participant", "fr": "le participant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ich-schlage-vor",
+      "text": "Ich schlage vor",
+      "openEnd": true,
+      "translations": { "en": ["I suggest"], "fr": ["Je propose"] },
+      "explanation": {
+        "en": "Proposes how to proceed. In speech a main clause often follows: Ich schlage vor, wir …",
+        "fr": "Pour proposer une démarche. À l’oral, une proposition principale suit souvent : Ich schlage vor, wir …",
+        "de": "Damit schlägst du ein Vorgehen vor. Mündlich folgt oft ein Hauptsatz: Ich schlage vor, wir …"
+      },
+      "example": {
+        "text": "Ich schlage vor, wir gehen die Punkte der Reihe nach durch.",
+        "translation": {
+          "en": "I suggest we go through the items one by one.",
+          "fr": "Je propose que nous passions les points en revue l’un après l’autre."
+        }
+      }
+    },
+    {
+      "id": "das-wort-hat",
+      "text": "Das Wort hat",
+      "openEnd": true,
+      "translations": { "en": ["The floor goes to"], "fr": ["La parole est à"] },
+      "explanation": {
+        "en": "Formally gives someone the floor. The person’s name follows in the nominative.",
+        "fr": "Pour donner officiellement la parole à quelqu’un. Le nom de la personne suit au nominatif.",
+        "de": "Damit erteilst du jemandem förmlich das Wort. Der Name der Person folgt im Nominativ."
+      },
+      "example": {
+        "text": "Das Wort hat jetzt Frau Yilmaz.",
+        "translation": {
+          "en": "The floor now goes to Ms Yilmaz.",
+          "fr": "La parole est maintenant à Mme Yilmaz."
+        }
+      }
+    },
+    {
+      "id": "beim-thema-bleiben",
+      "text": "Lassen Sie uns beim Thema bleiben.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Let’s stay on topic.", "Let’s stick to the subject."],
+        "fr": ["Restons dans le sujet.", "Ne nous écartons pas du sujet."]
+      },
+      "explanation": {
+        "en": "Politely stops a digression. Lassen Sie uns includes the speaker, so it sounds less like a reproach (Sie).",
+        "fr": "Pour arrêter poliment une digression. Lassen Sie uns inclut la personne qui parle : cela sonne moins comme un reproche (Sie).",
+        "de": "Damit stoppst du höflich eine Abschweifung. Lassen Sie uns schließt dich selbst ein und klingt weniger nach Vorwurf (Sie)."
+      },
+      "example": {
+        "text": "Das ist ein anderes Problem. Lassen Sie uns beim Thema bleiben.",
+        "translation": {
+          "en": "That’s a different problem. Let’s stay on topic.",
+          "fr": "C’est un autre problème. Restons dans le sujet."
+        }
+      }
+    },
+    {
+      "id": "zu-weit-fuehren",
+      "text": "Das würde hier zu weit führen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["That would take us too far here."],
+        "fr": ["Cela nous mènerait trop loin ici."]
+      },
+      "explanation": {
+        "en": "Turns down details that would take up too much room in this meeting. The Konjunktiv II keeps it polite.",
+        "fr": "Pour écarter des détails qui prendraient trop de place dans cette réunion. Le Konjunktiv II garde un ton poli.",
+        "de": "Damit lehnst du Einzelheiten ab, die in dieser Sitzung zu viel Raum einnehmen würden. Der Konjunktiv II hält den Ton höflich."
+      },
+      "example": {
+        "text": "Auf die technischen Details gehe ich nicht ein. Das würde hier zu weit führen.",
+        "translation": {
+          "en": "I won’t go into the technical details. That would take us too far here.",
+          "fr": "Je n’entrerai pas dans les détails techniques. Cela nous mènerait trop loin ici."
+        }
+      }
+    },
+    {
+      "id": "spaeter-zurueck",
+      "text": "Darauf kommen wir später zurück.",
+      "openEnd": false,
+      "translations": {
+        "en": ["We’ll come back to that later."],
+        "fr": ["Nous y reviendrons plus tard."]
+      },
+      "explanation": {
+        "en": "Postpones a point without dismissing it. The verb is auf etwas zurückkommen, hence darauf.",
+        "fr": "Pour remettre un point à plus tard sans le rejeter. Le verbe est auf etwas zurückkommen, d’où darauf.",
+        "de": "Damit verschiebst du einen Punkt, ohne ihn abzulehnen. Das Verb heißt auf etwas zurückkommen, daher darauf."
+      },
+      "example": {
+        "text": "Das ist eine wichtige Frage. Darauf kommen wir später zurück.",
+        "translation": {
+          "en": "That’s an important question. We’ll come back to that later.",
+          "fr": "C’est une question importante. Nous y reviendrons plus tard."
+        }
+      }
+    },
+    {
+      "id": "damit-kommen-wir",
+      "text": "Damit kommen wir zu",
+      "openEnd": true,
+      "translations": { "en": ["That brings us to"], "fr": ["Cela nous amène à"] },
+      "explanation": {
+        "en": "Closes one item and moves on to the next. Zu takes the dative; with an article it often becomes zum or zur.",
+        "fr": "Pour clore un point et passer au suivant. Zu est suivi du datif ; avec un article, il devient souvent zum ou zur.",
+        "de": "Damit schließt du einen Punkt ab und leitest zum nächsten über. Nach zu steht der Dativ; mit Artikel wird es oft zu zum oder zur."
+      },
+      "example": {
+        "text": "Damit kommen wir zu Punkt drei der Tagesordnung.",
+        "translation": {
+          "en": "That brings us to item three on the agenda.",
+          "fr": "Cela nous amène au point trois de l’ordre du jour."
+        }
+      }
+    },
+    {
+      "id": "uns-bleiben",
+      "text": "Uns bleiben",
+      "openEnd": true,
+      "translations": { "en": ["We have (time) left"], "fr": ["Il nous reste"] },
+      "explanation": {
+        "en": "Says how much time is left. The time is the subject: Uns bleiben zehn Minuten, but Uns bleibt eine Stunde.",
+        "fr": "Pour dire combien de temps il reste. La durée est le sujet : Uns bleiben zehn Minuten, mais Uns bleibt eine Stunde.",
+        "de": "Damit sagst du, wie viel Zeit übrig ist. Die Zeitangabe ist das Subjekt: Uns bleiben zehn Minuten, aber Uns bleibt eine Stunde."
+      },
+      "example": {
+        "text": "Uns bleiben noch zehn Minuten für zwei Punkte.",
+        "translation": {
+          "en": "We have ten minutes left for two items.",
+          "fr": "Il nous reste dix minutes pour deux points."
+        }
+      }
+    },
+    {
+      "id": "kurz-zusammen",
+      "text": "Ich fasse kurz zusammen",
+      "openEnd": true,
+      "translations": { "en": ["I’ll sum up briefly"], "fr": ["Je résume brièvement"] },
+      "explanation": {
+        "en": "Announces a short summary of the results. In writing, a colon often follows.",
+        "fr": "Pour annoncer un bref résumé des résultats. À l’écrit, deux-points suivent souvent.",
+        "de": "Damit kündigst du eine kurze Zusammenfassung der Ergebnisse an. Schriftlich folgt oft ein Doppelpunkt."
+      },
+      "example": {
+        "text": "Ich fasse kurz zusammen: Der Vorschlag ist angenommen.",
+        "translation": {
+          "en": "I’ll sum up briefly: the proposal has been accepted.",
+          "fr": "Je résume brièvement : la proposition est acceptée."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "wortmeldung",
+      "term": "Wortmeldung",
+      "teachingForm": "die Wortmeldung",
+      "translations": { "en": ["request to speak"], "fr": ["demande de parole"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun in -ung, from sich zu Wort melden (to ask to speak).",
+        "fr": "Nom féminin en -ung, de sich zu Wort melden (demander la parole).",
+        "de": "Feminines Nomen auf -ung, von sich zu Wort melden."
+      },
+      "example": {
+        "text": "Gibt es dazu noch eine Wortmeldung?",
+        "translation": {
+          "en": "Would anyone else like to speak on this?",
+          "fr": "Quelqu’un souhaite-t-il encore prendre la parole à ce sujet ?"
+        }
+      }
+    },
+    {
+      "id": "abschweifung",
+      "term": "Abschweifung",
+      "teachingForm": "die Abschweifung",
+      "translations": { "en": ["digression"], "fr": ["digression"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun in -ung, from abschweifen (to wander off the subject).",
+        "fr": "Nom féminin en -ung, de abschweifen (s’écarter du sujet).",
+        "de": "Feminines Nomen auf -ung, von abschweifen (vom Thema abkommen)."
+      },
+      "example": {
+        "text": "Jede Abschweifung kostet uns Zeit.",
+        "translation": {
+          "en": "Every digression costs us time.",
+          "fr": "Chaque digression nous coûte du temps."
+        }
+      }
+    },
+    {
+      "id": "einwand",
+      "term": "Einwand",
+      "teachingForm": "der Einwand",
+      "translations": { "en": ["objection"], "fr": ["objection"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, plural die Einwände: an argument against a proposal.",
+        "fr": "Nom masculin, pluriel die Einwände : un argument contre une proposition.",
+        "de": "Maskulines Nomen, Plural die Einwände: ein Argument gegen einen Vorschlag."
+      },
+      "example": {
+        "text": "Ihr Einwand ist berechtigt.",
+        "translation": {
+          "en": "Your objection is justified.",
+          "fr": "Votre objection est justifiée."
+        }
+      }
+    },
+    {
+      "id": "schlusswort",
+      "term": "Schlusswort",
+      "teachingForm": "das Schlusswort",
+      "translations": { "en": ["closing words"], "fr": ["mot de la fin"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Wort: the last short speech of a meeting or event.",
+        "fr": "Nom neutre, comme das Wort : la dernière courte intervention d’une réunion ou d’un événement.",
+        "de": "Neutrales Nomen wie das Wort: der letzte kurze Redebeitrag einer Sitzung oder Veranstaltung."
+      },
+      "example": {
+        "text": "Das Schlusswort spricht die Geschäftsführerin.",
+        "translation": {
+          "en": "The managing director will say the closing words.",
+          "fr": "C’est la directrice générale qui prononce le mot de la fin."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1690 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-hosting-guests",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Recevoir des invités",
+  "objective": {
+    "en": "Welcome guests, offer them a drink and food, compliment the host and say thank you when you leave.",
+    "fr": "Accueillir des invités, leur proposer à boire et à manger, complimenter ses hôtes et les remercier en partant.",
+    "de": "Gäste empfangen, ihnen etwas zu trinken und zu essen anbieten, das Essen loben und sich beim Gehen bedanken."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:01:22.663Z",
+    "inputHashes": {
+      "outline": "fcff4efb534b7207054f5f8a8b698512868e6919797590ab3297f63deb347921",
+      "brief": "7a6242cc7944a7dbd4528fcb5840042bd0c629e899891e446a5ae1f6e5c195ad"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["aperitif", "glacon", "part", "bouquet"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "entrez",
+                "il-ne-fallait-pas",
+                "mettez-vous-a-laise",
+                "quest-ce-que-je-vous-sers",
+                "servez-vous",
+                "cest-delicieux",
+                "on-ne-va-pas-tarder",
+                "merci-soiree"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "hotesse",
+                  "text": "Bonsoir ! Entrez, je vous en prie.",
+                  "translation": {
+                    "en": "Good evening! Please, come in.",
+                    "de": "Guten Abend! Kommen Sie doch bitte herein."
+                  },
+                  "note": {
+                    "en": "Je vous en prie makes the invitation warmer and more polite.",
+                    "fr": "Je vous en prie rend l’invitation plus chaleureuse et plus polie.",
+                    "de": "Je vous en prie macht die Einladung herzlicher und höflicher."
+                  },
+                  "expressionIds": ["entrez"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "invite",
+                  "text": "Bonsoir ! Tenez, ce bouquet est pour vous.",
+                  "translation": {
+                    "en": "Good evening! Here, this bunch of flowers is for you.",
+                    "de": "Guten Abend! Bitte, dieser Blumenstrauß ist für Sie."
+                  },
+                  "note": {
+                    "en": "Tenez is said when you hand something to someone (tiens with tu).",
+                    "fr": "On dit tenez quand on donne quelque chose à quelqu’un (tiens avec tu).",
+                    "de": "Tenez sagt man, wenn man jemandem etwas gibt (tiens bei tu)."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "hotesse",
+                  "text": "Oh, il est magnifique ! Il ne fallait pas.",
+                  "translation": {
+                    "en": "Oh, it’s beautiful! You shouldn’t have.",
+                    "de": "Oh, der ist wunderschön! Das wäre doch nicht nötig gewesen."
+                  },
+                  "note": {
+                    "en": "This is not a reproach: she is touched by the present.",
+                    "fr": "Ce n’est pas un reproche : le cadeau la touche.",
+                    "de": "Das ist kein Vorwurf: Sie freut sich sehr über das Geschenk."
+                  },
+                  "expressionIds": ["il-ne-fallait-pas"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "invite",
+                  "text": "C’est la moindre des choses. Votre appartement est superbe !",
+                  "translation": {
+                    "en": "It’s the least we could do. Your flat is gorgeous!",
+                    "de": "Das ist doch das Mindeste. Ihre Wohnung ist wunderschön!"
+                  },
+                  "note": {
+                    "en": "C’est la moindre des choses is a polite answer to thanks.",
+                    "fr": "C’est la moindre des choses répond poliment à un remerciement.",
+                    "de": "C’est la moindre des choses ist eine höfliche Antwort auf einen Dank."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "hotesse",
+                  "text": "Merci ! Donnez-moi vos manteaux et mettez-vous à l’aise.",
+                  "translation": {
+                    "en": "Thank you! Give me your coats and make yourselves comfortable.",
+                    "de": "Danke! Geben Sie mir Ihre Mäntel und machen Sie es sich bequem."
+                  },
+                  "note": {
+                    "en": "The imperative with vous is polite here: it is an invitation.",
+                    "fr": "L’impératif avec vous est poli ici : c’est une invitation.",
+                    "de": "Der Imperativ mit vous ist hier höflich: Es ist eine Einladung."
+                  },
+                  "expressionIds": ["mettez-vous-a-laise"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "invite",
+                  "text": "Merci, c’est gentil. Ça sent très bon chez vous !",
+                  "translation": {
+                    "en": "Thank you, that’s kind. It smells very good in here!",
+                    "de": "Danke, das ist nett. Es riecht sehr gut bei Ihnen!"
+                  },
+                  "note": {
+                    "en": "Ça sent bon is a first compliment on the cooking.",
+                    "fr": "Ça sent bon est un premier compliment sur la cuisine.",
+                    "de": "Ça sent bon ist ein erstes Kompliment für das Essen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "hotesse",
+                  "text": "Le dîner est presque prêt. En attendant, qu’est-ce que je vous sers ?",
+                  "translation": {
+                    "en": "Dinner is almost ready. In the meantime, what can I get you?",
+                    "de": "Das Abendessen ist fast fertig. Was darf ich Ihnen inzwischen anbieten?"
+                  },
+                  "note": {
+                    "en": "She offers a drink before the meal: it is time for the apéritif.",
+                    "fr": "Elle propose à boire avant le repas : c’est l’heure de l’apéritif.",
+                    "de": "Sie bietet vor dem Essen etwas zu trinken an: Es ist Zeit für den Aperitif."
+                  },
+                  "expressionIds": ["quest-ce-que-je-vous-sers"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "invite",
+                  "text": "Un jus de tomate avec un glaçon, s’il vous plaît.",
+                  "translation": {
+                    "en": "A tomato juice with an ice cube, please.",
+                    "de": "Einen Tomatensaft mit einem Eiswürfel, bitte."
+                  },
+                  "note": {
+                    "en": "To answer, name the drink and add s’il vous plaît.",
+                    "fr": "Pour répondre, nomme la boisson et ajoute s’il vous plaît.",
+                    "de": "Nenne als Antwort das Getränk und füge s’il vous plaît hinzu."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "hotesse",
+                  "text": "Voilà. Et servez-vous, les olives sont là pour ça !",
+                  "translation": {
+                    "en": "Here you are. And help yourselves, that’s what the olives are there for!",
+                    "de": "Bitte schön. Und bedienen Sie sich, dafür sind die Oliven da!"
+                  },
+                  "note": {
+                    "en": "Servez-vous: the guests can take what they like.",
+                    "fr": "Servez-vous : les invités peuvent prendre ce qu’ils veulent.",
+                    "de": "Servez-vous: Die Gäste können nehmen, was sie möchten."
+                  },
+                  "expressionIds": ["servez-vous"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "invite",
+                  "text": "Mmm, votre gratin, c’est délicieux ! Vous me donnerez la recette ?",
+                  "translation": {
+                    "en": "Mmm, your gratin is delicious! Will you give me the recipe?",
+                    "de": "Mmh, Ihr Gratin schmeckt köstlich! Geben Sie mir das Rezept?"
+                  },
+                  "note": {
+                    "en": "Later, at the table: asking for the recipe is another compliment.",
+                    "fr": "Plus tard, à table : demander la recette est aussi un compliment.",
+                    "de": "Später am Tisch: Nach dem Rezept zu fragen ist auch ein Kompliment."
+                  },
+                  "expressionIds": ["cest-delicieux"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "hotesse",
+                  "text": "Avec plaisir. Vous prendrez bien une part de tarte ?",
+                  "translation": {
+                    "en": "With pleasure. You’ll have a slice of tart, won’t you?",
+                    "de": "Sehr gern. Sie nehmen doch noch ein Stück Tarte?"
+                  },
+                  "note": {
+                    "en": "The future with bien is a friendly way to insist a little.",
+                    "fr": "Le futur avec bien permet d’insister un peu, gentiment.",
+                    "de": "Mit dem Futur und bien drängt man ein wenig, aber freundlich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "invite",
+                  "text": "Non merci, j’ai très bien mangé. Il est tard, on ne va pas tarder.",
+                  "translation": {
+                    "en": "No thank you, I’ve eaten very well. It’s late, we’ll be leaving soon.",
+                    "de": "Nein danke, ich habe sehr gut gegessen. Es ist spät, wir machen uns bald auf den Weg."
+                  },
+                  "note": {
+                    "en": "J’ai très bien mangé softens the refusal with a compliment.",
+                    "fr": "J’ai très bien mangé adoucit le refus par un compliment.",
+                    "de": "J’ai très bien mangé mildert die Ablehnung durch ein Kompliment."
+                  },
+                  "expressionIds": ["on-ne-va-pas-tarder"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "hotesse",
+                  "text": "Déjà ? Ça m’a fait très plaisir de vous voir.",
+                  "translation": {
+                    "en": "Already? It was a real pleasure to see you.",
+                    "de": "Schon? Es hat mich sehr gefreut, Sie zu sehen."
+                  },
+                  "note": {
+                    "en": "Déjà ? politely shows that she would like them to stay.",
+                    "fr": "Déjà ? montre poliment qu’elle aimerait les garder encore un peu.",
+                    "de": "Déjà ? zeigt höflich, dass sie die Gäste gern noch dabehalten würde."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "invite",
+                  "text": "À nous aussi. Merci pour cette belle soirée !",
+                  "translation": {
+                    "en": "For us too. Thank you for this lovely evening!",
+                    "de": "Uns auch. Danke für diesen schönen Abend!"
+                  },
+                  "note": {
+                    "en": "Merci pour is followed by what you are grateful for.",
+                    "fr": "Après merci pour, on dit de quoi on remercie.",
+                    "de": "Nach merci pour steht, wofür man sich bedankt."
+                  },
+                  "expressionIds": ["merci-soiree"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "entrez",
+                  "answerExplanation": {
+                    "en": "Said at the door to welcome guests (vous).",
+                    "fr": "Se dit à la porte pour accueillir des invités (vous).",
+                    "de": "Sagt man an der Tür, um Gäste zu empfangen (vous)."
+                  }
+                },
+                {
+                  "id": "il-ne-fallait-pas",
+                  "answerExplanation": {
+                    "en": "Said when you receive a present.",
+                    "fr": "Se dit quand on reçoit un cadeau.",
+                    "de": "Sagt man, wenn man ein Geschenk bekommt."
+                  }
+                },
+                {
+                  "id": "mettez-vous-a-laise",
+                  "answerExplanation": {
+                    "en": "À l’aise means comfortable, relaxed.",
+                    "fr": "Être à l’aise, c’est se sentir bien, détendu.",
+                    "de": "À l’aise bedeutet bequem, entspannt."
+                  }
+                },
+                {
+                  "id": "quest-ce-que-je-vous-sers",
+                  "answerExplanation": {
+                    "en": "Servir here means to give someone a drink.",
+                    "fr": "Servir veut dire ici donner à boire à quelqu’un.",
+                    "de": "Servir bedeutet hier, jemandem etwas zu trinken zu geben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "servez-vous",
+                  "answerExplanation": {
+                    "en": "Se servir means to take food or drink yourself.",
+                    "fr": "Se servir, c’est prendre soi-même à manger ou à boire.",
+                    "de": "Se servir bedeutet, sich selbst Essen oder Getränke zu nehmen."
+                  }
+                },
+                {
+                  "id": "cest-delicieux",
+                  "answerExplanation": {
+                    "en": "A compliment on the food.",
+                    "fr": "Un compliment sur la cuisine.",
+                    "de": "Ein Kompliment für das Essen."
+                  }
+                },
+                {
+                  "id": "on-ne-va-pas-tarder",
+                  "answerExplanation": {
+                    "en": "Ne pas tarder: to do something soon, here to leave.",
+                    "fr": "Ne pas tarder : faire quelque chose bientôt, ici partir.",
+                    "de": "Ne pas tarder: etwas bald tun, hier aufbrechen."
+                  }
+                },
+                {
+                  "id": "merci-soiree",
+                  "answerExplanation": {
+                    "en": "Said to your hosts when you leave.",
+                    "fr": "Se dit à ses hôtes au moment de partir.",
+                    "de": "Sagt man zu den Gastgebern beim Abschied."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "aperitif",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un apéritif, before the meal.",
+                    "fr": "Nom masculin : un apéritif, avant le repas.",
+                    "de": "Maskulines Nomen: un apéritif, vor dem Essen."
+                  }
+                },
+                {
+                  "id": "glacon",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un glaçon, to cool a drink.",
+                    "fr": "Nom masculin : un glaçon, pour rafraîchir une boisson.",
+                    "de": "Maskulines Nomen: un glaçon, um ein Getränk zu kühlen."
+                  }
+                },
+                {
+                  "id": "part",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une part de gâteau.",
+                    "fr": "Nom féminin : une part de gâteau.",
+                    "de": "Feminines Nomen: une part de gâteau."
+                  }
+                },
+                {
+                  "id": "bouquet",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un bouquet de fleurs.",
+                    "fr": "Nom masculin : un bouquet de fleurs.",
+                    "de": "Maskulines Nomen: un bouquet de fleurs."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["aperitif", "glacon", "part", "bouquet"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "entrez",
+              "context": {
+                "roleId": "invite",
+                "text": "Bonsoir ! On est un peu en avance. On peut entrer ?"
+              },
+              "roleId": "hotesse",
+              "before": "Mais bien sûr !",
+              "after": "",
+              "choiceExpressionIds": [
+                "il-ne-fallait-pas",
+                "entrez",
+                "on-ne-va-pas-tarder",
+                "merci-soiree"
+              ],
+              "answerExplanation": {
+                "en": "The guest is still at the door: the hostess asks him in.",
+                "fr": "L’invité est encore à la porte : l’hôtesse le fait entrer.",
+                "de": "Der Gast steht noch an der Tür: Die Gastgeberin bittet ihn herein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "il-ne-fallait-pas",
+              "context": { "roleId": "invite", "text": "Tenez, on vous a apporté un petit vase." },
+              "roleId": "hotesse",
+              "before": "Un cadeau pour moi ?",
+              "after": "",
+              "choiceExpressionIds": [
+                "cest-delicieux",
+                "on-ne-va-pas-tarder",
+                "merci-soiree",
+                "il-ne-fallait-pas"
+              ],
+              "answerExplanation": {
+                "en": "She has just been given a present: Il ne fallait pas.",
+                "fr": "Elle vient de recevoir un cadeau : Il ne fallait pas.",
+                "de": "Sie hat gerade ein Geschenk bekommen: Il ne fallait pas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "mettez-vous-a-laise",
+              "context": {
+                "roleId": "invite",
+                "text": "Où est-ce qu’on peut poser nos manteaux ?"
+              },
+              "roleId": "hotesse",
+              "before": "Donnez-les-moi.",
+              "after": "Le canapé est très confortable.",
+              "choiceExpressionIds": [
+                "mettez-vous-a-laise",
+                "cest-delicieux",
+                "il-ne-fallait-pas",
+                "on-ne-va-pas-tarder"
+              ],
+              "answerExplanation": {
+                "en": "She takes the coats and invites them to relax on the sofa.",
+                "fr": "Elle prend les manteaux et les invite à s’installer sur le canapé.",
+                "de": "Sie nimmt die Mäntel und lädt sie ein, es sich auf dem Sofa bequem zu machen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "quest-ce-que-je-vous-sers",
+              "context": { "roleId": "invite", "text": "On a soif, avec cette chaleur !" },
+              "roleId": "hotesse",
+              "before": "",
+              "after": "J’ai du jus de pomme, du vin et de l’eau.",
+              "choiceExpressionIds": [
+                "merci-soiree",
+                "il-ne-fallait-pas",
+                "quest-ce-que-je-vous-sers",
+                "cest-delicieux"
+              ],
+              "answerExplanation": {
+                "en": "She asks what they want, then lists the drinks.",
+                "fr": "Elle demande ce qu’ils veulent, puis cite les boissons.",
+                "de": "Sie fragt, was sie möchten, und nennt dann die Getränke."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "servez-vous",
+              "context": { "roleId": "invite", "text": "Ces petits gâteaux ont l’air très bons." },
+              "roleId": "hotesse",
+              "before": "Je les ai faits pour vous.",
+              "after": "Il y en a encore à la cuisine.",
+              "choiceExpressionIds": [
+                "on-ne-va-pas-tarder",
+                "servez-vous",
+                "merci-soiree",
+                "il-ne-fallait-pas"
+              ],
+              "answerExplanation": {
+                "en": "The cakes are for the guests: they can take some.",
+                "fr": "Les gâteaux sont pour les invités : ils peuvent en prendre.",
+                "de": "Das Gebäck ist für die Gäste: Sie können sich etwas nehmen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "cest-delicieux",
+              "context": { "roleId": "hotesse", "text": "Alors, mon gratin vous plaît ?" },
+              "roleId": "invite",
+              "before": "Oui, vraiment.",
+              "after": "Qu’est-ce qu’il y a dedans ?",
+              "choiceExpressionIds": [
+                "entrez",
+                "servez-vous",
+                "on-ne-va-pas-tarder",
+                "cest-delicieux"
+              ],
+              "answerExplanation": {
+                "en": "He likes the dish and compliments it.",
+                "fr": "Il aime le plat et fait un compliment.",
+                "de": "Das Gericht schmeckt ihm und er lobt es."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "on-ne-va-pas-tarder",
+              "context": { "roleId": "hotesse", "text": "Vous prendrez bien un dernier café ?" },
+              "roleId": "invite",
+              "before": "Non merci.",
+              "after": "On se lève tôt demain.",
+              "choiceExpressionIds": [
+                "on-ne-va-pas-tarder",
+                "entrez",
+                "quest-ce-que-je-vous-sers",
+                "servez-vous"
+              ],
+              "answerExplanation": {
+                "en": "They get up early tomorrow, so they will leave soon.",
+                "fr": "Ils se lèvent tôt demain, donc ils vont bientôt partir.",
+                "de": "Sie stehen morgen früh auf, also gehen sie bald."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "merci-soiree",
+              "context": { "roleId": "hotesse", "text": "Rentrez bien, et à bientôt !" },
+              "roleId": "invite",
+              "before": "À bientôt !",
+              "after": "On a passé un très bon moment.",
+              "choiceExpressionIds": [
+                "servez-vous",
+                "quest-ce-que-je-vous-sers",
+                "merci-soiree",
+                "entrez"
+              ],
+              "answerExplanation": {
+                "en": "The guests are leaving: he says thank you for the evening.",
+                "fr": "Les invités partent : il remercie pour la soirée.",
+                "de": "Die Gäste gehen: Er bedankt sich für den Abend."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "entrez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entrez," },
+                { "tokenId": "t2", "text": "je vous" },
+                { "tokenId": "t3", "text": "en prie," },
+                { "tokenId": "t4", "text": "la porte" },
+                { "tokenId": "t5", "text": "est ouverte." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In je vous en prie, both pronouns stand before the verb.",
+                "fr": "Dans je vous en prie, les deux pronoms sont devant le verbe.",
+                "de": "In je vous en prie stehen beide Pronomen vor dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "il-ne-fallait-pas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Merci," },
+                { "tokenId": "t2", "text": "mais" },
+                { "tokenId": "t3", "text": "il ne" },
+                { "tokenId": "t4", "text": "fallait" },
+                { "tokenId": "t5", "text": "pas." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Ne and pas stand on either side of fallait.",
+                "fr": "Ne et pas entourent fallait.",
+                "de": "Ne und pas umschließen fallait."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "mettez-vous-a-laise",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Asseyez-vous" },
+                { "tokenId": "t2", "text": "et" },
+                { "tokenId": "t3", "text": "mettez-vous" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "l’aise." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Two invitations joined by et; à l’aise follows mettez-vous.",
+                "fr": "Deux invitations reliées par et ; à l’aise suit mettez-vous.",
+                "de": "Zwei Einladungen, mit et verbunden; à l’aise folgt auf mettez-vous."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "quest-ce-que-je-vous-sers",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et pour" },
+                { "tokenId": "t2", "text": "commencer," },
+                { "tokenId": "t3", "text": "qu’est-ce que" },
+                { "tokenId": "t4", "text": "je" },
+                { "tokenId": "t5", "text": "vous" },
+                { "tokenId": "t6", "text": "sers ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After qu’est-ce que: subject je, pronoun vous, then the verb.",
+                "fr": "Après qu’est-ce que : le sujet je, le pronom vous, puis le verbe.",
+                "de": "Nach qu’est-ce que: Subjekt je, Pronomen vous, dann das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "servez-vous",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Servez-vous" },
+                { "tokenId": "t2", "text": "pendant que" },
+                { "tokenId": "t3", "text": "c’est" },
+                { "tokenId": "t4", "text": "encore" },
+                { "tokenId": "t5", "text": "chaud." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t1", "t4", "t2", "t3", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "The invitation comes first, then the reason to eat now.",
+                "fr": "D’abord l’invitation, puis la raison de manger maintenant.",
+                "de": "Zuerst die Einladung, dann der Grund, jetzt zu essen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "cest-delicieux",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Votre" },
+                { "tokenId": "t2", "text": "tarte" },
+                { "tokenId": "t3", "text": "aux pommes," },
+                { "tokenId": "t4", "text": "c’est" },
+                { "tokenId": "t5", "text": "délicieux !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Name the dish, then add the compliment with c’est.",
+                "fr": "Nomme le plat, puis ajoute le compliment avec c’est.",
+                "de": "Nenne das Gericht und füge dann das Lob mit c’est hinzu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "on-ne-va-pas-tarder",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il est" },
+                { "tokenId": "t2", "text": "presque minuit," },
+                { "tokenId": "t3", "text": "on ne" },
+                { "tokenId": "t4", "text": "va pas" },
+                { "tokenId": "t5", "text": "tarder." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In the near future, ne and pas surround va; the infinitive follows.",
+                "fr": "Au futur proche, ne et pas entourent va ; l’infinitif vient après.",
+                "de": "Im futur proche umschließen ne und pas das Verb va; danach folgt der Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "merci-soiree",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Encore" },
+                { "tokenId": "t2", "text": "merci" },
+                { "tokenId": "t3", "text": "pour" },
+                { "tokenId": "t4", "text": "cette" },
+                { "tokenId": "t5", "text": "belle" },
+                { "tokenId": "t6", "text": "soirée !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Belle stands before the noun soirée.",
+                "fr": "Belle se place devant le nom soirée.",
+                "de": "Belle steht vor dem Nomen soirée."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "entrez",
+              "context": { "roleId": "invite", "text": "Bonsoir ! C’est bien ici, la fête ?" },
+              "roleId": "hotesse",
+              "options": [
+                { "optionId": "o1", "text": "Déjà ? Restez encore un peu !" },
+                { "optionId": "o2", "text": "Oui, c’est ici ! Entrez, je vous en prie." },
+                { "optionId": "o3", "text": "Avec plaisir, je vous donnerai la recette." },
+                { "optionId": "o4", "text": "Rentrez bien, et bonne nuit !" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He is arriving: she confirms the place and asks him in.",
+                "fr": "Il arrive : elle confirme l’adresse et le fait entrer.",
+                "de": "Er kommt gerade an: Sie bestätigt den Ort und bittet ihn herein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "il-ne-fallait-pas",
+              "context": {
+                "roleId": "invite",
+                "text": "Tenez, une petite plante pour votre balcon."
+              },
+              "roleId": "hotesse",
+              "options": [
+                { "optionId": "o1", "text": "C’est au fond du couloir, à droite." },
+                { "optionId": "o2", "text": "Prenez-en encore, il en reste." },
+                { "optionId": "o3", "text": "Non, le dîner n’est pas encore prêt." },
+                { "optionId": "o4", "text": "Elle est superbe ! Il ne fallait pas." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She reacts to the present: a compliment, then Il ne fallait pas.",
+                "fr": "Elle réagit au cadeau : un compliment, puis Il ne fallait pas.",
+                "de": "Sie reagiert auf das Geschenk: ein Kompliment, dann Il ne fallait pas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "mettez-vous-a-laise",
+              "context": {
+                "roleId": "invite",
+                "text": "On a marché toute la journée, on est fatigués."
+              },
+              "roleId": "hotesse",
+              "options": [
+                { "optionId": "o1", "text": "Alors prenez le canapé et mettez-vous à l’aise." },
+                { "optionId": "o2", "text": "Oh, des chocolats ! Vous me gâtez." },
+                { "optionId": "o3", "text": "Merci, c’est une recette de ma mère." },
+                { "optionId": "o4", "text": "Oui, il est très bon, ce fromage." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "They are tired: she offers them the sofa.",
+                "fr": "Ils sont fatigués : elle leur propose le canapé.",
+                "de": "Sie sind müde: Sie bietet ihnen das Sofa an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "quest-ce-que-je-vous-sers",
+              "context": { "roleId": "invite", "text": "On boirait bien quelque chose de frais." },
+              "roleId": "hotesse",
+              "options": [
+                { "optionId": "o1", "text": "Au revoir, et bonne route !" },
+                { "optionId": "o2", "text": "Vos manteaux sont dans la chambre." },
+                { "optionId": "o3", "text": "Bien sûr ! Qu’est-ce que je vous sers ?" },
+                { "optionId": "o4", "text": "Oui, je l’ai fait ce matin." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "They would like a drink: she asks which one.",
+                "fr": "Ils ont envie de boire : elle demande quoi.",
+                "de": "Sie möchten etwas trinken: Sie fragt, was."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "servez-vous",
+              "context": { "roleId": "invite", "text": "Je peux reprendre un peu de salade ?" },
+              "roleId": "hotesse",
+              "options": [
+                { "optionId": "o1", "text": "Enchantée, moi, c’est Hélène." },
+                { "optionId": "o2", "text": "Mais oui, servez-vous !" },
+                { "optionId": "o3", "text": "Vous êtes venus en train ?" },
+                { "optionId": "o4", "text": "Des fleurs ! Elles sont magnifiques." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He wants more salad: she tells him to help himself.",
+                "fr": "Il veut encore de la salade : elle l’invite à se servir.",
+                "de": "Er möchte noch Salat: Sie sagt ihm, dass er sich bedienen soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "cest-delicieux",
+              "context": {
+                "roleId": "hotesse",
+                "text": "J’ai fait cette soupe moi-même. Elle vous plaît ?"
+              },
+              "roleId": "invite",
+              "options": [
+                { "optionId": "o1", "text": "Non, on est venus à pied." },
+                { "optionId": "o2", "text": "Oui, à gauche après l’entrée." },
+                { "optionId": "o3", "text": "Oui, c’est délicieux !" },
+                { "optionId": "o4", "text": "Bonsoir, on est un peu en retard." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks about the soup: he compliments it.",
+                "fr": "Elle demande si la soupe lui plaît : il fait un compliment.",
+                "de": "Sie fragt nach der Suppe: Er lobt sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "on-ne-va-pas-tarder",
+              "context": { "roleId": "hotesse", "text": "Vous restez encore un peu ?" },
+              "roleId": "invite",
+              "options": [
+                { "optionId": "o1", "text": "C’est gentil, mais on ne va pas tarder." },
+                { "optionId": "o2", "text": "Oui, avec deux glaçons." },
+                { "optionId": "o3", "text": "Tenez, c’est pour vous." },
+                { "optionId": "o4", "text": "Il est très joli, votre salon." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He politely says that they are leaving soon.",
+                "fr": "Il annonce poliment qu’ils vont bientôt partir.",
+                "de": "Er sagt höflich, dass sie bald gehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "merci-soiree",
+              "context": { "roleId": "hotesse", "text": "Merci d’être venus, et bonne nuit !" },
+              "roleId": "invite",
+              "options": [
+                { "optionId": "o1", "text": "Un verre d’eau, s’il vous plaît." },
+                { "optionId": "o2", "text": "On peut poser nos manteaux ici ?" },
+                { "optionId": "o3", "text": "Bonsoir, on a trouvé facilement." },
+                { "optionId": "o4", "text": "Bonne nuit, et merci pour cette belle soirée !" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She says goodnight: he does the same and thanks her.",
+                "fr": "Elle dit bonne nuit : il fait de même et la remercie.",
+                "de": "Sie sagt gute Nacht: Er erwidert es und bedankt sich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-aperitif",
+              "wordId": "aperitif",
+              "prompt": { "en": "pre-dinner drink, aperitif", "de": "Aperitif" },
+              "accepted": { "answers": ["un apéritif", "un apéro"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un apéritif (un apéro in conversation).",
+                "fr": "Nom masculin : un apéritif (un apéro à l’oral).",
+                "de": "Maskulines Nomen: un apéritif (umgangssprachlich un apéro)."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-glacon",
+              "wordId": "glacon",
+              "prompt": { "en": "ice cube", "de": "Eiswürfel" },
+              "accepted": { "answers": ["un glaçon"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with a cedilla: un glaçon.",
+                "fr": "Nom masculin, avec une cédille : un glaçon.",
+                "de": "Maskulines Nomen, mit Cedille: un glaçon."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-part",
+              "wordId": "part",
+              "prompt": {
+                "en": "slice (of cake or tart; pa…)",
+                "de": "Stück (Kuchen oder Tarte; pa…)"
+              },
+              "accepted": { "answers": ["une part"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une part de gâteau.",
+                "fr": "Nom féminin : une part de gâteau.",
+                "de": "Feminines Nomen: une part de gâteau."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bouquet",
+              "wordId": "bouquet",
+              "prompt": { "en": "bunch of flowers", "de": "Blumenstrauß" },
+              "accepted": { "answers": ["un bouquet", "un bouquet de fleurs"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un bouquet (de fleurs).",
+                "fr": "Nom masculin : un bouquet (de fleurs).",
+                "de": "Maskulines Nomen: un bouquet (de fleurs)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "il-ne-fallait-pas",
+              "context": { "roleId": "invite", "text": "Tenez, on vous a apporté un gâteau." },
+              "roleId": "hotesse",
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est gentil, mais" },
+                { "tokenId": "t2", "text": "il ne" },
+                { "tokenId": "t3", "text": "fallait" },
+                { "tokenId": "t4", "text": "pas !" },
+                { "tokenId": "t5", "text": "fallu" },
+                { "tokenId": "t6", "text": "falloir" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After il ne you need a conjugated verb: the imperfect fallait.",
+                "fr": "Après il ne, il faut un verbe conjugué : l’imparfait fallait.",
+                "de": "Nach il ne braucht man ein konjugiertes Verb: das Imparfait fallait."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "mettez-vous-a-laise",
+              "context": { "roleId": "invite", "text": "On peut s’installer au salon ?" },
+              "roleId": "hotesse",
+              "tokens": [
+                { "tokenId": "t2", "text": "Bien sûr, mettez-vous" },
+                { "tokenId": "t3", "text": "à" },
+                { "tokenId": "t4", "text": "l’aise !" },
+                { "tokenId": "t5", "text": "vous mettez" },
+                { "tokenId": "t6", "text": "au" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "In the imperative, vous follows the verb; the set phrase is à l’aise.",
+                "fr": "À l’impératif, vous vient après le verbe ; l’expression est à l’aise.",
+                "de": "Im Imperativ steht vous nach dem Verb; die feste Wendung ist à l’aise."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "quest-ce-que-je-vous-sers",
+              "context": {
+                "roleId": "invite",
+                "text": "C’est gentil de nous recevoir. On a très soif !"
+              },
+              "roleId": "hotesse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Alors, qu’est-ce" },
+                { "tokenId": "t2", "text": "que" },
+                { "tokenId": "t3", "text": "je vous" },
+                { "tokenId": "t4", "text": "sers ?" },
+                { "tokenId": "t5", "text": "sert ?" },
+                { "tokenId": "t6", "text": "servir ?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With je, servir takes the ending -s: je sers.",
+                "fr": "Avec je, le verbe servir se termine par -s : je sers.",
+                "de": "Mit je endet das Verb servir auf -s: je sers."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "on-ne-va-pas-tarder",
+              "context": { "roleId": "hotesse", "text": "Vous reprendrez bien du café ?" },
+              "roleId": "invite",
+              "tokens": [
+                { "tokenId": "t2", "text": "Non merci, on ne" },
+                { "tokenId": "t3", "text": "va pas" },
+                { "tokenId": "t4", "text": "tarder." },
+                { "tokenId": "t5", "text": "allons pas" },
+                { "tokenId": "t6", "text": "tardé." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "On takes the same verb form as il: on va, followed by the infinitive tarder.",
+                "fr": "On se conjugue comme il : on va, suivi de l’infinitif tarder.",
+                "de": "On hat dieselbe Verbform wie il: on va, danach der Infinitiv tarder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 168,
+          "timeLimitS": 252,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "hotesse",
+                  "before": "Bonsoir, Marc ! Bonsoir, Julie !",
+                  "translation": {
+                    "en": "Good evening, Marc! Good evening, Julie! Please, come in. It’s cold outside.",
+                    "de": "Guten Abend, Marc! Guten Abend, Julie! Kommen Sie doch bitte herein. Es ist kalt draußen."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "entrez",
+                    "accepted": {
+                      "answers": [
+                        "Entrez, je vous en prie",
+                        "Entrez je vous en prie",
+                        "Je vous en prie, entrez",
+                        "Je vous en prie entrez",
+                        "Je vous prie d’entrer",
+                        "Entrez, je vous prie",
+                        "Entrez donc, je vous en prie"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She welcomes them at the door: Entrez, je vous en prie.",
+                      "fr": "Elle les accueille à la porte : Entrez, je vous en prie.",
+                      "de": "Sie empfängt sie an der Tür: Entrez, je vous en prie."
+                    }
+                  },
+                  "after": ". Il fait froid dehors. (entrer, prier)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "invite",
+                  "before": "Bonsoir, Hélène ! Merci pour l’invitation.",
+                  "translation": {
+                    "en": "Good evening, Hélène! Thank you for the invitation.",
+                    "de": "Guten Abend, Hélène! Danke für die Einladung."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "hotesse",
+                  "before": "Donnez-moi vos manteaux. L’apéritif est prêt.",
+                  "translation": {
+                    "en": "Give me your coats. The drinks are ready.",
+                    "de": "Geben Sie mir Ihre Mäntel. Der Aperitif ist fertig."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "invite",
+                  "before": "Ces petites tartes ont l’air très bonnes !",
+                  "translation": {
+                    "en": "These little tarts look very good!",
+                    "de": "Diese kleinen Tartes sehen sehr lecker aus!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "hotesse",
+                  "before": "Je les ai faites ce matin.",
+                  "translation": {
+                    "en": "I made them this morning. Help yourselves, there are enough for everyone!",
+                    "de": "Ich habe sie heute Morgen gemacht. Bedienen Sie sich, es sind genug für alle da!"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "servez-vous",
+                    "accepted": { "answers": ["Servez-vous", "Servez-vous donc"] },
+                    "answerExplanation": {
+                      "en": "The imperative of se servir with vous: Servez-vous.",
+                      "fr": "L’impératif de se servir avec vous : Servez-vous.",
+                      "de": "Der Imperativ von se servir mit vous: Servez-vous."
+                    }
+                  },
+                  "after": ", il y en a pour tout le monde ! (se servir, impératif)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "invite",
+                  "before": "Merci. Mmm,",
+                  "translation": {
+                    "en": "Thank you. Mmm, it’s delicious! You cook very well.",
+                    "de": "Danke. Mmh, das schmeckt köstlich! Sie kochen sehr gut."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "cest-delicieux",
+                    "accepted": {
+                      "answers": [
+                        "c’est délicieux",
+                        "C’est délicieux",
+                        "c’est vraiment délicieux",
+                        "c’est un délice",
+                        "elles sont délicieuses",
+                        "elle est délicieuse"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He compliments the food: c’est délicieux, masculine after c’est.",
+                      "fr": "Il fait un compliment sur la cuisine : c’est délicieux, au masculin après c’est.",
+                      "de": "Er lobt das Essen: c’est délicieux, maskulin nach c’est."
+                    }
+                  },
+                  "after": "! Vous cuisinez très bien. (déli…)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "hotesse",
+                  "before": "Merci, c’est une recette de ma grand-mère.",
+                  "translation": {
+                    "en": "Thank you, it’s one of my grandmother’s recipes.",
+                    "de": "Danke, das ist ein Rezept von meiner Großmutter."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "invite",
+                  "before": "Il est déjà onze heures, on va rentrer.",
+                  "translation": {
+                    "en": "It’s already eleven o’clock, we’re going to head home.",
+                    "de": "Es ist schon elf Uhr, wir gehen jetzt nach Hause."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "hotesse",
+                  "before": "Déjà ? C’était un plaisir de vous recevoir.",
+                  "translation": {
+                    "en": "Already? It was a pleasure to have you here.",
+                    "de": "Schon? Es war mir eine Freude, Sie hier zu haben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "invite",
+                  "before": "Pour nous aussi.",
+                  "translation": {
+                    "en": "For us too. Thank you for this lovely evening! See you soon, Hélène!",
+                    "de": "Für uns auch. Danke für diesen schönen Abend! Bis bald, Hélène!"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "merci-soiree",
+                    "accepted": {
+                      "answers": [
+                        "Merci pour cette belle soirée",
+                        "Merci beaucoup pour cette belle soirée",
+                        "Merci encore pour cette belle soirée",
+                        "Encore merci pour cette belle soirée",
+                        "Merci pour la belle soirée",
+                        "Merci de cette belle soirée"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He thanks her as he leaves; beau becomes belle with soirée (feminine).",
+                      "fr": "Il remercie en partant ; beau devient belle avec soirée (féminin).",
+                      "de": "Er bedankt sich beim Abschied; beau wird bei soirée (feminin) zu belle."
+                    }
+                  },
+                  "after": "! À bientôt, Hélène ! (merci, beau, soirée)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "hotesse",
+                  "before": "À bientôt ! Rentrez bien !",
+                  "translation": {
+                    "en": "See you soon! Get home safely!",
+                    "de": "Bis bald! Kommen Sie gut nach Hause!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

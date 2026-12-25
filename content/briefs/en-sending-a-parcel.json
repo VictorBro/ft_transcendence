@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 2,
+  "id": "en-sending-a-parcel",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Sending a parcel",
+  "objective": {
+    "en": "Send a parcel at the post office, ask about the price and delivery, and get a receipt.",
+    "fr": "Envoyer un colis à la poste, demander le prix et le délai de livraison, et obtenir un reçu.",
+    "de": "Auf der Post ein Paket verschicken, nach Preis und Lieferung fragen und um eine Quittung bitten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:58:13.380Z",
+    "inputHashes": { "outline": "f28c2b24bf4d6180044dc10bfa4a25d13fc232b0edcde6d4dc1584e75a1de1a6" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A customer sends a parcel at a British post office; the clerk helps her.",
+    "fr": "Une cliente envoie un colis dans un bureau de poste britannique ; l’employé l’aide.",
+    "de": "Eine Kundin verschickt ein Paket in einer britischen Postfiliale; der Mitarbeiter hilft ihr."
+  },
+  "coverageNotes": {
+    "en": "The customer’s four phrases from the outline (I’d like to send this …, How much is it first class?, When will it get there?, Can I have a receipt?) and two questions the clerk asks (Can you put it on the scales?, What’s in it?).",
+    "fr": "Les quatre phrases de la cliente prévues au programme (I’d like to send this …, How much is it first class?, When will it get there?, Can I have a receipt?) et deux questions de l’employé (Can you put it on the scales?, What’s in it?).",
+    "de": "Die vier Sätze der Kundin aus dem Lehrplan (I’d like to send this …, How much is it first class?, When will it get there?, Can I have a receipt?) und zwei Fragen des Mitarbeiters (Can you put it on the scales?, What’s in it?)."
+  },
+  "prerequisites": [
+    { "en": "I’d like + to + verb", "fr": "I’d like + to + verbe", "de": "I’d like + to + Verb" },
+    {
+      "en": "Prices in pounds and pence",
+      "fr": "Les prix en livres et en pence",
+      "de": "Preise in Pfund und Pence"
+    }
+  ],
+  "roles": [
+    {
+      "id": "clerk",
+      "label": "the clerk",
+      "translation": { "fr": "l’employé", "de": "der Mitarbeiter" }
+    },
+    {
+      "id": "customer",
+      "label": "the customer",
+      "translation": { "fr": "la cliente", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "like-to-send",
+      "text": "I’d like to send this",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je voudrais envoyer ceci"],
+        "de": ["Ich möchte das hier verschicken"]
+      },
+      "explanation": {
+        "en": "The polite way to start at the counter. Add to + the place: to Leeds.",
+        "fr": "La façon polie de commencer au guichet. Ajoute to + le lieu : to Leeds.",
+        "de": "So fängst du am Schalter höflich an. Ergänze to + Ort: to Leeds."
+      },
+      "example": {
+        "text": "I’d like to send this to Leeds, please.",
+        "translation": {
+          "fr": "Je voudrais envoyer ceci à Leeds, s’il vous plaît.",
+          "de": "Ich möchte das hier bitte nach Leeds verschicken."
+        }
+      }
+    },
+    {
+      "id": "on-the-scales",
+      "text": "Can you put it on the scales?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous pouvez le poser sur la balance ?"],
+        "de": ["Können Sie es auf die Waage legen?"]
+      },
+      "explanation": {
+        "en": "The clerk asks this to weigh your parcel.",
+        "fr": "L’employé dit cela pour peser ton colis.",
+        "de": "Das sagt der Mitarbeiter, um dein Paket zu wiegen."
+      },
+      "example": {
+        "text": "Can you put it on the scales, please?",
+        "translation": {
+          "fr": "Vous pouvez le poser sur la balance, s’il vous plaît ?",
+          "de": "Können Sie es bitte auf die Waage legen?"
+        }
+      }
+    },
+    {
+      "id": "whats-in-it",
+      "text": "What’s in it?",
+      "openEnd": false,
+      "translations": { "fr": ["Qu’est-ce qu’il y a dedans ?"], "de": ["Was ist drin?"] },
+      "explanation": {
+        "en": "The clerk asks what is inside the parcel. Answer with the things: A book and a scarf.",
+        "fr": "L’employé demande ce que contient le colis. Réponds en nommant les objets : A book and a scarf.",
+        "de": "Der Mitarbeiter fragt nach dem Inhalt des Pakets. Antworte mit den Dingen: A book and a scarf."
+      },
+      "example": {
+        "text": "It’s a big parcel! What’s in it?",
+        "translation": {
+          "fr": "C’est un gros colis ! Qu’est-ce qu’il y a dedans ?",
+          "de": "Das ist ein großes Paket! Was ist drin?"
+        }
+      }
+    },
+    {
+      "id": "how-much-first-class",
+      "text": "How much is it first class?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est combien en First Class ?"],
+        "de": ["Wie viel kostet es per First Class?"]
+      },
+      "explanation": {
+        "en": "Asks the price of the faster post. Second class is slower and cheaper.",
+        "fr": "Pour demander le prix de l’envoi rapide. Second class est plus lent et moins cher.",
+        "de": "Fragt nach dem Preis für den schnelleren Versand. Second class ist langsamer und billiger."
+      },
+      "example": {
+        "text": "How much is it first class, please?",
+        "translation": {
+          "fr": "C’est combien en First Class, s’il vous plaît ?",
+          "de": "Wie viel kostet es per First Class, bitte?"
+        }
+      }
+    },
+    {
+      "id": "when-get-there",
+      "text": "When will it get there?",
+      "openEnd": false,
+      "translations": { "fr": ["Quand est-ce qu’il arrivera ?"], "de": ["Wann kommt es an?"] },
+      "explanation": {
+        "en": "Asks about the delivery day. Get there means arrive.",
+        "fr": "Pour demander le jour de livraison. Get there veut dire arriver.",
+        "de": "Fragt nach dem Liefertag. Get there bedeutet ankommen."
+      },
+      "example": {
+        "text": "I’m sending it today. When will it get there?",
+        "translation": {
+          "fr": "Je l’envoie aujourd’hui. Quand est-ce qu’il arrivera ?",
+          "de": "Ich schicke es heute ab. Wann kommt es an?"
+        }
+      }
+    },
+    {
+      "id": "have-a-receipt",
+      "text": "Can I have a receipt?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je peux avoir un reçu ?"],
+        "de": ["Kann ich eine Quittung haben?"]
+      },
+      "explanation": {
+        "en": "Say this when you pay. Add please to be more polite.",
+        "fr": "Dis cela quand tu paies. Ajoute please pour être plus poli.",
+        "de": "Das sagst du beim Bezahlen. Mit please klingt es höflicher."
+      },
+      "example": {
+        "text": "Can I have a receipt, please?",
+        "translation": {
+          "fr": "Je peux avoir un reçu, s’il vous plaît ?",
+          "de": "Kann ich bitte eine Quittung haben?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "parcel",
+      "term": "parcel",
+      "teachingForm": "parcel",
+      "translations": { "fr": ["colis", "paquet"], "de": ["Paket", "Päckchen"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Something in a box or in paper that you send by post.",
+        "fr": "Un objet dans une boîte ou du papier, envoyé par la poste.",
+        "de": "Etwas in einem Karton oder in Papier, das man mit der Post schickt."
+      },
+      "example": {
+        "text": "This parcel is very heavy.",
+        "translation": { "fr": "Ce colis est très lourd.", "de": "Dieses Paket ist sehr schwer." }
+      }
+    },
+    {
+      "id": "scales",
+      "term": "scales",
+      "teachingForm": "scales",
+      "translations": { "fr": ["balance"], "de": ["Waage"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "You use scales to see how heavy a thing is. In British English the word is plural: the scales are.",
+        "fr": "Les scales servent à peser. En anglais britannique, le mot est au pluriel : the scales are.",
+        "de": "Mit scales wiegt man etwas. Im britischen Englisch steht das Wort im Plural: the scales are."
+      },
+      "example": {
+        "text": "The scales are on the counter.",
+        "translation": {
+          "fr": "La balance est sur le comptoir.",
+          "de": "Die Waage steht auf dem Schalter."
+        }
+      }
+    },
+    {
+      "id": "receipt",
+      "term": "receipt",
+      "teachingForm": "receipt",
+      "translations": {
+        "fr": ["reçu", "ticket de caisse"],
+        "de": ["Quittung", "Kassenbon", "Beleg"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The paper that shows what you paid. The p is silent.",
+        "fr": "Le papier qui montre ce que tu as payé. Le p ne se prononce pas.",
+        "de": "Der Zettel, der zeigt, was du bezahlt hast. Das p spricht man nicht."
+      },
+      "example": {
+        "text": "Here’s your receipt.",
+        "translation": { "fr": "Voici votre reçu.", "de": "Hier ist Ihre Quittung." }
+      }
+    },
+    {
+      "id": "postcode",
+      "term": "postcode",
+      "teachingForm": "postcode",
+      "translations": { "fr": ["code postal"], "de": ["Postleitzahl"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The letters and numbers at the end of a British address.",
+        "fr": "Les lettres et les chiffres à la fin d’une adresse britannique.",
+        "de": "Die Buchstaben und Zahlen am Ende einer britischen Adresse."
+      },
+      "example": {
+        "text": "What’s the postcode, please?",
+        "translation": {
+          "fr": "Quel est le code postal, s’il vous plaît ?",
+          "de": "Wie ist die Postleitzahl, bitte?"
+        }
+      }
+    },
+    {
+      "id": "tracking-number",
+      "term": "tracking number",
+      "teachingForm": "tracking number",
+      "translations": { "fr": ["numéro de suivi"], "de": ["Sendungsnummer", "Trackingnummer"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "With this number you can see online where your parcel is.",
+        "fr": "Avec ce numéro, tu peux voir en ligne où est ton colis.",
+        "de": "Mit dieser Nummer siehst du online, wo dein Paket ist."
+      },
+      "example": {
+        "text": "Is there a tracking number?",
+        "translation": {
+          "fr": "Est-ce qu’il y a un numéro de suivi ?",
+          "de": "Gibt es eine Sendungsnummer?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

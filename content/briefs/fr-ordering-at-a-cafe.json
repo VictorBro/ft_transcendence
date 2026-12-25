@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-ordering-at-a-cafe",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Commander au café",
+  "objective": {
+    "en": "Order a drink at a café, ask for the price and the bill, and answer the waitress.",
+    "fr": "Commander une boisson au café, demander le prix et l’addition, et répondre à la serveuse.",
+    "de": "Im Café ein Getränk bestellen, nach dem Preis und der Rechnung fragen und der Kellnerin antworten."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:57:33.956Z",
+    "inputHashes": { "outline": "3d44c42aa9721069c041b103732801561e34e993b5fde9e51f14c06cb8768c78" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "A customer orders a drink in a café; the waitress serves him.",
+    "fr": "Un client commande une boisson dans un café ; la serveuse le sert.",
+    "de": "Ein Gast bestellt in einem Café ein Getränk; die Kellnerin bedient ihn."
+  },
+  "coverageNotes": {
+    "en": "Ordering a drink (Je voudrais), understanding and answering the waitress (Vous désirez ?, Et avec ceci ?, C’est tout.), asking for the price (C’est combien ?) and the bill (L’addition, s’il vous plaît.). S’il vous plaît comes back in most orders. The words are four common drinks.",
+    "fr": "Commander une boisson (Je voudrais), comprendre la serveuse et lui répondre (Vous désirez ?, Et avec ceci ?, C’est tout.), demander le prix (C’est combien ?) et l’addition (L’addition, s’il vous plaît.). S’il vous plaît revient dans la plupart des commandes. Les mots sont quatre boissons courantes.",
+    "de": "Ein Getränk bestellen (Je voudrais), die Kellnerin verstehen und ihr antworten (Vous désirez ?, Et avec ceci ?, C’est tout.), nach dem Preis (C’est combien ?) und der Rechnung (L’addition, s’il vous plaît.) fragen. S’il vous plaît kommt in den meisten Bestellungen vor. Die Wörter sind vier gängige Getränke."
+  },
+  "prerequisites": [
+    {
+      "en": "Greetings: bonjour, bonsoir, au revoir.",
+      "fr": "Les salutations : bonjour, bonsoir, au revoir.",
+      "de": "Begrüßungen: bonjour, bonsoir, au revoir."
+    },
+    {
+      "en": "The articles un and une.",
+      "fr": "Les articles un et une.",
+      "de": "Die Artikel un und une."
+    }
+  ],
+  "roles": [
+    {
+      "id": "serveuse",
+      "label": "la serveuse",
+      "translation": { "en": "the waitress", "de": "die Kellnerin" }
+    },
+    {
+      "id": "client",
+      "label": "le client",
+      "translation": { "en": "the customer", "de": "der Gast" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "vous-desirez",
+      "text": "Vous désirez ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What would you like?", "What can I get you?"],
+        "de": ["Was darf es sein?", "Was möchten Sie?"]
+      },
+      "explanation": {
+        "en": "The waitress’s polite question to take an order. It uses the formal vous.",
+        "fr": "La question polie de la serveuse pour prendre la commande. Elle utilise vous.",
+        "de": "Die höfliche Frage der Kellnerin nach der Bestellung. Sie benutzt das förmliche vous."
+      },
+      "example": {
+        "text": "Bonjour, madame. Vous désirez ?",
+        "translation": {
+          "en": "Hello, madam. What would you like?",
+          "de": "Guten Tag. Was darf es sein?"
+        }
+      }
+    },
+    {
+      "id": "je-voudrais",
+      "text": "Je voudrais",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like", "I’d like"],
+        "de": ["Ich hätte gern", "Ich möchte"]
+      },
+      "explanation": {
+        "en": "A polite way to order: Je voudrais + the drink.",
+        "fr": "Une façon polie de commander : Je voudrais + la boisson.",
+        "de": "Eine höfliche Art zu bestellen: Je voudrais + das Getränk."
+      },
+      "example": {
+        "text": "Je voudrais un thé et un croissant.",
+        "translation": {
+          "en": "I would like a tea and a croissant.",
+          "de": "Ich hätte gern einen Tee und ein Croissant."
+        }
+      }
+    },
+    {
+      "id": "et-avec-ceci",
+      "text": "Et avec ceci ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Anything else?"],
+        "de": ["Sonst noch etwas?", "Darf es noch etwas sein?"]
+      },
+      "explanation": {
+        "en": "The waitress asks if you want to order something more. You also hear it in shops.",
+        "fr": "La serveuse demande si tu veux commander autre chose. On l’entend aussi dans les magasins.",
+        "de": "Die Kellnerin fragt, ob du noch etwas bestellen möchtest. Man hört es auch in Geschäften."
+      },
+      "example": {
+        "text": "Voilà un café. Et avec ceci ?",
+        "translation": {
+          "en": "Here’s a coffee. Anything else?",
+          "de": "Hier ist ein Kaffee. Sonst noch etwas?"
+        }
+      }
+    },
+    {
+      "id": "cest-tout",
+      "text": "C’est tout.",
+      "openEnd": false,
+      "translations": { "en": ["That’s all."], "de": ["Das ist alles.", "Das wäre alles."] },
+      "explanation": {
+        "en": "Ends your order. Add merci to be polite.",
+        "fr": "Pour terminer ta commande. Ajoute merci pour être poli.",
+        "de": "Damit beendest du deine Bestellung. Mit merci klingt es höflich."
+      },
+      "example": {
+        "text": "Un café et c’est tout, merci.",
+        "translation": {
+          "en": "A coffee and that’s all, thank you.",
+          "de": "Einen Kaffee und das ist alles, danke."
+        }
+      }
+    },
+    {
+      "id": "cest-combien",
+      "text": "C’est combien ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How much is it?"],
+        "de": ["Wie viel kostet das?", "Was kostet das?"]
+      },
+      "explanation": {
+        "en": "Asks for the price. It is simple and common in conversation.",
+        "fr": "Pour demander le prix. C’est simple et courant à l’oral.",
+        "de": "Damit fragst du nach dem Preis. Es ist einfach und im Gespräch üblich."
+      },
+      "example": {
+        "text": "Un thé, c’est combien ?",
+        "translation": { "en": "How much is a tea?", "de": "Wie viel kostet ein Tee?" }
+      }
+    },
+    {
+      "id": "laddition",
+      "text": "L’addition, s’il vous plaît.",
+      "openEnd": false,
+      "translations": { "en": ["The bill, please."], "de": ["Die Rechnung, bitte."] },
+      "explanation": {
+        "en": "Asks for the bill when you want to pay. S’il vous plaît is the polite form, with vous.",
+        "fr": "Pour demander l’addition quand tu veux payer. S’il vous plaît est la forme polie, avec vous.",
+        "de": "Damit bittest du um die Rechnung, wenn du zahlen möchtest. S’il vous plaît ist die höfliche Form mit vous."
+      },
+      "example": {
+        "text": "Pardon, madame. L’addition, s’il vous plaît.",
+        "translation": {
+          "en": "Excuse me. The bill, please.",
+          "de": "Entschuldigung. Die Rechnung, bitte."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "cafe",
+      "term": "café",
+      "teachingForm": "un café",
+      "translations": { "en": ["coffee"], "de": ["Kaffee"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un café. In a French café, it is usually an espresso.",
+        "fr": "Nom masculin : un café. Dans un café en France, c’est en général un expresso.",
+        "de": "Maskulines Nomen: un café. In einem französischen Café ist das meist ein Espresso."
+      },
+      "example": {
+        "text": "Le café est chaud.",
+        "translation": { "en": "The coffee is hot.", "de": "Der Kaffee ist heiß." }
+      }
+    },
+    {
+      "id": "the",
+      "term": "thé",
+      "teachingForm": "un thé",
+      "translations": { "en": ["tea"], "de": ["Tee"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un thé, with an accent aigu.",
+        "fr": "Nom masculin : un thé, avec un accent aigu.",
+        "de": "Maskulines Nomen: un thé, mit Accent aigu."
+      },
+      "example": {
+        "text": "Un thé pour moi, s’il vous plaît.",
+        "translation": { "en": "A tea for me, please.", "de": "Einen Tee für mich, bitte." }
+      }
+    },
+    {
+      "id": "chocolat-chaud",
+      "term": "chocolat chaud",
+      "teachingForm": "un chocolat chaud",
+      "translations": { "en": ["hot chocolate"], "de": ["heiße Schokolade"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un chocolat chaud. Chaud means hot and comes after the noun.",
+        "fr": "Nom masculin : un chocolat chaud. Chaud se place après le nom.",
+        "de": "Maskulines Nomen: un chocolat chaud. Chaud heißt heiß und steht nach dem Nomen."
+      },
+      "example": {
+        "text": "Le chocolat chaud est très bon.",
+        "translation": {
+          "en": "The hot chocolate is very good.",
+          "de": "Die heiße Schokolade ist sehr gut."
+        }
+      }
+    },
+    {
+      "id": "limonade",
+      "term": "limonade",
+      "teachingForm": "une limonade",
+      "translations": { "en": ["lemonade"], "de": ["Limonade"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une limonade. It is a sweet, fizzy drink.",
+        "fr": "Nom féminin : une limonade. C’est une boisson sucrée et gazeuse.",
+        "de": "Feminines Nomen: une limonade. Das ist ein süßes Getränk mit Kohlensäure."
+      },
+      "example": {
+        "text": "La limonade est froide.",
+        "translation": { "en": "The lemonade is cold.", "de": "Die Limonade ist kalt." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

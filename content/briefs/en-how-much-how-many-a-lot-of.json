@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "id": "en-how-much-how-many-a-lot-of",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "How much, how many, a lot of",
+  "objective": {
+    "en": "Ask about quantity with how many and how much, and answer with a lot of.",
+    "fr": "Poser des questions sur la quantité avec how many et how much, et répondre avec a lot of.",
+    "de": "Mit how many und how much nach Mengen fragen und mit a lot of antworten."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:16:40.323Z",
+    "inputHashes": { "outline": "b971f9f1bf490ff8b3249be222e9adafe3cf9677ce7e82833085a17e429edaee" }
+  },
+  "kind": "grammar",
+  "topic": "comparison_and_quantity",
+  "scopeBoundaries": {
+    "en": "Covers how many + plural noun, how much + uncountable noun, and a lot of in positive answers. Leaves out how much for prices, a few, a little, too much and too many.",
+    "fr": "Couvre how many + nom pluriel, how much + nom indénombrable et a lot of dans les réponses affirmatives. Exclut how much pour les prix, a few, a little, too much et too many.",
+    "de": "Behandelt how many + Plural, how much + nicht zählbares Nomen und a lot of in bejahten Antworten. Nicht behandelt: how much bei Preisen, a few, a little, too much und too many."
+  },
+  "prerequisites": [
+    {
+      "en": "Countable and uncountable nouns: two eggs, some milk",
+      "fr": "Les noms dénombrables et indénombrables : two eggs, some milk",
+      "de": "Zählbare und nicht zählbare Nomen: two eggs, some milk"
+    },
+    {
+      "en": "Questions with do, have got and there is / there are",
+      "fr": "Les questions avec do, have got et there is / there are",
+      "de": "Fragen mit do, have got und there is / there are"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-how-many",
+      "summary": {
+        "en": "How many + plural noun: How many eggs?",
+        "fr": "How many + nom pluriel : How many eggs?",
+        "de": "How many + Nomen im Plural: How many eggs?"
+      }
+    },
+    {
+      "id": "rule-how-much",
+      "summary": {
+        "en": "How much + uncountable noun: How much milk?",
+        "fr": "How much + nom indénombrable : How much milk?",
+        "de": "How much + nicht zählbares Nomen: How much milk?"
+      }
+    },
+    {
+      "id": "rule-question-order",
+      "summary": {
+        "en": "The noun comes straight after how many or how much, then the question: How many eggs do you need?",
+        "fr": "Le nom suit directement how many ou how much, puis vient la question : How many eggs do you need?",
+        "de": "Das Nomen steht direkt nach how many oder how much, dann folgt die Frage: How many eggs do you need?"
+      }
+    },
+    {
+      "id": "rule-a-lot-of",
+      "summary": {
+        "en": "A lot of + plural or uncountable noun for a big quantity; the short answer is A lot.",
+        "fr": "A lot of + nom pluriel ou indénombrable pour une grande quantité ; la réponse courte est A lot.",
+        "de": "A lot of + Plural oder nicht zählbares Nomen für eine große Menge; die Kurzantwort ist A lot."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-questions",
+      "title": {
+        "en": "Asking: how many, how much",
+        "fr": "Demander : how many, how much",
+        "de": "Fragen: how many, how much"
+      },
+      "ruleIds": ["rule-how-many", "rule-how-much", "rule-question-order"],
+      "explanationPlan": {
+        "en": "Contrast how many + plural noun with how much + uncountable noun. Show that the noun comes straight after, before do you need, have we got, is there or are there.",
+        "fr": "Opposer how many + nom pluriel et how much + nom indénombrable. Montrer que le nom suit directement, avant do you need, have we got, is there ou are there.",
+        "de": "How many + Plural und how much + nicht zählbares Nomen gegenüberstellen. Zeigen, dass das Nomen direkt danach steht, vor do you need, have we got, is there oder are there."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "How many eggs have we got?",
+          "translation": { "fr": "Combien d'œufs avons-nous ?", "de": "Wie viele Eier haben wir?" }
+        },
+        {
+          "text": "How much milk do you need?",
+          "translation": {
+            "fr": "De combien de lait as-tu besoin ?",
+            "de": "Wie viel Milch brauchst du?"
+          }
+        },
+        {
+          "text": "How many plates are there on the table?",
+          "translation": {
+            "fr": "Combien d'assiettes y a-t-il sur la table ?",
+            "de": "Wie viele Teller sind auf dem Tisch?"
+          }
+        },
+        {
+          "text": "How much bread is there?",
+          "translation": { "fr": "Combien de pain y a-t-il ?", "de": "Wie viel Brot ist da?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Say how many eggs, not how much eggs: eggs is plural.",
+          "fr": "On dit how many eggs, pas how much eggs : eggs est un pluriel.",
+          "de": "Es heißt how many eggs, nicht how much eggs: eggs ist Plural."
+        },
+        {
+          "en": "Keep the noun next to how much: How much milk do you need?, not How much do you need milk?",
+          "fr": "Garde le nom à côté de how much : How much milk do you need?, pas How much do you need milk?",
+          "de": "Lass das Nomen direkt bei how much: How much milk do you need?, nicht How much do you need milk?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-q-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-how-many", "rule-how-much"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-q-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-how-many", "rule-how-much"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-q-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-how-many", "rule-how-much", "rule-question-order"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-q-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-how-many", "rule-how-much"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-answers",
+      "title": {
+        "en": "Answering: a lot of",
+        "fr": "Répondre : a lot of",
+        "de": "Antworten: a lot of"
+      },
+      "ruleIds": ["rule-a-lot-of"],
+      "explanationPlan": {
+        "en": "Show a lot of with plural nouns and with uncountable nouns. Contrast a lot of + noun with the short answer A lot.",
+        "fr": "Montrer a lot of avec des noms pluriels et des noms indénombrables. Opposer a lot of + nom et la réponse courte A lot.",
+        "de": "A lot of mit Nomen im Plural und mit nicht zählbaren Nomen zeigen. A lot of + Nomen der Kurzantwort A lot gegenüberstellen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "We've got a lot of bread.",
+          "translation": { "fr": "Nous avons beaucoup de pain.", "de": "Wir haben viel Brot." }
+        },
+        {
+          "text": "There are a lot of eggs in the fridge.",
+          "translation": {
+            "fr": "Il y a beaucoup d'œufs dans le frigo.",
+            "de": "Im Kühlschrank sind viele Eier."
+          }
+        },
+        {
+          "text": "How much rice have we got? – A lot.",
+          "translation": {
+            "fr": "Combien de riz avons-nous ? – Beaucoup.",
+            "de": "Wie viel Reis haben wir? – Viel."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget of before a noun: a lot of bread, not a lot bread.",
+          "fr": "N'oublie pas of devant un nom : a lot of bread, pas a lot bread.",
+          "de": "Vergiss of vor einem Nomen nicht: a lot of bread, nicht a lot bread."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-a-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-a-lot-of"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-a-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-a-lot-of"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-a-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-a-lot-of"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-questions",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-how-many", "rule-how-much"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 135
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-how-many", "rule-how-much", "rule-question-order", "rule-a-lot-of"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-answers",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-a-lot-of"],
+        "estimatedDurationS": 45,
+        "timeLimitS": 70
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

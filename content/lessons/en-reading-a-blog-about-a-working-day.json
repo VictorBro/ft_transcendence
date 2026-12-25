@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-blog-about-a-working-day",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a blog about a working day",
+  "objective": {
+    "en": "Read a blog post about one person's working day and find their routine, their hours and what they like and dislike about the job.",
+    "fr": "Lire un article de blog sur la journée de travail d’une personne et retrouver sa routine, ses horaires et ce qu’elle aime ou n’aime pas dans son métier.",
+    "de": "Einen Blogbeitrag über den Arbeitstag einer Person lesen und Tagesablauf, Arbeitszeiten und Vorlieben und Abneigungen im Beruf herausfinden."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:34:27.921Z",
+    "inputHashes": {
+      "outline": "d6eb1cd6f3d3309408409f960146098d94ba5f9f54e0f55e5f487a1cdfd9bb45",
+      "brief": "a1aa6dc159083053c780c1afed9c1596d6f7945395deadde6a13a4e9ea51685a"
+    }
+  },
+  "kind": "reading",
+  "theme": "daily_life",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "My day on the number 12 bus",
+      "meta": ["Dave's Bus Blog, 3 March"],
+      "paragraphs": [
+        "Hi, I'm Dave and I drive a bus in Leeds. People often ask me about my job, so here is a normal day.",
+        "My alarm goes off at 4:15. I never eat at home because it's too early. My shift starts at 5:30. Before that, I check my bus and have a cup of tea with the other drivers.",
+        "The first passengers are nurses and cleaners, and they are quiet. At 8 o'clock the bus is full of schoolchildren, and it gets noisy! I have my break at 9:30 and eat a big breakfast in the staff room. I finish work at 1:30.",
+        "What do I like? I love chatting to my regular passengers, and my afternoons are free. What don't I like? The traffic! I can't stand sitting in a long queue of cars."
+      ],
+      "highlights": [
+        { "keywordId": "go-off", "text": "goes off" },
+        { "keywordId": "shift", "text": "shift" },
+        { "keywordId": "passenger", "text": "passengers" },
+        { "keywordId": "noisy", "text": "noisy" },
+        { "keywordId": "traffic", "text": "traffic" },
+        { "keywordId": "cant-stand", "text": "can't stand" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Flour on my hands",
+      "meta": ["Maria's Bakery Blog"],
+      "paragraphs": [
+        "I'm Maria and I'm a baker in a small village. I start work at 3 o'clock in the morning, when everyone is asleep. First I make the bread, then the cakes.",
+        "The shop opens at 7, and my sister serves the customers. I go home at 11. I love the smell of warm bread, but I hate getting up so early."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["go-off", "shift", "passenger", "noisy", "traffic", "cant-stand"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["go-off", "shift", "passenger", "noisy", "traffic", "cant-stand"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 100
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why does Dave write this post?",
+              "options": [
+                { "optionId": "o1", "text": "To find a new job" },
+                { "optionId": "o2", "text": "To describe a normal day at work" },
+                { "optionId": "o3", "text": "To give information about bus times" },
+                { "optionId": "o4", "text": "To complain about his passengers" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Dave says it at the start: People often ask me about my job, so here is a normal day.",
+                "fr": "Dave le dit au début : People often ask me about my job, so here is a normal day.",
+                "de": "Dave sagt es am Anfang: People often ask me about my job, so here is a normal day."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-start",
+              "question": "What time does Dave's shift start?",
+              "options": [
+                { "optionId": "o1", "text": "At 4:15" },
+                { "optionId": "o2", "text": "At 9:30" },
+                { "optionId": "o3", "text": "At 5:30" },
+                { "optionId": "o4", "text": "At 1:30" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "My shift starts at 5:30. His alarm goes off at 4:15, his break is at 9:30 and he finishes at 1:30.",
+                "fr": "My shift starts at 5:30. Son réveil sonne à 4:15, sa pause est à 9:30 et il finit à 1:30 (13 h 30).",
+                "de": "My shift starts at 5:30. Sein Wecker klingelt um 4:15, seine Pause ist um 9:30 und er hört um 1:30 (13:30 Uhr) auf."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-break",
+              "question": "What does Dave do in his break?",
+              "options": [
+                { "optionId": "o1", "text": "He eats breakfast in the staff room." },
+                { "optionId": "o2", "text": "He goes home and sleeps." },
+                { "optionId": "o3", "text": "He checks his bus." },
+                { "optionId": "o4", "text": "He has lunch with his passengers." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "I have my break at 9:30 and eat a big breakfast in the staff room. He checks his bus before his shift.",
+                "fr": "I have my break at 9:30 and eat a big breakfast in the staff room. Il vérifie son bus avant son service.",
+                "de": "I have my break at 9:30 and eat a big breakfast in the staff room. Seinen Bus prüft er vor der Schicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-like",
+              "question": "What does Dave like about his job?",
+              "options": [
+                { "optionId": "o1", "text": "Driving in heavy traffic" },
+                { "optionId": "o2", "text": "Having breakfast at home" },
+                { "optionId": "o3", "text": "Working in the afternoon" },
+                { "optionId": "o4", "text": "Talking to passengers he knows" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "I love chatting to my regular passengers: regular passengers often take his bus, so he knows them. He doesn't work in the afternoon after 1:30.",
+                "fr": "I love chatting to my regular passengers : ces passagers prennent souvent son bus, donc il les connaît. Il ne travaille plus après 13 h 30.",
+                "de": "I love chatting to my regular passengers: Diese Fahrgäste nehmen oft seinen Bus, also kennt er sie. Nach 13:30 Uhr arbeitet er nicht mehr."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-dislike",
+              "statement": "Dave hates waiting in traffic.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: I can't stand sitting in a long queue of cars. Can't stand means hate.",
+                "fr": "Vrai : I can't stand sitting in a long queue of cars. Can't stand veut dire détester.",
+                "de": "Richtig: I can't stand sitting in a long queue of cars. Can't stand bedeutet hassen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens in Dave's day? Put it in order, from first to last.",
+            "fr": "Que se passe-t-il dans la journée de Dave ? Remets dans l’ordre, du premier au dernier.",
+            "de": "Was passiert an Daves Tag? Bring es in die Reihenfolge, vom Ersten bis zum Letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "The bus is full of schoolchildren." },
+                { "pieceId": "p5", "text": "Dave finishes work." },
+                { "pieceId": "p1", "text": "Dave has tea with the other drivers." },
+                { "pieceId": "p4", "text": "Dave eats a big breakfast." },
+                { "pieceId": "p2", "text": "Nurses and cleaners get on the bus." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Tea comes before the shift (Before that…), then the first passengers, the schoolchildren at 8 o'clock, breakfast at 9:30 and the end of work at 1:30.",
+                "fr": "Le thé vient avant le service (Before that…), puis les premiers passagers, les écoliers à 8 h, le petit-déjeuner à 9 h 30 et la fin du travail à 13 h 30.",
+                "de": "Der Tee kommt vor der Schicht (Before that…), dann die ersten Fahrgäste, die Schulkinder um 8 Uhr, das Frühstück um 9:30 Uhr und der Feierabend um 13:30 Uhr."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 145,
+          "timeLimitS": 220,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-start",
+              "question": "When does Maria start work?",
+              "options": [
+                { "optionId": "o1", "text": "At 7 in the morning" },
+                { "optionId": "o2", "text": "At 3 in the morning" },
+                { "optionId": "o3", "text": "At 11 in the morning" },
+                { "optionId": "o4", "text": "At 3 in the afternoon" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "I start work at 3 o'clock in the morning. The shop opens at 7, and she goes home at 11.",
+                "fr": "I start work at 3 o'clock in the morning. La boutique ouvre à 7 h, et elle rentre chez elle à 11 h.",
+                "de": "I start work at 3 o'clock in the morning. Der Laden öffnet um 7 Uhr, und um 11 Uhr geht sie nach Hause."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-first",
+              "question": "What does Maria make first?",
+              "options": [
+                { "optionId": "o1", "text": "Cakes" },
+                { "optionId": "o2", "text": "Sandwiches" },
+                { "optionId": "o3", "text": "Coffee" },
+                { "optionId": "o4", "text": "Bread" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "First I make the bread, then the cakes.",
+                "fr": "First I make the bread, then the cakes : d’abord le pain, ensuite les gâteaux.",
+                "de": "First I make the bread, then the cakes: zuerst das Brot, dann die Kuchen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-shop",
+              "question": "Who serves the customers in the shop?",
+              "options": [
+                { "optionId": "o1", "text": "Maria's sister" },
+                { "optionId": "o2", "text": "Maria's mother" },
+                { "optionId": "o3", "text": "Maria's husband" },
+                { "optionId": "o4", "text": "Maria's daughter" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Maria writes: my sister serves the customers.",
+                "fr": "Maria écrit : my sister serves the customers. C’est donc sa sœur.",
+                "de": "Maria schreibt: my sister serves the customers. Es ist also ihre Schwester."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-home",
+              "statement": "Maria goes home before midday.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: I go home at 11. She starts at 3 in the morning, so this is 11 in the morning.",
+                "fr": "Vrai : I go home at 11. Elle commence à 3 h du matin, il s’agit donc de 11 h du matin.",
+                "de": "Richtig: I go home at 11. Sie beginnt um 3 Uhr morgens, also ist 11 Uhr vormittags gemeint."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-feelings",
+              "question": "What doesn't Maria like about her job?",
+              "options": [
+                { "optionId": "o1", "text": "The smell of the bread" },
+                { "optionId": "o2", "text": "Working with her sister" },
+                { "optionId": "o3", "text": "Getting up very early" },
+                { "optionId": "o4", "text": "Making cakes" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "I hate getting up so early. She loves the smell of warm bread, and she says nothing bad about her sister or the cakes.",
+                "fr": "I hate getting up so early. Elle adore l’odeur du pain chaud, et elle ne dit rien de négatif sur sa sœur ni sur les gâteaux.",
+                "de": "I hate getting up so early. Den Duft von warmem Brot liebt sie, und über ihre Schwester oder die Kuchen sagt sie nichts Schlechtes."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

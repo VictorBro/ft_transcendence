@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-health-tips",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire des conseils pour bien dormir",
+  "objective": {
+    "en": "Read a short article of tips for sleeping better and sort them into two columns: things to do and things to avoid.",
+    "fr": "Lire un court article de conseils pour mieux dormir et les classer en deux colonnes : à faire et à éviter.",
+    "de": "Einen kurzen Artikel mit Schlaftipps lesen und die Tipps in zwei Spalten ordnen: was man tun und was man vermeiden soll."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:22:38.492Z",
+    "inputHashes": {
+      "outline": "fd8f8f09ed7a3de573e144e97671206db1ca84ff524fe4d796b3220892351552",
+      "brief": "5ff74df6287f0edeec8923b313cfd175ece0bfec33f104c75a4dca11b5a6ef2c"
+    }
+  },
+  "kind": "reading",
+  "theme": "health",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Mieux dormir : nos conseils",
+      "meta": ["Magazine Santé et Forme", "Par Claire Morel"],
+      "paragraphs": [
+        "Vous êtes souvent fatigué le matin ? Vous mettez longtemps à vous endormir ? Voici des conseils simples pour passer de bonnes nuits.",
+        "D’abord, couchez-vous à heure fixe, même le week-end. Votre corps aime les habitudes.",
+        "L’après-midi, évitez le café : il peut vous empêcher de dormir le soir. Buvez plutôt une tisane.",
+        "Le soir, mangez léger. Ne faites pas de sport juste avant d’aller au lit : bougez plutôt le matin.",
+        "Une heure avant de dormir, éteignez les écrans. Leur lumière réveille le cerveau. Lisez un livre ou écoutez de la musique douce.",
+        "Enfin, dormez dans une chambre calme, sombre et fraîche : 18 degrés, c’est parfait."
+      ],
+      "highlights": [
+        { "keywordId": "s-endormir", "text": "vous endormir" },
+        { "keywordId": "a-heure-fixe", "text": "à heure fixe" },
+        { "keywordId": "eviter", "text": "évitez" },
+        { "keywordId": "une-tisane", "text": "une tisane" },
+        { "keywordId": "eteindre", "text": "éteignez" },
+        { "keywordId": "un-ecran", "text": "écrans" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "En forme au bureau",
+      "meta": ["Journal Bien vivre", "Par Hugo Lambert"],
+      "paragraphs": [
+        "Vous travaillez assis toute la journée ? Levez-vous toutes les heures et marchez cinq minutes.",
+        "À midi, ne mangez pas devant votre écran : sortez avec un collègue. Évitez les boissons sucrées et buvez de l’eau.",
+        "Enfin, ne prenez pas l’ascenseur : montez par l’escalier !"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "s-endormir",
+                "a-heure-fixe",
+                "eviter",
+                "une-tisane",
+                "eteindre",
+                "un-ecran"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "s-endormir",
+                "a-heure-fixe",
+                "eviter",
+                "une-tisane",
+                "eteindre",
+                "un-ecran"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 100,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 80
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi Claire Morel écrit-elle cet article ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour présenter un médicament contre la fatigue" },
+                { "optionId": "o2", "text": "Pour aider les lecteurs à passer de bonnes nuits" },
+                { "optionId": "o3", "text": "Pour raconter une mauvaise nuit à l’hôtel" },
+                { "optionId": "o4", "text": "Pour vendre un nouveau lit" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says nos conseils, and the first paragraph promises tips pour passer de bonnes nuits.",
+                "fr": "Le titre dit nos conseils, et le premier paragraphe annonce des conseils pour passer de bonnes nuits.",
+                "de": "Im Titel steht nos conseils, und der erste Absatz kündigt Tipps an, pour passer de bonnes nuits."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and sort the tips: to do or to avoid?",
+            "fr": "Lis le document attentivement et classe les conseils : à faire ou à éviter ?",
+            "de": "Lies das Dokument genau und ordne die Tipps: tun oder vermeiden?"
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bedtime",
+              "question": "Selon l’article, quand faut-il se coucher le week-end ?",
+              "options": [
+                { "optionId": "o1", "text": "Plus tard que les autres jours" },
+                { "optionId": "o2", "text": "Plus tôt que les autres jours" },
+                { "optionId": "o3", "text": "À la même heure que les autres jours" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Couchez-vous à heure fixe, même le week-end: the time does not change, even at the weekend.",
+                "fr": "Couchez-vous à heure fixe, même le week-end : l’heure ne change pas, même le samedi et le dimanche.",
+                "de": "Couchez-vous à heure fixe, même le week-end: Die Uhrzeit bleibt gleich, auch am Wochenende."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-tisane",
+              "statement": "L’article conseille de boire une tisane à la place du café.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: évitez le café, then buvez plutôt une tisane. Plutôt introduces the better choice.",
+                "fr": "Vrai : évitez le café, puis buvez plutôt une tisane. Plutôt annonce le meilleur choix.",
+                "de": "Richtig: évitez le café, dann buvez plutôt une tisane. Plutôt (lieber) nennt die bessere Wahl."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-avoid",
+              "question": "Quelle liste va dans la colonne « à éviter » ?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "le café l’après-midi, les écrans juste avant de dormir"
+                },
+                { "optionId": "o2", "text": "les écrans juste avant de dormir, un livre le soir" },
+                { "optionId": "o3", "text": "le café l’après-midi, la tisane" },
+                { "optionId": "o4", "text": "le sport le matin, une chambre fraîche" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Évitez le café and éteignez les écrans: both are things to avoid. A book, herbal tea, sport in the morning and a cool bedroom are good ideas.",
+                "fr": "Évitez le café et éteignez les écrans : ces deux choses sont à éviter. Le livre, la tisane, le sport le matin et la chambre fraîche sont de bonnes idées.",
+                "de": "Évitez le café und éteignez les écrans: Beides soll man vermeiden. Ein Buch, Kräutertee, Sport am Morgen und ein kühles Schlafzimmer sind gute Ideen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-do",
+              "question": "Quelle liste va dans la colonne « à faire » ?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "dormir dans une chambre sombre, faire du sport juste avant d’aller au lit"
+                },
+                { "optionId": "o2", "text": "manger léger le soir, boire du café l’après-midi" },
+                { "optionId": "o3", "text": "lire un livre, se coucher plus tard le week-end" },
+                { "optionId": "o4", "text": "manger léger le soir, écouter de la musique douce" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Mangez léger and écoutez de la musique douce are both advice to follow. Each of the other lists contains one thing to avoid.",
+                "fr": "Mangez léger et écoutez de la musique douce sont deux conseils à suivre. Chaque autre liste contient une chose à éviter.",
+                "de": "Mangez léger und écoutez de la musique douce sind beides Tipps zum Befolgen. Jede andere Liste enthält etwas, was man vermeiden soll."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the tips in the order the article gives them.",
+            "fr": "Remets les conseils dans l’ordre de l’article.",
+            "de": "Bring die Tipps in die Reihenfolge des Artikels."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "À éviter : regarder un écran juste avant de dormir" },
+                { "pieceId": "p1", "text": "À faire : se coucher à heure fixe" },
+                { "pieceId": "p5", "text": "À faire : dormir dans une chambre fraîche" },
+                { "pieceId": "p3", "text": "À faire : manger léger le soir" },
+                { "pieceId": "p2", "text": "À éviter : boire du café l’après-midi" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "D’abord introduces the first tip (a set time) and enfin the last one (the bedroom). In between come coffee in the afternoon, the evening meal, then screens an hour before sleeping.",
+                "fr": "D’abord annonce le premier conseil (l’heure fixe) et enfin le dernier (la chambre). Entre les deux : le café l’après-midi, le repas du soir, puis les écrans une heure avant de dormir.",
+                "de": "D’abord leitet den ersten Tipp ein (feste Uhrzeit) und enfin den letzten (das Schlafzimmer). Dazwischen: der Kaffee am Nachmittag, das Abendessen, dann die Bildschirme eine Stunde vor dem Schlafen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 135,
+          "timeLimitS": 205,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-readers",
+              "question": "À qui l’article donne-t-il des conseils ?",
+              "options": [
+                { "optionId": "o1", "text": "À des personnes qui cherchent un emploi" },
+                { "optionId": "o2", "text": "À des sportifs professionnels" },
+                { "optionId": "o3", "text": "À des personnes qui travaillent assises" },
+                { "optionId": "o4", "text": "À des personnes qui dorment mal" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The title is En forme au bureau, and the text begins: Vous travaillez assis toute la journée ?",
+                "fr": "Le titre est En forme au bureau, et le texte commence par : Vous travaillez assis toute la journée ?",
+                "de": "Der Titel ist En forme au bureau, und der Text beginnt mit: Vous travaillez assis toute la journée ?"
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-hour",
+              "question": "Que faut-il faire toutes les heures ?",
+              "options": [
+                { "optionId": "o1", "text": "Se lever et marcher un peu" },
+                { "optionId": "o2", "text": "Sortir avec un collègue" },
+                { "optionId": "o3", "text": "Éteindre son écran" },
+                { "optionId": "o4", "text": "Manger quelque chose" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Levez-vous toutes les heures et marchez cinq minutes. Going out with a colleague is the tip for midday.",
+                "fr": "Levez-vous toutes les heures et marchez cinq minutes. Sortir avec un collègue, c’est le conseil pour midi.",
+                "de": "Levez-vous toutes les heures et marchez cinq minutes. Mit einem Kollegen rausgehen ist der Tipp für die Mittagszeit."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-lunch",
+              "statement": "L’auteur conseille de déjeuner devant son ordinateur.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: ne mangez pas devant votre écran. It is better to go out.",
+                "fr": "Faux : ne mangez pas devant votre écran. Il vaut mieux sortir.",
+                "de": "Falsch: ne mangez pas devant votre écran. Es ist besser, rauszugehen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-avoid",
+              "question": "Qu’est-ce qu’il faut éviter au bureau, selon l’article ?",
+              "options": [
+                { "optionId": "o1", "text": "L’eau et l’ascenseur" },
+                { "optionId": "o2", "text": "Les boissons sucrées et l’ascenseur" },
+                { "optionId": "o3", "text": "Les boissons sucrées et l’escalier" },
+                { "optionId": "o4", "text": "Les sorties à midi et l’escalier" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Évitez les boissons sucrées and ne prenez pas l’ascenseur. Water, the stairs and going out at midday are things to do.",
+                "fr": "Évitez les boissons sucrées et ne prenez pas l’ascenseur. L’eau, l’escalier et la sortie à midi sont à faire.",
+                "de": "Évitez les boissons sucrées und ne prenez pas l’ascenseur. Wasser, die Treppe und mittags rausgehen gehören zu den Dingen, die man tun soll."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-stairs",
+              "statement": "Pour l’auteur, il vaut mieux monter à pied.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: montez par l’escalier means take the stairs, so you go up on foot.",
+                "fr": "Vrai : montez par l’escalier veut dire monter à pied, sans l’ascenseur.",
+                "de": "Richtig: montez par l’escalier heißt, die Treppe zu nehmen, also zu Fuß hochzugehen."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

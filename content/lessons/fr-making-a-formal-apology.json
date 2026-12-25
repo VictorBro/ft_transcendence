@@ -1,0 +1,1534 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-making-a-formal-apology",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Au nom de toute l’entreprise : présenter des excuses officielles",
+  "objective": {
+    "en": "Apologise on behalf of a company, accept responsibility for a mistake and offer the customer compensation.",
+    "fr": "Présenter des excuses au nom d’une entreprise, assumer une erreur et proposer une réparation au client.",
+    "de": "Sich im Namen eines Unternehmens entschuldigen, die Verantwortung für einen Fehler übernehmen und eine Entschädigung anbieten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:19:53.673Z",
+    "inputHashes": {
+      "outline": "2a2968959cecd11406714b509a0de0b0584a381a3c11d81ac32a42ad03272bf7",
+      "brief": "2fe8efa377ed99801e45fd73a6ed198f5e2cf2e79b20782eccdfc33fdd19d729"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["desagrement", "prejudice", "geste-commercial", "defaillance", "avoir-note"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "nous-vous-prions",
+                "nous-est-imputable",
+                "en-dedommagement",
+                "nous-assumons",
+                "nous-regrettons",
+                "nous-nous-engageons"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "responsable",
+                  "text": "Bonjour, Monsieur Ferrand. Je suis la responsable du service clients et je vous appelle au sujet de votre cuisine.",
+                  "translation": {
+                    "en": "Good morning, Mr Ferrand. I am the customer service manager and I am calling about your kitchen.",
+                    "de": "Guten Tag, Herr Ferrand. Ich bin die Leiterin des Kundenservice und rufe Sie wegen Ihrer Küche an."
+                  },
+                  "note": {
+                    "en": "She gives her position, then the reason for her call.",
+                    "fr": "Elle donne sa fonction, puis la raison de son appel.",
+                    "de": "Sie nennt ihre Funktion und dann den Grund ihres Anrufs."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "client",
+                  "text": "Enfin ! Je l’attends depuis trois semaines et personne ne m’a prévenu.",
+                  "translation": {
+                    "en": "At last! I have been waiting for it for three weeks and nobody let me know.",
+                    "de": "Endlich! Ich warte seit drei Wochen darauf, und niemand hat mir Bescheid gesagt."
+                  },
+                  "note": {
+                    "en": "Enfin ! shows his impatience here.",
+                    "fr": "Enfin ! montre ici son impatience.",
+                    "de": "Enfin ! zeigt hier seine Ungeduld."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "responsable",
+                  "text": "Nous vous prions de bien vouloir nous excuser pour ce long silence.",
+                  "translation": {
+                    "en": "We kindly ask you to excuse us for this long silence.",
+                    "de": "Wir bitten Sie höflich, dieses lange Schweigen zu entschuldigen."
+                  },
+                  "note": {
+                    "en": "She says nous, not je: she speaks for the company.",
+                    "fr": "Elle dit nous et non je : elle parle au nom de l’entreprise.",
+                    "de": "Sie sagt nous und nicht je: Sie spricht für das Unternehmen."
+                  },
+                  "expressionIds": ["nous-vous-prions"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "client",
+                  "text": "Et bien sûr, c’est la faute du transporteur ?",
+                  "translation": {
+                    "en": "And of course, it’s the carrier’s fault?",
+                    "de": "Und natürlich ist die Spedition schuld?"
+                  },
+                  "note": {
+                    "en": "Bien sûr is ironic: he expects an excuse.",
+                    "fr": "Bien sûr est ironique : il s’attend à une excuse facile.",
+                    "de": "Bien sûr ist ironisch: Er rechnet mit einer Ausrede."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "responsable",
+                  "text": "Non, monsieur. Ce retard nous est imputable : une défaillance de notre logiciel a bloqué votre commande.",
+                  "translation": {
+                    "en": "No, sir. This delay is attributable to us: a failure in our software blocked your order.",
+                    "de": "Nein. Diese Verspätung ist uns zuzuschreiben: Ein Ausfall unserer Software hat Ihre Bestellung blockiert."
+                  },
+                  "note": {
+                    "en": "She admits the fault first, then explains the cause.",
+                    "fr": "Elle reconnaît d’abord la faute, puis elle explique la cause.",
+                    "de": "Sie gibt zuerst den Fehler zu und erklärt dann die Ursache."
+                  },
+                  "expressionIds": ["nous-est-imputable"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "client",
+                  "text": "Au moins, vous êtes franche. Mais j’ai perdu deux jours de congé !",
+                  "translation": {
+                    "en": "At least you are being frank. But I lost two days’ leave!",
+                    "de": "Wenigstens sind Sie ehrlich. Aber ich habe zwei Urlaubstage verloren!"
+                  },
+                  "note": {
+                    "en": "Franche is the feminine of franc.",
+                    "fr": "Franche est le féminin de franc.",
+                    "de": "Franche ist die weibliche Form von franc."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "responsable",
+                  "text": "Nous assumons l’entière responsabilité de cette panne et nous regrettons vivement les désagréments que vous avez subis.",
+                  "translation": {
+                    "en": "We take full responsibility for this breakdown and we deeply regret the inconvenience you have suffered.",
+                    "de": "Wir übernehmen die volle Verantwortung für diese Panne und bedauern zutiefst die Unannehmlichkeiten, die Sie hatten."
+                  },
+                  "note": {
+                    "en": "Responsibility and regret go well together in a formal apology.",
+                    "fr": "La responsabilité et le regret vont bien ensemble dans des excuses formelles.",
+                    "de": "Verantwortung und Bedauern passen in einer förmlichen Entschuldigung gut zusammen."
+                  },
+                  "expressionIds": ["nous-assumons", "nous-regrettons"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "client",
+                  "text": "Vos regrets ne me rendront pas mes congés. Que proposez-vous ?",
+                  "translation": {
+                    "en": "Your regrets won’t give me my days off back. What do you suggest?",
+                    "de": "Ihr Bedauern gibt mir meine Urlaubstage nicht zurück. Was schlagen Sie vor?"
+                  },
+                  "note": {
+                    "en": "He now asks for something concrete.",
+                    "fr": "Il demande maintenant quelque chose de concret.",
+                    "de": "Er verlangt nun etwas Konkretes."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "responsable",
+                  "text": "En dédommagement, nous vous remboursons la livraison et nous vous accordons un avoir de deux cents euros.",
+                  "translation": {
+                    "en": "By way of compensation, we are refunding the delivery and giving you a credit note for two hundred euros.",
+                    "de": "Als Entschädigung erstatten wir Ihnen die Lieferung und geben Ihnen eine Gutschrift über zweihundert Euro."
+                  },
+                  "note": {
+                    "en": "En dédommagement introduces the offer.",
+                    "fr": "En dédommagement introduit la proposition.",
+                    "de": "En dédommagement leitet das Angebot ein."
+                  },
+                  "expressionIds": ["en-dedommagement"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "client",
+                  "text": "C’est un geste commercial correct. Et quand serai-je livré ?",
+                  "translation": {
+                    "en": "That is a decent goodwill gesture. And when will I get my delivery?",
+                    "de": "Das ist eine anständige Kulanzleistung. Und wann werde ich beliefert?"
+                  },
+                  "note": {
+                    "en": "Correct means decent or acceptable here.",
+                    "fr": "Correct veut dire ici acceptable.",
+                    "de": "Correct bedeutet hier anständig, annehmbar."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "responsable",
+                  "text": "Nous nous engageons à vous livrer jeudi, avant midi.",
+                  "translation": {
+                    "en": "We undertake to deliver to you on Thursday, before noon.",
+                    "de": "Wir verpflichten uns, Sie am Donnerstag vor zwölf Uhr zu beliefern."
+                  },
+                  "note": {
+                    "en": "A precise day and time make the promise credible.",
+                    "fr": "Un jour et une heure précis rendent la promesse crédible.",
+                    "de": "Ein genauer Tag und eine genaue Uhrzeit machen das Versprechen glaubwürdig."
+                  },
+                  "expressionIds": ["nous-nous-engageons"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "client",
+                  "text": "Très bien, je prends note de votre engagement. À jeudi.",
+                  "translation": {
+                    "en": "Very well, I note your commitment. See you on Thursday.",
+                    "de": "Gut, ich nehme Ihre Zusage zur Kenntnis. Bis Donnerstag."
+                  },
+                  "note": {
+                    "en": "Je prends note de is polite but still a little cold.",
+                    "fr": "Je prends note de est poli, mais encore un peu froid.",
+                    "de": "Je prends note de ist höflich, aber noch etwas kühl."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "nous-vous-prions",
+                  "answerExplanation": {
+                    "en": "Prier de means to ask formally; bien vouloir makes the request more polite.",
+                    "fr": "Prier de veut dire demander formellement ; bien vouloir rend la demande plus polie.",
+                    "de": "Prier de bedeutet förmlich bitten; bien vouloir macht die Bitte höflicher."
+                  }
+                },
+                {
+                  "id": "nous-est-imputable",
+                  "answerExplanation": {
+                    "en": "Imputable à quelqu’un: that can be blamed on someone.",
+                    "fr": "Imputable à quelqu’un : dont quelqu’un est responsable.",
+                    "de": "Imputable à quelqu’un: jemandem zuzuschreiben."
+                  }
+                },
+                {
+                  "id": "en-dedommagement",
+                  "answerExplanation": {
+                    "en": "Dédommager means to compensate; en dédommagement introduces the offer.",
+                    "fr": "Dédommager veut dire compenser un tort ; en dédommagement introduit la proposition.",
+                    "de": "Dédommager bedeutet entschädigen; en dédommagement leitet das Angebot ein."
+                  }
+                },
+                {
+                  "id": "nous-assumons",
+                  "answerExplanation": {
+                    "en": "Assumer means to accept responsibility; entière means full.",
+                    "fr": "Assumer veut dire accepter la responsabilité ; entière veut dire totale.",
+                    "de": "Assumer bedeutet Verantwortung übernehmen; entière bedeutet voll."
+                  }
+                },
+                {
+                  "id": "nous-regrettons",
+                  "answerExplanation": {
+                    "en": "Vivement strengthens regretter in a formal style.",
+                    "fr": "Vivement renforce regretter dans un style formel.",
+                    "de": "Vivement verstärkt regretter in förmlichem Stil."
+                  }
+                },
+                {
+                  "id": "nous-nous-engageons",
+                  "answerExplanation": {
+                    "en": "S’engager à + infinitive: to promise firmly to do something.",
+                    "fr": "S’engager à + infinitif : promettre fermement de faire quelque chose.",
+                    "de": "S’engager à + Infinitiv: fest versprechen, etwas zu tun."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "desagrement",
+                  "answerExplanation": {
+                    "en": "Un désagrément is an annoyance caused to someone.",
+                    "fr": "Un désagrément est une gêne causée à quelqu’un.",
+                    "de": "Un désagrément ist eine Störung, die man jemandem verursacht."
+                  }
+                },
+                {
+                  "id": "prejudice",
+                  "answerExplanation": {
+                    "en": "Un préjudice is harm someone suffers, not a prejudice (un préjugé).",
+                    "fr": "Un préjudice est un tort subi, à ne pas confondre avec un préjugé.",
+                    "de": "Un préjudice ist ein erlittener Schaden, kein Vorurteil (un préjugé)."
+                  }
+                },
+                {
+                  "id": "geste-commercial",
+                  "answerExplanation": {
+                    "en": "Un geste commercial is a favour granted to a customer.",
+                    "fr": "Un geste commercial est une faveur accordée à un client.",
+                    "de": "Un geste commercial ist ein Entgegenkommen gegenüber einem Kunden."
+                  }
+                },
+                {
+                  "id": "defaillance",
+                  "answerExplanation": {
+                    "en": "Une défaillance is when a system or a service stops working properly.",
+                    "fr": "Il y a une défaillance quand un système ou un service ne fonctionne plus correctement.",
+                    "de": "Une défaillance liegt vor, wenn ein System oder ein Dienst nicht mehr richtig funktioniert."
+                  }
+                },
+                {
+                  "id": "avoir-note",
+                  "answerExplanation": {
+                    "en": "Un avoir is a sum you can spend on a later purchase.",
+                    "fr": "Un avoir est une somme à utiliser pour un autre achat.",
+                    "de": "Un avoir ist ein Betrag, den man bei einem späteren Kauf einlöst."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["desagrement", "prejudice", "geste-commercial", "defaillance", "avoir-note"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "nous-vous-prions",
+              "context": {
+                "roleId": "client",
+                "text": "Votre livreur ne s’est jamais présenté chez moi !"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "pour ce rendez-vous manqué.",
+              "choiceExpressionIds": [
+                "nous-nous-engageons",
+                "nous-vous-prions",
+                "en-dedommagement",
+                "nous-assumons"
+              ],
+              "answerExplanation": {
+                "en": "Excuser quelqu’un pour + noun: here only the apology can be followed by pour.",
+                "fr": "Excuser quelqu’un pour + nom : ici, seules les excuses peuvent être suivies de pour.",
+                "de": "Excuser quelqu’un pour + Nomen: Hier kann nur nach der Entschuldigung pour stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "nous-est-imputable",
+              "context": {
+                "roleId": "client",
+                "text": "Mon colis est en retard : c’est la faute du transporteur, je suppose ?"
+              },
+              "roleId": "responsable",
+              "before": "Non, monsieur.",
+              "after": ": nous l’avons expédié trop tard.",
+              "choiceExpressionIds": [
+                "nous-regrettons",
+                "nous-nous-engageons",
+                "en-dedommagement",
+                "nous-est-imputable"
+              ],
+              "answerExplanation": {
+                "en": "She clears the carrier and admits that the delay is the company’s fault.",
+                "fr": "Elle met le transporteur hors de cause et reconnaît que le retard vient de l’entreprise.",
+                "de": "Sie entlastet die Spedition und gibt zu, dass das Unternehmen die Verspätung verursacht hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "en-dedommagement",
+              "context": {
+                "roleId": "client",
+                "text": "Et qu’allez-vous faire pour réparer ce tort ?"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": ", nous vous offrons un an de garantie supplémentaire.",
+              "choiceExpressionIds": [
+                "en-dedommagement",
+                "nous-assumons",
+                "nous-regrettons",
+                "nous-nous-engageons"
+              ],
+              "answerExplanation": {
+                "en": "The sentence offers something to make up for the harm; the other three need a complement.",
+                "fr": "La phrase propose une réparation ; les trois autres expressions demandent un complément.",
+                "de": "Der Satz bietet eine Wiedergutmachung an; die drei anderen Ausdrücke brauchen eine Ergänzung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "nous-assumons",
+              "context": {
+                "roleId": "client",
+                "text": "Vos déménageurs ont rayé mon parquet ! Qui est responsable ?"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "ces dégâts.",
+              "choiceExpressionIds": [
+                "nous-vous-prions",
+                "nous-nous-engageons",
+                "nous-assumons",
+                "en-dedommagement"
+              ],
+              "answerExplanation": {
+                "en": "He asks who is responsible: assumer la responsabilité de + noun.",
+                "fr": "Il demande qui est responsable : assumer la responsabilité de + nom.",
+                "de": "Er fragt, wer verantwortlich ist: assumer la responsabilité de + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nous-regrettons",
+              "context": {
+                "roleId": "client",
+                "text": "Le vélo n’est pas arrivé pour l’anniversaire de ma fille. Elle a pleuré."
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "cette déception.",
+              "choiceExpressionIds": [
+                "nous-nous-engageons",
+                "nous-regrettons",
+                "nous-vous-prions",
+                "en-dedommagement"
+              ],
+              "answerExplanation": {
+                "en": "Regretter takes a noun directly, without a preposition.",
+                "fr": "Regretter est suivi directement d’un nom, sans préposition.",
+                "de": "Nach regretter steht das Nomen direkt, ohne Präposition."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "nous-nous-engageons",
+              "context": {
+                "roleId": "client",
+                "text": "Et si la nouvelle table arrive cassée, elle aussi ?"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "la remplacer dans les quarante-huit heures.",
+              "choiceExpressionIds": [
+                "en-dedommagement",
+                "nous-vous-prions",
+                "nous-regrettons",
+                "nous-nous-engageons"
+              ],
+              "answerExplanation": {
+                "en": "She makes a promise: s’engager à + infinitive (remplacer).",
+                "fr": "Elle fait une promesse : s’engager à + infinitif (remplacer).",
+                "de": "Sie gibt ein Versprechen: s’engager à + Infinitiv (remplacer)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "nous-vous-prions",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "vous prions" },
+                { "tokenId": "t3", "text": "de bien vouloir" },
+                { "tokenId": "t4", "text": "nous excuser" },
+                { "tokenId": "t5", "text": "pour cet oubli." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Prier quelqu’un de + infinitive, then pour + the fault.",
+                "fr": "Prier quelqu’un de + infinitif, puis pour + la faute.",
+                "de": "Prier quelqu’un de + Infinitiv, dann pour + der Fehler."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "nous-est-imputable",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce retard" },
+                { "tokenId": "t2", "text": "nous est" },
+                { "tokenId": "t3", "text": "imputable," },
+                { "tokenId": "t4", "text": "car nous avons" },
+                { "tokenId": "t5", "text": "mal préparé" },
+                { "tokenId": "t6", "text": "l’envoi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Nous stands before est; the cause follows with car.",
+                "fr": "Nous se place devant est ; la cause suit avec car.",
+                "de": "Nous steht vor est; die Ursache folgt mit car."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "en-dedommagement",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "En dédommagement," },
+                { "tokenId": "t2", "text": "nous" },
+                { "tokenId": "t3", "text": "vous accordons" },
+                { "tokenId": "t4", "text": "une remise" },
+                { "tokenId": "t5", "text": "de dix pour cent." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "En dédommagement opens the sentence, then comes the offer.",
+                "fr": "En dédommagement ouvre la phrase, puis vient la proposition.",
+                "de": "En dédommagement steht am Satzanfang, dann folgt das Angebot."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "nous-assumons",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "assumons" },
+                { "tokenId": "t3", "text": "l’entière" },
+                { "tokenId": "t4", "text": "responsabilité" },
+                { "tokenId": "t5", "text": "de ce malentendu." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In this expression entière stands before responsabilité.",
+                "fr": "Dans cette expression, entière se place devant responsabilité.",
+                "de": "In diesem Ausdruck steht entière vor responsabilité."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "nous-regrettons",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous regrettons" },
+                { "tokenId": "t2", "text": "vivement" },
+                { "tokenId": "t3", "text": "de ne pas" },
+                { "tokenId": "t4", "text": "vous avoir" },
+                { "tokenId": "t5", "text": "prévenu plus tôt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Regretter de + past infinitive: ne pas stands before vous avoir prévenu.",
+                "fr": "Regretter de + infinitif passé : ne pas se place devant vous avoir prévenu.",
+                "de": "Regretter de + Infinitiv der Vergangenheit: ne pas steht vor vous avoir prévenu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "nous-nous-engageons",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous nous" },
+                { "tokenId": "t2", "text": "engageons" },
+                { "tokenId": "t3", "text": "à vous" },
+                { "tokenId": "t4", "text": "rappeler" },
+                { "tokenId": "t5", "text": "avant ce soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "S’engager à + infinitive; vous stands before rappeler.",
+                "fr": "S’engager à + infinitif ; vous se place devant rappeler.",
+                "de": "S’engager à + Infinitiv; vous steht vor rappeler."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "nous-vous-prions",
+              "context": { "roleId": "client", "text": "J’ai reçu trois fois la même facture !" },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Nous nous engageons à livrer le canapé lundi." },
+                { "optionId": "o2", "text": "Nous regrettons vivement la casse de votre miroir." },
+                {
+                  "optionId": "o3",
+                  "text": "Nous vous prions de bien vouloir nous excuser pour cette triple facturation."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Nous assumons l’entière responsabilité de ce retard de livraison."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The complaint is about an invoice sent three times: une triple facturation.",
+                "fr": "La réclamation porte sur une facture envoyée trois fois : une triple facturation.",
+                "de": "Es geht um eine dreimal verschickte Rechnung: une triple facturation."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "nous-est-imputable",
+              "context": {
+                "roleId": "client",
+                "text": "Pourquoi mon colis arrive-t-il si tard ? C’est à cause de la grève ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Non, monsieur. Ce retard nous est imputable : votre commande a été mal enregistrée."
+                },
+                { "optionId": "o2", "text": "Nous regrettons vivement cette erreur de couleur." },
+                { "optionId": "o3", "text": "En dédommagement, nous vous offrons un second vase." },
+                { "optionId": "o4", "text": "Nous nous engageons à corriger votre facture." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks why the parcel is late: she gives the cause and admits the fault.",
+                "fr": "Il demande la raison du retard : elle donne la cause et reconnaît la faute.",
+                "de": "Er fragt nach dem Grund der Verspätung: Sie nennt die Ursache und gibt den Fehler zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "en-dedommagement",
+              "context": {
+                "roleId": "client",
+                "text": "Des excuses, c’est bien. Mais quelle compensation m’offrez-vous ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nous vous prions de bien vouloir nous excuser pour ce malentendu."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Nous assumons l’entière responsabilité de cet incident."
+                },
+                { "optionId": "o3", "text": "Ce retard nous est imputable." },
+                {
+                  "optionId": "o4",
+                  "text": "En dédommagement, nous vous offrons un bon d’achat de cinquante euros."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He wants compensation, not another apology: she offers a voucher.",
+                "fr": "Il veut une compensation, pas d’autres excuses : elle offre un bon d’achat.",
+                "de": "Er will eine Entschädigung, keine weitere Entschuldigung: Sie bietet einen Einkaufsgutschein an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "nous-assumons",
+              "context": {
+                "roleId": "client",
+                "text": "Vous n’allez tout de même pas accuser votre sous-traitant ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Nous nous engageons à vous envoyer le catalogue." },
+                {
+                  "optionId": "o2",
+                  "text": "Non, nous assumons l’entière responsabilité de cet incident."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "En dédommagement, nous vous offrons le petit-déjeuner."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Nous regrettons vivement de ne pas avoir ce modèle en stock."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The question is who is to blame: the company accepts the responsibility itself.",
+                "fr": "La question est de savoir qui est en faute : l’entreprise assume elle-même la responsabilité.",
+                "de": "Es geht darum, wer schuld ist: Das Unternehmen übernimmt selbst die Verantwortung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "nous-regrettons",
+              "context": {
+                "roleId": "client",
+                "text": "À cause de cette panne, mon restaurant est resté fermé tout le week-end."
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nous vous prions de bien vouloir nous excuser pour cette erreur de taille."
+                },
+                { "optionId": "o2", "text": "Nous nous engageons à échanger ces chaussures." },
+                {
+                  "optionId": "o3",
+                  "text": "Nous regrettons vivement le préjudice que vous avez subi."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Ce retard nous est imputable : le colis est parti trop tard."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He lost a weekend’s business: that is un préjudice.",
+                "fr": "Il a perdu un week-end de travail : c’est un préjudice.",
+                "de": "Ihm ist das Geschäft eines ganzen Wochenendes entgangen: Das ist un préjudice."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "nous-nous-engageons",
+              "context": { "roleId": "client", "text": "Quand mon argent me sera-t-il rendu ?" },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nous assumons l’entière responsabilité de cette fuite d’eau."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Nous nous engageons à vous rembourser d’ici vendredi."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Ce retard nous est imputable : le camion est tombé en panne."
+                },
+                { "optionId": "o4", "text": "Nous regrettons vivement la qualité du repas." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for a date: she promises a refund by Friday.",
+                "fr": "Il demande une date : elle promet un remboursement d’ici vendredi.",
+                "de": "Er fragt nach einem Termin: Sie verspricht die Erstattung bis Freitag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-desagrement",
+              "wordId": "desagrement",
+              "prompt": { "en": "inconvenience (désag…)", "de": "Unannehmlichkeit (désag…)" },
+              "accepted": { "answers": ["un désagrément"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un désagrément.",
+                "fr": "Nom masculin : un désagrément.",
+                "de": "Maskulines Nomen: un désagrément."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-prejudice",
+              "wordId": "prejudice",
+              "prompt": {
+                "en": "harm that someone suffers (préj…)",
+                "de": "Schaden, den jemand erleidet (préj…)"
+              },
+              "accepted": { "answers": ["un préjudice"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un préjudice. Un préjugé is a prejudice.",
+                "fr": "Nom masculin : un préjudice. Un préjugé est une opinion toute faite.",
+                "de": "Maskulines Nomen: un préjudice. Un préjugé ist ein Vorurteil."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-geste-commercial",
+              "wordId": "geste-commercial",
+              "prompt": {
+                "en": "goodwill gesture from a company (g… c…)",
+                "de": "Kulanzleistung (g… c…)"
+              },
+              "accepted": { "answers": ["un geste commercial"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un geste commercial.",
+                "fr": "Nom masculin : un geste commercial.",
+                "de": "Maskulines Nomen: un geste commercial."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-defaillance",
+              "wordId": "defaillance",
+              "prompt": {
+                "en": "failure of a system (défail…)",
+                "de": "Ausfall eines Systems (défail…)"
+              },
+              "accepted": { "answers": ["une défaillance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une défaillance.",
+                "fr": "Nom féminin : une défaillance.",
+                "de": "Feminines Nomen: une défaillance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-avoir",
+              "wordId": "avoir-note",
+              "prompt": {
+                "en": "credit note from a shop (a…)",
+                "de": "Gutschrift eines Geschäfts (a…)"
+              },
+              "accepted": { "answers": ["un avoir"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un avoir, like the verb avoir.",
+                "fr": "Nom masculin : un avoir, comme le verbe avoir.",
+                "de": "Maskulines Nomen: un avoir, wie das Verb avoir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "nous-vous-prions",
+              "context": {
+                "roleId": "client",
+                "text": "Je suis resté une heure au téléphone avant de vous parler !"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "vous prions" },
+                { "tokenId": "t3", "text": "de bien vouloir" },
+                { "tokenId": "t4", "text": "nous excuser pour cette attente." },
+                { "tokenId": "t5", "text": "à bien vouloir" },
+                { "tokenId": "t6", "text": "vous excuser pour cette attente." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Prier quelqu’un takes de here, and the customer excuses the company: nous excuser.",
+                "fr": "Prier quelqu’un se construit ici avec de, et c’est le client qui excuse l’entreprise : nous excuser.",
+                "de": "Nach prier quelqu’un steht hier de, und der Kunde entschuldigt das Unternehmen: nous excuser."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "nous-assumons",
+              "context": {
+                "roleId": "client",
+                "text": "Vous m’avez débité deux fois ! À qui la faute ?"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "assumons" },
+                { "tokenId": "t3", "text": "l’entière" },
+                { "tokenId": "t4", "text": "responsabilité de cette erreur." },
+                { "tokenId": "t5", "text": "l’entier" },
+                { "tokenId": "t6", "text": "responsabilité à cette erreur." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Responsabilité is feminine (entière) and is followed by de.",
+                "fr": "Responsabilité est féminin (entière) et se construit avec de.",
+                "de": "Responsabilité ist feminin (entière), danach steht de."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "nous-nous-engageons",
+              "context": {
+                "roleId": "client",
+                "text": "Qu’est-ce qui me garantit que cette erreur ne se reproduira pas ?"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "nous engageons" },
+                { "tokenId": "t3", "text": "à" },
+                { "tokenId": "t4", "text": "contrôler chaque envoi." },
+                { "tokenId": "t5", "text": "de" },
+                { "tokenId": "t6", "text": "engageons" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The verb is reflexive and takes à: nous nous engageons à + infinitive.",
+                "fr": "Le verbe est pronominal et se construit avec à : nous nous engageons à + infinitif.",
+                "de": "Das Verb ist reflexiv und steht mit à: nous nous engageons à + Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "nous-regrettons",
+              "context": {
+                "roleId": "client",
+                "text": "Sans ce matériel, j’ai dû arrêter mon chantier !"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "regrettons vivement" },
+                { "tokenId": "t3", "text": "que ce retard" },
+                { "tokenId": "t4", "text": "vous ait" },
+                { "tokenId": "t5", "text": "mis en difficulté." },
+                { "tokenId": "t6", "text": "vous a" },
+                { "tokenId": "t7", "text": "dont ce retard" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Regretter que takes the subjunctive: que ce retard vous ait mis.",
+                "fr": "Regretter que demande le subjonctif : que ce retard vous ait mis.",
+                "de": "Nach regretter que steht der Subjonctif: que ce retard vous ait mis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "client",
+                  "before": "Bonjour, madame. Ma ligne Internet devait être installée il y a un mois !",
+                  "translation": {
+                    "en": "Good morning, madam. My internet line was supposed to be installed a month ago!",
+                    "de": "Guten Tag. Mein Internetanschluss sollte vor einem Monat eingerichtet werden!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "responsable",
+                  "before": "Bonjour, monsieur.",
+                  "translation": {
+                    "en": "Good morning, sir. We kindly ask you to excuse us for this long delay.",
+                    "de": "Guten Tag. Wir bitten Sie höflich, uns für diese lange Verzögerung zu entschuldigen."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "nous-vous-prions",
+                    "accepted": { "answers": ["Nous vous prions de bien vouloir nous excuser"] },
+                    "answerExplanation": {
+                      "en": "The formal apology: Nous vous prions de bien vouloir nous excuser.",
+                      "fr": "Les excuses formelles : Nous vous prions de bien vouloir nous excuser.",
+                      "de": "Die förmliche Entschuldigung: Nous vous prions de bien vouloir nous excuser."
+                    }
+                  },
+                  "after": "pour ce long délai. (prier, bien vouloir, excuser)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "client",
+                  "before": "On m’a dit que c’était la faute du technicien.",
+                  "translation": {
+                    "en": "I was told it was the technician’s fault.",
+                    "de": "Man hat mir gesagt, der Techniker sei schuld."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "responsable",
+                  "before": "C’est inexact.",
+                  "translation": {
+                    "en": "That is not correct. This delay is attributable to us: we mislaid your file.",
+                    "de": "Das stimmt nicht. Diese Verspätung ist uns zuzuschreiben: Wir haben Ihre Unterlagen verlegt."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "nous-est-imputable",
+                    "accepted": {
+                      "answers": ["Ce retard nous est imputable", "Le retard nous est imputable"]
+                    },
+                    "answerExplanation": {
+                      "en": "She admits the fault: Ce retard nous est imputable.",
+                      "fr": "Elle reconnaît la faute : Ce retard nous est imputable.",
+                      "de": "Sie gibt den Fehler zu: Ce retard nous est imputable."
+                    }
+                  },
+                  "after": ": nous avons égaré votre dossier. (retard, imputable)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "client",
+                  "before": "Et vous allez rejeter la faute sur un employé ?",
+                  "translation": {
+                    "en": "And you are going to put the blame on an employee?",
+                    "de": "Und jetzt schieben Sie die Schuld auf einen Angestellten?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "responsable",
+                  "before": "Non, monsieur.",
+                  "translation": {
+                    "en": "No, sir. We take full responsibility for this negligence.",
+                    "de": "Nein. Wir übernehmen die volle Verantwortung für diese Nachlässigkeit."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "nous-assumons",
+                    "accepted": {
+                      "answers": [
+                        "Nous assumons l’entière responsabilité de",
+                        "Nous assumons la responsabilité entière de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She accepts the blame: Nous assumons l’entière responsabilité de + noun.",
+                      "fr": "Elle accepte la faute : Nous assumons l’entière responsabilité de + nom.",
+                      "de": "Sie übernimmt die Schuld: Nous assumons l’entière responsabilité de + Nomen."
+                    }
+                  },
+                  "after": "cette négligence. (assumer, entière)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "client",
+                  "before": "Soit. Mais j’ai dû payer un forfait mobile plus cher.",
+                  "translation": {
+                    "en": "Fair enough. But I had to pay for a more expensive mobile plan.",
+                    "de": "Na gut. Aber ich musste einen teureren Handytarif bezahlen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "responsable",
+                  "before": "",
+                  "translation": {
+                    "en": "By way of compensation, we are giving you two months’ free subscription.",
+                    "de": "Als Entschädigung schenken wir Ihnen zwei Monate Abonnement."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "en-dedommagement",
+                    "accepted": {
+                      "answers": [
+                        "En dédommagement",
+                        "À titre de dédommagement",
+                        "En guise de dédommagement",
+                        "Comme dédommagement"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "En dédommagement introduces what the company offers.",
+                      "fr": "En dédommagement introduit ce que l’entreprise propose.",
+                      "de": "En dédommagement leitet ein, was das Unternehmen anbietet."
+                    }
+                  },
+                  "after": ", nous vous offrons deux mois d’abonnement. (dédommagement)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "client",
+                  "before": "C’est un geste correct. Et l’installation, alors ?",
+                  "translation": {
+                    "en": "That is a decent gesture. And what about the installation?",
+                    "de": "Das ist ein anständiges Angebot. Und was ist mit der Installation?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "responsable",
+                  "before": "",
+                  "translation": {
+                    "en": "We undertake to carry it out on Tuesday morning.",
+                    "de": "Wir verpflichten uns, sie am Dienstagvormittag durchzuführen."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "nous-nous-engageons",
+                    "accepted": { "answers": ["Nous nous engageons à"] },
+                    "answerExplanation": {
+                      "en": "The firm promise: Nous nous engageons à + infinitive.",
+                      "fr": "La promesse ferme : Nous nous engageons à + infinitif.",
+                      "de": "Das feste Versprechen: Nous nous engageons à + Infinitiv."
+                    }
+                  },
+                  "after": "l’effectuer mardi matin. (nous, s’engager)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "client",
+                  "before": "Très bien, je compte sur vous.",
+                  "translation": {
+                    "en": "Very well, I am counting on you.",
+                    "de": "Gut, ich verlasse mich auf Sie."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "responsable",
+                  "before": "Merci de votre patience, monsieur. Au revoir.",
+                  "translation": {
+                    "en": "Thank you for your patience, sir. Goodbye.",
+                    "de": "Vielen Dank für Ihre Geduld. Auf Wiederhören."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

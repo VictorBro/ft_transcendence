@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-booking-a-doctors-appointment",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Prendre rendez-vous chez le médecin",
+  "objective": {
+    "en": "Book a doctor’s appointment by phone, say what is wrong, and accept the time offered or ask for an earlier or later one.",
+    "fr": "Prendre rendez-vous chez le médecin par téléphone, dire où on a mal, puis accepter, avancer ou reporter l’heure proposée.",
+    "de": "Telefonisch einen Arzttermin vereinbaren, sagen, was man hat, und die Uhrzeit annehmen oder nach einer früheren oder späteren fragen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:34:37.663Z",
+    "inputHashes": { "outline": "3bbc594e2ad842d51d0e4abe1bd41b8ff454af100d478f3bea23647cae4f6bcf" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A patient phones a doctor’s surgery; the secretary finds him an appointment.",
+    "fr": "Un patient téléphone au cabinet médical ; la secrétaire lui trouve un rendez-vous.",
+    "de": "Ein Patient ruft in einer Arztpraxis an; die Sekretärin findet einen Termin für ihn."
+  },
+  "coverageNotes": {
+    "en": "Booking (Je voudrais prendre rendez-vous), saying what is wrong (Qu’est-ce que vous avez ?, J’ai mal), the time offered (Ça vous va ?), accepting it (Ça me va), moving it forward (C’est possible plus tôt ?) or back (C’est possible plus tard ?).",
+    "fr": "Prendre rendez-vous (Je voudrais prendre rendez-vous), dire ce qu’on a (Qu’est-ce que vous avez ?, J’ai mal), l’heure proposée (Ça vous va ?), l’accepter (Ça me va), l’avancer (C’est possible plus tôt ?) ou la reporter (C’est possible plus tard ?).",
+    "de": "Einen Termin vereinbaren (Je voudrais prendre rendez-vous), sagen, was man hat (Qu’est-ce que vous avez ?, J’ai mal), der Terminvorschlag (Ça vous va ?), ihn annehmen (Ça me va), ihn vorziehen (C’est possible plus tôt ?) oder verschieben (C’est possible plus tard ?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Parts of the body with avoir mal à.",
+      "fr": "Les parties du corps avec avoir mal à.",
+      "de": "Körperteile mit avoir mal à."
+    },
+    {
+      "en": "Days of the week and telling the time.",
+      "fr": "Les jours de la semaine et l’heure.",
+      "de": "Wochentage und Uhrzeit."
+    }
+  ],
+  "roles": [
+    {
+      "id": "secretaire",
+      "label": "la secrétaire",
+      "translation": { "en": "the secretary", "de": "die Sekretärin" }
+    },
+    {
+      "id": "patient",
+      "label": "le patient",
+      "translation": { "en": "the patient", "de": "der Patient" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "je-voudrais-rdv",
+      "text": "Je voudrais prendre rendez-vous",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like to make an appointment"],
+        "de": ["Ich möchte einen Termin vereinbaren"]
+      },
+      "explanation": {
+        "en": "The polite way to ask for an appointment. You can add avec + the doctor, or a day.",
+        "fr": "La façon polie de demander un rendez-vous. Tu peux ajouter avec + le médecin, ou un jour.",
+        "de": "So bittest du höflich um einen Termin. Du kannst avec + den Arzt oder einen Tag ergänzen."
+      },
+      "example": {
+        "text": "Je voudrais prendre rendez-vous avec le docteur Morel.",
+        "translation": {
+          "en": "I would like to make an appointment with Dr Morel.",
+          "de": "Ich möchte einen Termin bei Doktor Morel vereinbaren."
+        }
+      }
+    },
+    {
+      "id": "quest-ce-que-vous-avez",
+      "text": "Qu’est-ce que vous avez ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What’s the matter?", "What’s wrong?"],
+        "de": ["Was haben Sie?", "Was fehlt Ihnen?"]
+      },
+      "explanation": {
+        "en": "Here the question is about your health: where does it hurt? It is polite (vous).",
+        "fr": "Ici, la question parle de ta santé : où as-tu mal ? Elle est polie (vous).",
+        "de": "Hier geht es um deine Gesundheit: Wo tut es weh? Die Frage ist höflich (vous)."
+      },
+      "example": {
+        "text": "Vous êtes malade ? Qu’est-ce que vous avez ?",
+        "translation": {
+          "en": "Are you ill? What’s the matter?",
+          "de": "Sind Sie krank? Was haben Sie?"
+        }
+      }
+    },
+    {
+      "id": "jai-mal",
+      "text": "J’ai mal",
+      "openEnd": true,
+      "translations": { "en": ["I have a pain"], "de": ["Ich habe Schmerzen"] },
+      "explanation": {
+        "en": "Says where it hurts: J’ai mal + à la, au or aux + the part of the body.",
+        "fr": "Pour dire où tu as mal : J’ai mal + à la, au ou aux + la partie du corps.",
+        "de": "Damit sagst du, wo es wehtut: J’ai mal + à la, au oder aux + Körperteil."
+      },
+      "example": {
+        "text": "J’ai mal à la gorge.",
+        "translation": { "en": "I have a sore throat.", "de": "Ich habe Halsschmerzen." }
+      }
+    },
+    {
+      "id": "ca-vous-va",
+      "text": "Ça vous va ?",
+      "openEnd": false,
+      "translations": { "en": ["Does that suit you?"], "de": ["Passt Ihnen das?"] },
+      "explanation": {
+        "en": "Asks politely if a day or a time is all right (vous).",
+        "fr": "Pour demander poliment si un jour ou une heure convient (vous).",
+        "de": "Fragt höflich, ob ein Tag oder eine Uhrzeit passt (vous)."
+      },
+      "example": {
+        "text": "Jeudi à 10 h, ça vous va ?",
+        "translation": {
+          "en": "Thursday at 10, does that suit you?",
+          "de": "Donnerstag um 10 Uhr, passt Ihnen das?"
+        }
+      }
+    },
+    {
+      "id": "ca-me-va",
+      "text": "Ça me va",
+      "openEnd": false,
+      "translations": { "en": ["That suits me"], "de": ["Das passt mir"] },
+      "explanation": {
+        "en": "Accepts the day or the time. It answers Ça vous va ?",
+        "fr": "Pour accepter le jour ou l’heure. C’est une réponse à Ça vous va ?",
+        "de": "Damit nimmst du den Tag oder die Uhrzeit an. Es ist eine Antwort auf Ça vous va ?"
+      },
+      "example": {
+        "text": "Vendredi à midi ? Oui, ça me va.",
+        "translation": {
+          "en": "Friday at noon? Yes, that suits me.",
+          "de": "Freitag um zwölf Uhr mittags? Ja, das passt mir."
+        }
+      }
+    },
+    {
+      "id": "plus-tot",
+      "text": "C’est possible plus tôt ?",
+      "openEnd": false,
+      "translations": { "en": ["Is it possible earlier?"], "de": ["Geht es früher?"] },
+      "explanation": {
+        "en": "Asks for an earlier day or time than the one offered.",
+        "fr": "Pour avancer le rendez-vous : tu demandes un jour ou une heure avant.",
+        "de": "Damit fragst du nach einem früheren Tag oder einer früheren Uhrzeit."
+      },
+      "example": {
+        "text": "Vendredi, c’est loin. C’est possible plus tôt ?",
+        "translation": {
+          "en": "Friday is a long way off. Is it possible earlier?",
+          "de": "Bis Freitag ist es noch lange. Geht es früher?"
+        }
+      }
+    },
+    {
+      "id": "plus-tard",
+      "text": "C’est possible plus tard ?",
+      "openEnd": false,
+      "translations": { "en": ["Is it possible later?"], "de": ["Geht es später?"] },
+      "explanation": {
+        "en": "Asks for a later day or time than the one offered.",
+        "fr": "Pour reporter le rendez-vous : tu demandes un jour ou une heure après.",
+        "de": "Damit fragst du nach einem späteren Tag oder einer späteren Uhrzeit."
+      },
+      "example": {
+        "text": "À 8 h, je dors ! C’est possible plus tard ?",
+        "translation": {
+          "en": "At 8 I’m asleep! Is it possible later?",
+          "de": "Um 8 Uhr schlafe ich! Geht es später?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "rendez-vous",
+      "term": "rendez-vous",
+      "teachingForm": "un rendez-vous",
+      "translations": { "en": ["appointment"], "de": ["Termin"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un rendez-vous. But you often say prendre rendez-vous, without un.",
+        "fr": "Nom masculin : un rendez-vous. Mais on dit souvent prendre rendez-vous, sans un.",
+        "de": "Maskulines Nomen: un rendez-vous. Aber man sagt oft prendre rendez-vous, ohne un."
+      },
+      "example": {
+        "text": "J’ai un rendez-vous à 15 h.",
+        "translation": {
+          "en": "I have an appointment at 3 p.m.",
+          "de": "Ich habe um 15 Uhr einen Termin."
+        }
+      }
+    },
+    {
+      "id": "cabinet",
+      "term": "cabinet médical",
+      "teachingForm": "un cabinet médical",
+      "translations": { "en": ["doctor’s surgery"], "de": ["Arztpraxis"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un cabinet médical. It is the place where the doctor sees patients.",
+        "fr": "Nom masculin : un cabinet médical. C’est le lieu où le médecin reçoit les patients.",
+        "de": "Maskulines Nomen: un cabinet médical. Dort empfängt der Arzt die Patienten."
+      },
+      "example": {
+        "text": "Le cabinet médical est en face de la poste.",
+        "translation": {
+          "en": "The doctor’s surgery is opposite the post office.",
+          "de": "Die Arztpraxis ist gegenüber der Post."
+        }
+      }
+    },
+    {
+      "id": "urgence",
+      "term": "urgence",
+      "teachingForm": "une urgence",
+      "translations": { "en": ["emergency"], "de": ["Notfall"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une urgence.",
+        "fr": "Nom féminin : une urgence.",
+        "de": "Feminines Nomen: une urgence."
+      },
+      "example": {
+        "text": "C’est une urgence, madame !",
+        "translation": { "en": "It’s an emergency!", "de": "Das ist ein Notfall!" }
+      }
+    },
+    {
+      "id": "rhume",
+      "term": "rhume",
+      "teachingForm": "un rhume",
+      "translations": { "en": ["cold (illness)"], "de": ["Erkältung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un rhume. You say j’ai un rhume.",
+        "fr": "Nom masculin : un rhume. On dit j’ai un rhume.",
+        "de": "Maskulines Nomen: un rhume. Man sagt j’ai un rhume."
+      },
+      "example": {
+        "text": "J’ai un rhume et je suis fatigué.",
+        "translation": {
+          "en": "I have a cold and I’m tired.",
+          "de": "Ich habe eine Erkältung und bin müde."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

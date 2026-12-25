@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-department-store-guide",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a department store guide",
+  "objective": {
+    "en": "Read the floor guide in a department store and find which floor sells what, and where the lift, the toilets and the café are.",
+    "fr": "Lire le plan des étages d’un grand magasin et trouver ce qu’on vend à chaque étage, et où sont l’ascenseur, les toilettes et le café.",
+    "de": "Den Wegweiser in einem Kaufhaus lesen und finden, was es auf welcher Etage gibt und wo Aufzug, Toiletten und Café sind."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:17:56.986Z",
+    "inputHashes": {
+      "outline": "744eac12cb6bf491e3cdfbbd76d824d352c24cf12b907d483ccc64fe5ff24812",
+      "brief": "3865ea059cdbab595f373ac89e7acd964f8d9b748182d6658fd1d1b8ffe934e2"
+    }
+  },
+  "kind": "reading",
+  "theme": "shopping",
+  "genre": "sign",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Harper’s Department Store",
+      "meta": ["Store guide", "Open every day: 10 am – 8 pm"],
+      "paragraphs": [
+        "First floor\nMenswear: shirts, trousers, coats\nShoes for men and women\nCafé, next to the lift",
+        "Ground floor\nWomenswear: dresses, skirts, jumpers\nBags and umbrellas\nToilets, behind the stairs",
+        "Basement\nKitchen: plates, cups, pans\nLamps and small tables\nToys and games",
+        "The lift is near the main entrance. It goes to all floors."
+      ],
+      "highlights": [
+        { "keywordId": "first-floor", "text": "First floor" },
+        { "keywordId": "menswear", "text": "Menswear" },
+        { "keywordId": "lift", "text": "lift" },
+        { "keywordId": "ground-floor", "text": "Ground floor" },
+        { "keywordId": "toilets", "text": "Toilets" },
+        { "keywordId": "basement", "text": "Basement" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Mason & Green",
+      "meta": ["Store guide"],
+      "paragraphs": [
+        "First floor\nBooks and toys\nToilets, next to the lift",
+        "Ground floor\nWomenswear and menswear\nCafé, near the main entrance",
+        "Basement\nFood hall: bread, cheese, fruit\nLamps and chairs",
+        "The lift is behind the stairs."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "basement",
+                "ground-floor",
+                "first-floor",
+                "lift",
+                "toilets",
+                "menswear"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "basement",
+                "ground-floor",
+                "first-floor",
+                "lift",
+                "toilets",
+                "menswear"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 55
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why do people read this guide?",
+              "options": [
+                { "optionId": "o1", "text": "To find a job in the store" },
+                { "optionId": "o2", "text": "To find the right floor in the store" },
+                { "optionId": "o3", "text": "To order food in the café" },
+                { "optionId": "o4", "text": "To see the prices of the clothes" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The guide lists what is on each floor: First floor, Ground floor, Basement. It gives no jobs, no café menu and no prices.",
+                "fr": "Le guide dit ce qu’il y a à chaque étage : First floor, Ground floor, Basement. Il ne donne ni emplois, ni carte du café, ni prix.",
+                "de": "Der Wegweiser zeigt, was es auf jeder Etage gibt: First floor, Ground floor, Basement. Er nennt keine Jobs, keine Speisekarte und keine Preise."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-coat",
+              "question": "You want a coat for your dad. Which floor do you go to?",
+              "options": [
+                { "optionId": "o1", "text": "The basement" },
+                { "optionId": "o2", "text": "The ground floor" },
+                { "optionId": "o3", "text": "The first floor" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Men’s coats are in Menswear, on the first floor. The clothes on the ground floor are womenswear.",
+                "fr": "Les manteaux pour hommes sont au rayon Menswear, au premier étage. Au rez-de-chaussée, ce sont des vêtements pour femmes (womenswear).",
+                "de": "Mäntel für Männer sind bei Menswear, im ersten Stock. Die Kleidung im Erdgeschoss ist für Frauen (womenswear)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-toilets",
+              "question": "Where are the toilets?",
+              "options": [
+                { "optionId": "o1", "text": "On the ground floor, behind the stairs" },
+                { "optionId": "o2", "text": "On the first floor, next to the café" },
+                { "optionId": "o3", "text": "In the basement, next to the toys" },
+                { "optionId": "o4", "text": "On the first floor, behind the stairs" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Under Ground floor, the guide says: Toilets, behind the stairs.",
+                "fr": "Sous Ground floor, le guide dit : Toilets, behind the stairs (derrière l’escalier).",
+                "de": "Unter Ground floor steht: Toilets, behind the stairs (hinter der Treppe)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-lift",
+              "question": "You are on the ground floor. Where is the lift?",
+              "options": [
+                { "optionId": "o1", "text": "Behind the stairs" },
+                { "optionId": "o2", "text": "Next to the café" },
+                { "optionId": "o3", "text": "Next to the toys" },
+                { "optionId": "o4", "text": "Near the main entrance" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The lift is near the main entrance. The toilets are behind the stairs, and the café and the toys are on other floors.",
+                "fr": "The lift is near the main entrance : près de l’entrée principale. Les toilettes sont derrière l’escalier ; le café et les jouets sont à d’autres étages.",
+                "de": "The lift is near the main entrance: in der Nähe des Haupteingangs. Hinter der Treppe sind die Toiletten; Café und Spielzeug sind auf anderen Etagen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-cafe",
+              "statement": "The café is on the same floor as the shoes.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the shoes and the café are both on the first floor.",
+                "fr": "Vrai : les chaussures (shoes) et le café sont tous les deux au premier étage.",
+                "de": "Richtig: Die Schuhe (shoes) und das Café sind beide im ersten Stock."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "You start in the basement and go up, floor by floor. Put what you see in order, from first to last.",
+            "fr": "Tu commences au sous-sol et tu montes, étage par étage. Remets ce que tu vois dans l’ordre, du premier au dernier.",
+            "de": "Du beginnst im Untergeschoss und gehst Etage für Etage nach oben. Ordne, was du siehst, vom Ersten bis zum Letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "You see men’s shirts and trousers." },
+                { "pieceId": "p1", "text": "You see plates and pans." },
+                { "pieceId": "p2", "text": "You see dresses and umbrellas." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3"]],
+              "answerExplanation": {
+                "en": "Plates and pans are in the basement, dresses and umbrellas on the ground floor, men’s clothes on the first floor. The guide starts with the top floor.",
+                "fr": "Les assiettes et les casseroles sont au sous-sol, les robes et les parapluies au rez-de-chaussée, les vêtements pour hommes au premier étage. Le guide commence par l’étage du haut.",
+                "de": "Teller und Töpfe sind im Untergeschoss, Kleider und Regenschirme im Erdgeschoss, Herrenmode im ersten Stock. Der Wegweiser beginnt mit der obersten Etage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 131,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cheese",
+              "question": "You want to buy 500 grams of cheese. Which floor do you go to?",
+              "options": [
+                { "optionId": "o1", "text": "The first floor" },
+                { "optionId": "o2", "text": "The basement" },
+                { "optionId": "o3", "text": "The ground floor" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The food hall is in the basement: bread, cheese, fruit.",
+                "fr": "Le rayon alimentation (Food hall) est au sous-sol : bread, cheese, fruit.",
+                "de": "Die Lebensmittelabteilung (Food hall) ist im Untergeschoss: bread, cheese, fruit."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-ground",
+              "question": "What can you buy on the ground floor?",
+              "options": [
+                { "optionId": "o1", "text": "A shirt for a man" },
+                { "optionId": "o2", "text": "A book for a child" },
+                { "optionId": "o3", "text": "A lamp" },
+                { "optionId": "o4", "text": "A chair" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Womenswear and menswear are on the ground floor. Books are on the first floor; lamps and chairs are in the basement.",
+                "fr": "Womenswear and menswear : les vêtements sont au rez-de-chaussée. Les livres sont au premier étage, les lampes et les chaises au sous-sol.",
+                "de": "Womenswear and menswear: Die Kleidung ist im Erdgeschoss. Bücher sind im ersten Stock, Lampen und Stühle im Untergeschoss."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-toilets",
+              "question": "You are in the café and you need the toilets. Where do you go?",
+              "options": [
+                { "optionId": "o1", "text": "Down to the basement" },
+                { "optionId": "o2", "text": "To the main entrance" },
+                { "optionId": "o3", "text": "Up to the first floor" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The café is on the ground floor and the toilets are on the first floor, so you go up.",
+                "fr": "Le café est au rez-de-chaussée et les toilettes sont au premier étage : tu montes (up).",
+                "de": "Das Café ist im Erdgeschoss und die Toiletten sind im ersten Stock: Du gehst nach oben (up)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-lift",
+              "question": "Where is the lift?",
+              "options": [
+                { "optionId": "o1", "text": "In the food hall" },
+                { "optionId": "o2", "text": "In the café" },
+                { "optionId": "o3", "text": "In front of the stairs" },
+                { "optionId": "o4", "text": "Behind the stairs" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The last line says: The lift is behind the stairs.",
+                "fr": "La dernière ligne dit : The lift is behind the stairs (derrière l’escalier).",
+                "de": "In der letzten Zeile steht: The lift is behind the stairs (hinter der Treppe)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-books",
+              "statement": "The books and the lamps are on the same floor.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the books are on the first floor and the lamps are in the basement.",
+                "fr": "Faux : les livres sont au premier étage et les lampes sont au sous-sol.",
+                "de": "Falsch: Die Bücher sind im ersten Stock und die Lampen im Untergeschoss."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

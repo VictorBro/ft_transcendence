@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 2,
+  "id": "en-telling-someone-about-a-film",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Telling someone about a film",
+  "objective": {
+    "en": "Sum up the story of a film or a book, say where it is set and what you thought of it, and recommend it.",
+    "fr": "Résumer l’histoire d’un film ou d’un livre, dire où elle se passe et ce que tu en as pensé, et le recommander.",
+    "de": "Die Geschichte eines Films oder Buchs zusammenfassen, sagen, wo sie spielt und wie du sie fandest, und eine Empfehlung geben."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:26:48.193Z",
+    "inputHashes": { "outline": "dcd80f6950c8f7719ce29399a1d40e3df622399e2f5f1e80688ace8463652ff4" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Hannah tells her friend Leo about a film she has just seen.",
+    "fr": "Hannah parle à son ami Leo d’un film qu’elle vient de voir.",
+    "de": "Hannah erzählt ihrem Freund Leo von einem Film, den sie gerade gesehen hat."
+  },
+  "coverageNotes": {
+    "en": "Summing up the story (It’s about, It’s set in, It’s based on), giving an opinion (The acting was superb, I found it), recommending (I’d definitely recommend it), and the two questions a listener asks (What’s it about?, What did you think of it?). The exam moves from films to a book.",
+    "fr": "Résumer l’histoire (It’s about, It’s set in, It’s based on), donner son avis (The acting was superb, I found it), recommander (I’d definitely recommend it), et les deux questions de celui qui écoute (What’s it about?, What did you think of it?). L’examen passe des films à un livre.",
+    "de": "Die Geschichte zusammenfassen (It’s about, It’s set in, It’s based on), die eigene Meinung sagen (The acting was superb, I found it), empfehlen (I’d definitely recommend it) und die zwei Fragen des Zuhörers (What’s it about?, What did you think of it?). Die Prüfung wechselt von Filmen zu einem Buch."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic film words: plot, scene, role.",
+      "fr": "Les mots de base du cinéma : plot, scene, role.",
+      "de": "Grundwortschatz zum Film: plot, scene, role."
+    },
+    {
+      "en": "Relative clauses with who.",
+      "fr": "Les propositions relatives avec who.",
+      "de": "Relativsätze mit who."
+    }
+  ],
+  "roles": [
+    { "id": "leo", "label": "Leo", "translation": { "fr": "Leo", "de": "Leo" } },
+    { "id": "hannah", "label": "Hannah", "translation": { "fr": "Hannah", "de": "Hannah" } }
+  ],
+  "expressions": [
+    {
+      "id": "whats-it-about",
+      "text": "What’s it about?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Ça parle de quoi ?", "De quoi ça parle ?"],
+        "de": ["Worum geht es?", "Worum geht’s?"]
+      },
+      "explanation": {
+        "en": "Asks for the story of a film or a book. About stays at the end of the question.",
+        "fr": "Pour demander l’histoire d’un film ou d’un livre. About reste à la fin de la question.",
+        "de": "Fragt nach der Geschichte eines Films oder Buchs. About steht am Ende der Frage."
+      },
+      "example": {
+        "text": "I’ve never heard of that film. What’s it about?",
+        "translation": {
+          "fr": "Je n’ai jamais entendu parler de ce film. Ça parle de quoi ?",
+          "de": "Von dem Film habe ich noch nie gehört. Worum geht es?"
+        }
+      }
+    },
+    {
+      "id": "its-about",
+      "text": "It’s about",
+      "openEnd": true,
+      "translations": { "fr": ["Ça parle de", "C’est l’histoire de"], "de": ["Es geht um"] },
+      "explanation": {
+        "en": "Sums up the story: It’s about + a person or a subject, often with who: a woman who…",
+        "fr": "Pour résumer l’histoire : It’s about + une personne ou un sujet, souvent avec who : a woman who…",
+        "de": "Fasst die Geschichte zusammen: It’s about + Person oder Thema, oft mit who: a woman who…"
+      },
+      "example": {
+        "text": "It’s about a woman who wants to sail around the world.",
+        "translation": {
+          "fr": "Ça parle d’une femme qui veut faire le tour du monde à la voile.",
+          "de": "Es geht um eine Frau, die um die Welt segeln will."
+        }
+      }
+    },
+    {
+      "id": "its-set-in",
+      "text": "It’s set in",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Ça se passe à", "Ça se déroule à", "L’histoire se passe à"],
+        "de": ["Er spielt in", "Es spielt in", "Die Geschichte spielt in"]
+      },
+      "explanation": {
+        "en": "Says where or when the story happens: It’s set in + a place or a period.",
+        "fr": "Pour dire où ou quand l’histoire se passe : It’s set in + un lieu ou une époque.",
+        "de": "Sagt, wo oder wann die Geschichte spielt: It’s set in + Ort oder Zeit."
+      },
+      "example": {
+        "text": "It’s set in Glasgow.",
+        "translation": { "fr": "Ça se passe à Glasgow.", "de": "Er spielt in Glasgow." }
+      }
+    },
+    {
+      "id": "its-based-on",
+      "text": "It’s based on",
+      "openEnd": true,
+      "translations": {
+        "fr": ["C’est tiré de", "C’est basé sur"],
+        "de": ["Er basiert auf", "Es basiert auf"]
+      },
+      "explanation": {
+        "en": "Says where the story comes from: It’s based on + a novel, a true story… The preposition is on.",
+        "fr": "Pour dire d’où vient l’histoire : It’s based on + un roman, une histoire vraie… La préposition est on.",
+        "de": "Sagt, woher die Geschichte kommt: It’s based on + Roman, wahre Geschichte… Die Präposition ist on."
+      },
+      "example": {
+        "text": "It’s based on a famous novel.",
+        "translation": {
+          "fr": "C’est tiré d’un roman célèbre.",
+          "de": "Er basiert auf einem berühmten Roman."
+        }
+      }
+    },
+    {
+      "id": "what-did-you-think",
+      "text": "What did you think of it?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Qu’est-ce que tu en as pensé ?", "Tu en as pensé quoi ?"],
+        "de": ["Wie fandest du ihn?", "Wie fandest du es?", "Was hast du davon gehalten?"]
+      },
+      "explanation": {
+        "en": "Asks for someone’s opinion after they have seen or read something.",
+        "fr": "Pour demander son avis à quelqu’un qui a vu ou lu quelque chose.",
+        "de": "Fragt jemanden nach seiner Meinung, der etwas gesehen oder gelesen hat."
+      },
+      "example": {
+        "text": "You saw the film last night, didn’t you? What did you think of it?",
+        "translation": {
+          "fr": "Tu as vu le film hier soir, non ? Qu’est-ce que tu en as pensé ?",
+          "de": "Du hast den Film gestern Abend gesehen, oder? Wie fandest du ihn?"
+        }
+      }
+    },
+    {
+      "id": "acting-superb",
+      "text": "The acting was superb.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Le jeu des acteurs était superbe.", "Les acteurs jouaient superbement bien."],
+        "de": ["Die schauspielerische Leistung war hervorragend."]
+      },
+      "explanation": {
+        "en": "Strong praise for the actors. Superb means extremely good.",
+        "fr": "Un grand compliment pour les acteurs. Superb veut dire extrêmement bon.",
+        "de": "Ein großes Lob für die Schauspieler. Superb bedeutet extrem gut."
+      },
+      "example": {
+        "text": "The story was simple, but the acting was superb.",
+        "translation": {
+          "fr": "L’histoire était simple, mais le jeu des acteurs était superbe.",
+          "de": "Die Geschichte war einfach, aber die schauspielerische Leistung war hervorragend."
+        }
+      }
+    },
+    {
+      "id": "i-found-it",
+      "text": "I found it",
+      "openEnd": true,
+      "translations": { "fr": ["Je l’ai trouvé"], "de": ["Ich fand ihn", "Ich fand es"] },
+      "explanation": {
+        "en": "Gives your opinion: I found it + an adjective, such as a bit slow or very moving.",
+        "fr": "Pour donner ton avis : I found it + un adjectif, par exemple a bit slow ou very moving.",
+        "de": "Sagt deine Meinung: I found it + Adjektiv, zum Beispiel a bit slow oder very moving."
+      },
+      "example": {
+        "text": "I found it very moving.",
+        "translation": {
+          "fr": "Je l’ai trouvé très émouvant.",
+          "de": "Ich fand ihn sehr bewegend."
+        }
+      }
+    },
+    {
+      "id": "id-recommend",
+      "text": "I’d definitely recommend it.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je le recommanderais sans hésiter.", "Je le recommande vraiment."],
+        "de": ["Ich würde ihn auf jeden Fall empfehlen.", "Ich würde es auf jeden Fall empfehlen."]
+      },
+      "explanation": {
+        "en": "A warm recommendation. I’d is short for I would; definitely goes before recommend.",
+        "fr": "Une recommandation chaleureuse. I’d est la forme courte de I would ; definitely se place avant recommend.",
+        "de": "Eine herzliche Empfehlung. I’d ist die Kurzform von I would; definitely steht vor recommend."
+      },
+      "example": {
+        "text": "It’s a great film for families. I’d definitely recommend it.",
+        "translation": {
+          "fr": "C’est un super film pour les familles. Je le recommanderais sans hésiter.",
+          "de": "Das ist ein toller Film für Familien. Ich würde ihn auf jeden Fall empfehlen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "acting",
+      "term": "acting",
+      "teachingForm": "acting",
+      "translations": { "fr": ["le jeu des acteurs"], "de": ["die schauspielerische Leistung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The way the actors play their roles. Uncountable: the acting was good.",
+        "fr": "La façon dont les acteurs jouent leur rôle. Indénombrable : the acting was good.",
+        "de": "Die Art, wie die Schauspieler ihre Rollen spielen. Nicht zählbar: the acting was good."
+      },
+      "example": {
+        "text": "The acting is better than the story.",
+        "translation": {
+          "fr": "Le jeu des acteurs est meilleur que l’histoire.",
+          "de": "Die schauspielerische Leistung ist besser als die Geschichte."
+        }
+      }
+    },
+    {
+      "id": "ending",
+      "term": "ending",
+      "teachingForm": "ending",
+      "translations": { "fr": ["la fin"], "de": ["das Ende", "der Schluss"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The way a story finishes: a happy ending, a sad ending.",
+        "fr": "La façon dont une histoire se termine : a happy ending, a sad ending.",
+        "de": "Die Art, wie eine Geschichte endet: a happy ending, a sad ending."
+      },
+      "example": {
+        "text": "The film has a happy ending.",
+        "translation": {
+          "fr": "Le film a une fin heureuse.",
+          "de": "Der Film hat ein glückliches Ende."
+        }
+      }
+    },
+    {
+      "id": "main-character",
+      "term": "main character",
+      "teachingForm": "main character",
+      "translations": { "fr": ["le personnage principal"], "de": ["die Hauptfigur"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The most important person in the story.",
+        "fr": "La personne la plus importante de l’histoire.",
+        "de": "Die wichtigste Person der Geschichte."
+      },
+      "example": {
+        "text": "The main character is a young detective.",
+        "translation": {
+          "fr": "Le personnage principal est un jeune détective.",
+          "de": "Die Hauptfigur ist ein junger Detektiv."
+        }
+      }
+    },
+    {
+      "id": "soundtrack",
+      "term": "soundtrack",
+      "teachingForm": "soundtrack",
+      "translations": { "fr": ["la bande originale"], "de": ["die Filmmusik", "der Soundtrack"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The music of a film.",
+        "fr": "La musique d’un film.",
+        "de": "Die Musik eines Films."
+      },
+      "example": {
+        "text": "I listen to the soundtrack in the car.",
+        "translation": {
+          "fr": "J’écoute la bande originale dans la voiture.",
+          "de": "Ich höre die Filmmusik im Auto."
+        }
+      }
+    },
+    {
+      "id": "twist",
+      "term": "twist",
+      "teachingForm": "twist",
+      "translations": { "fr": ["le rebondissement"], "de": ["die überraschende Wendung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A sudden change in the story that you did not expect.",
+        "fr": "Un changement soudain dans l’histoire, que tu n’attendais pas.",
+        "de": "Eine plötzliche Änderung in der Geschichte, die du nicht erwartet hast."
+      },
+      "example": {
+        "text": "There’s a big twist in the last scene.",
+        "translation": {
+          "fr": "Il y a un grand rebondissement dans la dernière scène.",
+          "de": "In der letzten Szene gibt es eine große überraschende Wendung."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

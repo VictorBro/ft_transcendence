@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-holiday-postcard",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a holiday postcard",
+  "objective": {
+    "en": "Read a holiday postcard, see how it opens and closes, and find where the writer is, who with, what they are doing and what the weather is like.",
+    "fr": "Lire une carte postale de vacances, voir comment elle commence et finit, et trouver où est l’auteur, avec qui, ce qu’ils font et quel temps il fait.",
+    "de": "Eine Urlaubskarte lesen, sehen, wie sie beginnt und endet, und finden, wo die Person ist, mit wem, was sie machen und wie das Wetter ist."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:32:26.984Z",
+    "inputHashes": {
+      "outline": "4c59870be56879c9f709a25eec8cfac2a06f697adc0e612c903be69082ab62b0",
+      "brief": "4970a73f369a498ffd2d19562348abf1c6521e6b798bb2e32b647fa676832f10"
+    }
+  },
+  "kind": "reading",
+  "theme": "weather",
+  "genre": "postcard",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": null,
+      "meta": ["St Ives, Cornwall", "Tuesday 8 July"],
+      "paragraphs": [
+        "Dear Sam,",
+        "We’re having a great time in St Ives! I’m here with my sister Kate and her two children. Our hotel is by the sea.",
+        "Yesterday the weather was bad: it was cold and rainy. Today it’s warm and sunny! The children are swimming and Kate is reading on the beach. I’m sitting in a café with a big ice cream.",
+        "See you soon!",
+        "Love,\nEmma"
+      ],
+      "highlights": [
+        { "keywordId": "dear", "text": "Dear" },
+        { "keywordId": "have-a-great-time", "text": "having a great time" },
+        { "keywordId": "by-the-sea", "text": "by the sea" },
+        { "keywordId": "the-weather", "text": "the weather" },
+        { "keywordId": "see-you-soon", "text": "See you soon" },
+        { "keywordId": "love", "text": "Love" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["Edinburgh, Scotland"],
+      "paragraphs": [
+        "Hi Mum,",
+        "I’m in Edinburgh with my friend Jack. It’s cold and windy, but we’re happy! Jack is taking photos of the castle and I’m writing postcards in a café.",
+        "See you on Sunday!",
+        "Love,\nBen"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "dear",
+                "have-a-great-time",
+                "by-the-sea",
+                "the-weather",
+                "see-you-soon",
+                "love"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "dear",
+                "have-a-great-time",
+                "by-the-sea",
+                "the-weather",
+                "see-you-soon",
+                "love"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why is Emma writing to Sam?",
+              "options": [
+                { "optionId": "o1", "text": "To say thank you for a present" },
+                { "optionId": "o2", "text": "To talk about her holiday" },
+                { "optionId": "o3", "text": "To invite Sam to a party" },
+                { "optionId": "o4", "text": "To ask about a hotel" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "We’re having a great time in St Ives! Emma tells Sam about the place, the weather and the family.",
+                "fr": "We’re having a great time in St Ives! Emma parle à Sam du lieu, du temps et de la famille.",
+                "de": "We’re having a great time in St Ives! Emma erzählt Sam vom Ort, vom Wetter und von der Familie."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-where",
+              "question": "Where is Emma staying?",
+              "options": [
+                { "optionId": "o1", "text": "In a hotel by the sea" },
+                { "optionId": "o2", "text": "In a flat by the sea" },
+                { "optionId": "o3", "text": "In a hotel in London" },
+                { "optionId": "o4", "text": "At Sam’s house" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Emma writes: Our hotel is by the sea. She is in St Ives, not in London.",
+                "fr": "Emma écrit : Our hotel is by the sea. Elle est à St Ives, pas à Londres.",
+                "de": "Emma schreibt: Our hotel is by the sea. Sie ist in St Ives, nicht in London."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-who",
+              "question": "Who is on holiday with Emma?",
+              "options": [
+                { "optionId": "o1", "text": "Her mum and dad" },
+                { "optionId": "o2", "text": "Sam and Kate" },
+                { "optionId": "o3", "text": "Her sister and two children" },
+                { "optionId": "o4", "text": "Her brother and two friends" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "I’m here with my sister Kate and her two children. Sam is not there: the postcard is for Sam.",
+                "fr": "I’m here with my sister Kate and her two children. Sam n’est pas là : la carte est pour Sam.",
+                "de": "I’m here with my sister Kate and her two children. Sam ist nicht dabei: Die Karte ist für Sam."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-doing",
+              "question": "What is Kate doing?",
+              "options": [
+                { "optionId": "o1", "text": "She’s swimming." },
+                { "optionId": "o2", "text": "She’s sitting in a café." },
+                { "optionId": "o3", "text": "She’s visiting a museum." },
+                { "optionId": "o4", "text": "She’s reading." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Kate is reading on the beach. The children are swimming, and Emma is sitting in a café.",
+                "fr": "Kate is reading on the beach. Ce sont les enfants qui nagent, et Emma est assise dans un café.",
+                "de": "Kate is reading on the beach. Die Kinder schwimmen, und Emma sitzt in einem Café."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-weather",
+              "statement": "The weather is bad today.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Today it’s warm and sunny! The bad weather was yesterday.",
+                "fr": "Faux : Today it’s warm and sunny! Le mauvais temps, c’était hier (yesterday).",
+                "de": "Falsch: Today it’s warm and sunny! Das schlechte Wetter war gestern (yesterday)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "How is the postcard built? Put the parts in the order of the text.",
+            "fr": "Comment la carte est-elle construite ? Remets les parties dans l’ordre du texte.",
+            "de": "Wie ist die Karte aufgebaut? Bring die Teile in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Emma writes about the weather." },
+                { "pieceId": "p5", "text": "Emma says goodbye." },
+                { "pieceId": "p1", "text": "Emma says hello to Sam." },
+                { "pieceId": "p4", "text": "Emma says what the children are doing." },
+                { "pieceId": "p2", "text": "Emma says who she is with." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Dear Sam opens the card. Then: I’m here with my sister…, the weather yesterday and today, The children are swimming. See you soon! and Love close it.",
+                "fr": "Dear Sam ouvre la carte. Ensuite : I’m here with my sister…, le temps d’hier et d’aujourd’hui, The children are swimming. See you soon! et Love la terminent.",
+                "de": "Dear Sam eröffnet die Karte. Dann: I’m here with my sister…, das Wetter gestern und heute, The children are swimming. See you soon! und Love beenden sie."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 130,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-to",
+              "question": "Who is the postcard for?",
+              "options": [
+                { "optionId": "o1", "text": "Ben’s friend" },
+                { "optionId": "o2", "text": "Ben’s mum" },
+                { "optionId": "o3", "text": "Ben’s sister" },
+                { "optionId": "o4", "text": "Ben’s dad" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The postcard opens with Hi Mum, so Ben is writing to his mum.",
+                "fr": "La carte commence par Hi Mum : Ben écrit donc à sa mère.",
+                "de": "Die Karte beginnt mit Hi Mum: Ben schreibt also an seine Mutter."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-with",
+              "statement": "Ben is in Edinburgh with a friend.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: I’m in Edinburgh with my friend Jack.",
+                "fr": "Vrai : I’m in Edinburgh with my friend Jack.",
+                "de": "Richtig: I’m in Edinburgh with my friend Jack."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-weather",
+              "question": "What is the weather like in Edinburgh?",
+              "options": [
+                { "optionId": "o1", "text": "Warm and sunny" },
+                { "optionId": "o2", "text": "Cold and rainy" },
+                { "optionId": "o3", "text": "Warm and windy" },
+                { "optionId": "o4", "text": "Cold and windy" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Ben writes: It’s cold and windy. He says nothing about rain.",
+                "fr": "Ben écrit : It’s cold and windy. Il ne parle pas de pluie.",
+                "de": "Ben schreibt: It’s cold and windy. Von Regen schreibt er nichts."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-doing",
+              "question": "What is Ben doing?",
+              "options": [
+                { "optionId": "o1", "text": "He’s writing postcards." },
+                { "optionId": "o2", "text": "He’s taking photos." },
+                { "optionId": "o3", "text": "He’s visiting the castle." },
+                { "optionId": "o4", "text": "He’s swimming." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "I’m writing postcards in a café. Jack is the one taking photos of the castle.",
+                "fr": "I’m writing postcards in a café. C’est Jack qui prend des photos du château.",
+                "de": "I’m writing postcards in a café. Jack ist derjenige, der die Burg fotografiert."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-close",
+              "question": "Which word does Ben write just before his name?",
+              "options": [
+                { "optionId": "o1", "text": "Dear" },
+                { "optionId": "o2", "text": "Hi" },
+                { "optionId": "o3", "text": "Love" },
+                { "optionId": "o4", "text": "Goodbye" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ben closes with Love, then his name. Dear and Hi open a postcard.",
+                "fr": "Ben termine par Love, puis son nom. Dear et Hi ouvrent une carte.",
+                "de": "Ben schließt mit Love und dann seinem Namen. Dear und Hi stehen am Anfang einer Karte."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-answering-with-irony",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Je vais le noter pour mes mémoires : répondre avec esprit",
+  "objective": {
+    "en": "Defuse a hurtful remark with a flash of wit, without making things worse, and end the exchange on good terms.",
+    "fr": "Désamorcer une remarque blessante par un trait d’esprit, sans envenimer l’échange, et finir en bons termes.",
+    "de": "Eine verletzende Bemerkung mit Witz entschärfen, ohne den Streit anzuheizen, und versöhnlich enden."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:34:23.432Z",
+    "inputHashes": { "outline": "abbcf13d3fe3a3bb9b57d500bef71f57cefa8d81771e2314725f347116ae67c0" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "In an agency’s open-plan office, a sales executive makes cutting remarks to a graphic designer, who answers with humour.",
+    "fr": "Dans les bureaux d’une agence, une commerciale lance des piques à un graphiste, qui répond par l’humour.",
+    "de": "Im Großraumbüro einer Agentur stichelt eine Vertriebsmitarbeiterin gegen einen Grafiker, der mit Humor antwortet."
+  },
+  "coverageNotes": {
+    "en": "Mock gratitude (Merci, je ne m’en étais pas aperçu), mock agreement (Vous avez raison, je vais le noter pour mes mémoires), turning the remark into praise (Venant de vous), outdoing the critic at one’s own expense (Et encore, vous n’avez pas tout vu !), self-mockery (On ne se refait pas, Moi qui croyais) and making peace (Un partout, balle au centre).",
+    "fr": "La fausse gratitude (Merci, je ne m’en étais pas aperçu), la fausse approbation (Vous avez raison, je vais le noter pour mes mémoires), la pique changée en éloge (Venant de vous), la surenchère à ses propres dépens (Et encore, vous n’avez pas tout vu !), l’autodérision (On ne se refait pas, Moi qui croyais) et la réconciliation (Un partout, balle au centre).",
+    "de": "Gespielte Dankbarkeit (Merci, je ne m’en étais pas aperçu), gespielte Zustimmung (Vous avez raison, je vais le noter pour mes mémoires), die Spitze als Lob (Venant de vous), Übertreibung auf eigene Kosten (Et encore, vous n’avez pas tout vu !), Selbstironie (On ne se refait pas, Moi qui croyais) und Versöhnung (Un partout, balle au centre)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "commerciale",
+      "label": "la commerciale",
+      "translation": { "en": "the sales executive", "de": "die Vertriebsmitarbeiterin" }
+    },
+    {
+      "id": "graphiste",
+      "label": "le graphiste",
+      "translation": { "en": "the graphic designer", "de": "der Grafiker" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "apercu",
+      "text": "Merci, je ne m’en étais pas aperçu.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Thank you, I hadn’t noticed."],
+        "de": ["Danke, das war mir noch gar nicht aufgefallen."]
+      },
+      "explanation": {
+        "en": "Mock gratitude: you thank the person for pointing out the obvious. A woman writes aperçue.",
+        "fr": "Fausse gratitude : tu remercies l’autre d’avoir signalé une évidence. Une femme écrit aperçue.",
+        "de": "Gespielte Dankbarkeit: Du dankst für den Hinweis auf etwas Offensichtliches. Eine Frau schreibt aperçue."
+      },
+      "example": {
+        "text": "« Vous avez pris du poids. — Merci, je ne m’en étais pas aperçu. »",
+        "translation": {
+          "en": "“You’ve put on weight.” “Thank you, I hadn’t noticed.”",
+          "de": "„Sie haben zugenommen.“ – „Danke, das war mir noch gar nicht aufgefallen.“"
+        }
+      }
+    },
+    {
+      "id": "memoires",
+      "text": "Vous avez raison, je vais le noter pour mes mémoires.",
+      "openEnd": false,
+      "translations": {
+        "en": ["You’re right, I’ll make a note of it for my memoirs."],
+        "de": ["Sie haben recht, das notiere ich mir für meine Memoiren."]
+      },
+      "explanation": {
+        "en": "Mock agreement: you treat a lecture as a historic saying. Formal (vous); with tu: Tu as raison…",
+        "fr": "Fausse approbation : tu traites une leçon de morale comme une parole historique. Avec vous ; entre amis : Tu as raison…",
+        "de": "Gespielte Zustimmung: Du behandelst eine Belehrung wie ein historisches Zitat. Mit vous; unter Freunden: Tu as raison…"
+      },
+      "example": {
+        "text": "Ralentir dans les virages ? Vous avez raison, je vais le noter pour mes mémoires.",
+        "translation": {
+          "en": "Slow down on bends? You’re right, I’ll make a note of it for my memoirs.",
+          "de": "In Kurven langsamer fahren? Sie haben recht, das notiere ich mir für meine Memoiren."
+        }
+      }
+    },
+    {
+      "id": "venant",
+      "text": "Venant de vous",
+      "openEnd": true,
+      "translations": { "en": ["Coming from you"], "de": ["Aus Ihrem Mund"] },
+      "explanation": {
+        "en": "Turns a dig or faint praise into a compliment: Venant de vous, c’est… Keep a smile in your voice. With tu: Venant de toi.",
+        "fr": "Change une pique ou un éloge tiède en compliment : Venant de vous, c’est… Garde le sourire dans la voix. Avec tu : Venant de toi.",
+        "de": "Macht aus einer Spitze oder lauem Lob ein Kompliment: Venant de vous, c’est… Sag es mit einem Lächeln. Mit tu: Venant de toi."
+      },
+      "example": {
+        "text": "« Pas mal » ? Venant de vous, c’est un triomphe !",
+        "translation": {
+          "en": "“Not bad”? Coming from you, that’s a triumph!",
+          "de": "„Nicht schlecht“? Aus Ihrem Mund ist das ein Triumph!"
+        }
+      }
+    },
+    {
+      "id": "vu",
+      "text": "Et encore, vous n’avez pas tout vu !",
+      "openEnd": false,
+      "translations": {
+        "en": ["And you haven’t seen the half of it!"],
+        "de": ["Und dabei haben Sie noch gar nicht alles gesehen!"]
+      },
+      "explanation": {
+        "en": "You outdo the critic at your own expense: the truth is even worse. Et encore announces the exaggeration.",
+        "fr": "Tu renchéris à tes propres dépens : la réalité est encore pire. Et encore annonce la surenchère.",
+        "de": "Du überbietest die Kritik auf eigene Kosten: Die Wahrheit ist noch schlimmer. Et encore kündigt die Steigerung an."
+      },
+      "example": {
+        "text": "Ma cuisine vous effraie ? Et encore, vous n’avez pas tout vu !",
+        "translation": {
+          "en": "Does my kitchen frighten you? And you haven’t seen the half of it!",
+          "de": "Meine Küche macht Ihnen Angst? Und dabei haben Sie noch gar nicht alles gesehen!"
+        }
+      }
+    },
+    {
+      "id": "refait",
+      "text": "On ne se refait pas.",
+      "openEnd": false,
+      "translations": { "en": ["I am what I am."], "de": ["So bin ich nun mal."] },
+      "explanation": {
+        "en": "You cheerfully admit a fault: nobody can remake their own character. Often introduced by Que voulez-vous.",
+        "fr": "Tu avoues un défaut avec bonne humeur : personne ne change sa nature. Souvent introduit par Que voulez-vous.",
+        "de": "Du gibst eine Schwäche gut gelaunt zu: Niemand kann sein Wesen ändern. Oft mit Que voulez-vous eingeleitet."
+      },
+      "example": {
+        "text": "Je suis bavard, je le sais ; que voulez-vous, on ne se refait pas.",
+        "translation": {
+          "en": "I’m a chatterbox, I know; what can I say, I am what I am.",
+          "de": "Ich bin geschwätzig, ich weiß; was soll ich machen, so bin ich nun mal."
+        }
+      }
+    },
+    {
+      "id": "croyais",
+      "text": "Moi qui croyais",
+      "openEnd": true,
+      "translations": {
+        "en": ["And here I was thinking", "And there I was thinking"],
+        "de": ["Und ich dachte"]
+      },
+      "explanation": {
+        "en": "Feigned disappointment: you pretend to lose a flattering illusion. Moi qui croyais + infinitive or que…",
+        "fr": "Fausse déception : tu fais semblant de perdre une illusion flatteuse. Moi qui croyais + infinitif ou que…",
+        "de": "Gespielte Enttäuschung: Du tust so, als verlörst du eine schmeichelhafte Illusion. Moi qui croyais + Infinitiv oder que…"
+      },
+      "example": {
+        "text": "Moi qui croyais faire bonne impression !",
+        "translation": {
+          "en": "And here I was thinking I was making a good impression!",
+          "de": "Und ich dachte, ich mache einen guten Eindruck!"
+        }
+      }
+    },
+    {
+      "id": "partout",
+      "text": "Un partout, balle au centre.",
+      "openEnd": false,
+      "translations": { "en": ["One all, we’re even."], "de": ["Eins zu eins, wir sind quitt."] },
+      "explanation": {
+        "en": "A football image, informal: each side has scored, so the contest stops there and you start afresh.",
+        "fr": "Image du football, familière : chacun a marqué, on arrête la joute et on repart de zéro.",
+        "de": "Umgangssprachliches Bild aus dem Fußball: Beide haben getroffen, man beendet das Duell und fängt neu an."
+      },
+      "example": {
+        "text": "Nous nous sommes bien taquinés : un partout, balle au centre !",
+        "translation": {
+          "en": "We’ve teased each other nicely: one all, we’re even!",
+          "de": "Wir haben uns schön geneckt: Eins zu eins, wir sind quitt!"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

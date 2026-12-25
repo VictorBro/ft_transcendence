@@ -1,6 +1,5 @@
-import { copyFile, mkdir, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
-import { tmpdir } from 'node:os';
-import { dirname, join } from 'node:path';
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 
 import { INestApplication } from '@nestjs/common';
 import { Test } from '@nestjs/testing';
@@ -9,7 +8,7 @@ import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 
 import type { Language, Level } from '@ft/shared';
 
-import { findContentDir, seedLessons } from '../prisma/seed';
+import { writeLessons } from '../prisma/seed';
 import { AppModule } from '../src/app.module';
 import { configureApp } from '../src/app.setup';
 import { lessonAttempts } from '../src/metrics/metrics';
@@ -32,7 +31,6 @@ import { seriesValue } from './metrics.fixtures';
 describe('lesson attempts (e2e)', () => {
   let app: INestApplication;
   let prisma: PrismaService;
-  let contentDir: string | undefined;
 
   const stamp = Date.now();
   const emails: string[] = [];
@@ -115,9 +113,6 @@ describe('lesson attempts (e2e)', () => {
     // The users first: their courses, attempts and results cascade, then nothing blocks the lessons.
     await prisma.user.deleteMany({ where: { email: { in: emails } } });
     await prisma.lesson.deleteMany({ where: TEST_LESSONS });
-    if (contentDir !== undefined) {
-      await rm(dirname(contentDir), { recursive: true, force: true });
-    }
     await app.close();
     vi.useRealTimers();
   });
@@ -405,20 +400,8 @@ describe('lesson attempts (e2e)', () => {
     expect(await saved()).toBe(100);
   });
 
-  /**
-   * The seed runs on a copy of the real content, plus an outline file of one
-   * test lesson on the short brief: without the real files, the lessons
-   * already in the database would count as deleted.
-   */
+  /** The seed's own write, for the one lesson of this test. */
   it('deletes the unfinished attempts of a lesson a reseed changes: the old id is stale, a start makes a new one', async () => {
-    const realDir = dirname(findContentDir('outlines'));
-    contentDir = join(await mkdtemp(join(tmpdir(), 'attempt-reseed-')), 'content');
-    for (const folder of ['outlines', 'briefs', 'lessons']) {
-      await mkdir(join(contentDir, folder), { recursive: true });
-      for (const name of await readdir(join(realDir, folder))) {
-        await copyFile(join(realDir, folder, name), join(contentDir, folder, name));
-      }
-    }
     const brief = JSON.parse(
       await readFile(
         join(
@@ -428,32 +411,33 @@ describe('lesson attempts (e2e)', () => {
         'utf8',
       ),
     );
-    const write = async (title: string) => {
-      const entry = {
-        id: RESEEDED,
-        kind: 'vocabulary',
-        theme: 'education',
-        workingTitle: 'Planned',
-        intent: 'Planned.',
-      };
-      await writeFile(
-        join(contentDir!, 'outlines', 'fr-test.json'),
-        JSON.stringify({ lang: 'fr', level: 'A1', entries: [entry] }),
+    const reseed = (title: string) =>
+      writeLessons(
+        [
+          {
+            id: RESEEDED,
+            lang: 'fr',
+            level: 'A1',
+            position: 1,
+            kind: 'vocabulary',
+            topic: null,
+            theme: 'education',
+            title,
+            summary: brief.objective.fr,
+            brief: { ...brief, id: RESEEDED, title },
+            content: null,
+            ready: true,
+          },
+        ],
+        prisma,
       );
-      await writeFile(
-        join(contentDir!, 'briefs', `${RESEEDED}.json`),
-        JSON.stringify({ ...brief, id: RESEEDED, title }),
-      );
-    };
-    await write(brief.title);
-    await seedLessons(contentDir, prisma);
+    await reseed(brief.title);
 
     const { agent } = await learner('reseed');
     const old = await openAttempt(agent, prisma, 'fr', RESEEDED);
     await old.send(0).expect(200);
 
-    await write(`${brief.title} bis`);
-    expect(await seedLessons(contentDir, prisma)).toBe(1);
+    expect(await reseed(`${brief.title} bis`)).toBe(1);
 
     const stale = await old.send(1).expect(409);
     expect(stale.body.message).toBe('attempt.stale');

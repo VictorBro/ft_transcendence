@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 2,
+  "id": "de-describing-a-missing-word",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein fehlendes Wort umschreiben",
+  "objective": {
+    "en": "Say that you can’t think of a word, describe the thing and what it is for, and confirm the right word.",
+    "fr": "Dire qu’un mot t’échappe, décrire l’objet et son usage, et confirmer le bon mot.",
+    "de": "Sagen, dass dir ein Wort fehlt, das Ding und seine Funktion beschreiben und das richtige Wort bestätigen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:59:49.956Z",
+    "inputHashes": { "outline": "28691be4fa681ccc5eb8340f0452bb0b7a43f5bf78c9459374e2548f87cf6c69" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "In a household goods shop, a customer describes a thing whose name she can’t remember; the shop assistant helps her.",
+    "fr": "Dans un magasin d’articles ménagers, une cliente décrit un objet dont le nom lui échappe ; le vendeur l’aide.",
+    "de": "In einem Haushaltswarengeschäft beschreibt eine Kundin ein Ding, dessen Namen sie nicht mehr weiß; der Verkäufer hilft ihr."
+  },
+  "coverageNotes": {
+    "en": "Saying a word is missing (Mir fällt das Wort nicht ein., Wie heißt das noch mal?), describing the thing (Das ist so ein Ding …) and its use (Damit macht man …), then checking and confirming the word (Meinen Sie …?, Genau, das meine ich!).",
+    "fr": "Dire qu’un mot manque (Mir fällt das Wort nicht ein., Wie heißt das noch mal?), décrire l’objet (Das ist so ein Ding …) et son usage (Damit macht man …), puis vérifier et confirmer le mot (Meinen Sie …?, Genau, das meine ich!).",
+    "de": "Sagen, dass ein Wort fehlt (Mir fällt das Wort nicht ein., Wie heißt das noch mal?), das Ding (Das ist so ein Ding …) und seine Funktion (Damit macht man …) beschreiben, dann das Wort klären und bestätigen (Meinen Sie …?, Genau, das meine ich!)."
+  },
+  "prerequisites": [
+    {
+      "en": "Separable verbs and the dative pronoun mir.",
+      "fr": "Les verbes séparables et le pronom datif mir.",
+      "de": "Trennbare Verben und das Dativpronomen mir."
+    }
+  ],
+  "roles": [
+    {
+      "id": "verkaeufer",
+      "label": "der Verkäufer",
+      "translation": { "en": "the shop assistant", "fr": "le vendeur" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "mir-faellt",
+      "text": "Mir fällt das Wort nicht ein.",
+      "openEnd": false,
+      "translations": { "en": ["I can’t think of the word."], "fr": ["Le mot ne me revient pas."] },
+      "explanation": {
+        "en": "Says that a word has slipped your mind. The verb is einfallen, and the person is in the dative: mir.",
+        "fr": "Pour dire qu’un mot t’échappe. Le verbe est einfallen, et la personne est au datif : mir.",
+        "de": "So sagst du, dass dir ein Wort fehlt. Das Verb ist einfallen, und die Person steht im Dativ: mir."
+      },
+      "example": {
+        "text": "Einen Moment, mir fällt das Wort nicht ein.",
+        "translation": {
+          "en": "One moment, I can’t think of the word.",
+          "fr": "Un instant, le mot ne me revient pas."
+        }
+      }
+    },
+    {
+      "id": "wie-heisst-das",
+      "text": "Wie heißt das noch mal?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What’s that called again?"],
+        "fr": ["Comment ça s’appelle, déjà ?"]
+      },
+      "explanation": {
+        "en": "Asks for a word you used to know. Noch mal means “again”. It works with du and with Sie.",
+        "fr": "Pour demander un mot que tu connaissais. Noch mal correspond ici à « déjà ». Convient avec du et avec Sie.",
+        "de": "So fragst du nach einem Wort, das du eigentlich kennst. Das passt bei du und bei Sie."
+      },
+      "example": {
+        "text": "Das Ding für Weinflaschen, wie heißt das noch mal?",
+        "translation": {
+          "en": "The thing for wine bottles, what’s that called again?",
+          "fr": "Le truc pour les bouteilles de vin, comment ça s’appelle, déjà ?"
+        }
+      }
+    },
+    {
+      "id": "so-ein-ding",
+      "text": "Das ist so ein Ding",
+      "openEnd": true,
+      "translations": { "en": ["It’s a sort of thing"], "fr": ["C’est une sorte de truc"] },
+      "explanation": {
+        "en": "Starts a description when the word is missing. Add für, mit or aus: für die Küche, mit Löchern, aus Metall. Ding is everyday language.",
+        "fr": "Commence une description quand le mot manque. Ajoute für, mit ou aus : für die Küche, mit Löchern, aus Metall. Ding est un mot familier.",
+        "de": "So beginnst du eine Beschreibung, wenn das Wort fehlt. Ergänze für, mit oder aus: für die Küche, mit Löchern, aus Metall. Ding ist Alltagssprache."
+      },
+      "example": {
+        "text": "Das ist so ein Ding für die Küche.",
+        "translation": {
+          "en": "It’s a sort of thing for the kitchen.",
+          "fr": "C’est une sorte de truc pour la cuisine."
+        }
+      }
+    },
+    {
+      "id": "damit-macht-man",
+      "text": "Damit macht man",
+      "openEnd": true,
+      "translations": { "en": ["You use it to"], "fr": ["Ça sert à"] },
+      "explanation": {
+        "en": "Says what a thing is for, with verbs such as aufmachen or sauber machen. Auf or sauber goes to the end.",
+        "fr": "Pour dire à quoi sert un objet, avec des verbes comme aufmachen ou sauber machen. Auf ou sauber va à la fin.",
+        "de": "So sagst du, wozu ein Ding da ist, mit Verben wie aufmachen oder sauber machen. Auf oder sauber steht am Ende."
+      },
+      "example": {
+        "text": "Damit macht man Dosen auf.",
+        "translation": {
+          "en": "You use it to open tins.",
+          "fr": "Ça sert à ouvrir les boîtes de conserve."
+        }
+      }
+    },
+    {
+      "id": "meinen-sie",
+      "text": "Meinen Sie",
+      "openEnd": true,
+      "translations": { "en": ["Do you mean"], "fr": ["Vous voulez dire"] },
+      "explanation": {
+        "en": "Suggests the word to the other person, with the accusative. Formal (Sie); with du, say Meinst du …?",
+        "fr": "Pour proposer le mot à l’autre personne, avec l’accusatif. Formel (Sie) ; avec du, on dit Meinst du …?",
+        "de": "So schlägst du der anderen Person das Wort vor, mit Akkusativ. Formell (Sie); mit du sagst du Meinst du …?"
+      },
+      "example": {
+        "text": "Meinen Sie einen Dosenöffner?",
+        "translation": {
+          "en": "Do you mean a tin opener?",
+          "fr": "Vous voulez dire un ouvre-boîte ?"
+        }
+      }
+    },
+    {
+      "id": "genau-das",
+      "text": "Genau, das meine ich!",
+      "openEnd": false,
+      "translations": {
+        "en": ["Exactly, that’s what I mean!"],
+        "fr": ["Exactement, c’est ce que je veux dire !"]
+      },
+      "explanation": {
+        "en": "Confirms that the other person has found the right word. It works with du and with Sie.",
+        "fr": "Pour confirmer que l’autre personne a trouvé le bon mot. Convient avec du et avec Sie.",
+        "de": "So bestätigst du, dass die andere Person das richtige Wort gefunden hat. Das passt bei du und bei Sie."
+      },
+      "example": {
+        "text": "Ein Sieb? Genau, das meine ich!",
+        "translation": {
+          "en": "A sieve? Exactly, that’s what I mean!",
+          "fr": "Une passoire ? Exactement, c’est ce que je veux dire !"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "dose",
+      "term": "Dose",
+      "teachingForm": "die Dose",
+      "translations": { "en": ["tin", "can"], "fr": ["boîte de conserve", "boîte"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Dose, plural die Dosen.",
+        "fr": "Nom féminin : die Dose, pluriel die Dosen.",
+        "de": "Feminines Nomen: die Dose, Plural die Dosen."
+      },
+      "example": {
+        "text": "Die Dose ist noch zu.",
+        "translation": {
+          "en": "The tin is still closed.",
+          "fr": "La boîte de conserve est encore fermée."
+        }
+      }
+    },
+    {
+      "id": "dosenoeffner",
+      "term": "Dosenöffner",
+      "teachingForm": "der Dosenöffner",
+      "translations": { "en": ["tin opener", "can opener"], "fr": ["ouvre-boîte"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Dosenöffner. It opens tins (Dosen).",
+        "fr": "Nom masculin : der Dosenöffner. Il ouvre les boîtes de conserve (Dosen).",
+        "de": "Maskulines Nomen: der Dosenöffner. Er öffnet Dosen."
+      },
+      "example": {
+        "text": "Der Dosenöffner liegt in der Küche.",
+        "translation": {
+          "en": "The tin opener is in the kitchen.",
+          "fr": "L’ouvre-boîte est dans la cuisine."
+        }
+      }
+    },
+    {
+      "id": "korkenzieher",
+      "term": "Korkenzieher",
+      "teachingForm": "der Korkenzieher",
+      "translations": { "en": ["corkscrew"], "fr": ["tire-bouchon"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Korkenzieher. It pulls out (ziehen) the cork.",
+        "fr": "Nom masculin : der Korkenzieher. Il tire (ziehen) le bouchon.",
+        "de": "Maskulines Nomen: der Korkenzieher. Er zieht den Korken aus der Flasche."
+      },
+      "example": {
+        "text": "Wir brauchen einen Korkenzieher für den Wein.",
+        "translation": {
+          "en": "We need a corkscrew for the wine.",
+          "fr": "Il nous faut un tire-bouchon pour le vin."
+        }
+      }
+    },
+    {
+      "id": "sieb",
+      "term": "Sieb",
+      "teachingForm": "das Sieb",
+      "translations": { "en": ["sieve", "colander", "strainer"], "fr": ["passoire", "tamis"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Sieb. The water runs out through the holes.",
+        "fr": "Nom neutre : das Sieb. L’eau s’écoule par les trous.",
+        "de": "Neutrales Nomen: das Sieb. Das Wasser läuft durch die Löcher."
+      },
+      "example": {
+        "text": "Das Sieb hat viele kleine Löcher.",
+        "translation": {
+          "en": "The sieve has lots of small holes.",
+          "fr": "La passoire a beaucoup de petits trous."
+        }
+      }
+    },
+    {
+      "id": "aufmachen",
+      "term": "aufmachen",
+      "teachingForm": "aufmachen",
+      "translations": { "en": ["to open"], "fr": ["ouvrir"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb: Ich mache die Dose auf.",
+        "fr": "Verbe séparable : Ich mache die Dose auf.",
+        "de": "Trennbares Verb: Ich mache die Dose auf."
+      },
+      "example": {
+        "text": "Kannst du bitte die Flasche aufmachen?",
+        "translation": {
+          "en": "Can you open the bottle, please?",
+          "fr": "Tu peux ouvrir la bouteille, s’il te plaît ?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

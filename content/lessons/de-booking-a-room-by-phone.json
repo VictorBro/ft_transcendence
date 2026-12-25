@@ -1,0 +1,1612 @@
+{
+  "schemaVersion": 2,
+  "id": "de-booking-a-room-by-phone",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Zimmer telefonisch reservieren",
+  "objective": {
+    "en": "Book a hotel room by phone, give your dates and ask about the price, breakfast and cancellation.",
+    "fr": "Réserver une chambre d’hôtel par téléphone, donner tes dates et te renseigner sur le prix, le petit-déjeuner et l’annulation.",
+    "de": "Telefonisch ein Hotelzimmer reservieren, den Zeitraum nennen und nach Preis, Frühstück und Stornierung fragen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:46:19.752Z",
+    "inputHashes": {
+      "outline": "5637bb6ac412c6f9d2396ec33d0532f453c515d63770b39e7b81ff3fd386d579",
+      "brief": "877badf55b1e977cfb4baaceee2b9473978cbb177d690684563324eed54dd11c"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["anreise", "abreise", "aufpreis", "zustellbett", "tiefgarage"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "doppelzimmer",
+                "zeitraum",
+                "preis",
+                "fruehstueck",
+                "stornieren",
+                "name",
+                "bestaetigung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "rezeptionist",
+                  "text": "Hotel Seeblick, guten Tag. Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Hotel Seeblick, good afternoon. What can I do for you?",
+                    "fr": "Hôtel Seeblick, bonjour. Que puis-je faire pour vous ?"
+                  },
+                  "note": {
+                    "en": "On the phone, a business gives its name first.",
+                    "fr": "Au téléphone, une entreprise donne d’abord son nom.",
+                    "de": "Am Telefon nennt ein Unternehmen zuerst seinen Namen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "anruferin",
+                  "text": "Guten Tag. Ich möchte ein Doppelzimmer reservieren.",
+                  "translation": {
+                    "en": "Good afternoon. I would like to book a double room.",
+                    "fr": "Bonjour. Je voudrais réserver une chambre double."
+                  },
+                  "note": {
+                    "en": "After möchte, the infinitive reservieren stands at the end.",
+                    "fr": "Après möchte, l’infinitif reservieren se place à la fin.",
+                    "de": "Nach möchte steht der Infinitiv reservieren am Ende."
+                  },
+                  "expressionIds": ["doppelzimmer"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "rezeptionist",
+                  "text": "Sehr gern. Für welchen Zeitraum?",
+                  "translation": {
+                    "en": "Certainly. For what dates?",
+                    "fr": "Très volontiers. Pour quelles dates ?"
+                  },
+                  "note": {
+                    "en": "Für takes the accusative: der Zeitraum, für welchen Zeitraum.",
+                    "fr": "Für est suivi de l’accusatif : der Zeitraum, für welchen Zeitraum.",
+                    "de": "Nach für steht der Akkusativ: der Zeitraum, für welchen Zeitraum."
+                  },
+                  "expressionIds": ["zeitraum"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "anruferin",
+                  "text": "Vom 3. bis 5. Juni, also zwei Nächte. Was kostet das Zimmer pro Nacht?",
+                  "translation": {
+                    "en": "From 3 to 5 June, so two nights. How much is the room per night?",
+                    "fr": "Du 3 au 5 juin, donc deux nuits. Combien coûte la chambre par nuit ?"
+                  },
+                  "note": {
+                    "en": "You say: vom dritten bis fünften Juni.",
+                    "fr": "On dit : vom dritten bis fünften Juni.",
+                    "de": "Man sagt: vom dritten bis fünften Juni."
+                  },
+                  "expressionIds": ["preis"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "rezeptionist",
+                  "text": "110 Euro. Für ein Zimmer mit Blick auf den See zahlen Sie einen Aufpreis von 15 Euro.",
+                  "translation": {
+                    "en": "110 euros. For a room with a view of the lake you pay an extra charge of 15 euros.",
+                    "fr": "110 euros. Pour une chambre avec vue sur le lac, vous payez un supplément de 15 euros."
+                  },
+                  "note": {
+                    "en": "Der Aufpreis comes on top of the normal price: 110 + 15 euros.",
+                    "fr": "Der Aufpreis s’ajoute au prix normal : 110 + 15 euros.",
+                    "de": "Der Aufpreis kommt zum normalen Preis dazu: 110 + 15 Euro."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "anruferin",
+                  "text": "Dann nehme ich das Zimmer ohne Seeblick. Ist das Frühstück inklusive?",
+                  "translation": {
+                    "en": "Then I’ll take the room without a lake view. Is breakfast included?",
+                    "fr": "Alors je prends la chambre sans vue sur le lac. Le petit-déjeuner est-il compris ?"
+                  },
+                  "note": {
+                    "en": "In a yes/no question, the verb comes first.",
+                    "fr": "Dans une question à laquelle on répond par oui ou non, le verbe vient en premier.",
+                    "de": "In einer Ja-Nein-Frage steht das Verb am Anfang."
+                  },
+                  "expressionIds": ["fruehstueck"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "rezeptionist",
+                  "text": "Ja, das ist im Preis enthalten. Nur die Tiefgarage kostet extra.",
+                  "translation": {
+                    "en": "Yes, that is included in the price. Only the underground car park costs extra.",
+                    "fr": "Oui, c’est compris dans le prix. Seul le parking souterrain est en supplément."
+                  },
+                  "note": {
+                    "en": "Im Preis enthalten means the same as inklusive here.",
+                    "fr": "Im Preis enthalten a ici le même sens que inklusive.",
+                    "de": "Im Preis enthalten bedeutet hier dasselbe wie inklusive."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "anruferin",
+                  "text": "Gut, wir kommen mit dem Zug. Kann ich kostenlos stornieren?",
+                  "translation": {
+                    "en": "Good, we’re coming by train. Can I cancel free of charge?",
+                    "fr": "Bien, nous venons en train. Est-ce que je peux annuler gratuitement ?"
+                  },
+                  "note": {
+                    "en": "Ask about this before you give your name for the booking.",
+                    "fr": "Pose cette question avant de donner ton nom pour la réservation.",
+                    "de": "Stell diese Frage, bevor du deinen Namen für die Reservierung nennst."
+                  },
+                  "expressionIds": ["stornieren"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "rezeptionist",
+                  "text": "Ja, bis drei Tage vor der Anreise. Auf welchen Namen darf ich reservieren?",
+                  "translation": {
+                    "en": "Yes, up to three days before arrival. What name shall I put the booking under?",
+                    "fr": "Oui, jusqu’à trois jours avant l’arrivée. À quel nom dois-je faire la réservation ?"
+                  },
+                  "note": {
+                    "en": "Bis drei Tage vor … gives the last moment when it is still possible.",
+                    "fr": "Bis drei Tage vor … indique le dernier moment où c’est encore possible.",
+                    "de": "Bis drei Tage vor … nennt den letzten Zeitpunkt, an dem es noch möglich ist."
+                  },
+                  "expressionIds": ["name"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "anruferin",
+                  "text": "Auf den Namen Vogt, mit V. Könnten Sie mir eine Bestätigung schicken?",
+                  "translation": {
+                    "en": "Under the name Vogt, with a V. Could you send me a confirmation?",
+                    "fr": "Au nom de Vogt, avec un V. Pourriez-vous m’envoyer une confirmation ?"
+                  },
+                  "note": {
+                    "en": "Der Name takes -n in the accusative: auf den Namen.",
+                    "fr": "Der Name prend un -n à l’accusatif : auf den Namen.",
+                    "de": "Der Name bekommt im Akkusativ ein -n: auf den Namen."
+                  },
+                  "expressionIds": ["bestaetigung"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "rezeptionist",
+                  "text": "Selbstverständlich. Sie bekommen sie heute noch per SMS.",
+                  "translation": {
+                    "en": "Of course. You’ll get it by text message today.",
+                    "fr": "Bien sûr. Vous la recevrez par SMS aujourd’hui même."
+                  },
+                  "note": {
+                    "en": "The second sie means die Bestätigung.",
+                    "fr": "Le deuxième sie désigne die Bestätigung.",
+                    "de": "Das zweite sie steht für die Bestätigung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "anruferin",
+                  "text": "Vielen Dank. Auf Wiederhören!",
+                  "translation": {
+                    "en": "Thank you very much. Goodbye!",
+                    "fr": "Merci beaucoup. Au revoir !"
+                  },
+                  "note": {
+                    "en": "On the phone, the formal goodbye is Auf Wiederhören.",
+                    "fr": "Au téléphone, on prend congé de façon formelle avec Auf Wiederhören.",
+                    "de": "Am Telefon verabschiedet man sich formell mit Auf Wiederhören."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "doppelzimmer",
+                  "answerExplanation": {
+                    "en": "Ich möchte makes a polite request; das Doppelzimmer is a room for two.",
+                    "fr": "Ich möchte exprime une demande polie ; das Doppelzimmer est une chambre pour deux.",
+                    "de": "Ich möchte ist eine höfliche Bitte; das Doppelzimmer ist ein Zimmer für zwei."
+                  }
+                },
+                {
+                  "id": "zeitraum",
+                  "answerExplanation": {
+                    "en": "Der Zeitraum is the time from the first to the last day.",
+                    "fr": "Der Zeitraum est la période du premier au dernier jour.",
+                    "de": "Der Zeitraum ist die Zeit vom ersten bis zum letzten Tag."
+                  }
+                },
+                {
+                  "id": "preis",
+                  "answerExplanation": {
+                    "en": "Was kostet …? asks the price; pro Nacht means for each night.",
+                    "fr": "Was kostet … ? demande le prix ; pro Nacht veut dire par nuit.",
+                    "de": "Was kostet …? fragt nach dem Preis; pro Nacht heißt für jede Nacht."
+                  }
+                },
+                {
+                  "id": "fruehstueck",
+                  "answerExplanation": {
+                    "en": "Inklusive means that it is part of the price.",
+                    "fr": "Inklusive veut dire que c’est compris dans le prix.",
+                    "de": "Inklusive heißt, dass es zum Preis gehört."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "stornieren",
+                  "answerExplanation": {
+                    "en": "Stornieren is to cancel a booking; kostenlos means without paying.",
+                    "fr": "Stornieren, c’est annuler une réservation ; kostenlos veut dire sans payer.",
+                    "de": "Stornieren heißt, eine Buchung rückgängig zu machen; kostenlos heißt, ohne zu bezahlen."
+                  }
+                },
+                {
+                  "id": "name",
+                  "answerExplanation": {
+                    "en": "You book auf einen Namen: under a name.",
+                    "fr": "On réserve auf einen Namen : à un nom.",
+                    "de": "Man reserviert auf einen Namen."
+                  }
+                },
+                {
+                  "id": "bestaetigung",
+                  "answerExplanation": {
+                    "en": "Könnten Sie …? is a polite request; die Bestätigung is the confirmation.",
+                    "fr": "Könnten Sie … ? est une demande polie ; die Bestätigung est la confirmation.",
+                    "de": "Könnten Sie …? ist eine höfliche Bitte; die Bestätigung zeigt, dass du reserviert hast."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "anreise",
+                  "answerExplanation": {
+                    "en": "An- points towards the place: you arrive.",
+                    "fr": "An- indique le mouvement vers le lieu : tu arrives.",
+                    "de": "An- zeigt zum Ort hin: Du kommst an."
+                  }
+                },
+                {
+                  "id": "abreise",
+                  "answerExplanation": {
+                    "en": "Ab- points away from the place: you leave.",
+                    "fr": "Ab- indique le mouvement qui s’éloigne du lieu : tu pars.",
+                    "de": "Ab- zeigt vom Ort weg: Du fährst ab."
+                  }
+                },
+                {
+                  "id": "aufpreis",
+                  "answerExplanation": {
+                    "en": "Der Aufpreis is paid on top of the normal price.",
+                    "fr": "Der Aufpreis se paie en plus du prix normal.",
+                    "de": "Den Aufpreis zahlst du zusätzlich zum normalen Preis."
+                  }
+                },
+                {
+                  "id": "zustellbett",
+                  "answerExplanation": {
+                    "en": "Das Zustellbett is a bed that is added to the room.",
+                    "fr": "Das Zustellbett est un lit qu’on ajoute dans la chambre.",
+                    "de": "Das Zustellbett wird zusätzlich ins Zimmer gestellt."
+                  }
+                },
+                {
+                  "id": "tiefgarage",
+                  "answerExplanation": {
+                    "en": "Tief means deep: the car park is below ground.",
+                    "fr": "Tief veut dire profond : le parking est sous terre.",
+                    "de": "Tief heißt hier: Die Garage liegt unter der Erde."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["anreise", "abreise", "aufpreis", "zustellbett", "tiefgarage"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "doppelzimmer",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Hotel Post, guten Morgen. Was kann ich für Sie tun?"
+              },
+              "roleId": "anruferin",
+              "before": "Guten Morgen.",
+              "after": "mit zwei getrennten Betten reservieren.",
+              "choiceExpressionIds": ["fruehstueck", "doppelzimmer", "stornieren", "bestaetigung"],
+              "answerExplanation": {
+                "en": "The sentence ends with reservieren, so it needs möchte and the room.",
+                "fr": "La phrase se termine par reservieren : il faut donc möchte et la chambre.",
+                "de": "Der Satz endet mit reservieren, also braucht er möchte und das Zimmer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "zeitraum",
+              "context": {
+                "roleId": "anruferin",
+                "text": "Guten Tag, ich brauche ein Zimmer für zwei Personen."
+              },
+              "roleId": "rezeptionist",
+              "before": "Sehr gern.",
+              "after": "",
+              "choiceExpressionIds": ["preis", "stornieren", "zeitraum", "bestaetigung"],
+              "answerExplanation": {
+                "en": "The receptionist needs the dates. The other questions are the caller’s.",
+                "fr": "Le réceptionniste a besoin des dates. Les autres questions sont celles de l’appelante.",
+                "de": "Der Rezeptionist braucht die Reisedaten. Die anderen Fragen stellt die Anruferin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "preis",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Ja, wir haben noch ein Zimmer mit Balkon frei."
+              },
+              "roleId": "anruferin",
+              "before": "Ich möchte höchstens 100 Euro ausgeben.",
+              "after": "",
+              "choiceExpressionIds": ["preis", "zeitraum", "stornieren", "name"],
+              "answerExplanation": {
+                "en": "She has a limit of 100 euros, so she asks the price.",
+                "fr": "Elle a une limite de 100 euros, donc elle demande le prix.",
+                "de": "Sie will nicht mehr als 100 Euro zahlen, also fragt sie nach dem Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "fruehstueck",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Das Doppelzimmer kostet 140 Euro pro Nacht."
+              },
+              "roleId": "anruferin",
+              "before": "Wir möchten morgens im Hotel essen.",
+              "after": "",
+              "choiceExpressionIds": ["stornieren", "name", "zeitraum", "fruehstueck"],
+              "answerExplanation": {
+                "en": "Morgens essen points to breakfast.",
+                "fr": "Morgens essen fait penser au petit-déjeuner.",
+                "de": "Morgens essen passt zum Frühstück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "stornieren",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Soll ich das Zimmer gleich für Sie buchen?"
+              },
+              "roleId": "anruferin",
+              "before": "Vielleicht kann ich doch nicht kommen.",
+              "after": "",
+              "choiceExpressionIds": ["preis", "stornieren", "fruehstueck", "zeitraum"],
+              "answerExplanation": {
+                "en": "She may not be able to come, so she asks about cancelling.",
+                "fr": "Elle ne pourra peut-être pas venir, donc elle se renseigne sur l’annulation.",
+                "de": "Sie kann vielleicht nicht kommen, also fragt sie nach der Stornierung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "name",
+              "context": {
+                "roleId": "anruferin",
+                "text": "Gut, ich nehme das Zimmer vom 1. bis 4. Juli."
+              },
+              "roleId": "rezeptionist",
+              "before": "Sehr schön.",
+              "after": "",
+              "choiceExpressionIds": ["zeitraum", "fruehstueck", "name", "preis"],
+              "answerExplanation": {
+                "en": "The dates are already clear; the receptionist still needs the name.",
+                "fr": "Les dates sont déjà connues ; il manque encore le nom au réceptionniste.",
+                "de": "Der Zeitraum ist schon klar; der Rezeptionist braucht noch den Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "bestaetigung",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "So, das Zimmer ist für Sie reserviert."
+              },
+              "roleId": "anruferin",
+              "before": "Danke. Ich brauche noch etwas Schriftliches.",
+              "after": "",
+              "choiceExpressionIds": ["bestaetigung", "preis", "zeitraum", "stornieren"],
+              "answerExplanation": {
+                "en": "Etwas Schriftliches is something in writing: the confirmation.",
+                "fr": "Etwas Schriftliches, c’est quelque chose d’écrit : la confirmation.",
+                "de": "Etwas Schriftliches ist hier die Bestätigung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "doppelzimmer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "ein Doppelzimmer" },
+                { "tokenId": "t4", "text": "mit Balkon" },
+                { "tokenId": "t5", "text": "reservieren." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Möchte is in position 2, the infinitive reservieren at the end.",
+                "fr": "Möchte est en position 2, l’infinitif reservieren à la fin.",
+                "de": "Möchte steht auf Position 2, der Infinitiv reservieren am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "zeitraum",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Für" },
+                { "tokenId": "t2", "text": "welchen" },
+                { "tokenId": "t3", "text": "Zeitraum" },
+                { "tokenId": "t4", "text": "möchten" },
+                { "tokenId": "t5", "text": "Sie" },
+                { "tokenId": "t6", "text": "das Zimmer" },
+                { "tokenId": "t7", "text": "reservieren?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Für welchen Zeitraum takes position 1, then comes the verb.",
+                "fr": "Für welchen Zeitraum occupe la position 1, puis vient le verbe.",
+                "de": "Für welchen Zeitraum steht auf Position 1, dann kommt das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "preis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung," },
+                { "tokenId": "t2", "text": "was" },
+                { "tokenId": "t3", "text": "kostet" },
+                { "tokenId": "t4", "text": "das Zimmer" },
+                { "tokenId": "t5", "text": "pro Nacht?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Question word, verb, then the room; pro Nacht closes the question.",
+                "fr": "Mot interrogatif, verbe, puis la chambre ; pro Nacht termine la question.",
+                "de": "Fragewort, Verb, dann das Zimmer; pro Nacht steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "fruehstueck",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ist" },
+                { "tokenId": "t2", "text": "das Frühstück" },
+                { "tokenId": "t3", "text": "inklusive" },
+                { "tokenId": "t4", "text": "oder" },
+                { "tokenId": "t5", "text": "kostet" },
+                { "tokenId": "t6", "text": "es extra?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Both parts are yes/no questions, so each begins with its verb.",
+                "fr": "Les deux parties sont des questions en oui ou non : chacune commence par son verbe.",
+                "de": "Beide Teile sind Ja-Nein-Fragen, deshalb beginnt jeder mit dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "stornieren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Kann ich" },
+                { "tokenId": "t2", "text": "kostenlos" },
+                { "tokenId": "t3", "text": "stornieren," },
+                { "tokenId": "t4", "text": "wenn ich" },
+                { "tokenId": "t5", "text": "krank" },
+                { "tokenId": "t6", "text": "werde?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the question with stornieren at its end, then the wenn clause with its verb last.",
+                "fr": "D’abord la question avec stornieren à la fin, puis la subordonnée avec wenn, verbe en dernier.",
+                "de": "Zuerst die Frage mit stornieren am Ende, dann der Nebensatz mit wenn und dem Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "name",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und" },
+                { "tokenId": "t2", "text": "auf" },
+                { "tokenId": "t3", "text": "welchen" },
+                { "tokenId": "t4", "text": "Namen" },
+                { "tokenId": "t5", "text": "darf" },
+                { "tokenId": "t6", "text": "ich" },
+                { "tokenId": "t7", "text": "reservieren?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The preposition auf stands before the question word: auf welchen Namen.",
+                "fr": "La préposition auf se place devant le mot interrogatif : auf welchen Namen.",
+                "de": "Die Präposition auf steht vor dem Fragewort: auf welchen Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "bestaetigung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Könnten" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "eine Bestätigung" },
+                { "tokenId": "t5", "text": "schicken," },
+                { "tokenId": "t6", "text": "am besten per E-Mail?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The dative pronoun mir comes before the noun eine Bestätigung.",
+                "fr": "Le pronom au datif mir se place avant le nom eine Bestätigung.",
+                "de": "Das Dativpronomen mir steht vor dem Nomen eine Bestätigung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "doppelzimmer",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Hotel Adler, guten Tag. Wie kann ich Ihnen helfen?"
+              },
+              "roleId": "anruferin",
+              "options": [
+                { "optionId": "o1", "text": "Nein, das Frühstück kostet extra." },
+                {
+                  "optionId": "o2",
+                  "text": "Guten Tag. Ich möchte ein Doppelzimmer für drei Nächte reservieren."
+                },
+                { "optionId": "o3", "text": "Bis drei Tage vor der Anreise." },
+                { "optionId": "o4", "text": "Auf den Namen Vogt, mit V." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The receptionist offers help: the caller says what she wants.",
+                "fr": "Le réceptionniste propose son aide : l’appelante dit ce qu’elle veut.",
+                "de": "Der Rezeptionist bietet Hilfe an: Die Anruferin sagt, was sie möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "zeitraum",
+              "context": {
+                "roleId": "anruferin",
+                "text": "Haben Sie im September noch ein Zimmer frei?"
+              },
+              "roleId": "rezeptionist",
+              "options": [
+                { "optionId": "o1", "text": "Vielen Dank für die Bestätigung." },
+                { "optionId": "o2", "text": "Das Frühstück gibt es ab 7 Uhr." },
+                { "optionId": "o3", "text": "Ja, da ist noch etwas frei. Für welchen Zeitraum?" },
+                { "optionId": "o4", "text": "Ich komme mit dem Zug." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "September is not precise enough, so he asks for the exact dates.",
+                "fr": "Septembre n’est pas assez précis, donc il demande les dates exactes.",
+                "de": "September ist nicht genau genug, also fragt er nach dem Zeitraum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "preis",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Ich kann Ihnen ein ruhiges Zimmer zum Garten anbieten."
+              },
+              "roleId": "anruferin",
+              "options": [
+                { "optionId": "o1", "text": "Das klingt gut. Was kostet das Zimmer pro Nacht?" },
+                { "optionId": "o2", "text": "Vom 3. bis 5. Juni, also zwei Nächte." },
+                { "optionId": "o3", "text": "Auf den Namen Vogt, mit V." },
+                { "optionId": "o4", "text": "Ja, bis 18 Uhr ist das kostenlos." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She likes the offer and asks the price.",
+                "fr": "L’offre lui plaît et elle demande le prix.",
+                "de": "Das Angebot gefällt ihr und sie fragt nach dem Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "fruehstueck",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Das Zimmer kostet 120 Euro pro Nacht."
+              },
+              "roleId": "anruferin",
+              "options": [
+                { "optionId": "o1", "text": "Guten Tag, hier spricht Lena Vogt." },
+                { "optionId": "o2", "text": "Für zwei Erwachsene und ein Kind." },
+                { "optionId": "o3", "text": "Das Zimmer hat 20 Quadratmeter." },
+                {
+                  "optionId": "o4",
+                  "text": "Ist das Frühstück inklusive oder bezahlt man es extra?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "After the price, she asks what it includes.",
+                "fr": "Après le prix, elle demande ce qu’il comprend.",
+                "de": "Nach dem Preis fragt sie, was darin enthalten ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "stornieren",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Möchten Sie das Zimmer fest buchen?"
+              },
+              "roleId": "anruferin",
+              "options": [
+                { "optionId": "o1", "text": "Mit V wie Vogel." },
+                { "optionId": "o2", "text": "Das kommt darauf an. Kann ich kostenlos stornieren?" },
+                { "optionId": "o3", "text": "Das Frühstück war sehr gut." },
+                { "optionId": "o4", "text": "Zwei Nächte, vom 3. bis 5. Juni." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Before she decides, she wants to know the cancellation conditions.",
+                "fr": "Avant de se décider, elle veut connaître les conditions d’annulation.",
+                "de": "Bevor sie sich entscheidet, will sie die Bedingungen für eine Stornierung kennen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "name",
+              "context": {
+                "roleId": "anruferin",
+                "text": "Das passt mir gut, ich nehme das Zimmer."
+              },
+              "roleId": "rezeptionist",
+              "options": [
+                { "optionId": "o1", "text": "Hotel Adler, guten Tag. Was kann ich für Sie tun?" },
+                { "optionId": "o2", "text": "Ich möchte lieber ein Einzelzimmer." },
+                {
+                  "optionId": "o3",
+                  "text": "Das freut mich. Auf welchen Namen darf ich reservieren?"
+                },
+                { "optionId": "o4", "text": "Nein, wir haben leider keine Tiefgarage." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She takes the room, so he needs her name for the booking.",
+                "fr": "Elle prend la chambre, il a donc besoin de son nom pour la réservation.",
+                "de": "Sie nimmt das Zimmer, also braucht er ihren Namen für die Reservierung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "bestaetigung",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Ich habe das Zimmer für Sie reserviert, Frau Vogt."
+              },
+              "roleId": "anruferin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vielen Dank! Könnten Sie mir eine Bestätigung schicken?"
+                },
+                { "optionId": "o2", "text": "Für welchen Zeitraum?" },
+                { "optionId": "o3", "text": "Haben Sie noch ein Zimmer frei?" },
+                { "optionId": "o4", "text": "Guten Tag, ich möchte ein Zimmer reservieren." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The booking is made; now she asks for a confirmation.",
+                "fr": "La réservation est faite ; maintenant, elle demande une confirmation.",
+                "de": "Das Zimmer ist reserviert; jetzt bittet sie um eine Bestätigung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-anreise",
+              "wordId": "anreise",
+              "prompt": { "en": "arrival at the hotel (Anr…)", "fr": "arrivée à l’hôtel (Anr…)" },
+              "accepted": { "answers": ["die Anreise"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Anreise.",
+                "fr": "Nom féminin : die Anreise.",
+                "de": "Feminines Nomen: die Anreise."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-abreise",
+              "wordId": "abreise",
+              "prompt": {
+                "en": "departure from the hotel (Abr…)",
+                "fr": "départ de l’hôtel (Abr…)"
+              },
+              "accepted": { "answers": ["die Abreise"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Abreise.",
+                "fr": "Nom féminin : die Abreise.",
+                "de": "Feminines Nomen: die Abreise."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-aufpreis",
+              "wordId": "aufpreis",
+              "prompt": { "en": "extra charge (Aufp…)", "fr": "supplément à payer (Aufp…)" },
+              "accepted": { "answers": ["der Aufpreis"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Preis: der Aufpreis.",
+                "fr": "Nom masculin, comme der Preis : der Aufpreis.",
+                "de": "Maskulines Nomen wie der Preis: der Aufpreis."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zustellbett",
+              "wordId": "zustellbett",
+              "prompt": { "en": "extra bed (Zust…)", "fr": "lit d’appoint (Zust…)" },
+              "accepted": { "answers": ["das Zustellbett"] },
+              "answerExplanation": {
+                "en": "Neuter noun, like das Bett: das Zustellbett.",
+                "fr": "Nom neutre, comme das Bett : das Zustellbett.",
+                "de": "Neutrales Nomen wie das Bett: das Zustellbett."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tiefgarage",
+              "wordId": "tiefgarage",
+              "prompt": { "en": "underground car park (T…)", "fr": "parking souterrain (T…)" },
+              "accepted": { "answers": ["die Tiefgarage"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Garage: die Tiefgarage.",
+                "fr": "Nom féminin, comme die Garage : die Tiefgarage.",
+                "de": "Feminines Nomen wie die Garage: die Tiefgarage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "doppelzimmer",
+              "context": { "roleId": "rezeptionist", "text": "Hotel am Markt, guten Tag!" },
+              "roleId": "anruferin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Guten Tag! Ich" },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "ein Doppelzimmer" },
+                { "tokenId": "t4", "text": "vom 8. bis" },
+                { "tokenId": "t5", "text": "10. Mai reservieren." },
+                { "tokenId": "t6", "text": "möchten" },
+                { "tokenId": "t7", "text": "einen Doppelzimmer" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With ich the form is möchte; Zimmer is neuter, so ein Doppelzimmer.",
+                "fr": "Avec ich, la forme est möchte ; Zimmer est neutre, donc ein Doppelzimmer.",
+                "de": "Zu ich gehört möchte; Zimmer ist neutral, also ein Doppelzimmer."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "preis",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Ja, im Mai haben wir noch ein Doppelzimmer frei."
+              },
+              "roleId": "anruferin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Schön. Was" },
+                { "tokenId": "t2", "text": "kostet" },
+                { "tokenId": "t3", "text": "das Zimmer" },
+                { "tokenId": "t4", "text": "pro Nacht?" },
+                { "tokenId": "t5", "text": "kosten" },
+                { "tokenId": "t6", "text": "pro Nächte?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Das Zimmer is singular, so kostet; after pro comes the singular Nacht.",
+                "fr": "Das Zimmer est au singulier, donc kostet ; après pro vient le singulier Nacht.",
+                "de": "Das Zimmer ist Singular, also kostet; nach pro steht hier der Singular Nacht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "name",
+              "context": {
+                "roleId": "anruferin",
+                "text": "Einverstanden, dann nehme ich das Doppelzimmer."
+              },
+              "roleId": "rezeptionist",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wunderbar. Auf" },
+                { "tokenId": "t2", "text": "welchen" },
+                { "tokenId": "t3", "text": "Namen" },
+                { "tokenId": "t4", "text": "darf ich" },
+                { "tokenId": "t5", "text": "reservieren?" },
+                { "tokenId": "t6", "text": "welcher" },
+                { "tokenId": "t7", "text": "Name" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Auf takes the accusative here: auf welchen Namen, with -n.",
+                "fr": "Auf est suivi ici de l’accusatif : auf welchen Namen, avec -n.",
+                "de": "Nach auf steht hier der Akkusativ: auf welchen Namen, mit -n."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "bestaetigung",
+              "context": {
+                "roleId": "rezeptionist",
+                "text": "Gut, Ihr Zimmer ist jetzt reserviert."
+              },
+              "roleId": "anruferin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Danke. Könnten" },
+                { "tokenId": "t2", "text": "Sie mir" },
+                { "tokenId": "t3", "text": "eine Bestätigung" },
+                { "tokenId": "t4", "text": "schicken?" },
+                { "tokenId": "t5", "text": "Sie mich" },
+                { "tokenId": "t6", "text": "geschickt?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Schicken takes the dative for the person (mir); after könnten comes the infinitive.",
+                "fr": "Avec schicken, la personne est au datif (mir) ; après könnten vient l’infinitif.",
+                "de": "Bei schicken steht die Person im Dativ (mir); nach könnten steht der Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses à la bonne forme.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern in der richtigen Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "rezeptionist",
+                  "before": "Pension Sonnenhof, guten Abend. Wie kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Pension Sonnenhof, good evening. How can I help you?",
+                    "fr": "Pension Sonnenhof, bonsoir. Comment puis-je vous aider ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "anruferin",
+                  "before": "Guten Abend.",
+                  "translation": {
+                    "en": "Good evening. I would like to book a double room for two nights.",
+                    "fr": "Bonsoir. Je voudrais réserver une chambre double pour deux nuits."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "doppelzimmer",
+                    "accepted": {
+                      "answers": [
+                        "Ich möchte ein Doppelzimmer",
+                        "Ich möchte gern ein Doppelzimmer",
+                        "Ich möchte gerne ein Doppelzimmer",
+                        "Ich möchte bitte ein Doppelzimmer"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Ich möchte + the room; reservieren stands at the end.",
+                      "fr": "Ich möchte + la chambre ; reservieren est à la fin.",
+                      "de": "Ich möchte + das Zimmer; reservieren steht am Ende."
+                    }
+                  },
+                  "after": "für zwei Nächte reservieren. (möchten)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "rezeptionist",
+                  "before": "Gern.",
+                  "translation": {
+                    "en": "Certainly. For what dates would you like the room?",
+                    "fr": "Volontiers. Pour quelles dates voulez-vous la chambre ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "zeitraum",
+                    "accepted": { "answers": ["Für welchen Zeitraum", "In welchem Zeitraum"] },
+                    "answerExplanation": {
+                      "en": "Für + accusative: Für welchen Zeitraum. In welchem Zeitraum is also possible.",
+                      "fr": "Für + accusatif : Für welchen Zeitraum. In welchem Zeitraum est aussi possible.",
+                      "de": "Für + Akkusativ: Für welchen Zeitraum. In welchem Zeitraum ist auch möglich."
+                    }
+                  },
+                  "after": "möchten Sie das Zimmer? (welch-, Zeitraum)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "anruferin",
+                  "before": "Vom 12. bis 14. August.",
+                  "translation": {
+                    "en": "From 12 to 14 August. How much is the room per night?",
+                    "fr": "Du 12 au 14 août. Combien coûte la chambre par nuit ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "preis",
+                    "accepted": {
+                      "answers": [
+                        "Was kostet das Zimmer pro Nacht",
+                        "Wie viel kostet das Zimmer pro Nacht",
+                        "Was kostet das Zimmer denn pro Nacht",
+                        "Was würde das Zimmer pro Nacht kosten",
+                        "Wie viel würde das Zimmer pro Nacht kosten"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Was kostet (or Wie viel kostet) + das Zimmer pro Nacht.",
+                      "fr": "Was kostet (ou Wie viel kostet) + das Zimmer pro Nacht.",
+                      "de": "Was kostet (oder Wie viel kostet) + das Zimmer pro Nacht."
+                    }
+                  },
+                  "after": "? (kosten, das Zimmer, pro Nacht)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "rezeptionist",
+                  "before": "95 Euro für zwei Personen.",
+                  "translation": {
+                    "en": "95 euros for two people.",
+                    "fr": "95 euros pour deux personnes."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "anruferin",
+                  "before": "Das klingt gut.",
+                  "translation": {
+                    "en": "That sounds good. Is breakfast included?",
+                    "fr": "Ça me va. Le petit-déjeuner est-il compris ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "fruehstueck",
+                    "accepted": {
+                      "answers": [
+                        "Ist das Frühstück inklusive",
+                        "Ist das Frühstück im Preis inklusive",
+                        "Ist das Frühstück auch inklusive",
+                        "Ist das Frühstück schon inklusive",
+                        "Ist das Frühstück denn inklusive"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A yes/no question begins with the verb: Ist das Frühstück inklusive?",
+                      "fr": "Une question en oui ou non commence par le verbe : Ist das Frühstück inklusive?",
+                      "de": "Eine Ja-Nein-Frage beginnt mit dem Verb: Ist das Frühstück inklusive?"
+                    }
+                  },
+                  "after": "? (das Frühstück, inklusive)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "rezeptionist",
+                  "before": "Nein, dafür zahlen Sie 12 Euro pro Person.",
+                  "translation": {
+                    "en": "No, you pay 12 euros per person for that.",
+                    "fr": "Non, pour cela, vous payez 12 euros par personne."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "anruferin",
+                  "before": "In Ordnung. Vielleicht ändern sich meine Pläne noch.",
+                  "translation": {
+                    "en": "All right. My plans may still change. Can I cancel free of charge?",
+                    "fr": "D’accord. Mes projets vont peut-être encore changer. Est-ce que je peux annuler gratuitement ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "stornieren",
+                    "accepted": {
+                      "answers": [
+                        "Kann ich kostenlos stornieren",
+                        "Könnte ich kostenlos stornieren",
+                        "Kann ich auch kostenlos stornieren",
+                        "Kann ich dann kostenlos stornieren",
+                        "Könnte ich dann kostenlos stornieren",
+                        "Kann ich denn kostenlos stornieren"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Kann comes first, the infinitive stornieren last.",
+                      "fr": "Kann vient en premier, l’infinitif stornieren en dernier.",
+                      "de": "Kann steht am Anfang, der Infinitiv stornieren am Ende."
+                    }
+                  },
+                  "after": "? (können, ich, kostenlos, stornieren)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "rezeptionist",
+                  "before": "Ja, bis zwei Tage vor der Anreise. Danach zahlen Sie die erste Nacht.",
+                  "translation": {
+                    "en": "Yes, up to two days before arrival. After that you pay for the first night.",
+                    "fr": "Oui, jusqu’à deux jours avant l’arrivée. Après, vous payez la première nuit."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "anruferin",
+                  "before": "Gut, dann nehme ich das Zimmer. Mein Name ist Carla Brandt.",
+                  "translation": {
+                    "en": "Good, then I’ll take the room. My name is Carla Brandt.",
+                    "fr": "Bien, alors je prends la chambre. Je m’appelle Carla Brandt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "rezeptionist",
+                  "before": "Vielen Dank, Frau Brandt. Das Zimmer ist für Sie reserviert.",
+                  "translation": {
+                    "en": "Thank you very much, Ms Brandt. The room is booked for you.",
+                    "fr": "Merci beaucoup, madame Brandt. La chambre est réservée pour vous."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "anruferin",
+                  "before": "Danke schön. Auf Wiederhören!",
+                  "translation": { "en": "Thank you. Goodbye!", "fr": "Merci bien. Au revoir !" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

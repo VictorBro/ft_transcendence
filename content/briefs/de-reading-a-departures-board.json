@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-departures-board",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Abfahrtstafel und einen Fahrplan lesen",
+  "objective": {
+    "en": "Read a departures board and a simple timetable, and find a train’s departure, arrival, platform and delay.",
+    "fr": "Lire un tableau des départs et un horaire simple, et trouver le départ, l’arrivée, la voie et le retard d’un train.",
+    "de": "Eine Abfahrtstafel und einen einfachen Fahrplan lesen und Abfahrt, Ankunft, Gleis und Verspätung eines Zuges finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:18:25.987Z",
+    "inputHashes": { "outline": "5b73ecf2a87cf4bd053a0046fd9d08330baee3d05029d5603b3e6f276e2412bc" }
+  },
+  "kind": "reading",
+  "theme": "travel",
+  "genre": "timetable",
+  "situation": {
+    "en": "It is Friday afternoon at Cologne main station. Travellers look at the departures board and at the timetable of the train to Berlin.",
+    "fr": "C’est vendredi après-midi à la gare centrale de Cologne. Les voyageurs regardent le tableau des départs et l’horaire du train pour Berlin.",
+    "de": "Es ist Freitagnachmittag am Kölner Hauptbahnhof. Reisende sehen auf die Abfahrtstafel und auf den Fahrplan des Zuges nach Berlin."
+  },
+  "readerTask": {
+    "en": "Find the platform, the arrival time and the delay, and work out in which order the trains really leave today.",
+    "fr": "Trouver la voie, l’heure d’arrivée et le retard, et comprendre dans quel ordre les trains partent vraiment aujourd’hui.",
+    "de": "Gleis, Ankunftszeit und Verspätung finden und verstehen, in welcher Reihenfolge die Züge heute wirklich abfahren."
+  },
+  "keywords": [
+    {
+      "id": "abfahrt",
+      "term": "die Abfahrt",
+      "translations": { "en": ["the departure"], "fr": ["le départ"] },
+      "explanation": {
+        "en": "The time when the train leaves. The verb is abfahren.",
+        "fr": "Le moment où le train part. Le verbe est abfahren.",
+        "de": "Die Zeit, zu der der Zug losfährt. Das Verb ist abfahren."
+      }
+    },
+    {
+      "id": "ankunft",
+      "term": "die Ankunft",
+      "translations": { "en": ["the arrival"], "fr": ["l’arrivée"] },
+      "explanation": {
+        "en": "The time when the train reaches a station. The verb is ankommen.",
+        "fr": "Le moment où le train arrive dans une gare. Le verbe est ankommen.",
+        "de": "Die Zeit, zu der der Zug an einem Bahnhof ist. Das Verb ist ankommen."
+      }
+    },
+    {
+      "id": "verspaetung",
+      "term": "die Verspätung",
+      "translations": { "en": ["the delay"], "fr": ["le retard"] },
+      "explanation": {
+        "en": "The train does not come on time. People say: Der Zug hat Verspätung.",
+        "fr": "Le train n’est pas à l’heure. On dit : Der Zug hat Verspätung.",
+        "de": "Der Zug kommt nicht zur richtigen Zeit. Man sagt: Der Zug hat Verspätung."
+      }
+    },
+    {
+      "id": "spaeter",
+      "term": "später",
+      "translations": { "en": ["later"], "fr": ["plus tard"] },
+      "explanation": {
+        "en": "After the planned time. 10 Minuten später: add 10 minutes to the time on the board.",
+        "fr": "Après l’heure prévue. 10 Minuten später : ajoute 10 minutes à l’heure du tableau.",
+        "de": "Nach der geplanten Zeit. 10 Minuten später: Rechne 10 Minuten zur Zeit auf der Tafel dazu."
+      }
+    },
+    {
+      "id": "ca",
+      "term": "ca.",
+      "translations": { "en": ["about", "approximately"], "fr": ["environ", "à peu près"] },
+      "explanation": {
+        "en": "Short for circa: the number is not exact. You read it aloud as circa.",
+        "fr": "Abréviation de circa : le nombre n’est pas exact. À voix haute, on dit circa.",
+        "de": "Kurz für circa: Die Zahl ist nicht genau. Man spricht es circa."
+      }
+    },
+    {
+      "id": "puenktlich",
+      "term": "pünktlich",
+      "translations": { "en": ["on time", "punctual"], "fr": ["à l’heure", "ponctuel"] },
+      "explanation": {
+        "en": "At the planned time, with no delay.",
+        "fr": "À l’heure prévue, sans retard.",
+        "de": "Zur geplanten Zeit, ohne Verspätung."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 69,
+      "contents": {
+        "en": "The departures board at Cologne main station on Friday at 14:05: S-Bahn to Düsseldorf at 14:12, RE 5 to Koblenz at 14:20 (about 10 minutes late today), ICE to Berlin at 14:24 (on time), RE 1 to Aachen at 14:40, each with its platform. Then the timetable of the ICE with its arrivals in Hanover and Berlin, and a notice about the delay.",
+        "fr": "Le tableau des départs de la gare centrale de Cologne, vendredi à 14 h 05 : S-Bahn pour Düsseldorf à 14 h 12, RE 5 pour Coblence à 14 h 20 (environ 10 minutes de retard aujourd’hui), ICE pour Berlin à 14 h 24 (à l’heure), RE 1 pour Aix-la-Chapelle à 14 h 40, avec les voies. Puis l’horaire de l’ICE avec ses arrivées à Hanovre et à Berlin, et une information sur le retard.",
+        "de": "Die Abfahrtstafel am Kölner Hauptbahnhof am Freitag um 14:05 Uhr: S-Bahn nach Düsseldorf um 14:12 Uhr, RE 5 nach Koblenz um 14:20 Uhr (heute ca. 10 Minuten später), ICE nach Berlin um 14:24 Uhr (pünktlich), RE 1 nach Aachen um 14:40 Uhr, jeweils mit Gleis. Dann der Fahrplan des ICE mit der Ankunft in Hannover und Berlin und eine Information zur Verspätung."
+      }
+    },
+    "exam": {
+      "targetWords": 39,
+      "contents": {
+        "en": "A board at Hamburg main station on Monday morning: S 1 to Wedel, ICE to Bremen about 15 minutes late, RE 8 to Lübeck on time, with platforms and the arrival time in Lübeck.",
+        "fr": "Un tableau à la gare centrale de Hambourg, lundi matin : S 1 pour Wedel, ICE pour Brême avec environ 15 minutes de retard, RE 8 pour Lübeck à l’heure, avec les voies et l’heure d’arrivée à Lübeck.",
+        "de": "Eine Tafel am Hamburger Hauptbahnhof am Montagmorgen: S 1 nach Wedel, ICE nach Bremen ca. 15 Minuten später, RE 8 nach Lübeck pünktlich, mit Gleisen und der Ankunft in Lübeck."
+      }
+    }
+  },
+  "skim": { "focus": "genre" },
+  "detailQuestions": [
+    {
+      "id": "q-platform",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The platform of the ICE to Berlin",
+        "fr": "La voie de l’ICE pour Berlin",
+        "de": "Das Gleis des ICE nach Berlin"
+      }
+    },
+    {
+      "id": "q-arrival",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The arrival time in Berlin",
+        "fr": "L’heure d’arrivée à Berlin",
+        "de": "Die Ankunftszeit in Berlin"
+      }
+    },
+    {
+      "id": "q-delay",
+      "type": "reading_choice",
+      "focus": {
+        "en": "Which train is late",
+        "fr": "Quel train est en retard",
+        "de": "Welcher Zug Verspätung hat"
+      }
+    },
+    {
+      "id": "q-new-time",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "When the late train really leaves",
+        "fr": "L’heure réelle de départ du train en retard",
+        "de": "Wann der verspätete Zug wirklich abfährt"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

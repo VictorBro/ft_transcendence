@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-past-tense-with-etre",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Je suis né à Lyon, elle est partie",
+  "objective": {
+    "en": "Form the passé composé with être for aller, venir, arriver, partir, rester and naître, and recognise the written agreement of the participle.",
+    "fr": "Former le passé composé avec être pour aller, venir, arriver, partir, rester et naître, et reconnaître l'accord du participe à l'écrit.",
+    "de": "Das Passé composé mit être für aller, venir, arriver, partir, rester und naître bilden und die Angleichung des Partizips in der Schrift erkennen."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:34:35.249Z",
+    "inputHashes": { "outline": "06319b9deb69d99c5dd29c36230e54e1630cdb522768d1f2d498f85f479838e7" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers six verbs with être in affirmative sentences and simple questions, and agreement with the subject. Leaves out negation, reflexive verbs, other verbs with être and agreement with avoir.",
+    "fr": "Couvre six verbes avec être, à la forme affirmative et dans des questions simples, et l'accord avec le sujet. Exclut la négation, les verbes pronominaux, les autres verbes avec être et l'accord avec avoir.",
+    "de": "Behandelt sechs Verben mit être in Aussagesätzen und einfachen Fragen sowie die Angleichung an das Subjekt. Ohne Verneinung, reflexive Verben, weitere Verben mit être und Angleichung bei avoir."
+  },
+  "prerequisites": [
+    {
+      "en": "The present tense of être",
+      "fr": "Le verbe être au présent",
+      "de": "Das Verb être im Präsens"
+    },
+    {
+      "en": "The passé composé with avoir",
+      "fr": "Le passé composé avec avoir",
+      "de": "Das Passé composé mit avoir"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-aux-etre",
+      "summary": {
+        "en": "Aller, venir, arriver, partir, rester and naître form the passé composé with être in the present: il est allé.",
+        "fr": "Aller, venir, arriver, partir, rester et naître forment le passé composé avec être au présent : il est allé.",
+        "de": "Aller, venir, arriver, partir, rester und naître bilden das Passé composé mit être im Präsens: il est allé."
+      }
+    },
+    {
+      "id": "rule-participles",
+      "summary": {
+        "en": "The past participles are allé, venu, arrivé, parti, resté and né.",
+        "fr": "Les participes passés sont allé, venu, arrivé, parti, resté et né.",
+        "de": "Die Partizipien sind allé, venu, arrivé, parti, resté und né."
+      }
+    },
+    {
+      "id": "rule-agreement",
+      "summary": {
+        "en": "With these verbs the participle agrees with the subject: -e in the feminine, -s in the plural, -es in the feminine plural.",
+        "fr": "Avec ces verbes, le participe s'accorde avec le sujet : -e au féminin, -s au pluriel, -es au féminin pluriel.",
+        "de": "Bei diesen Verben richtet sich das Partizip nach dem Subjekt: -e im Femininum, -s im Plural, -es im Femininum Plural."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-etre",
+      "title": {
+        "en": "être + past participle",
+        "fr": "être + participe passé",
+        "de": "être + Partizip"
+      },
+      "ruleIds": ["rule-aux-etre", "rule-participles"],
+      "explanationPlan": {
+        "en": "Contrast with avoir, present the six verbs with être, then give their past participles. Show all persons of partir.",
+        "fr": "Comparer avec avoir, présenter les six verbes avec être, puis donner leurs participes passés. Montrer toutes les personnes de partir.",
+        "de": "Mit avoir vergleichen, die sechs Verben mit être vorstellen, dann ihre Partizipien nennen. Alle Personen von partir zeigen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je suis né à Lyon.",
+          "translation": { "en": "I was born in Lyon.", "de": "Ich bin in Lyon geboren." }
+        },
+        {
+          "text": "Tu es venu en bus ?",
+          "translation": { "en": "Did you come by bus?", "de": "Bist du mit dem Bus gekommen?" }
+        },
+        {
+          "text": "Il est parti à midi.",
+          "translation": {
+            "en": "He left at midday.",
+            "de": "Er ist um zwölf Uhr mittags gegangen."
+          }
+        },
+        {
+          "text": "Nous sommes restés à la maison.",
+          "translation": { "en": "We stayed at home.", "de": "Wir sind zu Hause geblieben." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use avoir with these verbs: say il est allé, not il a allé.",
+          "fr": "N'utilise pas avoir avec ces verbes : on dit il est allé, pas il a allé.",
+          "de": "Verwende bei diesen Verben nicht avoir: Es heißt il est allé, nicht il a allé."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-etre-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-aux-etre"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-etre-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-aux-etre", "rule-participles"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-etre-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-participles"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-etre-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-aux-etre", "rule-participles"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-agreement",
+      "title": {
+        "en": "Agreement: elle est partie",
+        "fr": "L'accord : elle est partie",
+        "de": "Die Angleichung: elle est partie"
+      },
+      "ruleIds": ["rule-agreement"],
+      "explanationPlan": {
+        "en": "Show the four written endings with partir, explain that they are usually not heard, and that je depends on who is speaking.",
+        "fr": "Montrer les quatre terminaisons écrites avec partir, expliquer qu'en général on ne les entend pas et que je dépend de la personne qui parle.",
+        "de": "Die vier geschriebenen Endungen mit partir zeigen, erklären, dass man sie meist nicht hört und dass es bei je auf die sprechende Person ankommt."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Elle est partie ce matin.",
+          "translation": { "en": "She left this morning.", "de": "Sie ist heute Morgen gegangen." }
+        },
+        {
+          "text": "Ils sont arrivés lundi.",
+          "translation": { "en": "They arrived on Monday.", "de": "Sie sind am Montag angekommen." }
+        },
+        {
+          "text": "Elles sont allées à la plage.",
+          "translation": {
+            "en": "They went to the beach.",
+            "de": "Sie sind an den Strand gegangen."
+          }
+        },
+        {
+          "text": "Emma : « Je suis née à Lille. »",
+          "translation": {
+            "en": "Emma: “I was born in Lille.”",
+            "de": "Emma: „Ich bin in Lille geboren.“"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "You usually do not hear the agreement, so think of the subject when you write.",
+          "fr": "En général, on n'entend pas l'accord : pense au sujet quand tu écris.",
+          "de": "Die Angleichung hört man meist nicht: Denk beim Schreiben an das Subjekt."
+        },
+        {
+          "en": "With avoir, the participle does not agree with the subject: elle a mangé.",
+          "fr": "Avec avoir, le participe ne s'accorde pas avec le sujet : elle a mangé.",
+          "de": "Bei avoir richtet sich das Partizip nicht nach dem Subjekt: elle a mangé."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-agr-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-agreement"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-agr-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-agreement"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-agr-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-agreement"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "arriver", "translations": { "en": "to arrive", "de": "ankommen" } },
+    { "infinitive": "partir", "translations": { "en": "to leave", "de": "weggehen, abfahren" } },
+    { "infinitive": "rester", "translations": { "en": "to stay", "de": "bleiben" } },
+    { "infinitive": "naître", "translations": { "en": "to be born", "de": "geboren werden" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-aux-etre", "rule-participles"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-aux-etre", "rule-participles"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-agreement",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-agreement"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

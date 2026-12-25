@@ -1,0 +1,1691 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-warning-someone",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Méfie-toi, je te préviens : mettre en garde",
+  "objective": {
+    "en": "Warn someone close to you about a health risk and talk them out of it, tactfully or firmly.",
+    "fr": "Avertir un proche d’un risque pour sa santé et l’en dissuader, avec tact ou avec fermeté.",
+    "de": "Eine nahestehende Person vor einem Gesundheitsrisiko warnen und sie taktvoll oder bestimmt davon abbringen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:28:11.826Z",
+    "inputHashes": {
+      "outline": "890c23dbb583edd0339ddee9fa42742bf6482525326e36207f24ff60130b89c5",
+      "brief": "82ab4914dfbe127b04fdec435573c611a6f3663447d34b27f53865071cfcc58f"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["gelule", "complement", "effet-secondaire", "contre-indication"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "fais-attention",
+                "mefie-toi",
+                "tu-risques",
+                "je-te-deconseille",
+                "a-ta-place",
+                "pas-a-la-legere",
+                "je-te-previens"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "frere",
+                  "text": "Regarde, j’ai commandé des gélules sur Internet pour maigrir avant le marathon.",
+                  "translation": {
+                    "en": "Look, I’ve ordered some capsules online to lose weight before the marathon.",
+                    "de": "Schau mal, ich habe im Internet Kapseln bestellt, um vor dem Marathon abzunehmen."
+                  },
+                  "note": {
+                    "en": "He announces his plan without seeing the risk.",
+                    "fr": "Il annonce son projet sans voir le risque.",
+                    "de": "Er erzählt von seinem Plan, ohne das Risiko zu sehen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "soeur",
+                  "text": "Méfie-toi de ces produits miracles, on ne sait jamais ce qu’il y a dedans.",
+                  "translation": {
+                    "en": "Be wary of these miracle products, you never know what’s in them.",
+                    "de": "Nimm dich vor diesen Wundermitteln in Acht, man weiß nie, was drin ist."
+                  },
+                  "note": {
+                    "en": "Méfie-toi de + noun: the product cannot be trusted.",
+                    "fr": "Méfie-toi de + nom : le produit n’est pas fiable.",
+                    "de": "Méfie-toi de + Nomen: Dem Produkt ist nicht zu trauen."
+                  },
+                  "expressionIds": ["mefie-toi"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "frere",
+                  "text": "Mais non, c’est un simple complément alimentaire, tout est naturel !",
+                  "translation": {
+                    "en": "Oh come on, it’s just a dietary supplement, it’s all natural!",
+                    "de": "Ach was, das ist nur ein Nahrungsergänzungsmittel, alles ist natürlich!"
+                  },
+                  "note": {
+                    "en": "Mais non plays down the warning.",
+                    "fr": "Mais non minimise l’avertissement.",
+                    "de": "Mais non spielt die Warnung herunter."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "soeur",
+                  "text": "Naturel ou pas, tu risques de te retrouver avec des palpitations.",
+                  "translation": {
+                    "en": "Natural or not, you risk ending up with palpitations.",
+                    "de": "Natürlich oder nicht, du läufst Gefahr, Herzklopfen zu bekommen."
+                  },
+                  "note": {
+                    "en": "Tu risques de + infinitive names a possible bad consequence.",
+                    "fr": "Tu risques de + infinitif annonce une conséquence fâcheuse possible.",
+                    "de": "Tu risques de + Infinitiv nennt eine mögliche schlimme Folge."
+                  },
+                  "expressionIds": ["tu-risques"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "frere",
+                  "text": "Tu exagères. Et puis j’ai repris l’entraînement, même si mon genou me fait encore mal.",
+                  "translation": {
+                    "en": "You’re exaggerating. Besides, I’ve started training again, even though my knee still hurts.",
+                    "de": "Du übertreibst. Außerdem trainiere ich wieder, auch wenn mein Knie noch wehtut."
+                  },
+                  "note": {
+                    "en": "Et puis adds another point to the conversation.",
+                    "fr": "Et puis ajoute un élément à la conversation.",
+                    "de": "Et puis fügt dem Gespräch einen weiteren Punkt hinzu."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "soeur",
+                  "text": "Fais attention à ton genou, il n’est pas guéri. Je te déconseille de courir sans l’avis du kiné.",
+                  "translation": {
+                    "en": "Be careful with your knee, it hasn’t healed. I advise you not to run without the physio’s opinion.",
+                    "de": "Pass auf dein Knie auf, es ist nicht geheilt. Ich rate dir davon ab, ohne die Meinung des Physiotherapeuten zu laufen."
+                  },
+                  "note": {
+                    "en": "À + noun for what is fragile, de + infinitive for the action to avoid.",
+                    "fr": "À + nom pour ce qui est fragile, de + infinitif pour l’action à éviter.",
+                    "de": "À + Nomen für das Empfindliche, de + Infinitiv für die Handlung, die man vermeiden soll."
+                  },
+                  "expressionIds": ["fais-attention", "je-te-deconseille"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "frere",
+                  "text": "Le kiné, le kiné… Il voit des problèmes partout.",
+                  "translation": {
+                    "en": "The physio, the physio… He sees problems everywhere.",
+                    "de": "Der Physiotherapeut, der Physiotherapeut … Er sieht überall Probleme."
+                  },
+                  "note": {
+                    "en": "Kiné is the everyday short form of kinésithérapeute.",
+                    "fr": "Kiné est l’abréviation courante de kinésithérapeute.",
+                    "de": "Kiné ist die gängige Kurzform von kinésithérapeute."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "soeur",
+                  "text": "Ne prends pas ça à la légère. Une blessure mal soignée peut devenir chronique.",
+                  "translation": {
+                    "en": "Don’t take it lightly. An injury that isn’t treated properly can become chronic.",
+                    "de": "Nimm das nicht auf die leichte Schulter. Eine schlecht behandelte Verletzung kann chronisch werden."
+                  },
+                  "note": {
+                    "en": "The tone becomes firmer because he plays the problem down.",
+                    "fr": "Le ton devient plus ferme, car il minimise le problème.",
+                    "de": "Der Ton wird bestimmter, weil er das Problem herunterspielt."
+                  },
+                  "expressionIds": ["pas-a-la-legere"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "frere",
+                  "text": "D’accord, mais la course est dans un mois ! Qu’est-ce que tu ferais, toi ?",
+                  "translation": {
+                    "en": "All right, but the race is in a month! What would you do?",
+                    "de": "Einverstanden, aber der Lauf ist in einem Monat! Was würdest du denn tun?"
+                  },
+                  "note": {
+                    "en": "The conditional tu ferais asks for advice.",
+                    "fr": "Le conditionnel tu ferais sert à demander conseil.",
+                    "de": "Mit dem Konditional tu ferais bittet er um Rat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "soeur",
+                  "text": "À ta place, je me garderais de forcer et je demanderais conseil à un médecin.",
+                  "translation": {
+                    "en": "If I were you, I would take care not to push myself and I’d ask a doctor for advice.",
+                    "de": "An deiner Stelle würde ich mich hüten, mich zu überanstrengen, und einen Arzt um Rat fragen."
+                  },
+                  "note": {
+                    "en": "The conditional makes the advice tactful; se garder de is rather formal.",
+                    "fr": "Le conditionnel exprime le conseil avec tact ; se garder de est assez soutenu.",
+                    "de": "Der Konditional macht den Rat taktvoll; se garder de ist eher gehoben."
+                  },
+                  "expressionIds": ["a-ta-place"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "frere",
+                  "text": "Bon, j’irai peut-être en voir un la semaine prochaine.",
+                  "translation": {
+                    "en": "Well, maybe I’ll go and see one next week.",
+                    "de": "Na gut, vielleicht gehe ich nächste Woche zu einem."
+                  },
+                  "note": {
+                    "en": "Peut-être shows he is not really convinced.",
+                    "fr": "Peut-être montre qu’il n’est pas vraiment convaincu.",
+                    "de": "Peut-être zeigt, dass er nicht wirklich überzeugt ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "soeur",
+                  "text": "Pas peut-être ! Je te préviens, si tu cours dans cet état, je ne viendrai pas t’encourager.",
+                  "translation": {
+                    "en": "No maybes! I’m warning you, if you run in this state, I won’t come and cheer you on.",
+                    "de": "Nicht vielleicht! Ich warne dich, wenn du in diesem Zustand läufst, komme ich nicht zum Anfeuern."
+                  },
+                  "note": {
+                    "en": "Je te préviens + si…: a firm warning with a consequence.",
+                    "fr": "Je te préviens + si… : un avertissement ferme avec une conséquence.",
+                    "de": "Je te préviens + si…: eine bestimmte Warnung mit einer Folge."
+                  },
+                  "expressionIds": ["je-te-previens"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "fais-attention",
+                  "answerExplanation": {
+                    "en": "Attention is the clue: you take care with something fragile or risky.",
+                    "fr": "Attention te guide : on prend garde à une chose fragile ou risquée.",
+                    "de": "Attention ist der Hinweis: Man gibt auf etwas Empfindliches oder Riskantes acht."
+                  }
+                },
+                {
+                  "id": "mefie-toi",
+                  "answerExplanation": {
+                    "en": "Se méfier de means not to trust.",
+                    "fr": "Se méfier de, c’est ne pas faire confiance.",
+                    "de": "Se méfier de bedeutet misstrauen."
+                  }
+                },
+                {
+                  "id": "tu-risques",
+                  "answerExplanation": {
+                    "en": "Risquer de introduces a possible bad consequence.",
+                    "fr": "Risquer de introduit une conséquence fâcheuse possible.",
+                    "de": "Risquer de leitet eine mögliche schlimme Folge ein."
+                  }
+                },
+                {
+                  "id": "je-te-deconseille",
+                  "answerExplanation": {
+                    "en": "Déconseiller is the opposite of conseiller, to advise.",
+                    "fr": "Déconseiller est le contraire de conseiller.",
+                    "de": "Déconseiller ist das Gegenteil von conseiller (raten)."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "a-ta-place",
+                  "answerExplanation": {
+                    "en": "À ta place imagines being the other person; se garder de means to take care not to.",
+                    "fr": "À ta place : on s’imagine dans la situation de l’autre ; se garder de, c’est éviter de.",
+                    "de": "À ta place versetzt sich in die andere Person; se garder de heißt sich hüten."
+                  }
+                },
+                {
+                  "id": "pas-a-la-legere",
+                  "answerExplanation": {
+                    "en": "Prendre à la légère means not to take something seriously.",
+                    "fr": "Prendre à la légère, c’est ne pas prendre au sérieux.",
+                    "de": "Prendre à la légère bedeutet, etwas nicht ernst zu nehmen."
+                  }
+                },
+                {
+                  "id": "je-te-previens",
+                  "answerExplanation": {
+                    "en": "Prévenir means to warn or to let someone know in advance.",
+                    "fr": "Prévenir, c’est avertir à l’avance.",
+                    "de": "Prévenir bedeutet warnen oder vorher Bescheid sagen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "gelule",
+                  "answerExplanation": {
+                    "en": "Une gélule is a medicine in a small shell.",
+                    "fr": "Une gélule est un médicament dans une petite enveloppe.",
+                    "de": "Une gélule ist ein Medikament in einer kleinen Hülle."
+                  }
+                },
+                {
+                  "id": "complement",
+                  "answerExplanation": {
+                    "en": "Alimentaire refers to food: the product supplements your diet.",
+                    "fr": "Alimentaire renvoie à la nourriture : le produit complète ton alimentation.",
+                    "de": "Alimentaire bezieht sich auf die Nahrung: Das Produkt ergänzt deine Ernährung."
+                  }
+                },
+                {
+                  "id": "effet-secondaire",
+                  "answerExplanation": {
+                    "en": "An effect that comes on top of the intended one.",
+                    "fr": "Un effet qui s’ajoute à l’effet recherché.",
+                    "de": "Eine Wirkung, die zur gewünschten hinzukommt."
+                  }
+                },
+                {
+                  "id": "contre-indication",
+                  "answerExplanation": {
+                    "en": "Contre means against: a medical reason that speaks against a treatment.",
+                    "fr": "Contre : une raison médicale s’oppose au traitement.",
+                    "de": "Contre heißt gegen: Ein medizinischer Grund spricht gegen die Behandlung."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["gelule", "complement", "effet-secondaire", "contre-indication"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "fais-attention",
+              "context": {
+                "roleId": "frere",
+                "text": "Je vais jardiner tout l’après-midi, je me sens mieux."
+              },
+              "roleId": "soeur",
+              "before": "",
+              "after": "ton dos, tu sors à peine de convalescence.",
+              "choiceExpressionIds": [
+                "tu-risques",
+                "fais-attention",
+                "je-te-previens",
+                "je-te-deconseille"
+              ],
+              "answerExplanation": {
+                "en": "A noun follows (ton dos): Fais attention à. Tu risques de and Je te déconseille de take an infinitive here.",
+                "fr": "Un nom suit (ton dos) : Fais attention à. Tu risques de et Je te déconseille de demandent ici un infinitif.",
+                "de": "Es folgt ein Nomen (ton dos): Fais attention à. Tu risques de und Je te déconseille de verlangen hier einen Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "mefie-toi",
+              "context": {
+                "roleId": "frere",
+                "text": "J’ai trouvé un site qui vend des antibiotiques sans ordonnance."
+              },
+              "roleId": "soeur",
+              "before": "",
+              "after": "ce site, ses médicaments sont peut-être faux.",
+              "choiceExpressionIds": ["a-ta-place", "pas-a-la-legere", "mefie-toi", "tu-risques"],
+              "answerExplanation": {
+                "en": "The site cannot be trusted: Méfie-toi de + noun.",
+                "fr": "Le site n’est pas fiable : Méfie-toi de + nom.",
+                "de": "Der Website ist nicht zu trauen: Méfie-toi de + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "tu-risques",
+              "context": {
+                "roleId": "frere",
+                "text": "Je prends deux somnifères au lieu d’un, ça marche mieux."
+              },
+              "roleId": "soeur",
+              "before": "Arrête !",
+              "after": "devenir dépendant.",
+              "choiceExpressionIds": [
+                "tu-risques",
+                "fais-attention",
+                "pas-a-la-legere",
+                "je-te-previens"
+              ],
+              "answerExplanation": {
+                "en": "Becoming dependent is the possible consequence: Tu risques de + infinitive.",
+                "fr": "Devenir dépendant est la conséquence possible : Tu risques de + infinitif.",
+                "de": "Abhängig zu werden ist die mögliche Folge: Tu risques de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "je-te-deconseille",
+              "context": {
+                "roleId": "frere",
+                "text": "J’ai encore de la fièvre, mais j’ai envie d’aller nager."
+              },
+              "roleId": "soeur",
+              "before": "",
+              "after": "te baigner dans cet état.",
+              "choiceExpressionIds": [
+                "fais-attention",
+                "je-te-previens",
+                "tu-risques",
+                "je-te-deconseille"
+              ],
+              "answerExplanation": {
+                "en": "Swimming is the action to avoid, not a consequence: Je te déconseille de + infinitive.",
+                "fr": "Se baigner est l’action à éviter, pas une conséquence : Je te déconseille de + infinitif.",
+                "de": "Baden ist die Handlung, die er vermeiden soll, keine Folge: Je te déconseille de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "a-ta-place",
+              "context": {
+                "roleId": "frere",
+                "text": "Un influenceur conseille de jeûner dix jours. Tu essaierais, toi ?"
+              },
+              "roleId": "soeur",
+              "before": "Franchement, non.",
+              "after": "suivre ce conseil.",
+              "choiceExpressionIds": [
+                "je-te-previens",
+                "a-ta-place",
+                "fais-attention",
+                "pas-a-la-legere"
+              ],
+              "answerExplanation": {
+                "en": "He asks what she would do: she answers in the conditional, and de is followed by the infinitive suivre.",
+                "fr": "Il demande ce qu’elle ferait : elle répond au conditionnel, et de est suivi de l’infinitif suivre.",
+                "de": "Er fragt, was sie tun würde: Sie antwortet im Konditional, und auf de folgt der Infinitiv suivre."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "pas-a-la-legere",
+              "context": {
+                "roleId": "frere",
+                "text": "J’ai une douleur dans la poitrine, mais ça va passer."
+              },
+              "roleId": "soeur",
+              "before": "",
+              "after": "Appelle le 15 tout de suite.",
+              "choiceExpressionIds": [
+                "mefie-toi",
+                "tu-risques",
+                "pas-a-la-legere",
+                "je-te-deconseille"
+              ],
+              "answerExplanation": {
+                "en": "He plays down a serious symptom, and the gap needs a complete sentence.",
+                "fr": "Il minimise un symptôme grave, et il faut ici une phrase complète.",
+                "de": "Er spielt ein ernstes Symptom herunter, und hier braucht es einen vollständigen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "je-te-previens",
+              "context": {
+                "roleId": "frere",
+                "text": "Je peux fumer une cigarette dans ton salon ?"
+              },
+              "roleId": "soeur",
+              "before": "Certainement pas !",
+              "after": ": si tu fumes ici, tu dormiras dehors.",
+              "choiceExpressionIds": [
+                "je-te-previens",
+                "mefie-toi",
+                "fais-attention",
+                "tu-risques"
+              ],
+              "answerExplanation": {
+                "en": "A firm warning followed by a consequence: Je te préviens : si… The other three need a noun or an infinitive.",
+                "fr": "Un avertissement ferme suivi d’une conséquence : Je te préviens : si… Les trois autres demandent un nom ou un infinitif.",
+                "de": "Eine bestimmte Warnung mit einer Folge: Je te préviens : si… Die drei anderen brauchen ein Nomen oder einen Infinitiv."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "fais-attention",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Fais" },
+                { "tokenId": "t2", "text": "attention" },
+                { "tokenId": "t3", "text": "à" },
+                { "tokenId": "t4", "text": "la dose" },
+                { "tokenId": "t5", "text": "indiquée" },
+                { "tokenId": "t6", "text": "sur la boîte." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Fais attention à + noun; indiquée describes la dose.",
+                "fr": "Fais attention à + nom ; indiquée décrit la dose.",
+                "de": "Fais attention à + Nomen; indiquée beschreibt la dose."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "mefie-toi",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Méfie-toi" },
+                { "tokenId": "t2", "text": "de" },
+                { "tokenId": "t3", "text": "ces remèdes" },
+                { "tokenId": "t4", "text": "vendus" },
+                { "tokenId": "t5", "text": "sans contrôle." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Méfie-toi de + noun; vendus sans contrôle describes the remedies.",
+                "fr": "Méfie-toi de + nom ; vendus sans contrôle décrit les remèdes.",
+                "de": "Méfie-toi de + Nomen; vendus sans contrôle beschreibt die Heilmittel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "tu-risques",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "risques" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "t’épuiser" },
+                { "tokenId": "t5", "text": "à ce rythme." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Tu risques de + infinitive; the pronoun t’ stands before the verb.",
+                "fr": "Tu risques de + infinitif ; le pronom t’ se place devant le verbe.",
+                "de": "Tu risques de + Infinitiv; das Pronomen t’ steht vor dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "je-te-deconseille",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "te" },
+                { "tokenId": "t3", "text": "déconseille" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "mélanger" },
+                { "tokenId": "t6", "text": "l’alcool" },
+                { "tokenId": "t7", "text": "et les somnifères." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Te stands before the verb, then de + infinitive.",
+                "fr": "Te se place devant le verbe, puis vient de + infinitif.",
+                "de": "Te steht vor dem Verb, dann folgt de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "a-ta-place",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À ta place," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "garderais" },
+                { "tokenId": "t5", "text": "de" },
+                { "tokenId": "t6", "text": "reprendre" },
+                { "tokenId": "t7", "text": "le sport" },
+                { "tokenId": "t8", "text": "trop tôt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "À ta place opens the sentence, then je me garderais de + infinitive.",
+                "fr": "À ta place ouvre la phrase, puis vient je me garderais de + infinitif.",
+                "de": "À ta place eröffnet den Satz, dann folgt je me garderais de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "pas-a-la-legere",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Cette toux" },
+                { "tokenId": "t2", "text": "persiste," },
+                { "tokenId": "t3", "text": "ne" },
+                { "tokenId": "t4", "text": "prends" },
+                { "tokenId": "t5", "text": "pas" },
+                { "tokenId": "t6", "text": "ça" },
+                { "tokenId": "t7", "text": "à la légère." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the symptom, then the warning; ne and pas surround the verb.",
+                "fr": "D’abord le symptôme, puis l’avertissement ; ne et pas entourent le verbe.",
+                "de": "Erst das Symptom, dann die Warnung; ne und pas umschließen das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "je-te-previens",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "te" },
+                { "tokenId": "t3", "text": "préviens," },
+                { "tokenId": "t4", "text": "ce traitement" },
+                { "tokenId": "t5", "text": "est" },
+                { "tokenId": "t6", "text": "très" },
+                { "tokenId": "t7", "text": "fatigant." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Je te préviens announces the warning, then comes the information.",
+                "fr": "Je te préviens annonce l’avertissement, puis vient l’information.",
+                "de": "Je te préviens kündigt die Warnung an, dann folgt die Information."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "fais-attention",
+              "context": {
+                "roleId": "frere",
+                "text": "Je me suis fait une entorse, mais je vais quand même danser ce soir."
+              },
+              "roleId": "soeur",
+              "options": [
+                { "optionId": "o1", "text": "Méfie-toi de ce site, il vend de faux médicaments." },
+                {
+                  "optionId": "o2",
+                  "text": "Fais attention à ta cheville, elle est encore fragile."
+                },
+                { "optionId": "o3", "text": "Tu risques de t’endormir au volant avec ce sirop." },
+                { "optionId": "o4", "text": "Je te déconseille de doubler la dose." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "With a sprain, it is the ankle that needs care when dancing.",
+                "fr": "Avec une entorse, c’est la cheville qu’il faut ménager en dansant.",
+                "de": "Bei einer Verstauchung muss man beim Tanzen auf den Knöchel achten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "mefie-toi",
+              "context": {
+                "roleId": "frere",
+                "text": "Un inconnu m’a proposé une poudre pour mieux dormir."
+              },
+              "roleId": "soeur",
+              "options": [
+                { "optionId": "o1", "text": "Fais attention à ton genou dans l’escalier." },
+                {
+                  "optionId": "o2",
+                  "text": "À ta place, je me garderais de courir sous la pluie."
+                },
+                { "optionId": "o3", "text": "Tu risques d’attraper un coup de soleil." },
+                {
+                  "optionId": "o4",
+                  "text": "Méfie-toi de cette poudre, tu ignores sa composition."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The powder comes from a stranger: it cannot be trusted.",
+                "fr": "La poudre vient d’un inconnu : on ne peut pas s’y fier.",
+                "de": "Das Pulver kommt von einem Unbekannten: Man kann ihm nicht trauen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "tu-risques",
+              "context": {
+                "roleId": "frere",
+                "text": "Je travaille quatorze heures par jour depuis deux mois."
+              },
+              "roleId": "soeur",
+              "options": [
+                { "optionId": "o1", "text": "Tu risques de craquer si tu ne ralentis pas." },
+                { "optionId": "o2", "text": "Méfie-toi de cette pommade, elle est périmée." },
+                { "optionId": "o3", "text": "Je te déconseille de nager juste après le repas." },
+                { "optionId": "o4", "text": "Fais attention à la marche, elle est glissante." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She names the consequence of overwork: he could crack.",
+                "fr": "Elle annonce la conséquence du surmenage : il pourrait craquer.",
+                "de": "Sie nennt die Folge der Überarbeitung: Er könnte zusammenbrechen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "je-te-deconseille",
+              "context": {
+                "roleId": "frere",
+                "text": "Ce sirop me donne sommeil, mais je dois rentrer en voiture."
+              },
+              "roleId": "soeur",
+              "options": [
+                { "optionId": "o1", "text": "Méfie-toi de ce régime, il est trop strict." },
+                {
+                  "optionId": "o2",
+                  "text": "Fais attention à ton poignet quand tu joues au tennis."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Je te déconseille de conduire, prends plutôt le train."
+                },
+                { "optionId": "o4", "text": "Tu risques de maigrir trop vite." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Driving while drowsy is dangerous: she advises against it and offers another solution.",
+                "fr": "Conduire en ayant sommeil est dangereux : elle le déconseille et propose une autre solution.",
+                "de": "Schläfrig Auto zu fahren ist gefährlich: Sie rät davon ab und schlägt eine andere Lösung vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "a-ta-place",
+              "context": {
+                "roleId": "frere",
+                "text": "On me propose un tatouage à moitié prix, dans un garage."
+              },
+              "roleId": "soeur",
+              "options": [
+                { "optionId": "o1", "text": "Tu risques d’avoir des courbatures après la course." },
+                {
+                  "optionId": "o2",
+                  "text": "À ta place, je me garderais de le faire là-bas, l’hygiène est douteuse."
+                },
+                { "optionId": "o3", "text": "Méfie-toi de ce sirop, il contient de l’alcool." },
+                { "optionId": "o4", "text": "Je te déconseille de sauter le petit-déjeuner." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The place is the problem: she tactfully says she would not do it there.",
+                "fr": "C’est le lieu qui pose problème : elle dit avec tact qu’elle ne le ferait pas là-bas.",
+                "de": "Der Ort ist das Problem: Sie sagt taktvoll, dass sie es dort nicht machen würde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "pas-a-la-legere",
+              "context": {
+                "roleId": "frere",
+                "text": "J’ai encore eu un vertige ce matin, mais ce n’est sûrement rien."
+              },
+              "roleId": "soeur",
+              "options": [
+                { "optionId": "o1", "text": "Fais attention à la casserole, elle est brûlante." },
+                { "optionId": "o2", "text": "Méfie-toi de cette crème, elle irrite la peau." },
+                { "optionId": "o3", "text": "Je te déconseille de cueillir ces champignons." },
+                { "optionId": "o4", "text": "Ne prends pas ça à la légère, va consulter." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He says it is nothing: she reminds him that it may be serious.",
+                "fr": "Il dit que ce n’est rien : elle lui rappelle que cela peut être sérieux.",
+                "de": "Er sagt, es sei nichts: Sie erinnert ihn daran, dass es ernst sein kann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "je-te-previens",
+              "context": {
+                "roleId": "frere",
+                "text": "J’ai mal aux dents depuis un mois, mais je n’irai pas chez le dentiste."
+              },
+              "roleId": "soeur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je te préviens, si tu n’y vas pas, je prends rendez-vous pour toi."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Méfie-toi de ces lunettes, elles protègent mal du soleil."
+                },
+                { "optionId": "o3", "text": "Tu risques de te fouler la cheville." },
+                { "optionId": "o4", "text": "Fais attention à tes mains, l’eau est bouillante." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He refuses to go: she warns him firmly and announces what she will do.",
+                "fr": "Il refuse d’y aller : elle l’avertit avec fermeté et annonce ce qu’elle fera.",
+                "de": "Er weigert sich hinzugehen: Sie warnt ihn bestimmt und kündigt an, was sie tun wird."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gelule",
+              "wordId": "gelule",
+              "prompt": { "en": "capsule (medicine, gé…)", "de": "Kapsel (Medikament, gé…)" },
+              "accepted": { "answers": ["une gélule"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une gélule.",
+                "fr": "Nom féminin : une gélule.",
+                "de": "Feminines Nomen: une gélule."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-complement",
+              "wordId": "complement",
+              "prompt": { "en": "dietary supplement", "de": "Nahrungsergänzungsmittel" },
+              "accepted": {
+                "answers": [
+                  "un complément alimentaire",
+                  "un supplément alimentaire",
+                  "un complément nutritionnel"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: un complément alimentaire.",
+                "fr": "Nom masculin : un complément alimentaire.",
+                "de": "Maskulines Nomen: un complément alimentaire."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-effet-secondaire",
+              "wordId": "effet-secondaire",
+              "prompt": { "en": "side effect", "de": "Nebenwirkung" },
+              "accepted": { "answers": ["un effet secondaire", "un effet indésirable"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un effet secondaire, or un effet indésirable.",
+                "fr": "Nom masculin : un effet secondaire, ou un effet indésirable.",
+                "de": "Maskulines Nomen: un effet secondaire oder un effet indésirable."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-contre-indication",
+              "wordId": "contre-indication",
+              "prompt": { "en": "contraindication", "de": "Gegenanzeige" },
+              "accepted": { "answers": ["une contre-indication"] },
+              "answerExplanation": {
+                "en": "Feminine noun, with a hyphen: une contre-indication.",
+                "fr": "Nom féminin, avec un trait d’union : une contre-indication.",
+                "de": "Feminines Nomen, mit Bindestrich: une contre-indication."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "mefie-toi",
+              "context": {
+                "roleId": "frere",
+                "text": "J’avale toujours ces comprimés avec du jus de pamplemousse."
+              },
+              "roleId": "soeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Méfie-toi" },
+                { "tokenId": "t2", "text": "de" },
+                { "tokenId": "t3", "text": "ce mélange," },
+                { "tokenId": "t4", "text": "il est" },
+                { "tokenId": "t5", "text": "dangereux." },
+                { "tokenId": "t6", "text": "à" },
+                { "tokenId": "t7", "text": "Méfies-toi" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The imperative méfie-toi has no -s, and se méfier takes de.",
+                "fr": "L’impératif méfie-toi s’écrit sans -s, et se méfier se construit avec de.",
+                "de": "Der Imperativ méfie-toi hat kein -s, und se méfier steht mit de."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "tu-risques",
+              "context": { "roleId": "frere", "text": "Je vais soulever ce piano tout seul." },
+              "roleId": "soeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "risques" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "te bloquer" },
+                { "tokenId": "t5", "text": "le dos." },
+                { "tokenId": "t6", "text": "à" },
+                { "tokenId": "t7", "text": "que" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Before an infinitive, risquer takes de, not à or que.",
+                "fr": "Devant un infinitif, risquer se construit avec de, pas avec à ni que.",
+                "de": "Vor einem Infinitiv steht risquer mit de, nicht mit à oder que."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "a-ta-place",
+              "context": {
+                "roleId": "frere",
+                "text": "Ma plaie n’est pas fermée, mais la piscine me tente."
+              },
+              "roleId": "soeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "À ta place," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "garderais" },
+                { "tokenId": "t5", "text": "de" },
+                { "tokenId": "t6", "text": "nager avec cette plaie." },
+                { "tokenId": "t7", "text": "garderai" },
+                { "tokenId": "t8", "text": "à" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "À ta place calls for the conditional garderais, not the future garderai; then de + infinitive.",
+                "fr": "À ta place appelle le conditionnel garderais, pas le futur garderai ; puis de + infinitif.",
+                "de": "À ta place verlangt den Konditional garderais, nicht das Futur garderai; dann de + Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "je-te-deconseille",
+              "context": {
+                "roleId": "frere",
+                "text": "J’ai bu du vin, mais je vais prendre mon somnifère."
+              },
+              "roleId": "soeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "te" },
+                { "tokenId": "t3", "text": "déconseille" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "le prendre ce soir." },
+                { "tokenId": "t6", "text": "toi" },
+                { "tokenId": "t7", "text": "à" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The pronoun before the verb is te, not toi, and the infinitive follows de.",
+                "fr": "Devant le verbe, le pronom est te, pas toi, et l’infinitif suit de.",
+                "de": "Vor dem Verb steht das Pronomen te, nicht toi, und der Infinitiv folgt auf de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 252,
+          "timeLimitS": 378,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "soeur",
+                  "before": "Tu sais quoi ? Je pars faire un jeûne de dix jours à la montagne.",
+                  "translation": {
+                    "en": "Guess what? I’m going on a ten-day fast in the mountains.",
+                    "de": "Weißt du was? Ich mache eine zehntägige Fastenkur in den Bergen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "frere",
+                  "before": "",
+                  "translation": {
+                    "en": "Be wary of these courses, they aren’t always supervised by doctors.",
+                    "de": "Nimm dich vor diesen Kursen in Acht, sie werden nicht immer von Ärzten betreut."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "mefie-toi",
+                    "accepted": {
+                      "answers": [
+                        "Méfie-toi de",
+                        "Fais attention à",
+                        "Fais bien attention à",
+                        "Prends garde à",
+                        "Fais gaffe à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "These courses are not always reliable: Méfie-toi de + noun.",
+                      "fr": "Ces stages ne sont pas toujours fiables : Méfie-toi de + nom.",
+                      "de": "Diese Kurse sind nicht immer vertrauenswürdig: Méfie-toi de + Nomen."
+                    }
+                  },
+                  "after": "ces stages, ils ne sont pas toujours encadrés par des médecins."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "soeur",
+                  "before": "L’animatrice a l’air sérieuse, et j’ai besoin de repartir du bon pied.",
+                  "translation": {
+                    "en": "The course leader seems reliable, and I need a fresh start.",
+                    "de": "Die Kursleiterin wirkt seriös, und ich brauche einen Neuanfang."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "frere",
+                  "before": "Dix jours sans manger ?",
+                  "translation": {
+                    "en": "Ten days without eating? You risk fainting.",
+                    "de": "Zehn Tage ohne Essen? Du läufst Gefahr, ohnmächtig zu werden."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "tu-risques",
+                    "accepted": { "answers": ["Tu risques de"] },
+                    "answerExplanation": {
+                      "en": "Fainting is the possible consequence: Tu risques de + infinitive.",
+                      "fr": "Le malaise est la conséquence possible : Tu risques de + infinitif.",
+                      "de": "Die Ohnmacht ist die mögliche Folge: Tu risques de + Infinitiv."
+                    }
+                  },
+                  "after": "faire un malaise."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "soeur",
+                  "before": "Je boirai beaucoup d’eau, et j’emporterai mon traitement pour le cœur.",
+                  "translation": {
+                    "en": "I’ll drink plenty of water, and I’ll take my heart medication with me.",
+                    "de": "Ich werde viel Wasser trinken und meine Herzmedikamente mitnehmen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "frere",
+                  "before": "Justement !",
+                  "translation": {
+                    "en": "Exactly! I advise you not to leave without your cardiologist’s approval.",
+                    "de": "Eben! Ich rate dir davon ab, ohne die Zustimmung deines Kardiologen zu fahren."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "je-te-deconseille",
+                    "accepted": {
+                      "answers": [
+                        "Je te déconseille de",
+                        "Je te conseille de ne pas",
+                        "Je te recommande de ne pas"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He advises against an action: Je te déconseille de + infinitive.",
+                      "fr": "Il déconseille une action : Je te déconseille de + infinitif.",
+                      "de": "Er rät von einer Handlung ab: Je te déconseille de + Infinitiv."
+                    }
+                  },
+                  "after": "partir sans l’accord de ton cardiologue."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "soeur",
+                  "before": "Oh, je vais très bien. J’ai juste eu quelques palpitations hier soir.",
+                  "translation": {
+                    "en": "Oh, I’m very well. I just had a few palpitations last night.",
+                    "de": "Ach, mir geht es sehr gut. Ich hatte gestern Abend nur etwas Herzklopfen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "frere",
+                  "before": "",
+                  "translation": {
+                    "en": "Don’t take it lightly, it may be a warning sign.",
+                    "de": "Nimm das nicht auf die leichte Schulter, es ist vielleicht ein Warnsignal."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "pas-a-la-legere",
+                    "accepted": {
+                      "answers": [
+                        "Ne prends pas ça à la légère",
+                        "Ne prends pas cela à la légère",
+                        "Ne le prends pas à la légère"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She plays down a symptom; he answers firmly: Ne prends pas ça à la légère.",
+                      "fr": "Elle minimise un symptôme ; il répond avec fermeté : Ne prends pas ça à la légère.",
+                      "de": "Sie spielt ein Symptom herunter; er antwortet bestimmt: Ne prends pas ça à la légère."
+                    }
+                  },
+                  "after": ", c’est peut-être un signal d’alarme."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "soeur",
+                  "before": "Et toi, tu ferais quoi ?",
+                  "translation": {
+                    "en": "And what would you do?",
+                    "de": "Und was würdest du tun?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "frere",
+                  "before": "",
+                  "translation": {
+                    "en": "If I were you, I would take care not to run such a risk, and I’d call my cardiologist.",
+                    "de": "An deiner Stelle würde ich mich hüten, ein solches Risiko einzugehen, und meinen Kardiologen anrufen."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "a-ta-place",
+                    "accepted": {
+                      "answers": [
+                        "À ta place, je me garderais de",
+                        "À ta place, je me garderais bien de",
+                        "Moi, à ta place, je me garderais de",
+                        "Si j’étais toi, je me garderais de",
+                        "Si j’étais à ta place, je me garderais de",
+                        "À ta place, j’éviterais de",
+                        "Si j’étais toi, j’éviterais de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks what he would do: À ta place + conditional + de + infinitive.",
+                      "fr": "Elle demande ce qu’il ferait : À ta place + conditionnel + de + infinitif.",
+                      "de": "Sie fragt, was er tun würde: À ta place + Konditional + de + Infinitiv."
+                    }
+                  },
+                  "after": "prendre un tel risque, et j’appellerais mon cardiologue."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "soeur",
+                  "before": "Mais j’ai déjà payé ! Je le verrai à mon retour.",
+                  "translation": {
+                    "en": "But I’ve already paid! I’ll see him when I get back.",
+                    "de": "Aber ich habe schon bezahlt! Ich gehe nach meiner Rückkehr zu ihm."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "frere",
+                  "before": "",
+                  "translation": {
+                    "en": "I’m warning you: if you leave without seeing him, I’m calling Mum.",
+                    "de": "Ich warne dich: Wenn du fährst, ohne bei ihm gewesen zu sein, rufe ich Mama an."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "je-te-previens",
+                    "accepted": { "answers": ["Je te préviens", "Je t’avertis"] },
+                    "answerExplanation": {
+                      "en": "A firm warning with a consequence: Je te préviens : si…",
+                      "fr": "Un avertissement ferme avec une conséquence : Je te préviens : si…",
+                      "de": "Eine bestimmte Warnung mit einer Folge: Je te préviens : si…"
+                    }
+                  },
+                  "after": ": si tu pars sans le voir, j’appelle maman."
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "soeur",
+                  "before": "Bon, d’accord, je lui téléphone demain matin.",
+                  "translation": {
+                    "en": "Well, all right, I’ll phone him tomorrow morning.",
+                    "de": "Na gut, ich rufe ihn morgen früh an."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "frere",
+                  "before": "Bonne idée. Et",
+                  "translation": {
+                    "en": "Good idea. And be careful with your heart, you only have one.",
+                    "de": "Gute Idee. Und pass auf dein Herz auf, du hast nur eins."
+                  },
+                  "gap": {
+                    "gapId": "gap-14",
+                    "expressionId": "fais-attention",
+                    "accepted": {
+                      "answers": [
+                        "fais attention à",
+                        "fais bien attention à",
+                        "prends garde à",
+                        "fais gaffe à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The heart is fragile, not untrustworthy: fais attention à + noun.",
+                      "fr": "Le cœur est fragile, il faut le ménager : fais attention à + nom.",
+                      "de": "Das Herz ist empfindlich, man muss es schonen: fais attention à + Nomen."
+                    }
+                  },
+                  "after": "ton cœur, tu n’en as qu’un."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

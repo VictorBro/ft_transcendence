@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "id": "de-making-a-doctors-appointment",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Arzttermin vereinbaren",
+  "objective": {
+    "en": "Call a doctor’s surgery, say briefly what is wrong and arrange an appointment.",
+    "fr": "Appeler un cabinet médical, dire brièvement ce que tu as et prendre rendez-vous.",
+    "de": "In der Arztpraxis anrufen, kurz sagen, was du hast, und einen Termin vereinbaren."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:26:56.813Z",
+    "inputHashes": { "outline": "7062048a9d5c0b33e17bff8bd2dac7e31e160de80f9a235c4cc04b046372609f" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A patient calls the doctor’s surgery; the receptionist finds him an appointment.",
+    "fr": "Un patient appelle le cabinet médical ; la secrétaire lui trouve un rendez-vous.",
+    "de": "Ein Patient ruft in der Arztpraxis an; die Arzthelferin findet einen Termin für ihn."
+  },
+  "coverageNotes": {
+    "en": "Asking for an appointment (Ich brauche einen Termin.), the question about the problem (Was haben Sie denn?), saying what is wrong (Ich habe Fieber.), suggesting a time (Geht es …?), agreeing (Ja, das passt.) and the closing wish (Gute Besserung!).",
+    "fr": "Demander un rendez-vous (Ich brauche einen Termin.), la question sur le problème (Was haben Sie denn?), dire ce qu’on a (Ich habe Fieber.), proposer un moment (Geht es …?), accepter (Ja, das passt.) et le souhait final (Gute Besserung!).",
+    "de": "Um einen Termin bitten (Ich brauche einen Termin.), die Frage nach dem Problem (Was haben Sie denn?), sagen, was man hat (Ich habe Fieber.), eine Zeit vorschlagen (Geht es …?), zustimmen (Ja, das passt.) und der Wunsch am Ende (Gute Besserung!)."
+  },
+  "prerequisites": [
+    {
+      "en": "Days of the week and clock times with am and um.",
+      "fr": "Les jours de la semaine et l’heure avec am et um.",
+      "de": "Wochentage und Uhrzeiten mit am und um."
+    },
+    {
+      "en": "Basic words for being ill: krank, das Fieber, die Kopfschmerzen.",
+      "fr": "Les mots de base de la maladie : krank, das Fieber, die Kopfschmerzen.",
+      "de": "Grundwörter zum Kranksein: krank, das Fieber, die Kopfschmerzen."
+    }
+  ],
+  "roles": [
+    {
+      "id": "arzthelferin",
+      "label": "die Arzthelferin",
+      "translation": { "en": "the doctor’s receptionist", "fr": "la secrétaire médicale" }
+    },
+    {
+      "id": "patient",
+      "label": "der Patient",
+      "translation": { "en": "the patient", "fr": "le patient" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "termin-brauchen",
+      "text": "Ich brauche einen Termin.",
+      "openEnd": false,
+      "translations": { "en": ["I need an appointment."], "fr": ["J’ai besoin d’un rendez-vous."] },
+      "explanation": {
+        "en": "Says why you are calling. Termin is masculine, so after brauchen it is einen Termin.",
+        "fr": "Pour dire pourquoi tu appelles. Termin est masculin : après brauchen, on dit einen Termin.",
+        "de": "Damit sagst du, warum du anrufst. Termin ist maskulin, deshalb heißt es nach brauchen einen Termin."
+      },
+      "example": {
+        "text": "Guten Tag, ich brauche einen Termin bei Dr. Klein.",
+        "translation": {
+          "en": "Hello, I need an appointment with Dr Klein.",
+          "fr": "Bonjour, j’ai besoin d’un rendez-vous avec le docteur Klein."
+        }
+      }
+    },
+    {
+      "id": "was-haben-sie",
+      "text": "Was haben Sie denn?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What’s the matter?", "What’s wrong?"],
+        "fr": ["Qu’est-ce que vous avez ?", "Qu’avez-vous ?"]
+      },
+      "explanation": {
+        "en": "The surgery asks what is wrong with you (formal, Sie). The little word denn makes the question friendlier.",
+        "fr": "Le cabinet demande ce que tu as (formel, Sie). Le petit mot denn rend la question plus aimable.",
+        "de": "So fragt die Praxis, was du hast (formell, Sie). Das kleine Wort denn macht die Frage freundlicher."
+      },
+      "example": {
+        "text": "Was haben Sie denn, Frau Berger?",
+        "translation": {
+          "en": "What’s the matter, Mrs Berger?",
+          "fr": "Qu’est-ce que vous avez, madame Berger ?"
+        }
+      }
+    },
+    {
+      "id": "fieber",
+      "text": "Ich habe Fieber.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I have a temperature.", "I have a fever."],
+        "fr": ["J’ai de la fièvre."]
+      },
+      "explanation": {
+        "en": "Ich habe + the problem says what is wrong. Fieber stands here without an article.",
+        "fr": "Ich habe + le problème : pour dire ce que tu as. Ici, Fieber est sans article.",
+        "de": "Mit Ich habe + Problem sagst du, was du hast. Fieber steht hier ohne Artikel."
+      },
+      "example": {
+        "text": "Ich habe Fieber und bleibe im Bett.",
+        "translation": {
+          "en": "I have a temperature and I’m staying in bed.",
+          "fr": "J’ai de la fièvre et je reste au lit."
+        }
+      }
+    },
+    {
+      "id": "geht-es",
+      "text": "Geht es",
+      "openEnd": true,
+      "translations": { "en": ["Is it possible"], "fr": ["Est-ce possible"] },
+      "explanation": {
+        "en": "Suggests a time: Geht es + day (am Montag) + time (um zehn)?",
+        "fr": "Pour proposer un moment : Geht es + jour (am Montag) + heure (um zehn) ?",
+        "de": "Damit schlägst du eine Zeit vor: Geht es + Tag (am Montag) + Uhrzeit (um zehn)?"
+      },
+      "example": {
+        "text": "Geht es am Montag um zehn?",
+        "translation": {
+          "en": "Is it possible on Monday at ten?",
+          "fr": "Est-ce possible lundi à dix heures ?"
+        }
+      }
+    },
+    {
+      "id": "das-passt",
+      "text": "Ja, das passt.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Yes, that suits me.", "Yes, that works."],
+        "fr": ["Oui, ça me convient.", "Oui, ça va."]
+      },
+      "explanation": {
+        "en": "Accepts a suggested time. Both people on the phone can say it.",
+        "fr": "Pour accepter le moment proposé. Les deux personnes au téléphone peuvent le dire.",
+        "de": "Damit nimmst du eine Zeit an. Beide Personen am Telefon können das sagen."
+      },
+      "example": {
+        "text": "Ja, das passt. Bis Montag!",
+        "translation": {
+          "en": "Yes, that suits me. See you on Monday!",
+          "fr": "Oui, ça me convient. À lundi !"
+        }
+      }
+    },
+    {
+      "id": "gute-besserung",
+      "text": "Gute Besserung!",
+      "openEnd": false,
+      "translations": { "en": ["Get well soon!"], "fr": ["Bon rétablissement !"] },
+      "explanation": {
+        "en": "A wish for someone who is ill. It works in formal and informal situations.",
+        "fr": "Un souhait pour une personne malade. Il convient aux situations formelles et informelles.",
+        "de": "Ein Wunsch für eine kranke Person. Er passt formell und informell."
+      },
+      "example": {
+        "text": "Gute Besserung, Herr Weber!",
+        "translation": {
+          "en": "Get well soon, Mr Weber!",
+          "fr": "Bon rétablissement, monsieur Weber !"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "termin",
+      "term": "Termin",
+      "teachingForm": "der Termin",
+      "translations": { "en": ["appointment"], "fr": ["rendez-vous"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Termin. A fixed time, for example at the doctor’s.",
+        "fr": "Nom masculin : der Termin. Un moment fixé, par exemple chez le médecin.",
+        "de": "Maskulines Nomen: der Termin. Eine feste Zeit, zum Beispiel beim Arzt."
+      },
+      "example": {
+        "text": "Der Termin ist am Montag.",
+        "translation": { "en": "The appointment is on Monday.", "fr": "Le rendez-vous est lundi." }
+      }
+    },
+    {
+      "id": "praxis",
+      "term": "Praxis",
+      "teachingForm": "die Praxis",
+      "translations": {
+        "en": ["doctor’s surgery", "surgery"],
+        "fr": ["cabinet médical", "cabinet"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Praxis. The place where a doctor works and sees patients.",
+        "fr": "Nom féminin : die Praxis. Le lieu où un médecin reçoit ses patients.",
+        "de": "Feminines Nomen: die Praxis. Dort arbeitet ein Arzt oder eine Ärztin."
+      },
+      "example": {
+        "text": "Die Praxis ist heute geschlossen.",
+        "translation": {
+          "en": "The surgery is closed today.",
+          "fr": "Le cabinet médical est fermé aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "husten",
+      "term": "Husten",
+      "teachingForm": "der Husten",
+      "translations": { "en": ["cough"], "fr": ["toux"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Husten. You can say Ich habe Husten, without an article.",
+        "fr": "Nom masculin : der Husten. On peut dire Ich habe Husten, sans article.",
+        "de": "Maskulines Nomen: der Husten. Man kann ohne Artikel sagen: Ich habe Husten."
+      },
+      "example": {
+        "text": "Der Husten ist sehr stark.",
+        "translation": { "en": "The cough is very bad.", "fr": "La toux est très forte." }
+      }
+    },
+    {
+      "id": "schnupfen",
+      "term": "Schnupfen",
+      "teachingForm": "der Schnupfen",
+      "translations": { "en": ["runny nose", "cold"], "fr": ["rhume"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Schnupfen. A cold in the nose.",
+        "fr": "Nom masculin : der Schnupfen. Le nez coule ou est bouché.",
+        "de": "Maskulines Nomen: der Schnupfen. Die Nase läuft oder ist zu."
+      },
+      "example": {
+        "text": "Ich habe Schnupfen.",
+        "translation": { "en": "I have a runny nose.", "fr": "J’ai un rhume." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

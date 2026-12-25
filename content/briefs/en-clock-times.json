@@ -1,0 +1,661 @@
+{
+  "schemaVersion": 2,
+  "id": "en-clock-times",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Telling the time",
+  "objective": {
+    "en": "Tell the time and read times written in figures.",
+    "fr": "Dire l’heure et lire les heures écrites en chiffres.",
+    "de": "Die Uhrzeit sagen und Uhrzeiten in Ziffern lesen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:40:10.394Z",
+    "inputHashes": { "outline": "2f238c7952acb5f39764b6aa82ad2c718f4aa6f411bf5874786ba173388d30f4" }
+  },
+  "kind": "vocabulary",
+  "theme": "daily_life",
+  "coverageNotes": {
+    "en": "Covers every item of the intent: o'clock, half past, quarter to, ten past, midday, midnight, am and pm. Quarter past, twenty past, twenty to and ten to complete the pattern with past and to. The parts of the day are not taught again; they only appear as context.",
+    "fr": "Couvre tous les éléments de l’objectif : o'clock, half past, quarter to, ten past, midday, midnight, am et pm. Quarter past, twenty past, twenty to et ten to complètent le système avec past et to. Les moments de la journée ne sont pas réenseignés ; ils servent seulement de contexte.",
+    "de": "Deckt alle Punkte des Lernziels ab: o'clock, half past, quarter to, ten past, midday, midnight, am und pm. Quarter past, twenty past, twenty to und ten to ergänzen das Muster mit past und to. Die Tageszeiten werden nicht erneut eingeführt, sie dienen nur als Kontext."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve expressions are enough to show how past and to work without listing every number of minutes.",
+    "fr": "Douze expressions suffisent pour montrer le fonctionnement de past et to sans énumérer toutes les minutes.",
+    "de": "Zwölf Ausdrücke genügen, um past und to zu zeigen, ohne alle Minutenzahlen aufzuzählen."
+  },
+  "difficultyBalance": {
+    "en": "Eight core expressions and four demanding ones: half past, quarter to, twenty to and ten to, where the hour is easy to get wrong.",
+    "fr": "Huit expressions de base et quatre plus difficiles : half past, quarter to, twenty to et ten to, où l’on se trompe facilement d’heure.",
+    "de": "Acht Grundausdrücke und vier anspruchsvollere: half past, quarter to, twenty to und ten to, bei denen man sich leicht in der Stunde irrt."
+  },
+  "prerequisites": [
+    {
+      "en": "The numbers from 1 to 59.",
+      "fr": "Les nombres de 1 à 59.",
+      "de": "Die Zahlen von 1 bis 59."
+    },
+    {
+      "en": "The parts of the day: morning, afternoon, evening, night.",
+      "fr": "Les moments de la journée : morning, afternoon, evening, night.",
+      "de": "Die Tageszeiten: morning, afternoon, evening, night."
+    }
+  ],
+  "groups": [
+    {
+      "id": "hours-and-quarters",
+      "label": {
+        "en": "Hours, halves and quarters",
+        "fr": "Heures, demies et quarts",
+        "de": "Stunden, halbe Stunden und Viertel"
+      },
+      "targetIds": ["oclock", "quarter-past", "half-past", "quarter-to"],
+      "introduction": {
+        "en": "To tell the time, start with `It's`. Say the minutes first, then the hour. Use **past** after the hour and **to** before the next hour.\n\n- 9:00: `It's nine o'clock.`\n- 9:15: `It's quarter past nine.`\n- 9:30: `It's half past nine.`\n- 9:45: `It's quarter to ten.`\n\nUse `o'clock` for the exact hour, with no minutes.",
+        "fr": "Pour dire l’heure, commence par `It's`. Dis d’abord les minutes, puis l’heure. Utilise **past** après l’heure et **to** avant l’heure suivante.\n\n- 9 h 00 : `It's nine o'clock.`\n- 9 h 15 : `It's quarter past nine.`\n- 9 h 30 : `It's half past nine.`\n- 9 h 45 : `It's quarter to ten.`\n\nUtilise `o'clock` pour l’heure pile, sans minutes.",
+        "de": "Beginne die Uhrzeit mit `It's`. Sag zuerst die Minuten, dann die Stunde. Benutze **past** nach der vollen Stunde und **to** vor der nächsten Stunde.\n\n- 9:00: `It's nine o'clock.`\n- 9:15: `It's quarter past nine.`\n- 9:30: `It's half past nine.`\n- 9:45: `It's quarter to ten.`\n\nBenutze `o'clock` für die volle Stunde, ohne Minuten."
+      }
+    },
+    {
+      "id": "minutes",
+      "label": {
+        "en": "Minutes past and to",
+        "fr": "Les minutes avec past et to",
+        "de": "Minuten mit past und to"
+      },
+      "targetIds": ["ten-past", "twenty-past", "twenty-to", "ten-to"],
+      "introduction": {
+        "en": "Other minutes work in the same way. Up to 30 minutes, use **past** and the hour. After that, count the minutes **to** the next hour.\n\n- 4:10: `ten past four`\n- 4:20: `twenty past four`\n- 4:40: `twenty to five`\n- 4:50: `ten to five`\n\nYou can also read the figures: 4:10 is `four ten`.",
+        "fr": "Les autres minutes suivent le même modèle. Jusqu’à 30 minutes, utilise **past** et l’heure. Ensuite, compte les minutes jusqu’à l’heure suivante avec **to**.\n\n- 4 h 10 : `ten past four`\n- 4 h 20 : `twenty past four`\n- 4 h 40 : `twenty to five`\n- 4 h 50 : `ten to five`\n\nTu peux aussi lire les chiffres : 4 h 10 se dit `four ten`.",
+        "de": "Andere Minuten funktionieren genauso. Bis 30 Minuten benutzt du **past** und die Stunde. Danach zählst du mit **to** die Minuten bis zur nächsten Stunde.\n\n- 4:10: `ten past four`\n- 4:20: `twenty past four`\n- 4:40: `twenty to five`\n- 4:50: `ten to five`\n\nDu kannst auch die Ziffern lesen: 4:10 ist `four ten`."
+      }
+    },
+    {
+      "id": "day-and-night",
+      "label": { "en": "Day or night?", "fr": "Jour ou nuit ?", "de": "Tag oder Nacht?" },
+      "targetIds": ["midday", "midnight", "am", "pm"],
+      "introduction": {
+        "en": "Two times have their own name:\n\n- 12:00 in the day: `midday`\n- 12:00 at night: `midnight`\n\nWith the 12-hour clock, two short forms show the half of the day. Use **am** from midnight to midday, and **pm** from midday to midnight.\n\n- 07:00: `7 am`\n- 19:00: `7 pm`\n\nDo not use `o'clock` together with them.",
+        "fr": "Deux heures ont leur propre nom :\n\n- 12 h, le jour : `midday`\n- 0 h, la nuit : `midnight`\n\nAvec les heures de 1 à 12, deux abréviations indiquent la moitié de la journée. Utilise **am** de minuit à midi et **pm** de midi à minuit.\n\n- 7 h : `7 am`\n- 19 h : `7 pm`\n\nN’utilise pas `o'clock` avec elles.",
+        "de": "Zwei Uhrzeiten haben einen eigenen Namen:\n\n- 12 Uhr am Tag: `midday`\n- 0 Uhr in der Nacht: `midnight`\n\nBei den Stunden von 1 bis 12 zeigen zwei Abkürzungen die Tageshälfte. Benutze **am** von Mitternacht bis Mittag und **pm** von Mittag bis Mitternacht.\n\n- 7 Uhr: `7 am`\n- 19 Uhr: `7 pm`\n\nBenutze `o'clock` nicht zusammen mit ihnen."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "oclock",
+      "term": "o'clock",
+      "translations": {
+        "fr": ["heures (heure pile)", "heures", "heure"],
+        "de": ["Uhr (volle Stunde)", "Uhr"]
+      },
+      "wordClass": "adverb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "o'clock",
+      "examForms": ["o'clock", "o’clock"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/əˈklɒk/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "It's nine o'clock.",
+        "translation": { "fr": "Il est neuf heures.", "de": "Es ist neun Uhr." }
+      },
+      "ambiguityNote": {
+        "en": "Use o'clock for the exact hour only: nine o'clock, but nine fifteen.",
+        "fr": "Utilise o'clock seulement pour l’heure pile : nine o'clock, mais nine fifteen.",
+        "de": "Benutze o'clock nur für die volle Stunde: nine o'clock, aber nine fifteen."
+      },
+      "explanation": {
+        "en": "O'clock comes after the number and shows the exact hour. It has an apostrophe after the o.",
+        "fr": "O'clock se place après le nombre et indique l’heure pile. Il y a une apostrophe après le o.",
+        "de": "O'clock steht nach der Zahl und zeigt die volle Stunde an. Nach dem o steht ein Apostroph."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "heures, à l’heure pile (9 h 00 : « nine … »)",
+        "de": "Uhr, zur vollen Stunde (9:00: „nine …“)"
+      },
+      "gap": {
+        "before": "It's 8:00. It's eight ",
+        "after": ".",
+        "accepted": { "answers": ["o'clock", "o’clock"] },
+        "referenceTargetIds": ["oclock", "quarter-past", "half-past", "midday"],
+        "explanation": {
+          "en": "8:00 is the exact hour, so you say eight o'clock.",
+          "fr": "8:00 est une heure pile : on dit eight o'clock.",
+          "de": "8:00 ist eine volle Stunde, also sagt man eight o'clock."
+        }
+      },
+      "listeningOptionTargetIds": ["oclock", "quarter-to", "half-past", "midday"]
+    },
+    {
+      "id": "quarter-past",
+      "term": "quarter past",
+      "translations": { "fr": ["et quart"], "de": ["Viertel nach"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "quarter past",
+      "examForms": ["quarter past", "a quarter past"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈkwɔːtə pɑːst/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "It's quarter past seven.",
+        "translation": { "fr": "Il est sept heures et quart.", "de": "Es ist Viertel nach sieben." }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Quarter past means 15 minutes after the hour. You can also say a quarter past.",
+        "fr": "Quarter past signifie 15 minutes après l’heure. Tu peux aussi dire a quarter past.",
+        "de": "Quarter past bedeutet 15 Minuten nach der vollen Stunde. Du kannst auch a quarter past sagen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "et quart (9 h 15 : « … nine », anglais britannique)",
+        "de": "Viertel nach (9:15: „… nine“, britisches Englisch)"
+      },
+      "gap": {
+        "before": "It's 7:15. It's a ",
+        "after": " seven.",
+        "accepted": { "answers": ["quarter past"] },
+        "referenceTargetIds": ["quarter-past", "quarter-to", "half-past", "ten-past"],
+        "explanation": {
+          "en": "7:15 is 15 minutes after seven: a quarter past seven.",
+          "fr": "7:15, c’est 15 minutes après sept heures : a quarter past seven.",
+          "de": "7:15 ist 15 Minuten nach sieben: a quarter past seven."
+        }
+      },
+      "listeningOptionTargetIds": ["quarter-past", "quarter-to", "half-past", "ten-past"]
+    },
+    {
+      "id": "half-past",
+      "term": "half past",
+      "translations": {
+        "fr": ["et demie"],
+        "de": ["halb (30 Minuten nach der vollen Stunde)", "halb"]
+      },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "half past",
+      "examForms": ["half past"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈhɑːf pɑːst/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "I start work at half past eight.",
+        "translation": {
+          "fr": "Je commence le travail à huit heures et demie.",
+          "de": "Ich fange um halb neun mit der Arbeit an."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Half past eight is 8:30. Name the hour that has passed, not the next one.",
+        "fr": "Half past eight, c’est 8 h 30 : comme en français, on nomme l’heure déjà passée.",
+        "de": "Half past eight ist 8:30, also halb neun. Im Englischen nennst du die vergangene Stunde, nicht die nächste."
+      },
+      "explanation": {
+        "en": "Half past means 30 minutes after the hour. The l in half is silent.",
+        "fr": "Half past signifie 30 minutes après l’heure. Le l de half ne se prononce pas.",
+        "de": "Half past bedeutet 30 Minuten nach der vollen Stunde. Das l in half ist stumm."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "et demie (9 h 30 : « … nine », deux mots)",
+        "de": "30 Minuten nach der vollen Stunde (9:30: „… nine“, zwei Wörter)"
+      },
+      "gap": {
+        "before": "We eat at 6:30. That's ",
+        "after": " six.",
+        "accepted": { "answers": ["half past"] },
+        "referenceTargetIds": ["half-past", "quarter-past", "quarter-to", "twenty-past"],
+        "explanation": {
+          "en": "6:30 is 30 minutes after six: half past six.",
+          "fr": "6:30, c’est 30 minutes après six heures : half past six.",
+          "de": "6:30 ist 30 Minuten nach sechs: half past six."
+        }
+      },
+      "listeningOptionTargetIds": ["half-past", "quarter-past", "ten-past", "twenty-past"]
+    },
+    {
+      "id": "quarter-to",
+      "term": "quarter to",
+      "translations": { "fr": ["moins le quart"], "de": ["Viertel vor"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "quarter to",
+      "examForms": ["quarter to", "a quarter to"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈkwɔːtə tə/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "It's quarter to six.",
+        "translation": {
+          "fr": "Il est six heures moins le quart.",
+          "de": "Es ist Viertel vor sechs."
+        }
+      },
+      "ambiguityNote": {
+        "en": "With to, name the next hour: 5:45 is quarter to six.",
+        "fr": "Avec to, nomme l’heure suivante : 5 h 45 se dit quarter to six.",
+        "de": "Mit to nennst du die nächste Stunde: 5:45 ist quarter to six."
+      },
+      "explanation": {
+        "en": "Quarter to means 15 minutes before the next hour. You can also say a quarter to.",
+        "fr": "Quarter to signifie 15 minutes avant l’heure suivante. Tu peux aussi dire a quarter to.",
+        "de": "Quarter to bedeutet 15 Minuten vor der nächsten Stunde. Du kannst auch a quarter to sagen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "moins le quart (8 h 45 : « … nine », anglais britannique)",
+        "de": "Viertel vor (8:45: „… nine“, britisches Englisch)"
+      },
+      "gap": {
+        "before": "It's 8:45. It's a ",
+        "after": " nine.",
+        "accepted": { "answers": ["quarter to"] },
+        "referenceTargetIds": ["quarter-to", "quarter-past", "half-past", "ten-to"],
+        "explanation": {
+          "en": "8:45 is 15 minutes before nine: a quarter to nine.",
+          "fr": "8:45, c’est 15 minutes avant neuf heures : a quarter to nine.",
+          "de": "8:45 ist 15 Minuten vor neun: a quarter to nine."
+        }
+      },
+      "listeningOptionTargetIds": ["quarter-to", "quarter-past", "twenty-to", "ten-to"]
+    },
+    {
+      "id": "ten-past",
+      "term": "ten past",
+      "translations": { "fr": ["dix (minutes après l’heure)", "dix"], "de": ["zehn nach"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "ten past",
+      "examForms": ["ten past", "ten minutes past"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈten pɑːst/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The bus is at ten past four.",
+        "translation": {
+          "fr": "Le bus est à quatre heures dix.",
+          "de": "Der Bus fährt um zehn nach vier."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Ten past means 10 minutes after the hour. Say the minutes first, then the hour.",
+        "fr": "Ten past signifie 10 minutes après l’heure. Dis d’abord les minutes, puis l’heure.",
+        "de": "Ten past bedeutet 10 Minuten nach der vollen Stunde. Sag zuerst die Minuten, dann die Stunde."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "dix minutes après l’heure (9 h 10 : « … nine », en lettres, anglais britannique)",
+        "de": "zehn nach (9:10: „… nine“, in Buchstaben, britisches Englisch)"
+      },
+      "gap": {
+        "before": "My bus is at 10:10. That's ",
+        "after": " ten.",
+        "accepted": { "answers": ["ten past", "ten minutes past"] },
+        "referenceTargetIds": ["ten-past", "ten-to", "twenty-past", "quarter-past"],
+        "explanation": {
+          "en": "10:10 is 10 minutes after ten: ten past ten.",
+          "fr": "10:10, c’est 10 minutes après dix heures : ten past ten.",
+          "de": "10:10 ist 10 Minuten nach zehn: ten past ten."
+        }
+      },
+      "listeningOptionTargetIds": ["ten-past", "ten-to", "twenty-past", "half-past"]
+    },
+    {
+      "id": "twenty-past",
+      "term": "twenty past",
+      "translations": { "fr": ["vingt (minutes après l’heure)", "vingt"], "de": ["zwanzig nach"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "twenty past",
+      "examForms": ["twenty past", "twenty minutes past"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈtwenti pɑːst/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "It's twenty past two.",
+        "translation": { "fr": "Il est deux heures vingt.", "de": "Es ist zwanzig nach zwei." }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Twenty past means 20 minutes after the hour.",
+        "fr": "Twenty past signifie 20 minutes après l’heure.",
+        "de": "Twenty past bedeutet 20 Minuten nach der vollen Stunde."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "vingt minutes après l’heure (9 h 20 : « … nine », en lettres, anglais britannique)",
+        "de": "zwanzig nach (9:20: „… nine“, in Buchstaben, britisches Englisch)"
+      },
+      "gap": {
+        "before": "It's 3:20. It's ",
+        "after": " three.",
+        "accepted": { "answers": ["twenty past", "twenty minutes past"] },
+        "referenceTargetIds": ["twenty-past", "twenty-to", "ten-past", "half-past"],
+        "explanation": {
+          "en": "3:20 is 20 minutes after three: twenty past three.",
+          "fr": "3:20, c’est 20 minutes après trois heures : twenty past three.",
+          "de": "3:20 ist 20 Minuten nach drei: twenty past three."
+        }
+      },
+      "listeningOptionTargetIds": ["twenty-past", "twenty-to", "ten-past", "quarter-past"]
+    },
+    {
+      "id": "twenty-to",
+      "term": "twenty to",
+      "translations": { "fr": ["moins vingt"], "de": ["zwanzig vor"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "twenty to",
+      "examForms": ["twenty to", "twenty minutes to"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈtwenti tə/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "It's twenty to eleven.",
+        "translation": { "fr": "Il est onze heures moins vingt.", "de": "Es ist zwanzig vor elf." }
+      },
+      "ambiguityNote": {
+        "en": "With to, name the next hour: 10:40 is twenty to eleven.",
+        "fr": "Avec to, nomme l’heure suivante : 10 h 40 se dit twenty to eleven.",
+        "de": "Mit to nennst du die nächste Stunde: 10:40 ist twenty to eleven."
+      },
+      "explanation": {
+        "en": "Twenty to means 20 minutes before the next hour.",
+        "fr": "Twenty to signifie 20 minutes avant l’heure suivante.",
+        "de": "Twenty to bedeutet 20 Minuten vor der nächsten Stunde."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "moins vingt (8 h 40 : « … nine », en lettres, anglais britannique)",
+        "de": "zwanzig vor (8:40: „… nine“, in Buchstaben, britisches Englisch)"
+      },
+      "gap": {
+        "before": "It's 4:40. It's ",
+        "after": " five.",
+        "accepted": { "answers": ["twenty to", "twenty minutes to"] },
+        "referenceTargetIds": ["twenty-to", "twenty-past", "ten-to", "quarter-to"],
+        "explanation": {
+          "en": "4:40 is 20 minutes before five: twenty to five.",
+          "fr": "4:40, c’est 20 minutes avant cinq heures : twenty to five.",
+          "de": "4:40 ist 20 Minuten vor fünf: twenty to five."
+        }
+      },
+      "listeningOptionTargetIds": ["twenty-to", "twenty-past", "ten-to", "quarter-to"]
+    },
+    {
+      "id": "ten-to",
+      "term": "ten to",
+      "translations": { "fr": ["moins dix"], "de": ["zehn vor"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "ten to",
+      "examForms": ["ten to", "ten minutes to"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈten tə/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The train is at ten to three.",
+        "translation": {
+          "fr": "Le train est à trois heures moins dix.",
+          "de": "Der Zug fährt um zehn vor drei."
+        }
+      },
+      "ambiguityNote": {
+        "en": "With to, name the next hour: 2:50 is ten to three.",
+        "fr": "Avec to, nomme l’heure suivante : 2 h 50 se dit ten to three.",
+        "de": "Mit to nennst du die nächste Stunde: 2:50 ist ten to three."
+      },
+      "explanation": {
+        "en": "Ten to means 10 minutes before the next hour.",
+        "fr": "Ten to signifie 10 minutes avant l’heure suivante.",
+        "de": "Ten to bedeutet 10 Minuten vor der nächsten Stunde."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "moins dix (8 h 50 : « … nine », en lettres, anglais britannique)",
+        "de": "zehn vor (8:50: „… nine“, in Buchstaben, britisches Englisch)"
+      },
+      "gap": {
+        "before": "My train is at 1:50. That's ",
+        "after": " two.",
+        "accepted": { "answers": ["ten to", "ten minutes to"] },
+        "referenceTargetIds": ["ten-to", "ten-past", "twenty-to", "quarter-to"],
+        "explanation": {
+          "en": "1:50 is 10 minutes before two: ten to two.",
+          "fr": "1:50, c’est 10 minutes avant deux heures : ten to two.",
+          "de": "1:50 ist 10 Minuten vor zwei: ten to two."
+        }
+      },
+      "listeningOptionTargetIds": ["ten-to", "ten-past", "twenty-to", "quarter-to"]
+    },
+    {
+      "id": "midday",
+      "term": "midday",
+      "translations": { "fr": ["midi"], "de": ["Mittag", "zwölf Uhr mittags"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "midday",
+      "examForms": ["midday"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌmɪdˈdeɪ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "We eat at midday.",
+        "translation": { "fr": "Nous mangeons à midi.", "de": "Wir essen um zwölf Uhr mittags." }
+      },
+      "ambiguityNote": {
+        "en": "12 pm is midday, not midnight.",
+        "fr": "12 pm, c’est midi, pas minuit.",
+        "de": "12 pm ist Mittag, nicht Mitternacht."
+      },
+      "explanation": {
+        "en": "Midday is 12:00 in the day. It is one word with a double d, and you say at midday.",
+        "fr": "Midday, c’est 12 h, le jour. Le mot s’écrit en un seul mot avec deux d, et on dit at midday.",
+        "de": "Midday ist 12 Uhr am Tag. Man schreibt es zusammen und mit zwei d, und man sagt at midday."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "midi (mot qui commence par m)",
+        "de": "Mittag, 12 Uhr (Wort mit m am Anfang)"
+      },
+      "gap": {
+        "before": "It's 12:00 in the day, not at night. It's ",
+        "after": ".",
+        "accepted": { "answers": ["midday"] },
+        "referenceTargetIds": ["midday", "midnight", "oclock", "half-past"],
+        "explanation": {
+          "en": "12:00 in the day is midday. 12:00 at night is midnight.",
+          "fr": "12:00, le jour, c’est midday. La nuit, c’est midnight.",
+          "de": "12:00 am Tag ist midday. In der Nacht ist es midnight."
+        }
+      },
+      "listeningOptionTargetIds": ["midday", "midnight", "am", "pm"]
+    },
+    {
+      "id": "midnight",
+      "term": "midnight",
+      "translations": { "fr": ["minuit"], "de": ["Mitternacht"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "midnight",
+      "examForms": ["midnight"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈmɪdnaɪt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "It's midnight.",
+        "translation": { "fr": "Il est minuit.", "de": "Es ist Mitternacht." }
+      },
+      "ambiguityNote": {
+        "en": "12 am is midnight, not midday.",
+        "fr": "12 am, c’est minuit, pas midi.",
+        "de": "12 am ist Mitternacht, nicht Mittag."
+      },
+      "explanation": {
+        "en": "Midnight is 12:00 at night. The gh is silent, and you say at midnight.",
+        "fr": "Midnight, c’est minuit. Le gh ne se prononce pas, et on dit at midnight.",
+        "de": "Midnight ist 0 Uhr, also Mitternacht. Das gh ist stumm, und man sagt at midnight."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "It's 12:00 at night. It's ",
+        "after": ".",
+        "accepted": { "answers": ["midnight"] },
+        "referenceTargetIds": ["midnight", "midday", "oclock", "quarter-to"],
+        "explanation": {
+          "en": "12:00 at night is midnight. 12:00 in the day is midday.",
+          "fr": "12:00, la nuit, c’est midnight. Le jour, c’est midday.",
+          "de": "12:00 in der Nacht ist midnight. Am Tag ist es midday."
+        }
+      },
+      "listeningOptionTargetIds": ["midnight", "midday", "am", "pm"]
+    },
+    {
+      "id": "am",
+      "term": "am",
+      "translations": {
+        "fr": ["du matin (avant midi)", "du matin"],
+        "de": ["vormittags (0 bis 12 Uhr)", "vormittags", "morgens"]
+      },
+      "wordClass": "adverb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "am",
+      "examForms": ["am", "a.m.", "AM", "A.M."],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌeɪ ˈem/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "My train is at 9 am.",
+        "translation": {
+          "fr": "Mon train est à 9 heures du matin.",
+          "de": "Mein Zug fährt um 9 Uhr morgens."
+        }
+      },
+      "ambiguityNote": {
+        "en": "This is not the verb in I am. Say the two letters: A, M.",
+        "fr": "Ce n’est pas le verbe de I am. Prononce les deux lettres : A, M.",
+        "de": "Das ist nicht das Verb in I am. Sprich die zwei Buchstaben einzeln: A, M."
+      },
+      "explanation": {
+        "en": "Am comes after the hour and means between midnight and midday. Say the two letters, A and M.",
+        "fr": "Am se place après l’heure et signifie entre minuit et midi. Prononce les deux lettres, A et M.",
+        "de": "Am steht nach der Uhrzeit und bedeutet zwischen Mitternacht und Mittag. Sprich die zwei Buchstaben A und M."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "du matin (7 h : « 7 … », abréviation de deux lettres)",
+        "de": "morgens, vormittags (7 Uhr: „7 …“, Abkürzung mit zwei Buchstaben)"
+      },
+      "gap": {
+        "before": "It's 7:00 in the morning. It's 7 ",
+        "after": ".",
+        "accepted": { "answers": ["am", "a.m.", "AM", "A.M."] },
+        "referenceTargetIds": ["am", "pm", "midday", "midnight"],
+        "explanation": {
+          "en": "The morning is before midday, so you write 7 am.",
+          "fr": "Le matin est avant midi : on écrit donc 7 am.",
+          "de": "Der Morgen liegt vor dem Mittag, also schreibt man 7 am."
+        }
+      },
+      "listeningOptionTargetIds": ["am", "pm", "midday", "midnight"]
+    },
+    {
+      "id": "pm",
+      "term": "pm",
+      "translations": {
+        "fr": ["de l’après-midi ou du soir", "de l’après-midi", "du soir"],
+        "de": ["nachmittags oder abends", "nachmittags", "abends"]
+      },
+      "wordClass": "adverb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "pm",
+      "examForms": ["pm", "p.m.", "PM", "P.M."],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌpiː ˈem/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The film is at 8 pm.",
+        "translation": {
+          "fr": "Le film est à 8 heures du soir.",
+          "de": "Der Film ist um 8 Uhr abends."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Use pm with the hours 1 to 12: 8 pm, not 20 pm.",
+        "fr": "Utilise pm avec les heures de 1 à 12 : 8 pm, pas 20 pm.",
+        "de": "Benutze pm mit den Stunden 1 bis 12: 8 pm, nicht 20 pm."
+      },
+      "explanation": {
+        "en": "Pm comes after the hour and means between midday and midnight. Say the two letters, P and M.",
+        "fr": "Pm se place après l’heure et signifie entre midi et minuit. Prononce les deux lettres, P et M.",
+        "de": "Pm steht nach der Uhrzeit und bedeutet zwischen Mittag und Mitternacht. Sprich die zwei Buchstaben P und M."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "de l’après-midi ou du soir (19 h : « 7 … », abréviation de deux lettres)",
+        "de": "nachmittags oder abends (19 Uhr: „7 …“, Abkürzung mit zwei Buchstaben)"
+      },
+      "gap": {
+        "before": "It's 8:00 in the evening. It's 8 ",
+        "after": ".",
+        "accepted": { "answers": ["pm", "p.m.", "PM", "P.M."] },
+        "referenceTargetIds": ["pm", "am", "midday", "midnight"],
+        "explanation": {
+          "en": "The evening is after midday, so you write 8 pm.",
+          "fr": "Le soir est après midi : on écrit donc 8 pm.",
+          "de": "Der Abend liegt nach dem Mittag, also schreibt man 8 pm."
+        }
+      },
+      "listeningOptionTargetIds": ["pm", "am", "midday", "midnight"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

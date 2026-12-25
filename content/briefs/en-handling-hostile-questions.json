@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 2,
+  "id": "en-handling-hostile-questions",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "I don’t accept that premise: handling hostile questions",
+  "objective": {
+    "en": "Stay composed under hostile questioning in a public debate, challenge loaded questions and rebut unfair claims firmly.",
+    "fr": "Garder ton sang-froid face à des questions hostiles dans un débat public, contester les questions tendancieuses et réfuter fermement les accusations injustes.",
+    "de": "In einer öffentlichen Debatte bei feindseligen Fragen ruhig bleiben, Suggestivfragen zurückweisen und unfaire Behauptungen entschieden widerlegen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:56:56.788Z",
+    "inputHashes": { "outline": "ef6fa2ecb5f010beedf7978cf7bfb21d804eb224d5ce35d3f9a1ecce76a99b3f" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "At a public debate, a journalist fires hostile questions at a town councillor, who stays calm and rebuts them.",
+    "fr": "Lors d’un débat public, une journaliste bombarde un conseiller municipal de questions hostiles ; il reste calme et y répond point par point.",
+    "de": "Bei einer öffentlichen Debatte stellt eine Journalistin einem Stadtrat feindselige Fragen; er bleibt ruhig und widerlegt sie."
+  },
+  "coverageNotes": {
+    "en": "The three expressions of the outline (premise, words in my mouth, not the case) plus four for neighbouring attacks: a quotation out of context, a loaded question, an unfair word and a personal insult. Four words name what happens in such debates.",
+    "fr": "Les trois expressions du plan (premise, words in my mouth, not the case) et quatre autres pour des attaques voisines : une citation hors contexte, une question tendancieuse, un mot injuste et une insulte personnelle. Quatre mots nomment ce qui se passe dans ces débats.",
+    "de": "Die drei Ausdrücke des Plans (premise, words in my mouth, not the case) und vier weitere für verwandte Angriffe: ein Zitat ohne Zusammenhang, eine Suggestivfrage, ein unfaires Wort und eine persönliche Beleidigung. Vier Wörter benennen, was in solchen Debatten geschieht."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "journalist",
+      "label": "the journalist",
+      "translation": { "fr": "la journaliste", "de": "die Journalistin" }
+    },
+    {
+      "id": "councillor",
+      "label": "the councillor",
+      "translation": { "fr": "le conseiller municipal", "de": "der Stadtrat" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "premise",
+      "text": "I don’t accept the premise of that question.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je récuse le postulat de cette question."],
+        "de": ["Ich akzeptiere die Prämisse dieser Frage nicht."]
+      },
+      "explanation": {
+        "en": "Rejects the assumption hidden in a question instead of answering it. Formal and firm.",
+        "fr": "Rejette le présupposé caché dans une question au lieu d’y répondre. Formel et ferme.",
+        "de": "Weist die versteckte Annahme einer Frage zurück, statt sie zu beantworten. Formell und bestimmt."
+      },
+      "example": {
+        "text": "With respect, I don’t accept the premise of that question.",
+        "translation": {
+          "fr": "Sauf votre respect, je récuse le postulat de cette question.",
+          "de": "Bei allem Respekt, ich akzeptiere die Prämisse dieser Frage nicht."
+        }
+      }
+    },
+    {
+      "id": "words-in-mouth",
+      "text": "You’re putting words in my mouth.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous me faites dire ce que je n’ai pas dit."],
+        "de": ["Sie legen mir Worte in den Mund."]
+      },
+      "explanation": {
+        "en": "Objects when someone claims you said or meant something you did not. Direct, but not rude.",
+        "fr": "Proteste quand quelqu’un t’attribue des propos ou une idée qui ne sont pas les tiens. Direct, mais pas grossier.",
+        "de": "Wehrt ab, wenn dir jemand eine Aussage oder Meinung unterstellt. Direkt, aber nicht unhöflich."
+      },
+      "example": {
+        "text": "I never said that. You’re putting words in my mouth.",
+        "translation": {
+          "fr": "Je n’ai jamais dit cela. Vous me faites dire ce que je n’ai pas dit.",
+          "de": "Das habe ich nie gesagt. Sie legen mir Worte in den Mund."
+        }
+      }
+    },
+    {
+      "id": "not-the-case",
+      "text": "That is simply not the case.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est tout simplement faux."],
+        "de": ["Das trifft schlicht nicht zu."]
+      },
+      "explanation": {
+        "en": "Flatly denies a factual claim without calling anyone a liar. It is strongest when a fact follows.",
+        "fr": "Dément nettement une affirmation sans traiter personne de menteur. L’effet est plus fort si un fait suit.",
+        "de": "Bestreitet eine Tatsachenbehauptung klar, ohne jemanden einen Lügner zu nennen. Am stärksten wirkt es, wenn eine Tatsache folgt."
+      },
+      "example": {
+        "text": "You claim that we ignored the report. That is simply not the case.",
+        "translation": {
+          "fr": "Vous affirmez que nous avons ignoré le rapport. C’est tout simplement faux.",
+          "de": "Sie behaupten, wir hätten den Bericht ignoriert. Das trifft schlicht nicht zu."
+        }
+      }
+    },
+    {
+      "id": "out-of-context",
+      "text": "You’re quoting me out of context.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous sortez mes propos de leur contexte."],
+        "de": ["Sie reißen meine Worte aus dem Zusammenhang."]
+      },
+      "explanation": {
+        "en": "Admits that the words are yours, but says that the missing context changes their meaning.",
+        "fr": "Reconnaît que les mots sont les tiens, mais dit que le contexte omis en change le sens.",
+        "de": "Räumt ein, dass die Worte von dir stammen, aber ohne den Zusammenhang etwas anderes bedeuten."
+      },
+      "example": {
+        "text": "You’re quoting me out of context. Please read out the whole paragraph.",
+        "translation": {
+          "fr": "Vous sortez mes propos de leur contexte. Lisez donc tout le paragraphe, s’il vous plaît.",
+          "de": "Sie reißen meine Worte aus dem Zusammenhang. Bitte lesen Sie den ganzen Absatz vor."
+        }
+      }
+    },
+    {
+      "id": "loaded-question",
+      "text": "That’s a loaded question.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est une question tendancieuse."],
+        "de": ["Das ist eine Suggestivfrage."]
+      },
+      "explanation": {
+        "en": "Points out that a question is a trap: answering it directly means admitting something unfair.",
+        "fr": "Signale qu’une question est un piège : y répondre directement, c’est admettre quelque chose d’injuste.",
+        "de": "Macht deutlich, dass eine Frage eine Falle ist: Wer direkt antwortet, gibt etwas Unfaires zu."
+      },
+      "example": {
+        "text": "That’s a loaded question, and you know it.",
+        "translation": {
+          "fr": "C’est une question tendancieuse, et vous le savez.",
+          "de": "Das ist eine Suggestivfrage, und das wissen Sie."
+        }
+      }
+    },
+    {
+      "id": "take-issue",
+      "text": "I take issue with",
+      "openEnd": true,
+      "translations": { "fr": ["Je conteste"], "de": ["Ich widerspreche"] },
+      "explanation": {
+        "en": "Formal: disputes one precise point, such as a word, a figure or a claim. A noun phrase follows with.",
+        "fr": "Formel : conteste un point précis, par exemple un mot, un chiffre ou une affirmation. Un groupe nominal suit with.",
+        "de": "Formell: widerspricht einem bestimmten Punkt, etwa einem Wort, einer Zahl oder einer Behauptung. Nach with steht eine Nominalgruppe."
+      },
+      "example": {
+        "text": "I take issue with your claim that nobody was consulted.",
+        "translation": {
+          "fr": "Je conteste votre affirmation selon laquelle personne n’a été consulté.",
+          "de": "Ich widerspreche Ihrer Behauptung, dass niemand befragt wurde."
+        }
+      }
+    },
+    {
+      "id": "dignify",
+      "text": "I won’t dignify that with a response.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je ne m’abaisserai pas à répondre à cela."],
+        "de": ["Darauf werde ich gar nicht erst eingehen."]
+      },
+      "explanation": {
+        "en": "Refuses to answer an insult because an answer would give it importance. Cold: keep it for real attacks.",
+        "fr": "Refuse de répondre à une insulte, car répondre lui donnerait de l’importance. Glacial : garde-la pour les vraies attaques.",
+        "de": "Lehnt es ab, auf eine Beleidigung zu antworten, weil eine Antwort sie aufwerten würde. Kühl: Heb es dir für echte Angriffe auf."
+      },
+      "example": {
+        "text": "If you are going to insult my family, I won’t dignify that with a response.",
+        "translation": {
+          "fr": "Si vous comptez insulter ma famille, je ne m’abaisserai pas à répondre à cela.",
+          "de": "Wenn Sie meine Familie beleidigen wollen, werde ich darauf gar nicht erst eingehen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "unfounded",
+      "term": "unfounded",
+      "teachingForm": "unfounded",
+      "translations": { "fr": ["infondé"], "de": ["unbegründet"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Not based on facts: an unfounded claim, rumour or accusation.",
+        "fr": "Qui ne repose pas sur des faits : an unfounded claim, rumour ou accusation.",
+        "de": "Nicht auf Tatsachen gestützt: an unfounded claim, rumour oder accusation."
+      },
+      "example": {
+        "text": "The accusation proved to be completely unfounded.",
+        "translation": {
+          "fr": "L’accusation s’est révélée totalement infondée.",
+          "de": "Der Vorwurf erwies sich als völlig unbegründet."
+        }
+      }
+    },
+    {
+      "id": "evasive",
+      "term": "evasive",
+      "teachingForm": "evasive",
+      "translations": { "fr": ["évasif"], "de": ["ausweichend"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Avoiding a direct answer: an evasive reply.",
+        "fr": "Qui évite de répondre directement : an evasive reply.",
+        "de": "Einer direkten Antwort aus dem Weg gehend: an evasive reply."
+      },
+      "example": {
+        "text": "She gave an evasive answer and changed the subject.",
+        "translation": {
+          "fr": "Elle a donné une réponse évasive et a changé de sujet.",
+          "de": "Sie gab eine ausweichende Antwort und wechselte das Thema."
+        }
+      }
+    },
+    {
+      "id": "smear-campaign",
+      "term": "smear campaign",
+      "teachingForm": "smear campaign",
+      "translations": { "fr": ["campagne de dénigrement"], "de": ["Schmutzkampagne"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A planned effort to ruin someone’s reputation with false or unfair stories.",
+        "fr": "Une action organisée pour ruiner la réputation de quelqu’un par des récits faux ou injustes.",
+        "de": "Ein geplanter Versuch, jemandes Ruf mit falschen oder unfairen Geschichten zu zerstören."
+      },
+      "example": {
+        "text": "The article was part of a smear campaign against the mayor.",
+        "translation": {
+          "fr": "L’article faisait partie d’une campagne de dénigrement contre le maire.",
+          "de": "Der Artikel war Teil einer Schmutzkampagne gegen den Bürgermeister."
+        }
+      }
+    },
+    {
+      "id": "heckler",
+      "term": "heckler",
+      "teachingForm": "heckler",
+      "translations": { "fr": ["perturbateur"], "de": ["Zwischenrufer"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A person in the audience who interrupts a speaker by shouting. The verb is heckle.",
+        "fr": "Une personne du public qui interrompt un orateur en criant. Le verbe est heckle.",
+        "de": "Eine Person im Publikum, die eine Rede durch Rufe stört. Das Verb ist heckle."
+      },
+      "example": {
+        "text": "A heckler at the back kept shouting during her speech.",
+        "translation": {
+          "fr": "Un perturbateur au fond de la salle n’a cessé de crier pendant son discours.",
+          "de": "Ein Zwischenrufer ganz hinten rief während ihrer Rede ständig dazwischen."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

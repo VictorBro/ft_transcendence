@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-deadpan-humour",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Humour à froid : plaisanter avec le plus grand sérieux",
+  "objective": {
+    "en": "Make a deadpan joke without warning, keep a straight face, then check that the other person has got it.",
+    "fr": "Faire de l’humour à froid, sans prévenir et avec le plus grand sérieux, puis vérifier que l’autre a compris.",
+    "de": "Ohne Vorwarnung und mit todernster Miene scherzen und dann prüfen, ob der andere es verstanden hat."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:33:30.439Z",
+    "inputHashes": { "outline": "a61c6c8c93bfc782a6a412a2932ae84d43a29f069cde27b91283040a6cef37e3" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Léa arrives two hours late at the station; her friend Hugo, a master of deadpan, assures her that he loved waiting.",
+    "fr": "Léa arrive à la gare avec deux heures de retard ; son ami Hugo, pince-sans-rire, lui assure qu’il a adoré attendre.",
+    "de": "Léa kommt zwei Stunden zu spät zum Bahnhof; ihr Freund Hugo versichert ihr mit todernster Miene, dass er das Warten genossen hat."
+  },
+  "coverageNotes": {
+    "en": "Deadpan statements (Non, non, j’adore…, C’est mon loisir préféré, Je ne vis que pour ça), keeping a straight face (Je suis on ne peut plus sérieux), checking and lifting the ambiguity (Tu as compris que je plaisantais ?, C’était du second degré), and the listener’s reactions (Tu me fais marcher ?, Un peu plus et je te croyais).",
+    "fr": "Plaisanter à froid (Non, non, j’adore…, C’est mon loisir préféré, Je ne vis que pour ça), garder son sérieux (Je suis on ne peut plus sérieux), vérifier et lever l’ambiguïté (Tu as compris que je plaisantais ?, C’était du second degré), réagir quand on est la cible (Tu me fais marcher ?, Un peu plus et je te croyais).",
+    "de": "Trocken scherzen (Non, non, j’adore…, C’est mon loisir préféré, Je ne vis que pour ça), ernst bleiben (Je suis on ne peut plus sérieux), nachfragen und auflösen (Tu as compris que je plaisantais ?, C’était du second degré) und als Zuhörer reagieren (Tu me fais marcher ?, Un peu plus et je te croyais)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "hugo",
+      "label": "Hugo, le pince-sans-rire",
+      "translation": {
+        "en": "Hugo, the deadpan joker",
+        "de": "Hugo, der Mann mit dem trockenen Humor"
+      }
+    },
+    {
+      "id": "lea",
+      "label": "Léa, son amie",
+      "translation": { "en": "Léa, his friend", "de": "Léa, seine Freundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "jadore",
+      "text": "Non, non, j’adore",
+      "openEnd": true,
+      "translations": { "en": ["No, no, I love"], "de": ["Nein, nein, ich liebe es"] },
+      "explanation": {
+        "en": "Followed by an infinitive naming something unpleasant. The double non pretends to reassure; the tone stays flat.",
+        "fr": "Suivi d’un infinitif qui nomme une chose désagréable. Le double non fait semblant de rassurer ; le ton reste neutre.",
+        "de": "Danach steht ein Infinitiv, der etwas Unangenehmes nennt. Das doppelte non tut so, als wollte es beruhigen; der Ton bleibt neutral."
+      },
+      "example": {
+        "text": "Non, non, j’adore monter six étages avec un frigo.",
+        "translation": {
+          "en": "No, no, I love carrying a fridge up six floors.",
+          "de": "Nein, nein, ich liebe es, einen Kühlschrank sechs Stockwerke hochzutragen."
+        }
+      }
+    },
+    {
+      "id": "loisir",
+      "text": "C’est mon loisir préféré.",
+      "openEnd": false,
+      "translations": {
+        "en": ["It’s my favourite pastime."],
+        "de": ["Das ist meine Lieblingsbeschäftigung."]
+      },
+      "explanation": {
+        "en": "Said of a chore, as if it were a real hobby. The more ordinary the tone, the funnier it is.",
+        "fr": "Se dit d’une corvée, comme s’il s’agissait d’un vrai loisir. Plus le ton est banal, plus c’est drôle.",
+        "de": "Sagt man über eine lästige Pflicht, als wäre sie ein echtes Hobby. Je beiläufiger der Ton, desto komischer."
+      },
+      "example": {
+        "text": "Remplir des formulaires ? C’est mon loisir préféré.",
+        "translation": {
+          "en": "Filling in forms? It’s my favourite pastime.",
+          "de": "Formulare ausfüllen? Das ist meine Lieblingsbeschäftigung."
+        }
+      }
+    },
+    {
+      "id": "vis",
+      "text": "Je ne vis que pour ça.",
+      "openEnd": false,
+      "translations": { "en": ["It’s all I live for."], "de": ["Ich lebe nur dafür."] },
+      "explanation": {
+        "en": "A huge exaggeration stated as a plain fact; ne … que means “only”.",
+        "fr": "Une énorme exagération énoncée comme un simple fait ; ne … que signifie « seulement ».",
+        "de": "Eine gewaltige Übertreibung, als schlichte Tatsache vorgetragen; ne … que bedeutet „nur“."
+      },
+      "example": {
+        "text": "Les réunions du vendredi soir ? Je ne vis que pour ça.",
+        "translation": {
+          "en": "Friday evening meetings? It’s all I live for.",
+          "de": "Besprechungen am Freitagabend? Ich lebe nur dafür."
+        }
+      }
+    },
+    {
+      "id": "serieux",
+      "text": "Je suis on ne peut plus sérieux.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I couldn’t be more serious."],
+        "de": ["Ich könnte nicht ernster sein."]
+      },
+      "explanation": {
+        "en": "Keeps the joke going when the other person has doubts. On ne peut plus + adjective means “extremely”; a woman says sérieuse.",
+        "fr": "Prolonge la plaisanterie quand l’autre doute. On ne peut plus + adjectif signifie « extrêmement » ; une femme dit sérieuse.",
+        "de": "Hält den Scherz aufrecht, wenn der andere zweifelt. On ne peut plus + Adjektiv bedeutet „äußerst“; eine Frau sagt sérieuse."
+      },
+      "example": {
+        "text": "Je suis on ne peut plus sérieux : j’ai fait encadrer ma contravention.",
+        "translation": {
+          "en": "I couldn’t be more serious: I’ve had my parking ticket framed.",
+          "de": "Ich könnte nicht ernster sein: Ich habe meinen Strafzettel einrahmen lassen."
+        }
+      }
+    },
+    {
+      "id": "marcher",
+      "text": "Tu me fais marcher ?",
+      "openEnd": false,
+      "translations": { "en": ["Are you pulling my leg?"], "de": ["Nimmst du mich auf den Arm?"] },
+      "explanation": {
+        "en": "The listener suspects a joke. Informal (tu); faire marcher quelqu’un means to make someone believe something untrue for fun.",
+        "fr": "L’autre soupçonne une plaisanterie. Familier (tu) ; faire marcher quelqu’un, c’est lui faire croire une chose fausse pour s’amuser.",
+        "de": "Der Zuhörer ahnt einen Scherz. Umgangssprachlich (tu); faire marcher quelqu’un heißt, jemandem zum Spaß etwas Falsches weiszumachen."
+      },
+      "example": {
+        "text": "Tu collectionnes les tickets de caisse ? Tu me fais marcher ?",
+        "translation": {
+          "en": "You collect till receipts? Are you pulling my leg?",
+          "de": "Du sammelst Kassenzettel? Nimmst du mich auf den Arm?"
+        }
+      }
+    },
+    {
+      "id": "compris",
+      "text": "Tu as compris que je plaisantais ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["You did realise I was joking?"],
+        "de": ["Du hast schon gemerkt, dass ich gescherzt habe?"]
+      },
+      "explanation": {
+        "en": "Checks that the joke has been understood. The imperfect plaisantais refers to the moment of the joke. Informal (tu).",
+        "fr": "Vérifie que la plaisanterie est passée. L’imparfait plaisantais renvoie au moment de la blague. Avec une personne que tu tutoies.",
+        "de": "Prüft, ob der Scherz angekommen ist. Das Imparfait plaisantais bezieht sich auf den Moment des Scherzes. Unter Leuten, die sich duzen."
+      },
+      "example": {
+        "text": "Au fait, tu as compris que je plaisantais ?",
+        "translation": {
+          "en": "By the way, you did realise I was joking?",
+          "de": "Übrigens, du hast schon gemerkt, dass ich gescherzt habe?"
+        }
+      }
+    },
+    {
+      "id": "second-degre",
+      "text": "C’était du second degré.",
+      "openEnd": false,
+      "translations": { "en": ["It was tongue-in-cheek."], "de": ["Das war nicht ernst gemeint."] },
+      "explanation": {
+        "en": "Lifts the ambiguity after the joke: the words were not to be taken literally.",
+        "fr": "Lève l’ambiguïté après la plaisanterie : il ne fallait pas prendre les mots au pied de la lettre.",
+        "de": "Löst den Scherz im Nachhinein auf: Die Worte waren nicht wörtlich zu nehmen."
+      },
+      "example": {
+        "text": "Ne t’inquiète pas, c’était du second degré.",
+        "translation": {
+          "en": "Don’t worry, it was tongue-in-cheek.",
+          "de": "Keine Sorge, das war nicht ernst gemeint."
+        }
+      }
+    },
+    {
+      "id": "croyais",
+      "text": "Un peu plus et je te croyais.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I very nearly believed you."],
+        "de": ["Fast hätte ich dir geglaubt."]
+      },
+      "explanation": {
+        "en": "The listener admits to having almost been taken in. Un peu plus et + imperfect: something that nearly happened.",
+        "fr": "L’autre avoue avoir failli tomber dans le panneau. Un peu plus et + imparfait : une chose qui a failli se produire.",
+        "de": "Der Zuhörer gibt zu, beinahe darauf hereingefallen zu sein. Un peu plus et + Imparfait: etwas, das beinahe geschehen wäre."
+      },
+      "example": {
+        "text": "Quel aplomb ! Un peu plus et je te croyais.",
+        "translation": {
+          "en": "What nerve! I very nearly believed you.",
+          "de": "So eine Dreistigkeit! Fast hätte ich dir geglaubt."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

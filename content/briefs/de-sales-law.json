@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 2,
+  "id": "de-sales-law",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Kaufrecht",
+  "objective": {
+    "en": "Understand and use twelve key terms of German sales law, from the sales contract to the limitation of claims.",
+    "fr": "Comprendre et employer douze termes clés du droit allemand de la vente, du contrat de vente à la prescription.",
+    "de": "Zwölf zentrale Begriffe des deutschen Kaufrechts verstehen und verwenden, vom Kaufvertrag bis zur Verjährung."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:23:54.309Z",
+    "inputHashes": { "outline": "8f4fca23592b12a4288c92e37575f0a2a2bacaedaaf0e254db18499e17b9c327" }
+  },
+  "kind": "vocabulary",
+  "theme": "shopping",
+  "coverageNotes": {
+    "en": "The lesson covers the eight terms of the outline and adds four that belong to the same system: Eigentumsvorbehalt, Gefahrübergang, Nachbesserung and Ersatzlieferung. The legal statements describe German law (BGB) in simplified form. Everyday words for complaints and exchanges are left to earlier lessons.",
+    "fr": "La leçon couvre les huit termes du plan et en ajoute quatre qui relèvent du même système : Eigentumsvorbehalt, Gefahrübergang, Nachbesserung et Ersatzlieferung. Les indications juridiques décrivent le droit allemand (BGB) de façon simplifiée. Les mots courants de la réclamation et de l’échange relèvent de leçons antérieures.",
+    "de": "Die Lektion behandelt die acht Begriffe der Gliederung und ergänzt vier aus demselben System: Eigentumsvorbehalt, Gefahrübergang, Nachbesserung und Ersatzlieferung. Die rechtlichen Aussagen beschreiben vereinfacht das deutsche Recht (BGB). Alltagswörter zu Reklamation und Umtausch gehören zu früheren Lektionen."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve terms are enough to follow a sales dispute from the contract to the time limit.",
+    "fr": "Douze termes suffisent pour suivre un litige de vente, du contrat jusqu’au délai.",
+    "de": "Zwölf Begriffe reichen aus, um einen Streit um einen Kauf vom Vertrag bis zur Frist zu verfolgen."
+  },
+  "difficultyBalance": {
+    "en": "Six core terms and six demanding ones that are mostly found in legal texts.",
+    "fr": "Six termes de base et six termes exigeants, surtout présents dans les textes juridiques.",
+    "de": "Sechs Grundbegriffe und sechs anspruchsvolle, die vor allem in Rechtstexten vorkommen."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic vocabulary of complaints, exchanges and consumer rights.",
+      "fr": "Vocabulaire de base de la réclamation, de l’échange et des droits des consommateurs.",
+      "de": "Grundwortschatz zu Reklamation, Umtausch und Verbraucherrechten."
+    }
+  ],
+  "groups": [
+    {
+      "id": "vertrag",
+      "label": {
+        "en": "Contract and defect",
+        "fr": "Contrat et défaut",
+        "de": "Vertrag und Mangel"
+      },
+      "targetIds": ["kaufvertrag", "eigentumsvorbehalt", "gefahruebergang", "sachmangel"],
+      "introduction": {
+        "en": "Every purchase is based on a contract, even at the baker's. Four terms describe **who owes what, and from when**:\n\n- `der Kaufvertrag` obliges the seller to hand over the goods and the buyer to pay.\n- `der Eigentumsvorbehalt` means that the seller remains the owner until the price is paid in full.\n- `der Gefahrübergang` is the moment from which the buyer bears the risk, usually the handover.\n- `der Sachmangel` is a defect in the goods themselves.\n\nThe buyer's rights depend on whether the defect already existed when the risk passed.",
+        "fr": "Tout achat repose sur un contrat, même à la boulangerie. Quatre termes précisent **qui doit quoi, et à partir de quand** :\n\n- `der Kaufvertrag` oblige le vendeur à remettre la marchandise et l’acheteur à payer.\n- `der Eigentumsvorbehalt` signifie que le vendeur reste propriétaire jusqu’au paiement complet du prix.\n- `der Gefahrübergang` est le moment à partir duquel l’acheteur supporte le risque, en général la remise.\n- `der Sachmangel` est un défaut de la marchandise elle-même.\n\nLes droits de l’acheteur dépendent de la présence du défaut au moment du transfert des risques.",
+        "de": "Jeder Kauf beruht auf einem Vertrag, sogar beim Bäcker. Vier Begriffe klären, **wer was schuldet und ab wann**:\n\n- `der Kaufvertrag` verpflichtet den Verkäufer zur Übergabe der Ware und den Käufer zur Zahlung.\n- `der Eigentumsvorbehalt` bedeutet, dass der Verkäufer bis zur vollständigen Zahlung Eigentümer bleibt.\n- `der Gefahrübergang` ist der Zeitpunkt, ab dem der Käufer das Risiko trägt, meist die Übergabe.\n- `der Sachmangel` ist ein Fehler der Ware selbst.\n\nDie Rechte des Käufers hängen davon ab, ob der Mangel beim Übergang der Gefahr schon vorhanden war."
+      }
+    },
+    {
+      "id": "rechte",
+      "label": {
+        "en": "The buyer's rights",
+        "fr": "Les droits de l’acheteur",
+        "de": "Die Rechte des Käufers"
+      },
+      "targetIds": [
+        "nacherfuellung",
+        "nachbesserung",
+        "ersatzlieferung",
+        "ruecktritt",
+        "minderung"
+      ],
+      "introduction": {
+        "en": "If the goods are defective, German law generally provides for **two stages**.\n\n1. First comes `die Nacherfüllung`: the seller gets a second chance, either through `die Nachbesserung` (repair) or through `die Ersatzlieferung` (replacement).\n2. If that fails, the buyer can choose `der Rücktritt vom Vertrag` and get the money back, or keep the goods and demand `die Minderung`, a lower price.\n\nFor a minor defect, withdrawal is ruled out, but a price reduction remains possible.",
+        "fr": "Si la marchandise est défectueuse, le droit allemand prévoit en général **deux étapes**.\n\n1. D’abord vient `die Nacherfüllung` : le vendeur a une seconde chance, soit par `die Nachbesserung` (réparation), soit par `die Ersatzlieferung` (remplacement).\n2. En cas d’échec, l’acheteur peut choisir `der Rücktritt vom Vertrag` et récupérer son argent, ou garder la marchandise et exiger `die Minderung`, un prix plus bas.\n\nPour un défaut mineur, la résolution est exclue, mais une réduction du prix reste possible.",
+        "de": "Ist die Ware mangelhaft, sieht das deutsche Recht in der Regel **zwei Stufen** vor.\n\n1. Zuerst kommt `die Nacherfüllung`: Der Verkäufer erhält eine zweite Chance, entweder durch `die Nachbesserung` (Reparatur) oder durch `die Ersatzlieferung` (Austausch).\n2. Scheitert das, hat der Käufer die Wahl: Möglich ist `der Rücktritt vom Vertrag`, bei dem er sein Geld zurückbekommt. Oder er behält die Ware und verlangt `die Minderung`, also einen niedrigeren Preis.\n\nBei einem unerheblichen Mangel ist der Rücktritt ausgeschlossen, eine Herabsetzung des Preises bleibt aber möglich."
+      }
+    },
+    {
+      "id": "streit",
+      "label": {
+        "en": "Proof, deceit and time limits",
+        "fr": "Preuve, tromperie et délais",
+        "de": "Beweis, Täuschung und Fristen"
+      },
+      "targetIds": ["beweislast", "arglistig-verschweigen", "verjaehrung"],
+      "introduction": {
+        "en": "In a dispute, being right is not enough. **Three questions** often decide the case:\n\n- Who has to prove the defect? That is `die Beweislast`.\n- Did the seller know about the defect and keep quiet? The law calls this `arglistig verschweigen`.\n- Is it too late to enforce the claim? That is a question of `die Verjährung`.\n\nA seller who has fraudulently concealed a defect cannot rely on a clause excluding liability for it.",
+        "fr": "Dans un litige, avoir raison ne suffit pas. **Trois questions** décident souvent de l’affaire :\n\n- Qui doit prouver le défaut ? C’est `die Beweislast`.\n- Le vendeur connaissait-il le défaut et s’est-il tu ? Le droit parle de `arglistig verschweigen`.\n- Est-il trop tard pour faire valoir ses droits ? C’est une question de `die Verjährung`.\n\nUn vendeur qui a frauduleusement dissimulé un défaut ne peut pas invoquer une clause excluant sa responsabilité pour ce défaut.",
+        "de": "Im Streitfall genügt es nicht, recht zu haben. **Drei Fragen** entscheiden oft den Fall:\n\n- Wer muss den Mangel beweisen? Das regelt `die Beweislast`.\n- Kannte der Verkäufer den Mangel und schwieg er? Das Recht nennt das `arglistig verschweigen`.\n- Ist es zu spät, den Anspruch durchzusetzen? Hier geht es um `die Verjährung`.\n\nEin Verkäufer, der einen Mangel arglistig verschwiegen hat, kann sich nicht auf eine Klausel berufen, die seine Haftung dafür ausschließt."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "kaufvertrag",
+      "term": "Kaufvertrag",
+      "translations": {
+        "en": ["sales contract", "contract of sale", "purchase contract"],
+        "fr": ["contrat de vente", "contrat d’achat"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Kaufvertrag",
+      "examForms": ["der Kaufvertrag"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈkaʊ̯ffɛɐ̯ˌtʁaːk/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Auch ein mündlicher Kaufvertrag ist in den meisten Fällen gültig.",
+        "translation": {
+          "en": "Even an oral sales contract is valid in most cases.",
+          "fr": "Même un contrat de vente oral est valable dans la plupart des cas."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Kaufvertrag is the contract between buyer and seller: goods in exchange for money. You say einen Kaufvertrag schließen.",
+        "fr": "Der Kaufvertrag est le contrat entre acheteur et vendeur : une marchandise contre de l’argent. On dit einen Kaufvertrag schließen.",
+        "de": "Der Kaufvertrag ist der Vertrag zwischen Käufer und Verkäufer: Ware gegen Geld. Man sagt: einen Kaufvertrag schließen."
+      },
+      "genderExplanation": {
+        "en": "A compound takes the gender of its last part: der Vertrag, so der Kaufvertrag.",
+        "fr": "Un mot composé prend le genre de son dernier élément : der Vertrag, donc der Kaufvertrag.",
+        "de": "Ein Kompositum hat das Genus seines letzten Teils: der Vertrag, also der Kaufvertrag."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "sales contract (K…)", "fr": "contrat de vente (K…)" },
+      "gap": {
+        "before": "Mit ihrer Unterschrift haben beide Seiten den ",
+        "after": " über den Gebrauchtwagen geschlossen.",
+        "accepted": { "answers": ["Kaufvertrag"] },
+        "referenceTargetIds": [
+          "eigentumsvorbehalt",
+          "kaufvertrag",
+          "ruecktritt",
+          "gefahruebergang"
+        ],
+        "explanation": {
+          "en": "Both sides sign and schließen something: that is the Kaufvertrag.",
+          "fr": "Les deux parties signent et concluent (schließen) quelque chose : c’est le Kaufvertrag.",
+          "de": "Beide Seiten unterschreiben und schließen etwas: Das ist der Kaufvertrag."
+        }
+      },
+      "listeningOptionTargetIds": ["kaufvertrag", "ruecktritt", "eigentumsvorbehalt", "sachmangel"]
+    },
+    {
+      "id": "eigentumsvorbehalt",
+      "term": "Eigentumsvorbehalt",
+      "translations": {
+        "en": ["retention of title", "reservation of title"],
+        "fr": ["réserve de propriété"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Eigentumsvorbehalt",
+      "examForms": ["der Eigentumsvorbehalt"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈaɪ̯ɡn̩tuːmsˌfoːɐ̯bəhalt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Der Eigentumsvorbehalt erlischt, sobald der Käufer die letzte Rate bezahlt hat.",
+        "translation": {
+          "en": "The retention of title ends as soon as the buyer has paid the last instalment.",
+          "fr": "La réserve de propriété prend fin dès que l’acheteur a payé la dernière mensualité."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "With an Eigentumsvorbehalt, the seller remains the owner of the goods until they are fully paid for.",
+        "fr": "Avec un Eigentumsvorbehalt, le vendeur reste propriétaire de la marchandise jusqu’au paiement complet.",
+        "de": "Beim Eigentumsvorbehalt bleibt der Verkäufer Eigentümer der Ware, bis sie vollständig bezahlt ist."
+      },
+      "genderExplanation": {
+        "en": "The last part decides: der Vorbehalt, so der Eigentumsvorbehalt, although Eigentum is neuter.",
+        "fr": "Le dernier élément décide : der Vorbehalt, donc der Eigentumsvorbehalt, bien que Eigentum soit neutre.",
+        "de": "Der letzte Teil entscheidet: der Vorbehalt, also der Eigentumsvorbehalt, obwohl Eigentum ein Neutrum ist."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "retention of title (until the goods are paid for)",
+        "fr": "réserve de propriété (jusqu’au paiement complet)"
+      },
+      "gap": {
+        "before": "Die Küche wird unter ",
+        "after": " geliefert: Bis zur letzten Rate gehört sie weiterhin dem Möbelhaus.",
+        "accepted": { "answers": ["Eigentumsvorbehalt"] },
+        "referenceTargetIds": ["beweislast", "minderung", "eigentumsvorbehalt", "kaufvertrag"],
+        "explanation": {
+          "en": "The kitchen still belongs to the shop until it is paid for: it is delivered unter Eigentumsvorbehalt.",
+          "fr": "La cuisine appartient encore au magasin jusqu’au paiement complet : elle est livrée unter Eigentumsvorbehalt.",
+          "de": "Die Küche gehört bis zur vollständigen Zahlung dem Möbelhaus: Sie wird unter Eigentumsvorbehalt geliefert."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "gefahruebergang",
+        "eigentumsvorbehalt",
+        "ersatzlieferung",
+        "kaufvertrag"
+      ]
+    },
+    {
+      "id": "gefahruebergang",
+      "term": "Gefahrübergang",
+      "translations": {
+        "en": ["transfer of risk", "passing of risk"],
+        "fr": ["transfert des risques", "transfert du risque"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Gefahrübergang",
+      "examForms": ["der Gefahrübergang", "der Gefahrenübergang"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ɡəˈfaːɐ̯ˌʔyːbɐɡaŋ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Nach dem Gefahrübergang haftet der Verkäufer nicht mehr für zufällige Schäden.",
+        "translation": {
+          "en": "After the transfer of risk, the seller is no longer liable for accidental damage.",
+          "fr": "Après le transfert des risques, le vendeur ne répond plus des dommages accidentels."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Gefahr here means the risk of accidental loss or damage, not physical danger.",
+        "fr": "Gefahr désigne ici le risque de perte ou de dommage accidentel, pas un danger physique.",
+        "de": "Gefahr meint hier das Risiko, dass die Ware zufällig verloren geht oder beschädigt wird, nicht eine körperliche Bedrohung."
+      },
+      "explanation": {
+        "en": "At the Gefahrübergang, the risk of accidental damage passes to the buyer, usually when the goods are handed over.",
+        "fr": "Au moment du Gefahrübergang, le risque de dommage accidentel passe à l’acheteur, en général à la remise de la marchandise.",
+        "de": "Beim Gefahrübergang geht das Risiko zufälliger Schäden auf den Käufer über, meist mit der Übergabe der Ware."
+      },
+      "genderExplanation": {
+        "en": "The last part decides: der Übergang, so der Gefahrübergang, although Gefahr is feminine.",
+        "fr": "Le dernier élément décide : der Übergang, donc der Gefahrübergang, bien que Gefahr soit féminin.",
+        "de": "Der letzte Teil entscheidet: der Übergang, also der Gefahrübergang, obwohl Gefahr feminin ist."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "transfer of risk (to the buyer, one word, G…)",
+        "fr": "transfert des risques (à l’acheteur, un seul mot, G…)"
+      },
+      "gap": {
+        "before": "Entscheidend ist, ob der Defekt schon beim ",
+        "after": " vorlag, also bei der Übergabe der Ware an den Käufer.",
+        "accepted": { "answers": ["Gefahrübergang", "Gefahrenübergang"] },
+        "referenceTargetIds": ["sachmangel", "gefahruebergang", "ruecktritt", "eigentumsvorbehalt"],
+        "explanation": {
+          "en": "The handover to the buyer is normally the moment of the Gefahrübergang.",
+          "fr": "La remise à l’acheteur est normalement le moment du Gefahrübergang.",
+          "de": "Die Übergabe an den Käufer ist normalerweise der Zeitpunkt des Gefahrübergangs."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "eigentumsvorbehalt",
+        "sachmangel",
+        "gefahruebergang",
+        "verjaehrung"
+      ]
+    },
+    {
+      "id": "sachmangel",
+      "term": "Sachmangel",
+      "translations": {
+        "en": ["material defect", "defect in the goods"],
+        "fr": ["défaut matériel", "vice matériel"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Sachmangel",
+      "examForms": ["der Sachmangel"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈzaxˌmaŋl̩/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Weicht die Ware deutlich von der Beschreibung ab, kann ein Sachmangel vorliegen.",
+        "translation": {
+          "en": "If the goods differ clearly from the description, there may be a material defect.",
+          "fr": "Si la marchandise s’écarte nettement de la description, il peut y avoir un défaut matériel."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Mangel can also mean a shortage. In Sachmangel it means a defect; the plural is die Sachmängel.",
+        "fr": "Mangel peut aussi signifier un manque. Dans Sachmangel, il s’agit d’un défaut ; le pluriel est die Sachmängel.",
+        "de": "Mangel kann auch das Fehlen von etwas bedeuten. In Sachmangel ist ein Fehler gemeint; der Plural lautet die Sachmängel."
+      },
+      "explanation": {
+        "en": "A Sachmangel is a defect in the goods themselves, for example when they do not work or do not match what was agreed.",
+        "fr": "Un Sachmangel est un défaut de la marchandise elle-même, par exemple si elle ne fonctionne pas ou n’est pas conforme à l’accord.",
+        "de": "Ein Sachmangel ist ein Fehler der Ware selbst, zum Beispiel wenn sie nicht funktioniert oder nicht der Vereinbarung entspricht."
+      },
+      "genderExplanation": {
+        "en": "The last part decides: der Mangel, so der Sachmangel, although Sache is feminine.",
+        "fr": "Le dernier élément décide : der Mangel, donc der Sachmangel, bien que Sache soit féminin.",
+        "de": "Der letzte Teil entscheidet: der Mangel, also der Sachmangel, obwohl Sache feminin ist."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "material defect (in goods sold, S…)",
+        "fr": "défaut matériel (d’une marchandise vendue, S…)"
+      },
+      "gap": {
+        "before": "Ein Wasserkocher, der schon bei der Übergabe nicht heizt, hat einen ",
+        "after": ".",
+        "accepted": { "answers": ["Sachmangel"] },
+        "referenceTargetIds": [
+          "kaufvertrag",
+          "gefahruebergang",
+          "eigentumsvorbehalt",
+          "sachmangel"
+        ],
+        "explanation": {
+          "en": "A kettle that does not heat is defective: it has a Sachmangel.",
+          "fr": "Une bouilloire qui ne chauffe pas est défectueuse : elle a un Sachmangel.",
+          "de": "Ein Wasserkocher, der nicht heizt, ist fehlerhaft: Er hat einen Sachmangel."
+        }
+      },
+      "listeningOptionTargetIds": ["kaufvertrag", "gefahruebergang", "beweislast", "sachmangel"]
+    },
+    {
+      "id": "nacherfuellung",
+      "term": "Nacherfüllung",
+      "translations": {
+        "en": ["subsequent performance", "supplementary performance", "cure"],
+        "fr": ["exécution ultérieure", "mise en conformité"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Nacherfüllung",
+      "examForms": ["die Nacherfüllung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈnaːxʔɛɐ̯ˌfʏlʊŋ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Sie setzte dem Händler eine Frist von zwei Wochen zur Nacherfüllung.",
+        "translation": {
+          "en": "She gave the retailer a deadline of two weeks for subsequent performance.",
+          "fr": "Elle a fixé au commerçant un délai de deux semaines pour l’exécution ultérieure."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Nacherfüllung is the umbrella term; Nachbesserung (repair) and Ersatzlieferung (replacement) are its two forms.",
+        "fr": "Nacherfüllung est le terme générique ; Nachbesserung (réparation) et Ersatzlieferung (remplacement) en sont les deux formes.",
+        "de": "Nacherfüllung ist der Oberbegriff; Nachbesserung (Reparatur) und Ersatzlieferung (Austausch) sind ihre beiden Formen."
+      },
+      "explanation": {
+        "en": "With Nacherfüllung, the seller fulfils the contract properly after all, by repairing or replacing the goods.",
+        "fr": "Par la Nacherfüllung, le vendeur exécute finalement le contrat correctement, en réparant ou en remplaçant la marchandise.",
+        "de": "Bei der Nacherfüllung erfüllt der Verkäufer den Vertrag nachträglich richtig, indem er die Ware repariert oder ersetzt."
+      },
+      "genderExplanation": {
+        "en": "Nouns formed from a verb with -ung are feminine: erfüllen, die Erfüllung, die Nacherfüllung.",
+        "fr": "Les noms formés sur un verbe avec -ung sont féminins : erfüllen, die Erfüllung, die Nacherfüllung.",
+        "de": "Nomen, die mit -ung aus einem Verb gebildet sind, sind feminin: erfüllen, die Erfüllung, die Nacherfüllung."
+      },
+      "matchingLabel": {
+        "en": "subsequent performance (repair or replacement)",
+        "fr": "exécution ultérieure (réparation ou remplacement)"
+      },
+      "examPrompt": {
+        "en": "subsequent performance (umbrella term for repair or replacement)",
+        "fr": "exécution ultérieure (terme générique : réparation ou remplacement)"
+      },
+      "gap": {
+        "before": "Der Käufer muss dem Verkäufer zuerst Gelegenheit zur ",
+        "after": " geben, also zur Reparatur oder zur Lieferung einer neuen Ware.",
+        "accepted": { "answers": ["Nacherfüllung"] },
+        "referenceTargetIds": ["nacherfuellung", "verjaehrung", "minderung", "beweislast"],
+        "explanation": {
+          "en": "Repair or delivery of new goods: the umbrella term for both is Nacherfüllung.",
+          "fr": "Réparation ou livraison d’une marchandise neuve : le terme générique est Nacherfüllung.",
+          "de": "Reparatur oder Lieferung einer neuen Ware: Der Oberbegriff für beides ist Nacherfüllung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "nachbesserung",
+        "nacherfuellung",
+        "ersatzlieferung",
+        "verjaehrung"
+      ]
+    },
+    {
+      "id": "nachbesserung",
+      "term": "Nachbesserung",
+      "translations": {
+        "en": ["repair of the defect", "rectification of the defect", "remedial work"],
+        "fr": ["réparation du défaut", "élimination du défaut"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Nachbesserung",
+      "examForms": ["die Nachbesserung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈnaːxˌbɛsəʁʊŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Auch nach der zweiten Nachbesserung ließ sich die Tür nicht schließen.",
+        "translation": {
+          "en": "Even after the second repair of the defect, the door would not close.",
+          "fr": "Même après la deuxième réparation du défaut, la porte ne fermait pas."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Nachbesserung means that the seller has the defect in the goods repaired. The buyer keeps the same item.",
+        "fr": "Nachbesserung signifie que le vendeur fait réparer le défaut de la marchandise. L’acheteur garde le même objet.",
+        "de": "Nachbesserung bedeutet, dass der Verkäufer den Mangel an der Ware beheben lässt. Der Käufer behält denselben Gegenstand."
+      },
+      "genderExplanation": {
+        "en": "Nouns formed from a verb with -ung are feminine: nachbessern, die Nachbesserung.",
+        "fr": "Les noms formés sur un verbe avec -ung sont féminins : nachbessern, die Nachbesserung.",
+        "de": "Nomen, die mit -ung aus einem Verb gebildet sind, sind feminin: nachbessern, die Nachbesserung."
+      },
+      "matchingLabel": {
+        "en": "repair of the defect (same item)",
+        "fr": "réparation du défaut (même objet)"
+      },
+      "examPrompt": {
+        "en": "repair of the defect by the seller (legal term, Nachb…)",
+        "fr": "réparation du défaut par le vendeur (terme juridique, Nachb…)"
+      },
+      "gap": {
+        "before": "Die Käuferin hat sich für die ",
+        "after": " entschieden und lässt das defekte Display vom Händler reparieren.",
+        "accepted": { "answers": ["Nachbesserung"] },
+        "referenceTargetIds": ["ersatzlieferung", "minderung", "nachbesserung", "verjaehrung"],
+        "explanation": {
+          "en": "The display is repaired, not replaced by a new device, so the word is Nachbesserung.",
+          "fr": "L’écran est réparé et l’appareil n’est pas remplacé : le mot est donc Nachbesserung.",
+          "de": "Das Display wird repariert und das Gerät nicht ausgetauscht, also passt Nachbesserung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "nacherfuellung",
+        "minderung",
+        "nachbesserung",
+        "ersatzlieferung"
+      ]
+    },
+    {
+      "id": "ersatzlieferung",
+      "term": "Ersatzlieferung",
+      "translations": {
+        "en": ["replacement delivery", "delivery of a replacement"],
+        "fr": ["livraison de remplacement", "livraison d’un produit de remplacement"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Ersatzlieferung",
+      "examForms": ["die Ersatzlieferung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ɛɐ̯ˈzatsˌliːfəʁʊŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Kosten der Ersatzlieferung trägt der Verkäufer.",
+        "translation": {
+          "en": "The seller bears the costs of the replacement delivery.",
+          "fr": "Les frais de la livraison de remplacement sont à la charge du vendeur."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "With an Ersatzlieferung, the buyer receives a new item free of defects instead of the defective one.",
+        "fr": "Avec une Ersatzlieferung, l’acheteur reçoit un nouvel article sans défaut à la place de l’article défectueux.",
+        "de": "Bei einer Ersatzlieferung erhält der Käufer statt der mangelhaften Ware eine neue, mangelfreie."
+      },
+      "genderExplanation": {
+        "en": "The last part decides: die Lieferung, so die Ersatzlieferung, although Ersatz is masculine.",
+        "fr": "Le dernier élément décide : die Lieferung, donc die Ersatzlieferung, bien que Ersatz soit masculin.",
+        "de": "Der letzte Teil entscheidet: die Lieferung, also die Ersatzlieferung, obwohl Ersatz maskulin ist."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "replacement delivery (E…)", "fr": "livraison de remplacement (E…)" },
+      "gap": {
+        "before": "Statt einer Reparatur verlangte der Kunde eine ",
+        "after": " und bekam zwei Tage später ein neues Gerät.",
+        "accepted": { "answers": ["Ersatzlieferung"] },
+        "referenceTargetIds": ["nachbesserung", "ersatzlieferung", "beweislast", "minderung"],
+        "explanation": {
+          "en": "The customer receives a new device instead of a repair: that is an Ersatzlieferung.",
+          "fr": "Le client reçoit un nouvel appareil au lieu d’une réparation : c’est une Ersatzlieferung.",
+          "de": "Der Kunde bekommt statt einer Reparatur ein neues Gerät: Das ist eine Ersatzlieferung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "ersatzlieferung",
+        "nachbesserung",
+        "nacherfuellung",
+        "eigentumsvorbehalt"
+      ]
+    },
+    {
+      "id": "ruecktritt",
+      "term": "Rücktritt vom Vertrag",
+      "translations": {
+        "en": ["withdrawal from the contract", "rescission of the contract"],
+        "fr": ["résolution du contrat"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Rücktritt vom Vertrag",
+      "examForms": ["der Rücktritt vom Vertrag", "der Rücktritt", "der Vertragsrücktritt"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈʁʏkˌtʁɪt fɔm fɛɐ̯ˈtʁaːk/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Bei einem unerheblichen Mangel ist der Rücktritt vom Vertrag ausgeschlossen.",
+        "translation": {
+          "en": "In the case of a minor defect, withdrawal from the contract is ruled out.",
+          "fr": "En cas de défaut mineur, la résolution du contrat est exclue."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Do not confuse it with der Widerruf, the right to cancel an online purchase within a set period without giving a reason.",
+        "fr": "Ne confonds pas avec der Widerruf, le droit d’annuler un achat en ligne dans un certain délai sans donner de raison.",
+        "de": "Nicht zu verwechseln mit dem Widerruf, dem Recht, einen Onlinekauf innerhalb einer Frist ohne Begründung rückgängig zu machen."
+      },
+      "explanation": {
+        "en": "With the Rücktritt vom Vertrag, the purchase is undone: the goods go back and the price is refunded. The verb is vom Vertrag zurücktreten.",
+        "fr": "Avec le Rücktritt vom Vertrag, la vente est annulée : la marchandise est rendue et le prix remboursé. Le verbe est vom Vertrag zurücktreten.",
+        "de": "Beim Rücktritt vom Vertrag wird der Kauf rückabgewickelt: Die Ware geht zurück, der Preis wird erstattet. Das Verb lautet vom Vertrag zurücktreten."
+      },
+      "genderExplanation": {
+        "en": "Rücktritt is masculine like der Tritt and der Schritt: der Rücktritt vom Vertrag.",
+        "fr": "Rücktritt est masculin, comme der Tritt et der Schritt : der Rücktritt vom Vertrag.",
+        "de": "Rücktritt ist maskulin wie der Tritt und der Schritt: der Rücktritt vom Vertrag."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "withdrawal from the contract (because of a defect, R…)",
+        "fr": "résolution du contrat (en raison d’un défaut, R…)"
+      },
+      "gap": {
+        "before": "Weil auch die zweite Reparatur scheiterte, erklärte die Käuferin den ",
+        "after": " und verlangte den vollen Kaufpreis zurück.",
+        "accepted": { "answers": ["Rücktritt vom Vertrag", "Rücktritt", "Vertragsrücktritt"] },
+        "referenceTargetIds": ["gefahruebergang", "sachmangel", "ruecktritt", "eigentumsvorbehalt"],
+        "explanation": {
+          "en": "Anyone who wants the full price back declares the Rücktritt vom Vertrag.",
+          "fr": "Pour récupérer la totalité du prix, on déclare le Rücktritt vom Vertrag.",
+          "de": "Wer den vollen Preis zurückhaben will, erklärt den Rücktritt vom Vertrag."
+        }
+      },
+      "listeningOptionTargetIds": ["kaufvertrag", "gefahruebergang", "ruecktritt", "sachmangel"]
+    },
+    {
+      "id": "minderung",
+      "term": "Minderung",
+      "translations": {
+        "en": ["price reduction", "reduction of the purchase price"],
+        "fr": ["réduction du prix", "diminution du prix"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Minderung",
+      "examForms": ["die Minderung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈmɪndəʁʊŋ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Wegen der Kratzer einigten sie sich auf eine Minderung um 50 Euro.",
+        "translation": {
+          "en": "Because of the scratches, they agreed on a price reduction of 50 euros.",
+          "fr": "À cause des rayures, ils se sont mis d’accord sur une réduction du prix de 50 euros."
+        }
+      },
+      "ambiguityNote": {
+        "en": "A Minderung is a right based on a defect. A Rabatt is a discount that the seller grants voluntarily.",
+        "fr": "La Minderung est un droit fondé sur un défaut. Un Rabatt est une remise que le vendeur accorde volontairement.",
+        "de": "Die Minderung ist ein Recht wegen eines Mangels. Einen Rabatt gewährt der Verkäufer freiwillig."
+      },
+      "explanation": {
+        "en": "With a Minderung, the buyer keeps the defective goods but pays less for them.",
+        "fr": "Avec la Minderung, l’acheteur garde la marchandise défectueuse, mais la paie moins cher.",
+        "de": "Bei der Minderung behält der Käufer die mangelhafte Ware, zahlt aber weniger dafür."
+      },
+      "genderExplanation": {
+        "en": "Nouns formed from a verb with -ung are feminine: mindern, die Minderung.",
+        "fr": "Les noms formés sur un verbe avec -ung sont féminins : mindern, die Minderung.",
+        "de": "Nomen, die mit -ung aus einem Verb gebildet sind, sind feminin: mindern, die Minderung."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "price reduction (because of a defect, legal term, Mi…)",
+        "fr": "réduction du prix (en raison d’un défaut, terme juridique, Mi…)"
+      },
+      "gap": {
+        "before": "Der Käufer behält das zerkratzte Regal, verlangt aber eine ",
+        "after": " des Kaufpreises um 20 Prozent.",
+        "accepted": { "answers": ["Minderung"] },
+        "referenceTargetIds": ["verjaehrung", "nachbesserung", "ersatzlieferung", "minderung"],
+        "explanation": {
+          "en": "The price is to fall by 20 per cent while the buyer keeps the shelf: that is a Minderung.",
+          "fr": "Le prix doit baisser de 20 % et l’acheteur garde l’étagère : c’est une Minderung.",
+          "de": "Der Preis soll um 20 Prozent sinken und der Käufer behält das Regal: Das ist eine Minderung."
+        }
+      },
+      "listeningOptionTargetIds": ["verjaehrung", "minderung", "nachbesserung", "nacherfuellung"]
+    },
+    {
+      "id": "beweislast",
+      "term": "Beweislast",
+      "translations": {
+        "en": ["burden of proof", "onus of proof"],
+        "fr": ["charge de la preuve", "fardeau de la preuve"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Beweislast",
+      "examForms": ["die Beweislast"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː bəˈvaɪ̯sˌlast/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Nach Ablauf des ersten Jahres liegt die Beweislast beim Käufer.",
+        "translation": {
+          "en": "Once the first year is over, the burden of proof lies with the buyer.",
+          "fr": "Une fois la première année écoulée, la charge de la preuve incombe à l’acheteur."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Whoever bears the Beweislast has to prove the facts and loses out if this fails. You say die Beweislast tragen.",
+        "fr": "La partie qui supporte la Beweislast doit prouver les faits et perd si elle n’y parvient pas. On dit die Beweislast tragen.",
+        "de": "Wer die Beweislast trägt, muss die Tatsachen beweisen und hat den Nachteil, wenn das nicht gelingt. Man sagt: die Beweislast tragen."
+      },
+      "genderExplanation": {
+        "en": "The last part decides: die Last, so die Beweislast, although Beweis is masculine.",
+        "fr": "Le dernier élément décide : die Last, donc die Beweislast, bien que Beweis soit masculin.",
+        "de": "Der letzte Teil entscheidet: die Last, also die Beweislast, obwohl Beweis maskulin ist."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "burden of proof (Beweisl…)", "fr": "charge de la preuve (Beweisl…)" },
+      "gap": {
+        "before": "Im ersten Jahr trägt gegenüber Verbrauchern in der Regel der Händler die ",
+        "after": ": Er muss zeigen, dass die Ware bei der Übergabe in Ordnung war.",
+        "accepted": { "answers": ["Beweislast"] },
+        "referenceTargetIds": ["minderung", "beweislast", "nacherfuellung", "verjaehrung"],
+        "explanation": {
+          "en": "The retailer has to show something, so he bears the Beweislast.",
+          "fr": "Le commerçant doit démontrer quelque chose : il supporte donc la Beweislast.",
+          "de": "Der Händler muss etwas nachweisen, also trägt er die Beweislast."
+        }
+      },
+      "listeningOptionTargetIds": ["sachmangel", "verjaehrung", "ersatzlieferung", "beweislast"]
+    },
+    {
+      "id": "arglistig-verschweigen",
+      "term": "arglistig verschweigen",
+      "translations": {
+        "en": ["to fraudulently conceal", "to conceal fraudulently"],
+        "fr": ["dissimuler frauduleusement", "dissimuler dolosivement"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "arglistig verschweigen",
+      "examForms": ["arglistig verschweigen"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈaʁkˌlɪstɪç fɛɐ̯ˈʃvaɪ̯ɡn̩/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Der Verkäufer hat den Wasserschaden im Keller arglistig verschwiegen.",
+        "translation": {
+          "en": "The seller fraudulently concealed the water damage in the cellar.",
+          "fr": "Le vendeur a frauduleusement dissimulé le dégât des eaux dans la cave."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Verschweigen takes an accusative object (einen Mangel verschweigen); schweigen means to be silent and takes none.",
+        "fr": "Verschweigen prend un complément à l’accusatif (einen Mangel verschweigen) ; schweigen signifie se taire et n’en prend pas.",
+        "de": "Verschweigen hat ein Akkusativobjekt (einen Mangel verschweigen); schweigen bedeutet nichts sagen und hat keines."
+      },
+      "explanation": {
+        "en": "Arglistig verschweigen means keeping quiet about a defect you should disclose, in order to deceive the buyer. Forms: verschwieg, hat verschwiegen.",
+        "fr": "Arglistig verschweigen signifie taire un défaut qu’on devrait signaler, afin de tromper l’acheteur. Formes : verschwieg, hat verschwiegen.",
+        "de": "Arglistig verschweigen heißt, einen Mangel, den man offenlegen müsste, in Täuschungsabsicht nicht zu nennen. Formen: verschwieg, hat verschwiegen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to fraudulently conceal (a defect; two words, arg… versch…)",
+        "fr": "dissimuler frauduleusement (un défaut ; deux mots, arg… versch…)"
+      },
+      "gap": {
+        "before": "Der Verkäufer wusste genau von dem Unfallschaden und wollte ihn dem Käufer offenbar ",
+        "after": ".",
+        "accepted": { "answers": ["arglistig verschweigen"] },
+        "referenceTargetIds": ["beweislast", "sachmangel", "arglistig-verschweigen", "ruecktritt"],
+        "explanation": {
+          "en": "After wollte an infinitive is needed: the seller knew about the damage and wanted to conceal it fraudulently.",
+          "fr": "Après wollte, il faut un infinitif : le vendeur connaissait le dommage et voulait le dissimuler frauduleusement.",
+          "de": "Nach wollte steht ein Infinitiv: Der Verkäufer kannte den Schaden und wollte ihn arglistig verschweigen."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "arglistig-verschweigen",
+        "ruecktritt",
+        "eigentumsvorbehalt",
+        "verjaehrung"
+      ]
+    },
+    {
+      "id": "verjaehrung",
+      "term": "Verjährung",
+      "translations": {
+        "en": ["limitation of claims", "limitation", "lapse of a claim over time"],
+        "fr": ["prescription", "prescription des droits"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Verjährung",
+      "examForms": ["die Verjährung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː fɛɐ̯ˈjɛːʁʊŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Bei neuen Waren beginnt die Verjährung in der Regel mit der Lieferung.",
+        "translation": {
+          "en": "For new goods, the limitation of claims generally begins on delivery.",
+          "fr": "Pour les marchandises neuves, la prescription commence en général à la livraison."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Verjährung concerns legal claims and offences. For food or vouchers past their date, use ablaufen or verfallen.",
+        "fr": "Verjährung concerne les droits et les infractions. Pour des aliments ou des bons périmés, emploie ablaufen ou verfallen.",
+        "de": "Verjährung betrifft Ansprüche und Straftaten. Bei Lebensmitteln oder Gutscheinen sagt man ablaufen oder verfallen."
+      },
+      "explanation": {
+        "en": "After the Verjährung, the seller may refuse to meet a claim because too much time has passed. The verb is verjähren.",
+        "fr": "Après la Verjährung, le vendeur peut refuser de satisfaire une demande parce que trop de temps a passé. Le verbe est verjähren.",
+        "de": "Nach der Verjährung darf der Verkäufer einen Anspruch zurückweisen, weil zu viel Zeit vergangen ist. Das Verb lautet verjähren."
+      },
+      "genderExplanation": {
+        "en": "Nouns formed from a verb with -ung are feminine: verjähren, die Verjährung.",
+        "fr": "Les noms formés sur un verbe avec -ung sont féminins : verjähren, die Verjährung.",
+        "de": "Nomen, die mit -ung aus einem Verb gebildet sind, sind feminin: verjähren, die Verjährung."
+      },
+      "matchingLabel": {
+        "en": "limitation of claims (too much time has passed)",
+        "fr": "prescription (trop de temps a passé)"
+      },
+      "examPrompt": {
+        "en": "limitation of claims (through the passage of time, Verj…)",
+        "fr": "prescription (d’un droit, par l’écoulement du temps, Verj…)"
+      },
+      "gap": {
+        "before": "Drei Jahre nach dem Kauf berief sich der Händler auf die ",
+        "after": ": Die Kundin habe ihre Ansprüche zu spät geltend gemacht.",
+        "accepted": { "answers": ["Verjährung"] },
+        "referenceTargetIds": ["verjaehrung", "nachbesserung", "beweislast", "minderung"],
+        "explanation": {
+          "en": "The claims were made too late, so the retailer relies on the Verjährung.",
+          "fr": "Les droits ont été invoqués trop tard : le commerçant se réfère donc à la Verjährung.",
+          "de": "Die Ansprüche kamen zu spät, deshalb beruft sich der Händler auf die Verjährung."
+        }
+      },
+      "listeningOptionTargetIds": ["minderung", "nacherfuellung", "beweislast", "verjaehrung"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

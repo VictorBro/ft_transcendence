@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 2,
+  "id": "de-word-order-time-manner-place",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Zeit, Art, Ort: die Reihenfolge im Satz",
+  "objective": {
+    "en": "Put several pieces of information in a German sentence in the usual order: time, manner, place.",
+    "fr": "Placer plusieurs informations dans une phrase allemande dans l'ordre habituel : temps, manière, lieu.",
+    "de": "Mehrere Angaben im Satz in der üblichen Reihenfolge ordnen: Zeit, Art und Weise, Ort."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:23:53.521Z",
+    "inputHashes": { "outline": "feefc390a4f6446b7aff1de6b8d6568d4cec013959a22f9a53ad14c32b9631ac" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers the usual order time, manner, place in main clauses and yes/no questions, also with one phrase in position 1 and with a second verb part at the end. Excludes the position of objects, of nicht and word order in subordinate clauses.",
+    "fr": "Couvre l'ordre habituel temps, manière, lieu dans la principale et la question fermée, aussi avec un élément en position 1 ou une partie du verbe à la fin. Exclut la place des compléments d'objet, de nicht et l'ordre dans la subordonnée.",
+    "de": "Behandelt die übliche Folge Zeit, Art, Ort in Hauptsätzen und Ja-Nein-Fragen, auch mit einer Angabe auf Position 1 und mit einem zweiten Verbteil am Ende. Nicht behandelt: Stellung der Objekte, von nicht und Nebensätze."
+  },
+  "prerequisites": [
+    {
+      "en": "The verb in position 2 and inversion",
+      "fr": "Le verbe en position 2 et l'inversion",
+      "de": "Das Verb auf Position 2 und die Inversion"
+    },
+    {
+      "en": "Modal verbs, separable verbs and the Perfekt",
+      "fr": "Les verbes de modalité, les verbes à particule séparable et le Perfekt",
+      "de": "Modalverben, trennbare Verben und das Perfekt"
+    },
+    {
+      "en": "Common phrases of time and place: am Montag, im Park, nach Berlin",
+      "fr": "Les indications courantes de temps et de lieu : am Montag, im Park, nach Berlin",
+      "de": "Häufige Zeit- und Ortsangaben: am Montag, im Park, nach Berlin"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-order",
+      "summary": {
+        "en": "Several phrases after the verb usually come in the order time, manner, place: Ich fahre morgen mit dem Zug nach Hamburg.",
+        "fr": "Après le verbe, plusieurs indications suivent en général l'ordre temps, manière, lieu : Ich fahre morgen mit dem Zug nach Hamburg.",
+        "de": "Mehrere Angaben nach dem Verb stehen meist in der Reihenfolge Zeit, Art, Ort: Ich fahre morgen mit dem Zug nach Hamburg."
+      }
+    },
+    {
+      "id": "rule-front",
+      "summary": {
+        "en": "One phrase can stand in position 1. The verb stays in position 2 and the other phrases keep their usual order.",
+        "fr": "Une indication peut occuper la position 1. Le verbe reste en position 2 et les autres indications gardent leur ordre habituel.",
+        "de": "Eine Angabe kann auf Position 1 stehen. Das Verb bleibt auf Position 2, die anderen Angaben behalten ihre übliche Reihenfolge."
+      }
+    },
+    {
+      "id": "rule-end",
+      "summary": {
+        "en": "An infinitive, a past participle or a separable prefix stands at the end, after time, manner and place.",
+        "fr": "L'infinitif, le participe II ou la particule séparable se place à la fin, après le temps, la manière et le lieu.",
+        "de": "Infinitiv, Partizip II oder trennbare Vorsilbe stehen am Ende, nach Zeit, Art und Ort."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-order",
+      "title": {
+        "en": "Time, manner, place",
+        "fr": "Temps, manière, lieu",
+        "de": "Zeit, Art, Ort"
+      },
+      "ruleIds": ["rule-order"],
+      "explanationPlan": {
+        "en": "Link each kind of phrase to its question (When? How? Where?), show the usual order, and say that it is a tendency: another order is possible for emphasis.",
+        "fr": "Associer chaque type d'indication à sa question (quand ? comment ? où ?), montrer l'ordre habituel et préciser que c'est une tendance : un autre ordre est possible pour insister.",
+        "de": "Jede Angabe mit ihrer Frage verbinden (Wann? Wie? Wo?), die übliche Reihenfolge zeigen und sagen, dass sie eine Tendenz ist: Zur Betonung ist eine andere Folge möglich."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich fahre morgen mit dem Zug nach Hamburg.",
+          "translation": {
+            "en": "I'm going to Hamburg by train tomorrow.",
+            "fr": "Demain, je vais à Hambourg en train."
+          }
+        },
+        {
+          "text": "Wir essen heute zusammen im Garten.",
+          "translation": {
+            "en": "We're eating together in the garden today.",
+            "fr": "Aujourd'hui, nous mangeons ensemble dans le jardin."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English often puts the place before the time (to Hamburg tomorrow). German usually does the opposite: morgen nach Hamburg.",
+          "fr": "En français, le lieu vient souvent avant le moyen de transport (à Hambourg en train). En allemand, c'est en général l'inverse : mit dem Zug nach Hamburg.",
+          "de": "Im Englischen steht der Ort oft vor der Zeit. Im Deutschen ist es meist umgekehrt: morgen nach Hamburg."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-order-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-order"],
+          "estimatedDurationS": 70
+        },
+        {
+          "id": "ex-order-build",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-order"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-order-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-order"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-front",
+      "title": {
+        "en": "One phrase in position 1",
+        "fr": "Une indication en position 1",
+        "de": "Eine Angabe auf Position 1"
+      },
+      "ruleIds": ["rule-front"],
+      "explanationPlan": {
+        "en": "Show that one phrase, often the time, can open the sentence. The verb comes next, then the subject, then the remaining phrases in their usual order.",
+        "fr": "Montrer qu'une indication, souvent le temps, peut ouvrir la phrase. Viennent ensuite le verbe, le sujet, puis les autres indications dans l'ordre habituel.",
+        "de": "Zeigen, dass eine Angabe, oft die Zeit, den Satz eröffnen kann. Dann folgen das Verb, das Subjekt und die übrigen Angaben in der üblichen Reihenfolge."
+      },
+      "explanationDurationS": 90,
+      "examples": [
+        {
+          "text": "Morgen fahre ich mit dem Zug nach Hamburg.",
+          "translation": {
+            "en": "Tomorrow I'm going to Hamburg by train.",
+            "fr": "Demain, je vais à Hambourg en train."
+          }
+        },
+        {
+          "text": "Im Garten essen wir heute zusammen.",
+          "translation": {
+            "en": "In the garden we're eating together today.",
+            "fr": "Dans le jardin, nous mangeons ensemble aujourd'hui."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the subject before the verb after an opening phrase: Morgen fahre ich, not Morgen ich fahre.",
+          "fr": "Après une indication en tête de phrase, ne mets pas le sujet avant le verbe : Morgen fahre ich, et non Morgen ich fahre.",
+          "de": "Stell nach einer Angabe am Satzanfang das Subjekt nicht vor das Verb: Morgen fahre ich, nicht Morgen ich fahre."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-front-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-front"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-front-build",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-front"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-end",
+      "title": {
+        "en": "The second verb part at the end",
+        "fr": "La deuxième partie du verbe à la fin",
+        "de": "Der zweite Verbteil am Ende"
+      },
+      "ruleIds": ["rule-end"],
+      "explanationPlan": {
+        "en": "Show sentences with a modal verb, the Perfekt and a separable verb: time, manner and place stand between the two verb parts.",
+        "fr": "Montrer des phrases avec un verbe de modalité, le Perfekt et un verbe séparable : temps, manière et lieu se placent entre les deux parties du verbe.",
+        "de": "Sätze mit Modalverb, Perfekt und trennbarem Verb zeigen: Zeit, Art und Ort stehen zwischen den beiden Verbteilen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Wir wollen heute zusammen im Garten essen.",
+          "translation": {
+            "en": "We want to eat together in the garden today.",
+            "fr": "Nous voulons manger ensemble dans le jardin aujourd'hui."
+          }
+        },
+        {
+          "text": "Ich bin gestern mit dem Zug nach Hamburg gefahren.",
+          "translation": {
+            "en": "I went to Hamburg by train yesterday.",
+            "fr": "Hier, je suis allé à Hambourg en train."
+          }
+        },
+        {
+          "text": "Sie kommt morgen mit dem Bus in Berlin an.",
+          "translation": {
+            "en": "She arrives in Berlin by bus tomorrow.",
+            "fr": "Elle arrive demain à Berlin en bus."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the infinitive or participle straight after the first verb as in English: Ich möchte morgen ins Kino gehen.",
+          "fr": "Ne mets pas l'infinitif ou le participe juste après le premier verbe comme en français : Ich möchte morgen ins Kino gehen.",
+          "de": "Stell Infinitiv oder Partizip nicht direkt hinter das erste Verb: Ich möchte morgen ins Kino gehen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-end-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-end"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-end-build",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-end"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-order",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-order"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 160
+      },
+      {
+        "pageId": "exam-front",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-order", "rule-front"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      },
+      {
+        "pageId": "exam-end",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-end"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

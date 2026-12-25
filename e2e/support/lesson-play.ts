@@ -33,17 +33,37 @@ const CONTENT = path.resolve(__dirname, '..', '..', 'content');
 
 const readJson = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 
+interface BriefHead {
+  id: string;
+  level: string;
+  kind: string;
+}
+
+/** The briefs of each language read so far: more than a thousand files each. */
+const briefHeads = new Map<string, BriefHead[]>();
+
+/** The id, level and kind of every brief of a language, read once per worker. */
+function briefsOf(lang: string): BriefHead[] {
+  let heads = briefHeads.get(lang);
+  if (heads === undefined) {
+    heads = readdirSync(path.join(CONTENT, 'briefs'))
+      .filter((file) => file.startsWith(`${lang}-`) && file.endsWith('.json'))
+      .map((file) => readJson(path.join(CONTENT, 'briefs', file)) as BriefHead)
+      .map(({ id, level, kind }) => ({ id, level, kind }));
+    briefHeads.set(lang, heads);
+  }
+  return heads;
+}
+
 /**
  * The ids of the lessons in content/ of one language, level and kind
  * that have their lesson file (a vocabulary lesson is built from its
  * brief), sorted: a new one is played without anyone adding it to a list.
  */
 export function contentLessons(lang: string, level: string, kind: string): string[] {
-  return readdirSync(path.join(CONTENT, 'briefs'))
-    .filter((file) => file.endsWith('.json'))
-    .map((file) => readJson(path.join(CONTENT, 'briefs', file)) as Record<string, unknown>)
-    .filter((brief) => brief.lang === lang && brief.level === level && brief.kind === kind)
-    .map((brief) => String(brief.id))
+  return briefsOf(lang)
+    .filter((brief) => brief.level === level && brief.kind === kind)
+    .map((brief) => brief.id)
     .filter(
       (id) => kind === 'vocabulary' || existsSync(path.join(CONTENT, 'lessons', `${id}.json`)),
     )

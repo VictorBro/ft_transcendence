@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 2,
+  "id": "en-chatting-about-the-weather",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Chatting about the weather",
+  "objective": {
+    "en": "Make small talk about the weather, agree with someone, and ask what the weather is like in another place.",
+    "fr": "Parler de la pluie et du beau temps, approuver ce que dit l’autre et demander quel temps il fait ailleurs.",
+    "de": "Über das Wetter plaudern, jemandem zustimmen und fragen, wie das Wetter an einem anderen Ort ist."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:22:57.936Z",
+    "inputHashes": { "outline": "ad2661c4ed431d6fde8b3ccbda3c5c0b94ef2627e60d8fa5abfd267bde03b7c2" }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "situation": {
+    "en": "Two neighbours, Emma and Tom, meet in the street in London and chat about the weather.",
+    "fr": "Deux voisins, Emma et Tom, se rencontrent dans la rue à Londres et parlent du temps.",
+    "de": "Zwei Nachbarn, Emma und Tom, treffen sich in London auf der Straße und plaudern über das Wetter."
+  },
+  "coverageNotes": {
+    "en": "Starting small talk (Lovely day today!), agreeing (Yes, it’s beautiful!), commenting (It’s really cold.), asking about another place (What’s the weather like …, Is it raining there?) and giving a temperature in reply (It’s about …). The weather words come from the lessons before, so no new words are listed.",
+    "fr": "Engager la conversation (Lovely day today!), approuver (Yes, it’s beautiful!), commenter (It’s really cold.), se renseigner sur un autre endroit (What’s the weather like …, Is it raining there?) et répondre avec une température (It’s about …). Les mots de la météo viennent des leçons précédentes : aucun mot nouveau n’est listé.",
+    "de": "Ein Gespräch beginnen (Lovely day today!), zustimmen (Yes, it’s beautiful!), kommentieren (It’s really cold.), nach einem anderen Ort fragen (What’s the weather like …, Is it raining there?) und mit einer Temperatur antworten (It’s about …). Die Wetterwörter stammen aus früheren Lektionen, deshalb gibt es keine neuen Wörter."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic weather words: sunny, windy, raining.",
+      "fr": "Les mots de base de la météo : sunny, windy, raining.",
+      "de": "Grundwörter zum Wetter: sunny, windy, raining."
+    },
+    {
+      "en": "Temperatures: hot, cold, degrees, minus five.",
+      "fr": "Les températures : hot, cold, degrees, minus five.",
+      "de": "Temperaturen: hot, cold, degrees, minus five."
+    }
+  ],
+  "roles": [
+    {
+      "id": "emma",
+      "label": "Emma",
+      "translation": { "fr": "Emma, la voisine", "de": "Emma, die Nachbarin" }
+    },
+    {
+      "id": "tom",
+      "label": "Tom",
+      "translation": { "fr": "Tom, le voisin", "de": "Tom, der Nachbar" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "lovely-day",
+      "text": "Lovely day today!",
+      "openEnd": false,
+      "translations": { "fr": ["Belle journée aujourd’hui !"], "de": ["Schöner Tag heute!"] },
+      "explanation": {
+        "en": "A friendly way to start a chat when the weather is good. It is short for It’s a lovely day today.",
+        "fr": "Une façon sympathique d’engager la conversation quand il fait beau. C’est la forme courte de It’s a lovely day today.",
+        "de": "Ein freundlicher Gesprächsanfang bei schönem Wetter. Es ist die Kurzform von It’s a lovely day today."
+      },
+      "example": {
+        "text": "Hello, Mr Green. Lovely day today!",
+        "translation": {
+          "fr": "Bonjour, monsieur Green. Belle journée aujourd’hui !",
+          "de": "Guten Tag, Herr Green. Schöner Tag heute!"
+        }
+      }
+    },
+    {
+      "id": "yes-beautiful",
+      "text": "Yes, it’s beautiful!",
+      "openEnd": false,
+      "translations": { "fr": ["Oui, il fait très beau !"], "de": ["Ja, es ist wunderschön!"] },
+      "explanation": {
+        "en": "Agrees with someone who says the weather is good. A short, friendly answer is enough.",
+        "fr": "Pour approuver quelqu’un qui dit qu’il fait beau. Une réponse courte et sympathique suffit.",
+        "de": "Damit stimmst du zu, wenn jemand das Wetter lobt. Eine kurze, freundliche Antwort genügt."
+      },
+      "example": {
+        "text": "Yes, it’s beautiful! I’m happy.",
+        "translation": {
+          "fr": "Oui, il fait très beau ! Je suis content.",
+          "de": "Ja, es ist wunderschön! Ich bin froh."
+        }
+      }
+    },
+    {
+      "id": "really-cold",
+      "text": "It’s really cold.",
+      "openEnd": false,
+      "translations": { "fr": ["Il fait vraiment froid."], "de": ["Es ist wirklich kalt."] },
+      "explanation": {
+        "en": "Comments on the weather: It’s + really + adjective. Really makes cold stronger.",
+        "fr": "Pour commenter le temps : It’s + really + adjectif. Really renforce cold.",
+        "de": "Ein Kommentar zum Wetter: It’s + really + Adjektiv. Really verstärkt cold."
+      },
+      "example": {
+        "text": "It’s really cold this morning.",
+        "translation": {
+          "fr": "Il fait vraiment froid ce matin.",
+          "de": "Es ist wirklich kalt heute Morgen."
+        }
+      }
+    },
+    {
+      "id": "weather-like",
+      "text": "What’s the weather like",
+      "openEnd": true,
+      "translations": { "fr": ["Quel temps fait-il"], "de": ["Wie ist das Wetter"] },
+      "explanation": {
+        "en": "Asks about the weather in a place: What’s the weather like + in + place. Keep like in the question.",
+        "fr": "Pour demander le temps qu’il fait quelque part : What’s the weather like + in + lieu. N’oublie pas like.",
+        "de": "Fragt nach dem Wetter an einem Ort: What’s the weather like + in + Ort. Vergiss like nicht."
+      },
+      "example": {
+        "text": "What’s the weather like in Berlin?",
+        "translation": {
+          "fr": "Quel temps fait-il à Berlin ?",
+          "de": "Wie ist das Wetter in Berlin?"
+        }
+      }
+    },
+    {
+      "id": "raining-there",
+      "text": "Is it raining there?",
+      "openEnd": false,
+      "translations": { "fr": ["Est-ce qu’il pleut là-bas ?"], "de": ["Regnet es dort?"] },
+      "explanation": {
+        "en": "Asks about rain now in another place. There means in that place.",
+        "fr": "Pour demander s’il pleut en ce moment dans un autre endroit. There veut dire là-bas.",
+        "de": "Fragt, ob es gerade an einem anderen Ort regnet. There bedeutet dort."
+      },
+      "example": {
+        "text": "You’re in Glasgow? Is it raining there?",
+        "translation": {
+          "fr": "Tu es à Glasgow ? Est-ce qu’il pleut là-bas ?",
+          "de": "Du bist in Glasgow? Regnet es dort?"
+        }
+      }
+    },
+    {
+      "id": "its-about",
+      "text": "It’s about",
+      "openEnd": true,
+      "translations": { "fr": ["Il fait environ"], "de": ["Es sind ungefähr"] },
+      "explanation": {
+        "en": "Gives a temperature that is not exact: It’s about + number + degrees.",
+        "fr": "Pour donner une température approximative : It’s about + nombre + degrees.",
+        "de": "Nennt eine ungefähre Temperatur: It’s about + Zahl + degrees."
+      },
+      "example": {
+        "text": "It’s about fifteen degrees today.",
+        "translation": {
+          "fr": "Il fait environ quinze degrés aujourd’hui.",
+          "de": "Es sind heute ungefähr fünfzehn Grad."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

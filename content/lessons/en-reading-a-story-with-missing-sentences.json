@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-story-with-missing-sentences",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a personal story with missing sentences",
+  "objective": {
+    "en": "Read a magazine story about finding a lost relative, put back the missing sentences and use clues such as pronouns, this, then and later.",
+    "fr": "Lire dans un magazine l’histoire d’un proche retrouvé, remettre les phrases manquantes et utiliser des indices comme les pronoms, this, then et later.",
+    "de": "Eine Zeitschriftengeschichte über einen wiedergefundenen Verwandten lesen, fehlende Sätze einsetzen und Hinweise wie Pronomen, this, then und later nutzen."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:13:31.758Z",
+    "inputHashes": {
+      "outline": "820eb00dba903895905dd836f95babab26667e2440e6e59172fbda2b817e8304",
+      "brief": "f315cd34e3d2a38eb2783366c46b637bf686f1915bacbd912d04dfb3858d2908"
+    }
+  },
+  "kind": "reading",
+  "theme": "relations",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "The boy in the photograph",
+      "meta": ["True Lives magazine", "By Hannah Reed"],
+      "paragraphs": [
+        "When I was ten, I found an old photograph in my grandmother’s desk. It showed two teenagers on a beach, and one of them was Gran. [1] “That’s my brother Peter,” she said quietly, and she put the photo away.",
+        "Years later, she told me the whole story. In 1962, Peter had moved to Canada to work on a farm. At first he wrote every month, but then he changed jobs and they lost touch. [2] When the last of these came back unopened, she gave up hope.",
+        "Last year, I decided to track him down. By then Gran was eighty, so I didn’t want to wait any longer. I joined a website for people who are looking for a relative, and I posted the beach photo there. [3] It was from a woman called Julie in Toronto. “The boy in your picture is my dad!” she wrote.",
+        "It turned out that Peter had been looking for Gran too, but he didn’t know her married name. In June, he flew to Manchester with Julie. He and Gran hadn’t met for over sixty years, but she recognised him at once. Now they talk on the phone every Sunday. This is the best part of her week."
+      ],
+      "highlights": [
+        { "keywordId": "lose-touch", "text": "lost touch" },
+        { "keywordId": "track-down", "text": "track him down" },
+        { "keywordId": "by-then", "text": "By then" },
+        { "keywordId": "relative", "text": "relative" },
+        { "keywordId": "turn-out", "text": "turned out" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "My sister around the corner",
+      "meta": ["Real Families magazine", "By Daniel Price"],
+      "paragraphs": [
+        "I always knew that I was adopted, but I knew nothing about my first family. On my thirtieth birthday, my parents gave me an envelope. [1] From this I learned that I had an older sister called Marie.",
+        "I found Marie online and sent her a message, but she didn’t reply. [2] Then, one evening, my phone rang. “I’m sorry I took so long,” she said. “I was in hospital.”",
+        "We met the following weekend. It turned out that she lived only two streets from my office! Later, she introduced me to her two sons. They call me Uncle Dan now, and this makes me smile."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["relative", "lose-touch", "track-down", "by-then", "turn-out"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["relative", "lose-touch", "track-down", "by-then", "turn-out"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the story quickly; do not worry about the gaps yet. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement l’histoire, sans t’occuper des trous pour l’instant. À la fin du temps, elle disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege die Geschichte und achte noch nicht auf die Lücken. Wenn die Zeit um ist, verschwindet sie; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 120
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why did Hannah write this article?",
+              "options": [
+                { "optionId": "o1", "text": "To ask readers to help her find someone" },
+                {
+                  "optionId": "o2",
+                  "text": "To tell the story of how she found her grandmother’s brother"
+                },
+                { "optionId": "o3", "text": "To give advice to people who want to move to Canada" },
+                { "optionId": "o4", "text": "To explain how to take better family photos" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Hannah tells a true family story from the old photo to the reunion. Peter has already been found, so she is not asking for help.",
+                "fr": "Hannah raconte une histoire de famille vraie, de la vieille photo aux retrouvailles. Peter est déjà retrouvé : elle ne demande donc pas d’aide.",
+                "de": "Hannah erzählt eine wahre Familiengeschichte, vom alten Foto bis zum Wiedersehen. Peter ist schon gefunden, sie bittet also nicht um Hilfe."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Three sentences are missing from the story. Read the words before and after each gap, then answer the questions. One sentence in the list fits no gap.",
+            "fr": "Trois phrases manquent dans l’histoire. Lis les mots avant et après chaque trou, puis réponds aux questions. Une phrase de la liste ne va nulle part.",
+            "de": "In der Geschichte fehlen drei Sätze. Lies die Wörter vor und nach jeder Lücke und beantworte dann die Fragen. Ein Satz der Liste passt in keine Lücke."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-gap-1",
+              "question": "Which sentence goes in gap [1]?",
+              "options": [
+                { "optionId": "o1", "text": "Three weeks later, a message arrived." },
+                {
+                  "optionId": "o2",
+                  "text": "She sent several letters to his old address, but he never answered."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "I didn’t recognise the other one, so I asked her who he was."
+                },
+                { "optionId": "o4", "text": "Then he showed me the farm where he had worked." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The photo shows two teenagers: one of them is Gran, so the other one is the boy. “That’s my brother Peter” answers the question who he was.",
+                "fr": "La photo montre deux adolescents : one of them est la grand-mère, donc the other one est le garçon. « That’s my brother Peter » répond à la question who he was.",
+                "de": "Das Foto zeigt zwei Teenager: one of them ist die Oma, also ist the other one der Junge. „That’s my brother Peter“ beantwortet die Frage who he was."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-gap-2",
+              "question": "Which sentence goes in gap [2]?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "She sent several letters to his old address, but he never answered."
+                },
+                { "optionId": "o2", "text": "Then he showed me the farm where he had worked." },
+                {
+                  "optionId": "o3",
+                  "text": "I didn’t recognise the other one, so I asked her who he was."
+                },
+                { "optionId": "o4", "text": "Three weeks later, a message arrived." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "After the gap, the last of these came back unopened: these needs a plural noun, several letters. She is Gran and his means Peter’s.",
+                "fr": "Après le trou, the last of these came back unopened : these renvoie à un nom pluriel, several letters. She est la grand-mère, et his renvoie à Peter.",
+                "de": "Nach der Lücke steht the last of these came back unopened: these braucht ein Nomen im Plural, several letters. She ist die Oma, und his bezieht sich auf Peter."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-gap-3",
+              "question": "Which sentence goes in gap [3]?",
+              "options": [
+                { "optionId": "o1", "text": "Then he showed me the farm where he had worked." },
+                { "optionId": "o2", "text": "Three weeks later, a message arrived." },
+                {
+                  "optionId": "o3",
+                  "text": "She sent several letters to his old address, but he never answered."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "I didn’t recognise the other one, so I asked her who he was."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It was from a woman called Julie: It is the message. Three weeks later gives the time that passed after Hannah posted the photo.",
+                "fr": "It was from a woman called Julie : It désigne le message. Three weeks later indique le temps écoulé après la publication de la photo.",
+                "de": "It was from a woman called Julie: It ist die Nachricht. Three weeks later nennt die Zeit, die verging, nachdem Hannah das Foto gepostet hatte."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-this",
+              "question": "“This is the best part of her week.” What does “This” refer to?",
+              "options": [
+                { "optionId": "o1", "text": "Looking at the old photograph" },
+                { "optionId": "o2", "text": "Flying to Manchester" },
+                { "optionId": "o3", "text": "Reading Julie’s messages" },
+                { "optionId": "o4", "text": "Talking to Peter on the phone" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "This points back to the whole idea of the sentence before: Now they talk on the phone every Sunday.",
+                "fr": "This reprend toute l’idée de la phrase précédente : Now they talk on the phone every Sunday.",
+                "de": "This greift den ganzen Gedanken des vorigen Satzes auf: Now they talk on the phone every Sunday."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "The story does not start with the earliest event. Put the events in the order they really happened, from first to last.",
+            "fr": "L’histoire ne commence pas par l’événement le plus ancien. Remets les événements dans l’ordre réel, du premier au dernier.",
+            "de": "Die Geschichte beginnt nicht mit dem frühesten Ereignis. Bring die Ereignisse in die tatsächliche Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Hannah finds a photo in a desk." },
+                { "pieceId": "p5", "text": "Peter flies to Manchester." },
+                { "pieceId": "p1", "text": "Peter moves to Canada." },
+                { "pieceId": "p4", "text": "Julie sends Hannah a message." },
+                { "pieceId": "p2", "text": "Gran gives up hope of finding Peter." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The photo opens the story, but Peter had moved to Canada in 1962 and Gran had lost hope long before. Last year Hannah began her search, Julie wrote, and in June Peter came.",
+                "fr": "La photo ouvre l’histoire, mais Peter était parti au Canada en 1962 (had moved) et la grand-mère avait perdu espoir bien avant. L’an dernier, Hannah a commencé ses recherches, Julie a écrit, puis Peter est venu en juin.",
+                "de": "Das Foto eröffnet die Geschichte, aber Peter war schon 1962 nach Kanada gezogen (had moved), und die Oma hatte lange vorher die Hoffnung aufgegeben. Letztes Jahr begann Hannah zu suchen, Julie schrieb, und im Juni kam Peter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 164,
+          "timeLimitS": 250,
+          "instructions": {
+            "en": "Read the new story, which has two missing sentences, and answer the questions. No help this time.",
+            "fr": "Lis la nouvelle histoire, où il manque deux phrases, et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies die neue Geschichte, in der zwei Sätze fehlen, und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-gap-1",
+              "question": "Which sentence is missing at [1]?",
+              "options": [
+                { "optionId": "o1", "text": "Then he told me where they were living." },
+                { "optionId": "o2", "text": "Inside it there was a letter from a social worker." },
+                { "optionId": "o3", "text": "They had bought it for her in London." },
+                { "optionId": "o4", "text": "After that, we never spoke about them again." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is the envelope, and From this I learned points back to the letter. In the other sentences, he, her or them has nobody clear to refer to.",
+                "fr": "It est l’enveloppe, et From this I learned renvoie à la lettre. Dans les autres phrases, he, her ou them ne renvoie à personne de clair.",
+                "de": "It ist der Umschlag, und From this I learned bezieht sich auf den Brief. In den anderen Sätzen ist unklar, auf wen sich he, her oder them bezieht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-gap-2",
+              "question": "Which sentence is missing at [2]?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Her answer came the next morning and made me very happy."
+                },
+                { "optionId": "o2", "text": "This was the first time that we had met." },
+                { "optionId": "o3", "text": "He told me that she had moved away." },
+                {
+                  "optionId": "o4",
+                  "text": "For two months, I heard nothing and felt very disappointed."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Marie didn’t reply, and later she says sorry for taking so long. Then, one evening ends this long wait.",
+                "fr": "Marie n’a pas répondu, et plus tard elle s’excuse d’avoir mis si longtemps. Then, one evening met fin à cette longue attente.",
+                "de": "Marie antwortete nicht, und später entschuldigt sie sich, dass es so lange gedauert hat. Then, one evening beendet das lange Warten."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-reply",
+              "statement": "Marie took a long time to reply because she was angry with Daniel.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: she explains, “I was in hospital.”",
+                "fr": "Faux : elle explique : « I was in hospital. »",
+                "de": "Falsch: Sie erklärt: „I was in hospital.“"
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-after",
+              "question": "What did Daniel find out only after he and Marie had met?",
+              "options": [
+                { "optionId": "o1", "text": "That she lived near his office" },
+                { "optionId": "o2", "text": "That she had been in hospital" },
+                { "optionId": "o3", "text": "That she was older than him" },
+                { "optionId": "o4", "text": "That he was adopted" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "It turned out that… comes after We met the following weekend. He knew the other three facts before that day.",
+                "fr": "It turned out that… vient après We met the following weekend. Il connaissait déjà les trois autres faits avant ce jour-là.",
+                "de": "It turned out that… kommt nach We met the following weekend. Die drei anderen Tatsachen kannte er schon vor diesem Tag."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-they",
+              "question": "“They call me Uncle Dan now.” Who are “They”?",
+              "options": [
+                { "optionId": "o1", "text": "Daniel’s parents" },
+                { "optionId": "o2", "text": "The people in Daniel’s office" },
+                { "optionId": "o3", "text": "Marie’s sons" },
+                { "optionId": "o4", "text": "Daniel’s own children" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "They points back to her two sons in the sentence before. Daniel is their mother’s brother, so he is their uncle.",
+                "fr": "They renvoie à her two sons dans la phrase précédente. Daniel est le frère de leur mère, donc leur oncle.",
+                "de": "They bezieht sich auf her two sons im Satz davor. Daniel ist der Bruder ihrer Mutter, also ihr Onkel."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

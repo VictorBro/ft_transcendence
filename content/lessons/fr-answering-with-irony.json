@@ -1,0 +1,1423 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-answering-with-irony",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Je vais le noter pour mes mémoires : répondre avec esprit",
+  "objective": {
+    "en": "Defuse a hurtful remark with a flash of wit, without making things worse, and end the exchange on good terms.",
+    "fr": "Désamorcer une remarque blessante par un trait d’esprit, sans envenimer l’échange, et finir en bons termes.",
+    "de": "Eine verletzende Bemerkung mit Witz entschärfen, ohne den Streit anzuheizen, und versöhnlich enden."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:34:23.432Z",
+    "inputHashes": {
+      "outline": "abbcf13d3fe3a3bb9b57d500bef71f57cefa8d81771e2314725f347116ae67c0",
+      "brief": "17aeef6dd7b124cd158b4bd895ebb1babd335eda7c7dcc3aadfae72d2dc8cb1a"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["apercu", "memoires", "venant", "vu", "refait", "croyais", "partout"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "commerciale",
+                  "text": "Tiens, Monsieur Lemoine ! Il est dix heures passées, vous savez.",
+                  "translation": {
+                    "en": "Well, well, Mr Lemoine! It’s past ten o’clock, you know.",
+                    "de": "Ach, Herr Lemoine! Es ist schon nach zehn, wissen Sie."
+                  },
+                  "note": {
+                    "en": "Vous savez makes the reproach sound like innocent information.",
+                    "fr": "Vous savez donne au reproche l’air d’une information innocente.",
+                    "de": "Vous savez lässt den Vorwurf wie eine harmlose Information klingen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "graphiste",
+                  "text": "Merci, je ne m’en étais pas aperçu. Ma montre me boude depuis ce matin.",
+                  "translation": {
+                    "en": "Thank you, I hadn’t noticed. My watch has been sulking with me since this morning.",
+                    "de": "Danke, das war mir noch gar nicht aufgefallen. Meine Uhr schmollt seit heute Morgen mit mir."
+                  },
+                  "note": {
+                    "en": "He thanks her instead of defending himself, then blames his watch.",
+                    "fr": "Il remercie au lieu de se défendre, puis accuse sa montre.",
+                    "de": "Er bedankt sich, statt sich zu verteidigen, und schiebt es dann auf seine Uhr."
+                  },
+                  "expressionIds": ["apercu"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "commerciale",
+                  "text": "Et cette chemise… On dirait un rideau de camping-car.",
+                  "translation": {
+                    "en": "And that shirt… It looks like a camper van curtain.",
+                    "de": "Und dieses Hemd… Das sieht aus wie ein Wohnmobilvorhang."
+                  },
+                  "note": {
+                    "en": "On dirait + noun introduces a comparison, here an unkind one.",
+                    "fr": "On dirait + nom introduit une comparaison, ici peu aimable.",
+                    "de": "On dirait + Nomen leitet einen Vergleich ein, hier einen unfreundlichen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "graphiste",
+                  "text": "Moi qui croyais lancer une mode !",
+                  "translation": {
+                    "en": "And here I was thinking I was starting a trend!",
+                    "de": "Und ich dachte, ich setze einen Trend!"
+                  },
+                  "note": {
+                    "en": "He plays the disappointed man: the joke is on him, not on her.",
+                    "fr": "Il joue l’homme déçu : il rit de lui-même, pas d’elle.",
+                    "de": "Er spielt den Enttäuschten: Er lacht über sich selbst, nicht über sie."
+                  },
+                  "expressionIds": ["croyais"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "commerciale",
+                  "text": "Votre bureau, lui, a surtout l’air d’un champ de bataille.",
+                  "translation": {
+                    "en": "As for your desk, it mostly looks like a battlefield.",
+                    "de": "Ihr Schreibtisch sieht jedenfalls eher wie ein Schlachtfeld aus."
+                  },
+                  "note": {
+                    "en": "Lui picks up votre bureau to stress the change of target.",
+                    "fr": "Lui reprend votre bureau pour souligner le changement de cible.",
+                    "de": "Lui greift votre bureau auf und betont das neue Ziel."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "graphiste",
+                  "text": "Et encore, vous n’avez pas tout vu ! Je vous épargne les tiroirs.",
+                  "translation": {
+                    "en": "And you haven’t seen the half of it! I’ll spare you the drawers.",
+                    "de": "Und dabei haben Sie noch gar nicht alles gesehen! Die Schubladen erspare ich Ihnen."
+                  },
+                  "note": {
+                    "en": "By going further than her, he leaves her nothing to add.",
+                    "fr": "En allant plus loin qu’elle, il ne lui laisse rien à ajouter.",
+                    "de": "Er geht weiter als sie und lässt ihr nichts mehr hinzuzufügen."
+                  },
+                  "expressionIds": ["vu"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "commerciale",
+                  "text": "Un conseil : rangez de temps en temps, cela vous éclaircirait les idées.",
+                  "translation": {
+                    "en": "A word of advice: tidy up now and then, it would clear your head.",
+                    "de": "Ein Rat: Räumen Sie ab und zu auf, das würde Ihnen den Kopf klären."
+                  },
+                  "note": {
+                    "en": "The advice hides a dig: his ideas are supposedly muddled.",
+                    "fr": "Le conseil cache une pique : ses idées seraient confuses.",
+                    "de": "Der Rat enthält eine Spitze: Seine Gedanken seien wirr."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "graphiste",
+                  "text": "Vous avez raison, je vais le noter pour mes mémoires. Chapitre trois : « Le rangement ».",
+                  "translation": {
+                    "en": "You’re right, I’ll make a note of it for my memoirs. Chapter three: “Tidying up”.",
+                    "de": "Sie haben recht, das notiere ich mir für meine Memoiren. Kapitel drei: „Das Aufräumen“."
+                  },
+                  "note": {
+                    "en": "The invented chapter title develops the joke.",
+                    "fr": "Le titre de chapitre inventé prolonge la plaisanterie.",
+                    "de": "Der erfundene Kapiteltitel spinnt den Witz weiter."
+                  },
+                  "expressionIds": ["memoires"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "commerciale",
+                  "text": "Vous avez décidément réponse à tout, c’est agaçant.",
+                  "translation": {
+                    "en": "You really do have an answer for everything, it’s annoying.",
+                    "de": "Sie haben wirklich auf alles eine Antwort, das ist ärgerlich."
+                  },
+                  "note": {
+                    "en": "The attack weakens: she half admires him.",
+                    "fr": "L’attaque faiblit : elle l’admire à moitié.",
+                    "de": "Der Angriff lässt nach: Sie bewundert ihn halb."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "graphiste",
+                  "text": "Venant de vous, c’est presque un compliment. Que voulez-vous, on ne se refait pas.",
+                  "translation": {
+                    "en": "Coming from you, that’s almost a compliment. What can I say, I am what I am.",
+                    "de": "Aus Ihrem Mund ist das fast ein Kompliment. Was soll ich machen, so bin ich nun mal."
+                  },
+                  "note": {
+                    "en": "Presque keeps the reply light; the self-mockery softens it further.",
+                    "fr": "Presque garde la réplique légère ; l’autodérision l’adoucit encore.",
+                    "de": "Presque hält die Antwort leicht; die Selbstironie mildert sie weiter."
+                  },
+                  "expressionIds": ["venant", "refait"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "commerciale",
+                  "text": "Bon, j’ai été un peu rude. Un partout, balle au centre.",
+                  "translation": {
+                    "en": "All right, I was a bit harsh. One all, we’re even.",
+                    "de": "Na gut, ich war etwas grob. Eins zu eins, wir sind quitt."
+                  },
+                  "note": {
+                    "en": "The humour has worked: she makes peace herself.",
+                    "fr": "L’humour a fonctionné : c’est elle qui fait la paix.",
+                    "de": "Der Humor hat gewirkt: Sie schließt selbst Frieden."
+                  },
+                  "expressionIds": ["partout"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "graphiste",
+                  "text": "Marché conclu. Je vous offre un café ?",
+                  "translation": {
+                    "en": "It’s a deal. Can I buy you a coffee?",
+                    "de": "Abgemacht. Darf ich Ihnen einen Kaffee ausgeben?"
+                  },
+                  "note": {
+                    "en": "A friendly gesture shows that no grudge remains.",
+                    "fr": "Un geste aimable montre qu’il ne reste aucune rancune.",
+                    "de": "Eine freundliche Geste zeigt, dass kein Groll bleibt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "apercu",
+                  "answerExplanation": {
+                    "en": "S’apercevoir de quelque chose means to notice something; en stands for the thing noticed.",
+                    "fr": "S’apercevoir de quelque chose, c’est le remarquer ; en reprend la chose remarquée.",
+                    "de": "S’apercevoir de quelque chose heißt etwas bemerken; en steht für das Bemerkte."
+                  }
+                },
+                {
+                  "id": "memoires",
+                  "answerExplanation": {
+                    "en": "Mes mémoires, in the plural, are the book of one’s life.",
+                    "fr": "Mes mémoires, au pluriel, c’est le livre où l’on raconte sa vie.",
+                    "de": "Mes mémoires, im Plural, ist das Buch über das eigene Leben."
+                  }
+                },
+                {
+                  "id": "venant",
+                  "answerExplanation": {
+                    "en": "Venant de vous points to the person who made the remark.",
+                    "fr": "Venant de vous renvoie à l’auteur de la remarque.",
+                    "de": "Venant de vous verweist auf die Person, die die Bemerkung gemacht hat."
+                  }
+                },
+                {
+                  "id": "vu",
+                  "answerExplanation": {
+                    "en": "Et encore adds that the reality goes even further.",
+                    "fr": "Et encore ajoute que la réalité va encore plus loin.",
+                    "de": "Et encore fügt hinzu, dass die Wirklichkeit noch weiter geht."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "refait",
+                  "answerExplanation": {
+                    "en": "Se refaire here means to change one’s own nature.",
+                    "fr": "Se refaire signifie ici changer sa propre nature.",
+                    "de": "Se refaire bedeutet hier, sein eigenes Wesen zu ändern."
+                  }
+                },
+                {
+                  "id": "croyais",
+                  "answerExplanation": {
+                    "en": "The imperfect croyais marks a belief that has just collapsed.",
+                    "fr": "L’imparfait croyais marque une illusion qui vient de s’écrouler.",
+                    "de": "Das Imperfekt croyais zeigt eine Illusion, die gerade zerplatzt ist."
+                  }
+                },
+                {
+                  "id": "partout",
+                  "answerExplanation": {
+                    "en": "Un partout is a score: one point each.",
+                    "fr": "Un partout est un score : un point pour chacun.",
+                    "de": "Un partout ist ein Spielstand: ein Punkt für jeden."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "apercu",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Vous avez une énorme tache de café sur votre chemise."
+              },
+              "roleId": "graphiste",
+              "before": "",
+              "after": "Elle est pourtant si discrète !",
+              "choiceExpressionIds": ["croyais", "apercu", "partout", "venant"],
+              "answerExplanation": {
+                "en": "She states the obvious; he thanks her as if it were news.",
+                "fr": "Elle énonce une évidence ; il la remercie comme d’une nouvelle.",
+                "de": "Sie sagt etwas Offensichtliches; er dankt, als wäre es eine Neuigkeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "memoires",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Un bon conseil : relisez-vous avant d’envoyer vos messages."
+              },
+              "roleId": "graphiste",
+              "before": "",
+              "after": "Ce sera le chapitre sur l’orthographe.",
+              "choiceExpressionIds": ["memoires", "refait", "vu", "apercu"],
+              "answerExplanation": {
+                "en": "The chapter belongs to the imaginary memoirs.",
+                "fr": "Le chapitre fait partie des mémoires imaginaires.",
+                "de": "Das Kapitel gehört zu den erfundenen Memoiren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "venant",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Votre affiche est moins laide que la précédente."
+              },
+              "roleId": "graphiste",
+              "before": "",
+              "after": ", c’est presque une déclaration d’amour.",
+              "choiceExpressionIds": ["vu", "croyais", "refait", "venant"],
+              "answerExplanation": {
+                "en": "Venant de vous leads into c’est + an exaggerated compliment.",
+                "fr": "Venant de vous amène c’est + un compliment exagéré.",
+                "de": "Venant de vous leitet zu c’est + einem übertriebenen Kompliment über."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "vu",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Votre bureau est une véritable décharge !"
+              },
+              "roleId": "graphiste",
+              "before": "",
+              "after": "Attendez que j’ouvre le placard.",
+              "choiceExpressionIds": ["venant", "partout", "vu", "croyais"],
+              "answerExplanation": {
+                "en": "The cupboard promises something even worse.",
+                "fr": "Le placard promet encore pire.",
+                "de": "Der Schrank verspricht noch Schlimmeres."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "refait",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Vous avez encore oublié votre parapluie ! C’est la troisième fois cette semaine."
+              },
+              "roleId": "graphiste",
+              "before": "C’est vrai, j’ai toujours été distrait.",
+              "after": "",
+              "choiceExpressionIds": ["refait", "croyais", "partout", "venant"],
+              "answerExplanation": {
+                "en": "He admits a lifelong fault: that is his nature.",
+                "fr": "Il avoue un défaut de toujours : c’est sa nature.",
+                "de": "Er gibt eine lebenslange Schwäche zu: Das ist sein Wesen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "croyais",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Vous chantez faux, on vous entend depuis l’ascenseur."
+              },
+              "roleId": "graphiste",
+              "before": "",
+              "after": "avoir une carrière à l’Opéra devant moi !",
+              "choiceExpressionIds": ["memoires", "venant", "croyais", "refait"],
+              "answerExplanation": {
+                "en": "Croyais is followed by the infinitive avoir and a lost illusion.",
+                "fr": "Croyais est suivi de l’infinitif avoir et d’une illusion perdue.",
+                "de": "Auf croyais folgen der Infinitiv avoir und eine verlorene Illusion."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "partout",
+              "context": {
+                "roleId": "graphiste",
+                "text": "Vous critiquez ma cravate, moi votre parapluie : nous voilà à égalité."
+              },
+              "roleId": "commerciale",
+              "before": "D’accord, je siffle la fin du match.",
+              "after": "",
+              "choiceExpressionIds": ["vu", "partout", "venant", "croyais"],
+              "answerExplanation": {
+                "en": "Equality and the final whistle call for the football score.",
+                "fr": "L’égalité et le coup de sifflet appellent le score de football.",
+                "de": "Gleichstand und Abpfiff verlangen den Spielstand aus dem Fußball."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "apercu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "En retard, moi ? Merci," },
+                { "tokenId": "t2", "text": "je ne" },
+                { "tokenId": "t3", "text": "m’en" },
+                { "tokenId": "t4", "text": "étais" },
+                { "tokenId": "t5", "text": "pas" },
+                { "tokenId": "t6", "text": "aperçu." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "M’en stands before the auxiliary, pas between the auxiliary and the participle.",
+                "fr": "M’en se place avant l’auxiliaire, pas entre l’auxiliaire et le participe.",
+                "de": "M’en steht vor dem Hilfsverb, pas zwischen Hilfsverb und Partizip."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "memoires",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous avez raison," },
+                { "tokenId": "t2", "text": "je vais" },
+                { "tokenId": "t3", "text": "le" },
+                { "tokenId": "t4", "text": "noter" },
+                { "tokenId": "t5", "text": "pour mes" },
+                { "tokenId": "t6", "text": "mémoires dès ce soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The pronoun le stands right before the infinitive noter.",
+                "fr": "Le pronom le se place juste avant l’infinitif noter.",
+                "de": "Das Pronomen le steht direkt vor dem Infinitiv noter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "venant",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Venant de vous," },
+                { "tokenId": "t2", "text": "cette" },
+                { "tokenId": "t3", "text": "critique" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "flatte" },
+                { "tokenId": "t6", "text": "énormément." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Venant de vous describes the subject that follows: cette critique.",
+                "fr": "Venant de vous se rapporte au sujet qui suit : cette critique.",
+                "de": "Venant de vous bezieht sich auf das folgende Subjekt: cette critique."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "vu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et encore," },
+                { "tokenId": "t2", "text": "vous n’avez" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "tout" },
+                { "tokenId": "t5", "text": "vu :" },
+                { "tokenId": "t6", "text": "attendez" },
+                { "tokenId": "t7", "text": "la suite !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Tout, as an object pronoun, stands between pas and the participle vu.",
+                "fr": "Tout, pronom complément, se place entre pas et le participe vu.",
+                "de": "Tout steht als Objektpronomen zwischen pas und dem Partizip vu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "refait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À mon âge," },
+                { "tokenId": "t2", "text": "on" },
+                { "tokenId": "t3", "text": "ne" },
+                { "tokenId": "t4", "text": "se" },
+                { "tokenId": "t5", "text": "refait" },
+                { "tokenId": "t6", "text": "pas." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ne comes before the pronoun se, pas after the verb.",
+                "fr": "Ne précède le pronom se, pas suit le verbe.",
+                "de": "Ne steht vor dem Pronomen se, pas nach dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "croyais",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Moi" },
+                { "tokenId": "t2", "text": "qui" },
+                { "tokenId": "t3", "text": "croyais" },
+                { "tokenId": "t4", "text": "passer" },
+                { "tokenId": "t5", "text": "inaperçu" },
+                { "tokenId": "t6", "text": "avec ce chapeau !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Moi qui croyais opens the exclamation; the infinitive follows.",
+                "fr": "Moi qui croyais ouvre l’exclamation ; l’infinitif suit.",
+                "de": "Moi qui croyais eröffnet den Ausruf; dann folgt der Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "partout",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Un partout," },
+                { "tokenId": "t2", "text": "balle" },
+                { "tokenId": "t3", "text": "au" },
+                { "tokenId": "t4", "text": "centre" },
+                { "tokenId": "t5", "text": "et sans" },
+                { "tokenId": "t6", "text": "rancune !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the score, then the ball back in the centre; et sans rancune confirms the peace.",
+                "fr": "D’abord le score, puis la balle au centre ; et sans rancune confirme la paix.",
+                "de": "Erst der Spielstand, dann der Ball in der Mitte; et sans rancune bestätigt den Frieden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "apercu",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Monsieur Lemoine, vous avez perdu presque tous vos cheveux !"
+              },
+              "roleId": "graphiste",
+              "options": [
+                { "optionId": "o1", "text": "Moi qui croyais être en avance !" },
+                {
+                  "optionId": "o2",
+                  "text": "Merci, je ne m’en étais pas aperçu. Et moi qui cherchais mon peigne !"
+                },
+                { "optionId": "o3", "text": "Vous avez raison, je vais ranger mon bureau." },
+                { "optionId": "o4", "text": "Et encore, vous n’avez pas goûté mon gâteau !" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The comb continues the joke about his hair; the other replies talk about something else.",
+                "fr": "Le peigne prolonge la plaisanterie sur ses cheveux ; les autres réponses parlent d’autre chose.",
+                "de": "Der Kamm führt den Witz über seine Haare weiter; die anderen Antworten handeln von etwas anderem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "memoires",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Sachez qu’un vrai professionnel ne confond pas vitesse et précipitation."
+              },
+              "roleId": "graphiste",
+              "options": [
+                { "optionId": "o1", "text": "Moi qui croyais chanter juste !" },
+                { "optionId": "o2", "text": "Que voulez-vous, j’ai toujours été trop lent." },
+                { "optionId": "o3", "text": "Et encore, vous n’avez pas vu la cuisine !" },
+                {
+                  "optionId": "o4",
+                  "text": "Vous avez raison, je vais le noter pour mes mémoires, en lettres d’or."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She delivers a solemn maxim: he pretends to preserve it for posterity.",
+                "fr": "Elle énonce une maxime solennelle : il feint de la garder pour la postérité.",
+                "de": "Sie verkündet eine feierliche Weisheit: Er tut so, als bewahre er sie für die Nachwelt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "venant",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Votre présentation était presque supportable."
+              },
+              "roleId": "graphiste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Venant de vous, « presque supportable », c’est une ovation."
+                },
+                { "optionId": "o2", "text": "Moi qui croyais arriver à l’heure !" },
+                {
+                  "optionId": "o3",
+                  "text": "Merci, je ne savais pas que ma voiture était mal garée."
+                },
+                { "optionId": "o4", "text": "Que voulez-vous, je n’ai jamais eu la main verte." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He repeats her faint praise and turns it into an ovation.",
+                "fr": "Il reprend son éloge tiède et le change en ovation.",
+                "de": "Er greift ihr laues Lob auf und macht daraus eine Ovation."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "vu",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Votre gâteau est complètement brûlé !"
+              },
+              "roleId": "graphiste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Venant de vous, cet éloge de ma ponctualité me touche."
+                },
+                { "optionId": "o2", "text": "Que voulez-vous, je chante sous la douche." },
+                {
+                  "optionId": "o3",
+                  "text": "Et encore, vous n’avez pas tout vu : le dessous est pire."
+                },
+                { "optionId": "o4", "text": "Moi qui croyais avoir trouvé une place de parking !" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He goes one better: the underside of the cake is even worse.",
+                "fr": "Il renchérit : le dessous du gâteau est encore pire.",
+                "de": "Er setzt noch eins drauf: Die Unterseite des Kuchens ist noch schlimmer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "refait",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Vous parlez toujours aussi fort au téléphone !"
+              },
+              "roleId": "graphiste",
+              "options": [
+                { "optionId": "o1", "text": "Moi qui croyais avoir bien garé la voiture !" },
+                {
+                  "optionId": "o2",
+                  "text": "Que voulez-vous, on ne se refait pas : mon père était crieur de journaux."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Et encore, vous n’avez pas vu l’état de mon jardin !"
+                },
+                { "optionId": "o4", "text": "Merci, je ne savais pas que ma chemise était tachée." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He presents his loud voice as a family trait he cannot change.",
+                "fr": "Il présente sa voix forte comme un trait de famille qu’il ne peut changer.",
+                "de": "Er stellt seine laute Stimme als unabänderliches Familienerbe dar."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "croyais",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Votre moustache vous vieillit de dix ans."
+              },
+              "roleId": "graphiste",
+              "options": [
+                { "optionId": "o1", "text": "Vous avez raison, je parlerai moins fort." },
+                { "optionId": "o2", "text": "Que voulez-vous, je n’ai jamais su cuisiner." },
+                { "optionId": "o3", "text": "Et encore, vous n’avez pas lu mes poèmes !" },
+                { "optionId": "o4", "text": "Moi qui croyais ressembler à un jeune premier !" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Un jeune premier is a young romantic lead: the opposite of what she sees.",
+                "fr": "Un jeune premier joue les jeunes amoureux : le contraire de ce qu’elle voit.",
+                "de": "Un jeune premier ist ein jugendlicher Liebhaber auf der Bühne: das Gegenteil von dem, was sie sieht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "partout",
+              "context": {
+                "roleId": "graphiste",
+                "text": "Vous vous êtes moquée de ma cravate, et moi de votre chapeau."
+              },
+              "roleId": "commerciale",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Alors, un partout, balle au centre. On va déjeuner ?"
+                },
+                { "optionId": "o2", "text": "Merci, je vais prendre le prochain train." },
+                { "optionId": "o3", "text": "Et encore, vous n’avez pas goûté ma soupe !" },
+                { "optionId": "o4", "text": "Moi qui croyais avoir réservé une table !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Each has teased the other once: the score is level.",
+                "fr": "Chacun s’est moqué une fois de l’autre : le score est nul.",
+                "de": "Jeder hat den anderen einmal geneckt: Es steht unentschieden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "apercu",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Vos deux chaussettes ne sont pas de la même couleur."
+              },
+              "roleId": "graphiste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Merci, je" },
+                { "tokenId": "t2", "text": "ne m’en" },
+                { "tokenId": "t3", "text": "étais" },
+                { "tokenId": "t4", "text": "pas" },
+                { "tokenId": "t5", "text": "aperçu ce matin." },
+                { "tokenId": "t6", "text": "avais" },
+                { "tokenId": "t7", "text": "ne m’y" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "S’apercevoir de takes en, not y, and the auxiliary être, not avoir.",
+                "fr": "S’apercevoir de demande en, pas y, et l’auxiliaire être, pas avoir.",
+                "de": "S’apercevoir de verlangt en, nicht y, und das Hilfsverb être, nicht avoir."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "memoires",
+              "context": {
+                "roleId": "commerciale",
+                "text": "À votre place, j’éviterais de prendre la parole en public."
+              },
+              "roleId": "graphiste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous avez raison, je" },
+                { "tokenId": "t2", "text": "vais" },
+                { "tokenId": "t3", "text": "le" },
+                { "tokenId": "t4", "text": "noter" },
+                { "tokenId": "t5", "text": "pour mes" },
+                { "tokenId": "t6", "text": "mémoires, chapitre deux." },
+                { "tokenId": "t7", "text": "lui" },
+                { "tokenId": "t8", "text": "noté" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Noter takes a direct object (le, not lui), and vais is followed by the infinitive.",
+                "fr": "Noter prend un complément direct (le, pas lui), et vais est suivi de l’infinitif.",
+                "de": "Noter hat ein direktes Objekt (le, nicht lui), und auf vais folgt der Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "vu",
+              "context": {
+                "roleId": "commerciale",
+                "text": "Votre rapport contient au moins douze fautes !"
+              },
+              "roleId": "graphiste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Et encore, vous" },
+                { "tokenId": "t2", "text": "n’avez" },
+                { "tokenId": "t3", "text": "pas tout" },
+                { "tokenId": "t4", "text": "vu :" },
+                { "tokenId": "t5", "text": "regardez la page dix !" },
+                { "tokenId": "t6", "text": "n’êtes" },
+                { "tokenId": "t7", "text": "voir :" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Voir forms its passé composé with avoir and the participle vu.",
+                "fr": "Voir forme son passé composé avec avoir et le participe vu.",
+                "de": "Voir bildet das passé composé mit avoir und dem Partizip vu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "partout",
+              "context": {
+                "roleId": "graphiste",
+                "text": "Vous raillez mon accent, je raille le vôtre : nous sommes quittes."
+              },
+              "roleId": "commerciale",
+              "tokens": [
+                { "tokenId": "t1", "text": "Un" },
+                { "tokenId": "t2", "text": "partout," },
+                { "tokenId": "t3", "text": "balle" },
+                { "tokenId": "t4", "text": "au" },
+                { "tokenId": "t5", "text": "centre, cher collègue !" },
+                { "tokenId": "t6", "text": "à la" },
+                { "tokenId": "t7", "text": "partie," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The score is un partout; centre is masculine, hence au. Partie is feminine and cannot follow un.",
+                "fr": "Le score se dit un partout ; centre est masculin, d’où au. Partie est féminin et ne peut suivre un.",
+                "de": "Der Spielstand heißt un partout; centre ist maskulin, daher au. Partie ist feminin und kann nicht auf un folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "commerciale",
+                  "before": "Quelle soirée, Monsieur Lemoine ! Vous dansez avec la grâce d’une armoire.",
+                  "translation": {
+                    "en": "What a party, Mr Lemoine! You dance with the grace of a wardrobe.",
+                    "de": "Was für ein Fest, Herr Lemoine! Sie tanzen mit der Anmut eines Kleiderschranks."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "graphiste",
+                  "before": "",
+                  "translation": {
+                    "en": "And here I was thinking I had rhythm in my blood!",
+                    "de": "Und ich dachte, ich hätte den Rhythmus im Blut!"
+                  },
+                  "gap": {
+                    "gapId": "gap-croyais",
+                    "expressionId": "croyais",
+                    "accepted": {
+                      "answers": [
+                        "Moi qui croyais",
+                        "Et moi qui croyais",
+                        "Moi qui pensais",
+                        "Et moi qui pensais",
+                        "Dire que je croyais",
+                        "Dire que je pensais",
+                        "Et dire que je croyais",
+                        "Et dire que je pensais"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Feigned disappointment: Moi qui croyais + infinitive.",
+                      "fr": "Fausse déception : Moi qui croyais + infinitif.",
+                      "de": "Gespielte Enttäuschung: Moi qui croyais + Infinitiv."
+                    }
+                  },
+                  "after": "avoir le rythme dans la peau !"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "commerciale",
+                  "before": "Disons que vous êtes un peu moins raide que l’année dernière.",
+                  "translation": {
+                    "en": "Let’s say you’re a little less stiff than last year.",
+                    "de": "Sagen wir, Sie sind etwas weniger steif als letztes Jahr."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "graphiste",
+                  "before": "",
+                  "translation": {
+                    "en": "Coming from you, that’s almost a medal.",
+                    "de": "Aus Ihrem Mund ist das fast eine Medaille."
+                  },
+                  "gap": {
+                    "gapId": "gap-venant",
+                    "expressionId": "venant",
+                    "accepted": {
+                      "answers": [
+                        "Venant de vous",
+                        "De votre part",
+                        "Dans votre bouche",
+                        "Dit par vous",
+                        "De vous"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Venant de vous turns the faint praise into an honour.",
+                      "fr": "Venant de vous change l’éloge tiède en honneur.",
+                      "de": "Venant de vous macht aus dem lauen Lob eine Ehre."
+                    }
+                  },
+                  "after": ", c’est presque une médaille."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "commerciale",
+                  "before": "Et vous avez encore renversé votre verre sur le buffet !",
+                  "translation": {
+                    "en": "And you’ve knocked your glass over on the buffet again!",
+                    "de": "Und Sie haben schon wieder Ihr Glas auf dem Büfett umgestoßen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "graphiste",
+                  "before": "J’étais déjà maladroit à l’école.",
+                  "translation": {
+                    "en": "I was already clumsy at school. I am what I am.",
+                    "de": "Ich war schon in der Schule ungeschickt. So bin ich nun mal."
+                  },
+                  "gap": {
+                    "gapId": "gap-refait",
+                    "expressionId": "refait",
+                    "accepted": {
+                      "answers": [
+                        "On ne se refait pas",
+                        "On ne se refait plus",
+                        "On ne se refait jamais",
+                        "On se refait pas"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He admits his fault with good humour: On ne se refait pas.",
+                      "fr": "Il avoue son défaut avec bonne humeur : On ne se refait pas.",
+                      "de": "Er gibt seine Schwäche gut gelaunt zu: On ne se refait pas."
+                    }
+                  },
+                  "after": ". (on, se refaire)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "commerciale",
+                  "before": "Remarquez, moi, j’ai marché sur la robe de la directrice.",
+                  "translation": {
+                    "en": "Mind you, I stepped on the director’s dress.",
+                    "de": "Allerdings bin ich der Direktorin aufs Kleid getreten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "graphiste",
+                  "before": "Alors là, je m’incline : vous dansez aussi mal que moi !",
+                  "translation": {
+                    "en": "Well, I take my hat off to you: you dance as badly as I do!",
+                    "de": "Also da ziehe ich den Hut: Sie tanzen genauso schlecht wie ich!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "commerciale",
+                  "before": "Nous voilà donc à égalité.",
+                  "translation": {
+                    "en": "So the score is level. One all, we’re even!",
+                    "de": "Es steht also unentschieden. Eins zu eins, wir sind quitt!"
+                  },
+                  "gap": {
+                    "gapId": "gap-partout",
+                    "expressionId": "partout",
+                    "accepted": {
+                      "answers": [
+                        "Un partout, balle au centre",
+                        "1 partout, balle au centre",
+                        "Un partout et balle au centre",
+                        "Un à un, balle au centre",
+                        "Un but partout, balle au centre"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The football score ends the contest: Un partout, balle au centre.",
+                      "fr": "Le score de football met fin à la joute : Un partout, balle au centre.",
+                      "de": "Der Spielstand beendet das Duell: Un partout, balle au centre."
+                    }
+                  },
+                  "after": "! (balle)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "graphiste",
+                  "before": "Marché conclu. On retourne sur la piste ?",
+                  "translation": {
+                    "en": "It’s a deal. Shall we go back to the dance floor?",
+                    "de": "Abgemacht. Gehen wir zurück auf die Tanzfläche?"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

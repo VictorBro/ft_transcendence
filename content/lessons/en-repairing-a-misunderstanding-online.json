@@ -1,0 +1,1639 @@
+{
+  "schemaVersion": 2,
+  "id": "en-repairing-a-misunderstanding-online",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Sorry, that came out wrong: repairing a misunderstanding online",
+  "objective": {
+    "en": "Put things right when a message or a post came across the wrong way: apologise, explain what you meant and accept an explanation.",
+    "fr": "Rattraper un message ou une publication mal compris : t’excuser, expliquer ce que tu voulais dire et accepter une explication.",
+    "de": "Eine falsch verstandene Nachricht oder einen Post richtigstellen: dich entschuldigen, erklären, was du gemeint hast, und eine Erklärung annehmen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:31:05.028Z",
+    "inputHashes": {
+      "outline": "b436b2c2b3bcef6ce57535e6b46a93eb1effba751853b2408fa4ebfda6403011",
+      "brief": "c5ea201dfab47fb056725b1b495a98aad7718a285226d80c763cc4f16aaeca6f"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["tone", "wording", "blunt", "sarcastic", "misread"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "came-out-wrong",
+                "what-i-meant",
+                "not-criticism",
+                "clears-up",
+                "came-across",
+                "wires-crossed",
+                "no-offence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "amy",
+                  "text": "Hi Josh. Can I ask you about the comment you left under my post?",
+                  "translation": {
+                    "fr": "Salut Josh. Je peux te poser une question sur le commentaire que tu as laissé sous ma publication ?",
+                    "de": "Hi Josh. Kann ich dich etwas zu dem Kommentar fragen, den du unter meinem Post hinterlassen hast?"
+                  },
+                  "note": {
+                    "en": "She raises the problem calmly, with a question.",
+                    "fr": "Elle aborde le problème calmement, par une question.",
+                    "de": "Sie spricht das Problem ruhig an, mit einer Frage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "josh",
+                  "text": "Of course. Is something wrong?",
+                  "translation": {
+                    "fr": "Bien sûr. Quelque chose ne va pas ?",
+                    "de": "Natürlich. Stimmt etwas nicht?"
+                  },
+                  "note": {
+                    "en": "Josh has no idea that he upset her.",
+                    "fr": "Josh ne sait pas du tout qu’il l’a blessée.",
+                    "de": "Josh ahnt nicht, dass er sie verletzt hat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "amy",
+                  "text": "You wrote “Brave choice!” about my new haircut. It came across as sarcastic.",
+                  "translation": {
+                    "fr": "Tu as écrit « Choix courageux ! » à propos de ma nouvelle coupe. Ça donnait l’impression d’être sarcastique.",
+                    "de": "Du hast „Mutige Entscheidung!“ zu meinem neuen Haarschnitt geschrieben. Es wirkte sarkastisch."
+                  },
+                  "note": {
+                    "en": "It came across as … describes the effect without accusing him of meaning it.",
+                    "fr": "It came across as … décrit l’effet produit sans accuser Josh de l’avoir voulu.",
+                    "de": "It came across as … beschreibt die Wirkung, ohne ihm Absicht vorzuwerfen."
+                  },
+                  "expressionIds": ["came-across"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "josh",
+                  "text": "Oh no! Sorry, that came out wrong.",
+                  "translation": {
+                    "fr": "Oh non ! Désolé, je me suis mal exprimé.",
+                    "de": "Oh nein! Entschuldigung, das habe ich falsch ausgedrückt."
+                  },
+                  "note": {
+                    "en": "A quick apology for the words, before the explanation.",
+                    "fr": "Une excuse rapide pour les mots choisis, avant l’explication.",
+                    "de": "Eine schnelle Entschuldigung für die Worte, noch vor der Erklärung."
+                  },
+                  "expressionIds": ["came-out-wrong"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "amy",
+                  "text": "So you don’t think it looks awful?",
+                  "translation": {
+                    "fr": "Alors tu ne trouves pas ça affreux ?",
+                    "de": "Du findest also nicht, dass es schrecklich aussieht?"
+                  },
+                  "note": {
+                    "en": "So … checks what the other person really thinks.",
+                    "fr": "So … sert à vérifier ce que l’autre pense vraiment.",
+                    "de": "Mit So … prüft sie, was er wirklich denkt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "josh",
+                  "text": "Not at all! What I meant was that I’d never dare to go that short myself.",
+                  "translation": {
+                    "fr": "Pas du tout ! Ce que je voulais dire, c’est que moi, je n’oserais jamais me couper les cheveux aussi court.",
+                    "de": "Überhaupt nicht! Was ich meinte, war, dass ich mich selbst nie trauen würde, meine Haare so kurz zu tragen."
+                  },
+                  "note": {
+                    "en": "What I meant was that … gives the intended meaning.",
+                    "fr": "What I meant was that … donne le sens voulu.",
+                    "de": "What I meant was that … nennt die gemeinte Bedeutung."
+                  },
+                  "expressionIds": ["what-i-meant"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "amy",
+                  "text": "Ah. And “It’ll grow back”? That sounded pretty blunt.",
+                  "translation": {
+                    "fr": "Ah. Et « Ça repoussera » ? C’était plutôt brusque.",
+                    "de": "Ah. Und „Das wächst wieder“? Das klang ziemlich schroff."
+                  },
+                  "note": {
+                    "en": "Pretty blunt means rather blunt; pretty is informal here.",
+                    "fr": "Pretty blunt veut dire « plutôt brusque » ; pretty est ici informel.",
+                    "de": "Pretty blunt heißt „ziemlich schroff“; pretty ist hier informell."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "josh",
+                  "text": "Hang on, I wrote that under Ben’s photo, not yours. I think we’ve got our wires crossed.",
+                  "translation": {
+                    "fr": "Attends, j’ai écrit ça sous la photo de Ben, pas sous la tienne. Je crois qu’on s’est mal compris.",
+                    "de": "Moment, das habe ich unter Bens Foto geschrieben, nicht unter deins. Ich glaube, wir haben uns missverstanden."
+                  },
+                  "note": {
+                    "en": "The idiom points to a mix-up and blames nobody.",
+                    "fr": "L’expression signale un malentendu sans accuser personne.",
+                    "de": "Die Redewendung weist auf ein Missverständnis hin und beschuldigt niemanden."
+                  },
+                  "expressionIds": ["wires-crossed"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "amy",
+                  "text": "Oh, you’re right! I misread the thread.",
+                  "translation": {
+                    "fr": "Ah, tu as raison ! J’ai mal lu le fil de discussion.",
+                    "de": "Oh, du hast recht! Ich habe den Thread falsch gelesen."
+                  },
+                  "note": {
+                    "en": "Misread is a past form here, pronounced like red at the end.",
+                    "fr": "Misread est ici au passé ; la fin se prononce comme red.",
+                    "de": "Misread steht hier in der Vergangenheit; das Ende spricht man wie red."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "josh",
+                  "text": "Even so, my wording was clumsy. I didn’t mean it as a criticism.",
+                  "translation": {
+                    "fr": "Quand même, ma formulation était maladroite. Ce n’était pas une critique de ma part.",
+                    "de": "Trotzdem war meine Formulierung ungeschickt. Ich habe es nicht als Kritik gemeint."
+                  },
+                  "note": {
+                    "en": "He admits his part and reassures her.",
+                    "fr": "Il reconnaît sa part de responsabilité et la rassure.",
+                    "de": "Er gibt seinen Anteil zu und beruhigt sie."
+                  },
+                  "expressionIds": ["not-criticism"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "amy",
+                  "text": "No offence taken. It’s hard to judge someone’s tone online.",
+                  "translation": {
+                    "fr": "Il n’y a pas de mal. C’est difficile de juger le ton de quelqu’un en ligne.",
+                    "de": "Schon gut, ich bin nicht beleidigt. Online ist es schwer, den Ton von jemandem einzuschätzen."
+                  },
+                  "note": {
+                    "en": "No offence taken accepts the apology.",
+                    "fr": "No offence taken accepte les excuses.",
+                    "de": "No offence taken nimmt die Entschuldigung an."
+                  },
+                  "expressionIds": ["no-offence"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "josh",
+                  "text": "True. I’ll add a smiley next time! Hope that clears things up.",
+                  "translation": {
+                    "fr": "C’est vrai. J’ajouterai un smiley la prochaine fois ! J’espère que c’est plus clair maintenant.",
+                    "de": "Stimmt. Nächstes Mal füge ich einen Smiley hinzu! Ich hoffe, das klärt die Sache."
+                  },
+                  "note": {
+                    "en": "Hope … is short for I hope … in an informal message.",
+                    "fr": "Hope … est la forme courte de I hope … dans un message informel.",
+                    "de": "Hope … ist in einer informellen Nachricht die Kurzform von I hope …"
+                  },
+                  "expressionIds": ["clears-up"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "amy",
+                  "text": "It does. Thanks for explaining.",
+                  "translation": {
+                    "fr": "Oui, tout à fait. Merci pour l’explication.",
+                    "de": "Ja, das tut es. Danke für die Erklärung."
+                  },
+                  "note": {
+                    "en": "It does answers clears: yes, it clears things up.",
+                    "fr": "It does reprend clears : oui, c’est plus clair.",
+                    "de": "It does greift clears auf: Ja, das klärt die Sache."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "came-out-wrong",
+                  "answerExplanation": {
+                    "en": "You apologise because your words sounded worse than you intended.",
+                    "fr": "Tu t’excuses parce que tes mots ont eu l’air pires que prévu.",
+                    "de": "Du entschuldigst dich, weil deine Worte schlimmer klangen als beabsichtigt."
+                  }
+                },
+                {
+                  "id": "what-i-meant",
+                  "answerExplanation": {
+                    "en": "It introduces a clearer version of what you said.",
+                    "fr": "L’expression introduit une version plus claire de ce que tu as dit.",
+                    "de": "Der Ausdruck leitet eine klarere Version deiner Aussage ein."
+                  }
+                },
+                {
+                  "id": "not-criticism",
+                  "answerExplanation": {
+                    "en": "Mean something as + noun: here you say it was not a criticism.",
+                    "fr": "Mean something as + nom : ici, tu dis que ce n’était pas une critique.",
+                    "de": "Mean something as + Nomen: Hier sagst du, dass es keine Kritik war."
+                  }
+                },
+                {
+                  "id": "clears-up",
+                  "answerExplanation": {
+                    "en": "Clear things up means to remove the confusion.",
+                    "fr": "Clear things up veut dire dissiper la confusion.",
+                    "de": "Clear things up heißt, die Unklarheit zu beseitigen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "came-across",
+                  "answerExplanation": {
+                    "en": "Come across as + adjective or noun: give a certain impression.",
+                    "fr": "Come across as + adjectif ou nom : donner une certaine impression.",
+                    "de": "Come across as + Adjektiv oder Nomen: einen bestimmten Eindruck machen."
+                  }
+                },
+                {
+                  "id": "wires-crossed",
+                  "answerExplanation": {
+                    "en": "Like crossed telephone wires: each person understood something different.",
+                    "fr": "Comme des fils de téléphone croisés : chacun a compris autre chose.",
+                    "de": "Wie gekreuzte Telefondrähte: Jeder hat etwas anderes verstanden."
+                  }
+                },
+                {
+                  "id": "no-offence",
+                  "answerExplanation": {
+                    "en": "Take offence means to feel insulted; here nobody does.",
+                    "fr": "Take offence veut dire se vexer ; ici, personne ne se vexe.",
+                    "de": "Take offence heißt, beleidigt zu sein; hier ist es niemand."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "tone",
+                  "answerExplanation": {
+                    "en": "The attitude or feeling that a voice or a text conveys.",
+                    "fr": "L’attitude ou le sentiment qu’une voix ou un texte transmet.",
+                    "de": "Die Haltung oder das Gefühl, das eine Stimme oder ein Text vermittelt."
+                  }
+                },
+                {
+                  "id": "wording",
+                  "answerExplanation": {
+                    "en": "From word: the words chosen to say something.",
+                    "fr": "Vient de word : les mots choisis pour dire quelque chose.",
+                    "de": "Von word: die Worte, die man wählt, um etwas zu sagen."
+                  }
+                },
+                {
+                  "id": "blunt",
+                  "answerExplanation": {
+                    "en": "Very direct, without trying to be polite.",
+                    "fr": "Très direct, sans chercher à être poli.",
+                    "de": "Sehr direkt, ohne sich um Höflichkeit zu bemühen."
+                  }
+                },
+                {
+                  "id": "sarcastic",
+                  "answerExplanation": {
+                    "en": "Saying the opposite of what you mean in order to mock.",
+                    "fr": "Qui dit le contraire de ce qu’il pense pour se moquer.",
+                    "de": "Wenn man das Gegenteil von dem sagt, was man meint, um zu spotten."
+                  }
+                },
+                {
+                  "id": "misread",
+                  "answerExplanation": {
+                    "en": "Mis- means wrongly: to misread is to read or understand wrongly.",
+                    "fr": "Mis- veut dire « mal » : misread, c’est lire ou comprendre de travers.",
+                    "de": "Mis- bedeutet „falsch“: misread heißt falsch lesen oder verstehen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-page-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-1",
+              "expressionId": "came-out-wrong",
+              "context": {
+                "roleId": "amy",
+                "text": "“You look well fed in that photo”? Seriously, Josh?"
+              },
+              "roleId": "josh",
+              "before": "",
+              "after": "You look happy and healthy, honestly!",
+              "choiceExpressionIds": ["no-offence", "came-out-wrong", "came-across", "clears-up"],
+              "answerExplanation": {
+                "en": "Josh’s words sounded rude, so he apologises first and then corrects himself.",
+                "fr": "Les mots de Josh semblaient impolis : il s’excuse d’abord, puis se corrige.",
+                "de": "Joshs Worte klangen unhöflich: Er entschuldigt sich zuerst und korrigiert sich dann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-2",
+              "expressionId": "what-i-meant",
+              "context": {
+                "roleId": "amy",
+                "text": "You said my article was “surprisingly good”. Why surprisingly?"
+              },
+              "roleId": "josh",
+              "before": "",
+              "after": "that I don’t usually enjoy articles about politics.",
+              "choiceExpressionIds": ["what-i-meant", "came-across", "no-offence", "wires-crossed"],
+              "answerExplanation": {
+                "en": "She asks for an explanation; What I meant was + that introduces it.",
+                "fr": "Elle demande une explication ; What I meant was + that l’introduit.",
+                "de": "Sie bittet um eine Erklärung; What I meant was + that leitet sie ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-3",
+              "expressionId": "not-criticism",
+              "context": { "roleId": "amy", "text": "So you think my video is far too long?" },
+              "roleId": "josh",
+              "before": "Please don’t be upset!",
+              "after": "It was just a suggestion.",
+              "choiceExpressionIds": ["what-i-meant", "no-offence", "came-across", "not-criticism"],
+              "answerExplanation": {
+                "en": "Amy feels criticised, so Josh says that this was not his intention.",
+                "fr": "Amy se sent critiquée : Josh dit que ce n’était pas son intention.",
+                "de": "Amy fühlt sich kritisiert, also sagt Josh, dass das nicht seine Absicht war."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-4",
+              "expressionId": "clears-up",
+              "context": {
+                "roleId": "amy",
+                "text": "So the joke was about your own cooking, not mine?"
+              },
+              "roleId": "josh",
+              "before": "Exactly, I was laughing at my own burnt lasagne.",
+              "after": "",
+              "choiceExpressionIds": ["came-across", "no-offence", "clears-up", "what-i-meant"],
+              "answerExplanation": {
+                "en": "Josh has just explained; this phrase closes the explanation.",
+                "fr": "Josh vient de s’expliquer ; cette phrase conclut l’explication.",
+                "de": "Josh hat es gerade erklärt; dieser Satz schließt die Erklärung ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-5",
+              "expressionId": "came-across",
+              "context": {
+                "roleId": "josh",
+                "text": "Was there something wrong with my last message?"
+              },
+              "roleId": "amy",
+              "before": "Well, yes.",
+              "after": "rather cold, to be honest.",
+              "choiceExpressionIds": ["wires-crossed", "came-across", "clears-up", "no-offence"],
+              "answerExplanation": {
+                "en": "Amy describes the impression: It came across as + adjective.",
+                "fr": "Amy décrit l’impression produite : It came across as + adjectif.",
+                "de": "Amy beschreibt den Eindruck: It came across as + Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-6",
+              "expressionId": "wires-crossed",
+              "context": {
+                "roleId": "amy",
+                "text": "Why are you cancelling Saturday? I’ve already bought the tickets!"
+              },
+              "roleId": "josh",
+              "before": "",
+              "after": "I’m only cancelling Sunday lunch.",
+              "choiceExpressionIds": [
+                "wires-crossed",
+                "not-criticism",
+                "no-offence",
+                "came-across"
+              ],
+              "answerExplanation": {
+                "en": "They are talking about two different days: a mix-up.",
+                "fr": "Ils parlent de deux jours différents : c’est un malentendu.",
+                "de": "Sie sprechen von zwei verschiedenen Tagen: ein Missverständnis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-7",
+              "expressionId": "no-offence",
+              "context": {
+                "roleId": "josh",
+                "text": "I’m really sorry about that silly joke in the group chat."
+              },
+              "roleId": "amy",
+              "before": "",
+              "after": "I knew you were only teasing.",
+              "choiceExpressionIds": [
+                "not-criticism",
+                "came-across",
+                "no-offence",
+                "came-out-wrong"
+              ],
+              "answerExplanation": {
+                "en": "Josh apologises, and Amy says she is not hurt.",
+                "fr": "Josh s’excuse et Amy dit qu’elle n’est pas vexée.",
+                "de": "Josh entschuldigt sich, und Amy sagt, dass sie nicht beleidigt ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "came-out-wrong",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry," },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "came out" },
+                { "tokenId": "t4", "text": "wrong" },
+                { "tokenId": "t5", "text": "in my" },
+                { "tokenId": "t6", "text": "last message." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Wrong comes straight after came out; the place comes last.",
+                "fr": "Wrong suit directement came out ; le lieu vient à la fin.",
+                "de": "Wrong steht direkt nach came out; die Ortsangabe kommt zuletzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "what-i-meant",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "meant" },
+                { "tokenId": "t4", "text": "was that" },
+                { "tokenId": "t5", "text": "the photo" },
+                { "tokenId": "t6", "text": "looked" },
+                { "tokenId": "t7", "text": "very professional." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "What I meant is the subject, so there is no question word order: What I meant was that …",
+                "fr": "What I meant est le sujet, donc pas d’inversion : What I meant was that …",
+                "de": "What I meant ist das Subjekt, also keine Wortstellung wie in einer Frage: What I meant was that …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "not-criticism",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "didn’t" },
+                { "tokenId": "t3", "text": "mean" },
+                { "tokenId": "t4", "text": "it" },
+                { "tokenId": "t5", "text": "as a criticism" },
+                { "tokenId": "t6", "text": "of your work." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The pattern is mean + it + as + noun.",
+                "fr": "La structure est mean + it + as + nom.",
+                "de": "Das Muster ist mean + it + as + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "clears-up",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Hope" },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "clears" },
+                { "tokenId": "t4", "text": "things up" },
+                { "tokenId": "t5", "text": "for everyone" },
+                { "tokenId": "t6", "text": "in the group." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "That is the subject of clears; I is left out before Hope.",
+                "fr": "That est le sujet de clears ; I est omis devant Hope.",
+                "de": "That ist das Subjekt von clears; I fällt vor Hope weg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "came-across",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It" },
+                { "tokenId": "t2", "text": "came" },
+                { "tokenId": "t3", "text": "across" },
+                { "tokenId": "t4", "text": "as" },
+                { "tokenId": "t5", "text": "rude," },
+                { "tokenId": "t6", "text": "but I know" },
+                { "tokenId": "t7", "text": "you were joking." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Came across as stays together, followed by the adjective.",
+                "fr": "Came across as reste groupé, suivi de l’adjectif.",
+                "de": "Came across as bleibt zusammen, danach folgt das Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "wires-crossed",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "think" },
+                { "tokenId": "t3", "text": "we’ve got" },
+                { "tokenId": "t4", "text": "our" },
+                { "tokenId": "t5", "text": "wires" },
+                { "tokenId": "t6", "text": "crossed" },
+                { "tokenId": "t7", "text": "about the date." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Crossed comes after our wires; about introduces the topic.",
+                "fr": "Crossed vient après our wires ; about introduit le sujet.",
+                "de": "Crossed steht nach our wires; about nennt das Thema."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "no-offence",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "No" },
+                { "tokenId": "t2", "text": "offence" },
+                { "tokenId": "t3", "text": "taken," },
+                { "tokenId": "t4", "text": "so please" },
+                { "tokenId": "t5", "text": "don’t" },
+                { "tokenId": "t6", "text": "worry" },
+                { "tokenId": "t7", "text": "about it." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "No offence taken is a fixed phrase; the reassurance follows.",
+                "fr": "No offence taken est une formule figée ; la phrase rassurante suit.",
+                "de": "No offence taken ist eine feste Wendung; danach folgt die Beruhigung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "came-out-wrong",
+              "context": {
+                "roleId": "amy",
+                "text": "Did you really just say my cake looks “interesting”?"
+              },
+              "roleId": "josh",
+              "options": [
+                { "optionId": "o1", "text": "No offence taken. I’m not upset." },
+                { "optionId": "o2", "text": "Sorry, that came out wrong. It looks delicious!" },
+                { "optionId": "o3", "text": "It came across as a bit rude, Amy." },
+                { "optionId": "o4", "text": "Yes, your message was far too blunt." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Josh is the one who chose the wrong words, so he apologises.",
+                "fr": "C’est Josh qui a mal choisi ses mots, donc il s’excuse.",
+                "de": "Josh hat die falschen Worte gewählt, also entschuldigt er sich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "what-i-meant",
+              "context": {
+                "roleId": "amy",
+                "text": "What did you mean by “at last” under my graduation photo?"
+              },
+              "roleId": "josh",
+              "options": [
+                { "optionId": "o1", "text": "Yes, your comment came across as sarcastic." },
+                { "optionId": "o2", "text": "Don’t worry, I know you were only joking." },
+                { "optionId": "o3", "text": "No offence taken, Amy." },
+                {
+                  "optionId": "o4",
+                  "text": "What I meant was that you’d waited ages for this day."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks what he meant, and he explains it.",
+                "fr": "Elle demande ce qu’il voulait dire, et il l’explique.",
+                "de": "Sie fragt, was er gemeint hat, und er erklärt es."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "not-criticism",
+              "context": {
+                "roleId": "amy",
+                "text": "Your comment about my essay really upset me."
+              },
+              "roleId": "josh",
+              "options": [
+                { "optionId": "o1", "text": "I’m so sorry. I didn’t mean it as a criticism." },
+                { "optionId": "o2", "text": "No offence taken. Let’s forget about it." },
+                { "optionId": "o3", "text": "Thanks, that clears things up for me." },
+                { "optionId": "o4", "text": "It’s all right, I’m not offended." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Amy is upset, so Josh apologises and says what he did not intend.",
+                "fr": "Amy est blessée : Josh s’excuse et dit ce qu’il ne voulait pas faire.",
+                "de": "Amy ist verletzt, also entschuldigt sich Josh und sagt, was er nicht beabsichtigt hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "clears-up",
+              "context": {
+                "roleId": "amy",
+                "text": "So you weren’t talking about me in that post?"
+              },
+              "roleId": "josh",
+              "options": [
+                { "optionId": "o1", "text": "No, and I accept your apology." },
+                { "optionId": "o2", "text": "No offence taken, I know you were joking." },
+                {
+                  "optionId": "o3",
+                  "text": "No, it was about my boss. Hope that clears things up."
+                },
+                { "optionId": "o4", "text": "Don’t worry, your post didn’t upset me." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He answers her question and closes the explanation.",
+                "fr": "Il répond à sa question et conclut l’explication.",
+                "de": "Er beantwortet ihre Frage und schließt die Erklärung ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "came-across",
+              "context": { "roleId": "josh", "text": "How did my message sound to you?" },
+              "roleId": "amy",
+              "options": [
+                { "optionId": "o1", "text": "What I meant was that I was tired." },
+                { "optionId": "o2", "text": "It came across as a bit impatient, actually." },
+                { "optionId": "o3", "text": "Sorry, I’ll word it better next time." },
+                { "optionId": "o4", "text": "I sent it yesterday evening." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about the impression his message gave; came across as describes it.",
+                "fr": "Il demande quelle impression son message a donnée ; came across as la décrit.",
+                "de": "Er fragt nach dem Eindruck seiner Nachricht; came across as beschreibt ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "wires-crossed",
+              "context": { "roleId": "josh", "text": "I’m outside the cinema. Where are you?" },
+              "roleId": "amy",
+              "options": [
+                { "optionId": "o1", "text": "No offence taken, it was a good film." },
+                { "optionId": "o2", "text": "I didn’t mean it as a criticism of the cinema." },
+                { "optionId": "o3", "text": "It came across as rather blunt." },
+                { "optionId": "o4", "text": "At the theatre! I think we’ve got our wires crossed." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "They are waiting in two different places because of a mix-up.",
+                "fr": "Ils attendent à deux endroits différents à cause d’un malentendu.",
+                "de": "Sie warten wegen eines Missverständnisses an zwei verschiedenen Orten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "no-offence",
+              "context": {
+                "roleId": "josh",
+                "text": "Sorry if my joke about your driving went too far."
+              },
+              "roleId": "amy",
+              "options": [
+                { "optionId": "o1", "text": "Sorry, I shouldn’t have made that joke." },
+                { "optionId": "o2", "text": "What I meant was that you drive well." },
+                { "optionId": "o3", "text": "No offence taken. I know I’m a terrible driver!" },
+                { "optionId": "o4", "text": "I didn’t mean it as a criticism of your driving." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Josh made the joke; Amy accepts his apology.",
+                "fr": "C’est Josh qui a fait la blague ; Amy accepte ses excuses.",
+                "de": "Josh hat den Witz gemacht; Amy nimmt seine Entschuldigung an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tone",
+              "wordId": "tone",
+              "prompt": { "fr": "ton (d’un message)", "de": "Ton, Tonfall (einer Nachricht)" },
+              "accepted": { "answers": ["tone", "the tone", "a tone"] },
+              "answerExplanation": {
+                "en": "Tone: the attitude or feeling a text conveys.",
+                "fr": "Tone : l’attitude ou le sentiment qu’un texte transmet.",
+                "de": "Tone: die Haltung oder das Gefühl, das ein Text vermittelt."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-wording",
+              "wordId": "wording",
+              "prompt": {
+                "fr": "formulation, choix des mots (un seul mot : wor…)",
+                "de": "Formulierung, Wortwahl (ein einziges Wort: wor…)"
+              },
+              "accepted": { "answers": ["wording", "the wording"] },
+              "answerExplanation": {
+                "en": "Wording comes from word: the words chosen to say something.",
+                "fr": "Wording vient de word : les mots choisis pour dire quelque chose.",
+                "de": "Wording kommt von word: die Worte, die man wählt, um etwas zu sagen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-blunt",
+              "wordId": "blunt",
+              "prompt": { "fr": "brusque, trop direct (bl…)", "de": "schroff, sehr direkt (bl…)" },
+              "accepted": { "answers": ["blunt"] },
+              "answerExplanation": {
+                "en": "Blunt: very direct, without trying to be polite.",
+                "fr": "Blunt : très direct, sans chercher à être poli.",
+                "de": "Blunt: sehr direkt, ohne sich um Höflichkeit zu bemühen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sarcastic",
+              "wordId": "sarcastic",
+              "prompt": { "fr": "sarcastique", "de": "sarkastisch" },
+              "accepted": { "answers": ["sarcastic"] },
+              "answerExplanation": {
+                "en": "Sarcastic is spelt with a c in the middle and a c at the end.",
+                "fr": "Sarcastic s’écrit avec un c au milieu et un c à la fin.",
+                "de": "Sarcastic schreibt man mit c in der Mitte und c am Ende."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-misread",
+              "wordId": "misread",
+              "prompt": {
+                "fr": "mal lire, mal interpréter (misr…)",
+                "de": "falsch lesen, falsch deuten (misr…)"
+              },
+              "accepted": { "answers": ["misread", "to misread"] },
+              "answerExplanation": {
+                "en": "Mis- (wrongly) + read: misread, written as one word.",
+                "fr": "Mis- (mal) + read : misread, en un seul mot.",
+                "de": "Mis- (falsch) + read: misread, in einem Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "came-out-wrong",
+              "context": {
+                "roleId": "amy",
+                "text": "“Not bad for a beginner”? I’ve been painting for years!"
+              },
+              "roleId": "josh",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry, that" },
+                { "tokenId": "t2", "text": "came" },
+                { "tokenId": "t3", "text": "out" },
+                { "tokenId": "t4", "text": "wrong. You’re brilliant!" },
+                { "tokenId": "t5", "text": "up" },
+                { "tokenId": "t6", "text": "come" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The phrasal verb is come out, here in the past: came out wrong.",
+                "fr": "Le verbe à particule est come out, ici au passé : came out wrong.",
+                "de": "Das Phrasal Verb ist come out, hier in der Vergangenheit: came out wrong."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "not-criticism",
+              "context": { "roleId": "amy", "text": "So you hate the way I write?" },
+              "roleId": "josh",
+              "tokens": [
+                { "tokenId": "t1", "text": "Not at all! I" },
+                { "tokenId": "t2", "text": "didn’t" },
+                { "tokenId": "t3", "text": "mean" },
+                { "tokenId": "t4", "text": "it" },
+                { "tokenId": "t5", "text": "as" },
+                { "tokenId": "t6", "text": "a criticism." },
+                { "tokenId": "t7", "text": "meant" },
+                { "tokenId": "t8", "text": "for" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After didn’t comes the base form mean; the noun follows as.",
+                "fr": "Après didn’t, on met la base verbale mean ; le nom suit as.",
+                "de": "Nach didn’t steht die Grundform mean; das Nomen folgt auf as."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "came-across",
+              "context": { "roleId": "josh", "text": "Did my email sound all right?" },
+              "roleId": "amy",
+              "tokens": [
+                { "tokenId": "t1", "text": "Not really. It" },
+                { "tokenId": "t2", "text": "came" },
+                { "tokenId": "t3", "text": "across" },
+                { "tokenId": "t4", "text": "as" },
+                { "tokenId": "t5", "text": "a complaint." },
+                { "tokenId": "t6", "text": "along" },
+                { "tokenId": "t7", "text": "coming" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Come across as + noun gives the impression; come along means arrive or go with someone.",
+                "fr": "Come across as + nom exprime l’impression ; come along veut dire arriver ou accompagner.",
+                "de": "Come across as + Nomen drückt den Eindruck aus; come along heißt auftauchen oder mitkommen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "wires-crossed",
+              "context": { "roleId": "josh", "text": "I’ve just paid for two tickets for Friday." },
+              "roleId": "amy",
+              "tokens": [
+                { "tokenId": "t1", "text": "I said Thursday! I think" },
+                { "tokenId": "t2", "text": "we’ve got" },
+                { "tokenId": "t3", "text": "our wires" },
+                { "tokenId": "t4", "text": "crossed." },
+                { "tokenId": "t5", "text": "our cables" },
+                { "tokenId": "t6", "text": "crossing." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The idiom uses wires, not cables, and the past participle crossed.",
+                "fr": "L’expression utilise wires, pas cables, et le participe passé crossed.",
+                "de": "Die Redewendung verwendet wires, nicht cables, und das Partizip crossed."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets and put the verb in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses et mets le verbe à la bonne forme.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern und setze das Verb in die richtige Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "amy",
+                  "before": "Josh, I saw what you wrote about our concert.",
+                  "translation": {
+                    "fr": "Josh, j’ai vu ce que tu as écrit sur notre concert.",
+                    "de": "Josh, ich habe gesehen, was du über unser Konzert geschrieben hast."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "josh",
+                  "before": "Did I say something wrong?",
+                  "translation": {
+                    "fr": "J’ai dit quelque chose de mal ?",
+                    "de": "Habe ich etwas Falsches gesagt?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "amy",
+                  "before": "You just wrote “Loud!”",
+                  "translation": {
+                    "fr": "Tu as juste écrit « Bruyant ! ». Ça donnait l’impression d’être une insulte.",
+                    "de": "Du hast nur „Laut!“ geschrieben. Es wirkte wie eine Beleidigung."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "came-across",
+                    "accepted": {
+                      "answers": [
+                        "It came across as",
+                        "It came across like",
+                        "That came across as",
+                        "That came across like",
+                        "It came across to me as",
+                        "This came across as",
+                        "This came across like"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She describes the impression: It came across as + noun.",
+                      "fr": "Elle décrit l’impression produite : It came across as + nom.",
+                      "de": "Sie beschreibt den Eindruck: It came across as + Nomen."
+                    }
+                  },
+                  "after": "an insult. (come across)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "josh",
+                  "before": "Oh dear!",
+                  "translation": {
+                    "fr": "Oh là là ! Désolé, je me suis mal exprimé. J’ai adoré !",
+                    "de": "Oje! Entschuldigung, das habe ich falsch ausgedrückt. Ich fand es toll!"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "came-out-wrong",
+                    "accepted": {
+                      "answers": [
+                        "Sorry, that came out wrong",
+                        "Sorry that came out wrong",
+                        "Sorry. That came out wrong",
+                        "I’m sorry, that came out wrong",
+                        "I’m sorry that came out wrong",
+                        "I’m sorry. That came out wrong",
+                        "I am sorry, that came out wrong",
+                        "I am sorry that came out wrong"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He apologises for his choice of words: Sorry, that came out wrong.",
+                      "fr": "Il s’excuse pour ses mots : Sorry, that came out wrong.",
+                      "de": "Er entschuldigt sich für seine Worte: Sorry, that came out wrong."
+                    }
+                  },
+                  "after": ". I loved it! (sorry, that, come out wrong)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "amy",
+                  "before": "Then why did you write “Loud!”?",
+                  "translation": {
+                    "fr": "Alors pourquoi as-tu écrit « Bruyant ! » ?",
+                    "de": "Warum hast du dann „Laut!“ geschrieben?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "josh",
+                  "before": "",
+                  "translation": {
+                    "fr": "Ce que je voulais dire, c’est que la musique était pleine d’énergie.",
+                    "de": "Was ich meinte, war, dass die Musik voller Energie war."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "what-i-meant",
+                    "accepted": {
+                      "answers": [
+                        "What I meant was",
+                        "What I meant is",
+                        "What I really meant was",
+                        "What I actually meant was",
+                        "What I meant to say was",
+                        "What I meant to say is"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He explains his intended meaning: What I meant was that …",
+                      "fr": "Il explique le sens voulu : What I meant was that …",
+                      "de": "Er erklärt, was er sagen wollte: What I meant was that …"
+                    }
+                  },
+                  "after": "that the music was full of energy. (what, mean)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "amy",
+                  "before": "I see. You also wrote that the singer looked nervous. That was me!",
+                  "translation": {
+                    "fr": "Je vois. Tu as aussi écrit que la chanteuse avait l’air nerveuse. C’était moi !",
+                    "de": "Verstehe. Du hast auch geschrieben, dass die Sängerin nervös aussah. Das war ich!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "josh",
+                  "before": "I know, but",
+                  "translation": {
+                    "fr": "Je sais, mais ce n’était pas une critique de ma part. Tout le monde a le trac !",
+                    "de": "Ich weiß, aber ich habe es nicht als Kritik gemeint. Jeder ist mal nervös!"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "not-criticism",
+                    "accepted": {
+                      "answers": [
+                        "I didn’t mean it as a criticism",
+                        "I did not mean it as a criticism",
+                        "I didn’t mean it as criticism",
+                        "I did not mean it as criticism",
+                        "I never meant it as a criticism",
+                        "I never meant it as criticism"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He reassures her: I didn’t mean it as a criticism.",
+                      "fr": "Il la rassure : I didn’t mean it as a criticism.",
+                      "de": "Er beruhigt sie: I didn’t mean it as a criticism."
+                    }
+                  },
+                  "after": ". Everyone gets nervous! (mean it as, criticism)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "amy",
+                  "before": "Fair enough.",
+                  "translation": {
+                    "fr": "D’accord. Il n’y a pas de mal. J’étais vraiment nerveuse !",
+                    "de": "Na gut. Schon gut, ich bin nicht beleidigt. Ich war wirklich nervös!"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-5",
+                    "expressionId": "no-offence",
+                    "accepted": {
+                      "answers": [
+                        "No offence taken",
+                        "No offence was taken",
+                        "There’s no offence taken",
+                        "There was no offence taken",
+                        "I took no offence",
+                        "I’ve taken no offence",
+                        "I have taken no offence"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She accepts the explanation: No offence taken.",
+                      "fr": "Elle accepte l’explication : No offence taken.",
+                      "de": "Sie nimmt die Erklärung an: No offence taken."
+                    }
+                  },
+                  "after": ". I really was nervous! (no offence, take)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "josh",
+                  "before": "It was a great evening, honestly.",
+                  "translation": {
+                    "fr": "C’était une super soirée, franchement. J’espère que c’est plus clair maintenant.",
+                    "de": "Es war ein toller Abend, ehrlich. Ich hoffe, das klärt die Sache."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-6",
+                    "expressionId": "clears-up",
+                    "accepted": {
+                      "answers": [
+                        "Hope that clears things up",
+                        "I hope that clears things up",
+                        "Hope that’s cleared things up",
+                        "I hope that’s cleared things up",
+                        "Hope that has cleared things up",
+                        "I hope that has cleared things up",
+                        "I hope that this clears things up",
+                        "I hope that it clears things up"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He closes his explanation: Hope that clears things up.",
+                      "fr": "Il conclut son explication : Hope that clears things up.",
+                      "de": "Er schließt seine Erklärung ab: Hope that clears things up."
+                    }
+                  },
+                  "after": ". (hope, that, clear things up)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "amy",
+                  "before": "It does. Come to our next concert!",
+                  "translation": {
+                    "fr": "Oui, tout à fait. Viens à notre prochain concert !",
+                    "de": "Ja, das tut es. Komm zu unserem nächsten Konzert!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "josh",
+                  "before": "I’ll be there, in the front row!",
+                  "translation": {
+                    "fr": "J’y serai, au premier rang !",
+                    "de": "Ich werde da sein, in der ersten Reihe!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1686 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-writing-a-formal-complaint",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Écrire une lettre de réclamation",
+  "objective": {
+    "en": "Write a formal complaint that sets out the facts, your rights, a precise request and a deadline.",
+    "fr": "Rédiger une réclamation formelle avec les faits, tes droits, une demande précise et un délai.",
+    "de": "Eine förmliche Beschwerde mit Sachverhalt, Rechten, genauer Forderung und Frist verfassen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:16:31.028Z",
+    "inputHashes": {
+      "outline": "e9fc1c68dab676d6fad135bd39bc9bcbd0f2186a9b794f425951189c13ca14f1",
+      "brief": "8af3f43ac3b96b097beb4953106468d6d3d46475970b8cc0d2967bc27b99e3fa"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["mise-en-demeure", "accuse-reception", "piece-jointe", "dedommagement"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "au-sujet",
+                "regret",
+                "relances",
+                "article",
+                "demande",
+                "demeure",
+                "sans-reponse",
+                "droit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "conseiller",
+                  "text": "Bonjour, madame. Votre lave-linge est tombé en panne au bout de trois semaines, c’est bien ça ?",
+                  "translation": {
+                    "en": "Hello, madam. Your washing machine broke down after three weeks, is that right?",
+                    "de": "Guten Tag. Ihre Waschmaschine ist nach drei Wochen kaputtgegangen, richtig?"
+                  },
+                  "note": {
+                    "en": "The adviser checks the facts before looking at the letter.",
+                    "fr": "Le conseiller vérifie les faits avant de regarder la lettre.",
+                    "de": "Der Berater prüft den Sachverhalt, bevor er sich den Brief ansieht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "cliente",
+                  "text": "Oui. J’ai commencé ainsi : « Je vous écris au sujet de ma commande du 3 mars. »",
+                  "translation": {
+                    "en": "Yes. I started like this: “I am writing to you about my order of 3 March.”",
+                    "de": "Ja. Ich habe so angefangen: „Ich schreibe Ihnen wegen meiner Bestellung vom 3. März.“"
+                  },
+                  "note": {
+                    "en": "The subject and the date let the company find the file.",
+                    "fr": "L’objet et la date permettent à l’entreprise de retrouver le dossier.",
+                    "de": "Mit Thema und Datum findet die Firma den Vorgang."
+                  },
+                  "expressionIds": ["au-sujet"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "conseiller",
+                  "text": "Très bien. Exposez maintenant les faits, sans vous énerver.",
+                  "translation": {
+                    "en": "Very good. Now set out the facts, without getting angry.",
+                    "de": "Sehr gut. Legen Sie nun den Sachverhalt dar, ohne sich aufzuregen."
+                  },
+                  "note": {
+                    "en": "Exposer les faits means to set them out clearly.",
+                    "fr": "Exposer les faits, c’est les présenter clairement.",
+                    "de": "Exposer les faits heißt, den Sachverhalt klar darzulegen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "cliente",
+                  "text": "« J’ai le regret de constater que l’appareil ne fonctionne plus. Malgré mes relances, personne ne m’a répondu. »",
+                  "translation": {
+                    "en": "“I regret to note that the appliance no longer works. Despite my reminders, nobody has replied to me.”",
+                    "de": "„Leider muss ich feststellen, dass das Gerät nicht mehr funktioniert. Trotz meiner Nachfragen hat mir niemand geantwortet.“"
+                  },
+                  "note": {
+                    "en": "First the problem, then the steps already taken.",
+                    "fr": "D’abord le problème, puis les démarches déjà faites.",
+                    "de": "Erst das Problem, dann die bisherigen Schritte."
+                  },
+                  "expressionIds": ["regret", "relances"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "conseiller",
+                  "text": "Citez ensuite la loi : « Conformément à l’article L217-3 du Code de la consommation, vous êtes responsable des défauts présents à la livraison. »",
+                  "translation": {
+                    "en": "Then cite the law: “In accordance with article L217-3 of the Consumer Code, you are liable for defects present on delivery.”",
+                    "de": "Zitieren Sie dann das Gesetz: „Gemäß Artikel L217-3 des Verbrauchergesetzbuchs haften Sie für Mängel, die bei der Lieferung vorhanden sind.“"
+                  },
+                  "note": {
+                    "en": "The Code de la consommation brings together French consumer law.",
+                    "fr": "Le Code de la consommation rassemble les règles qui protègent les consommateurs en France.",
+                    "de": "Der Code de la consommation enthält das französische Verbraucherrecht."
+                  },
+                  "expressionIds": ["article"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "cliente",
+                  "text": "Et pour ma demande, est-ce que ceci convient ? « Je vous demande de bien vouloir remplacer l’appareil. »",
+                  "translation": {
+                    "en": "And for my request, is this suitable? “I would ask you to replace the appliance.”",
+                    "de": "Und passt das für meine Forderung? „Ich bitte Sie, das Gerät zu ersetzen.“"
+                  },
+                  "note": {
+                    "en": "The request is precise: a replacement, not just “a solution”.",
+                    "fr": "La demande est précise : un remplacement, pas seulement « une solution ».",
+                    "de": "Die Forderung ist genau: ein Ersatz, nicht bloß „eine Lösung“."
+                  },
+                  "expressionIds": ["demande"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "conseiller",
+                  "text": "Oui, c’est ferme mais courtois. Fixez aussi un délai précis.",
+                  "translation": {
+                    "en": "Yes, it is firm but courteous. Set a precise deadline too.",
+                    "de": "Ja, das ist bestimmt, aber höflich. Setzen Sie auch eine genaue Frist."
+                  },
+                  "note": {
+                    "en": "Fixer un délai means to set a deadline.",
+                    "fr": "Fixer un délai, c’est dire combien de temps tu laisses à l’autre.",
+                    "de": "Fixer un délai heißt eine Frist setzen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "cliente",
+                  "text": "« Sans réponse de votre part sous quinze jours, je me réserve le droit de saisir la justice. »",
+                  "translation": {
+                    "en": "“If I do not hear from you within a fortnight, I reserve the right to take legal action.”",
+                    "de": "„Sollte ich binnen vierzehn Tagen keine Antwort von Ihnen erhalten, behalte ich mir das Recht vor, vor Gericht zu gehen.“"
+                  },
+                  "note": {
+                    "en": "Sous quinze jours means within two weeks. Saisir la justice means to take legal action.",
+                    "fr": "Sous quinze jours veut dire dans un délai de deux semaines. Saisir la justice, c’est s’adresser à un tribunal.",
+                    "de": "Sous quinze jours heißt innerhalb von zwei Wochen. Saisir la justice heißt vor Gericht gehen."
+                  },
+                  "expressionIds": ["sans-reponse", "droit"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "conseiller",
+                  "text": "Excellent. Et s’ils ne réagissent toujours pas, envoyez une mise en demeure.",
+                  "translation": {
+                    "en": "Excellent. And if they still do not react, send a formal notice.",
+                    "de": "Ausgezeichnet. Und wenn sie immer noch nicht reagieren, schicken Sie eine förmliche Mahnung."
+                  },
+                  "note": {
+                    "en": "A formal notice is the next, harsher step.",
+                    "fr": "La mise en demeure est l’étape suivante, plus dure.",
+                    "de": "Die förmliche Mahnung ist der nächste, schärfere Schritt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "cliente",
+                  "text": "Que faudra-t-il écrire dans ce cas ?",
+                  "translation": {
+                    "en": "What will I have to write in that case?",
+                    "de": "Was muss ich in diesem Fall schreiben?"
+                  },
+                  "note": {
+                    "en": "Faudra is the future of il faut.",
+                    "fr": "Faudra est le futur de il faut.",
+                    "de": "Faudra ist das Futur von il faut."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "conseiller",
+                  "text": "« Je vous mets en demeure de remplacer l’appareil sous huit jours. » Le ton est plus dur.",
+                  "translation": {
+                    "en": "“I formally require you to replace the appliance within a week.” The tone is harsher.",
+                    "de": "„Ich fordere Sie förmlich auf, das Gerät binnen einer Woche zu ersetzen.“ Der Ton ist schärfer."
+                  },
+                  "note": {
+                    "en": "In everyday French, huit jours means a week.",
+                    "fr": "Dans l’usage courant, huit jours veut dire une semaine.",
+                    "de": "Im Alltag bedeutet huit jours eine Woche."
+                  },
+                  "expressionIds": ["demeure"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "cliente",
+                  "text": "D’accord. Je l’enverrai en recommandé, avec accusé de réception.",
+                  "translation": {
+                    "en": "All right. I will send it by registered post, with acknowledgement of receipt.",
+                    "de": "In Ordnung. Ich schicke sie per Einschreiben mit Rückschein."
+                  },
+                  "note": {
+                    "en": "This gives her proof of the date and of delivery.",
+                    "fr": "Elle aura ainsi une preuve de la date et de la réception.",
+                    "de": "So hat sie einen Nachweis über Datum und Empfang."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "conseiller",
+                  "text": "C’est plus prudent. Et joignez une copie de la facture.",
+                  "translation": {
+                    "en": "That is safer. And enclose a copy of the invoice.",
+                    "de": "Das ist sicherer. Und legen Sie eine Kopie der Rechnung bei."
+                  },
+                  "note": {
+                    "en": "Send a copy and keep the original.",
+                    "fr": "Envoie une copie et garde l’original.",
+                    "de": "Schick eine Kopie und behalte das Original."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "cliente",
+                  "text": "Elle est déjà en pièce jointe. Merci pour votre aide !",
+                  "translation": {
+                    "en": "It is already attached. Thank you for your help!",
+                    "de": "Sie liegt schon als Anlage bei. Danke für Ihre Hilfe!"
+                  },
+                  "note": {
+                    "en": "En pièce jointe is often shortened to PJ.",
+                    "fr": "On abrège souvent pièce jointe en PJ.",
+                    "de": "Pièce jointe wird oft mit PJ abgekürzt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "au-sujet",
+                  "answerExplanation": {
+                    "en": "Au sujet de means about: it states the subject of the letter.",
+                    "fr": "Au sujet de annonce l’objet de la lettre.",
+                    "de": "Au sujet de nennt das Thema des Briefes."
+                  }
+                },
+                {
+                  "id": "regret",
+                  "answerExplanation": {
+                    "en": "Constater means to note a fact.",
+                    "fr": "Constater, c’est remarquer un fait.",
+                    "de": "Constater heißt eine Tatsache feststellen."
+                  }
+                },
+                {
+                  "id": "relances",
+                  "answerExplanation": {
+                    "en": "Malgré means despite; une relance is a follow-up.",
+                    "fr": "Malgré exprime l’opposition ; une relance est un nouveau contact.",
+                    "de": "Malgré heißt trotz; une relance ist eine erneute Nachfrage."
+                  }
+                },
+                {
+                  "id": "article",
+                  "answerExplanation": {
+                    "en": "Conformément à introduces the rule you rely on.",
+                    "fr": "Conformément à introduit la règle sur laquelle tu t’appuies.",
+                    "de": "Conformément à leitet die Regel ein, auf die du dich stützt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "demande",
+                  "answerExplanation": {
+                    "en": "Bien vouloir makes the request courteous.",
+                    "fr": "Bien vouloir rend la demande courtoise.",
+                    "de": "Bien vouloir macht die Bitte höflich."
+                  }
+                },
+                {
+                  "id": "demeure",
+                  "answerExplanation": {
+                    "en": "Mettre en demeure is a legal demand, harsher than demander.",
+                    "fr": "Mettre en demeure est une exigence juridique, plus dure que demander.",
+                    "de": "Mettre en demeure ist eine rechtliche Forderung, schärfer als demander."
+                  }
+                },
+                {
+                  "id": "sans-reponse",
+                  "answerExplanation": {
+                    "en": "De votre part means from you.",
+                    "fr": "De votre part indique qui doit répondre.",
+                    "de": "De votre part heißt von Ihnen."
+                  }
+                },
+                {
+                  "id": "droit",
+                  "answerExplanation": {
+                    "en": "Se réserver le droit de keeps a possibility open.",
+                    "fr": "Se réserver le droit de, c’est garder une possibilité ouverte.",
+                    "de": "Se réserver le droit de hält eine Möglichkeit offen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "mise-en-demeure",
+                  "answerExplanation": {
+                    "en": "Feminine noun, from mettre en demeure.",
+                    "fr": "Nom féminin, formé sur mettre en demeure.",
+                    "de": "Feminines Nomen, abgeleitet von mettre en demeure."
+                  }
+                },
+                {
+                  "id": "accuse-reception",
+                  "answerExplanation": {
+                    "en": "Masculine noun: réception is the act of receiving.",
+                    "fr": "Nom masculin : la réception est le fait de recevoir.",
+                    "de": "Maskulines Nomen: réception ist hier der Empfang."
+                  }
+                },
+                {
+                  "id": "piece-jointe",
+                  "answerExplanation": {
+                    "en": "Feminine noun: pièce means document here.",
+                    "fr": "Nom féminin : pièce veut dire document ici.",
+                    "de": "Feminines Nomen: pièce bedeutet hier Dokument."
+                  }
+                },
+                {
+                  "id": "dedommagement",
+                  "answerExplanation": {
+                    "en": "Masculine noun, from dédommager, to compensate.",
+                    "fr": "Nom masculin, formé sur dédommager.",
+                    "de": "Maskulines Nomen, abgeleitet von dédommager, entschädigen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["mise-en-demeure", "accuse-reception", "piece-jointe", "dedommagement"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "au-sujet",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Commencez par l’objet de votre lettre."
+              },
+              "roleId": "cliente",
+              "before": "",
+              "after": "ma réservation du 12 juin.",
+              "choiceExpressionIds": ["au-sujet", "regret", "relances", "demande"],
+              "answerExplanation": {
+                "en": "A noun follows and the subject is stated: Je vous écris au sujet de.",
+                "fr": "Un nom suit et on annonce l’objet : Je vous écris au sujet de.",
+                "de": "Es folgt ein Nomen und das Thema wird genannt: Je vous écris au sujet de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "regret",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Dans quel état avez-vous reçu le colis ?"
+              },
+              "roleId": "cliente",
+              "before": "",
+              "after": "le colis était ouvert.",
+              "choiceExpressionIds": ["demande", "regret", "au-sujet", "article"],
+              "answerExplanation": {
+                "en": "A full clause follows, so you need the expression ending in que.",
+                "fr": "Une phrase complète suit : il faut l’expression qui finit par que.",
+                "de": "Es folgt ein ganzer Satz, also brauchst du den Ausdruck mit que."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "relances",
+              "context": { "roleId": "conseiller", "text": "Le vendeur a-t-il réagi ?" },
+              "roleId": "cliente",
+              "before": "Non.",
+              "after": "par téléphone, il n’a rien fait.",
+              "choiceExpressionIds": ["sans-reponse", "article", "relances", "regret"],
+              "answerExplanation": {
+                "en": "She called several times, but in vain: malgré marks the contrast.",
+                "fr": "Elle a appelé plusieurs fois, en vain : malgré marque l’opposition.",
+                "de": "Sie hat mehrmals vergeblich angerufen: malgré drückt den Gegensatz aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "article",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Sur quel texte de loi vous appuyez-vous ?"
+              },
+              "roleId": "cliente",
+              "before": "",
+              "after": "L217-11 du Code de la consommation, la réparation doit être gratuite.",
+              "choiceExpressionIds": ["relances", "au-sujet", "sans-reponse", "article"],
+              "answerExplanation": {
+                "en": "L217-11 is the number of an article of law.",
+                "fr": "L217-11 est le numéro d’un article de loi.",
+                "de": "L217-11 ist die Nummer eines Gesetzesartikels."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "demande",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Formulez votre demande avec courtoisie."
+              },
+              "roleId": "cliente",
+              "before": "",
+              "after": "me rembourser la somme de 80 euros.",
+              "choiceExpressionIds": ["demande", "droit", "regret", "au-sujet"],
+              "answerExplanation": {
+                "en": "She politely asks the seller to do something: bien vouloir + infinitive.",
+                "fr": "Elle demande poliment au vendeur d’agir : bien vouloir + infinitif.",
+                "de": "Sie bittet den Verkäufer höflich, etwas zu tun: bien vouloir + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "demeure",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Votre première lettre est restée sans effet. Durcissez le ton."
+              },
+              "roleId": "cliente",
+              "before": "",
+              "after": "livrer le canapé sous huit jours.",
+              "choiceExpressionIds": ["regret", "droit", "demeure", "relances"],
+              "answerExplanation": {
+                "en": "The seller must deliver: she formally requires it with mettre en demeure de.",
+                "fr": "C’est au vendeur de livrer : elle l’exige avec mettre en demeure de.",
+                "de": "Der Verkäufer muss liefern: Sie verlangt es förmlich mit mettre en demeure de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "sans-reponse",
+              "context": { "roleId": "conseiller", "text": "Quel délai leur laissez-vous ?" },
+              "roleId": "cliente",
+              "before": "",
+              "after": "sous dix jours, je saisirai le médiateur.",
+              "choiceExpressionIds": ["article", "sans-reponse", "regret", "relances"],
+              "answerExplanation": {
+                "en": "Sous dix jours sets the time allowed for a reply.",
+                "fr": "Sous dix jours fixe le temps laissé pour répondre.",
+                "de": "Sous dix jours gibt die Zeit für eine Antwort an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "droit",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Que pourriez-vous faire en cas de refus ?"
+              },
+              "roleId": "cliente",
+              "before": "",
+              "after": "porter l’affaire devant le tribunal.",
+              "choiceExpressionIds": ["demeure", "demande", "au-sujet", "droit"],
+              "answerExplanation": {
+                "en": "She announces what she herself may do: je me réserve le droit de.",
+                "fr": "Elle annonce ce qu’elle pourrait faire elle-même : je me réserve le droit de.",
+                "de": "Sie kündigt an, was sie selbst tun könnte: je me réserve le droit de."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "au-sujet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je vous écris" },
+                { "tokenId": "t2", "text": "au sujet de" },
+                { "tokenId": "t3", "text": "la facture" },
+                { "tokenId": "t4", "text": "reçue hier." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Au sujet de comes before the noun it introduces.",
+                "fr": "Au sujet de se place devant le nom qu’il introduit.",
+                "de": "Au sujet de steht vor dem Nomen, das es einleitet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "regret",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai le regret" },
+                { "tokenId": "t2", "text": "de constater" },
+                { "tokenId": "t3", "text": "que vous" },
+                { "tokenId": "t4", "text": "n’avez pas respecté" },
+                { "tokenId": "t5", "text": "le délai annoncé." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After que comes a full clause: subject, verb, object.",
+                "fr": "Après que vient une phrase complète : sujet, verbe, complément.",
+                "de": "Nach que folgt ein ganzer Satz: Subjekt, Verb, Objekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "relances",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Malgré" },
+                { "tokenId": "t2", "text": "mes relances," },
+                { "tokenId": "t3", "text": "le problème" },
+                { "tokenId": "t4", "text": "n’est toujours pas" },
+                { "tokenId": "t5", "text": "résolu." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Malgré + noun, a comma, then the main clause.",
+                "fr": "Malgré + nom, une virgule, puis la phrase principale.",
+                "de": "Malgré + Nomen, ein Komma, dann der Hauptsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "article",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Conformément" },
+                { "tokenId": "t2", "text": "à l’article L217-10" },
+                { "tokenId": "t3", "text": "du Code de la consommation," },
+                { "tokenId": "t4", "text": "vous disposez" },
+                { "tokenId": "t5", "text": "de trente jours" },
+                { "tokenId": "t6", "text": "pour réparer" },
+                { "tokenId": "t7", "text": "l’appareil." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the article and its code, then the obligation.",
+                "fr": "D’abord l’article et son code, puis l’obligation.",
+                "de": "Erst der Artikel und das Gesetzbuch, dann die Pflicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "demande",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je vous demande" },
+                { "tokenId": "t2", "text": "de bien vouloir" },
+                { "tokenId": "t3", "text": "m’envoyer" },
+                { "tokenId": "t4", "text": "une pièce" },
+                { "tokenId": "t5", "text": "de rechange." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Bien vouloir is followed directly by the infinitive. Une pièce de rechange is a spare part.",
+                "fr": "Bien vouloir est suivi directement de l’infinitif. Une pièce de rechange remplace une pièce cassée.",
+                "de": "Auf bien vouloir folgt direkt der Infinitiv. Une pièce de rechange ist ein Ersatzteil."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "demeure",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je vous mets" },
+                { "tokenId": "t2", "text": "en demeure" },
+                { "tokenId": "t3", "text": "de terminer" },
+                { "tokenId": "t4", "text": "les travaux" },
+                { "tokenId": "t5", "text": "avant le 30 avril." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Mettre en demeure de + infinitive, then the deadline.",
+                "fr": "Mettre en demeure de + infinitif, puis la date limite.",
+                "de": "Mettre en demeure de + Infinitiv, dann die Frist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "sans-reponse",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sans réponse" },
+                { "tokenId": "t2", "text": "de votre part" },
+                { "tokenId": "t3", "text": "sous un mois," },
+                { "tokenId": "t4", "text": "je ferai appel" },
+                { "tokenId": "t5", "text": "à un avocat." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the condition and the deadline, then the consequence in the future.",
+                "fr": "D’abord la condition et le délai, puis la conséquence au futur.",
+                "de": "Erst Bedingung und Frist, dann die Folge im Futur."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "droit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je me réserve" },
+                { "tokenId": "t2", "text": "le droit" },
+                { "tokenId": "t3", "text": "de demander" },
+                { "tokenId": "t4", "text": "un dédommagement." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Se réserver le droit de + infinitive.",
+                "fr": "Se réserver le droit de + infinitif.",
+                "de": "Se réserver le droit de + Infinitiv."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "au-sujet",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Comment annoncez-vous l’objet de votre lettre ?"
+              },
+              "roleId": "cliente",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "« Sans réponse de votre part, je saisirai la justice. »"
+                },
+                { "optionId": "o2", "text": "« Je vous écris au sujet de mon abonnement. »" },
+                { "optionId": "o3", "text": "« Je me réserve le droit de porter plainte. »" },
+                { "optionId": "o4", "text": "« Malgré mes relances, rien n’a changé. »" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Au sujet de states what the letter is about.",
+                "fr": "Au sujet de annonce de quoi parle la lettre.",
+                "de": "Au sujet de sagt, worum es im Brief geht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "regret",
+              "context": { "roleId": "conseiller", "text": "Décrivez le défaut en une phrase." },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "« Je vous demande de bien vouloir me rembourser. »" },
+                {
+                  "optionId": "o2",
+                  "text": "« Sans réponse de votre part, je saisirai le médiateur. »"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "« J’ai le regret de constater que l’écran est fissuré. »"
+                },
+                { "optionId": "o4", "text": "« Je me réserve le droit de résilier le contrat. »" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The cracked screen is the defect; the other replies do not describe one.",
+                "fr": "L’écran fissuré est le défaut ; les autres réponses n’en décrivent aucun.",
+                "de": "Der gesprungene Bildschirm ist der Mangel; die anderen Antworten beschreiben keinen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "relances",
+              "context": { "roleId": "conseiller", "text": "Avez-vous déjà contacté le magasin ?" },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Oui, mais malgré mes relances, il ne répond pas." },
+                { "optionId": "o2", "text": "Oui, l’écran est fissuré." },
+                { "optionId": "o3", "text": "Non, je préfère un remboursement." },
+                { "optionId": "o4", "text": "Oui, la facture est en pièce jointe." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Her reminders show that she has already contacted the shop.",
+                "fr": "Ses relances montrent qu’elle a déjà contacté le magasin.",
+                "de": "Ihre Nachfragen zeigen, dass sie das Geschäft schon kontaktiert hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "article",
+              "context": { "roleId": "cliente", "text": "Quelle loi puis-je invoquer ?" },
+              "roleId": "conseiller",
+              "options": [
+                { "optionId": "o1", "text": "Envoyez-la plutôt en recommandé." },
+                { "optionId": "o2", "text": "Laissez-leur quinze jours pour répondre." },
+                { "optionId": "o3", "text": "Restez polie jusqu’à la fin de la lettre." },
+                {
+                  "optionId": "o4",
+                  "text": "Écrivez : « Conformément à l’article L217-3 du Code de la consommation »."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for a law: he gives the article and the code.",
+                "fr": "Elle demande une loi : il donne l’article et le code.",
+                "de": "Sie fragt nach einem Gesetz: Er nennt Artikel und Gesetzbuch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "demande",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Comment avez-vous formulé votre demande ?"
+              },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "« Je vous écris au sujet de ma commande. »" },
+                {
+                  "optionId": "o2",
+                  "text": "« Je vous demande de bien vouloir échanger l’appareil. »"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "« J’ai le regret de constater que l’appareil est rayé. »"
+                },
+                { "optionId": "o4", "text": "« Malgré mes relances, vous n’avez pas répondu. »" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "This is the reply that asks for something: an exchange.",
+                "fr": "C’est la réponse qui demande quelque chose : un échange.",
+                "de": "Das ist die Antwort, die etwas verlangt: einen Umtausch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "demeure",
+              "context": {
+                "roleId": "cliente",
+                "text": "Ils ont ignoré ma demande polie. Comment durcir le ton ?"
+              },
+              "roleId": "conseiller",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Écrivez : « Je vous demande de bien vouloir me rembourser. »"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Écrivez : « Je vous remercie de votre réponse rapide. »"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Écrivez : « Je vous mets en demeure de me rembourser. »"
+                },
+                { "optionId": "o4", "text": "Écrivez : « Je vous écris au sujet de mon achat. »" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Mettre en demeure is harsher than the polite request she has already made.",
+                "fr": "Mettre en demeure est plus dur que la demande polie déjà envoyée.",
+                "de": "Mettre en demeure ist schärfer als die höfliche Bitte, die sie schon geschickt hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "sans-reponse",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Quel délai avez-vous fixé au vendeur ?"
+              },
+              "roleId": "cliente",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "« Sans réponse de votre part sous trois semaines, j’irai au tribunal. »"
+                },
+                { "optionId": "o2", "text": "« J’ai acheté cet appareil il y a trois semaines. »" },
+                {
+                  "optionId": "o3",
+                  "text": "« Malgré mes relances, j’attends depuis trois semaines. »"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "« L’appareil est tombé en panne au bout de trois semaines. »"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Sous trois semaines is a deadline; the other replies talk about the past or the wait so far.",
+                "fr": "Sous trois semaines est un délai à respecter ; les autres réponses parlent du passé ou de l’attente.",
+                "de": "Sous trois semaines ist eine Frist; die anderen Antworten betreffen die Vergangenheit oder das bisherige Warten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "droit",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Et si le vendeur refuse, que ferez-vous ?"
+              },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "J’ai le regret de constater qu’il a refusé." },
+                { "optionId": "o2", "text": "Malgré mes relances, il a refusé." },
+                { "optionId": "o3", "text": "J’ai commandé cet appareil en mars." },
+                { "optionId": "o4", "text": "Je me réserve le droit de saisir le tribunal." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The question is about what comes next: she may go to court.",
+                "fr": "La question porte sur la suite : elle pourrait aller au tribunal.",
+                "de": "Es geht um den nächsten Schritt: Sie könnte vor Gericht gehen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mise-en-demeure",
+              "wordId": "mise-en-demeure",
+              "prompt": { "en": "formal notice (m… en d…)", "de": "förmliche Mahnung (m… en d…)" },
+              "accepted": { "answers": ["une mise en demeure"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une mise en demeure.",
+                "fr": "Nom féminin : une mise en demeure.",
+                "de": "Feminines Nomen: une mise en demeure."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-accuse-reception",
+              "wordId": "accuse-reception",
+              "prompt": {
+                "en": "acknowledgement of receipt (ac… de r…)",
+                "de": "Empfangsbestätigung (ac… de r…)"
+              },
+              "accepted": { "answers": ["un accusé de réception"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un accusé de réception.",
+                "fr": "Nom masculin : un accusé de réception.",
+                "de": "Maskulines Nomen: un accusé de réception."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-piece-jointe",
+              "wordId": "piece-jointe",
+              "prompt": { "en": "attachment (p… j…)", "de": "Anlage zu einem Brief (p… j…)" },
+              "accepted": { "answers": ["une pièce jointe"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une pièce jointe.",
+                "fr": "Nom féminin : une pièce jointe.",
+                "de": "Feminines Nomen: une pièce jointe."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-dedommagement",
+              "wordId": "dedommagement",
+              "prompt": { "en": "compensation (déd…)", "de": "Entschädigung (déd…)" },
+              "accepted": { "answers": ["un dédommagement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un dédommagement.",
+                "fr": "Nom masculin : un dédommagement.",
+                "de": "Maskulines Nomen: un dédommagement."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "article",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Rappelez au vendeur son obligation légale."
+              },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "Conformément" },
+                { "tokenId": "t2", "text": "à l’article L217-3," },
+                { "tokenId": "t3", "text": "vous devez" },
+                { "tokenId": "t4", "text": "livrer un produit" },
+                { "tokenId": "t5", "text": "conforme au contrat." },
+                { "tokenId": "t6", "text": "Conforme" },
+                { "tokenId": "t7", "text": "de livrer un produit" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The adverb conformément à introduces the law, and devoir takes an infinitive without de.",
+                "fr": "L’adverbe conformément à introduit la loi, et devoir est suivi de l’infinitif sans de.",
+                "de": "Das Adverb conformément à leitet das Gesetz ein, und nach devoir steht der Infinitiv ohne de."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "demeure",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Le vendeur n’a pas réagi. Exigez maintenant le remboursement."
+              },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je vous mets" },
+                { "tokenId": "t2", "text": "en demeure" },
+                { "tokenId": "t3", "text": "de me rembourser sous huit jours." },
+                { "tokenId": "t5", "text": "en demeurant" },
+                { "tokenId": "t6", "text": "à me rembourser sous huit jours." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "The set phrase is mettre en demeure de + infinitive.",
+                "fr": "L’expression figée est mettre en demeure de + infinitif.",
+                "de": "Die feste Wendung lautet mettre en demeure de + Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "droit",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Quelle menace pouvez-vous formuler s’il refuse encore ?"
+              },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je me réserve" },
+                { "tokenId": "t2", "text": "le droit" },
+                { "tokenId": "t3", "text": "de saisir" },
+                { "tokenId": "t4", "text": "le tribunal judiciaire." },
+                { "tokenId": "t5", "text": "la droite" },
+                { "tokenId": "t6", "text": "à saisir" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Le droit is the right to do something; it is followed by de + infinitive.",
+                "fr": "Le droit est la possibilité légale ; il est suivi de de + infinitif.",
+                "de": "Le droit ist das Recht, etwas zu tun; danach steht de + Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "au-sujet",
+              "context": {
+                "roleId": "conseiller",
+                "text": "Par quelle phrase votre lettre commence-t-elle ?"
+              },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je vous écris" },
+                { "tokenId": "t2", "text": "au sujet de" },
+                { "tokenId": "t3", "text": "ma commande livrée en retard." },
+                { "tokenId": "t5", "text": "Je vous écrit" },
+                { "tokenId": "t6", "text": "sur le sujet" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "With je the form is écris, and the expression is au sujet de.",
+                "fr": "Avec je, on écrit écris, et l’expression est au sujet de.",
+                "de": "Mit je heißt die Form écris, und der Ausdruck lautet au sujet de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "The customer reads out her letter. Fill each gap with an expression from this lesson, using the words in brackets.",
+            "fr": "La cliente lit sa lettre. Complète chaque trou avec une expression de la leçon, à l’aide des mots entre parenthèses.",
+            "de": "Die Kundin liest ihren Brief vor. Fülle jede Lücke mit einem Ausdruck aus dieser Lektion und benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "conseiller",
+                  "before": "Lisez-moi votre lettre. Quels sont les faits ?",
+                  "translation": {
+                    "en": "Read me your letter. What are the facts?",
+                    "de": "Lesen Sie mir Ihren Brief vor. Wie ist der Sachverhalt?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "cliente",
+                  "before": "",
+                  "translation": {
+                    "en": "I regret to note that the table delivered on 2 May is scratched.",
+                    "de": "Leider muss ich feststellen, dass der am 2. Mai gelieferte Tisch zerkratzt ist."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "regret",
+                    "accepted": { "answers": ["J’ai le regret de constater que"] },
+                    "answerExplanation": {
+                      "en": "She states the facts formally: J’ai le regret de constater que.",
+                      "fr": "Elle expose les faits sur un ton formel : J’ai le regret de constater que.",
+                      "de": "Sie legt den Sachverhalt förmlich dar: J’ai le regret de constater que."
+                    }
+                  },
+                  "after": "la table livrée le 2 mai est rayée. (le regret, constater)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "conseiller",
+                  "before": "C’est clair. Avez-vous rappelé vos démarches ?",
+                  "translation": {
+                    "en": "That is clear. Have you mentioned the steps you have taken?",
+                    "de": "Das ist klar. Haben Sie Ihre bisherigen Schritte erwähnt?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "cliente",
+                  "before": "",
+                  "translation": {
+                    "en": "Despite my reminders, you have not offered me any solution.",
+                    "de": "Trotz meiner Nachfragen haben Sie mir keine Lösung angeboten."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "relances",
+                    "accepted": { "answers": ["Malgré mes relances", "En dépit de mes relances"] },
+                    "answerExplanation": {
+                      "en": "Malgré (or the more formal en dépit de) + mes relances shows that she has already tried.",
+                      "fr": "Malgré (ou en dépit de, plus soutenu) + mes relances montre qu’elle a déjà essayé.",
+                      "de": "Malgré (oder das gehobenere en dépit de) + mes relances zeigt, dass sie es schon versucht hat."
+                    }
+                  },
+                  "after": ", vous ne m’avez proposé aucune solution. (relances)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "conseiller",
+                  "before": "Très bien. Et que demandez-vous précisément ?",
+                  "translation": {
+                    "en": "Very good. And what exactly are you asking for?",
+                    "de": "Sehr gut. Und was genau verlangen Sie?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "cliente",
+                  "before": "",
+                  "translation": {
+                    "en": "I would ask you to replace this table at your expense.",
+                    "de": "Ich bitte Sie, diesen Tisch auf Ihre Kosten zu ersetzen."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "demande",
+                    "accepted": {
+                      "answers": [
+                        "Je vous demande de bien vouloir",
+                        "Je vous demanderais de bien vouloir",
+                        "Je vous demanderai de bien vouloir",
+                        "Je voudrais vous demander de bien vouloir",
+                        "J’aimerais vous demander de bien vouloir",
+                        "Je souhaite vous demander de bien vouloir",
+                        "Je souhaiterais vous demander de bien vouloir"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A firm but courteous request: Je vous demande de bien vouloir + infinitive.",
+                      "fr": "Une demande ferme mais courtoise : Je vous demande de bien vouloir + infinitif.",
+                      "de": "Eine bestimmte, aber höfliche Bitte: Je vous demande de bien vouloir + Infinitiv."
+                    }
+                  },
+                  "after": "remplacer cette table à vos frais. (demander, bien vouloir)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "conseiller",
+                  "before": "Parfait. Fixez maintenant une date limite.",
+                  "translation": {
+                    "en": "Perfect. Now set a deadline.",
+                    "de": "Perfekt. Setzen Sie jetzt eine Frist."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "cliente",
+                  "before": "",
+                  "translation": {
+                    "en": "If I do not hear from you before 30 June, I will refer the matter to the consumer ombudsman.",
+                    "de": "Sollte ich vor dem 30. Juni keine Antwort von Ihnen erhalten, wende ich mich an die Verbraucherschlichtungsstelle."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "sans-reponse",
+                    "accepted": {
+                      "answers": [
+                        "Sans réponse de votre part",
+                        "Sans une réponse de votre part",
+                        "Sans aucune réponse de votre part"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Sans réponse de votre part + a date sets the deadline.",
+                      "fr": "Sans réponse de votre part + une date fixe le délai.",
+                      "de": "Sans réponse de votre part + Datum setzt die Frist."
+                    }
+                  },
+                  "after": "avant le 30 juin, je saisirai le médiateur de la consommation. (sans, réponse, votre part)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "conseiller",
+                  "before": "Excellent. N’oubliez pas la photo de la rayure.",
+                  "translation": {
+                    "en": "Excellent. Do not forget the photo of the scratch.",
+                    "de": "Ausgezeichnet. Vergessen Sie das Foto des Kratzers nicht."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "cliente",
+                  "before": "Elle est jointe à la lettre. Merci beaucoup !",
+                  "translation": {
+                    "en": "It is enclosed with the letter. Thank you very much!",
+                    "de": "Es liegt dem Brief bei. Vielen Dank!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

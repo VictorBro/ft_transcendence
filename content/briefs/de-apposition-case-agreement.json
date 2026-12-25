@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 2,
+  "id": "de-apposition-case-agreement",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Mit Herrn Weber, unserem Leiter: Appositionen",
+  "objective": {
+    "en": "Attach appositions and phrases with als in the same case as the word they refer to, including in dates.",
+    "fr": "Accorder en cas les appositions et les groupes avec als avec le mot auquel ils se rapportent, y compris dans les dates.",
+    "de": "Appositionen und Gruppen mit als im selben Kasus wie ihr Bezugswort anschließen, auch bei Datumsangaben."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:55:15.835Z",
+    "inputHashes": { "outline": "a659f46c0a4f8b5444e77e288c563e2d1e1ef0463a1cbd5b2abe5d5236147c20" }
+  },
+  "kind": "grammar",
+  "topic": "agreement",
+  "scopeBoundaries": {
+    "en": "Covers appositions placed after a noun, als phrases referring to a person or thing, and dates after a weekday. Excludes comparisons with als and wie, and names of the type die Stadt Berlin.",
+    "fr": "Couvre les appositions placées après le nom, les groupes avec als et les dates après un jour de la semaine. Exclut les comparaisons avec als et wie et les noms du type die Stadt Berlin.",
+    "de": "Behandelt nachgestellte Appositionen, Gruppen mit als und Datumsangaben nach einem Wochentag. Ausgeschlossen sind Vergleiche mit als und wie sowie Namen vom Typ die Stadt Berlin."
+  },
+  "prerequisites": [
+    {
+      "en": "Adjective endings in all four cases, with and without an article",
+      "fr": "Les terminaisons de l’adjectif aux quatre cas, avec et sans article",
+      "de": "Adjektivendungen in allen vier Kasus, mit und ohne Artikel"
+    },
+    {
+      "en": "The n-declension: den Kollegen, Herrn Weber",
+      "fr": "La déclinaison faible : den Kollegen, Herrn Weber",
+      "de": "Die n-Deklination: den Kollegen, Herrn Weber"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-same-case",
+      "summary": {
+        "en": "An apposition with an article or possessive takes the case of its reference word: mit Herrn Weber, unserem Leiter.",
+        "fr": "Une apposition avec article ou possessif prend le cas du mot auquel elle se rapporte : mit Herrn Weber, unserem Leiter.",
+        "de": "Eine Apposition mit Artikelwort steht im Kasus ihres Bezugsworts: mit Herrn Weber, unserem Leiter."
+      }
+    },
+    {
+      "id": "rule-genitive",
+      "summary": {
+        "en": "After a genitive, an apposition with an article is in the genitive too: das Haus meines Nachbarn, eines Lehrers.",
+        "fr": "Après un génitif, l’apposition avec article est aussi au génitif : das Haus meines Nachbarn, eines Lehrers.",
+        "de": "Nach einem Genitiv steht auch die Apposition mit Artikel im Genitiv: das Haus meines Nachbarn, eines Lehrers."
+      }
+    },
+    {
+      "id": "rule-als",
+      "summary": {
+        "en": "An als phrase takes the case of its reference word (ihm als gutem Arzt); after a possessive it is in the nominative (sein Ruf als guter Arzt).",
+        "fr": "Le groupe avec als prend le cas du mot auquel il se rapporte (ihm als gutem Arzt) ; après un possessif, il est au nominatif (sein Ruf als guter Arzt).",
+        "de": "Die als-Gruppe steht im Kasus ihres Bezugsworts (ihm als gutem Arzt); nach einem Possessivartikel steht sie im Nominativ (sein Ruf als guter Arzt)."
+      }
+    },
+    {
+      "id": "rule-dates",
+      "summary": {
+        "en": "The date takes the case of the weekday: am Montag, dem 3. Mai; für Montag, den 3. Mai. After am, den is also correct.",
+        "fr": "La date prend le cas du jour : am Montag, dem 3. Mai ; für Montag, den 3. Mai. Après am, den est aussi correct.",
+        "de": "Das Datum steht im Kasus des Wochentags: am Montag, dem 3. Mai; für Montag, den 3. Mai. Nach am ist auch den richtig."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-apposition",
+      "title": {
+        "en": "Appositions after a noun",
+        "fr": "L’apposition après le nom",
+        "de": "Die nachgestellte Apposition"
+      },
+      "ruleIds": ["rule-same-case", "rule-genitive"],
+      "explanationPlan": {
+        "en": "Show that the apposition copies the case of its reference word in all four cases and stands between commas. Treat the genitive separately, including the nominative when there is no article or adjective.",
+        "fr": "Montrer que l’apposition reprend le cas du mot auquel elle se rapporte aux quatre cas et se place entre virgules. Traiter le génitif à part, avec le nominatif en l’absence d’article et d’adjectif.",
+        "de": "Zeigen, dass die Apposition in allen vier Kasus den Kasus ihres Bezugsworts übernimmt und zwischen Kommas steht. Den Genitiv gesondert behandeln, auch den Nominativ ohne Artikel und Adjektiv."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ich habe mit Herrn Weber, unserem Leiter, gesprochen.",
+          "translation": {
+            "en": "I spoke to Mr Weber, our manager.",
+            "fr": "J’ai parlé avec M. Weber, notre directeur."
+          }
+        },
+        {
+          "text": "Für Frau Kaya, unsere neue Kollegin, ist alles vorbereitet.",
+          "translation": {
+            "en": "Everything is ready for Ms Kaya, our new colleague.",
+            "fr": "Tout est prêt pour Mme Kaya, notre nouvelle collègue."
+          }
+        },
+        {
+          "text": "Wir gedachten des Gründers, eines leidenschaftlichen Ingenieurs.",
+          "translation": {
+            "en": "We commemorated the founder, a passionate engineer.",
+            "fr": "Nous avons rendu hommage au fondateur, un ingénieur passionné."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The dative is not a default case for appositions: für Herrn Weber, unseren Leiter, not unserem.",
+          "fr": "Le datif n’est pas le cas par défaut de l’apposition : für Herrn Weber, unseren Leiter, et non unserem.",
+          "de": "Der Dativ ist kein Standardkasus für Appositionen: für Herrn Weber, unseren Leiter, nicht unserem."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-app-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-same-case", "rule-genitive"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-app-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-same-case", "rule-genitive"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-app-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-same-case", "rule-genitive"],
+          "estimatedDurationS": 90
+        }
+      ]
+    },
+    {
+      "id": "block-als",
+      "title": { "en": "Phrases with als", "fr": "Les groupes avec als", "de": "Gruppen mit als" },
+      "ruleIds": ["rule-als"],
+      "explanationPlan": {
+        "en": "Show that the als phrase agrees with its reference word and that the ending reveals who is meant. Then present the nominative after a possessive and mention verbs such as sich fühlen.",
+        "fr": "Montrer que le groupe avec als s’accorde avec le mot auquel il se rapporte et que la terminaison révèle de qui on parle. Présenter ensuite le nominatif après un possessif et signaler des verbes comme sich fühlen.",
+        "de": "Zeigen, dass die als-Gruppe mit ihrem Bezugswort übereinstimmt und die Endung verrät, wer gemeint ist. Danach den Nominativ nach Possessivartikeln vorstellen und Verben wie sich fühlen erwähnen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ihm als Arzt vertraut sie.",
+          "translation": {
+            "en": "She trusts him as a doctor.",
+            "fr": "Elle lui fait confiance en tant que médecin."
+          }
+        },
+        {
+          "text": "Ihr als erfahrener Anwältin kann man nichts vormachen.",
+          "translation": {
+            "en": "As an experienced lawyer, she can’t be fooled.",
+            "fr": "Avocate expérimentée, elle ne se laisse pas tromper."
+          }
+        },
+        {
+          "text": "Sein Ruf als zuverlässiger Handwerker hat gelitten.",
+          "translation": {
+            "en": "His reputation as a reliable tradesman has suffered.",
+            "fr": "Sa réputation d’artisan fiable a souffert."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Ich rate dir als guter Freund: I am the friend. Ich rate dir als gutem Freund: you are the friend.",
+          "fr": "Ich rate dir als guter Freund : l’ami, c’est moi. Ich rate dir als gutem Freund : l’ami, c’est toi.",
+          "de": "Ich rate dir als guter Freund: Der Freund bin ich. Ich rate dir als gutem Freund: Der Freund bist du."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-als-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-als"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-als-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-als"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-als-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 2,
+          "ruleIds": ["rule-als"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-dates",
+      "title": { "en": "Weekday and date", "fr": "Jour et date", "de": "Wochentag und Datum" },
+      "ruleIds": ["rule-dates"],
+      "explanationPlan": {
+        "en": "Treat the date as an apposition to the weekday. Contrast dative, accusative and nominative, and explain why den is also correct after am.",
+        "fr": "Traiter la date comme une apposition au jour de la semaine. Opposer datif, accusatif et nominatif, et expliquer pourquoi den est aussi correct après am.",
+        "de": "Das Datum als Apposition zum Wochentag behandeln. Dativ, Akkusativ und Nominativ gegenüberstellen und erklären, warum nach am auch den richtig ist."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Wir treffen uns am Montag, dem 3. Mai.",
+          "translation": {
+            "en": "We are meeting on Monday 3 May.",
+            "fr": "Nous nous retrouvons le lundi 3 mai."
+          }
+        },
+        {
+          "text": "Der Termin ist für Montag, den 3. Mai, geplant.",
+          "translation": {
+            "en": "The appointment is planned for Monday 3 May.",
+            "fr": "Le rendez-vous est prévu pour le lundi 3 mai."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Am Montag, den 3. Mai is not a mistake: here the date is an independent time expression in the accusative.",
+          "fr": "Am Montag, den 3. Mai n’est pas une faute : la date est ici un complément de temps indépendant à l’accusatif.",
+          "de": "Am Montag, den 3. Mai ist kein Fehler: Das Datum ist hier eine selbstständige Zeitangabe im Akkusativ."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-date-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-dates"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-date-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-dates"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-apposition",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-same-case", "rule-genitive"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-als",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-als"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-dates",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-dates"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

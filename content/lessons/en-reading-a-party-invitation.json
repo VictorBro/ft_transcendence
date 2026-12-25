@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-party-invitation",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a party invitation",
+  "objective": {
+    "en": "Read a birthday party invitation and find the occasion, the date, the time, the place, what to bring and how to reply.",
+    "fr": "Lire une invitation à une fête d’anniversaire et trouver l’occasion, la date, l’heure, le lieu, ce qu’il faut apporter et comment répondre.",
+    "de": "Eine Einladung zu einer Geburtstagsparty lesen und Anlass, Datum, Uhrzeit und Ort finden, und was man mitbringen und wie man antworten soll."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:03:57.781Z",
+    "inputHashes": {
+      "outline": "4a968cb2a81ba158ea0721c8702978ce0e76f338337ad62cf2d45d16d1dd3be3",
+      "brief": "679fb45648fc84867d1e45e743b1d055dc2715ab9649dd31140f39737431c76e"
+    }
+  },
+  "kind": "reading",
+  "theme": "relations",
+  "genre": "invitation",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "It’s party time!",
+      "meta": ["To: Ben", "From: Mia"],
+      "paragraphs": [
+        "Hi Ben! It’s my birthday in May. Please come to my party!",
+        "Date: Saturday 15 May\nTime: 7 pm\nPlace: my flat, 12 Park Road, next to the library",
+        "There’s pizza at 7.30 and birthday cake at 9. Please bring a drink and some music. No presents, please!",
+        "Please reply by 10 May. Send me a message: 07700 900123.\nLove, Mia"
+      ],
+      "highlights": [
+        { "keywordId": "come", "text": "come" },
+        { "keywordId": "place", "text": "Place" },
+        { "keywordId": "bring", "text": "bring" },
+        { "keywordId": "reply", "text": "reply" },
+        { "keywordId": "by-10-may", "text": "by 10 May" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["Leo", "Monday 10:20"],
+      "paragraphs": [
+        "Hi Anna! My birthday party is on Friday 4 June at 6 pm. Come to Café Roma, next to the bank!",
+        "There’s food and cake. Please bring your guitar! Please call me by 1 June. Leo"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["come", "place", "bring", "reply", "by-10-may"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["come", "place", "bring", "reply", "by-10-may"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 55
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why does Mia write to Ben?",
+              "options": [
+                { "optionId": "o1", "text": "To say thank you for a present" },
+                { "optionId": "o2", "text": "To invite him to her birthday party" },
+                { "optionId": "o3", "text": "To say Happy birthday to him" },
+                { "optionId": "o4", "text": "To ask the way to the library" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It’s my birthday and Please come to my party! show that this is an invitation. The birthday is Mia’s, not Ben’s.",
+                "fr": "It’s my birthday et Please come to my party! montrent que c’est une invitation. C’est l’anniversaire de Mia, pas celui de Ben.",
+                "de": "It’s my birthday und Please come to my party! zeigen: Das ist eine Einladung. Mia hat Geburtstag, nicht Ben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "When is the party?",
+              "options": [
+                { "optionId": "o1", "text": "On 10 May at 7 pm" },
+                { "optionId": "o2", "text": "On 10 May at 9 pm" },
+                { "optionId": "o3", "text": "On 15 May at 7 pm" },
+                { "optionId": "o4", "text": "On 15 May at 9 pm" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Look at Date: Saturday 15 May and Time: 7 pm. 10 May is the last day to reply, and 9 is the time for the cake.",
+                "fr": "Regarde Date: Saturday 15 May et Time: 7 pm. Le 10 mai est le dernier jour pour répondre, et 9 est l’heure du gâteau.",
+                "de": "Schau auf Date: Saturday 15 May und Time: 7 pm. Der 10. Mai ist der letzte Tag für die Antwort, und um 9 gibt es Kuchen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-place",
+              "question": "Where is the party?",
+              "options": [
+                { "optionId": "o1", "text": "At Mia’s flat" },
+                { "optionId": "o2", "text": "At the library" },
+                { "optionId": "o3", "text": "In a park" },
+                { "optionId": "o4", "text": "At Ben’s flat" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Mia writes Place: my flat. Park Road is the name of her street, and the library is next to her flat.",
+                "fr": "Mia écrit Place: my flat. Park Road est le nom de sa rue, et la bibliothèque est à côté de chez elle.",
+                "de": "Mia schreibt Place: my flat. Park Road ist der Name ihrer Straße, und die Bibliothek ist neben ihrer Wohnung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bring",
+              "question": "What does Ben need to bring?",
+              "options": [
+                { "optionId": "o1", "text": "A present and a card" },
+                { "optionId": "o2", "text": "A birthday cake" },
+                { "optionId": "o3", "text": "Some pizza" },
+                { "optionId": "o4", "text": "A drink and some music" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Please bring a drink and some music. There’s pizza and cake at the party, and Mia doesn’t want presents: No presents, please!",
+                "fr": "Please bring a drink and some music. Il y a de la pizza et du gâteau à la fête, et Mia ne veut pas de cadeaux : No presents, please!",
+                "de": "Please bring a drink and some music. Pizza und Kuchen gibt es auf der Party, und Mia möchte keine Geschenke: No presents, please!"
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-reply",
+              "statement": "It’s OK to reply to Mia on 14 May.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Please reply by 10 May means on 10 May or before. 14 May is too late.",
+                "fr": "Faux : Please reply by 10 May veut dire le 10 mai ou avant. Le 14 mai, c’est trop tard.",
+                "de": "Falsch: Please reply by 10 May heißt am 10. Mai oder früher. Der 14. Mai ist zu spät."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Ben says yes to Mia. What happens? Put it in order, from first to last.",
+            "fr": "Ben dit oui à Mia. Que se passe-t-il ? Remets dans l’ordre, du premier au dernier.",
+            "de": "Ben sagt Mia zu. Was passiert? Bring alles in die richtige Reihenfolge: Was kommt zuerst, was zuletzt?"
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "They eat pizza." },
+                { "pieceId": "p2", "text": "Ben comes to Mia’s flat with a drink." },
+                { "pieceId": "p4", "text": "They eat birthday cake." },
+                { "pieceId": "p1", "text": "Ben sends Mia a message." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First the reply (by 10 May), then the party on 15 May: it starts at 7 pm, there’s pizza at 7.30 and cake at 9. The card gives the reply last, but it comes first.",
+                "fr": "D’abord la réponse (by 10 May), puis la fête le 15 mai : elle commence à 7 pm, il y a de la pizza à 7.30 et du gâteau à 9. La carte parle de la réponse à la fin, mais elle vient en premier.",
+                "de": "Zuerst die Antwort (by 10 May), dann die Party am 15. Mai: Sie beginnt um 7 pm, um 7.30 gibt es Pizza und um 9 Kuchen. Die Karte nennt die Antwort am Ende, aber sie kommt zuerst."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 131,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-date",
+              "question": "What is the date of Leo’s party?",
+              "options": [
+                { "optionId": "o1", "text": "1 June" },
+                { "optionId": "o2", "text": "4 June" },
+                { "optionId": "o3", "text": "6 June" },
+                { "optionId": "o4", "text": "10 June" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "My birthday party is on Friday 4 June. 1 June is the last day to call Leo.",
+                "fr": "My birthday party is on Friday 4 June. Le 1er juin est le dernier jour pour appeler Leo.",
+                "de": "My birthday party is on Friday 4 June. Der 1. Juni ist der letzte Tag, um Leo anzurufen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-time",
+              "question": "What time is Leo’s party?",
+              "options": [
+                { "optionId": "o1", "text": "At 1 pm" },
+                { "optionId": "o2", "text": "At 4 pm" },
+                { "optionId": "o3", "text": "At 10:20" },
+                { "optionId": "o4", "text": "At 6 pm" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The party is at 6 pm. 10:20 is the time of the message.",
+                "fr": "La fête est à 6 pm (18 h). 10:20 est l’heure du message.",
+                "de": "Die Party ist um 6 pm (18 Uhr). 10:20 ist die Uhrzeit der Nachricht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-place",
+              "question": "Where is Leo’s party?",
+              "options": [
+                { "optionId": "o1", "text": "At a café" },
+                { "optionId": "o2", "text": "At a bank" },
+                { "optionId": "o3", "text": "At Leo’s flat" },
+                { "optionId": "o4", "text": "At Anna’s flat" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Come to Café Roma, next to the bank! The bank only helps Anna to find the café.",
+                "fr": "Come to Café Roma, next to the bank! La banque aide seulement Anna à trouver le café.",
+                "de": "Come to Café Roma, next to the bank! Die Bank hilft Anna nur, das Café zu finden."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-bring",
+              "statement": "Leo asks Anna to bring a cake.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: There’s food and cake at the party. Leo writes: Please bring your guitar!",
+                "fr": "Faux : il y a à manger et du gâteau à la fête (There’s food and cake). Leo écrit : Please bring your guitar!",
+                "de": "Falsch: Essen und Kuchen gibt es auf der Party (There’s food and cake). Leo schreibt: Please bring your guitar!"
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-reply",
+              "question": "What does Leo ask Anna to do by 1 June?",
+              "options": [
+                { "optionId": "o1", "text": "Send him an email" },
+                { "optionId": "o2", "text": "Write him a card" },
+                { "optionId": "o3", "text": "Call him" },
+                { "optionId": "o4", "text": "Buy a guitar" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Please call me by 1 June: Leo wants a phone call on 1 June or before.",
+                "fr": "Please call me by 1 June : Leo veut un appel le 1er juin ou avant.",
+                "de": "Please call me by 1 June: Leo möchte am 1. Juni oder früher einen Anruf."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

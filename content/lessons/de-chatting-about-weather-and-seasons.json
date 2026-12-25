@@ -1,0 +1,1579 @@
+{
+  "schemaVersion": 2,
+  "id": "de-chatting-about-weather-and-seasons",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Über Wetter und Jahreszeiten plaudern",
+  "objective": {
+    "en": "Chat with a neighbour or colleague about the weather, compare the climate in two places and say which season you like best.",
+    "fr": "Bavarder avec un voisin ou une collègue du temps qu’il fait, comparer le climat de deux endroits et dire quelle saison tu préfères.",
+    "de": "Mit Nachbarn oder Kollegen über das Wetter plaudern, das Klima an zwei Orten vergleichen und sagen, welche Jahreszeit du am liebsten magst."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:34:44.891Z",
+    "inputHashes": {
+      "outline": "11eae730a0b8ac3134b2d237d4a4e8c8367cb936c04d892b7acf1c7d86aa6339",
+      "brief": "a6493200ba3f960a28e7cf807d4b49653d7780f3f79ebd9f496e1b9eb51f0122"
+    }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["jahreszeit", "klima", "hitze", "schatten", "mild"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "heute-kalt",
+                "da-hast-du-recht",
+                "bei-euch",
+                "bei-uns",
+                "welche-jahreszeit",
+                "am-liebsten",
+                "hoffentlich"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "nachbar",
+                  "text": "Hallo, Elena! Heute ist es aber kalt!",
+                  "translation": {
+                    "en": "Hello, Elena! It’s really cold today!",
+                    "fr": "Salut, Elena ! Qu’est-ce qu’il fait froid aujourd’hui !"
+                  },
+                  "note": {
+                    "en": "The weather is an easy topic to start a chat. Aber shows surprise.",
+                    "fr": "Le temps est un sujet facile pour lancer la conversation. Aber exprime la surprise.",
+                    "de": "Das Wetter ist ein einfaches Thema für den Anfang. Aber zeigt Überraschung."
+                  },
+                  "expressionIds": ["heute-kalt"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "nachbarin",
+                  "text": "Hallo, Jonas! Da hast du recht. Es sind minus fünf Grad.",
+                  "translation": {
+                    "en": "Hello, Jonas! You’re right about that. It’s minus five degrees.",
+                    "fr": "Salut, Jonas ! Là, tu as raison. Il fait moins cinq degrés."
+                  },
+                  "note": {
+                    "en": "Elena agrees, then adds a detail. This keeps the chat going.",
+                    "fr": "Elena est d’accord, puis ajoute un détail. La conversation continue ainsi.",
+                    "de": "Elena stimmt zu und nennt dann ein Detail. So geht das Gespräch weiter."
+                  },
+                  "expressionIds": ["da-hast-du-recht"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "nachbar",
+                  "text": "Du kommst doch aus Spanien. Bei euch ist es im Winter wärmer, oder?",
+                  "translation": {
+                    "en": "You come from Spain, don’t you? It’s warmer in winter where you come from, isn’t it?",
+                    "fr": "Tu viens bien d’Espagne. Chez vous, il fait plus chaud en hiver, non ?"
+                  },
+                  "note": {
+                    "en": "Euch is plural: Jonas means Elena and the people in Spain.",
+                    "fr": "Euch est un pluriel : Jonas parle d’Elena et des gens en Espagne.",
+                    "de": "Euch ist Plural: Jonas meint Elena und die Menschen in Spanien."
+                  },
+                  "expressionIds": ["bei-euch"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "nachbarin",
+                  "text": "Ja, bei uns ist es im Januar oft mild. Das Klima ist ganz anders.",
+                  "translation": {
+                    "en": "Yes, back home it’s often mild in January. The climate is quite different.",
+                    "fr": "Oui, chez nous, il fait souvent doux en janvier. Le climat est tout à fait différent."
+                  },
+                  "note": {
+                    "en": "The question says bei euch, the answer says bei uns.",
+                    "fr": "La question dit bei euch, la réponse dit bei uns.",
+                    "de": "Die Frage sagt bei euch, die Antwort sagt bei uns."
+                  },
+                  "expressionIds": ["bei-uns"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "nachbar",
+                  "text": "Und wie ist es im Sommer?",
+                  "translation": {
+                    "en": "And what is it like in summer?",
+                    "fr": "Et comment est-ce en été ?"
+                  },
+                  "note": {
+                    "en": "A short question with und shows that you are interested.",
+                    "fr": "Une courte question avec und montre que tu t’intéresses à l’autre.",
+                    "de": "Eine kurze Frage mit und zeigt dein Interesse."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "nachbarin",
+                  "text": "Da ist die Hitze manchmal schlimm. Alle sitzen im Schatten.",
+                  "translation": {
+                    "en": "The heat is sometimes awful then. Everyone sits in the shade.",
+                    "fr": "La grosse chaleur est parfois terrible. Tout le monde s’assoit à l’ombre."
+                  },
+                  "note": {
+                    "en": "Da means “then” here: in summer.",
+                    "fr": "Da veut dire ici « à ce moment-là » : en été.",
+                    "de": "Da heißt hier: im Sommer."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "nachbar",
+                  "text": "Welche Jahreszeit magst du am liebsten?",
+                  "translation": {
+                    "en": "Which season do you like best?",
+                    "fr": "Quelle saison préfères-tu ?"
+                  },
+                  "note": {
+                    "en": "Jahreszeit is feminine, so the question word is welche.",
+                    "fr": "Jahreszeit est féminin, donc le mot interrogatif est welche.",
+                    "de": "Jahreszeit ist feminin, deshalb heißt das Fragewort welche."
+                  },
+                  "expressionIds": ["welche-jahreszeit"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "nachbarin",
+                  "text": "Am liebsten mag ich den Frühling. Und du?",
+                  "translation": {
+                    "en": "What I like best is spring. And you?",
+                    "fr": "Ce que je préfère, c’est le printemps. Et toi ?"
+                  },
+                  "note": {
+                    "en": "With Und du? you give the question back.",
+                    "fr": "Avec Und du?, tu renvoies la question.",
+                    "de": "Mit Und du? gibst du die Frage zurück."
+                  },
+                  "expressionIds": ["am-liebsten"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "nachbar",
+                  "text": "Ich mag den Herbst. Da ist es nicht so heiß wie im Sommer.",
+                  "translation": {
+                    "en": "I like autumn. It’s not as hot then as in summer.",
+                    "fr": "J’aime l’automne. Il ne fait pas aussi chaud qu’en été."
+                  },
+                  "note": {
+                    "en": "Nicht so … wie compares two seasons.",
+                    "fr": "Nicht so … wie compare deux saisons.",
+                    "de": "Mit nicht so … wie vergleichst du zwei Jahreszeiten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "nachbarin",
+                  "text": "Stimmt. Hoffentlich wird es bald wärmer!",
+                  "translation": {
+                    "en": "True. Hopefully it will soon get warmer!",
+                    "fr": "C’est vrai. J’espère qu’il va bientôt faire plus chaud !"
+                  },
+                  "note": {
+                    "en": "Stimmt is a short way to agree.",
+                    "fr": "Stimmt est une façon courte de dire que tu es d’accord.",
+                    "de": "Stimmt ist eine kurze Zustimmung."
+                  },
+                  "expressionIds": ["hoffentlich"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "nachbar",
+                  "text": "Ja, hoffentlich! Dann trinken wir einen Kaffee im Garten.",
+                  "translation": {
+                    "en": "Yes, hopefully! Then we’ll have a coffee in the garden.",
+                    "fr": "Oui, espérons-le ! Alors, on boira un café dans le jardin."
+                  },
+                  "note": {
+                    "en": "Hoffentlich! can also stand alone as an answer.",
+                    "fr": "Hoffentlich! peut aussi être une réponse à lui seul.",
+                    "de": "Hoffentlich! kann auch allein als Antwort stehen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "nachbarin",
+                  "text": "Gern! Bis bald, Jonas!",
+                  "translation": {
+                    "en": "I’d love to! See you soon, Jonas!",
+                    "fr": "Avec plaisir ! À bientôt, Jonas !"
+                  },
+                  "note": {
+                    "en": "A friendly end to a short chat.",
+                    "fr": "Une fin sympathique pour une petite conversation.",
+                    "de": "Ein freundliches Ende für ein kurzes Gespräch."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "heute-kalt",
+                  "answerExplanation": {
+                    "en": "Heute is today; aber shows surprise.",
+                    "fr": "Heute veut dire aujourd’hui ; aber exprime la surprise.",
+                    "de": "Aber zeigt hier Überraschung."
+                  }
+                },
+                {
+                  "id": "da-hast-du-recht",
+                  "answerExplanation": {
+                    "en": "Recht haben means to be right.",
+                    "fr": "Recht haben veut dire avoir raison.",
+                    "de": "Recht haben heißt: Was man sagt, ist richtig."
+                  }
+                },
+                {
+                  "id": "bei-euch",
+                  "answerExplanation": {
+                    "en": "Bei euch is about the other person’s region; oder? asks for confirmation.",
+                    "fr": "Bei euch parle de la région de l’autre ; oder? demande une confirmation.",
+                    "de": "Bei euch meint die Region der anderen Person; oder? bittet um Bestätigung."
+                  }
+                },
+                {
+                  "id": "bei-uns",
+                  "answerExplanation": {
+                    "en": "Bei uns is about your own region or country.",
+                    "fr": "Bei uns parle de ta région ou de ton pays.",
+                    "de": "Bei uns meint die eigene Region oder das eigene Land."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "welche-jahreszeit",
+                  "answerExplanation": {
+                    "en": "Welche Jahreszeit asks which season.",
+                    "fr": "Welche Jahreszeit demande quelle saison.",
+                    "de": "Welche Jahreszeit fragt nach Frühling, Sommer, Herbst oder Winter."
+                  }
+                },
+                {
+                  "id": "am-liebsten",
+                  "answerExplanation": {
+                    "en": "Am liebsten is the superlative of gern: it names your favourite.",
+                    "fr": "Am liebsten est le superlatif de gern : il nomme ce que tu préfères.",
+                    "de": "Am liebsten ist der Superlativ von gern: So nennst du deinen Favoriten."
+                  }
+                },
+                {
+                  "id": "hoffentlich",
+                  "answerExplanation": {
+                    "en": "Hoffentlich expresses a hope, wird a change.",
+                    "fr": "Hoffentlich exprime un espoir, wird un changement.",
+                    "de": "Hoffentlich zeigt eine Hoffnung, wird eine Veränderung."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "jahreszeit",
+                  "answerExplanation": {
+                    "en": "Jahr (year) + Zeit (time): die Jahreszeit.",
+                    "fr": "Jahr (année) + Zeit (temps) : die Jahreszeit.",
+                    "de": "Jahr + Zeit: die Jahreszeit."
+                  }
+                },
+                {
+                  "id": "klima",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Klima.",
+                    "fr": "Nom neutre : das Klima.",
+                    "de": "Neutrales Nomen: das Klima."
+                  }
+                },
+                {
+                  "id": "hitze",
+                  "answerExplanation": {
+                    "en": "Feminine noun, from the same family as heiß: die Hitze.",
+                    "fr": "Nom féminin, de la même famille que heiß : die Hitze.",
+                    "de": "Feminines Nomen, verwandt mit heiß: die Hitze."
+                  }
+                },
+                {
+                  "id": "schatten",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Schatten, im Schatten.",
+                    "fr": "Nom masculin : der Schatten, im Schatten.",
+                    "de": "Maskulines Nomen: der Schatten, im Schatten."
+                  }
+                },
+                {
+                  "id": "mild",
+                  "answerExplanation": {
+                    "en": "Mild describes weather between cold and hot.",
+                    "fr": "Mild décrit un temps entre le froid et le chaud.",
+                    "de": "Mild beschreibt Wetter zwischen kalt und heiß."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["jahreszeit", "klima", "hitze", "schatten"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "heute-kalt",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Guten Morgen, Jonas! Warum trägst du zwei Pullover?"
+              },
+              "roleId": "nachbar",
+              "before": "Guten Morgen!",
+              "after": "Es sind minus acht Grad.",
+              "choiceExpressionIds": [
+                "da-hast-du-recht",
+                "heute-kalt",
+                "welche-jahreszeit",
+                "bei-uns"
+              ],
+              "answerExplanation": {
+                "en": "Two pullovers and minus eight degrees: it is very cold.",
+                "fr": "Deux pulls et moins huit degrés : il fait très froid.",
+                "de": "Zwei Pullover und minus acht Grad: Es ist sehr kalt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "da-hast-du-recht",
+              "context": { "roleId": "nachbar", "text": "Dieser Winter ist viel zu lang." },
+              "roleId": "nachbarin",
+              "before": "",
+              "after": "Er dauert schon fünf Monate.",
+              "choiceExpressionIds": [
+                "welche-jahreszeit",
+                "am-liebsten",
+                "da-hast-du-recht",
+                "hoffentlich"
+              ],
+              "answerExplanation": {
+                "en": "Elena agrees with Jonas and gives a reason.",
+                "fr": "Elena est d’accord avec Jonas et donne une raison.",
+                "de": "Elena stimmt Jonas zu und nennt einen Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "bei-euch",
+              "context": { "roleId": "nachbarin", "text": "Ich komme aus Südspanien, aus Málaga." },
+              "roleId": "nachbar",
+              "before": "Ach, schön!",
+              "after": "",
+              "choiceExpressionIds": ["bei-euch", "da-hast-du-recht", "am-liebsten", "hoffentlich"],
+              "answerExplanation": {
+                "en": "Jonas asks about the weather in Elena’s region: bei euch.",
+                "fr": "Jonas pose une question sur le temps dans la région d’Elena : bei euch.",
+                "de": "Jonas fragt nach dem Wetter in Elenas Region: bei euch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "bei-uns",
+              "context": {
+                "roleId": "nachbar",
+                "text": "Wie ist das Wetter im Winter in Spanien?"
+              },
+              "roleId": "nachbarin",
+              "before": "",
+              "after": "meistens mild und sonnig.",
+              "choiceExpressionIds": ["hoffentlich", "heute-kalt", "am-liebsten", "bei-uns"],
+              "answerExplanation": {
+                "en": "Elena describes the weather in her country: Bei uns ist es …",
+                "fr": "Elena décrit le temps dans son pays : Bei uns ist es …",
+                "de": "Elena beschreibt das Wetter in ihrem Land: Bei uns ist es …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "welche-jahreszeit",
+              "context": { "roleId": "nachbarin", "text": "Ich mag den Winter nicht." },
+              "roleId": "nachbar",
+              "before": "Nein?",
+              "after": "Den Sommer oder den Herbst?",
+              "choiceExpressionIds": [
+                "bei-uns",
+                "welche-jahreszeit",
+                "da-hast-du-recht",
+                "heute-kalt"
+              ],
+              "answerExplanation": {
+                "en": "Summer and autumn are possible answers to the question about the season.",
+                "fr": "L’été et l’automne sont des réponses possibles à la question sur la saison.",
+                "de": "Sommer und Herbst sind mögliche Antworten auf die Frage nach der Jahreszeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "am-liebsten",
+              "context": { "roleId": "nachbar", "text": "Magst du den Sommer?" },
+              "roleId": "nachbarin",
+              "before": "Nicht so sehr.",
+              "after": "den Herbst.",
+              "choiceExpressionIds": ["bei-uns", "hoffentlich", "am-liebsten", "welche-jahreszeit"],
+              "answerExplanation": {
+                "en": "Den Herbst is accusative: it goes with mag ich.",
+                "fr": "Den Herbst est à l’accusatif : il va avec mag ich.",
+                "de": "Den Herbst ist Akkusativ und passt zu mag ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "hoffentlich",
+              "context": { "roleId": "nachbarin", "text": "Es regnet schon seit drei Tagen." },
+              "roleId": "nachbar",
+              "before": "",
+              "after": "wieder trocken.",
+              "choiceExpressionIds": [
+                "hoffentlich",
+                "am-liebsten",
+                "da-hast-du-recht",
+                "welche-jahreszeit"
+              ],
+              "answerExplanation": {
+                "en": "After three days of rain, Jonas hopes for a change.",
+                "fr": "Après trois jours de pluie, Jonas espère un changement.",
+                "de": "Nach drei Tagen Regen hofft Jonas auf eine Veränderung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "heute-kalt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Heute" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "aber kalt!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Heute comes first, the verb second, then es. Aber stands before the adjective.",
+                "fr": "Heute est en première position, le verbe en deuxième, puis es. Aber est devant l’adjectif.",
+                "de": "Heute steht auf Position 1, das Verb auf Position 2, dann kommt es. Aber steht vor dem Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "da-hast-du-recht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "hast" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "recht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Da comes first, so the verb comes before du.",
+                "fr": "Da est en première position, donc le verbe vient avant du.",
+                "de": "Da steht auf Position 1, deshalb kommt das Verb vor du."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "bei-euch",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bei euch" },
+                { "tokenId": "t2", "text": "ist es" },
+                { "tokenId": "t3", "text": "im Winter" },
+                { "tokenId": "t4", "text": "wärmer," },
+                { "tokenId": "t5", "text": "oder?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The place comes first, then the verb. Oder? stands at the end, after a comma.",
+                "fr": "Le lieu vient d’abord, puis le verbe. Oder? est à la fin, après une virgule.",
+                "de": "Zuerst kommt der Ort, dann das Verb. Oder? steht am Ende nach einem Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "bei-uns",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bei uns" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "im Sommer" },
+                { "tokenId": "t5", "text": "sehr heiß." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After Bei uns comes the verb, then es, then the time.",
+                "fr": "Après Bei uns vient le verbe, puis es, puis le moment.",
+                "de": "Nach Bei uns kommt das Verb, dann es, dann die Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "welche-jahreszeit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Welche" },
+                { "tokenId": "t2", "text": "Jahreszeit" },
+                { "tokenId": "t3", "text": "magst" },
+                { "tokenId": "t4", "text": "du" },
+                { "tokenId": "t5", "text": "am liebsten?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Welche Jahreszeit stays together; the verb follows.",
+                "fr": "Welche Jahreszeit reste ensemble ; le verbe suit.",
+                "de": "Welche Jahreszeit bleibt zusammen; danach kommt das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "am-liebsten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Am liebsten" },
+                { "tokenId": "t2", "text": "mag" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "den Sommer" },
+                { "tokenId": "t5", "text": "am Meer." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Am liebsten comes first, so the verb comes before ich.",
+                "fr": "Am liebsten est en première position, donc le verbe vient avant ich.",
+                "de": "Am liebsten steht auf Position 1, deshalb kommt das Verb vor ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "hoffentlich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Hoffentlich" },
+                { "tokenId": "t2", "text": "wird" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "bald" },
+                { "tokenId": "t5", "text": "wieder warm." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After Hoffentlich comes the verb wird, then es.",
+                "fr": "Après Hoffentlich vient le verbe wird, puis es.",
+                "de": "Nach Hoffentlich kommt das Verb wird, dann es."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "heute-kalt",
+              "context": { "roleId": "nachbarin", "text": "Schau mal, da ist Eis auf dem Auto!" },
+              "roleId": "nachbar",
+              "options": [
+                { "optionId": "o1", "text": "Stimmt, heute ist es sehr heiß." },
+                { "optionId": "o2", "text": "Stimmt! Heute ist es aber kalt!" },
+                { "optionId": "o3", "text": "Am liebsten mag ich mein Fahrrad." },
+                { "optionId": "o4", "text": "Nein, ich komme aus Berlin." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ice on the car means that it is cold.",
+                "fr": "De la glace sur la voiture : il fait donc froid.",
+                "de": "Eis auf dem Auto heißt: Es ist kalt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "da-hast-du-recht",
+              "context": { "roleId": "nachbar", "text": "Im Frühling ist die Stadt am schönsten." },
+              "roleId": "nachbarin",
+              "options": [
+                { "optionId": "o1", "text": "Es sind minus fünf Grad." },
+                { "optionId": "o2", "text": "Nein, ich habe heute keine Zeit." },
+                { "optionId": "o3", "text": "Da hast du recht. Alles ist so grün." },
+                { "optionId": "o4", "text": "Bei uns ist es im Winter mild." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Jonas gives an opinion about spring; Elena agrees.",
+                "fr": "Jonas donne son avis sur le printemps ; Elena est d’accord.",
+                "de": "Jonas sagt seine Meinung über den Frühling; Elena stimmt zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "bei-euch",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "In Spanien trage ich im Winter keine Mütze."
+              },
+              "roleId": "nachbar",
+              "options": [
+                { "optionId": "o1", "text": "Bei euch ist es im Winter wärmer, oder?" },
+                { "optionId": "o2", "text": "Bei euch ist es im Winter kälter, oder?" },
+                { "optionId": "o3", "text": "Am liebsten mag ich deine Schuhe." },
+                { "optionId": "o4", "text": "Welche Mütze kaufst du heute?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Without a hat in winter: it must be warmer in Spain.",
+                "fr": "Sans bonnet en hiver : il fait sûrement plus chaud en Espagne.",
+                "de": "Im Winter ohne Mütze: In Spanien ist es sicher wärmer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "bei-uns",
+              "context": {
+                "roleId": "nachbar",
+                "text": "Ist es in Spanien im Oktober schon kalt?"
+              },
+              "roleId": "nachbarin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, am liebsten mag ich den Oktober." },
+                { "optionId": "o2", "text": "Ja, bei uns ist es im Oktober noch sehr heiß." },
+                { "optionId": "o3", "text": "Nein, hier regnet es heute nicht." },
+                { "optionId": "o4", "text": "Nein, bei uns ist es im Oktober noch warm." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Not cold yet, so nein, and still warm: noch warm.",
+                "fr": "Pas encore froid, donc nein, et encore chaud : noch warm.",
+                "de": "Noch nicht kalt, also nein, und noch warm."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "welche-jahreszeit",
+              "context": { "roleId": "nachbarin", "text": "Den Winter finde ich schrecklich." },
+              "roleId": "nachbar",
+              "options": [
+                { "optionId": "o1", "text": "Da hast du recht. Der Winter ist toll." },
+                { "optionId": "o2", "text": "Und welche Jahreszeit magst du am liebsten?" },
+                { "optionId": "o3", "text": "Und welche Sprache lernst du am liebsten?" },
+                { "optionId": "o4", "text": "Und wie spät ist es jetzt?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Elena does not like winter, so Jonas asks about her favourite season.",
+                "fr": "Elena n’aime pas l’hiver, donc Jonas demande quelle saison elle préfère.",
+                "de": "Elena mag den Winter nicht, also fragt Jonas nach ihrer liebsten Jahreszeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "am-liebsten",
+              "context": { "roleId": "nachbar", "text": "Welche Jahreszeit magst du am liebsten?" },
+              "roleId": "nachbarin",
+              "options": [
+                { "optionId": "o1", "text": "Am liebsten mag ich den Montag." },
+                { "optionId": "o2", "text": "Am liebsten mag ich Tee mit Milch." },
+                { "optionId": "o3", "text": "Am liebsten mag ich den Herbst." },
+                { "optionId": "o4", "text": "Im Herbst regnet es oft." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The question is about a season; the answer names one that she likes best.",
+                "fr": "La question porte sur une saison ; la réponse nomme celle qu’elle préfère.",
+                "de": "Jonas fragt nach einer Jahreszeit; Elena nennt ihre liebste."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "hoffentlich",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Es ist zu kalt. Ich möchte endlich wieder im Garten sitzen!"
+              },
+              "roleId": "nachbar",
+              "options": [
+                { "optionId": "o1", "text": "Ja, hoffentlich wird es bald wärmer." },
+                { "optionId": "o2", "text": "Ja, hoffentlich wird es bald kälter." },
+                { "optionId": "o3", "text": "Ja, heute ist es sehr heiß." },
+                { "optionId": "o4", "text": "Ja, ich mag Eis am liebsten." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "For sitting in the garden, warmer weather is needed.",
+                "fr": "Pour s’asseoir dans le jardin, il faut un temps plus chaud.",
+                "de": "Für den Garten braucht Elena wärmeres Wetter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-jahreszeit",
+              "wordId": "jahreszeit",
+              "prompt": {
+                "en": "season (spring, summer, autumn or winter)",
+                "fr": "saison (printemps, été, automne ou hiver)"
+              },
+              "accepted": { "answers": ["die Jahreszeit"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Jahreszeit.",
+                "fr": "Nom féminin : die Jahreszeit.",
+                "de": "Feminines Nomen: die Jahreszeit."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-klima",
+              "wordId": "klima",
+              "prompt": { "en": "climate", "fr": "climat" },
+              "accepted": { "answers": ["das Klima"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Klima.",
+                "fr": "Nom neutre : das Klima.",
+                "de": "Neutrales Nomen: das Klima."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-hitze",
+              "wordId": "hitze",
+              "prompt": {
+                "en": "heat (very hot weather, H…)",
+                "fr": "grosse chaleur (temps très chaud, H…)"
+              },
+              "accepted": { "answers": ["die Hitze"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Hitze.",
+                "fr": "Nom féminin : die Hitze.",
+                "de": "Feminines Nomen: die Hitze."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schatten",
+              "wordId": "schatten",
+              "prompt": { "en": "shade (out of the sun)", "fr": "ombre (à l’abri du soleil)" },
+              "accepted": { "answers": ["der Schatten"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Schatten.",
+                "fr": "Nom masculin : der Schatten.",
+                "de": "Maskulines Nomen: der Schatten."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mild",
+              "wordId": "mild",
+              "prompt": { "en": "mild (weather, m…)", "fr": "doux (temps, m…)" },
+              "accepted": { "answers": ["mild"] },
+              "answerExplanation": {
+                "en": "Adjective, so no article and a small letter: mild.",
+                "fr": "Adjectif, donc sans article et avec une minuscule : mild.",
+                "de": "Adjektiv, also ohne Artikel und klein geschrieben: mild."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "heute-kalt",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Guten Morgen, Jonas! Du trägst ja eine Mütze!"
+              },
+              "roleId": "nachbar",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja, heute" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "es aber" },
+                { "tokenId": "t4", "text": "kalt!" },
+                { "tokenId": "t5", "text": "hat" },
+                { "tokenId": "t6", "text": "Kälte!" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Use es ist with an adjective: es ist kalt. Hat is the wrong verb and Kälte is a noun.",
+                "fr": "On utilise es ist avec un adjectif : es ist kalt. Hat est le mauvais verbe et Kälte est un nom.",
+                "de": "Man sagt es ist mit einem Adjektiv: es ist kalt. Hat ist das falsche Verb und Kälte ist ein Nomen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "da-hast-du-recht",
+              "context": { "roleId": "nachbar", "text": "Der Sommer ist hier viel zu kurz." },
+              "roleId": "nachbarin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja, da" },
+                { "tokenId": "t2", "text": "hast" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "recht." },
+                { "tokenId": "t5", "text": "bist" },
+                { "tokenId": "t6", "text": "richtig." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The fixed expression is recht haben: neither bist nor richtig fits.",
+                "fr": "L’expression fixe est recht haben : ni bist ni richtig ne convient.",
+                "de": "Der feste Ausdruck ist recht haben: Weder bist noch richtig passt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "bei-euch",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "In Spanien haben wir an der Küste fast nie Schnee."
+              },
+              "roleId": "nachbar",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ach so, bei" },
+                { "tokenId": "t2", "text": "euch" },
+                { "tokenId": "t3", "text": "ist es" },
+                { "tokenId": "t4", "text": "im Winter wärmer, oder?" },
+                { "tokenId": "t5", "text": "euer" },
+                { "tokenId": "t6", "text": "sind es" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Bei takes the dative: euch, not euer. With wärmer the verb is singular: ist es.",
+                "fr": "Bei est suivi du datif : euch, pas euer. Avec wärmer, le verbe est au singulier : ist es.",
+                "de": "Nach bei steht der Dativ: euch, nicht euer. Bei wärmer steht das Verb im Singular: ist es."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "hoffentlich",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Jetzt sind es schon wieder minus zehn Grad."
+              },
+              "roleId": "nachbar",
+              "tokens": [
+                { "tokenId": "t1", "text": "Hoffentlich" },
+                { "tokenId": "t2", "text": "wird" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "bald Frühling!" },
+                { "tokenId": "t5", "text": "werden" },
+                { "tokenId": "t6", "text": "er" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "For weather and seasons the subject is es, not er, and the verb is wird, not werden.",
+                "fr": "Pour le temps et les saisons, le sujet est es, pas er, et le verbe est wird, pas werden.",
+                "de": "Bei Wetter und Jahreszeiten ist das Subjekt es, nicht er, und das Verb heißt wird, nicht werden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "nachbar",
+                  "before": "Hallo, Elena! Puh, ist das heute heiß!",
+                  "translation": {
+                    "en": "Hello, Elena! Phew, it’s so hot today!",
+                    "fr": "Salut, Elena ! Pfff, qu’est-ce qu’il fait chaud aujourd’hui !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "nachbarin",
+                  "before": "Hallo, Jonas! Ja, komm in den Schatten.",
+                  "translation": {
+                    "en": "Hello, Jonas! Yes, come into the shade.",
+                    "fr": "Salut, Jonas ! Oui, viens à l’ombre."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "nachbar",
+                  "before": "Danke! Ist der Sommer in Spanien auch so?",
+                  "translation": {
+                    "en": "Thanks! Is summer in Spain like this too?",
+                    "fr": "Merci ! L’été en Espagne est-il aussi comme ça ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "nachbarin",
+                  "before": "Ja.",
+                  "translation": {
+                    "en": "Yes. Back home, it’s even hotter in July.",
+                    "fr": "Oui. Chez nous, il fait encore plus chaud en juillet."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "bei-uns",
+                    "accepted": {
+                      "answers": [
+                        "Bei uns ist es",
+                        "Es ist bei uns",
+                        "Bei uns zu Hause ist es",
+                        "Bei uns zuhause ist es",
+                        "Bei uns daheim ist es",
+                        "Bei uns in Spanien ist es",
+                        "Bei uns ist’s",
+                        "Bei uns ist's"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Elena talks about her own country: Bei uns ist es …",
+                      "fr": "Elena parle de son pays : Bei uns ist es …",
+                      "de": "Elena spricht über ihr Land: Bei uns ist es …"
+                    }
+                  },
+                  "after": "im Juli noch heißer. (bei uns)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "nachbar",
+                  "before": "Oje!",
+                  "translation": {
+                    "en": "Oh dear! Which season do you like best?",
+                    "fr": "Oh là là ! Quelle saison préfères-tu ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "welche-jahreszeit",
+                    "accepted": {
+                      "answers": [
+                        "Welche Jahreszeit magst du am liebsten",
+                        "Welche Jahreszeit magst du am meisten"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jonas asks about her favourite season: Welche Jahreszeit magst du am liebsten?",
+                      "fr": "Jonas demande quelle saison elle préfère : Welche Jahreszeit magst du am liebsten?",
+                      "de": "Jonas fragt nach der liebsten Jahreszeit: Welche Jahreszeit magst du am liebsten?"
+                    }
+                  },
+                  "after": "? (Jahreszeit, mögen)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "nachbarin",
+                  "before": "",
+                  "translation": {
+                    "en": "What I like best is autumn. It’s often mild then.",
+                    "fr": "Ce que je préfère, c’est l’automne. Il fait souvent doux."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "am-liebsten",
+                    "accepted": {
+                      "answers": [
+                        "Am liebsten mag ich",
+                        "Ich mag am liebsten",
+                        "Am meisten mag ich",
+                        "Ich mag am meisten"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Elena names her favourite season: Am liebsten mag ich den Herbst.",
+                      "fr": "Elena nomme sa saison préférée : Am liebsten mag ich den Herbst.",
+                      "de": "Elena nennt ihre liebste Jahreszeit: Am liebsten mag ich den Herbst."
+                    }
+                  },
+                  "after": "den Herbst. Da ist es oft mild. (mögen)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "nachbar",
+                  "before": "Ich mag den Winter und den Schnee.",
+                  "translation": {
+                    "en": "I like winter and the snow.",
+                    "fr": "Moi, j’aime l’hiver et la neige."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "nachbarin",
+                  "before": "Wirklich? Im Winter ist es doch so dunkel!",
+                  "translation": {
+                    "en": "Really? But it’s so dark in winter!",
+                    "fr": "Vraiment ? Mais il fait si sombre en hiver !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "nachbar",
+                  "before": "Ja, aber jetzt sind es 35 Grad!",
+                  "translation": {
+                    "en": "Yes, but it’s 35 degrees now! Hopefully it will soon get cooler.",
+                    "fr": "Oui, mais maintenant il fait 35 degrés ! J’espère qu’il va bientôt faire plus frais."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "hoffentlich",
+                    "accepted": {
+                      "answers": [
+                        "Hoffentlich wird es bald",
+                        "Es wird hoffentlich bald",
+                        "Bald wird es hoffentlich",
+                        "Hoffentlich wird es schon bald",
+                        "Hoffentlich wird’s bald",
+                        "Hoffentlich wird's bald"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jonas hopes for a change: Hoffentlich wird es bald kühler.",
+                      "fr": "Jonas espère un changement : Hoffentlich wird es bald kühler.",
+                      "de": "Jonas hofft auf eine Veränderung: Hoffentlich wird es bald kühler."
+                    }
+                  },
+                  "after": "kühler. (hoffentlich, werden)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "nachbarin",
+                  "before": "Am Abend ist es sicher besser.",
+                  "translation": {
+                    "en": "I’m sure it will be better in the evening.",
+                    "fr": "Ce sera sûrement mieux ce soir."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "nachbar",
+                  "before": "Gut, dann essen wir am Abend ein Eis!",
+                  "translation": {
+                    "en": "Good, then let’s have an ice cream in the evening!",
+                    "fr": "Bien, alors on mangera une glace ce soir !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "nachbarin",
+                  "before": "Gute Idee! Bis später, Jonas!",
+                  "translation": {
+                    "en": "Good idea! See you later, Jonas!",
+                    "fr": "Bonne idée ! À plus tard, Jonas !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

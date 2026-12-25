@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-booking-a-table",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Réserver une table au restaurant",
+  "objective": {
+    "en": "Book a table by phone: say the day, the time and how many people, give your name, and understand when the restaurant is full.",
+    "fr": "Réserver une table par téléphone : dire le jour, l’heure et le nombre de personnes, donner son nom et comprendre que c’est complet.",
+    "de": "Telefonisch einen Tisch reservieren: Tag, Uhrzeit und Personenzahl sagen, den Namen nennen und verstehen, dass alles ausgebucht ist."
+  },
+  "estimatedMinutes": 25,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:03:17.557Z",
+    "inputHashes": { "outline": "a759c27df71f7b561cbf95a67b636af04eeb60905f6d39671696574d34e394f6" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "A customer phones a restaurant to book a table; the waiter answers.",
+    "fr": "Une cliente téléphone à un restaurant pour réserver une table ; le serveur répond.",
+    "de": "Eine Kundin ruft in einem Restaurant an, um einen Tisch zu reservieren; der Kellner antwortet."
+  },
+  "coverageNotes": {
+    "en": "Booking (Je voudrais réserver une table), the waiter’s questions about the day, the time, the number of people and the name, the customer’s answers (Nous sommes…, Au nom de…), and the refusal Désolé, c’est complet. Days and times are recycled from earlier lessons.",
+    "fr": "Réserver (Je voudrais réserver une table), les questions du serveur sur le jour, l’heure, le nombre de personnes et le nom, les réponses de la cliente (Nous sommes…, Au nom de…) et le refus Désolé, c’est complet. Les jours et les heures viennent des leçons précédentes.",
+    "de": "Reservieren (Je voudrais réserver une table), die Fragen des Kellners nach Tag, Uhrzeit, Personenzahl und Namen, die Antworten der Kundin (Nous sommes…, Au nom de…) und die Absage Désolé, c’est complet. Tage und Uhrzeiten stammen aus früheren Lektionen."
+  },
+  "prerequisites": [
+    {
+      "en": "The days of the week and telling the time.",
+      "fr": "Les jours de la semaine et l’heure.",
+      "de": "Die Wochentage und die Uhrzeit."
+    },
+    {
+      "en": "Numbers from 0 to 20 and polite requests with je voudrais.",
+      "fr": "Les nombres de 0 à 20 et la demande polie avec je voudrais.",
+      "de": "Die Zahlen von 0 bis 20 und höfliche Bitten mit je voudrais."
+    }
+  ],
+  "roles": [
+    {
+      "id": "serveur",
+      "label": "le serveur",
+      "translation": { "en": "the waiter", "de": "der Kellner" }
+    },
+    {
+      "id": "cliente",
+      "label": "la cliente",
+      "translation": { "en": "the customer", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "je-voudrais-reserver",
+      "text": "Je voudrais réserver une table",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like to book a table", "I’d like to book a table"],
+        "de": ["Ich möchte einen Tisch reservieren", "Ich würde gern einen Tisch reservieren"]
+      },
+      "explanation": {
+        "en": "The polite way to start your call. Add pour + the day or the number of people.",
+        "fr": "La façon polie de commencer ton appel. Ajoute pour + le jour ou le nombre de personnes.",
+        "de": "So beginnst du deinen Anruf höflich. Ergänze pour + den Tag oder die Personenzahl."
+      },
+      "example": {
+        "text": "Je voudrais réserver une table pour demain soir.",
+        "translation": {
+          "en": "I would like to book a table for tomorrow evening.",
+          "de": "Ich möchte einen Tisch für morgen Abend reservieren."
+        }
+      }
+    },
+    {
+      "id": "quel-jour",
+      "text": "C’est pour quel jour ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What day is it for?"],
+        "de": ["Für welchen Tag?", "Für welchen Tag ist es?"]
+      },
+      "explanation": {
+        "en": "The waiter asks for the day. You can answer: Pour samedi.",
+        "fr": "Le serveur demande le jour. Tu peux répondre : Pour samedi.",
+        "de": "Der Kellner fragt nach dem Tag. Du kannst antworten: Pour samedi."
+      },
+      "example": {
+        "text": "Oui, bien sûr. C’est pour quel jour ?",
+        "translation": {
+          "en": "Yes, of course. What day is it for?",
+          "de": "Ja, natürlich. Für welchen Tag?"
+        }
+      }
+    },
+    {
+      "id": "quelle-heure",
+      "text": "À quelle heure ?",
+      "openEnd": false,
+      "translations": { "en": ["At what time?", "What time?"], "de": ["Um wie viel Uhr?"] },
+      "explanation": {
+        "en": "The waiter asks for the time. You answer with à: À vingt heures.",
+        "fr": "Le serveur demande l’heure. Tu réponds avec à : À vingt heures.",
+        "de": "Der Kellner fragt nach der Uhrzeit. Du antwortest mit à: À vingt heures."
+      },
+      "example": {
+        "text": "Samedi, très bien. À quelle heure ?",
+        "translation": {
+          "en": "Saturday, very good. At what time?",
+          "de": "Samstag, sehr gut. Um wie viel Uhr?"
+        }
+      }
+    },
+    {
+      "id": "combien-de-personnes",
+      "text": "Pour combien de personnes ?",
+      "openEnd": false,
+      "translations": { "en": ["For how many people?"], "de": ["Für wie viele Personen?"] },
+      "explanation": {
+        "en": "The waiter asks how many of you are coming.",
+        "fr": "Le serveur demande combien vous êtes.",
+        "de": "Der Kellner fragt, wie viele ihr seid."
+      },
+      "example": {
+        "text": "Une table, oui. Pour combien de personnes ?",
+        "translation": {
+          "en": "A table, yes. For how many people?",
+          "de": "Einen Tisch, ja. Für wie viele Personen?"
+        }
+      }
+    },
+    {
+      "id": "nous-sommes",
+      "text": "Nous sommes",
+      "openEnd": true,
+      "translations": { "en": ["There are … of us"], "de": ["Wir sind"] },
+      "explanation": {
+        "en": "Nous sommes + a number says how many you are. Count yourself too!",
+        "fr": "Nous sommes + un nombre dit combien vous êtes. Compte-toi aussi !",
+        "de": "Nous sommes + Zahl sagt, wie viele ihr seid. Zähl dich selbst mit!"
+      },
+      "example": {
+        "text": "Nous sommes six.",
+        "translation": { "en": "There are six of us.", "de": "Wir sind sechs." }
+      }
+    },
+    {
+      "id": "quel-nom",
+      "text": "C’est à quel nom ?",
+      "openEnd": false,
+      "translations": { "en": ["What name is it under?"], "de": ["Auf welchen Namen?"] },
+      "explanation": {
+        "en": "The waiter asks for the name to write down for the booking.",
+        "fr": "Le serveur demande le nom à écrire pour la réservation.",
+        "de": "Der Kellner fragt, welchen Namen er für die Reservierung notieren soll."
+      },
+      "example": {
+        "text": "C’est à quel nom, s’il vous plaît ?",
+        "translation": { "en": "What name is it under, please?", "de": "Auf welchen Namen, bitte?" }
+      }
+    },
+    {
+      "id": "au-nom-de",
+      "text": "Au nom de",
+      "openEnd": true,
+      "translations": { "en": ["In the name of", "Under the name of"], "de": ["Auf den Namen"] },
+      "explanation": {
+        "en": "Au nom de + your surname gives the name for the booking. Before a vowel, de becomes d’.",
+        "fr": "Au nom de + ton nom de famille : tu donnes le nom de la réservation. Devant une voyelle, de devient d’.",
+        "de": "Mit Au nom de + Nachname nennst du den Namen für die Reservierung. Vor einem Vokal wird de zu d’."
+      },
+      "example": {
+        "text": "La réservation est au nom de Dubois.",
+        "translation": {
+          "en": "The booking is in the name of Dubois.",
+          "de": "Die Reservierung ist auf den Namen Dubois."
+        }
+      }
+    },
+    {
+      "id": "complet",
+      "text": "Désolé, c’est complet.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Sorry, we’re full.", "Sorry, it’s full."],
+        "de": ["Tut mir leid, wir sind ausgebucht.", "Tut mir leid, es ist alles ausgebucht."]
+      },
+      "explanation": {
+        "en": "There is no free table. A man says désolé; a woman writes désolée, which sounds the same.",
+        "fr": "Il n’y a pas de table libre. Un homme dit désolé ; une femme écrit désolée, avec le même son.",
+        "de": "Es ist kein Tisch frei. Ein Mann sagt désolé; eine Frau schreibt désolée, das klingt gleich."
+      },
+      "example": {
+        "text": "Samedi soir ? Désolé, c’est complet.",
+        "translation": {
+          "en": "Saturday evening? Sorry, we’re full.",
+          "de": "Samstagabend? Tut mir leid, wir sind ausgebucht."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "personne",
+      "term": "personne",
+      "teachingForm": "une personne",
+      "translations": { "en": ["person"], "de": ["Person"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, for a man or a woman: une personne.",
+        "fr": "Nom féminin, pour un homme ou une femme : une personne.",
+        "de": "Feminines Nomen, für einen Mann oder eine Frau: une personne."
+      },
+      "example": {
+        "text": "La table est pour une personne.",
+        "translation": {
+          "en": "The table is for one person.",
+          "de": "Der Tisch ist für eine Person."
+        }
+      }
+    },
+    {
+      "id": "nom",
+      "term": "nom",
+      "teachingForm": "un nom",
+      "translations": { "en": ["name"], "de": ["Name"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un nom. For a booking, it is usually your surname.",
+        "fr": "Nom masculin : un nom. Pour une réservation, c’est en général ton nom de famille.",
+        "de": "Maskulines Nomen: un nom. Bei einer Reservierung ist es meist dein Nachname."
+      },
+      "example": {
+        "text": "Votre nom, s’il vous plaît ?",
+        "translation": { "en": "Your name, please?", "de": "Ihr Name, bitte?" }
+      }
+    },
+    {
+      "id": "numero-de-telephone",
+      "term": "numéro de téléphone",
+      "teachingForm": "un numéro de téléphone",
+      "translations": { "en": ["phone number", "telephone number"], "de": ["Telefonnummer"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un numéro de téléphone.",
+        "fr": "Nom masculin : un numéro de téléphone.",
+        "de": "Maskulines Nomen: un numéro de téléphone."
+      },
+      "example": {
+        "text": "Quel est votre numéro de téléphone ?",
+        "translation": { "en": "What is your phone number?", "de": "Wie ist Ihre Telefonnummer?" }
+      }
+    },
+    {
+      "id": "terrasse",
+      "term": "terrasse",
+      "teachingForm": "une terrasse",
+      "translations": { "en": ["terrace"], "de": ["Terrasse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une terrasse. En terrasse means at an outdoor table.",
+        "fr": "Nom féminin : une terrasse. En terrasse veut dire à une table dehors.",
+        "de": "Feminines Nomen: une terrasse. En terrasse heißt: an einem Tisch draußen."
+      },
+      "example": {
+        "text": "Le restaurant a une terrasse.",
+        "translation": {
+          "en": "The restaurant has a terrace.",
+          "de": "Das Restaurant hat eine Terrasse."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

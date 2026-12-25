@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 2,
+  "id": "en-rewording-a-text-for-a-general-reader",
+  "lang": "en",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "What it doesn’t say is…: explaining a document in plain words",
+  "objective": {
+    "en": "Explain a contract or an official letter to a relative who has not read it: say what it says, simplify it, and point out gaps and risks.",
+    "fr": "Expliquer un contrat ou une lettre officielle à un proche qui ne l’a pas lu : dire ce qui est écrit, simplifier, signaler les oublis et les pièges.",
+    "de": "Einem Angehörigen einen ungelesenen Vertrag oder Behördenbrief erklären: Inhalt wiedergeben, vereinfachen, auf Lücken und Risiken hinweisen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:24:24.083Z",
+    "inputHashes": { "outline": "f813e75cf2e6edea494fdaa86225d598ae1c9baa01c36e2ad3b475caae287bfb" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "At the kitchen table, a granddaughter explains a contract to her grandfather, who has not read it.",
+    "fr": "À la table de la cuisine, une petite-fille explique un contrat à son grand-père, qui ne l’a pas lu.",
+    "de": "Am Küchentisch erklärt eine Enkelin ihrem Großvater einen Vertrag, den er nicht gelesen hat."
+  },
+  "coverageNotes": {
+    "en": "The four expressions of the outline entry (This part says that, Put simply, What it doesn’t say is, The bit to watch out for is), plus two that the same conversation needs: translating official wording (That’s just a formal way of saying) and stating the consequence for the listener (What this means for you is). The model dialogue is about a contract, the exam dialogue about a council letter.",
+    "fr": "Les quatre expressions demandées (This part says that, Put simply, What it doesn’t say is, The bit to watch out for is), plus deux dont la même conversation a besoin : traduire une formule officielle (That’s just a formal way of saying) et dire la conséquence pour l’autre (What this means for you is). Le dialogue modèle porte sur un contrat, celui de l’examen sur une lettre de la mairie.",
+    "de": "Die vier geforderten Ausdrücke (This part says that, Put simply, What it doesn’t say is, The bit to watch out for is) und zwei weitere, die dasselbe Gespräch braucht: Amtssprache übersetzen (That’s just a formal way of saying) und die Folge für den anderen nennen (What this means for you is). Im Modelldialog geht es um einen Vertrag, in der Prüfung um einen Brief der Gemeinde."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "granddaughter",
+      "label": "the granddaughter",
+      "translation": { "fr": "la petite-fille", "de": "die Enkelin" }
+    },
+    {
+      "id": "grandfather",
+      "label": "the grandfather",
+      "translation": { "fr": "le grand-père", "de": "der Großvater" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "this-part-says",
+      "text": "This part says that",
+      "openEnd": true,
+      "translations": { "fr": ["Cette partie dit que"], "de": ["In diesem Teil steht, dass"] },
+      "explanation": {
+        "en": "Reports what one section says, in your own words. A full clause follows. Neutral register.",
+        "fr": "Rapporte le contenu d’un passage avec tes propres mots. Une proposition complète suit. Registre neutre.",
+        "de": "Gibt den Inhalt eines Abschnitts in eigenen Worten wieder. Es folgt ein ganzer Satz. Neutrales Register."
+      },
+      "example": {
+        "text": "This part says that you have thirty days to appeal.",
+        "translation": {
+          "fr": "Cette partie dit que tu as trente jours pour faire appel.",
+          "de": "In diesem Teil steht, dass du dreißig Tage Zeit hast, Einspruch einzulegen."
+        }
+      }
+    },
+    {
+      "id": "formal-way",
+      "text": "That’s just a formal way of saying",
+      "openEnd": true,
+      "translations": {
+        "fr": ["C’est juste une façon formelle de dire"],
+        "de": ["Das ist nur eine förmliche Art zu sagen"]
+      },
+      "explanation": {
+        "en": "Turns an official phrase into everyday words. ‘Just’ reassures the listener. A clause or a quoted word follows.",
+        "fr": "Traduit une formule officielle en mots courants. « Just » rassure la personne. Une proposition ou un mot cité suit.",
+        "de": "Übersetzt eine amtliche Formulierung in Alltagssprache. „Just“ beruhigt das Gegenüber. Es folgt ein Satz oder ein zitiertes Wort."
+      },
+      "example": {
+        "text": "‘Terminate’? That’s just a formal way of saying ‘end’.",
+        "translation": {
+          "fr": "« Terminate » ? C’est juste une façon formelle de dire « mettre fin ».",
+          "de": "„Terminate“? Das ist nur eine förmliche Art, „beenden“ zu sagen."
+        }
+      }
+    },
+    {
+      "id": "put-simply",
+      "text": "Put simply",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Pour faire simple", "En clair"],
+        "de": ["Einfach gesagt", "Kurz gesagt"]
+      },
+      "explanation": {
+        "en": "Announces a short, simple version of something complicated. At the start of a sentence, a comma follows.",
+        "fr": "Annonce une version courte et simple d’une chose compliquée. En début de phrase, une virgule suit.",
+        "de": "Kündigt eine kurze, einfache Fassung von etwas Kompliziertem an. Am Satzanfang folgt ein Komma."
+      },
+      "example": {
+        "text": "Put simply, the insurer won’t pay.",
+        "translation": {
+          "fr": "Pour faire simple, l’assureur ne paiera pas.",
+          "de": "Einfach gesagt: Die Versicherung zahlt nicht."
+        }
+      }
+    },
+    {
+      "id": "means-for-you",
+      "text": "What this means for you is",
+      "openEnd": true,
+      "translations": { "fr": ["Pour toi, ça veut dire"], "de": ["Für dich bedeutet das"] },
+      "explanation": {
+        "en": "Moves from the text to its effect on the listener. A noun or a clause with ‘that’ often follows.",
+        "fr": "Passe du texte à ses conséquences pour la personne. Un nom ou une proposition avec « that » suit souvent.",
+        "de": "Leitet vom Text zu den Folgen für das Gegenüber über. Oft folgt ein Nomen oder ein Satz mit „that“."
+      },
+      "example": {
+        "text": "What this means for you is a smaller bill every month.",
+        "translation": {
+          "fr": "Pour toi, ça veut dire une facture moins élevée chaque mois.",
+          "de": "Für dich bedeutet das jeden Monat eine niedrigere Rechnung."
+        }
+      }
+    },
+    {
+      "id": "what-it-doesnt-say",
+      "text": "What it doesn’t say is",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Ce qui n’est pas précisé, c’est"],
+        "de": ["Was nicht drinsteht, ist"]
+      },
+      "explanation": {
+        "en": "Points out missing information. A question word often follows, with statement word order: who pays, when they’ll come.",
+        "fr": "Signale une information manquante. Un mot interrogatif suit souvent, avec l’ordre de la phrase affirmative : who pays, when they’ll come.",
+        "de": "Weist auf eine fehlende Information hin. Oft folgt ein Fragewort mit der Wortstellung des Aussagesatzes: who pays, when they’ll come."
+      },
+      "example": {
+        "text": "What it doesn’t say is who to contact.",
+        "translation": {
+          "fr": "Ce qui n’est pas précisé, c’est qui contacter.",
+          "de": "Was nicht drinsteht, ist, an wen man sich wenden soll."
+        }
+      }
+    },
+    {
+      "id": "watch-out",
+      "text": "The bit to watch out for is",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Le point à surveiller, c’est"],
+        "de": ["Worauf du achten musst, ist"]
+      },
+      "explanation": {
+        "en": "Warns about a risky detail in the text. ‘Bit’ is informal British English for ‘part’: right for family, too casual for a formal report.",
+        "fr": "Met en garde contre un détail risqué du texte. « Bit » est un mot britannique familier pour « part » : bien en famille, trop décontracté dans un rapport.",
+        "de": "Warnt vor einem riskanten Detail im Text. „Bit“ ist umgangssprachliches britisches Englisch für „part“: gut in der Familie, zu locker für einen Bericht."
+      },
+      "example": {
+        "text": "The bit to watch out for is the notice period.",
+        "translation": {
+          "fr": "Le point à surveiller, c’est le délai de préavis.",
+          "de": "Worauf du achten musst, ist die Kündigungsfrist."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

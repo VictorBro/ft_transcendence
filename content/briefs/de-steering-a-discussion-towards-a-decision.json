@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 2,
+  "id": "de-steering-a-discussion-towards-a-decision",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Diskussion zu einer Entscheidung führen",
+  "objective": {
+    "en": "Pull a controversial debate together, close the discussion and lead the group to a decision that everyone can support.",
+    "fr": "Recentrer un débat controversé, clore la discussion et mener le groupe à une décision que tous peuvent soutenir.",
+    "de": "Eine kontroverse Debatte bündeln, die Diskussion abschließen und die Gruppe zu einer tragfähigen Entscheidung führen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:25:33.314Z",
+    "inputHashes": { "outline": "50e87c250d76883e7714285c031c6bfb009e1812a3ed6b7cb38d432e541d999a" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "At a residents’ meeting, the chair leads a heated debate about the courtyard to a decision; a sceptical resident speaks up.",
+    "fr": "Lors d’une réunion d’habitants, l’animatrice mène un débat houleux sur la cour jusqu’à une décision ; un habitant sceptique intervient.",
+    "de": "Auf einer Hausversammlung führt die Moderatorin eine hitzige Debatte über den Hof zu einer Entscheidung; ein skeptischer Bewohner meldet sich zu Wort."
+  },
+  "coverageNotes": {
+    "en": "Focusing the debate (Im Kern geht es um die Frage, ob), closing it (Ich denke, wir haben alle Argumente gehört), calling for a decision (Lassen Sie uns entscheiden), looking for common ground (Welchen Vorschlag können alle mittragen?), testing for objections, giving conditional support and recording the result.",
+    "fr": "Recentrer le débat (Im Kern geht es um die Frage, ob), le clore (Ich denke, wir haben alle Argumente gehört), appeler à décider (Lassen Sie uns entscheiden), chercher un terrain d’entente (Welchen Vorschlag können alle mittragen?), vérifier les objections, donner un accord sous condition et constater le résultat.",
+    "de": "Die Debatte bündeln (Im Kern geht es um die Frage, ob), sie abschließen (Ich denke, wir haben alle Argumente gehört), zur Entscheidung aufrufen (Lassen Sie uns entscheiden), das Verbindende suchen (Welchen Vorschlag können alle mittragen?), Einwände abfragen, unter einer Bedingung zustimmen und das Ergebnis feststellen."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "moderatorin",
+      "label": "die Moderatorin",
+      "translation": { "en": "the chair", "fr": "l’animatrice" }
+    },
+    {
+      "id": "bewohner",
+      "label": "der Bewohner",
+      "translation": { "en": "the resident", "fr": "l’habitant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "im-kern",
+      "text": "Im Kern geht es um die Frage, ob",
+      "openEnd": true,
+      "translations": {
+        "en": ["Essentially, the question is whether", "At its core, the question is whether"],
+        "fr": ["Au fond, la question est de savoir si"]
+      },
+      "explanation": {
+        "en": "Brings a scattered debate back to one central question. The verb goes to the end after ob.",
+        "fr": "Ramène un débat dispersé à une question centrale. Après ob, le verbe se place à la fin.",
+        "de": "Führt eine zerfaserte Debatte auf eine zentrale Frage zurück. Nach ob steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Im Kern geht es um die Frage, ob wir das Geld jetzt ausgeben oder sparen.",
+        "translation": {
+          "en": "Essentially, the question is whether we spend the money now or save it.",
+          "fr": "Au fond, la question est de savoir si nous dépensons l’argent maintenant ou si nous l’économisons."
+        }
+      }
+    },
+    {
+      "id": "argumente",
+      "text": "Ich denke, wir haben alle Argumente gehört.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I think we’ve heard all the arguments."],
+        "fr": ["Je pense que nous avons entendu tous les arguments."]
+      },
+      "explanation": {
+        "en": "Closes the discussion politely: Ich denke softens the statement, and wir includes the whole group.",
+        "fr": "Clôt poliment la discussion : Ich denke adoucit l’affirmation et wir inclut tout le groupe.",
+        "de": "Schließt die Diskussion höflich ab: Ich denke mildert die Aussage, und wir bezieht die ganze Gruppe ein."
+      },
+      "example": {
+        "text": "Es ist spät geworden. Ich denke, wir haben alle Argumente gehört.",
+        "translation": {
+          "en": "It’s got late. I think we’ve heard all the arguments.",
+          "fr": "Il se fait tard. Je pense que nous avons entendu tous les arguments."
+        }
+      }
+    },
+    {
+      "id": "entscheiden",
+      "text": "Lassen Sie uns entscheiden.",
+      "openEnd": false,
+      "translations": { "en": ["Let’s decide."], "fr": ["Prenons une décision."] },
+      "explanation": {
+        "en": "A formal call to decide together (Sie). In a group that uses du, you say Lasst uns entscheiden.",
+        "fr": "Un appel formel à décider ensemble (vouvoiement avec Sie). Dans un groupe qui se tutoie, on dit Lasst uns entscheiden.",
+        "de": "Eine förmliche Aufforderung, gemeinsam zu entscheiden (Sie). In einer Gruppe, die sich duzt, sagt man Lasst uns entscheiden."
+      },
+      "example": {
+        "text": "Die Fakten liegen auf dem Tisch. Lassen Sie uns entscheiden.",
+        "translation": {
+          "en": "The facts are on the table. Let’s decide.",
+          "fr": "Les faits sont sur la table. Prenons une décision."
+        }
+      }
+    },
+    {
+      "id": "mittragen",
+      "text": "Welchen Vorschlag können alle mittragen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Which proposal can everyone support?"],
+        "fr": ["Quelle proposition tout le monde peut-il soutenir ?"]
+      },
+      "explanation": {
+        "en": "Looks for common ground. Etwas mittragen means to stand behind a decision, even if it is not your first choice.",
+        "fr": "Cherche un terrain d’entente. Etwas mittragen signifie assumer une décision avec les autres, même si ce n’est pas ton premier choix.",
+        "de": "Sucht das Verbindende. Etwas mittragen heißt, hinter einer Entscheidung zu stehen, auch wenn sie nicht die eigene erste Wahl ist."
+      },
+      "example": {
+        "text": "Wir brauchen keinen Sieger. Welchen Vorschlag können alle mittragen?",
+        "translation": {
+          "en": "We don’t need a winner. Which proposal can everyone support?",
+          "fr": "Nous n’avons pas besoin d’un vainqueur. Quelle proposition tout le monde peut-il soutenir ?"
+        }
+      }
+    },
+    {
+      "id": "einwaende",
+      "text": "Gibt es noch schwerwiegende Einwände?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Are there still any serious objections?"],
+        "fr": ["Y a-t-il encore des objections majeures ?"]
+      },
+      "explanation": {
+        "en": "A last check before the vote. Schwerwiegend signals that minor reservations should no longer hold things up.",
+        "fr": "Une dernière vérification avant le vote. Schwerwiegend indique que de petites réserves ne doivent plus bloquer la décision.",
+        "de": "Eine letzte Rückfrage vor der Abstimmung. Schwerwiegend signalisiert, dass kleine Vorbehalte nicht mehr aufhalten sollen."
+      },
+      "example": {
+        "text": "Der Entwurf liegt allen vor. Gibt es noch schwerwiegende Einwände?",
+        "translation": {
+          "en": "Everyone has the draft. Are there still any serious objections?",
+          "fr": "Tout le monde a le projet sous les yeux. Y a-t-il encore des objections majeures ?"
+        }
+      }
+    },
+    {
+      "id": "trage-mit",
+      "text": "Ich trage das mit, sofern",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’ll support that, provided that"],
+        "fr": ["Je soutiens cette décision, pourvu que"]
+      },
+      "explanation": {
+        "en": "Gives your support on one condition. Sofern is more formal than wenn; the verb goes to the end.",
+        "fr": "Donne ton accord sous condition. Sofern est plus soutenu que wenn ; le verbe se place à la fin.",
+        "de": "Stimmt unter einer Bedingung zu. Sofern klingt förmlicher als wenn; das Verb steht am Ende."
+      },
+      "example": {
+        "text": "Ich trage das mit, sofern wir das Ergebnis nach einem Jahr überprüfen.",
+        "translation": {
+          "en": "I’ll support that, provided that we review the result after a year.",
+          "fr": "Je soutiens cette décision, pourvu que nous réexaminions le résultat au bout d’un an."
+        }
+      }
+    },
+    {
+      "id": "beschlossen",
+      "text": "Dann ist das so beschlossen.",
+      "openEnd": false,
+      "translations": { "en": ["Then that’s agreed."], "fr": ["Alors, c’est décidé."] },
+      "explanation": {
+        "en": "States the result after the vote and makes it binding. Ist beschlossen describes the state reached.",
+        "fr": "Constate le résultat après le vote et le rend définitif. Ist beschlossen décrit l’état atteint.",
+        "de": "Stellt nach der Abstimmung das Ergebnis verbindlich fest. Ist beschlossen beschreibt den erreichten Zustand."
+      },
+      "example": {
+        "text": "Ich sehe keine Gegenstimmen. Dann ist das so beschlossen.",
+        "translation": {
+          "en": "I see no votes against. Then that’s agreed.",
+          "fr": "Je ne vois aucune voix contre. Alors, c’est décidé."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "meinungsbild",
+      "term": "Meinungsbild",
+      "teachingForm": "das Meinungsbild",
+      "translations": {
+        "en": ["straw poll", "overview of opinions"],
+        "fr": ["aperçu des opinions", "tour d’opinion"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun. Ein Meinungsbild einholen means to find out where the group stands, without a binding vote.",
+        "fr": "Nom neutre. Ein Meinungsbild einholen signifie sonder l’avis du groupe, sans vote contraignant.",
+        "de": "Neutrales Nomen. Ein Meinungsbild einholen heißt, die Haltung der Gruppe ohne verbindliche Abstimmung zu erfragen."
+      },
+      "example": {
+        "text": "Vor der Abstimmung hole ich ein Meinungsbild ein.",
+        "translation": {
+          "en": "Before the vote, I’ll take a straw poll.",
+          "fr": "Avant le vote, je vais sonder les opinions."
+        }
+      }
+    },
+    {
+      "id": "minimalkonsens",
+      "term": "Minimalkonsens",
+      "teachingForm": "der Minimalkonsens",
+      "translations": { "en": ["minimal consensus"], "fr": ["consensus minimal"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Konsens: the few points on which everyone agrees.",
+        "fr": "Nom masculin, comme der Konsens : les quelques points sur lesquels tout le monde est d’accord.",
+        "de": "Maskulines Nomen wie der Konsens: die wenigen Punkte, in denen sich alle einig sind."
+      },
+      "example": {
+        "text": "Mehr als ein Minimalkonsens war gestern nicht zu erreichen.",
+        "translation": {
+          "en": "No more than a minimal consensus could be reached yesterday.",
+          "fr": "Hier, il n’a pas été possible d’obtenir plus qu’un consensus minimal."
+        }
+      }
+    },
+    {
+      "id": "pattsituation",
+      "term": "Pattsituation",
+      "teachingForm": "die Pattsituation",
+      "translations": {
+        "en": ["stalemate", "deadlock"],
+        "fr": ["situation de blocage", "impasse"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Situation. The image comes from chess: neither side can win.",
+        "fr": "Nom féminin, comme die Situation. L’image vient des échecs : aucun camp ne peut gagner.",
+        "de": "Feminines Nomen wie die Situation. Das Bild stammt aus dem Schach: Keine Seite kann gewinnen."
+      },
+      "example": {
+        "text": "Bei sechs zu sechs Stimmen entsteht eine Pattsituation.",
+        "translation": {
+          "en": "With six votes to six, there is a stalemate.",
+          "fr": "Avec six voix contre six, on arrive à une situation de blocage."
+        }
+      }
+    },
+    {
+      "id": "tragfaehig",
+      "term": "tragfähig",
+      "teachingForm": "tragfähig",
+      "translations": { "en": ["workable", "sound"], "fr": ["viable", "solide"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: a tragfähige solution holds up in the long run because enough people stand behind it.",
+        "fr": "Adjectif : une solution tragfähig tient dans la durée parce qu’assez de personnes la soutiennent.",
+        "de": "Adjektiv: Eine tragfähige Lösung hält auf Dauer, weil genug Menschen hinter ihr stehen."
+      },
+      "example": {
+        "text": "Nur ein fairer Kompromiss ist auf Dauer tragfähig.",
+        "translation": {
+          "en": "Only a fair compromise is workable in the long run.",
+          "fr": "Seul un compromis équitable est viable à long terme."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -178,7 +178,7 @@ finie deux fois dans la journée compte une seule fois. Rien ne compte les minut
 
 > **Question ouverte, pour l'équipe : combien de temps prend une leçon.** L'objectif compte les leçons avec
 > `LESSON_MINUTES = 10`, mais les leçons prêtes sont prévues pour 8 à 37 minutes
-> (`estimatedMinutes`, médiane 18), donc les six leçons de l'objectif de 60 minutes peuvent prendre bien plus
+> (`estimatedMinutes`, médiane 19), donc les six leçons de l'objectif de 60 minutes peuvent prendre bien plus
 > d'une heure. Soit l'objectif
 > continue de compter 1, 3 ou 6 leçons et les minutes sont une étiquette approximative, soit le kit d'écriture
 > ([#83](https://github.com/VictorBro/ft_transcendence/issues/83)) garde les leçons plus proches de dix
@@ -219,8 +219,8 @@ il n'est jamais avant son `lastGoalDay` ni avant le jour de son résultat le plu
 ne peut pas annuler un jour déjà atteint.
 
 **Un niveau est terminé quand chaque leçon prête a été tentée et qu'au moins 80 % sont réussies.** Une
-leçon est réussie quand son meilleur score est de 70 ou plus. Avec 12 leçons prêtes par niveau aujourd'hui, ça veut dire
-les 12 tentées et 10 réussies ; la barre bouge quand plus de leçons deviennent prêtes. Seul un niveau terminé propose « Start B1 » (commencer B1) : tenter
+leçon est réussie quand son meilleur score est de 70 ou plus. En A1, avec 120 leçons, ça veut dire
+les 120 tentées et 96 réussies ; la barre bouge si on ajoute des leçons. Seul un niveau terminé propose « Start B1 » (commencer B1) : tenter
 chaque leçon veut dire que tout le programme a été vu, et 80 % veut dire qu'il a été appris, sans demander un
 score parfait sur chacune. L'apprenant peut quand même changer de niveau, ou repasser le placement, à tout moment.
 **Changer de niveau garde toute la progression** : rien n'est remis à zéro, et revenir en arrière reprend là où
@@ -231,7 +231,7 @@ ne régénère rien et ne déplace aucune progression : la même liste de leçon
 plus lentement. Un programme par objectif voudrait dire trois copies de chaque niveau à générer et à relire, et un
 apprenant qui passe de 60 à 10 aurait besoin que ses leçons finies soient reportées sur une autre liste.
 Chaque langue a le même nombre d'entrées de plan par niveau, de 120 en A1 à 320 en C2 :
-3 990 lignes `Lesson` au total, dont **588 sont prêtes, le début du plan de chaque langue et de chaque niveau** ([content/lessons.md](../content/lessons.md) §2).
+3 990 lignes `Lesson` au total, dont **toutes sont prêtes** ([content/lessons.md](../content/lessons.md) §2).
 Combien il y en a et comment elles sont réparties par type est dans [content/lessons.md](../content/lessons.md) §0 à §3, comment le
 seed fixe `ready` au §4, et comment elles sont écrites au §7.
 

@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-departures-board",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a departures board and timetable",
+  "objective": {
+    "en": "Read a station departures board and a simple bus timetable and find the departure and arrival times, the platform, and which trains are on time, delayed or cancelled.",
+    "fr": "Lire un tableau des départs et un horaire de bus simple, et trouver les heures de départ et d’arrivée, le quai, et les trains à l’heure, retardés ou annulés.",
+    "de": "Eine Abfahrtstafel und einen einfachen Busfahrplan lesen und Abfahrt, Ankunft und Gleis finden, und welche Züge pünktlich oder verspätet sind oder ausfallen."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:24:25.674Z",
+    "inputHashes": {
+      "outline": "cde280521a7ddab3bdc646ff09e13b30bf3c7d7bc22964c706484c52ca566218",
+      "brief": "6466ba525c057472588c06a0589f42fef60aedc80fc08c8fe1bc5d3d5387ad13"
+    }
+  },
+  "kind": "reading",
+  "theme": "travel",
+  "genre": "timetable",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "York station: departures",
+      "meta": ["Monday", "Time now: 09:50"],
+      "paragraphs": [
+        "10:05 London\nPlatform 3\nOn time\nArrival: 12:05",
+        "10:12 Leeds\nPlatform 5\nDelayed. New departure time: 10:40\nArrival: 11:05",
+        "10:20 Manchester\nCancelled\nNext train: 10:50\nPlatform 4\nArrival: 12:15",
+        "10:30 Edinburgh\nPlatform 1\nOn time\nArrival: 13:00",
+        "The 10:20 train to Manchester is cancelled today. We are sorry. Please take the next train."
+      ],
+      "highlights": [
+        { "keywordId": "platform", "text": "Platform" },
+        { "keywordId": "on-time", "text": "On time" },
+        { "keywordId": "arrival", "text": "Arrival" },
+        { "keywordId": "delayed", "text": "Delayed" },
+        { "keywordId": "departure", "text": "departure" },
+        { "keywordId": "cancelled", "text": "Cancelled" },
+        { "keywordId": "cancelled", "text": "cancelled" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Bus 20: station to airport",
+      "meta": ["Saturday timetable", "Platform B"],
+      "paragraphs": [
+        "Departure – Arrival\n14:00 – 14:35\n14:30 – 15:05\n15:00 – 15:35",
+        "Today: The 14:00 bus is on time. The 14:30 bus is cancelled. The 15:00 bus is delayed. It leaves at 15:10."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["departure", "arrival", "platform", "on-time", "delayed", "cancelled"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["departure", "arrival", "platform", "on-time", "delayed", "cancelled"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 70,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 50
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "What is this text?",
+              "options": [
+                { "optionId": "o1", "text": "A train ticket to London" },
+                { "optionId": "o2", "text": "A board with train times" },
+                { "optionId": "o3", "text": "An email about a holiday" },
+                { "optionId": "o4", "text": "A map of a station" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The text shows cities, times and platforms for different trains: it is a departures board at a station.",
+                "fr": "Le texte montre des villes, des heures et des quais pour plusieurs trains : c’est un tableau des départs dans une gare.",
+                "de": "Der Text zeigt Städte, Zeiten und Gleise für verschiedene Züge: Es ist eine Abfahrtstafel am Bahnhof."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-platform",
+              "question": "Which platform does the London train leave from?",
+              "options": [
+                { "optionId": "o1", "text": "Platform 1" },
+                { "optionId": "o2", "text": "Platform 4" },
+                { "optionId": "o3", "text": "Platform 3" },
+                { "optionId": "o4", "text": "Platform 5" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Under 10:05 London, the board says Platform 3. Platform 1 is for Edinburgh, 4 for Manchester and 5 for Leeds.",
+                "fr": "Sous 10:05 London, le tableau indique Platform 3. Le quai 1 est pour Édimbourg, le 4 pour Manchester et le 5 pour Leeds.",
+                "de": "Unter 10:05 London steht Platform 3. Gleis 1 ist für Edinburgh, 4 für Manchester und 5 für Leeds."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-delay",
+              "question": "The Leeds train is delayed. What time does it leave now?",
+              "options": [
+                { "optionId": "o1", "text": "10:40" },
+                { "optionId": "o2", "text": "10:12" },
+                { "optionId": "o3", "text": "11:05" },
+                { "optionId": "o4", "text": "10:50" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "New departure time: 10:40. 10:12 is the old time, 11:05 is the arrival in Leeds and 10:50 is a train to Manchester.",
+                "fr": "New departure time: 10:40. 10:12 est l’ancienne heure, 11:05 est l’arrivée à Leeds et 10:50 est un train pour Manchester.",
+                "de": "New departure time: 10:40. 10:12 ist die alte Zeit, 11:05 ist die Ankunft in Leeds und 10:50 ist ein Zug nach Manchester."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-arrival",
+              "question": "What time does the train arrive in Edinburgh?",
+              "options": [
+                { "optionId": "o1", "text": "10:30" },
+                { "optionId": "o2", "text": "12:05" },
+                { "optionId": "o3", "text": "12:15" },
+                { "optionId": "o4", "text": "13:00" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Under Edinburgh, the board says Arrival: 13:00. 10:30 is the departure time.",
+                "fr": "Sous Edinburgh, le tableau indique Arrival: 13:00. 10:30 est l’heure de départ.",
+                "de": "Unter Edinburgh steht Arrival: 13:00. 10:30 ist die Abfahrtszeit."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-cancelled",
+              "statement": "You can’t take the 10:20 train to Manchester today.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the 10:20 train is cancelled, so it does not run. The next train to Manchester is at 10:50.",
+                "fr": "Vrai : le train de 10:20 est cancelled, il ne circule donc pas. Le prochain train pour Manchester est à 10:50.",
+                "de": "Richtig: Der Zug um 10:20 ist cancelled, er fährt also nicht. Der nächste Zug nach Manchester fährt um 10:50."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "When do the trains really leave today? Put them in order, from first to last.",
+            "fr": "Quand les trains partent-ils vraiment aujourd’hui ? Remets-les dans l’ordre, du premier au dernier.",
+            "de": "Wann fahren die Züge heute wirklich ab? Bring sie in die richtige Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "leeds", "text": "The train to Leeds leaves." },
+                { "pieceId": "manchester", "text": "The next train to Manchester leaves." },
+                { "pieceId": "london", "text": "The train to London leaves." },
+                { "pieceId": "edinburgh", "text": "The train to Edinburgh leaves." }
+              ],
+              "acceptedOrders": [["london", "edinburgh", "leeds", "manchester"]],
+              "answerExplanation": {
+                "en": "London leaves at 10:05 and Edinburgh at 10:30, both on time. Leeds is delayed and leaves at 10:40. The 10:20 to Manchester is cancelled, and the next train is at 10:50.",
+                "fr": "Londres part à 10:05 et Édimbourg à 10:30, tous deux à l’heure. Leeds est retardé et part à 10:40. Le train de 10:20 pour Manchester est annulé et le prochain est à 10:50.",
+                "de": "London fährt um 10:05 und Edinburgh um 10:30, beide pünktlich. Leeds ist verspätet und fährt um 10:40. Der Zug um 10:20 nach Manchester fällt aus, der nächste fährt um 10:50."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 130,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-where",
+              "question": "Where does bus 20 go?",
+              "options": [
+                { "optionId": "o1", "text": "From the airport to the station" },
+                { "optionId": "o2", "text": "From the station to the hotel" },
+                { "optionId": "o3", "text": "From the station to the airport" },
+                { "optionId": "o4", "text": "From the hotel to the airport" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The title says station to airport: the bus starts at the station and goes to the airport.",
+                "fr": "Le titre dit station to airport : le bus part de la gare et va à l’aéroport.",
+                "de": "Im Titel steht station to airport: Der Bus fährt vom Bahnhof zum Flughafen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-arrival",
+              "question": "What time does the 14:00 bus arrive?",
+              "options": [
+                { "optionId": "o1", "text": "14:30" },
+                { "optionId": "o2", "text": "14:35" },
+                { "optionId": "o3", "text": "15:05" },
+                { "optionId": "o4", "text": "15:10" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The second time on each line is the arrival: 14:00 – 14:35. This bus is on time.",
+                "fr": "La deuxième heure de chaque ligne est l’arrivée : 14:00 – 14:35. Ce bus est à l’heure.",
+                "de": "Die zweite Zeit in jeder Zeile ist die Ankunft: 14:00 – 14:35. Dieser Bus ist pünktlich."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cancelled",
+              "question": "Which bus doesn’t run today?",
+              "options": [
+                { "optionId": "o1", "text": "The 14:00 bus" },
+                { "optionId": "o2", "text": "The 14:30 bus" },
+                { "optionId": "o3", "text": "The 15:00 bus" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The 14:30 bus is cancelled. The 14:00 bus is on time, and the 15:00 bus is delayed but it runs.",
+                "fr": "The 14:30 bus is cancelled : il est annulé. Le bus de 14:00 est à l’heure et celui de 15:00 est retardé, mais il circule.",
+                "de": "The 14:30 bus is cancelled: Er fällt aus. Der Bus um 14:00 ist pünktlich und der um 15:00 ist verspätet, aber er fährt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-delay",
+              "question": "What time does the last bus leave today?",
+              "options": [
+                { "optionId": "o1", "text": "14:30" },
+                { "optionId": "o2", "text": "15:00" },
+                { "optionId": "o3", "text": "15:35" },
+                { "optionId": "o4", "text": "15:10" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The last bus is the 15:00 bus. It is delayed and leaves at 15:10.",
+                "fr": "Le dernier bus est celui de 15:00. Il est retardé et part à 15:10.",
+                "de": "Der letzte Bus ist der um 15:00. Er ist verspätet und fährt um 15:10 ab."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-on-time",
+              "statement": "The 14:00 bus is delayed today.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the 14:00 bus is on time. The 15:00 bus is delayed.",
+                "fr": "Faux : le bus de 14:00 est on time, à l’heure. C’est le bus de 15:00 qui est retardé.",
+                "de": "Falsch: Der Bus um 14:00 ist on time, also pünktlich. Der Bus um 15:00 ist verspätet."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

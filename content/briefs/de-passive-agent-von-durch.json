@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "id": "de-passive-agent-von-durch",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Von der Chefin, durch den Sturm: Passiv mit von und durch",
+  "objective": {
+    "en": "Name the doer with von and a cause with durch in passive sentences when they matter.",
+    "fr": "Nommer l'auteur de l'action avec von et une cause avec durch dans des phrases au passif, quand c'est important.",
+    "de": "Im Passiv die handelnde Person mit von und eine Ursache mit durch nennen, wenn sie wichtig sind."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:49:47.468Z",
+    "inputHashes": { "outline": "0a3defc8aeb219b8bb99f14259314822542bb1353db700473773a484460f82f6" }
+  },
+  "kind": "grammar",
+  "topic": "verb_usage",
+  "scopeBoundaries": {
+    "en": "Covers von + dative for the doer, durch + accusative for the cause, and the place of the phrase in the sentence. The passive tenses themselves are assumed; mit for tools and the passive of state are left out.",
+    "fr": "Couvre von + datif pour l'auteur de l'action, durch + accusatif pour la cause et la place du groupe dans la phrase. Les temps du passif sont supposés connus ; mit pour les outils et le passif d'état sont exclus.",
+    "de": "Behandelt von + Dativ für die handelnde Person, durch + Akkusativ für die Ursache und die Stellung im Satz. Die Zeitformen des Passivs sind bekannt; mit für Werkzeuge und das Zustandspassiv gehören nicht dazu."
+  },
+  "prerequisites": [
+    {
+      "en": "The passive in the present, simple past and perfect",
+      "fr": "Le passif au présent, au prétérit et au parfait",
+      "de": "Das Passiv im Präsens, Präteritum und Perfekt"
+    },
+    {
+      "en": "Articles and possessives in the dative and accusative",
+      "fr": "Les articles et possessifs au datif et à l'accusatif",
+      "de": "Artikel und Possessivartikel im Dativ und Akkusativ"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-von-dativ",
+      "summary": {
+        "en": "The doer in a passive sentence is named with von + dative: von der Chefin, vom Chef, von den Kindern.",
+        "fr": "Dans une phrase passive, l'auteur de l'action se nomme avec von + datif : von der Chefin, vom Chef, von den Kindern.",
+        "de": "Die handelnde Person nennt man im Passiv mit von + Dativ: von der Chefin, vom Chef, von den Kindern."
+      }
+    },
+    {
+      "id": "rule-position",
+      "summary": {
+        "en": "Name the doer or cause only if it matters; the phrase usually stands before the participle. Question: Von wem …?",
+        "fr": "On nomme l'auteur ou la cause seulement si c'est important ; le groupe se place en général avant le participe. Question : Von wem … ?",
+        "de": "Man nennt Person oder Ursache nur, wenn sie wichtig ist; die Gruppe steht meist vor dem Partizip. Frage: Von wem …?"
+      }
+    },
+    {
+      "id": "rule-durch-akkusativ",
+      "summary": {
+        "en": "A cause is named with durch + accusative: durch den Sturm, durch einen Unfall.",
+        "fr": "Une cause se nomme avec durch + accusatif : durch den Sturm, durch einen Unfall.",
+        "de": "Eine Ursache nennt man mit durch + Akkusativ: durch den Sturm, durch einen Unfall."
+      }
+    },
+    {
+      "id": "rule-von-or-durch",
+      "summary": {
+        "en": "Who does it? Use von. What causes it? Use durch. The case after the preposition must match.",
+        "fr": "Qui le fait ? On emploie von. Qu'est-ce qui le cause ? On emploie durch. Le cas doit correspondre à la préposition.",
+        "de": "Wer tut es? Man nimmt von. Was ist die Ursache? Man nimmt durch. Der Kasus muss zur Präposition passen."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-von",
+      "title": {
+        "en": "The doer: von + dative",
+        "fr": "L'auteur de l'action : von + datif",
+        "de": "Die handelnde Person: von + Dativ"
+      },
+      "ruleIds": ["rule-von-dativ", "rule-position"],
+      "explanationPlan": {
+        "en": "Show a passive sentence without and with a doer. Explain von + dative, the short form vom, the dative plural -n, the place before the participle and the question Von wem?",
+        "fr": "Montrer une phrase passive sans puis avec l'auteur de l'action. Expliquer von + datif, la contraction vom, le -n du datif pluriel, la place avant le participe et la question Von wem ?",
+        "de": "Einen Passivsatz ohne und mit handelnder Person zeigen. von + Dativ, die Kurzform vom, das -n im Dativ Plural, die Stellung vor dem Partizip und die Frage Von wem? erklären."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Der Brief wurde von der Chefin unterschrieben.",
+          "translation": {
+            "en": "The letter was signed by the boss.",
+            "fr": "La lettre a été signée par la patronne."
+          }
+        },
+        {
+          "text": "Die Torte wurde von den Kindern dekoriert.",
+          "translation": {
+            "en": "The cake was decorated by the children.",
+            "fr": "Le gâteau a été décoré par les enfants."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use the nominative or accusative after von: von meinem Bruder, not von mein Bruder.",
+          "fr": "Pas de nominatif ni d'accusatif après von : von meinem Bruder, et non von mein Bruder.",
+          "de": "Nach von steht kein Nominativ oder Akkusativ: von meinem Bruder, nicht von mein Bruder."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-von-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-von-dativ"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-von-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-von-dativ"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-von-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-position"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-durch",
+      "title": {
+        "en": "The cause: durch + accusative",
+        "fr": "La cause : durch + accusatif",
+        "de": "Die Ursache: durch + Akkusativ"
+      },
+      "ruleIds": ["rule-durch-akkusativ", "rule-von-or-durch", "rule-von-dativ"],
+      "explanationPlan": {
+        "en": "Introduce durch + accusative for events, processes and mistakes that cause something. Contrast it with von + dative for people, animals and organisations. Say honestly that von is also heard with forces of nature.",
+        "fr": "Présenter durch + accusatif pour les événements, processus et erreurs qui causent quelque chose. L'opposer à von + datif pour les personnes, animaux et organisations. Préciser que von s'entend aussi avec les forces de la nature.",
+        "de": "durch + Akkusativ für Ereignisse, Vorgänge und Fehler als Ursache einführen. Mit von + Dativ für Personen, Tiere und Organisationen vergleichen. Erwähnen, dass bei Naturkräften auch von vorkommt."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Das Dach wurde durch den Sturm beschädigt.",
+          "translation": {
+            "en": "The roof was damaged by the storm.",
+            "fr": "Le toit a été endommagé par la tempête."
+          }
+        },
+        {
+          "text": "Das Kind wurde von der Feuerwehr gerettet.",
+          "translation": {
+            "en": "The child was rescued by the fire brigade.",
+            "fr": "L'enfant a été sauvé par les pompiers."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English by covers both von and durch: ask whether someone acts or something is the cause.",
+          "fr": "Le français par correspond à von et à durch : demande-toi si quelqu'un agit ou si quelque chose est la cause.",
+          "de": "Frag dich, ob jemand handelt (von) oder ob etwas die Ursache ist (durch)."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-durch-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-durch-akkusativ", "rule-von-or-durch"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-durch-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-durch-akkusativ", "rule-von-dativ"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-durch-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-durch-akkusativ", "rule-von-or-durch"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "beschädigen", "translations": { "en": "to damage", "fr": "endommager" } },
+    { "infinitive": "verursachen", "translations": { "en": "to cause", "fr": "causer" } },
+    { "infinitive": "festnehmen", "translations": { "en": "to arrest", "fr": "arrêter" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-preposition",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-von-or-durch"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-case",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-von-dativ", "rule-durch-akkusativ"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-position"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 135
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

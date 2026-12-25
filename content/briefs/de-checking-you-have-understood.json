@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "id": "de-checking-you-have-understood",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Prüfen, ob man richtig verstanden hat",
+  "objective": {
+    "en": "Check that you have understood someone correctly, ask what a word means and ask for an example.",
+    "fr": "Vérifier que tu as bien compris quelqu’un, demander ce que veut dire un mot et demander un exemple.",
+    "de": "Nachfragen, ob du jemanden richtig verstanden hast, was genau gemeint ist, und um ein Beispiel bitten."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:15:23.352Z",
+    "inputHashes": { "outline": "e98bea64e811718e8eb8b27535794de25f63edff5596bd1cff40c9c091db4a8e" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "After a German class, a participant checks with his teacher that he has understood everything correctly.",
+    "fr": "Après un cours d’allemand, un participant vérifie auprès de sa professeure qu’il a tout bien compris.",
+    "de": "Nach dem Deutschkurs fragt ein Teilnehmer bei seiner Kursleiterin nach, ob er alles richtig verstanden hat."
+  },
+  "coverageNotes": {
+    "en": "Checking (Habe ich Sie richtig verstanden, dass …?, Das heißt also, …?), clarifying what is meant (Meinen Sie damit …?, Was genau meinen Sie mit …?), asking for an example (Könnten Sie ein Beispiel geben?), and the reply that clears up a misunderstanding (So habe ich das nicht gemeint.).",
+    "fr": "Vérifier (Habe ich Sie richtig verstanden, dass …?, Das heißt also, …?), préciser le sens (Meinen Sie damit …?, Was genau meinen Sie mit …?), demander un exemple (Könnten Sie ein Beispiel geben?), et la réponse qui dissipe un malentendu (So habe ich das nicht gemeint.).",
+    "de": "Nachfragen (Habe ich Sie richtig verstanden, dass …?, Das heißt also, …?), klären, was gemeint ist (Meinen Sie damit …?, Was genau meinen Sie mit …?), um ein Beispiel bitten (Könnten Sie ein Beispiel geben?) und die Antwort, die ein Missverständnis klärt (So habe ich das nicht gemeint.)."
+  },
+  "prerequisites": [
+    {
+      "en": "Subordinate clauses with dass (verb at the end).",
+      "fr": "Les subordonnées avec dass (verbe à la fin).",
+      "de": "Nebensätze mit dass (Verb am Ende)."
+    }
+  ],
+  "roles": [
+    {
+      "id": "kursleiterin",
+      "label": "die Kursleiterin",
+      "translation": { "en": "the course teacher", "fr": "la professeure du cours" }
+    },
+    {
+      "id": "teilnehmer",
+      "label": "der Teilnehmer",
+      "translation": { "en": "the course participant", "fr": "le participant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "richtig-verstanden",
+      "text": "Habe ich Sie richtig verstanden, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["Have I understood you correctly that", "Did I understand you correctly that"],
+        "fr": ["Ai-je bien compris que", "Est-ce que j’ai bien compris que"]
+      },
+      "explanation": {
+        "en": "You repeat what you understood and ask if it is right. After dass the verb goes to the end. Formal (Sie).",
+        "fr": "Tu répètes ce que tu as compris et tu demandes si c’est juste. Après dass, le verbe va à la fin. Formel (Sie).",
+        "de": "Du wiederholst, was du verstanden hast, und fragst, ob es stimmt. Nach dass steht das Verb am Ende. Formell (Sie)."
+      },
+      "example": {
+        "text": "Habe ich Sie richtig verstanden, dass der Kurs am Freitag ausfällt?",
+        "translation": {
+          "en": "Have I understood you correctly that the class on Friday is cancelled?",
+          "fr": "Ai-je bien compris que le cours de vendredi est annulé ?"
+        }
+      }
+    },
+    {
+      "id": "meinen-sie-damit",
+      "text": "Meinen Sie damit",
+      "openEnd": true,
+      "translations": {
+        "en": ["By that, do you mean", "Do you mean"],
+        "fr": ["Voulez-vous dire par là", "Est-ce que vous voulez dire par là"]
+      },
+      "explanation": {
+        "en": "You suggest what the other person may be referring to: Meinen Sie damit + accusative. Formal (Sie).",
+        "fr": "Tu proposes ce dont l’autre parle peut-être : Meinen Sie damit + accusatif. Formel (Sie).",
+        "de": "Du schlägst vor, was die andere Person meinen könnte: Meinen Sie damit + Akkusativ. Formell (Sie)."
+      },
+      "example": {
+        "text": "Meinen Sie damit das Formular auf der Internetseite?",
+        "translation": {
+          "en": "By that, do you mean the form on the website?",
+          "fr": "Voulez-vous dire par là le formulaire sur le site internet ?"
+        }
+      }
+    },
+    {
+      "id": "was-genau",
+      "text": "Was genau meinen Sie mit",
+      "openEnd": true,
+      "translations": {
+        "en": ["What exactly do you mean by"],
+        "fr": ["Qu’entendez-vous exactement par"]
+      },
+      "explanation": {
+        "en": "You ask about a word you do not understand or find unclear: mit + dative, or mit + the quoted word. Formal (Sie).",
+        "fr": "Tu demandes le sens d’un mot que tu ne comprends pas ou qui n’est pas clair : mit + datif, ou mit + le mot cité. Formel (Sie).",
+        "de": "Du fragst nach einem Wort, das du nicht verstehst oder das unklar ist: mit + Dativ oder mit + zitiertes Wort. Formell (Sie)."
+      },
+      "example": {
+        "text": "Was genau meinen Sie mit „regelmäßig“?",
+        "translation": {
+          "en": "What exactly do you mean by “regularly”?",
+          "fr": "Qu’entendez-vous exactement par « régulièrement » ?"
+        }
+      }
+    },
+    {
+      "id": "beispiel-geben",
+      "text": "Könnten Sie ein Beispiel geben?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could you give an example?"],
+        "fr": ["Pourriez-vous donner un exemple ?"]
+      },
+      "explanation": {
+        "en": "A polite request for an example; you can also say Könnten Sie mir ein Beispiel geben? Formal (Sie).",
+        "fr": "Une demande polie d’exemple ; tu peux aussi dire Könnten Sie mir ein Beispiel geben? Formel (Sie).",
+        "de": "Eine höfliche Bitte um ein Beispiel; du kannst auch sagen: Könnten Sie mir ein Beispiel geben? Formell (Sie)."
+      },
+      "example": {
+        "text": "Das verstehe ich noch nicht ganz. Könnten Sie ein Beispiel geben?",
+        "translation": {
+          "en": "I don’t quite understand that yet. Could you give an example?",
+          "fr": "Je ne comprends pas encore tout à fait. Pourriez-vous donner un exemple ?"
+        }
+      }
+    },
+    {
+      "id": "das-heisst-also",
+      "text": "Das heißt also",
+      "openEnd": true,
+      "translations": { "en": ["So that means"], "fr": ["Cela veut donc dire que"] },
+      "explanation": {
+        "en": "You say in your own words what follows from what you heard. After the comma comes a main clause: the verb is in second position.",
+        "fr": "Tu dis avec tes propres mots ce que tu en conclus. Après la virgule vient une principale : le verbe est en deuxième position.",
+        "de": "Du sagst mit eigenen Worten, was daraus folgt. Nach dem Komma kommt ein Hauptsatz: Das Verb steht auf Position 2."
+      },
+      "example": {
+        "text": "Das heißt also, die Prüfung ist erst im Mai?",
+        "translation": {
+          "en": "So that means the exam isn’t until May?",
+          "fr": "Cela veut donc dire que l’examen n’a lieu qu’en mai ?"
+        }
+      }
+    },
+    {
+      "id": "nicht-gemeint",
+      "text": "So habe ich das nicht gemeint.",
+      "openEnd": false,
+      "translations": {
+        "en": ["That’s not what I meant."],
+        "fr": ["Ce n’est pas ce que je voulais dire."]
+      },
+      "explanation": {
+        "en": "You say this when someone has understood you wrongly; then you explain what you mean.",
+        "fr": "Tu le dis quand quelqu’un t’a mal compris ; ensuite, tu expliques ce que tu veux dire.",
+        "de": "Das sagst du, wenn dich jemand falsch verstanden hat; danach erklärst du, was du meinst."
+      },
+      "example": {
+        "text": "Entschuldigung, so habe ich das nicht gemeint.",
+        "translation": {
+          "en": "Sorry, that’s not what I meant.",
+          "fr": "Pardon, ce n’est pas ce que je voulais dire."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "anmeldung",
+      "term": "Anmeldung",
+      "teachingForm": "die Anmeldung",
+      "translations": { "en": ["registration"], "fr": ["inscription"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like other nouns in -ung: die Anmeldung.",
+        "fr": "Nom féminin, comme les autres noms en -ung : die Anmeldung.",
+        "de": "Feminines Nomen wie andere Nomen auf -ung: die Anmeldung."
+      },
+      "example": {
+        "text": "Die Anmeldung ist bis Freitag möglich.",
+        "translation": {
+          "en": "Registration is possible until Friday.",
+          "fr": "L’inscription est possible jusqu’à vendredi."
+        }
+      }
+    },
+    {
+      "id": "missverstaendnis",
+      "term": "Missverständnis",
+      "teachingForm": "das Missverständnis",
+      "translations": { "en": ["misunderstanding"], "fr": ["malentendu"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Missverständnis, plural die Missverständnisse.",
+        "fr": "Nom neutre : das Missverständnis, pluriel die Missverständnisse.",
+        "de": "Neutrales Nomen: das Missverständnis, Plural die Missverständnisse."
+      },
+      "example": {
+        "text": "Das war nur ein kleines Missverständnis.",
+        "translation": {
+          "en": "That was just a small misunderstanding.",
+          "fr": "Ce n’était qu’un petit malentendu."
+        }
+      }
+    },
+    {
+      "id": "beispiel",
+      "term": "Beispiel",
+      "teachingForm": "das Beispiel",
+      "translations": { "en": ["example"], "fr": ["exemple"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Beispiel, plural die Beispiele.",
+        "fr": "Nom neutre : das Beispiel, pluriel die Beispiele.",
+        "de": "Neutrales Nomen: das Beispiel, Plural die Beispiele."
+      },
+      "example": {
+        "text": "Dieses Beispiel hilft mir sehr.",
+        "translation": {
+          "en": "This example helps me a lot.",
+          "fr": "Cet exemple m’aide beaucoup."
+        }
+      }
+    },
+    {
+      "id": "ausfallen",
+      "term": "ausfallen",
+      "teachingForm": "ausfallen",
+      "translations": { "en": ["to be cancelled"], "fr": ["être annulé", "ne pas avoir lieu"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb for a class or an event that does not take place: der Kurs fällt aus.",
+        "fr": "Verbe séparable pour un cours ou un événement qui n’a pas lieu : der Kurs fällt aus.",
+        "de": "Trennbares Verb für einen Kurs oder eine Veranstaltung, die nicht stattfindet: der Kurs fällt aus."
+      },
+      "example": {
+        "text": "Der Unterricht muss heute leider ausfallen.",
+        "translation": {
+          "en": "Unfortunately, today’s class has to be cancelled.",
+          "fr": "Malheureusement, le cours d’aujourd’hui doit être annulé."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

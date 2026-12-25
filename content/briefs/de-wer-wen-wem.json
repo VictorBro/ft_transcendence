@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 2,
+  "id": "de-wer-wen-wem",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Wer, wen, wem? Nach Personen fragen",
+  "objective": {
+    "en": "Ask about people with the right question word: wer for the subject, wen for the accusative object and wem for the dative object.",
+    "fr": "Poser des questions sur des personnes avec le bon mot interrogatif : wer pour le sujet, wen pour l'objet à l'accusatif et wem pour l'objet au datif.",
+    "de": "Mit wer nach dem Subjekt, mit wen nach dem Akkusativobjekt und mit wem nach dem Dativobjekt fragen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:46:00.629Z",
+    "inputHashes": { "outline": "e064813e6f2acc12d637d725bdebdb53d6f62427732b088f01ea2e6ea2ee1218" }
+  },
+  "kind": "grammar",
+  "topic": "pronouns",
+  "scopeBoundaries": {
+    "en": "Covers wer, wen and wem in direct questions without a preposition. Excludes wessen, questions such as mit wem or für wen, and indirect questions.",
+    "fr": "Couvre wer, wen et wem dans les questions directes sans préposition. Exclut wessen, les questions comme mit wem ou für wen et les questions indirectes.",
+    "de": "Behandelt wer, wen und wem in direkten Fragen ohne Präposition. Ausgeschlossen sind wessen, Fragen wie mit wem oder für wen und indirekte Fragen."
+  },
+  "prerequisites": [
+    {
+      "en": "Articles and possessives in the nominative, accusative and dative",
+      "fr": "Les articles et les possessifs au nominatif, à l'accusatif et au datif",
+      "de": "Artikel und Possessivartikel im Nominativ, Akkusativ und Dativ"
+    },
+    {
+      "en": "Personal pronouns in the dative and common verbs with the dative",
+      "fr": "Les pronoms personnels au datif et les verbes courants avec le datif",
+      "de": "Personalpronomen im Dativ und häufige Verben mit Dativ"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-wer",
+      "summary": {
+        "en": "Wer asks for the subject (nominative): Wer kommt? – Mein Bruder.",
+        "fr": "Wer interroge sur le sujet (nominatif) : Wer kommt? – Mein Bruder.",
+        "de": "Wer fragt nach dem Subjekt (Nominativ): Wer kommt? – Mein Bruder."
+      }
+    },
+    {
+      "id": "rule-wen",
+      "summary": {
+        "en": "Wen asks for the accusative object: Wen besuchst du? – Meinen Onkel.",
+        "fr": "Wen interroge sur l'objet à l'accusatif : Wen besuchst du? – Meinen Onkel.",
+        "de": "Wen fragt nach dem Akkusativobjekt: Wen besuchst du? – Meinen Onkel."
+      }
+    },
+    {
+      "id": "rule-wem",
+      "summary": {
+        "en": "Wem asks for the dative object: Wem gehört die Tasche? – Meiner Schwester.",
+        "fr": "Wem interroge sur l'objet au datif : Wem gehört die Tasche? – Meiner Schwester.",
+        "de": "Wem fragt nach dem Dativobjekt: Wem gehört die Tasche? – Meiner Schwester."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-wer-wen",
+      "title": {
+        "en": "Wer or wen? Subject and accusative object",
+        "fr": "Wer ou wen ? Sujet et objet à l'accusatif",
+        "de": "Wer oder wen? Subjekt und Akkusativobjekt"
+      },
+      "ruleIds": ["rule-wer", "rule-wen"],
+      "explanationPlan": {
+        "en": "Show that wer asks for the subject and wen for the accusative object. Link the endings to der and den. Point out the position of the verb and its er form after wer.",
+        "fr": "Montrer que wer interroge sur le sujet et wen sur l'objet à l'accusatif. Faire le lien avec les terminaisons de der et den. Signaler la place du verbe et sa forme de er après wer.",
+        "de": "Zeigen, dass wer nach dem Subjekt und wen nach dem Akkusativobjekt fragt. Die Endungen mit der und den verbinden. Auf die Position des Verbs und seine er-Form nach wer hinweisen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Wer kommt? – Mein Bruder.",
+          "translation": { "en": "Who is coming? – My brother.", "fr": "Qui vient ? – Mon frère." }
+        },
+        {
+          "text": "Wen besuchst du? – Meinen Onkel.",
+          "translation": {
+            "en": "Who are you visiting? – My uncle.",
+            "fr": "Tu vas voir qui ? – Mon oncle."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English often uses who for both: Who is coming? Who are you visiting? German changes from wer to wen.",
+          "fr": "Le français dit qui dans les deux cas : Qui vient ? Tu vas voir qui ? L'allemand passe de wer à wen.",
+          "de": "Im Englischen und Französischen steht oft dasselbe Wort (who, qui). Im Deutschen wechselst du von wer zu wen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-a-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-wer", "rule-wen"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-a-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-wer", "rule-wen"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-a-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-wer", "rule-wen"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-wem",
+      "title": {
+        "en": "Wem? The dative object",
+        "fr": "Wem ? L'objet au datif",
+        "de": "Wem? Das Dativobjekt"
+      },
+      "ruleIds": ["rule-wem", "rule-wer", "rule-wen"],
+      "explanationPlan": {
+        "en": "Introduce wem for the dative object, with verbs such as gehören and helfen and with the person who receives something. Then compare wer, wen and wem: the answer has the same case as the question word.",
+        "fr": "Présenter wem pour l'objet au datif, avec des verbes comme gehören et helfen et pour la personne qui reçoit quelque chose. Comparer ensuite wer, wen et wem : la réponse est au même cas que le mot interrogatif.",
+        "de": "Wem für das Dativobjekt einführen, bei Verben wie gehören und helfen und für die Person, die etwas bekommt. Dann wer, wen und wem vergleichen: Die Antwort steht im gleichen Kasus wie das Fragewort."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Wem gehört die Tasche? – Meiner Schwester.",
+          "translation": {
+            "en": "Who does the bag belong to? – My sister.",
+            "fr": "À qui est le sac ? – À ma sœur."
+          }
+        },
+        {
+          "text": "Wem hilfst du? – Dem Nachbarn.",
+          "translation": {
+            "en": "Who are you helping? – The neighbour.",
+            "fr": "Tu aides qui ? – Le voisin."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Helfen and danken take the dative in German: ask Wem hilfst du?, not Wen hilfst du?",
+          "fr": "Helfen et danken demandent le datif en allemand : on dit Wem hilfst du? et non Wen hilfst du?",
+          "de": "Helfen und danken stehen mit Dativ: Man fragt Wem hilfst du?, nicht Wen hilfst du?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-b-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-wem"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-b-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-wer", "rule-wen", "rule-wem"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-b-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-wer", "rule-wen", "rule-wem"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-b-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 5,
+          "ruleIds": ["rule-wer", "rule-wen", "rule-wem"],
+          "estimatedDurationS": 125
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 8,
+        "ruleIds": ["rule-wer", "rule-wen", "rule-wem"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-wer", "rule-wen", "rule-wem"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1451 @@
+{
+  "schemaVersion": 2,
+  "id": "de-handling-hostile-questions",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Mit feindseligen Fragen umgehen",
+  "objective": {
+    "en": "Stay calm under attack in a public debate, reject insinuations, demand proof and put the facts right.",
+    "fr": "Garder ton calme face aux attaques dans un débat public, rejeter les insinuations, exiger des preuves et rétablir les faits.",
+    "de": "In einer öffentlichen Debatte bei Angriffen gelassen bleiben, Unterstellungen zurückweisen, Belege einfordern und Fakten richtigstellen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:17:38.526Z",
+    "inputHashes": {
+      "outline": "0268a2df44a521765944de9245729489471c51e0191bac07de924da25f00cf06",
+      "brief": "2b07448bd29a32cf861ac78e52b6a0db03b092e7c9dac15415d7e1d7cb34b7ff"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["fangfrage", "seitenhieb", "ablenkungsmanoever", "verleumdung"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["unterstellung", "sachverhalt", "annahme", "beleg", "verwahre", "niveau"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "journalist",
+                  "text": "Frau Brandt, das neue Hallenbad kostet doppelt so viel wie geplant. Wann treten Sie endlich zurück?",
+                  "translation": {
+                    "en": "Ms Brandt, the new indoor pool is costing twice as much as planned. When are you finally going to resign?",
+                    "fr": "Madame Brandt, la nouvelle piscine couverte coûte deux fois plus cher que prévu. Quand allez-vous enfin démissionner ?"
+                  },
+                  "note": {
+                    "en": "The question takes for granted that she must resign: endlich adds the pressure.",
+                    "fr": "La question présuppose qu’elle doit démissionner : endlich accentue la pression.",
+                    "de": "Die Frage setzt voraus, dass sie zurücktreten muss: endlich erhöht den Druck."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "buergermeisterin",
+                  "text": "Ihre Frage beruht auf einer falschen Annahme. Die Kosten sind nicht um hundert, sondern um acht Prozent gestiegen.",
+                  "translation": {
+                    "en": "Your question is based on a false assumption. Costs have risen not by a hundred per cent but by eight.",
+                    "fr": "Votre question repose sur un postulat erroné. Les coûts n’ont pas augmenté de cent pour cent, mais de huit."
+                  },
+                  "note": {
+                    "en": "She does not discuss resigning; she attacks the premise and gives a figure.",
+                    "fr": "Elle ne parle pas de démission ; elle conteste le présupposé et donne un chiffre.",
+                    "de": "Sie geht nicht auf den Rücktritt ein, sondern greift die Voraussetzung an und nennt eine Zahl."
+                  },
+                  "expressionIds": ["annahme"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "journalist",
+                  "text": "Acht Prozent? Das glaubt Ihnen doch kein Mensch! Sie haben die Zahlen geschönt.",
+                  "translation": {
+                    "en": "Eight per cent? Nobody believes you! You’ve massaged the figures.",
+                    "fr": "Huit pour cent ? Mais personne ne vous croit ! Vous avez enjolivé les chiffres."
+                  },
+                  "note": {
+                    "en": "Zahlen schönen means making figures look better than they are.",
+                    "fr": "Zahlen schönen signifie présenter des chiffres sous un jour trop favorable.",
+                    "de": "Zahlen schönen heißt, sie besser aussehen zu lassen, als sie sind."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "buergermeisterin",
+                  "text": "Das ist ein schwerer Vorwurf. Den Beleg dafür sind Sie bislang schuldig geblieben.",
+                  "translation": {
+                    "en": "That is a serious accusation. You have yet to provide any proof of that.",
+                    "fr": "C’est une accusation grave. Vous n’en avez toujours pas apporté la preuve."
+                  },
+                  "note": {
+                    "en": "She names the accusation, then puts the burden of proof on him.",
+                    "fr": "Elle nomme l’accusation, puis lui renvoie la charge de la preuve.",
+                    "de": "Sie benennt den Vorwurf und gibt ihm dann die Beweislast zurück."
+                  },
+                  "expressionIds": ["beleg"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "journalist",
+                  "text": "Dann erklären Sie mal, warum ausgerechnet die Firma Ihres Schwagers den Auftrag bekommen hat!",
+                  "translation": {
+                    "en": "Then explain why your brother-in-law’s firm, of all firms, got the contract!",
+                    "fr": "Alors expliquez-nous pourquoi c’est justement l’entreprise de votre beau-frère qui a obtenu le marché !"
+                  },
+                  "note": {
+                    "en": "Ausgerechnet hints that this was no coincidence.",
+                    "fr": "Ausgerechnet laisse entendre que ce n’est pas un hasard.",
+                    "de": "Ausgerechnet deutet an, dass das kein Zufall war."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "buergermeisterin",
+                  "text": "Lassen Sie mich den Sachverhalt richtigstellen. Mein Schwager arbeitet dort als Angestellter, die Firma gehört ihm nicht.",
+                  "translation": {
+                    "en": "Let me set the record straight. My brother-in-law works there as an employee; he doesn’t own the firm.",
+                    "fr": "Permettez-moi de rétablir les faits. Mon beau-frère y travaille comme salarié, l’entreprise ne lui appartient pas."
+                  },
+                  "note": {
+                    "en": "The announcement gives her the floor; the correction follows at once.",
+                    "fr": "L’annonce lui donne la parole ; la correction suit aussitôt.",
+                    "de": "Die Ankündigung verschafft ihr Raum; die Korrektur folgt sofort."
+                  },
+                  "expressionIds": ["sachverhalt"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "journalist",
+                  "text": "Aber profitiert hat er doch! Und Sie haben vermutlich mitkassiert.",
+                  "translation": {
+                    "en": "But he did profit! And you presumably took a cut.",
+                    "fr": "Mais il en a bien profité ! Et vous avez sans doute touché votre part."
+                  },
+                  "note": {
+                    "en": "Vermutlich disguises a serious insinuation as a guess.",
+                    "fr": "Vermutlich déguise une grave insinuation en supposition.",
+                    "de": "Vermutlich tarnt eine schwere Unterstellung als Vermutung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "buergermeisterin",
+                  "text": "Ich weise diese Unterstellung entschieden zurück. Den Zuschlag hat ein unabhängiges Gremium erteilt.",
+                  "translation": {
+                    "en": "I firmly reject this insinuation. The contract was awarded by an independent panel.",
+                    "fr": "Je rejette catégoriquement cette insinuation. Le marché a été attribué par une commission indépendante."
+                  },
+                  "note": {
+                    "en": "A clear rejection, then one fact that can be checked.",
+                    "fr": "Un rejet net, puis un fait vérifiable.",
+                    "de": "Eine klare Zurückweisung, dann eine überprüfbare Tatsache."
+                  },
+                  "expressionIds": ["unterstellung"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "journalist",
+                  "text": "Unabhängig, so, so. In Ihrem Rathaus wäscht doch eine Hand die andere.",
+                  "translation": {
+                    "en": "Independent, I see. In your town hall it’s all “you scratch my back and I’ll scratch yours”.",
+                    "fr": "Indépendante, tiens donc. Dans votre mairie, on se renvoie l’ascenseur."
+                  },
+                  "note": {
+                    "en": "So, so is ironic here. Eine Hand wäscht die andere means that favours are exchanged.",
+                    "fr": "So, so est ironique ici. Eine Hand wäscht die andere signifie qu’on échange des faveurs.",
+                    "de": "So, so ist hier ironisch. Eine Hand wäscht die andere heißt, dass man sich gegenseitig Vorteile verschafft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "buergermeisterin",
+                  "text": "Ich verwahre mich gegen solche Pauschalurteile, auch im Namen meiner Mitarbeiterinnen und Mitarbeiter.",
+                  "translation": {
+                    "en": "I strongly object to such sweeping judgements, also on behalf of my staff.",
+                    "fr": "Je m’élève contre de tels jugements à l’emporte-pièce, également au nom de mes collaboratrices et collaborateurs."
+                  },
+                  "note": {
+                    "en": "Speaking for her staff as well makes the protest weightier.",
+                    "fr": "Parler aussi au nom de son équipe donne plus de poids à la protestation.",
+                    "de": "Dass sie auch für ihr Team spricht, verleiht dem Protest mehr Gewicht."
+                  },
+                  "expressionIds": ["verwahre"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "journalist",
+                  "text": "Sie sind einfach eine eiskalte Lügnerin!",
+                  "translation": {
+                    "en": "You’re simply a cold-blooded liar!",
+                    "fr": "Vous êtes tout simplement une menteuse sans scrupules !"
+                  },
+                  "note": {
+                    "en": "He has run out of arguments and attacks her as a person.",
+                    "fr": "À court d’arguments, il s’en prend à sa personne.",
+                    "de": "Ihm gehen die Argumente aus, und er greift sie persönlich an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "buergermeisterin",
+                  "text": "Auf dieses Niveau begebe ich mich nicht. Wenn Sie Fragen zur Sache haben, beantworte ich sie gern.",
+                  "translation": {
+                    "en": "I won’t stoop to that level. If you have questions on the matter itself, I’ll gladly answer them.",
+                    "fr": "Je ne m’abaisserai pas à ce niveau. Si vous avez des questions sur le fond, j’y répondrai volontiers."
+                  },
+                  "note": {
+                    "en": "She ignores the insult and offers to return to the issue.",
+                    "fr": "Elle ne relève pas l’insulte et propose de revenir au sujet.",
+                    "de": "Sie geht auf die Beleidigung nicht ein und bietet an, zum Thema zurückzukehren."
+                  },
+                  "expressionIds": ["niveau"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "unterstellung",
+                  "answerExplanation": {
+                    "en": "Eine Unterstellung is an insinuation; zurückweisen means to reject.",
+                    "fr": "Eine Unterstellung est une insinuation ; zurückweisen signifie rejeter.",
+                    "de": "Eine Unterstellung ist eine unbewiesene Behauptung über jemanden; zurückweisen heißt ablehnen."
+                  }
+                },
+                {
+                  "id": "sachverhalt",
+                  "answerExplanation": {
+                    "en": "Der Sachverhalt means the facts of the matter; richtigstellen means to correct.",
+                    "fr": "Der Sachverhalt désigne les faits ; richtigstellen signifie rectifier.",
+                    "de": "Der Sachverhalt sind die Tatsachen; richtigstellen heißt berichtigen."
+                  }
+                },
+                {
+                  "id": "annahme",
+                  "answerExplanation": {
+                    "en": "Beruhen auf means to be based on; die Annahme is the assumption.",
+                    "fr": "Beruhen auf signifie reposer sur ; die Annahme est l’hypothèse de départ.",
+                    "de": "Beruhen auf heißt sich gründen auf; die Annahme ist die Voraussetzung."
+                  }
+                },
+                {
+                  "id": "beleg",
+                  "answerExplanation": {
+                    "en": "Der Beleg is the proof; etwas schuldig bleiben means to fail to provide it.",
+                    "fr": "Der Beleg est la preuve ; etwas schuldig bleiben signifie ne pas la fournir.",
+                    "de": "Der Beleg ist der Nachweis; etwas schuldig bleiben heißt, es nicht zu liefern."
+                  }
+                },
+                {
+                  "id": "verwahre",
+                  "answerExplanation": {
+                    "en": "Sich verwahren gegen is an elevated way to protest against something.",
+                    "fr": "Sich verwahren gegen est une façon soutenue de protester contre quelque chose.",
+                    "de": "Sich verwahren gegen ist gehoben für gegen etwas protestieren."
+                  }
+                },
+                {
+                  "id": "niveau",
+                  "answerExplanation": {
+                    "en": "Sich auf ein Niveau begeben means to descend to a level.",
+                    "fr": "Sich auf ein Niveau begeben signifie s’abaisser à un niveau.",
+                    "de": "Sich auf ein Niveau begeben heißt hier, sich so weit herabzulassen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "fangfrage",
+                  "answerExplanation": {
+                    "en": "Fangen means to catch: the question is a trap.",
+                    "fr": "Fangen signifie attraper : la question est un piège.",
+                    "de": "In Fangfrage steckt fangen: Die Frage ist eine Falle."
+                  }
+                },
+                {
+                  "id": "seitenhieb",
+                  "answerExplanation": {
+                    "en": "Der Hieb is a blow: here a verbal one, from the side.",
+                    "fr": "Der Hieb est un coup : ici un coup verbal, porté de côté.",
+                    "de": "Der Hieb ist ein Schlag: hier ein verbaler, von der Seite."
+                  }
+                },
+                {
+                  "id": "ablenkungsmanoever",
+                  "answerExplanation": {
+                    "en": "Ablenken means to distract: the manoeuvre hides the real issue.",
+                    "fr": "Ablenken signifie détourner l’attention : la manœuvre cache le vrai sujet.",
+                    "de": "In Ablenkungsmanöver steckt ablenken: Es verdeckt das eigentliche Thema."
+                  }
+                },
+                {
+                  "id": "verleumdung",
+                  "answerExplanation": {
+                    "en": "From verleumden, to slander: to spread lies that damage a reputation.",
+                    "fr": "De verleumden, calomnier : répandre des mensonges qui nuisent à une réputation.",
+                    "de": "Von verleumden: Lügen verbreiten, die jemandes Ruf schaden."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["fangfrage", "seitenhieb", "ablenkungsmanoever", "verleumdung"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "verwahre",
+              "context": {
+                "roleId": "journalist",
+                "text": "Geben Sie es doch zu: Sie haben Ihrem Schwager den Auftrag zugeschanzt!"
+              },
+              "roleId": "buergermeisterin",
+              "before": "",
+              "after": "den Vorwurf der Vetternwirtschaft.",
+              "choiceExpressionIds": ["unterstellung", "verwahre", "beleg", "annahme"],
+              "answerExplanation": {
+                "en": "An accusative object follows, so the sentence needs Ich verwahre mich gegen. The others are complete sentences.",
+                "fr": "Un complément à l’accusatif suit : il faut donc Ich verwahre mich gegen. Les autres sont des phrases complètes.",
+                "de": "Es folgt ein Akkusativ, also braucht der Satz Ich verwahre mich gegen. Die anderen sind vollständige Sätze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "unterstellung",
+              "context": {
+                "roleId": "journalist",
+                "text": "Sie haben sich doch kaufen lassen, Frau Brandt!"
+              },
+              "roleId": "buergermeisterin",
+              "before": "",
+              "after": "Sie ist ehrenrührig und durch nichts gedeckt.",
+              "choiceExpressionIds": ["sachverhalt", "niveau", "unterstellung", "beleg"],
+              "answerExplanation": {
+                "en": "Sie ist … takes up a feminine noun: die Unterstellung. Sachverhalt and Beleg are masculine, Niveau is neuter.",
+                "fr": "Sie ist … reprend un nom féminin : die Unterstellung. Sachverhalt et Beleg sont masculins, Niveau est neutre.",
+                "de": "Sie ist … greift ein feminines Nomen auf: die Unterstellung. Sachverhalt und Beleg sind maskulin, Niveau ist neutral."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "annahme",
+              "context": {
+                "roleId": "journalist",
+                "text": "Warum haben Sie die Schließung des Hallenbads monatelang verheimlicht?"
+              },
+              "roleId": "buergermeisterin",
+              "before": "",
+              "after": "Sie unterstellt nämlich eine Schließung, die nie beschlossen wurde.",
+              "choiceExpressionIds": ["annahme", "beleg", "sachverhalt", "niveau"],
+              "answerExplanation": {
+                "en": "Sie unterstellt … refers to Ihre Frage: the question presupposes a closure that was never decided.",
+                "fr": "Sie unterstellt … renvoie à Ihre Frage : la question présuppose une fermeture qui n’a jamais été décidée.",
+                "de": "Sie unterstellt … bezieht sich auf Ihre Frage: Sie setzt eine Schließung voraus, die nie beschlossen wurde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "beleg",
+              "context": {
+                "roleId": "journalist",
+                "text": "Dass Sie Gutachten frisieren lassen, weiß doch die halbe Stadt!"
+              },
+              "roleId": "buergermeisterin",
+              "before": "Das behaupten Sie nun schon zum dritten Mal.",
+              "after": "Oder liegt er Ihnen inzwischen vor?",
+              "choiceExpressionIds": ["niveau", "unterstellung", "annahme", "beleg"],
+              "answerExplanation": {
+                "en": "Er takes up der Beleg: she asks whether he has the proof by now.",
+                "fr": "Er reprend der Beleg : elle demande s’il a la preuve entre-temps.",
+                "de": "Er bezieht sich auf den Beleg: Sie fragt, ob er den Nachweis inzwischen hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "sachverhalt",
+              "context": {
+                "roleId": "journalist",
+                "text": "Das Gutachten haben Sie doch in der Schublade verschwinden lassen!"
+              },
+              "roleId": "buergermeisterin",
+              "before": "",
+              "after": "Er ist schnell erklärt: Das Gutachten steht seit März im Netz.",
+              "choiceExpressionIds": ["unterstellung", "sachverhalt", "niveau", "annahme"],
+              "answerExplanation": {
+                "en": "Er takes up der Sachverhalt, and the correct facts follow.",
+                "fr": "Er reprend der Sachverhalt, et les faits exacts suivent.",
+                "de": "Er bezieht sich auf den Sachverhalt, und die richtigen Fakten folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "niveau",
+              "context": {
+                "roleId": "journalist",
+                "text": "Sie sind doch nur eine machtgierige Provinzpolitikerin!"
+              },
+              "roleId": "buergermeisterin",
+              "before": "Wer mich beleidigt, bekommt von mir keine Beleidigung zurück.",
+              "after": "Es ist mir schlicht zu niedrig.",
+              "choiceExpressionIds": ["beleg", "annahme", "niveau", "unterstellung"],
+              "answerExplanation": {
+                "en": "Es … zu niedrig takes up das Niveau: she refuses to insult him back.",
+                "fr": "Es … zu niedrig reprend das Niveau : elle refuse de l’insulter à son tour.",
+                "de": "Es … zu niedrig greift das Niveau auf: Sie will die Beleidigung nicht erwidern."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "unterstellung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "weise" },
+                { "tokenId": "t3", "text": "diese" },
+                { "tokenId": "t4", "text": "Unterstellung entschieden" },
+                { "tokenId": "t5", "text": "zurück," },
+                { "tokenId": "t6", "text": "denn" },
+                { "tokenId": "t7", "text": "sie entbehrt" },
+                { "tokenId": "t8", "text": "jeder Grundlage." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The prefix zurück closes the main clause; after denn the verb stays in second position.",
+                "fr": "Le préfixe zurück ferme la principale ; après denn, le verbe reste en deuxième position.",
+                "de": "Das Präfix zurück schließt den Hauptsatz; nach denn bleibt das Verb auf Position 2."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "sachverhalt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bevor" },
+                { "tokenId": "t2", "text": "wir weiterdiskutieren," },
+                { "tokenId": "t3", "text": "lassen Sie mich" },
+                { "tokenId": "t4", "text": "den Sachverhalt" },
+                { "tokenId": "t5", "text": "richtigstellen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The bevor clause comes first; the infinitive richtigstellen stands at the very end.",
+                "fr": "La subordonnée avec bevor vient d’abord ; l’infinitif richtigstellen se place tout à la fin.",
+                "de": "Der Nebensatz mit bevor steht vorn; der Infinitiv richtigstellen steht ganz am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "annahme",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ihre Frage" },
+                { "tokenId": "t2", "text": "beruht" },
+                { "tokenId": "t3", "text": "auf" },
+                { "tokenId": "t4", "text": "einer falschen" },
+                { "tokenId": "t5", "text": "Annahme," },
+                { "tokenId": "t6", "text": "denn" },
+                { "tokenId": "t7", "text": "es gab" },
+                { "tokenId": "t8", "text": "keinen Vertrag." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Beruhen auf + dative: auf einer falschen Annahme. The reason follows with denn.",
+                "fr": "Beruhen auf + datif : auf einer falschen Annahme. La raison suit avec denn.",
+                "de": "Beruhen auf + Dativ: auf einer falschen Annahme. Der Grund folgt mit denn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "beleg",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie werfen mir" },
+                { "tokenId": "t2", "text": "Untätigkeit vor," },
+                { "tokenId": "t3", "text": "doch den Beleg dafür" },
+                { "tokenId": "t4", "text": "sind Sie" },
+                { "tokenId": "t5", "text": "bislang" },
+                { "tokenId": "t6", "text": "schuldig" },
+                { "tokenId": "t7", "text": "geblieben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The object den Beleg dafür stands before the verb for emphasis, so the subject Sie follows sind.",
+                "fr": "Le complément den Beleg dafür est mis en relief avant le verbe ; le sujet Sie suit donc sind.",
+                "de": "Das Objekt den Beleg dafür steht betont vor dem Verb, deshalb folgt das Subjekt Sie auf sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "verwahre",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich verwahre" },
+                { "tokenId": "t2", "text": "mich" },
+                { "tokenId": "t3", "text": "gegen den Eindruck," },
+                { "tokenId": "t4", "text": "ich hätte" },
+                { "tokenId": "t5", "text": "die Öffentlichkeit" },
+                { "tokenId": "t6", "text": "getäuscht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The reflexive mich follows the verb directly; the Konjunktiv ich hätte keeps the claim at a distance.",
+                "fr": "Le réfléchi mich suit directement le verbe ; le Konjunktiv ich hätte met l’affirmation à distance.",
+                "de": "Das reflexive mich folgt direkt auf das Verb; der Konjunktiv ich hätte schafft Distanz zu der Behauptung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "niveau",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie dürfen mich" },
+                { "tokenId": "t2", "text": "gern kritisieren," },
+                { "tokenId": "t3", "text": "aber auf" },
+                { "tokenId": "t4", "text": "dieses Niveau" },
+                { "tokenId": "t5", "text": "begebe" },
+                { "tokenId": "t6", "text": "ich mich" },
+                { "tokenId": "t7", "text": "nicht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Auf dieses Niveau opens the second clause, then comes the verb, then ich mich.",
+                "fr": "Auf dieses Niveau ouvre la seconde proposition, puis viennent le verbe et ich mich.",
+                "de": "Auf dieses Niveau eröffnet den zweiten Satz, dann folgen das Verb und ich mich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "unterstellung",
+              "context": {
+                "roleId": "journalist",
+                "text": "Frau Brandt, wie viel hat Ihnen der Bauunternehmer für den Zuschlag gezahlt?"
+              },
+              "roleId": "buergermeisterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Danke für das Lob, das gebe ich gern an mein Team weiter."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Keinen Cent. Ich weise diese Unterstellung entschieden zurück."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Einverstanden, dann vertagen wir die Abstimmung auf Montag."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Der Zuschlag wird erst im Herbst erhoben, und zwar von allen Haushalten."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The question insinuates bribery: she denies it and rejects the insinuation.",
+                "fr": "La question insinue une corruption : elle nie et rejette l’insinuation.",
+                "de": "Die Frage unterstellt Bestechung: Sie verneint und weist die Unterstellung zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "sachverhalt",
+              "context": {
+                "roleId": "journalist",
+                "text": "Sie haben den Stadtrat doch überhaupt nicht informiert!"
+              },
+              "roleId": "buergermeisterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Richtig, der Stadtrat wurde von mir umfassend informiert."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Nein, den Termin im Rathaus kann ich leider nicht wahrnehmen."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Gern, dann informiere ich Sie morgen über das Wetter."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Doch, schon im Mai. Lassen Sie mich den Sachverhalt richtigstellen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Doch contradicts the negative claim; then she announces a correction.",
+                "fr": "Doch contredit l’affirmation négative ; elle annonce ensuite une rectification.",
+                "de": "Doch widerspricht der verneinten Behauptung; dann kündigt sie eine Korrektur an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "annahme",
+              "context": {
+                "roleId": "journalist",
+                "text": "Warum haben Sie die Stadtbibliothek geschlossen?"
+              },
+              "roleId": "buergermeisterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Sie ist weiterhin geöffnet. Ihre Frage beruht auf einer falschen Annahme."
+                },
+                { "optionId": "o2", "text": "Weil ich Bibliotheken schon als Kind geliebt habe." },
+                { "optionId": "o3", "text": "Um zehn Uhr, wie an jedem Werktag." },
+                { "optionId": "o4", "text": "Ja, die Bücher kann man vier Wochen lang ausleihen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The library is open, so the premise of the question is wrong.",
+                "fr": "La bibliothèque est ouverte : le présupposé de la question est donc faux.",
+                "de": "Die Bibliothek ist geöffnet, also stimmt die Voraussetzung der Frage nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "beleg",
+              "context": {
+                "roleId": "journalist",
+                "text": "Jeder hier im Saal weiß, dass Sie die Zahlen gefälscht haben!"
+              },
+              "roleId": "buergermeisterin",
+              "options": [
+                { "optionId": "o1", "text": "Das freut mich, ich habe lange daran gearbeitet." },
+                { "optionId": "o2", "text": "Dann sind wir uns ja einig: Die Zahlen sind echt." },
+                {
+                  "optionId": "o3",
+                  "text": "Das behaupten Sie seit Wochen. Den Beleg dafür sind Sie bislang schuldig geblieben."
+                },
+                { "optionId": "o4", "text": "Nein, der Saal ist heute leider schon belegt." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He makes a claim without evidence; she points out that the proof is missing.",
+                "fr": "Il affirme sans preuve ; elle souligne que la preuve manque.",
+                "de": "Er behauptet etwas ohne Nachweis; sie weist darauf hin, dass der Beleg fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "verwahre",
+              "context": {
+                "roleId": "journalist",
+                "text": "Ihnen sind die Familien in dieser Stadt doch völlig egal!"
+              },
+              "roleId": "buergermeisterin",
+              "options": [
+                { "optionId": "o1", "text": "Vielen Dank, meiner Familie geht es ausgezeichnet." },
+                {
+                  "optionId": "o2",
+                  "text": "Ich verwahre mich gegen diesen Vorwurf. Wir haben drei neue Kitas eröffnet."
+                },
+                { "optionId": "o3", "text": "Stimmt, deshalb haben wir drei neue Kitas eröffnet." },
+                { "optionId": "o4", "text": "Mir ist es gleich, ob wir heute oder morgen tagen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She protests against the accusation and backs it up with a fact. Stimmt would admit the accusation.",
+                "fr": "Elle proteste contre l’accusation et cite un fait à l’appui. Stimmt admettrait l’accusation.",
+                "de": "Sie protestiert gegen den Vorwurf und stützt das mit einer Tatsache. Stimmt würde den Vorwurf einräumen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "niveau",
+              "context": {
+                "roleId": "journalist",
+                "text": "Wer Sie wählt, muss ja selten dämlich sein!"
+              },
+              "roleId": "buergermeisterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das ist nett, ich richte es meinen Wählern gern aus."
+                },
+                { "optionId": "o2", "text": "Ja, das Wahllokal ist bis 18 Uhr geöffnet." },
+                { "optionId": "o3", "text": "Da haben Sie recht, die Wahlbeteiligung war hoch." },
+                {
+                  "optionId": "o4",
+                  "text": "Sie beschimpfen meine Wähler? Auf dieses Niveau begebe ich mich nicht."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He insults her voters; she names the insult and refuses to reply in kind.",
+                "fr": "Il insulte ses électeurs ; elle nomme l’insulte et refuse de répondre sur le même ton.",
+                "de": "Er beleidigt ihre Wähler; sie benennt das und lässt sich nicht darauf ein."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fangfrage",
+              "wordId": "fangfrage",
+              "prompt": { "en": "trick question (Fa…)", "fr": "question piège (Fa…)" },
+              "accepted": { "answers": ["die Fangfrage"] },
+              "answerExplanation": {
+                "en": "Feminine like die Frage: die Fangfrage.",
+                "fr": "Féminin comme die Frage : die Fangfrage.",
+                "de": "Feminin wie die Frage: die Fangfrage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-seitenhieb",
+              "wordId": "seitenhieb",
+              "prompt": {
+                "en": "sideswipe, critical remark in passing (Sei…)",
+                "fr": "pique, critique lancée en passant (Sei…)"
+              },
+              "accepted": { "answers": ["der Seitenhieb"] },
+              "answerExplanation": {
+                "en": "Masculine like der Hieb: der Seitenhieb.",
+                "fr": "Masculin comme der Hieb : der Seitenhieb.",
+                "de": "Maskulin wie der Hieb: der Seitenhieb."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ablenkungsmanoever",
+              "wordId": "ablenkungsmanoever",
+              "prompt": {
+                "en": "diversionary tactic (Ablenkungsm…)",
+                "fr": "manœuvre de diversion (Ablenkungsm…)"
+              },
+              "accepted": { "answers": ["das Ablenkungsmanöver"] },
+              "answerExplanation": {
+                "en": "Neuter like das Manöver: das Ablenkungsmanöver.",
+                "fr": "Neutre comme das Manöver : das Ablenkungsmanöver.",
+                "de": "Neutral wie das Manöver: das Ablenkungsmanöver."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-verleumdung",
+              "wordId": "verleumdung",
+              "prompt": { "en": "slander (Verl…)", "fr": "calomnie (Verl…)" },
+              "accepted": { "answers": ["die Verleumdung"] },
+              "answerExplanation": {
+                "en": "Nouns formed with -ung are feminine: die Verleumdung.",
+                "fr": "Les noms formés avec -ung sont féminins : die Verleumdung.",
+                "de": "Mit -ung gebildete Nomen sind feminin: die Verleumdung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "beleg",
+              "context": {
+                "roleId": "journalist",
+                "text": "Ihre Verwaltung hat Spendengelder veruntreut, das pfeifen doch die Spatzen von den Dächern!"
+              },
+              "roleId": "buergermeisterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Den Beleg" },
+                { "tokenId": "t2", "text": "dafür sind" },
+                { "tokenId": "t3", "text": "Sie bislang" },
+                { "tokenId": "t4", "text": "schuldig" },
+                { "tokenId": "t5", "text": "geblieben, Herr Keller." },
+                { "tokenId": "t6", "text": "schuldlos" },
+                { "tokenId": "t7", "text": "geworden, Herr Keller." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed idiom is etwas schuldig bleiben: neither schuldlos nor geworden fits it.",
+                "fr": "La locution figée est etwas schuldig bleiben : ni schuldlos ni geworden ne conviennent.",
+                "de": "Die feste Wendung ist etwas schuldig bleiben: Weder schuldlos noch geworden passt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "niveau",
+              "context": {
+                "roleId": "journalist",
+                "text": "Sie sind eine Marionette der Baulobby, nichts weiter!"
+              },
+              "roleId": "buergermeisterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Auf dieses" },
+                { "tokenId": "t2", "text": "Niveau" },
+                { "tokenId": "t3", "text": "begebe" },
+                { "tokenId": "t4", "text": "ich mich" },
+                { "tokenId": "t5", "text": "nicht, auch nicht im Wahlkampf." },
+                { "tokenId": "t6", "text": "Auf diesem" },
+                { "tokenId": "t7", "text": "begehe" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Sich begeben auf + accusative: auf dieses Niveau. Begehen means to commit or to celebrate.",
+                "fr": "Sich begeben auf + accusatif : auf dieses Niveau. Begehen signifie commettre ou célébrer.",
+                "de": "Sich begeben auf + Akkusativ: auf dieses Niveau. Begehen heißt etwa eine Tat verüben oder ein Fest feiern."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "unterstellung",
+              "context": {
+                "roleId": "journalist",
+                "text": "Geben Sie es zu: Die Straßenbahn hält nur deshalb vor Ihrem Haus, weil Sie es so wollten!"
+              },
+              "roleId": "buergermeisterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich weise" },
+                { "tokenId": "t2", "text": "diese" },
+                { "tokenId": "t3", "text": "Unterstellung entschieden" },
+                { "tokenId": "t4", "text": "zurück und bitte" },
+                { "tokenId": "t5", "text": "um Sachlichkeit." },
+                { "tokenId": "t6", "text": "dieser" },
+                { "tokenId": "t7", "text": "hin und bitte" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Zurückweisen takes the accusative: diese Unterstellung. Hinweisen would need auf.",
+                "fr": "Zurückweisen demande l’accusatif : diese Unterstellung. Hinweisen exigerait auf.",
+                "de": "Zurückweisen steht mit Akkusativ: diese Unterstellung. Hinweisen bräuchte auf."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "verwahre",
+              "context": {
+                "roleId": "journalist",
+                "text": "Ihnen geht es doch nur um Ihre Wiederwahl!"
+              },
+              "roleId": "buergermeisterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich verwahre" },
+                { "tokenId": "t2", "text": "mich gegen" },
+                { "tokenId": "t3", "text": "den Vorwurf," },
+                { "tokenId": "t4", "text": "eigennützig zu" },
+                { "tokenId": "t5", "text": "handeln." },
+                { "tokenId": "t6", "text": "mir gegen" },
+                { "tokenId": "t7", "text": "dem Vorwurf," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The reflexive is accusative (mich), and gegen takes the accusative too: den Vorwurf.",
+                "fr": "Le réfléchi est à l’accusatif (mich), et gegen demande aussi l’accusatif : den Vorwurf.",
+                "de": "Das Reflexivpronomen steht im Akkusativ (mich), und auch gegen verlangt den Akkusativ: den Vorwurf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses à la bonne forme.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern in der richtigen Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "journalist",
+                  "before": "Frau Brandt, warum haben Sie den Stadtpark an einen Investor verkauft?",
+                  "translation": {
+                    "en": "Ms Brandt, why did you sell the municipal park to an investor?",
+                    "fr": "Madame Brandt, pourquoi avez-vous vendu le parc municipal à un investisseur ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "buergermeisterin",
+                  "before": "",
+                  "translation": {
+                    "en": "Your question is based on a false assumption. The park still belongs to the town.",
+                    "fr": "Votre question repose sur un postulat erroné. Le parc appartient toujours à la ville."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "annahme",
+                    "accepted": {
+                      "answers": [
+                        "Ihre Frage beruht auf einer falschen Annahme",
+                        "Auf einer falschen Annahme beruht Ihre Frage"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Beruhen auf takes the dative: auf einer falschen Annahme.",
+                      "fr": "Beruhen auf demande le datif : auf einer falschen Annahme.",
+                      "de": "Beruhen auf steht mit Dativ: auf einer falschen Annahme."
+                    }
+                  },
+                  "after": ". Der Park gehört nach wie vor der Stadt. (Frage, beruhen, falsch, Annahme)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "journalist",
+                  "before": "Und das Café, das dort entsteht? Das Grundstück haben Sie doch auch verscherbelt!",
+                  "translation": {
+                    "en": "And the café being built there? You flogged off that plot too!",
+                    "fr": "Et le café qu’on y construit ? Ce terrain-là aussi, vous l’avez bradé !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "buergermeisterin",
+                  "before": "",
+                  "translation": {
+                    "en": "Let me set the record straight. The plot is being leased, not sold.",
+                    "fr": "Permettez-moi de rétablir les faits. Le terrain est loué à bail, pas vendu."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "sachverhalt",
+                    "accepted": { "answers": ["Lassen Sie mich den Sachverhalt richtigstellen"] },
+                    "answerExplanation": {
+                      "en": "Lassen Sie mich + accusative + infinitive: den Sachverhalt richtigstellen.",
+                      "fr": "Lassen Sie mich + accusatif + infinitif : den Sachverhalt richtigstellen.",
+                      "de": "Lassen Sie mich + Akkusativ + Infinitiv: den Sachverhalt richtigstellen."
+                    }
+                  },
+                  "after": ". Das Grundstück wird verpachtet, nicht verkauft. (lassen, der Sachverhalt, richtigstellen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "journalist",
+                  "before": "Verpachtet, und zwar an einen alten Freund von Ihnen! Das riecht nach Vetternwirtschaft.",
+                  "translation": {
+                    "en": "Leased, and to an old friend of yours! That smacks of cronyism.",
+                    "fr": "Loué, et à un vieil ami à vous ! Ça sent le copinage."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "buergermeisterin",
+                  "before": "",
+                  "translation": {
+                    "en": "I strongly object to this suspicion. The leaseholder was chosen by a jury.",
+                    "fr": "Je m’élève contre ce soupçon. Le locataire a été choisi par un jury."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "verwahre",
+                    "accepted": { "answers": ["Ich verwahre mich gegen"] },
+                    "answerExplanation": {
+                      "en": "Sich verwahren takes gegen + accusative: gegen diesen Verdacht.",
+                      "fr": "Sich verwahren se construit avec gegen + accusatif : gegen diesen Verdacht.",
+                      "de": "Sich verwahren steht mit gegen + Akkusativ: gegen diesen Verdacht."
+                    }
+                  },
+                  "after": "diesen Verdacht. Den Pächter hat eine Jury ausgewählt. (sich verwahren)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "journalist",
+                  "before": "Und wie viel hat Ihnen der Pächter dafür zugesteckt?",
+                  "translation": {
+                    "en": "And how much did the leaseholder slip you for that?",
+                    "fr": "Et combien le locataire vous a-t-il glissé pour cela ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "buergermeisterin",
+                  "before": "Gar nichts.",
+                  "translation": {
+                    "en": "Nothing at all. I firmly reject this insinuation.",
+                    "fr": "Rien du tout. Je rejette catégoriquement cette insinuation."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "unterstellung",
+                    "accepted": {
+                      "answers": [
+                        "Ich weise diese Unterstellung entschieden zurück",
+                        "Diese Unterstellung weise ich entschieden zurück",
+                        "Entschieden weise ich diese Unterstellung zurück",
+                        "Ich weise entschieden diese Unterstellung zurück"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Zurückweisen is separable: weise … zurück.",
+                      "fr": "Zurückweisen est séparable : weise … zurück.",
+                      "de": "Zurückweisen ist trennbar: weise … zurück."
+                    }
+                  },
+                  "after": ". (diese Unterstellung, entschieden, zurückweisen)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "journalist",
+                  "before": "Wir werden ja sehen, was die Akten dazu sagen.",
+                  "translation": {
+                    "en": "We’ll see what the files have to say about it.",
+                    "fr": "On verra bien ce qu’en disent les dossiers."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "buergermeisterin",
+                  "before": "Die Akten können Sie jederzeit einsehen. Ich habe nichts zu verbergen.",
+                  "translation": {
+                    "en": "You can inspect the files at any time. I have nothing to hide.",
+                    "fr": "Vous pouvez consulter les dossiers à tout moment. Je n’ai rien à cacher."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

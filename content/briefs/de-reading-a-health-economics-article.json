@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-health-economics-article",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Artikel zur Gesundheitsökonomie lesen",
+  "objective": {
+    "en": "Read a specialist article on how new medicines are assessed and follow its cost argument, including its replies to ethical objections.",
+    "fr": "Lire un article spécialisé sur l’évaluation des nouveaux médicaments et suivre son argumentation sur les coûts, y compris ses réponses aux objections éthiques.",
+    "de": "Einen Fachartikel zur Bewertung neuer Arzneimittel lesen und der Kostenargumentation samt den Antworten auf ethische Einwände folgen."
+  },
+  "estimatedMinutes": 13,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:51:15.432Z",
+    "inputHashes": { "outline": "de0c4f5b0ae8737d4d00a7037fbeb734733a03796347aec4346eb4daf45a0e92" }
+  },
+  "kind": "reading",
+  "theme": "health",
+  "genre": "article",
+  "situation": {
+    "en": "In a journal article, the health economist Miriam Althoff explains to an interested readership how the benefit and cost of new medicines are weighed up, and defends this calculation against its critics.",
+    "fr": "Dans un article de revue, l’économiste de la santé Miriam Althoff explique à un public intéressé comment on met en balance le bénéfice et le coût des nouveaux médicaments, et défend ce calcul contre ses critiques.",
+    "de": "In einem Zeitschriftenartikel erklärt die Gesundheitsökonomin Miriam Althoff einem interessierten Publikum, wie Nutzen und Kosten neuer Arzneimittel abgewogen werden, und verteidigt diese Rechnung gegen Kritik."
+  },
+  "readerTask": {
+    "en": "Work out how added benefit and cost per life year gained are determined, and how the author answers each ethical objection.",
+    "fr": "Comprendre comment on détermine le bénéfice supplémentaire et le coût par année de vie gagnée, et comment l’autrice répond à chaque objection éthique.",
+    "de": "Herausarbeiten, wie Zusatznutzen und Kosten pro gewonnenem Lebensjahr bestimmt werden und wie die Autorin auf die einzelnen ethischen Einwände antwortet."
+  },
+  "keywords": [
+    {
+      "id": "zusatznutzen",
+      "term": "der Zusatznutzen",
+      "translations": {
+        "en": ["the added benefit", "the additional benefit"],
+        "fr": ["le bénéfice supplémentaire", "le bénéfice additionnel"]
+      },
+      "explanation": {
+        "en": "What a new medicine achieves beyond the existing treatment. A medicine can work and still have no Zusatznutzen.",
+        "fr": "Ce qu’un nouveau médicament apporte de plus que le traitement existant. Un médicament peut être efficace sans avoir de Zusatznutzen.",
+        "de": "Was ein neues Mittel über die bisherige Behandlung hinaus leistet. Ein Mittel kann wirken und trotzdem keinen Zusatznutzen haben."
+      }
+    },
+    {
+      "id": "vergleichstherapie",
+      "term": "die zweckmäßige Vergleichstherapie",
+      "translations": {
+        "en": ["the appropriate comparator therapy"],
+        "fr": ["le traitement comparateur approprié"]
+      },
+      "explanation": {
+        "en": "The established treatment against which a new medicine is measured in the German assessment. Zweckmäßig means suited to the purpose.",
+        "fr": "Le traitement établi auquel on compare un nouveau médicament dans l’évaluation allemande. Zweckmäßig signifie adapté au but visé.",
+        "de": "Die etablierte Behandlung, an der ein neues Mittel in der deutschen Nutzenbewertung gemessen wird. Zweckmäßig heißt: für den Zweck geeignet."
+      }
+    },
+    {
+      "id": "qaly",
+      "term": "das qualitätskorrigierte Lebensjahr",
+      "translations": {
+        "en": ["the quality-adjusted life year"],
+        "fr": ["l’année de vie ajustée sur la qualité", "l’année de vie pondérée par la qualité"]
+      },
+      "explanation": {
+        "en": "A measure that combines length and quality of life. The English abbreviation QALY is also used in German.",
+        "fr": "Une mesure qui combine la durée et la qualité de vie. L’abréviation anglaise QALY s’emploie aussi en allemand.",
+        "de": "Ein Maß, das Lebensdauer und Lebensqualität verbindet. Auch im Deutschen ist die englische Abkürzung QALY üblich."
+      }
+    },
+    {
+      "id": "schwellenwert",
+      "term": "der Schwellenwert",
+      "translations": {
+        "en": ["the threshold", "the threshold value"],
+        "fr": ["le seuil", "la valeur seuil"]
+      },
+      "explanation": {
+        "en": "A value above or below which something different applies. Here: the cost per life year up to which a medicine normally counts as worth its price.",
+        "fr": "Une valeur à partir de laquelle la règle change. Ici : le coût par année de vie jusqu’auquel un médicament est normalement jugé digne de son prix.",
+        "de": "Ein Wert, ab dem etwas anderes gilt. Hier: die Kosten je Lebensjahr, bis zu denen ein Mittel normalerweise als seinen Preis wert gilt."
+      }
+    },
+    {
+      "id": "solidargemeinschaft",
+      "term": "die Solidargemeinschaft",
+      "translations": {
+        "en": ["the community of contributors", "the community based on solidarity"],
+        "fr": ["la communauté solidaire", "la collectivité solidaire"]
+      },
+      "explanation": {
+        "en": "All those who jointly bear a risk. In statutory health insurance, everyone’s contributions pay for the treatment of the sick.",
+        "fr": "L’ensemble de ceux qui supportent un risque en commun. Dans l’assurance maladie légale, les cotisations de tous paient les soins des malades.",
+        "de": "Alle, die ein Risiko gemeinsam tragen. In der gesetzlichen Krankenversicherung bezahlen die Beiträge aller die Behandlung der Kranken."
+      }
+    },
+    {
+      "id": "opportunitaetskosten",
+      "term": "die Opportunitätskosten",
+      "translations": {
+        "en": ["the opportunity costs", "the opportunity cost"],
+        "fr": ["les coûts d’opportunité", "le coût d’opportunité"]
+      },
+      "explanation": {
+        "en": "The benefit you forgo because the money has been spent on something else. In German, the word is normally used in the plural.",
+        "fr": "Le bénéfice auquel on renonce parce que l’argent a été dépensé pour autre chose. En allemand, le mot s’emploie normalement au pluriel.",
+        "de": "Der Nutzen, der entgeht, weil das Geld bereits für etwas anderes ausgegeben ist. Das Wort steht normalerweise im Plural."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 600,
+      "contents": {
+        "en": "The price of a life year is a taboo question that is answered tacitly all the time. Germany first asks for the added benefit over the comparator therapy. An invented example shows how the cost per life year gained is calculated; the QALY adds quality of life. The author then answers three objections: human dignity, disadvantage for disabled and elderly people, and harm to research. Conclusion: a figure does not decide, but it forces us to give reasons.",
+        "fr": "Le prix d’une année de vie est une question taboue à laquelle on répond pourtant sans cesse, tacitement. L’Allemagne exige d’abord un bénéfice supplémentaire par rapport au traitement comparateur. Un exemple inventé montre le calcul du coût par année de vie gagnée ; le QALY y ajoute la qualité de vie. L’autrice répond ensuite à trois objections : la dignité humaine, le désavantage des personnes handicapées ou âgées, le frein à la recherche. Conclusion : un indicateur ne décide pas, mais il oblige à donner ses raisons.",
+        "de": "Der Preis eines Lebensjahres ist eine Tabufrage, die ständig stillschweigend beantwortet wird. In Deutschland zählt zuerst der Zusatznutzen gegenüber der Vergleichstherapie. Ein erfundenes Beispiel zeigt, wie die Kosten pro gewonnenem Lebensjahr berechnet werden; das QALY bezieht die Lebensqualität ein. Danach antwortet die Autorin auf drei Einwände: Menschenwürde, Benachteiligung behinderter und alter Menschen, Schaden für die Forschung. Fazit: Eine Kennzahl entscheidet nicht, zwingt aber zu Begründungen."
+      }
+    },
+    "exam": {
+      "targetWords": 310,
+      "contents": {
+        "en": "A commentary on gene therapies: they are given once, are very expensive and have uncertain long-term effects. Manufacturers point to future savings, which only holds if the effect lasts. Outcome-based contracts share the risk but have pitfalls. The author rejects one ethical objection, takes another seriously and reaches a cautiously favourable verdict.",
+        "fr": "Un commentaire sur les thérapies géniques : administrées une seule fois, très chères, aux effets à long terme incertains. Les fabricants invoquent les économies futures, ce qui ne vaut que si l’effet dure. Les contrats liés au résultat répartissent le risque, mais ont leurs pièges. L’auteur rejette une objection éthique, en prend une autre au sérieux et conclut par un avis prudemment favorable.",
+        "de": "Ein Kommentar zu Gentherapien: Sie werden einmal verabreicht, sind sehr teuer und in ihrer Langzeitwirkung ungewiss. Die Hersteller verweisen auf künftige Einsparungen, was nur bei anhaltender Wirkung stimmt. Erfolgsabhängige Verträge teilen das Risiko, haben aber Tücken. Der Autor weist einen ethischen Einwand zurück, nimmt einen anderen ernst und urteilt verhalten positiv."
+      }
+    }
+  },
+  "skim": { "focus": "purpose" },
+  "detailQuestions": [
+    {
+      "id": "q-benefit",
+      "type": "reading_choice",
+      "focus": {
+        "en": "What manufacturers have to prove",
+        "fr": "Ce que les fabricants doivent prouver",
+        "de": "Was die Hersteller belegen müssen"
+      }
+    },
+    {
+      "id": "q-calculation",
+      "type": "reading_choice",
+      "focus": {
+        "en": "How the cost per life year gained is calculated",
+        "fr": "Le calcul du coût par année de vie gagnée",
+        "de": "Wie die Kosten pro gewonnenem Lebensjahr berechnet werden"
+      }
+    },
+    {
+      "id": "q-dignity",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The reply to the objection based on human dignity",
+        "fr": "La réponse à l’objection de la dignité humaine",
+        "de": "Die Antwort auf den Einwand der Menschenwürde"
+      }
+    },
+    {
+      "id": "q-disadvantage",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "The author’s attitude to the charge that the QALY disadvantages some people",
+        "fr": "L’attitude de l’autrice face au reproche que le QALY désavantage certaines personnes",
+        "de": "Die Haltung der Autorin zum Vorwurf, das QALY benachteilige bestimmte Menschen"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1510 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-at-the-ticket-office",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Am Bahnschalter nach einer Verbindung fragen",
+  "objective": {
+    "en": "Ask about a train connection at the ticket office and find out about changes, journey time and price.",
+    "fr": "Te renseigner sur une liaison en train au guichet et demander les changements, la durée du trajet et le prix.",
+    "de": "Am Schalter nach einer Zugverbindung fragen und Umsteigen, Fahrzeit und Preis klären."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:42:38.670Z",
+    "inputHashes": {
+      "outline": "30fc517a20ade2a6006ec1710b34243c7566a55e74b9d03bb86b3ccf86ede76f",
+      "brief": "eeb345857b442b1c44e48a748a80822d7b1e3acb66ba2d73ddad2cd126035dc7"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["verbindung", "fahrzeit", "anschlusszug", "schalter"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "gibt-es-verbindung",
+                "wann-fahren",
+                "einmal-umsteigen",
+                "wo-umsteigen",
+                "wie-lange",
+                "was-kostet"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mitarbeiter",
+                  "text": "Guten Tag. Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Hello. What can I do for you?",
+                    "fr": "Bonjour. Que puis-je faire pour vous ?"
+                  },
+                  "note": {
+                    "en": "A polite way to offer help at a counter.",
+                    "fr": "Une façon polie de proposer de l’aide au guichet.",
+                    "de": "So bietet man am Schalter höflich Hilfe an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kundin",
+                  "text": "Guten Tag. Ich habe eine Frage: Gibt es eine direkte Verbindung nach Bremen?",
+                  "translation": {
+                    "en": "Hello. I have a question: is there a direct connection to Bremen?",
+                    "fr": "Bonjour. J’ai une question : y a-t-il une liaison directe pour Brême ?"
+                  },
+                  "note": {
+                    "en": "Direkt means that you stay on the same train.",
+                    "fr": "Direkt veut dire que tu restes dans le même train.",
+                    "de": "Direkt heißt: Du bleibst im selben Zug."
+                  },
+                  "expressionIds": ["gibt-es-verbindung"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mitarbeiter",
+                  "text": "Einen Moment, bitte. Wann möchten Sie fahren?",
+                  "translation": {
+                    "en": "One moment, please. When would you like to travel?",
+                    "fr": "Un instant, s’il vous plaît. Quand voulez-vous partir ?"
+                  },
+                  "note": {
+                    "en": "The employee needs the day and the time to look for a train.",
+                    "fr": "L’employé a besoin du jour et de l’heure pour chercher un train.",
+                    "de": "Der Mitarbeiter braucht Tag und Uhrzeit, um einen Zug zu suchen."
+                  },
+                  "expressionIds": ["wann-fahren"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kundin",
+                  "text": "Morgen Vormittag, so gegen neun Uhr.",
+                  "translation": {
+                    "en": "Tomorrow morning, at around nine o’clock.",
+                    "fr": "Demain matin, vers neuf heures."
+                  },
+                  "note": {
+                    "en": "Gegen neun Uhr means about nine o’clock.",
+                    "fr": "Gegen neun Uhr veut dire vers neuf heures.",
+                    "de": "Gegen neun Uhr heißt: ungefähr um neun Uhr."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mitarbeiter",
+                  "text": "Um 9:14 Uhr fährt ein Zug, aber nicht direkt. Sie müssen einmal umsteigen.",
+                  "translation": {
+                    "en": "There is a train at 9:14, but it isn’t direct. You have to change once.",
+                    "fr": "Il y a un train à 9 h 14, mais il n’est pas direct. Vous devez changer une fois."
+                  },
+                  "note": {
+                    "en": "Einmal means once, zweimal means twice.",
+                    "fr": "Einmal veut dire une fois, zweimal deux fois.",
+                    "de": "Einmal heißt: ein Umstieg; zweimal heißt: zwei Umstiege."
+                  },
+                  "expressionIds": ["einmal-umsteigen"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kundin",
+                  "text": "Ach so. Wo muss ich umsteigen?",
+                  "translation": {
+                    "en": "I see. Where do I have to change?",
+                    "fr": "Ah, d’accord. Où est-ce que je dois changer ?"
+                  },
+                  "note": {
+                    "en": "Ach so shows that you have understood something new.",
+                    "fr": "Ach so montre que tu viens de comprendre quelque chose.",
+                    "de": "Mit Ach so zeigst du, dass du etwas Neues verstanden hast."
+                  },
+                  "expressionIds": ["wo-umsteigen"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mitarbeiter",
+                  "text": "In Hannover. Der Anschlusszug fährt 15 Minuten später.",
+                  "translation": {
+                    "en": "In Hanover. The connecting train leaves 15 minutes later.",
+                    "fr": "À Hanovre. Le train de correspondance part 15 minutes plus tard."
+                  },
+                  "note": {
+                    "en": "The customer has 15 minutes to change trains.",
+                    "fr": "La cliente a 15 minutes pour changer de train.",
+                    "de": "Die Kundin hat 15 Minuten Zeit zum Umsteigen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kundin",
+                  "text": "Gut. Wie lange dauert die Fahrt?",
+                  "translation": {
+                    "en": "Good. How long does the journey take?",
+                    "fr": "Bien. Combien de temps dure le trajet ?"
+                  },
+                  "note": {
+                    "en": "Wie lange asks about duration, wann asks about a point in time.",
+                    "fr": "Wie lange interroge sur la durée, wann sur le moment.",
+                    "de": "Wie lange fragt nach der Dauer, wann nach dem Zeitpunkt."
+                  },
+                  "expressionIds": ["wie-lange"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "mitarbeiter",
+                  "text": "Zwei Stunden und zwanzig Minuten. Um 11:34 Uhr sind Sie in Bremen.",
+                  "translation": {
+                    "en": "Two hours and twenty minutes. You’ll be in Bremen at 11:34.",
+                    "fr": "Deux heures et vingt minutes. Vous serez à Brême à 11 h 34."
+                  },
+                  "note": {
+                    "en": "The employee gives the journey time and the arrival time.",
+                    "fr": "L’employé donne la durée du trajet et l’heure d’arrivée.",
+                    "de": "Der Mitarbeiter nennt die Fahrzeit und die Ankunftszeit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kundin",
+                  "text": "Das passt gut. Was kostet das?",
+                  "translation": {
+                    "en": "That suits me well. How much does it cost?",
+                    "fr": "Ça me convient bien. Combien ça coûte ?"
+                  },
+                  "note": {
+                    "en": "Das passt gut means that the time is convenient.",
+                    "fr": "Das passt gut veut dire que l’horaire convient.",
+                    "de": "Das passt gut heißt: Die Zeit ist günstig für mich."
+                  },
+                  "expressionIds": ["was-kostet"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "mitarbeiter",
+                  "text": "44 Euro in der zweiten Klasse.",
+                  "translation": {
+                    "en": "44 euros in second class.",
+                    "fr": "44 euros en deuxième classe."
+                  },
+                  "note": {
+                    "en": "German trains often have a first and a second class.",
+                    "fr": "Les trains allemands ont souvent une première et une deuxième classe.",
+                    "de": "Züge in Deutschland haben oft eine erste und eine zweite Klasse."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "kundin",
+                  "text": "Dann nehme ich die Fahrkarte. Vielen Dank!",
+                  "translation": {
+                    "en": "Then I’ll take the ticket. Thank you very much!",
+                    "fr": "Alors je prends le billet. Merci beaucoup !"
+                  },
+                  "note": {
+                    "en": "After dann, the verb comes before ich: Dann nehme ich …",
+                    "fr": "Après dann, le verbe se place avant ich : Dann nehme ich …",
+                    "de": "Nach dann steht das Verb vor ich: Dann nehme ich …"
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "gibt-es-verbindung",
+                  "answerExplanation": {
+                    "en": "Gibt es …? asks whether something exists; nach comes before the town.",
+                    "fr": "Gibt es …? demande si quelque chose existe ; nach se place devant la ville.",
+                    "de": "Gibt es …? fragt, ob etwas da ist; nach steht vor der Stadt."
+                  }
+                },
+                {
+                  "id": "wann-fahren",
+                  "answerExplanation": {
+                    "en": "Wann asks about the day or the time.",
+                    "fr": "Wann interroge sur le jour ou l’heure.",
+                    "de": "Wann fragt nach dem Tag oder der Uhrzeit."
+                  }
+                },
+                {
+                  "id": "einmal-umsteigen",
+                  "answerExplanation": {
+                    "en": "Einmal means once; umsteigen means to change trains.",
+                    "fr": "Einmal veut dire une fois ; umsteigen veut dire changer de train.",
+                    "de": "Einmal nennt die Zahl; umsteigen heißt: den Zug wechseln."
+                  }
+                },
+                {
+                  "id": "wo-umsteigen",
+                  "answerExplanation": {
+                    "en": "Wo asks about the place where you change.",
+                    "fr": "Wo interroge sur le lieu du changement.",
+                    "de": "Wo fragt nach dem Ort, an dem man umsteigt."
+                  }
+                },
+                {
+                  "id": "wie-lange",
+                  "answerExplanation": {
+                    "en": "Wie lange asks about the duration.",
+                    "fr": "Wie lange interroge sur la durée.",
+                    "de": "Wie lange fragt nach der Dauer."
+                  }
+                },
+                {
+                  "id": "was-kostet",
+                  "answerExplanation": {
+                    "en": "Kosten is used to talk about the price.",
+                    "fr": "Kosten s’emploie pour parler du prix.",
+                    "de": "Mit kosten spricht man über den Preis."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "verbindung",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Verbindung.",
+                    "fr": "Nom féminin : die Verbindung.",
+                    "de": "Feminines Nomen: die Verbindung."
+                  }
+                },
+                {
+                  "id": "fahrzeit",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Fahrzeit, like die Zeit.",
+                    "fr": "Nom féminin : die Fahrzeit, comme die Zeit.",
+                    "de": "Feminines Nomen: die Fahrzeit, wie die Zeit."
+                  }
+                },
+                {
+                  "id": "anschlusszug",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Anschlusszug, like der Zug.",
+                    "fr": "Nom masculin : der Anschlusszug, comme der Zug.",
+                    "de": "Maskulines Nomen: der Anschlusszug, wie der Zug."
+                  }
+                },
+                {
+                  "id": "schalter",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Schalter.",
+                    "fr": "Nom masculin : der Schalter.",
+                    "de": "Maskulines Nomen: der Schalter."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["verbindung", "fahrzeit", "anschlusszug", "schalter"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "gibt-es-verbindung",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Guten Morgen. Kann ich Ihnen helfen?"
+              },
+              "roleId": "kundin",
+              "before": "Ja, bitte.",
+              "after": "Leipzig?",
+              "choiceExpressionIds": [
+                "wo-umsteigen",
+                "gibt-es-verbindung",
+                "wie-lange",
+                "was-kostet"
+              ],
+              "answerExplanation": {
+                "en": "The town follows directly, so the gap must end in nach.",
+                "fr": "La ville suit directement : l’expression doit donc finir par nach.",
+                "de": "Direkt danach steht die Stadt, also muss der Ausdruck mit nach enden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "wann-fahren",
+              "context": { "roleId": "kundin", "text": "Ich brauche eine Fahrkarte nach Köln." },
+              "roleId": "mitarbeiter",
+              "before": "Gern.",
+              "after": "Am Samstag oder am Sonntag?",
+              "choiceExpressionIds": [
+                "einmal-umsteigen",
+                "wo-umsteigen",
+                "wann-fahren",
+                "gibt-es-verbindung"
+              ],
+              "answerExplanation": {
+                "en": "Samstag and Sonntag are days, so the question is wann.",
+                "fr": "Samstag et Sonntag sont des jours : la question est donc wann.",
+                "de": "Samstag und Sonntag sind Tage, also fragt man mit wann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "einmal-umsteigen",
+              "context": { "roleId": "kundin", "text": "Fährt der Zug direkt nach Freiburg?" },
+              "roleId": "mitarbeiter",
+              "before": "Nein, leider nicht.",
+              "after": "",
+              "choiceExpressionIds": [
+                "einmal-umsteigen",
+                "was-kostet",
+                "gibt-es-verbindung",
+                "wo-umsteigen"
+              ],
+              "answerExplanation": {
+                "en": "The train is not direct, so the customer has to change.",
+                "fr": "Le train n’est pas direct : la cliente doit donc changer.",
+                "de": "Der Zug fährt nicht direkt, also muss die Kundin umsteigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "wo-umsteigen",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Der Zug fährt nicht direkt nach Lübeck."
+              },
+              "roleId": "kundin",
+              "before": "",
+              "after": "In Hamburg?",
+              "choiceExpressionIds": ["wie-lange", "was-kostet", "wann-fahren", "wo-umsteigen"],
+              "answerExplanation": {
+                "en": "In Hamburg is a place, so the question is wo.",
+                "fr": "In Hamburg est un lieu : la question est donc wo.",
+                "de": "In Hamburg ist ein Ort, also fragt man mit wo."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "wie-lange",
+              "context": { "roleId": "mitarbeiter", "text": "Der Zug fährt um 10 Uhr ab." },
+              "roleId": "kundin",
+              "before": "Gut.",
+              "after": "Mehr als drei Stunden?",
+              "choiceExpressionIds": [
+                "was-kostet",
+                "wie-lange",
+                "wo-umsteigen",
+                "einmal-umsteigen"
+              ],
+              "answerExplanation": {
+                "en": "Drei Stunden is a duration, so the question is wie lange.",
+                "fr": "Drei Stunden est une durée : la question est donc wie lange.",
+                "de": "Drei Stunden ist eine Dauer, also fragt man mit wie lange."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "was-kostet",
+              "context": { "roleId": "mitarbeiter", "text": "Hier ist Ihre Fahrkarte nach Ulm." },
+              "roleId": "kundin",
+              "before": "Danke.",
+              "after": "Mehr als 50 Euro?",
+              "choiceExpressionIds": ["wann-fahren", "wie-lange", "was-kostet", "wo-umsteigen"],
+              "answerExplanation": {
+                "en": "50 Euro is a price, so she asks what it costs.",
+                "fr": "50 Euro est un prix : elle demande donc combien ça coûte.",
+                "de": "50 Euro ist ein Preis, also fragt sie, was das kostet."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "gibt-es-verbindung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Gibt" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "eine" },
+                { "tokenId": "t4", "text": "direkte" },
+                { "tokenId": "t5", "text": "Verbindung" },
+                { "tokenId": "t6", "text": "nach" },
+                { "tokenId": "t7", "text": "Dresden?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "In a yes-no question the verb comes first: Gibt es …?",
+                "fr": "Dans une question fermée, le verbe est en tête : Gibt es …?",
+                "de": "In der Ja-Nein-Frage steht das Verb am Anfang: Gibt es …?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "wann-fahren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Guten Morgen!" },
+                { "tokenId": "t2", "text": "Wann" },
+                { "tokenId": "t3", "text": "möchten" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "fahren?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Möchten comes after wann, and the infinitive fahren stands at the end.",
+                "fr": "Möchten vient après wann, et l’infinitif fahren se place à la fin.",
+                "de": "Möchten steht nach wann, der Infinitiv fahren steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "einmal-umsteigen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein," },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "müssen" },
+                { "tokenId": "t4", "text": "einmal" },
+                { "tokenId": "t5", "text": "umsteigen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Müssen follows Sie, and the infinitive umsteigen stands at the end.",
+                "fr": "Müssen suit Sie, et l’infinitif umsteigen se place à la fin.",
+                "de": "Müssen steht nach Sie, der Infinitiv umsteigen steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "wo-umsteigen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung," },
+                { "tokenId": "t2", "text": "wo" },
+                { "tokenId": "t3", "text": "muss" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "umsteigen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After wo comes the verb muss, then ich; umsteigen stands at the end.",
+                "fr": "Après wo vient le verbe muss, puis ich ; umsteigen se place à la fin.",
+                "de": "Nach wo kommt das Verb muss, dann ich; umsteigen steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "wie-lange",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "lange" },
+                { "tokenId": "t3", "text": "dauert" },
+                { "tokenId": "t4", "text": "die" },
+                { "tokenId": "t5", "text": "Fahrt" },
+                { "tokenId": "t6", "text": "nach Rostock?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Wie lange stays together, then comes the verb dauert.",
+                "fr": "Wie lange reste ensemble, puis vient le verbe dauert.",
+                "de": "Wie lange bleibt zusammen, dann kommt das Verb dauert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "was-kostet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und" },
+                { "tokenId": "t2", "text": "was" },
+                { "tokenId": "t3", "text": "kostet" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "für zwei Personen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After was comes the verb kostet, then das.",
+                "fr": "Après was vient le verbe kostet, puis das.",
+                "de": "Nach was kommt das Verb kostet, dann das."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "gibt-es-verbindung",
+              "context": { "roleId": "mitarbeiter", "text": "Guten Tag. Was möchten Sie wissen?" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Ungefähr zwei Stunden." },
+                { "optionId": "o2", "text": "Gibt es eine direkte Verbindung nach Weimar?" },
+                { "optionId": "o3", "text": "Das macht 30 Euro, bitte." },
+                { "optionId": "o4", "text": "Wann möchten Sie fahren?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The employee asks what she wants to know: she asks about a connection.",
+                "fr": "L’employé demande ce qu’elle veut savoir : elle pose une question sur une liaison.",
+                "de": "Der Mitarbeiter fragt, was sie wissen möchte: Sie fragt nach einer Verbindung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "wann-fahren",
+              "context": {
+                "roleId": "kundin",
+                "text": "Ich möchte bitte eine Fahrkarte nach Mainz."
+              },
+              "roleId": "mitarbeiter",
+              "options": [
+                { "optionId": "o1", "text": "Gern. Wann möchten Sie fahren?" },
+                { "optionId": "o2", "text": "Wo muss ich umsteigen?" },
+                { "optionId": "o3", "text": "Nein, danke. Ich fahre mit dem Auto." },
+                { "optionId": "o4", "text": "Um acht Uhr, bitte." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "To sell a ticket, the employee asks when she wants to travel.",
+                "fr": "Pour vendre un billet, l’employé demande quand elle veut partir.",
+                "de": "Für die Fahrkarte fragt der Mitarbeiter, wann sie fahren möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "einmal-umsteigen",
+              "context": { "roleId": "kundin", "text": "Ist das eine direkte Verbindung?" },
+              "roleId": "mitarbeiter",
+              "options": [
+                { "optionId": "o1", "text": "Drei Stunden und zehn Minuten." },
+                { "optionId": "o2", "text": "49 Euro, bitte." },
+                { "optionId": "o3", "text": "Morgen um sieben Uhr." },
+                { "optionId": "o4", "text": "Nein. Sie müssen einmal umsteigen, in Köln." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks whether the train is direct: the answer is no, with one change.",
+                "fr": "Elle demande si la liaison est directe : la réponse est non, avec un changement.",
+                "de": "Sie fragt, ob die Verbindung direkt ist: Die Antwort ist nein, mit einem Umstieg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "wo-umsteigen",
+              "context": { "roleId": "mitarbeiter", "text": "Sie müssen zweimal umsteigen." },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Sehr gut, dann fahre ich direkt." },
+                { "optionId": "o2", "text": "Wann möchten Sie fahren?" },
+                { "optionId": "o3", "text": "Zweimal? Wo muss ich umsteigen?" },
+                { "optionId": "o4", "text": "Das macht 20 Euro." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "There are two changes, so she asks where they are.",
+                "fr": "Il y a deux changements : elle demande donc où.",
+                "de": "Es gibt zwei Umstiege, also fragt sie, wo."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "wie-lange",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Der Zug nach Berlin fährt um 14 Uhr ab."
+              },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Vier Stunden und zehn Minuten." },
+                { "optionId": "o2", "text": "Und wie lange dauert die Fahrt?" },
+                { "optionId": "o3", "text": "Wann möchten Sie fahren?" },
+                { "optionId": "o4", "text": "Nein, Sie müssen zweimal umsteigen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She knows the departure time and now asks about the journey time.",
+                "fr": "Elle connaît l’heure de départ et demande maintenant la durée du trajet.",
+                "de": "Sie kennt die Abfahrtszeit und fragt jetzt nach der Fahrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "was-kostet",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Möchten Sie die Fahrkarte jetzt kaufen?"
+              },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, gern. Was kostet das?" },
+                { "optionId": "o2", "text": "In Frankfurt, auf Gleis 7." },
+                { "optionId": "o3", "text": "Zwei Stunden und fünf Minuten." },
+                { "optionId": "o4", "text": "Gern. Wann möchten Sie fahren?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She wants to buy the ticket and asks for the price.",
+                "fr": "Elle veut acheter le billet et demande le prix.",
+                "de": "Sie möchte die Fahrkarte kaufen und fragt nach dem Preis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-verbindung",
+              "wordId": "verbindung",
+              "prompt": {
+                "en": "connection (by train, from one town to another)",
+                "fr": "liaison (en train, d’une ville à une autre)"
+              },
+              "accepted": {
+                "answers": ["die Verbindung", "die Zugverbindung", "die Bahnverbindung"]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: die Verbindung.",
+                "fr": "Nom féminin : die Verbindung.",
+                "de": "Feminines Nomen: die Verbindung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fahrzeit",
+              "wordId": "fahrzeit",
+              "prompt": { "en": "journey time", "fr": "durée du trajet" },
+              "accepted": {
+                "answers": [
+                  "die Fahrzeit",
+                  "die Fahrtzeit",
+                  "die Reisezeit",
+                  "die Fahrtdauer",
+                  "die Fahrdauer",
+                  "die Reisedauer",
+                  "die Dauer der Fahrt"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: die Fahrzeit, like die Zeit.",
+                "fr": "Nom féminin : die Fahrzeit, comme die Zeit.",
+                "de": "Feminines Nomen: die Fahrzeit, wie die Zeit."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-anschlusszug",
+              "wordId": "anschlusszug",
+              "prompt": { "en": "connecting train", "fr": "train de correspondance" },
+              "accepted": { "answers": ["der Anschlusszug", "der Anschluss"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Anschlusszug, like der Zug.",
+                "fr": "Nom masculin : der Anschlusszug, comme der Zug.",
+                "de": "Maskulines Nomen: der Anschlusszug, wie der Zug."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schalter",
+              "wordId": "schalter",
+              "prompt": { "en": "ticket counter (at the station)", "fr": "guichet (à la gare)" },
+              "accepted": {
+                "answers": [
+                  "der Schalter",
+                  "der Fahrkartenschalter",
+                  "der Ticketschalter",
+                  "der Bahnschalter"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: der Schalter.",
+                "fr": "Nom masculin : der Schalter.",
+                "de": "Maskulines Nomen: der Schalter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "gibt-es-verbindung",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Guten Tag. Wohin möchten Sie fahren?"
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Gibt" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "eine" },
+                { "tokenId": "t4", "text": "direkte Verbindung" },
+                { "tokenId": "t5", "text": "nach" },
+                { "tokenId": "t6", "text": "Stuttgart?" },
+                { "tokenId": "t7", "text": "einen" },
+                { "tokenId": "t8", "text": "in" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Verbindung is feminine, so eine; the destination Stuttgart takes nach.",
+                "fr": "Verbindung est féminin, donc eine ; la destination Stuttgart demande nach.",
+                "de": "Verbindung ist feminin, also eine; vor dem Ziel Stuttgart steht nach."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "wann-fahren",
+              "context": { "roleId": "kundin", "text": "Ich möchte zwei Fahrkarten nach Bonn." },
+              "roleId": "mitarbeiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Natürlich. Wann" },
+                { "tokenId": "t2", "text": "möchten" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "fahren?" },
+                { "tokenId": "t5", "text": "Natürlich. Wo" },
+                { "tokenId": "t6", "text": "gefahren?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Wann asks about the time; after möchten comes the infinitive fahren.",
+                "fr": "Wann interroge sur le moment ; avec möchten, on met l’infinitif fahren.",
+                "de": "Wann fragt nach der Zeit; zu möchten gehört der Infinitiv fahren."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "einmal-umsteigen",
+              "context": {
+                "roleId": "kundin",
+                "text": "Ist das eine direkte Verbindung nach Trier?"
+              },
+              "roleId": "mitarbeiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Leider nicht. Sie" },
+                { "tokenId": "t2", "text": "müssen" },
+                { "tokenId": "t3", "text": "einmal umsteigen." },
+                { "tokenId": "t4", "text": "muss" },
+                { "tokenId": "t5", "text": "einmal umgestiegen." }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "With the formal Sie the form is müssen, and the infinitive umsteigen stands at the end.",
+                "fr": "Avec Sie de politesse, la forme est müssen, et l’infinitif umsteigen se place à la fin.",
+                "de": "Zum formellen Sie gehört müssen, und am Ende steht der Infinitiv umsteigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "wo-umsteigen",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Der Zug fährt nicht direkt nach Erfurt."
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Und wo" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "umsteigen?" },
+                { "tokenId": "t5", "text": "Und wohin" },
+                { "tokenId": "t6", "text": "müssen" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "You change at a place, so wo; with ich the form is muss.",
+                "fr": "On change à un endroit, donc wo ; avec ich, la forme est muss.",
+                "de": "Man steigt an einem Ort um, also wo; zu ich gehört muss."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "wie-lange",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Der Zug nach Kiel fährt um elf Uhr ab."
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "lange" },
+                { "tokenId": "t3", "text": "dauert" },
+                { "tokenId": "t4", "text": "die Fahrt nach Kiel?" },
+                { "tokenId": "t6", "text": "viel" },
+                { "tokenId": "t7", "text": "dauern" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Wie lange asks about duration; die Fahrt is singular, so dauert.",
+                "fr": "Wie lange interroge sur la durée ; die Fahrt est au singulier, donc dauert.",
+                "de": "Wie lange fragt nach der Dauer; die Fahrt ist Singular, also dauert."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "was-kostet",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Möchten Sie die Fahrkarten nach Jena kaufen?"
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vielleicht. Was" },
+                { "tokenId": "t2", "text": "kostet" },
+                { "tokenId": "t3", "text": "das pro Person?" },
+                { "tokenId": "t5", "text": "Vielleicht. Wie" },
+                { "tokenId": "t6", "text": "kosten" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "You ask for the price with was; das is singular here, so kostet.",
+                "fr": "On demande le prix avec was ; das est ici au singulier, donc kostet.",
+                "de": "Nach dem Preis fragt man mit was; das ist hier Singular, also kostet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses à la bonne forme.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern in der richtigen Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "mitarbeiter",
+                  "before": "Guten Morgen! Wie kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Good morning! How can I help you?",
+                    "fr": "Bonjour ! Comment puis-je vous aider ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kundin",
+                  "before": "Guten Morgen.",
+                  "translation": {
+                    "en": "Good morning. Is there a direct connection to Görlitz?",
+                    "fr": "Bonjour. Y a-t-il une liaison directe pour Görlitz ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "gibt-es-verbindung",
+                    "accepted": { "answers": ["Gibt es eine direkte Verbindung nach"] },
+                    "answerExplanation": {
+                      "en": "Gibt es + eine direkte Verbindung (feminine) + nach before the town.",
+                      "fr": "Gibt es + eine direkte Verbindung (féminin) + nach devant la ville.",
+                      "de": "Gibt es + eine direkte Verbindung (feminin) + nach vor der Stadt."
+                    }
+                  },
+                  "after": "Görlitz? (es, direkt, Verbindung)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "mitarbeiter",
+                  "before": "Ich sehe gleich nach.",
+                  "translation": {
+                    "en": "I’ll check right away. When would you like to travel?",
+                    "fr": "Je regarde tout de suite. Quand voulez-vous partir ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "wann-fahren",
+                    "accepted": { "answers": ["Wann möchten Sie fahren"] },
+                    "answerExplanation": {
+                      "en": "The employee asks politely about the time: Wann möchten Sie fahren?",
+                      "fr": "L’employé demande poliment le moment : Wann möchten Sie fahren?",
+                      "de": "Der Mitarbeiter fragt höflich nach der Zeit: Wann möchten Sie fahren?"
+                    }
+                  },
+                  "after": "? (möchten, fahren)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kundin",
+                  "before": "Am Freitagnachmittag, bitte.",
+                  "translation": {
+                    "en": "On Friday afternoon, please.",
+                    "fr": "Vendredi après-midi, s’il vous plaît."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "mitarbeiter",
+                  "before": "Da fährt leider kein direkter Zug.",
+                  "translation": {
+                    "en": "Unfortunately there is no direct train then. You have to change once.",
+                    "fr": "Il n’y a malheureusement pas de train direct à ce moment-là. Vous devez changer une fois."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "einmal-umsteigen",
+                    "accepted": { "answers": ["Sie müssen einmal umsteigen"] },
+                    "answerExplanation": {
+                      "en": "Sie müssen + einmal + the infinitive umsteigen at the end.",
+                      "fr": "Sie müssen + einmal + l’infinitif umsteigen à la fin.",
+                      "de": "Sie müssen + einmal + der Infinitiv umsteigen am Ende."
+                    }
+                  },
+                  "after": ". (Sie, müssen, einmal)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kundin",
+                  "before": "Kein Problem.",
+                  "translation": {
+                    "en": "No problem. Where do I have to change?",
+                    "fr": "Pas de problème. Où est-ce que je dois changer ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "wo-umsteigen",
+                    "accepted": { "answers": ["Wo muss ich umsteigen"] },
+                    "answerExplanation": {
+                      "en": "She asks about the place: Wo muss ich umsteigen?",
+                      "fr": "Elle demande le lieu : Wo muss ich umsteigen?",
+                      "de": "Sie fragt nach dem Ort: Wo muss ich umsteigen?"
+                    }
+                  },
+                  "after": "? (müssen, umsteigen)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "mitarbeiter",
+                  "before": "In Dresden. Der Anschlusszug wartet schon am Gleis.",
+                  "translation": {
+                    "en": "In Dresden. The connecting train will already be waiting at the platform.",
+                    "fr": "À Dresde. Le train de correspondance attend déjà sur la voie."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kundin",
+                  "before": "Sehr gut.",
+                  "translation": {
+                    "en": "Very good. How long does the journey take?",
+                    "fr": "Très bien. Combien de temps dure le trajet ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-5",
+                    "expressionId": "wie-lange",
+                    "accepted": {
+                      "answers": ["Wie lange dauert die Fahrt", "Wie lang dauert die Fahrt"]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about the journey time: Wie lange dauert die Fahrt?",
+                      "fr": "Elle demande la durée du trajet : Wie lange dauert die Fahrt?",
+                      "de": "Sie fragt nach der Fahrzeit: Wie lange dauert die Fahrt?"
+                    }
+                  },
+                  "after": "? (dauern, Fahrt)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "mitarbeiter",
+                  "before": "Ungefähr vier Stunden.",
+                  "translation": { "en": "About four hours.", "fr": "Environ quatre heures." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kundin",
+                  "before": "In Ordnung.",
+                  "translation": {
+                    "en": "All right. How much does it cost?",
+                    "fr": "D’accord. Combien ça coûte ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-6",
+                    "expressionId": "was-kostet",
+                    "accepted": {
+                      "answers": ["Was kostet das", "Wie viel kostet das", "Wieviel kostet das"]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the price: Was kostet das? (or Wie viel kostet das?)",
+                      "fr": "Elle demande le prix : Was kostet das? (ou Wie viel kostet das?)",
+                      "de": "Sie fragt nach dem Preis: Was kostet das? (oder Wie viel kostet das?)"
+                    }
+                  },
+                  "after": "? (kosten, das)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "mitarbeiter",
+                  "before": "Die Fahrkarte kostet 52 Euro.",
+                  "translation": {
+                    "en": "The ticket costs 52 euros.",
+                    "fr": "Le billet coûte 52 euros."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "kundin",
+                  "before": "Gut, die nehme ich. Danke schön!",
+                  "translation": {
+                    "en": "Good, I’ll take it. Thank you!",
+                    "fr": "Bien, je le prends. Merci bien !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

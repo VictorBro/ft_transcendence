@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-national-statistics",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire une étude statistique nationale",
+  "objective": {
+    "en": "Read a statistical note on incomes, interpret its table (first decile, median income) and recognise findings that say no more than the figures.",
+    "fr": "Lire une note statistique sur les revenus, interpréter son tableau (premier décile, revenu médian) et en tirer trois constats précis sans dire plus que les chiffres.",
+    "de": "Eine statistische Kurzstudie zu Einkommen lesen, die Tabelle deuten (erstes Dezil, Medianeinkommen) und Befunde erkennen, die nicht mehr sagen als die Zahlen."
+  },
+  "estimatedMinutes": 12,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:16:08.047Z",
+    "inputHashes": { "outline": "4a3ffdd5d9e4e48ff858b7b3105fb991bf955e684ee7c06f91f22b7588060497" }
+  },
+  "kind": "reading",
+  "theme": "education",
+  "genre": "article",
+  "situation": {
+    "en": "A statistics office publishes a short note for the general public on how standards of living have changed in one year. It is modelled on Insee’s notes; the figures are fictitious.",
+    "fr": "Un service statistique publie, pour le grand public, une note sur l’évolution des niveaux de vie en un an. Elle suit le modèle des notes de l’Insee ; les chiffres sont fictifs.",
+    "de": "Ein Statistikamt veröffentlicht für die breite Öffentlichkeit eine Kurzstudie zur Entwicklung des Lebensstandards innerhalb eines Jahres. Vorbild sind die Studien des Insee; die Zahlen sind fiktiv."
+  },
+  "readerTask": {
+    "en": "Interpret the table and draw three precise findings from it (median, gap between deciles, poverty), without adding causes or generalisations.",
+    "fr": "Interpréter le tableau et en tirer trois constats précis (médiane, écart entre déciles, pauvreté), sans ajouter de cause ni de généralisation.",
+    "de": "Die Tabelle deuten und drei genaue Befunde daraus ableiten (Median, Abstand der Dezile, Armut), ohne Ursachen oder Verallgemeinerungen hinzuzufügen."
+  },
+  "keywords": [
+    {
+      "id": "niveau-de-vie",
+      "term": "le niveau de vie",
+      "translations": { "en": ["the standard of living"], "de": ["der Lebensstandard"] },
+      "explanation": {
+        "en": "In statistics, a household’s disposable income adjusted for its size and make-up. It is therefore not the same thing as a salary.",
+        "fr": "En statistique, le revenu disponible d’un ménage, ajusté selon sa taille et sa composition. Ce n’est donc pas la même chose qu’un salaire.",
+        "de": "In der Statistik das verfügbare Einkommen eines Haushalts, angepasst an seine Größe und Zusammensetzung. Es ist also nicht dasselbe wie ein Gehalt."
+      }
+    },
+    {
+      "id": "revenu-median",
+      "term": "le revenu médian",
+      "translations": { "en": ["the median income"], "de": ["das Medianeinkommen"] },
+      "explanation": {
+        "en": "The income that splits the population in two: half have less, half have more. Do not confuse it with the average.",
+        "fr": "Le revenu qui partage la population en deux : une moitié a moins, l’autre a plus. Ne le confonds pas avec la moyenne.",
+        "de": "Das Einkommen, das die Bevölkerung in zwei Hälften teilt: Die eine hat weniger, die andere mehr. Verwechsle es nicht mit dem Durchschnitt."
+      }
+    },
+    {
+      "id": "premier-decile",
+      "term": "le premier décile",
+      "translations": { "en": ["the first decile"], "de": ["das erste Dezil"] },
+      "explanation": {
+        "en": "The value below which the poorest 10% are found. It is a limit, not the average of that group.",
+        "fr": "La valeur au-dessous de laquelle se trouvent les 10 % les plus modestes. C’est une limite, pas la moyenne de ce groupe.",
+        "de": "Der Wert, unter dem die ärmsten 10 % liegen. Er ist eine Grenze, nicht der Durchschnitt dieser Gruppe."
+      }
+    },
+    {
+      "id": "rapport-interdecile",
+      "term": "le rapport interdécile",
+      "translations": { "en": ["the interdecile ratio"], "de": ["das Dezilverhältnis"] },
+      "explanation": {
+        "en": "The ninth decile divided by the first (D9/D1). The higher it is, the further apart the two limits are.",
+        "fr": "Le neuvième décile divisé par le premier (D9/D1). Plus il est élevé, plus ces deux limites sont éloignées.",
+        "de": "Das neunte Dezil geteilt durch das erste (D9/D1). Je höher es ist, desto weiter liegen die beiden Grenzen auseinander."
+      }
+    },
+    {
+      "id": "seuil-de-pauvrete",
+      "term": "le seuil de pauvreté",
+      "translations": {
+        "en": ["the poverty line", "the poverty threshold"],
+        "de": ["die Armutsgrenze", "die Armutsschwelle"]
+      },
+      "explanation": {
+        "en": "The level below which a person is counted as poor. Here it is set at 60% of the median, so it moves with the median.",
+        "fr": "Le niveau au-dessous duquel une personne est comptée comme pauvre. Fixé ici à 60 % de la médiane, il évolue avec elle.",
+        "de": "Der Wert, unter dem eine Person als arm gilt. Hier liegt er bei 60 % des Medians und verändert sich deshalb mit ihm."
+      }
+    },
+    {
+      "id": "euros-constants",
+      "term": "en euros constants",
+      "translations": {
+        "en": ["in constant euros", "in real terms"],
+        "de": ["inflationsbereinigt", "preisbereinigt"]
+      },
+      "explanation": {
+        "en": "With the effect of price rises removed, so that amounts from two different years can be compared.",
+        "fr": "Une fois retiré l’effet de la hausse des prix, pour pouvoir comparer des montants de deux années différentes.",
+        "de": "Ohne den Effekt der Preissteigerung, damit man Beträge aus zwei verschiedenen Jahren vergleichen kann."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 460,
+      "contents": {
+        "en": "A note on standards of living: the median rises by 1.0%; how the standard of living is calculated; a table (D1, median, D9, mean, D9/D1); the first decile falls and the ninth rises; the poverty line and rate; why the mean exceeds the median; three precautions (no individual paths, no proven cause, people left out).",
+        "fr": "Une note sur les niveaux de vie : la médiane progresse de 1,0 % ; le calcul du niveau de vie ; un tableau (D1, médiane, D9, moyenne, D9/D1) ; le premier décile recule, le neuvième augmente ; le seuil et le taux de pauvreté ; pourquoi la moyenne dépasse la médiane ; trois précautions (pas de trajectoires individuelles, pas de cause établie, personnes absentes de l’enquête).",
+        "de": "Eine Kurzstudie zum Lebensstandard: Der Median steigt um 1,0 %; Berechnung des Lebensstandards; eine Tabelle (D1, Median, D9, Durchschnitt, D9/D1); das erste Dezil sinkt, das neunte steigt; Armutsgrenze und Armutsquote; warum der Durchschnitt über dem Median liegt; drei Vorbehalte (keine individuellen Verläufe, keine belegte Ursache, nicht erfasste Personen)."
+      }
+    },
+    "exam": {
+      "targetWords": 260,
+      "contents": {
+        "en": "A note on private-sector pay: stable median, first decile up, ninth down; the effect of the minimum wage rise is not isolated; a 12.2% gap between women’s and men’s medians, not measured for equal jobs; who is covered and what full-time equivalent means.",
+        "fr": "Une note sur les salaires du privé : médiane stable, premier décile en hausse, neuvième en baisse ; l’effet du relèvement du salaire minimum n’est pas isolé ; un écart de 12,2 % entre les médianes des femmes et des hommes, non mesuré à poste égal ; le champ et l’équivalent temps plein.",
+        "de": "Eine Kurzstudie zu Löhnen in der Privatwirtschaft: stabiler Median, erstes Dezil höher, neuntes niedriger; der Effekt der Mindestlohnerhöhung wird nicht isoliert; 12,2 % Abstand zwischen den Medianen von Frauen und Männern, nicht für gleiche Stellen gemessen; erfasste Personen und Vollzeitäquivalent."
+      }
+    }
+  },
+  "skim": { "focus": "purpose" },
+  "detailQuestions": [
+    {
+      "id": "q-decile",
+      "type": "reading_choice",
+      "focus": {
+        "en": "What the first decile means in the table",
+        "fr": "Le sens du premier décile dans le tableau",
+        "de": "Die Bedeutung des ersten Dezils in der Tabelle"
+      }
+    },
+    {
+      "id": "q-median",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "What the median does and does not say",
+        "fr": "Ce que la médiane dit et ne dit pas",
+        "de": "Was der Median aussagt und was nicht"
+      }
+    },
+    {
+      "id": "q-threshold",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The effect of a poverty line that moves",
+        "fr": "L’effet d’un seuil de pauvreté qui évolue",
+        "de": "Die Wirkung einer Armutsgrenze, die sich verschiebt"
+      }
+    },
+    {
+      "id": "q-finding",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The finding that says no more than the figures",
+        "fr": "Le constat qui ne dit pas plus que les chiffres",
+        "de": "Der Befund, der nicht mehr sagt als die Zahlen"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

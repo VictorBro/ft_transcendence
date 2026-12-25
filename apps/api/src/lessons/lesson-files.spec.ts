@@ -111,10 +111,11 @@ describe('content/briefs and content/lessons', () => {
 
   // The interface says tu (#106), and so does the help around the exercises
   // (#207). A label may name the vous being taught ("Le pluriel : nous, vous,
-  // ils, elles"), so only votre and vos, and an imperative in -ez opening an
+  // ils, elles") and its possessives ("Notre, nos, votre, vos"), so only votre
+  // or vos before a noun ("votre nom"), and an imperative in -ez opening an
   // instruction ("Choisissez…"), give away a lesson that says vous.
   it('addresses the learner with tu in its French step labels and instructions', () => {
-    const possessive = (fr: string) => /\b(votre|vos)\b/i.test(fr);
+    const possessive = (fr: string) => /\b(votre|vos)\s+(?!(et|ou)\b)\p{L}/iu.test(fr);
     // The first word of each sentence: "Lisez", "Rappelez" (of Rappelez-vous).
     const imperative = (fr: string) =>
       fr.split(/(?<=[.?!;:])\s+/).some((sentence) => /ez$/i.test(sentence.split(/[\s-]/)[0]));

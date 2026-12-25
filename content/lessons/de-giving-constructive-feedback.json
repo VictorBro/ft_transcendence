@@ -1,0 +1,1498 @@
+{
+  "schemaVersion": 2,
+  "id": "de-giving-constructive-feedback",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Konstruktive Kritik äußern",
+  "objective": {
+    "en": "Give honest but encouraging feedback on a piece of work: praise, point out weaknesses, suggest changes and sum up.",
+    "fr": "Donner un retour honnête mais encourageant sur un travail : féliciter, signaler des points faibles, proposer des changements et conclure.",
+    "de": "Eine ehrliche, aber ermutigende Rückmeldung zu einer Arbeit geben: loben, Schwächen ansprechen, Änderungen vorschlagen und ein Fazit ziehen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:15:45.046Z",
+    "inputHashes": {
+      "outline": "b445edb53397f30f215408ae90d6289a458d14efe2d6d724fc8c219d5504a5f3",
+      "brief": "4295a3348b94e73976dc2eeec8ddc049424b768f614bb4d666c7c7c528d7c923"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["rueckmeldung", "verbesserungsvorschlag", "nachvollziehbar", "ueberarbeiten"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "gefaellt-mir",
+                "aufgefallen",
+                "vielleicht-koenntest",
+                "nicht-klar",
+                "wuerde-sich-lohnen",
+                "insgesamt-gelungen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "student",
+                  "text": "Hallo Miriam! Hast du meine Arbeit schon gelesen?",
+                  "translation": {
+                    "en": "Hi Miriam! Have you read my paper yet?",
+                    "fr": "Salut Miriam ! Tu as déjà lu mon travail ?"
+                  },
+                  "note": {
+                    "en": "The student and the tutor call each other du, as is common among students.",
+                    "fr": "L’étudiant et la tutrice se tutoient, comme c’est courant entre étudiants.",
+                    "de": "Der Student und die Tutorin duzen sich, wie es unter Studierenden üblich ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "tutorin",
+                  "text": "Ja, gestern Abend. Besonders gut gefällt mir dein Einstieg mit dem Zeitungsbericht.",
+                  "translation": {
+                    "en": "Yes, last night. I particularly like your opening with the newspaper report.",
+                    "fr": "Oui, hier soir. Ce qui me plaît particulièrement, c’est ton entrée en matière avec l’article de journal."
+                  },
+                  "note": {
+                    "en": "She begins with praise and says exactly what she likes.",
+                    "fr": "Elle commence par un compliment et dit exactement ce qui lui plaît.",
+                    "de": "Sie beginnt mit einem Lob und sagt genau, was ihr gefällt."
+                  },
+                  "expressionIds": ["gefaellt-mir"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "student",
+                  "text": "Das freut mich. Und was kann ich noch verbessern?",
+                  "translation": {
+                    "en": "I’m glad. And what can I still improve?",
+                    "fr": "Ça me fait plaisir. Et qu’est-ce que je peux encore améliorer ?"
+                  },
+                  "note": {
+                    "en": "With this question he asks for honest criticism.",
+                    "fr": "Avec cette question, il demande une critique honnête.",
+                    "de": "Mit dieser Frage bittet er um ehrliche Kritik."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "tutorin",
+                  "text": "Mir ist aufgefallen, dass der Schluss etwas kurz ist.",
+                  "translation": {
+                    "en": "I noticed that the conclusion is a bit short.",
+                    "fr": "J’ai remarqué que la conclusion est un peu courte."
+                  },
+                  "note": {
+                    "en": "Etwas softens the criticism: a bit short, not simply too short.",
+                    "fr": "Etwas adoucit la critique : un peu courte, et non simplement trop courte.",
+                    "de": "Etwas macht die Kritik milder: etwas kurz, nicht einfach zu kurz."
+                  },
+                  "expressionIds": ["aufgefallen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "student",
+                  "text": "Stimmt, am Ende hatte ich kaum noch Zeit.",
+                  "translation": {
+                    "en": "True, I had hardly any time left at the end.",
+                    "fr": "C’est vrai, à la fin, je n’avais presque plus de temps."
+                  },
+                  "note": {
+                    "en": "Stimmt accepts the criticism.",
+                    "fr": "Avec stimmt, il accepte la critique.",
+                    "de": "Mit stimmt nimmt er die Kritik an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "tutorin",
+                  "text": "Vielleicht könntest du dort ein Beispiel ergänzen.",
+                  "translation": {
+                    "en": "Perhaps you could add an example there.",
+                    "fr": "Tu pourrais peut-être y ajouter un exemple."
+                  },
+                  "note": {
+                    "en": "After the criticism comes a concrete suggestion.",
+                    "fr": "Après la critique vient une proposition concrète.",
+                    "de": "Auf die Kritik folgt ein konkreter Vorschlag."
+                  },
+                  "expressionIds": ["vielleicht-koenntest"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "student",
+                  "text": "Gute Idee. Ist der Mittelteil denn nachvollziehbar?",
+                  "translation": {
+                    "en": "Good idea. And is the middle part easy to follow?",
+                    "fr": "Bonne idée. Et la partie centrale, elle est facile à suivre ?"
+                  },
+                  "note": {
+                    "en": "Denn makes the question sound interested and friendly.",
+                    "fr": "Denn rend la question plus intéressée et plus aimable.",
+                    "de": "Denn lässt die Frage interessiert und freundlich klingen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "tutorin",
+                  "text": "Größtenteils ja. Mir ist noch nicht ganz klar, warum du nur eine einzige Studie nennst.",
+                  "translation": {
+                    "en": "For the most part, yes. It’s not quite clear to me yet why you mention only one study.",
+                    "fr": "En grande partie, oui. Ce n’est pas encore tout à fait clair pour moi pourquoi tu ne cites qu’une seule étude."
+                  },
+                  "note": {
+                    "en": "An indirect question with warum follows; its verb is at the end.",
+                    "fr": "Une question indirecte avec warum suit ; son verbe est à la fin.",
+                    "de": "Es folgt eine indirekte Frage mit warum; das Verb steht am Ende."
+                  },
+                  "expressionIds": ["nicht-klar"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "student",
+                  "text": "Ich habe leider keine andere gefunden.",
+                  "translation": {
+                    "en": "Unfortunately, I didn’t find another one.",
+                    "fr": "Malheureusement, je n’en ai pas trouvé d’autre."
+                  },
+                  "note": {
+                    "en": "Keine andere refers to die Studie.",
+                    "fr": "Keine andere renvoie à die Studie.",
+                    "de": "Keine andere bezieht sich auf die Studie."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "tutorin",
+                  "text": "Es würde sich lohnen, noch einmal in der Bibliothek zu suchen.",
+                  "translation": {
+                    "en": "It would be worth looking in the library again.",
+                    "fr": "Cela vaudrait la peine de chercher encore une fois à la bibliothèque."
+                  },
+                  "note": {
+                    "en": "The infinitive with zu says what is worth doing.",
+                    "fr": "L’infinitif avec zu dit ce qui vaut la peine.",
+                    "de": "Der Infinitiv mit zu sagt, was sich lohnt."
+                  },
+                  "expressionIds": ["wuerde-sich-lohnen"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "student",
+                  "text": "Das mache ich. Muss ich sonst noch viel überarbeiten?",
+                  "translation": {
+                    "en": "I’ll do that. Is there much else I have to revise?",
+                    "fr": "Je vais le faire. Est-ce que je dois encore remanier beaucoup d’autres choses ?"
+                  },
+                  "note": {
+                    "en": "Sonst noch means else, in addition.",
+                    "fr": "Sonst noch veut dire à part cela, en plus.",
+                    "de": "Sonst noch bedeutet außerdem, darüber hinaus."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "tutorin",
+                  "text": "Nein, keine Sorge. Insgesamt ist die Arbeit gelungen.",
+                  "translation": {
+                    "en": "No, don’t worry. Overall, the paper works well.",
+                    "fr": "Non, ne t’inquiète pas. Dans l’ensemble, le travail est réussi."
+                  },
+                  "note": {
+                    "en": "She ends with a positive overall judgement.",
+                    "fr": "Elle termine par un jugement global positif.",
+                    "de": "Sie schließt mit einem positiven Gesamturteil."
+                  },
+                  "expressionIds": ["insgesamt-gelungen"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "gefaellt-mir",
+                  "answerExplanation": {
+                    "en": "Praise: gefallen with the dative mir says what you like.",
+                    "fr": "Un compliment : gefallen avec le datif mir dit ce qui te plaît.",
+                    "de": "Ein Lob: gefallen mit dem Dativ mir sagt, was du gut findest."
+                  }
+                },
+                {
+                  "id": "aufgefallen",
+                  "answerExplanation": {
+                    "en": "Etwas fällt mir auf means that I notice something.",
+                    "fr": "Etwas fällt mir auf veut dire que je remarque quelque chose.",
+                    "de": "Etwas fällt mir auf heißt: Ich bemerke etwas."
+                  }
+                },
+                {
+                  "id": "vielleicht-koenntest",
+                  "answerExplanation": {
+                    "en": "Vielleicht and the Konjunktiv II könntest make the suggestion gentle.",
+                    "fr": "Vielleicht et le Konjunktiv II könntest rendent la suggestion prudente.",
+                    "de": "Vielleicht und der Konjunktiv II könntest machen den Vorschlag vorsichtig."
+                  }
+                },
+                {
+                  "id": "nicht-klar",
+                  "answerExplanation": {
+                    "en": "Something is not clear to me: I still have a question about it.",
+                    "fr": "Quelque chose n’est pas clair pour moi : j’ai encore une question.",
+                    "de": "Etwas ist mir nicht klar: Ich habe dazu noch eine Frage."
+                  }
+                },
+                {
+                  "id": "wuerde-sich-lohnen",
+                  "answerExplanation": {
+                    "en": "Sich lohnen means to be worth the effort.",
+                    "fr": "Sich lohnen veut dire valoir la peine.",
+                    "de": "Sich lohnen heißt, dass die Mühe etwas bringt."
+                  }
+                },
+                {
+                  "id": "insgesamt-gelungen",
+                  "answerExplanation": {
+                    "en": "Insgesamt introduces the overall judgement; gelungen is positive.",
+                    "fr": "Insgesamt introduit le jugement global ; gelungen est positif.",
+                    "de": "Insgesamt leitet das Gesamturteil ein; gelungen ist positiv."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "rueckmeldung",
+                  "answerExplanation": {
+                    "en": "Die Rückmeldung is what you tell someone about their work.",
+                    "fr": "Die Rückmeldung, c’est ce que tu dis à quelqu’un sur son travail.",
+                    "de": "Die Rückmeldung ist das, was du jemandem zu seiner Arbeit sagst."
+                  }
+                },
+                {
+                  "id": "verbesserungsvorschlag",
+                  "answerExplanation": {
+                    "en": "Verbesserung (improvement) + Vorschlag (suggestion).",
+                    "fr": "Verbesserung (amélioration) + Vorschlag (suggestion).",
+                    "de": "Ein Vorschlag, wie man etwas verbessern kann."
+                  }
+                },
+                {
+                  "id": "nachvollziehbar",
+                  "answerExplanation": {
+                    "en": "The ending -bar shows that something can be done: here, followed and understood.",
+                    "fr": "La terminaison -bar montre que quelque chose est possible : ici, suivre et comprendre.",
+                    "de": "Die Endung -bar zeigt, dass etwas möglich ist: Man kann es verstehen."
+                  }
+                },
+                {
+                  "id": "ueberarbeiten",
+                  "answerExplanation": {
+                    "en": "You revise a text in order to improve it.",
+                    "fr": "On remanie un texte pour l’améliorer.",
+                    "de": "Man überarbeitet einen Text, um ihn zu verbessern."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["rueckmeldung", "verbesserungsvorschlag"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "gefaellt-mir",
+              "context": { "roleId": "student", "text": "Was sagst du zu meinem Referat?" },
+              "roleId": "tutorin",
+              "before": "",
+              "after": "das Beispiel aus deiner eigenen Schulzeit.",
+              "choiceExpressionIds": [
+                "vielleicht-koenntest",
+                "gefaellt-mir",
+                "aufgefallen",
+                "wuerde-sich-lohnen"
+              ],
+              "answerExplanation": {
+                "en": "Only a noun phrase follows: it is the subject of gefällt. The other three need another verb.",
+                "fr": "Seul un groupe nominal suit : c’est le sujet de gefällt. Les trois autres demandent encore un verbe.",
+                "de": "Es folgt nur eine Nomengruppe: Sie ist das Subjekt von gefällt. Die drei anderen brauchen noch ein Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "aufgefallen",
+              "context": {
+                "roleId": "student",
+                "text": "Gibt es etwas, das dich beim Lesen gestört hat?"
+              },
+              "roleId": "tutorin",
+              "before": "",
+              "after": "einige Begriffe nicht erklärt sind.",
+              "choiceExpressionIds": [
+                "aufgefallen",
+                "vielleicht-koenntest",
+                "gefaellt-mir",
+                "wuerde-sich-lohnen"
+              ],
+              "answerExplanation": {
+                "en": "The verb sind is at the end, so the clause needs dass.",
+                "fr": "Le verbe sind est à la fin : il faut donc dass.",
+                "de": "Das Verb sind steht am Ende, also braucht der Satz dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "vielleicht-koenntest",
+              "context": { "roleId": "student", "text": "Der Text ist zu lang, oder?" },
+              "roleId": "tutorin",
+              "before": "Ein bisschen.",
+              "after": "den dritten Absatz streichen.",
+              "choiceExpressionIds": [
+                "nicht-klar",
+                "aufgefallen",
+                "vielleicht-koenntest",
+                "insgesamt-gelungen"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive streichen without zu goes with the modal verb könntest.",
+                "fr": "L’infinitif streichen sans zu va avec le verbe de modalité könntest.",
+                "de": "Der Infinitiv streichen ohne zu gehört zum Modalverb könntest."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "nicht-klar",
+              "context": { "roleId": "student", "text": "Hast du noch Fragen zu meinem Text?" },
+              "roleId": "tutorin",
+              "before": "Ja, eine.",
+              "after": ", woher diese Zahlen stammen.",
+              "choiceExpressionIds": [
+                "wuerde-sich-lohnen",
+                "insgesamt-gelungen",
+                "vielleicht-koenntest",
+                "nicht-klar"
+              ],
+              "answerExplanation": {
+                "en": "She has a question: the indirect question with woher says what is not clear.",
+                "fr": "Elle a une question : la question indirecte avec woher dit ce qui n’est pas clair.",
+                "de": "Sie hat eine Frage: Die indirekte Frage mit woher sagt, was nicht klar ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "wuerde-sich-lohnen",
+              "context": { "roleId": "student", "text": "Meinst du, die Grafik ist zu klein?" },
+              "roleId": "tutorin",
+              "before": "Ja.",
+              "after": ", sie größer zu drucken.",
+              "choiceExpressionIds": [
+                "aufgefallen",
+                "wuerde-sich-lohnen",
+                "nicht-klar",
+                "vielleicht-koenntest"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive with zu after the comma goes with Es würde sich lohnen.",
+                "fr": "L’infinitif avec zu après la virgule va avec Es würde sich lohnen.",
+                "de": "Der Infinitiv mit zu nach dem Komma passt zu Es würde sich lohnen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "insgesamt-gelungen",
+              "context": { "roleId": "student", "text": "Muss ich jetzt alles neu schreiben?" },
+              "roleId": "tutorin",
+              "before": "Nein, auf keinen Fall!",
+              "after": "",
+              "choiceExpressionIds": [
+                "gefaellt-mir",
+                "vielleicht-koenntest",
+                "insgesamt-gelungen",
+                "aufgefallen"
+              ],
+              "answerExplanation": {
+                "en": "She reassures him with a complete sentence; the others are only sentence starts.",
+                "fr": "Elle le rassure avec une phrase complète ; les autres ne sont que des débuts de phrase.",
+                "de": "Sie beruhigt ihn mit einem vollständigen Satz; die anderen sind nur Satzanfänge."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "gefaellt-mir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Besonders gut" },
+                { "tokenId": "t2", "text": "gefällt" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "deine persönliche" },
+                { "tokenId": "t5", "text": "Einleitung." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Besonders gut is in first position, so the verb follows and the subject comes after mir.",
+                "fr": "Besonders gut est en première position : le verbe suit et le sujet vient après mir.",
+                "de": "Besonders gut steht auf Position 1, dann folgt das Verb; das Subjekt kommt nach mir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "aufgefallen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mir ist" },
+                { "tokenId": "t2", "text": "aufgefallen," },
+                { "tokenId": "t3", "text": "dass" },
+                { "tokenId": "t4", "text": "im Text" },
+                { "tokenId": "t5", "text": "zwei Quellen" },
+                { "tokenId": "t6", "text": "fehlen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t3", "t5", "t4", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "In the dass-clause the verb fehlen is at the end.",
+                "fr": "Dans la subordonnée avec dass, le verbe fehlen est à la fin.",
+                "de": "Im dass-Satz steht das Verb fehlen am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "vielleicht-koenntest",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vielleicht" },
+                { "tokenId": "t2", "text": "könntest" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "den Titel" },
+                { "tokenId": "t5", "text": "etwas kürzer" },
+                { "tokenId": "t6", "text": "formulieren." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Könntest is in second position, the infinitive formulieren at the end.",
+                "fr": "Könntest est en deuxième position, l’infinitif formulieren à la fin.",
+                "de": "Könntest steht auf Position 2, der Infinitiv formulieren am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "nicht-klar",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mir ist" },
+                { "tokenId": "t2", "text": "noch nicht" },
+                { "tokenId": "t3", "text": "ganz klar," },
+                { "tokenId": "t4", "text": "welches Ziel" },
+                { "tokenId": "t5", "text": "du" },
+                { "tokenId": "t6", "text": "mit der Umfrage" },
+                { "tokenId": "t7", "text": "verfolgst." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After the comma comes the indirect question; its verb verfolgst is at the end.",
+                "fr": "Après la virgule vient la question indirecte ; son verbe verfolgst est à la fin.",
+                "de": "Nach dem Komma folgt die indirekte Frage; ihr Verb verfolgst steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "wuerde-sich-lohnen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Es" },
+                { "tokenId": "t2", "text": "würde" },
+                { "tokenId": "t3", "text": "sich" },
+                { "tokenId": "t4", "text": "lohnen," },
+                { "tokenId": "t5", "text": "den Text" },
+                { "tokenId": "t6", "text": "laut vorzulesen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The infinitive group comes after the comma; in vorzulesen, zu stands inside the separable verb.",
+                "fr": "Le groupe infinitif vient après la virgule ; dans vorzulesen, zu est à l’intérieur du verbe séparable.",
+                "de": "Die Infinitivgruppe steht nach dem Komma; bei vorzulesen steht zu im trennbaren Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "insgesamt-gelungen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ein paar Kommas" },
+                { "tokenId": "t2", "text": "fehlen," },
+                { "tokenId": "t3", "text": "aber insgesamt" },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "die Arbeit" },
+                { "tokenId": "t6", "text": "gelungen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the small criticism, then the positive judgement. After insgesamt comes the verb ist.",
+                "fr": "D’abord la petite critique, puis le jugement positif. Après insgesamt vient le verbe ist.",
+                "de": "Erst die kleine Kritik, dann das positive Urteil. Nach insgesamt folgt das Verb ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "gefaellt-mir",
+              "context": {
+                "roleId": "student",
+                "text": "Was findest du an meinem Vortrag am besten?"
+              },
+              "roleId": "tutorin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Mir ist aufgefallen, dass du oft zu schnell sprichst."
+                },
+                { "optionId": "o2", "text": "Besonders gut gefällt mir, wie frei du sprichst." },
+                { "optionId": "o3", "text": "Vielleicht könntest du etwas lauter sprechen." },
+                { "optionId": "o4", "text": "Es würde sich lohnen, die Folien zu überarbeiten." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about the best point, so praise fits. The other replies are criticism or suggestions.",
+                "fr": "Il demande le meilleur point : un compliment convient. Les autres réponses sont des critiques ou des suggestions.",
+                "de": "Er fragt nach dem Besten, also passt ein Lob. Die anderen Antworten sind Kritik oder Vorschläge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "aufgefallen",
+              "context": { "roleId": "student", "text": "Hast du in meinem Text Fehler gefunden?" },
+              "roleId": "tutorin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ja, ein paar. Besonders gut gefällt mir der Schluss."
+                },
+                { "optionId": "o2", "text": "Nein, keinen einzigen. Du vergisst oft den Artikel." },
+                { "optionId": "o3", "text": "Gern, ich lese deinen Text morgen." },
+                {
+                  "optionId": "o4",
+                  "text": "Ja, ein paar. Mir ist aufgefallen, dass du manchmal den Artikel vergisst."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She says yes and names the mistake she noticed.",
+                "fr": "Elle répond oui et nomme l’erreur qu’elle a remarquée.",
+                "de": "Sie sagt Ja und nennt den Fehler, den sie bemerkt hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "vielleicht-koenntest",
+              "context": {
+                "roleId": "student",
+                "text": "Wie kann ich die Einleitung interessanter machen?"
+              },
+              "roleId": "tutorin",
+              "options": [
+                { "optionId": "o1", "text": "Vielleicht könntest du mit einer Frage beginnen." },
+                { "optionId": "o2", "text": "Insgesamt ist die Arbeit gelungen." },
+                { "optionId": "o3", "text": "Besonders gut gefällt mir der letzte Absatz." },
+                { "optionId": "o4", "text": "Mir ist aufgefallen, dass der Schluss fehlt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks how to improve the introduction: only this reply gives him an idea for it.",
+                "fr": "Il demande comment améliorer l’introduction : seule cette réponse lui donne une idée.",
+                "de": "Er fragt, wie er die Einleitung verbessern kann: Nur diese Antwort gibt ihm dafür eine Idee."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "nicht-klar",
+              "context": {
+                "roleId": "student",
+                "text": "Hast du alles verstanden, was ich geschrieben habe?"
+              },
+              "roleId": "tutorin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ja, alles. Nur den zweiten Absatz verstehe ich überhaupt nicht."
+                },
+                { "optionId": "o2", "text": "Vielleicht könntest du mich morgen anrufen." },
+                {
+                  "optionId": "o3",
+                  "text": "Nicht alles. Mir ist noch nicht ganz klar, wie du zu diesem Ergebnis kommst."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Nicht alles. Jedes Argument ist sehr gut nachvollziehbar."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She has not understood everything and says what is unclear. The others contradict themselves or do not answer.",
+                "fr": "Elle n’a pas tout compris et dit ce qui n’est pas clair. Les autres se contredisent ou ne répondent pas.",
+                "de": "Sie hat nicht alles verstanden und sagt, was unklar ist. Die anderen widersprechen sich oder antworten nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "wuerde-sich-lohnen",
+              "context": {
+                "roleId": "student",
+                "text": "Soll ich die Umfrage noch erweitern oder reicht das so?"
+              },
+              "roleId": "tutorin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das reicht so, du brauchst noch viel mehr Antworten."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Es würde sich lohnen, noch mehr Personen zu befragen."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Mir ist aufgefallen, dass du eine Umfrage gemacht hast."
+                },
+                { "optionId": "o4", "text": "Besonders gut gefällt mir der Titel deiner Arbeit." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She recommends extending the survey. The others contradict themselves or do not answer his question.",
+                "fr": "Elle recommande d’élargir l’enquête. Les autres se contredisent ou ne répondent pas à sa question.",
+                "de": "Sie empfiehlt, die Umfrage zu erweitern. Die anderen widersprechen sich oder beantworten seine Frage nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "insgesamt-gelungen",
+              "context": {
+                "roleId": "student",
+                "text": "Ehrlich gesagt habe ich Angst, dass alles schlecht ist."
+              },
+              "roleId": "tutorin",
+              "options": [
+                { "optionId": "o1", "text": "Das freut mich sehr für dich." },
+                { "optionId": "o2", "text": "Das ist es nicht. Du musst nur alles neu schreiben." },
+                {
+                  "optionId": "o3",
+                  "text": "Das ist es nicht. Insgesamt ist die Arbeit gelungen."
+                },
+                { "optionId": "o4", "text": "Vielleicht könntest du noch das Datum ergänzen." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He is worried, and a positive overall judgement reassures him.",
+                "fr": "Il est inquiet, et un jugement global positif le rassure.",
+                "de": "Er macht sich Sorgen, und ein positives Gesamturteil beruhigt ihn."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rueckmeldung",
+              "wordId": "rueckmeldung",
+              "prompt": {
+                "en": "feedback (noun: Rück…)",
+                "fr": "retour sur un travail (nom : Rück…)"
+              },
+              "accepted": { "answers": ["die Rückmeldung"] },
+              "answerExplanation": {
+                "en": "Feminine noun in -ung: die Rückmeldung.",
+                "fr": "Nom féminin en -ung : die Rückmeldung.",
+                "de": "Feminines Nomen auf -ung: die Rückmeldung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-verbesserungsvorschlag",
+              "wordId": "verbesserungsvorschlag",
+              "prompt": {
+                "en": "suggestion for improvement (one word: Ver…)",
+                "fr": "suggestion d’amélioration (un seul mot : Ver…)"
+              },
+              "accepted": { "answers": ["der Verbesserungsvorschlag"] },
+              "answerExplanation": {
+                "en": "Masculine like der Vorschlag, with -s- between the two parts.",
+                "fr": "Masculin comme der Vorschlag, avec un -s- entre les deux parties.",
+                "de": "Maskulin wie der Vorschlag, mit -s- zwischen den beiden Teilen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nachvollziehbar",
+              "wordId": "nachvollziehbar",
+              "prompt": {
+                "en": "easy to follow, understandable (adjective: nach…)",
+                "fr": "facile à suivre, compréhensible (adjectif : nach…)"
+              },
+              "accepted": { "answers": ["nachvollziehbar"] },
+              "answerExplanation": {
+                "en": "From the verb nachvollziehen, with the ending -bar.",
+                "fr": "Du verbe nachvollziehen, avec la terminaison -bar.",
+                "de": "Vom Verb nachvollziehen, mit der Endung -bar."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ueberarbeiten",
+              "wordId": "ueberarbeiten",
+              "prompt": {
+                "en": "to revise, to rework a text (verb: über…)",
+                "fr": "remanier, retravailler un texte (verbe : über…)"
+              },
+              "accepted": { "answers": ["überarbeiten"] },
+              "answerExplanation": {
+                "en": "Über + arbeiten: to work through a text again and improve it.",
+                "fr": "Über + arbeiten : reprendre un texte pour l’améliorer.",
+                "de": "Über + arbeiten: einen Text noch einmal bearbeiten und verbessern."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "aufgefallen",
+              "context": {
+                "roleId": "student",
+                "text": "Wo siehst du noch Schwächen in meinem Aufsatz?"
+              },
+              "roleId": "tutorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Mir ist" },
+                { "tokenId": "t2", "text": "aufgefallen," },
+                { "tokenId": "t3", "text": "dass" },
+                { "tokenId": "t4", "text": "der Mittelteil" },
+                { "tokenId": "t5", "text": "zu viele Zitate" },
+                { "tokenId": "t6", "text": "enthält." },
+                { "tokenId": "t7", "text": "Ich habe" },
+                { "tokenId": "t8", "text": "weil" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Auffallen takes sein and the dative: mir ist aufgefallen. What you noticed follows with dass.",
+                "fr": "Auffallen se construit avec sein et le datif : mir ist aufgefallen. Ce que tu as remarqué suit avec dass.",
+                "de": "Auffallen steht mit sein und Dativ: mir ist aufgefallen. Was du bemerkt hast, folgt mit dass."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "gefaellt-mir",
+              "context": {
+                "roleId": "student",
+                "text": "Was ist aus deiner Sicht die größte Stärke meines Textes?"
+              },
+              "roleId": "tutorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Besonders gut" },
+                { "tokenId": "t2", "text": "gefällt" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "dein lebendiger" },
+                { "tokenId": "t5", "text": "Stil." },
+                { "tokenId": "t6", "text": "mich" },
+                { "tokenId": "t7", "text": "deinen lebendigen" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Gefallen takes the dative mir, and the thing you like is in the nominative: dein lebendiger Stil.",
+                "fr": "Gefallen demande le datif mir, et ce qui te plaît est au nominatif : dein lebendiger Stil.",
+                "de": "Gefallen verlangt den Dativ mir; was dir gefällt, steht im Nominativ: dein lebendiger Stil."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "wuerde-sich-lohnen",
+              "context": {
+                "roleId": "student",
+                "text": "Sollte ich an den Grafiken noch etwas ändern?"
+              },
+              "roleId": "tutorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Es würde" },
+                { "tokenId": "t2", "text": "sich" },
+                { "tokenId": "t3", "text": "lohnen," },
+                { "tokenId": "t4", "text": "sie farbig" },
+                { "tokenId": "t5", "text": "zu gestalten." },
+                { "tokenId": "t6", "text": "dich" },
+                { "tokenId": "t7", "text": "gestalten." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The subject es goes with sich, and the infinitive after the comma needs zu.",
+                "fr": "Le sujet es va avec sich, et l’infinitif après la virgule demande zu.",
+                "de": "Zum Subjekt es gehört sich, und der Infinitiv nach dem Komma braucht zu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "insgesamt-gelungen",
+              "context": { "roleId": "student", "text": "Und wie lautet dein Fazit?" },
+              "roleId": "tutorin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Es gibt" },
+                { "tokenId": "t2", "text": "kleine Schwächen," },
+                { "tokenId": "t3", "text": "doch insgesamt" },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "die Arbeit" },
+                { "tokenId": "t6", "text": "gelungen." },
+                { "tokenId": "t7", "text": "hat" },
+                { "tokenId": "t8", "text": "gelingt." }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Gelingen forms its perfect with sein: ist gelungen.",
+                "fr": "Gelingen forme son parfait avec sein : ist gelungen.",
+                "de": "Gelingen bildet das Perfekt mit sein: ist gelungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "student",
+                  "before": "Hallo Miriam, wie findest du meine Arbeit über Stadtgärten?",
+                  "translation": {
+                    "en": "Hi Miriam, what do you think of my paper on urban gardens?",
+                    "fr": "Salut Miriam, comment trouves-tu mon travail sur les jardins urbains ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "tutorin",
+                  "before": "Sehr anschaulich!",
+                  "translation": {
+                    "en": "Very vivid! I particularly like the section on roof gardens.",
+                    "fr": "Très vivant ! Ce qui me plaît particulièrement, c’est la partie sur les jardins sur les toits."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "gefaellt-mir",
+                    "accepted": {
+                      "answers": ["Besonders gut gefällt mir", "Mir gefällt besonders gut"]
+                    },
+                    "answerExplanation": {
+                      "en": "Praise with gefallen and the dative: Besonders gut gefällt mir der Abschnitt.",
+                      "fr": "Un compliment avec gefallen et le datif : Besonders gut gefällt mir der Abschnitt.",
+                      "de": "Ein Lob mit gefallen und Dativ: Besonders gut gefällt mir der Abschnitt."
+                    }
+                  },
+                  "after": "der Abschnitt über Dachgärten. (besonders gut, gefällt)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "student",
+                  "before": "Danke! Und was hat dich weniger überzeugt?",
+                  "translation": {
+                    "en": "Thanks! And what did you find less convincing?",
+                    "fr": "Merci ! Et qu’est-ce qui t’a moins convaincue ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "tutorin",
+                  "before": "",
+                  "translation": {
+                    "en": "It’s not quite clear to me yet why the chapter on balconies is so short.",
+                    "fr": "Ce n’est pas encore tout à fait clair pour moi pourquoi le chapitre sur les balcons est si court."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "nicht-klar",
+                    "accepted": {
+                      "answers": [
+                        "Mir ist noch nicht ganz klar",
+                        "Es ist mir noch nicht ganz klar",
+                        "Noch nicht ganz klar ist mir"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Mir ist noch nicht ganz klar introduces the indirect question with warum.",
+                      "fr": "Mir ist noch nicht ganz klar introduit la question indirecte avec warum.",
+                      "de": "Mir ist noch nicht ganz klar leitet die indirekte Frage mit warum ein."
+                    }
+                  },
+                  "after": ", warum das Kapitel über Balkone so kurz ist. (mir, noch nicht ganz, klar)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "student",
+                  "before": "Dazu habe ich kaum Material gefunden. Was schlägst du vor?",
+                  "translation": {
+                    "en": "I hardly found any material on that. What do you suggest?",
+                    "fr": "Je n’ai presque pas trouvé de documentation là-dessus. Qu’est-ce que tu proposes ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "tutorin",
+                  "before": "",
+                  "translation": {
+                    "en": "Perhaps you could interview a gardener.",
+                    "fr": "Tu pourrais peut-être interviewer une jardinière."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "vielleicht-koenntest",
+                    "accepted": { "answers": ["Vielleicht könntest du", "Du könntest vielleicht"] },
+                    "answerExplanation": {
+                      "en": "A gentle suggestion: vielleicht and the Konjunktiv II könntest, with the infinitive at the end.",
+                      "fr": "Une suggestion prudente : vielleicht et le Konjunktiv II könntest, avec l’infinitif à la fin.",
+                      "de": "Ein vorsichtiger Vorschlag: vielleicht und der Konjunktiv II könntest, mit dem Infinitiv am Ende."
+                    }
+                  },
+                  "after": "eine Gärtnerin interviewen. (vielleicht, können im Konjunktiv II)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "student",
+                  "before": "Das ist ein guter Verbesserungsvorschlag. Und die Fotos?",
+                  "translation": {
+                    "en": "That’s a good suggestion for improvement. And the photos?",
+                    "fr": "C’est une bonne suggestion d’amélioration. Et les photos ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "tutorin",
+                  "before": "Die sind etwas dunkel.",
+                  "translation": {
+                    "en": "They’re a bit dark. It would be worth taking them again.",
+                    "fr": "Elles sont un peu sombres. Cela vaudrait la peine de les refaire."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "wuerde-sich-lohnen",
+                    "accepted": { "answers": ["Es würde sich lohnen"] },
+                    "answerExplanation": {
+                      "en": "Es würde sich lohnen is followed by the infinitive with zu: aufzunehmen.",
+                      "fr": "Es würde sich lohnen est suivi de l’infinitif avec zu : aufzunehmen.",
+                      "de": "Auf Es würde sich lohnen folgt der Infinitiv mit zu: aufzunehmen."
+                    }
+                  },
+                  "after": ", sie noch einmal aufzunehmen. (es, würde, sich lohnen)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "student",
+                  "before": "Das schaffe ich am Wochenende. Meinst du, ich bekomme eine gute Note?",
+                  "translation": {
+                    "en": "I can manage that at the weekend. Do you think I’ll get a good mark?",
+                    "fr": "J’y arriverai ce week-end. Tu crois que j’aurai une bonne note ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "tutorin",
+                  "before": "Da bin ich zuversichtlich.",
+                  "translation": {
+                    "en": "I’m confident about that. Overall, the paper works well.",
+                    "fr": "J’ai bon espoir. Dans l’ensemble, le travail est réussi."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "insgesamt-gelungen",
+                    "accepted": {
+                      "answers": [
+                        "Insgesamt ist die Arbeit gelungen",
+                        "Die Arbeit ist insgesamt gelungen",
+                        "Insgesamt ist deine Arbeit gelungen",
+                        "Deine Arbeit ist insgesamt gelungen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The positive overall judgement: Insgesamt ist die Arbeit gelungen.",
+                      "fr": "Le jugement global positif : Insgesamt ist die Arbeit gelungen.",
+                      "de": "Das positive Gesamturteil: Insgesamt ist die Arbeit gelungen."
+                    }
+                  },
+                  "after": ". (insgesamt, Arbeit, gelungen)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "student",
+                  "before": "Vielen Dank für deine ehrliche Rückmeldung!",
+                  "translation": {
+                    "en": "Thank you very much for your honest feedback!",
+                    "fr": "Merci beaucoup pour ton retour honnête !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "tutorin",
+                  "before": "Gern geschehen. Viel Erfolg beim Überarbeiten!",
+                  "translation": {
+                    "en": "You’re welcome. Good luck with the revision!",
+                    "fr": "De rien. Bon courage pour la révision du texte !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

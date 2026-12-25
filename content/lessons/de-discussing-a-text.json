@@ -1,0 +1,1617 @@
+{
+  "schemaVersion": 2,
+  "id": "de-discussing-a-text",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Über die These eines Artikels diskutieren",
+  "objective": {
+    "en": "State the claim an article on health makes, say how far you agree with it, and give reasons for your assessment.",
+    "fr": "Présenter la thèse d’un article sur la santé, dire dans quelle mesure tu la partages et justifier ton appréciation.",
+    "de": "Die These eines Gesundheitsartikels wiedergeben, sagen, wie weit du ihr zustimmst, und deine Einschätzung begründen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:50:45.881Z",
+    "inputHashes": {
+      "outline": "9f9a0e2796b5997df8cceae897c284a151d1168a92f12cc193a7aa79b9cf1032",
+      "brief": "00e78333347bf32caed15b868e65a272f586f50725439ef5400f37bf83362efd"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["kernaussage", "beleg", "trugschluss", "stichhaltig"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "these-aufstellen",
+                "wie-einschaetzen",
+                "nur-bedingt",
+                "worauf-stuetzen",
+                "skepsis",
+                "greift-zu-kurz",
+                "offen-bleibt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "kursleiterin",
+                  "text": "Herr Wieland, Sie haben den Artikel gelesen. Was ist die Kernaussage?",
+                  "translation": {
+                    "en": "Mr Wieland, you have read the article. What is the key message?",
+                    "fr": "Monsieur Wieland, vous avez lu l’article. Quelle en est l’idée centrale ?"
+                  },
+                  "note": {
+                    "en": "She first asks for the content, not for an opinion.",
+                    "fr": "Elle demande d’abord le contenu, pas un avis.",
+                    "de": "Sie fragt zuerst nach dem Inhalt, nicht nach einer Meinung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "teilnehmer",
+                  "text": "Der Text stellt die These auf, dass Bewegung im Alltag genügt.",
+                  "translation": {
+                    "en": "The text puts forward the claim that everyday movement is enough.",
+                    "fr": "Le texte avance la thèse selon laquelle bouger au quotidien suffit."
+                  },
+                  "note": {
+                    "en": "He reports the claim neutrally; his own view comes later.",
+                    "fr": "Il présente la thèse de façon neutre ; son avis vient plus tard.",
+                    "de": "Er gibt die These neutral wieder; seine eigene Meinung folgt später."
+                  },
+                  "expressionIds": ["these-aufstellen"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "kursleiterin",
+                  "text": "Also Treppensteigen statt Fitnessstudio. Wie schätzen Sie diese These ein?",
+                  "translation": {
+                    "en": "So climbing stairs instead of going to the gym. What is your assessment of this claim?",
+                    "fr": "Donc les escaliers plutôt que la salle de sport. Comment évaluez-vous cette thèse ?"
+                  },
+                  "note": {
+                    "en": "Now she asks for his opinion. The prefix ein stands at the end.",
+                    "fr": "Maintenant, elle demande son avis. Le préfixe ein est à la fin.",
+                    "de": "Jetzt fragt sie nach seiner Meinung. Die Vorsilbe ein steht am Ende."
+                  },
+                  "expressionIds": ["wie-einschaetzen"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "teilnehmer",
+                  "text": "Diese Einschätzung teile ich nur bedingt. Für Einsteiger mag sie stimmen, für Geübte eher nicht.",
+                  "translation": {
+                    "en": "I only partly agree with this assessment. It may be true for beginners, but less so for people who are already fit.",
+                    "fr": "Je ne partage cette appréciation qu’en partie. Elle est peut-être juste pour les débutants, mais moins pour les personnes entraînées."
+                  },
+                  "note": {
+                    "en": "After nur bedingt, he says where he agrees and where he does not.",
+                    "fr": "Après nur bedingt, il dit sur quoi il est d’accord et sur quoi il ne l’est pas.",
+                    "de": "Nach nur bedingt sagt er, wo er zustimmt und wo nicht."
+                  },
+                  "expressionIds": ["nur-bedingt"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "kursleiterin",
+                  "text": "Worauf stützen Sie Ihre Einschätzung?",
+                  "translation": {
+                    "en": "What do you base your assessment on?",
+                    "fr": "Sur quoi fondez-vous votre appréciation ?"
+                  },
+                  "note": {
+                    "en": "The answer often starts with auf: Auf eine Studie, auf meine Erfahrung.",
+                    "fr": "La réponse commence souvent par auf : Auf eine Studie, auf meine Erfahrung.",
+                    "de": "Die Antwort beginnt oft mit auf: Auf eine Studie, auf meine Erfahrung."
+                  },
+                  "expressionIds": ["worauf-stuetzen"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "teilnehmer",
+                  "text": "Auf die Empfehlungen der WHO. Sie rät Erwachsenen, an mindestens zwei Tagen pro Woche auch die Muskeln zu kräftigen.",
+                  "translation": {
+                    "en": "On the WHO recommendations. It advises adults to strengthen their muscles as well on at least two days a week.",
+                    "fr": "Sur les recommandations de l’OMS. Elle conseille aux adultes de renforcer aussi leurs muscles au moins deux jours par semaine."
+                  },
+                  "note": {
+                    "en": "He names a source instead of just repeating his opinion.",
+                    "fr": "Il cite une source au lieu de simplement répéter son avis.",
+                    "de": "Er nennt eine Quelle, statt nur seine Meinung zu wiederholen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "kursleiterin",
+                  "text": "Der Autor schreibt aber, wer viel zu Fuß gehe, brauche keinen Sport.",
+                  "translation": {
+                    "en": "But the author writes that anyone who walks a lot does not need any sport.",
+                    "fr": "Mais l’auteur écrit que ceux qui marchent beaucoup n’ont pas besoin de sport."
+                  },
+                  "note": {
+                    "en": "Gehe and brauche are Konjunktiv I: she reports the author’s words without adopting them.",
+                    "fr": "Gehe et brauche sont au Konjunktiv I : elle rapporte les propos de l’auteur sans les reprendre à son compte.",
+                    "de": "Gehe und brauche sind Konjunktiv I: Sie gibt die Worte des Autors wieder, ohne sie zu übernehmen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "teilnehmer",
+                  "text": "Das greift zu kurz. Beim Gehen wird zum Beispiel der Oberkörper kaum trainiert.",
+                  "translation": {
+                    "en": "That is too simplistic. Walking hardly trains the upper body, for example.",
+                    "fr": "C’est trop réducteur. La marche, par exemple, ne fait guère travailler le haut du corps."
+                  },
+                  "note": {
+                    "en": "He criticises the argument and names the aspect it leaves out.",
+                    "fr": "Il critique l’argument et nomme l’aspect oublié.",
+                    "de": "Er kritisiert das Argument und nennt den Aspekt, der fehlt."
+                  },
+                  "expressionIds": ["greift-zu-kurz"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "kursleiterin",
+                  "text": "Sie bleiben also skeptisch, obwohl der Autor mehrere Studien zitiert?",
+                  "translation": {
+                    "en": "So you remain sceptical although the author quotes several studies?",
+                    "fr": "Vous restez donc sceptique, bien que l’auteur cite plusieurs études ?"
+                  },
+                  "note": {
+                    "en": "She sums up his position and challenges it with a counter-argument.",
+                    "fr": "Elle résume sa position et lui oppose un contre-argument.",
+                    "de": "Sie fasst seine Position zusammen und hält ein Gegenargument dagegen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "teilnehmer",
+                  "text": "Ja. Meine Skepsis rührt daher, dass diese Studien nur wenige Wochen gedauert haben.",
+                  "translation": {
+                    "en": "Yes. My scepticism stems from the fact that these studies lasted only a few weeks.",
+                    "fr": "Oui. Mon scepticisme vient du fait que ces études n’ont duré que quelques semaines."
+                  },
+                  "note": {
+                    "en": "Daher points forward to the dass clause, which contains the reason.",
+                    "fr": "Daher annonce la subordonnée en dass, qui contient la raison.",
+                    "de": "Daher weist auf den dass-Satz voraus, der den Grund enthält."
+                  },
+                  "expressionIds": ["skepsis"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "kursleiterin",
+                  "text": "Das ist stichhaltig. Fehlt Ihnen sonst noch etwas?",
+                  "translation": {
+                    "en": "That is a sound point. Is there anything else you feel is missing?",
+                    "fr": "L’argument est solide. Vous manque-t-il encore autre chose ?"
+                  },
+                  "note": {
+                    "en": "Stichhaltig praises the quality of the argument.",
+                    "fr": "Stichhaltig salue la qualité de l’argument.",
+                    "de": "Stichhaltig lobt die Qualität des Arguments."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "teilnehmer",
+                  "text": "Offen bleibt, ob die Ergebnisse auch für ältere Menschen gelten.",
+                  "translation": {
+                    "en": "It remains unclear whether the results also apply to older people.",
+                    "fr": "Reste à savoir si les résultats valent aussi pour les personnes âgées."
+                  },
+                  "note": {
+                    "en": "He ends with a question the article does not answer.",
+                    "fr": "Il termine par une question à laquelle l’article ne répond pas.",
+                    "de": "Er schließt mit einer Frage, die der Artikel nicht beantwortet."
+                  },
+                  "expressionIds": ["offen-bleibt"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "these-aufstellen",
+                  "answerExplanation": {
+                    "en": "Eine These aufstellen means to put forward a claim.",
+                    "fr": "Eine These aufstellen veut dire avancer une thèse.",
+                    "de": "Eine These aufstellen heißt, etwas zu behaupten, das man begründen will."
+                  }
+                },
+                {
+                  "id": "wie-einschaetzen",
+                  "answerExplanation": {
+                    "en": "Etwas einschätzen means to assess something.",
+                    "fr": "Etwas einschätzen veut dire évaluer quelque chose.",
+                    "de": "Etwas einschätzen heißt, etwas zu beurteilen."
+                  }
+                },
+                {
+                  "id": "nur-bedingt",
+                  "answerExplanation": {
+                    "en": "Nur bedingt means only in part, with reservations.",
+                    "fr": "Nur bedingt veut dire en partie seulement, avec des réserves.",
+                    "de": "Nur bedingt heißt nur teilweise, mit Vorbehalt."
+                  }
+                },
+                {
+                  "id": "worauf-stuetzen",
+                  "answerExplanation": {
+                    "en": "Worauf asks for the basis: etwas auf Fakten stützen.",
+                    "fr": "Worauf demande le fondement : etwas auf Fakten stützen.",
+                    "de": "Worauf fragt nach der Grundlage: etwas auf Fakten stützen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "skepsis",
+                  "answerExplanation": {
+                    "en": "Daher rühren, dass … names the origin of something, here of doubts.",
+                    "fr": "Daher rühren, dass … indique l’origine de quelque chose, ici de doutes.",
+                    "de": "Daher rühren, dass … nennt den Ursprung von etwas, hier von Zweifeln."
+                  }
+                },
+                {
+                  "id": "greift-zu-kurz",
+                  "answerExplanation": {
+                    "en": "Zu kurz greifen is said of an argument that leaves out important aspects.",
+                    "fr": "Zu kurz greifen se dit d’un argument qui oublie des aspects importants.",
+                    "de": "Zu kurz greifen sagt man von einem Argument, das wichtige Aspekte auslässt."
+                  }
+                },
+                {
+                  "id": "offen-bleibt",
+                  "answerExplanation": {
+                    "en": "Offen here means unanswered.",
+                    "fr": "Offen veut dire ici sans réponse.",
+                    "de": "Offen heißt hier unbeantwortet."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "kernaussage",
+                  "answerExplanation": {
+                    "en": "Der Kern is the core, die Aussage the statement.",
+                    "fr": "Der Kern est le noyau, die Aussage l’affirmation.",
+                    "de": "Der Kern ist das Wichtigste, die Aussage das Gesagte."
+                  }
+                },
+                {
+                  "id": "beleg",
+                  "answerExplanation": {
+                    "en": "Ein Beleg supports a claim, for example with a source.",
+                    "fr": "Ein Beleg appuie une thèse, par exemple par une source.",
+                    "de": "Ein Beleg stützt eine These, zum Beispiel durch eine Quelle."
+                  }
+                },
+                {
+                  "id": "trugschluss",
+                  "answerExplanation": {
+                    "en": "Der Schluss is the conclusion here, der Trug the deception.",
+                    "fr": "Der Schluss est ici la conclusion, der Trug la tromperie.",
+                    "de": "Der Schluss ist hier die Folgerung, der Trug die Täuschung."
+                  }
+                },
+                {
+                  "id": "stichhaltig",
+                  "answerExplanation": {
+                    "en": "A reason that is stichhaltig stands up to examination.",
+                    "fr": "Une raison stichhaltig résiste à l’examen.",
+                    "de": "Ein stichhaltiger Grund hält einer Prüfung stand."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["kernaussage", "beleg", "trugschluss"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "these-aufstellen",
+              "context": { "roleId": "kursleiterin", "text": "Worum geht es in dem Artikel?" },
+              "roleId": "teilnehmer",
+              "before": "",
+              "after": "zehntausend Schritte am Tag völlig ausreichen.",
+              "choiceExpressionIds": [
+                "these-aufstellen",
+                "skepsis",
+                "nur-bedingt",
+                "wie-einschaetzen"
+              ],
+              "answerExplanation": {
+                "en": "She asks about the content, so he reports the claim of the text.",
+                "fr": "Elle demande le contenu : il présente donc la thèse du texte.",
+                "de": "Sie fragt nach dem Inhalt, also gibt er die These des Textes wieder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "wie-einschaetzen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Der Autor behauptet, Gartenarbeit ersetze jedes Training."
+              },
+              "roleId": "kursleiterin",
+              "before": "Eine gewagte Behauptung.",
+              "after": "Überzeugt sie Sie, oder haben Sie Zweifel?",
+              "choiceExpressionIds": [
+                "worauf-stuetzen",
+                "wie-einschaetzen",
+                "offen-bleibt",
+                "skepsis"
+              ],
+              "answerExplanation": {
+                "en": "He has only reported the claim. She now asks for his own opinion of it.",
+                "fr": "Il a seulement rapporté la thèse. Elle demande maintenant ce qu’il en pense.",
+                "de": "Er hat die These nur wiedergegeben. Sie fragt nun nach seiner eigenen Meinung dazu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "nur-bedingt",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Der Autor hält Sport für überflüssig. Stimmen Sie ihm zu?"
+              },
+              "roleId": "teilnehmer",
+              "before": "",
+              "after": "In einem Punkt hat er recht, in einem anderen nicht.",
+              "choiceExpressionIds": [
+                "these-aufstellen",
+                "worauf-stuetzen",
+                "nur-bedingt",
+                "wie-einschaetzen"
+              ],
+              "answerExplanation": {
+                "en": "He agrees on one point but not on another: only in part.",
+                "fr": "Il est d’accord sur un point, mais pas sur un autre : en partie seulement.",
+                "de": "Er stimmt in einem Punkt zu, in einem anderen nicht: also nur bedingt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "worauf-stuetzen",
+              "context": { "roleId": "teilnehmer", "text": "Ich halte die These für falsch." },
+              "roleId": "kursleiterin",
+              "before": "Das ist ein klares Urteil.",
+              "after": "Haben Sie Belege?",
+              "choiceExpressionIds": [
+                "wie-einschaetzen",
+                "offen-bleibt",
+                "these-aufstellen",
+                "worauf-stuetzen"
+              ],
+              "answerExplanation": {
+                "en": "He has already given his opinion; now she asks what it is based on.",
+                "fr": "Il a déjà donné son avis ; elle demande maintenant sur quoi il repose.",
+                "de": "Seine Meinung kennt sie schon; jetzt fragt sie nach der Grundlage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "skepsis",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Warum überzeugt Sie der Artikel nicht?"
+              },
+              "roleId": "teilnehmer",
+              "before": "",
+              "after": "der Autor keine einzige Quelle nennt.",
+              "choiceExpressionIds": [
+                "these-aufstellen",
+                "skepsis",
+                "worauf-stuetzen",
+                "offen-bleibt"
+              ],
+              "answerExplanation": {
+                "en": "Warum asks for a reason: the missing sources explain his doubts.",
+                "fr": "Warum demande une raison : l’absence de sources explique ses doutes.",
+                "de": "Warum fragt nach einem Grund: Die fehlenden Quellen erklären seine Zweifel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "offen-bleibt",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Beantwortet der Artikel alle Ihre Fragen?"
+              },
+              "roleId": "teilnehmer",
+              "before": "Nein.",
+              "after": "man im Alter anders trainieren sollte oder nicht.",
+              "choiceExpressionIds": ["skepsis", "nur-bedingt", "offen-bleibt", "these-aufstellen"],
+              "answerExplanation": {
+                "en": "He names an unanswered question; oder nicht goes with ob, not with dass.",
+                "fr": "Il cite une question sans réponse ; oder nicht va avec ob, pas avec dass.",
+                "de": "Er nennt eine unbeantwortete Frage; oder nicht passt zu ob, nicht zu dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "greift-zu-kurz",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Laut dem Artikel hängt die Gesundheit allein von der Bewegung ab."
+              },
+              "roleId": "teilnehmer",
+              "before": "Nein.",
+              "after": "Ernährung und Schlaf spielen ebenfalls eine Rolle.",
+              "choiceExpressionIds": [
+                "offen-bleibt",
+                "wie-einschaetzen",
+                "skepsis",
+                "greift-zu-kurz"
+              ],
+              "answerExplanation": {
+                "en": "The article leaves out diet and sleep, so its argument is too simplistic.",
+                "fr": "L’article oublie l’alimentation et le sommeil : son argument est donc trop réducteur.",
+                "de": "Der Artikel lässt Ernährung und Schlaf aus, sein Argument greift also zu kurz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "these-aufstellen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Der Text" },
+                { "tokenId": "t2", "text": "stellt" },
+                { "tokenId": "t3", "text": "die These" },
+                { "tokenId": "t4", "text": "auf," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "Spaziergänge" },
+                { "tokenId": "t7", "text": "völlig" },
+                { "tokenId": "t8", "text": "ausreichen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The prefix auf closes the main clause; after dass the verb goes to the end.",
+                "fr": "Le préfixe auf ferme la principale ; après dass, le verbe va à la fin.",
+                "de": "Die Vorsilbe auf schließt den Hauptsatz; nach dass steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "wie-einschaetzen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und" },
+                { "tokenId": "t2", "text": "wie" },
+                { "tokenId": "t3", "text": "schätzen" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "diese These" },
+                { "tokenId": "t6", "text": "ein?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Einschätzen is separable: schätzen follows wie, ein goes to the end.",
+                "fr": "Einschätzen est séparable : schätzen suit wie, ein va à la fin.",
+                "de": "Einschätzen ist trennbar: schätzen folgt auf wie, ein steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "nur-bedingt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Diese Einschätzung" },
+                { "tokenId": "t2", "text": "teile" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "nur bedingt," },
+                { "tokenId": "t5", "text": "denn" },
+                { "tokenId": "t6", "text": "mir" },
+                { "tokenId": "t7", "text": "fehlen" },
+                { "tokenId": "t8", "text": "Belege." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The object comes first, so the verb stands before ich. After denn, main clause order follows.",
+                "fr": "L’objet est en tête, donc le verbe précède ich. Après denn, on garde l’ordre de la principale.",
+                "de": "Das Objekt steht vorn, also kommt das Verb vor ich. Nach denn folgt ein Hauptsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "worauf-stuetzen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Worauf" },
+                { "tokenId": "t2", "text": "stützen" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "Ihre Einschätzung" },
+                { "tokenId": "t5", "text": "eigentlich?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Question word, verb, subject, then the object.",
+                "fr": "Mot interrogatif, verbe, sujet, puis l’objet.",
+                "de": "Fragewort, Verb, Subjekt, dann das Objekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "skepsis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Meine Skepsis" },
+                { "tokenId": "t2", "text": "rührt" },
+                { "tokenId": "t3", "text": "daher," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "Langzeitdaten" },
+                { "tokenId": "t6", "text": "fehlen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Daher announces the reason, which follows in the dass clause.",
+                "fr": "Daher annonce la raison, qui suit dans la subordonnée en dass.",
+                "de": "Daher kündigt den Grund an, der im dass-Satz folgt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "greift-zu-kurz",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "greift" },
+                { "tokenId": "t3", "text": "zu kurz," },
+                { "tokenId": "t4", "text": "denn" },
+                { "tokenId": "t6", "text": "auch die Ernährung" },
+                { "tokenId": "t7", "text": "zählt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the criticism, then denn with the aspect that is missing.",
+                "fr": "D’abord la critique, puis denn avec l’aspect qui manque.",
+                "de": "Erst die Kritik, dann denn mit dem Aspekt, der fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "offen-bleibt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Offen" },
+                { "tokenId": "t2", "text": "bleibt," },
+                { "tokenId": "t3", "text": "ob" },
+                { "tokenId": "t4", "text": "der Effekt" },
+                { "tokenId": "t5", "text": "von Dauer" },
+                { "tokenId": "t6", "text": "ist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Offen opens the sentence, the verb follows; after ob the verb goes to the end.",
+                "fr": "Offen ouvre la phrase, le verbe suit ; après ob, le verbe va à la fin.",
+                "de": "Offen eröffnet den Satz, das Verb folgt; nach ob steht das Verb am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "these-aufstellen",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Was behauptet der Artikel eigentlich?"
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Meine Skepsis rührt daher, dass die Zahlen veraltet sind."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Der Text stellt die These auf, dass Hausarbeit Sport ersetzt."
+                },
+                { "optionId": "o3", "text": "Worauf stützen Sie Ihre Einschätzung?" },
+                { "optionId": "o4", "text": "Diese Einschätzung teile ich nur bedingt." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks what the article claims, so he reports its claim.",
+                "fr": "Elle demande ce que l’article affirme : il en présente donc la thèse.",
+                "de": "Sie fragt, was der Artikel behauptet, also gibt er die These wieder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "wie-einschaetzen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Der Autor meint, Treppensteigen sei so gut wie Joggen."
+              },
+              "roleId": "kursleiterin",
+              "options": [
+                { "optionId": "o1", "text": "Warum lehnen Sie diese These ab?" },
+                { "optionId": "o2", "text": "Dann sind wir uns über Ihre Bedenken ja einig." },
+                { "optionId": "o3", "text": "Interessant. Wie schätzen Sie diese These ein?" },
+                { "optionId": "o4", "text": "Und was meint der Autor zum Treppensteigen?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He has only reported the author’s view and has not yet given his own.",
+                "fr": "Il a seulement rapporté l’avis de l’auteur et n’a pas encore donné le sien.",
+                "de": "Er hat nur die Meinung des Autors genannt, seine eigene noch nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "nur-bedingt",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Der Autor schreibt, Fitnessstudios seien überflüssig. Sehen Sie das auch so?"
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Diese Einschätzung teile ich nur bedingt. Krafttraining ist im Alltag schwer zu ersetzen."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ja, genau deshalb halte ich Fitnessstudios für unverzichtbar."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Der Text stellt die These auf, dass Fitnessstudios überflüssig sind."
+                },
+                { "optionId": "o4", "text": "Nein, ich habe den Artikel schon gelesen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks for his opinion: he agrees only in part and says why.",
+                "fr": "Elle demande son avis : il n’est d’accord qu’en partie et dit pourquoi.",
+                "de": "Sie fragt nach seiner Meinung: Er stimmt nur teilweise zu und sagt, warum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "worauf-stuetzen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ich halte die Zahlen im Artikel für übertrieben."
+              },
+              "roleId": "kursleiterin",
+              "options": [
+                { "optionId": "o1", "text": "Schön, dass die Zahlen Sie überzeugen." },
+                { "optionId": "o2", "text": "Dann finden Sie die Zahlen also zu niedrig." },
+                { "optionId": "o3", "text": "Und halten Sie die Zahlen für übertrieben?" },
+                { "optionId": "o4", "text": "Worauf stützen Sie Ihre Einschätzung?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He has judged the figures; she asks what his judgement is based on.",
+                "fr": "Il a jugé les chiffres ; elle demande sur quoi repose son jugement.",
+                "de": "Er hat die Zahlen beurteilt; sie fragt nach der Grundlage seines Urteils."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "skepsis",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Woher kommen Ihre Zweifel an dem Artikel?"
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                { "optionId": "o1", "text": "Der Artikel kommt aus einer Fachzeitschrift." },
+                {
+                  "optionId": "o2",
+                  "text": "Meine Skepsis rührt daher, dass nur dreißig Personen befragt wurden."
+                },
+                { "optionId": "o3", "text": "Deshalb stimme ich dem Autor in allen Punkten zu." },
+                {
+                  "optionId": "o4",
+                  "text": "Der Text stellt die These auf, dass Spazierengehen genügt."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks for the reason for his doubts: too few people were surveyed.",
+                "fr": "Elle demande la raison de ses doutes : trop peu de personnes ont été interrogées.",
+                "de": "Sie fragt nach dem Grund seiner Zweifel: Es wurden zu wenige Personen befragt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "greift-zu-kurz",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Der Autor sagt, wer täglich spazieren gehe, lebe automatisch gesund."
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das stimmt, denn Spazierengehen hat mit Gesundheit nichts zu tun."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Nein, der Autor erwähnt das Spazierengehen gar nicht."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Das greift zu kurz. Wer raucht, lebt trotzdem ungesund."
+                },
+                { "optionId": "o4", "text": "Genau, deshalb rät der Autor vom Spazierengehen ab." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The author leaves out other factors, such as smoking.",
+                "fr": "L’auteur oublie d’autres facteurs, comme le tabac.",
+                "de": "Der Autor lässt andere Faktoren aus, zum Beispiel das Rauchen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "offen-bleibt",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Welche Frage beantwortet der Artikel nicht?"
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Offen bleibt, ob Kinder mehr Bewegung brauchen als Erwachsene."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Der Text stellt die These auf, dass Kinder sich genug bewegen."
+                },
+                { "optionId": "o3", "text": "Diese Einschätzung teile ich nur bedingt." },
+                { "optionId": "o4", "text": "Ja, die Frage wird ausführlich beantwortet." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Offen bleibt, ob … names the question that has no answer.",
+                "fr": "Offen bleibt, ob … cite la question restée sans réponse.",
+                "de": "Offen bleibt, ob … nennt die Frage, auf die es keine Antwort gibt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kernaussage",
+              "wordId": "kernaussage",
+              "prompt": {
+                "en": "key message of a text (Kerna…)",
+                "fr": "idée centrale d’un texte (Kerna…)"
+              },
+              "accepted": { "answers": ["die Kernaussage"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Kernaussage.",
+                "fr": "Nom féminin : die Kernaussage.",
+                "de": "Feminines Nomen: die Kernaussage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beleg",
+              "wordId": "beleg",
+              "prompt": { "en": "piece of evidence (Bel…)", "fr": "élément de preuve (Bel…)" },
+              "accepted": { "answers": ["der Beleg"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Beleg.",
+                "fr": "Nom masculin : der Beleg.",
+                "de": "Maskulines Nomen: der Beleg."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-trugschluss",
+              "wordId": "trugschluss",
+              "prompt": { "en": "fallacy (Tru…)", "fr": "fausse conclusion (Tru…)" },
+              "accepted": { "answers": ["der Trugschluss"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Trugschluss, like der Schluss.",
+                "fr": "Nom masculin : der Trugschluss, comme der Schluss.",
+                "de": "Maskulines Nomen: der Trugschluss, wie der Schluss."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-stichhaltig",
+              "wordId": "stichhaltig",
+              "prompt": {
+                "en": "sound, well-founded (of an argument) (sti…)",
+                "fr": "solide, bien fondé (pour un argument) (sti…)"
+              },
+              "accepted": { "answers": ["stichhaltig"] },
+              "answerExplanation": {
+                "en": "Adjective: ein stichhaltiges Argument.",
+                "fr": "Adjectif : ein stichhaltiges Argument.",
+                "de": "Adjektiv: ein stichhaltiges Argument."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "nur-bedingt",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Der Autor findet Vereinssport unnötig. Was meinen Sie?"
+              },
+              "roleId": "teilnehmer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Diese Einschätzung" },
+                { "tokenId": "t2", "text": "teile" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "nur bedingt," },
+                { "tokenId": "t5", "text": "weil" },
+                { "tokenId": "t6", "text": "Sport" },
+                { "tokenId": "t7", "text": "auch Kontakte" },
+                { "tokenId": "t8", "text": "schafft." },
+                { "tokenId": "t9", "text": "stimme" },
+                { "tokenId": "t10", "text": "schaffen." }
+              ],
+              "distractorTokenIds": ["t9", "t10"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "You say eine Einschätzung teilen; zustimmen would need the dative and zu. Sport is singular: schafft.",
+                "fr": "On dit eine Einschätzung teilen ; zustimmen demanderait le datif et zu. Sport est au singulier : schafft.",
+                "de": "Man sagt eine Einschätzung teilen; zustimmen bräuchte den Dativ und zu. Sport ist Singular: schafft."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "worauf-stuetzen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Die Studie im Artikel halte ich für wertlos."
+              },
+              "roleId": "kursleiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Worauf" },
+                { "tokenId": "t2", "text": "stützen" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "Ihre Einschätzung," },
+                { "tokenId": "t5", "text": "Herr Wieland?" },
+                { "tokenId": "t6", "text": "Worüber" },
+                { "tokenId": "t7", "text": "basieren" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Stützen takes auf, so worauf. Basieren cannot take an object like Ihre Einschätzung.",
+                "fr": "Stützen se construit avec auf, donc worauf. Basieren n’admet pas d’objet comme Ihre Einschätzung.",
+                "de": "Stützen steht mit auf, also worauf. Basieren kann kein Objekt wie Ihre Einschätzung haben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "greift-zu-kurz",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Im Artikel heißt es, Bewegung schütze vor jeder Krankheit."
+              },
+              "roleId": "teilnehmer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "greift" },
+                { "tokenId": "t3", "text": "zu kurz," },
+                { "tokenId": "t4", "text": "denn" },
+                { "tokenId": "t5", "text": "manche Krankheiten" },
+                { "tokenId": "t6", "text": "sind" },
+                { "tokenId": "t7", "text": "erblich." },
+                { "tokenId": "t8", "text": "greifen" },
+                { "tokenId": "t9", "text": "zu klein," }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is zu kurz greifen, and das takes the singular greift.",
+                "fr": "L’expression figée est zu kurz greifen, et das demande le singulier greift.",
+                "de": "Die feste Wendung heißt zu kurz greifen, und zu das gehört der Singular greift."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "offen-bleibt",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Fehlt Ihnen in dem Artikel eine Information?"
+              },
+              "roleId": "teilnehmer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Offen" },
+                { "tokenId": "t2", "text": "bleibt," },
+                { "tokenId": "t3", "text": "ob" },
+                { "tokenId": "t4", "text": "die Studie" },
+                { "tokenId": "t5", "text": "unabhängig finanziert" },
+                { "tokenId": "t6", "text": "wurde." },
+                { "tokenId": "t7", "text": "dass" },
+                { "tokenId": "t8", "text": "wurden." }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "An open question takes ob, not dass. Die Studie is singular: wurde.",
+                "fr": "Une question ouverte demande ob, pas dass. Die Studie est au singulier : wurde.",
+                "de": "Eine offene Frage steht mit ob, nicht mit dass. Die Studie ist Singular: wurde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "kursleiterin",
+                  "before": "Kommen wir zum zweiten Artikel. Worum geht es, Herr Wieland?",
+                  "translation": {
+                    "en": "Let’s move on to the second article. What is it about, Mr Wieland?",
+                    "fr": "Passons au deuxième article. De quoi s’agit-il, monsieur Wieland ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "teilnehmer",
+                  "before": "",
+                  "translation": {
+                    "en": "The text puts forward the claim that five minutes of sport a day are enough.",
+                    "fr": "Le texte avance la thèse selon laquelle cinq minutes de sport par jour suffisent."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "these-aufstellen",
+                    "accepted": {
+                      "answers": [
+                        "Der Text stellt die These auf, dass",
+                        "Im Text wird die These aufgestellt, dass",
+                        "In dem Text wird die These aufgestellt, dass"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Der Text stellt die These auf, dass … reports the claim neutrally.",
+                      "fr": "Der Text stellt die These auf, dass … présente la thèse de façon neutre.",
+                      "de": "Der Text stellt die These auf, dass … gibt die These neutral wieder."
+                    }
+                  },
+                  "after": "fünf Minuten Sport am Tag genügen. (Text, These, aufstellen, dass)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "kursleiterin",
+                  "before": "Das klingt verlockend.",
+                  "translation": {
+                    "en": "That sounds tempting. What is your assessment of this claim?",
+                    "fr": "C’est tentant. Comment évaluez-vous cette thèse ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "wie-einschaetzen",
+                    "accepted": {
+                      "answers": [
+                        "Wie schätzen Sie diese These ein",
+                        "Wie würden Sie diese These einschätzen",
+                        "Wie schätzen Sie die These ein",
+                        "Wie würden Sie die These einschätzen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Einschätzen is separable: Wie schätzen Sie diese These ein?",
+                      "fr": "Einschätzen est séparable : Wie schätzen Sie diese These ein?",
+                      "de": "Einschätzen ist trennbar: Wie schätzen Sie diese These ein?"
+                    }
+                  },
+                  "after": "? (wie, Sie, These, einschätzen)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "teilnehmer",
+                  "before": "",
+                  "translation": {
+                    "en": "I only partly agree with this assessment. Five minutes are good for a start, but too little in the long run.",
+                    "fr": "Je ne partage cette appréciation qu’en partie. Cinq minutes, c’est bien pour commencer, mais trop peu à la longue."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "nur-bedingt",
+                    "accepted": {
+                      "answers": [
+                        "Diese Einschätzung teile ich nur bedingt",
+                        "Ich teile diese Einschätzung nur bedingt",
+                        "Die Einschätzung teile ich nur bedingt",
+                        "Ich teile die Einschätzung nur bedingt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He agrees in part: Diese Einschätzung teile ich nur bedingt.",
+                      "fr": "Il est d’accord en partie : Diese Einschätzung teile ich nur bedingt.",
+                      "de": "Er stimmt teilweise zu: Diese Einschätzung teile ich nur bedingt."
+                    }
+                  },
+                  "after": ". Fünf Minuten sind für den Anfang gut, auf Dauer aber zu wenig. (Einschätzung, teilen, nur bedingt)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "kursleiterin",
+                  "before": "Woran machen Sie das fest?",
+                  "translation": {
+                    "en": "What makes you say that?",
+                    "fr": "Qu’est-ce qui vous fait dire cela ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "teilnehmer",
+                  "before": "An den Empfehlungen der WHO. Sie rät Erwachsenen zu mindestens 150 Minuten moderater Bewegung pro Woche.",
+                  "translation": {
+                    "en": "The WHO recommendations. It advises adults to do at least 150 minutes of moderate activity a week.",
+                    "fr": "Les recommandations de l’OMS. Elle conseille aux adultes au moins 150 minutes d’activité modérée par semaine."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "kursleiterin",
+                  "before": "Der Autor verweist aber auf eine neue Studie.",
+                  "translation": {
+                    "en": "But the author refers to a new study.",
+                    "fr": "Mais l’auteur renvoie à une nouvelle étude."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "teilnehmer",
+                  "before": "Die überzeugt mich nicht.",
+                  "translation": {
+                    "en": "It doesn’t convince me. My scepticism stems from the fact that only competitive athletes took part.",
+                    "fr": "Elle ne me convainc pas. Mon scepticisme vient du fait que seuls des sportifs de haut niveau y ont participé."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "skepsis",
+                    "accepted": { "answers": ["Meine Skepsis rührt daher, dass"] },
+                    "answerExplanation": {
+                      "en": "He gives the reason for his doubts: Meine Skepsis rührt daher, dass …",
+                      "fr": "Il donne la raison de ses doutes : Meine Skepsis rührt daher, dass …",
+                      "de": "Er nennt den Grund für seine Zweifel: Meine Skepsis rührt daher, dass …"
+                    }
+                  },
+                  "after": "nur Leistungssportler teilgenommen haben. (Skepsis, rühren, daher, dass)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "kursleiterin",
+                  "before": "Dieser Einwand ist stichhaltig.",
+                  "translation": {
+                    "en": "This objection is sound.",
+                    "fr": "Cette objection est solide."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "teilnehmer",
+                  "before": "Trotzdem hat mich der Artikel motiviert: Ich nehme jetzt immer die Treppe.",
+                  "translation": {
+                    "en": "Even so, the article has motivated me: I always take the stairs now.",
+                    "fr": "L’article m’a quand même motivé : je prends maintenant toujours l’escalier."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

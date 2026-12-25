@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-handling-a-trick-question",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Répondre à une question piège",
+  "objective": {
+    "en": "Answer a trick question by rejecting what it takes for granted, then reframe it and reply on the substance without seeming to dodge.",
+    "fr": "Répondre à une question piège en refusant ses présupposés, puis la recadrer et répondre sur le fond sans paraître esquiver.",
+    "de": "Auf eine Fangfrage antworten, indem du ihre Voraussetzungen zurückweist, sie neu fasst und in der Sache antwortest, ohne auszuweichen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:35:00.540Z",
+    "inputHashes": { "outline": "a424898d4f5a4681e5a744ee2be6b1a5fbbf9976dc86dabb02d635045481603e" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "At a press conference, a journalist puts loaded questions to the director of a network of public service counters.",
+    "fr": "Lors d’une conférence de presse, un journaliste pose des questions orientées à la directrice d’un réseau de guichets publics.",
+    "de": "Auf einer Pressekonferenz stellt ein Journalist der Direktorin eines Netzes öffentlicher Servicestellen tendenziöse Fragen."
+  },
+  "coverageNotes": {
+    "en": "Exposing and rejecting the assumption (Votre question suppose que, or ce n’est pas le cas), refusing a false choice (Je récuse cette alternative), reframing (La vraie question, me semble-t-il, est), and showing that one is not dodging (Loin de moi l’idée d’esquiver la question, Pour vous répondre sur le fond).",
+    "fr": "Mettre au jour et refuser le présupposé (Votre question suppose que, or ce n’est pas le cas), refuser un faux choix (Je récuse cette alternative), recadrer (La vraie question, me semble-t-il, est) et montrer qu’on n’esquive pas (Loin de moi l’idée d’esquiver la question, Pour vous répondre sur le fond).",
+    "de": "Die Voraussetzung offenlegen und zurückweisen (Votre question suppose que, or ce n’est pas le cas), eine falsche Wahl ablehnen (Je récuse cette alternative), die Frage neu fassen (La vraie question, me semble-t-il, est) und zeigen, dass man nicht ausweicht (Loin de moi l’idée d’esquiver la question, Pour vous répondre sur le fond)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "journaliste",
+      "label": "le journaliste",
+      "translation": { "en": "the journalist", "de": "der Journalist" }
+    },
+    {
+      "id": "directrice",
+      "label": "la directrice",
+      "translation": { "en": "the director", "de": "die Direktorin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "suppose-que",
+      "text": "Votre question suppose que",
+      "openEnd": true,
+      "translations": {
+        "en": ["Your question assumes that"],
+        "de": ["Ihre Frage setzt voraus, dass"]
+      },
+      "explanation": {
+        "en": "Brings the hidden assumption into the open before you reject it. Formal (vous), calm in tone.",
+        "fr": "Met au jour le présupposé caché avant de le refuser. Formel (vous), d’un ton posé.",
+        "de": "Legt die versteckte Voraussetzung offen, bevor du sie zurückweist. Förmlich (vous), ruhig im Ton."
+      },
+      "example": {
+        "text": "Votre question suppose que nos agents refusent le changement. Ils l’ont pourtant réclamé.",
+        "translation": {
+          "en": "Your question assumes that our staff refuse change. Yet they asked for it.",
+          "de": "Ihre Frage setzt voraus, dass unsere Mitarbeiter Veränderungen ablehnen. Dabei haben sie sie gefordert."
+        }
+      }
+    },
+    {
+      "id": "pas-le-cas",
+      "text": "or ce n’est pas le cas",
+      "openEnd": false,
+      "translations": { "en": ["but that is not the case"], "de": ["das ist aber nicht der Fall"] },
+      "explanation": {
+        "en": "Rejects the assumption you have just named. Or introduces the fact that contradicts it; the register is formal.",
+        "fr": "Refuse le présupposé que tu viens de nommer. Or introduit le fait qui le contredit ; le registre est soutenu.",
+        "de": "Weist die eben genannte Voraussetzung zurück. Or leitet die Tatsache ein, die ihr widerspricht; das Register ist gehoben."
+      },
+      "example": {
+        "text": "On nous dit en déficit, or ce n’est pas le cas.",
+        "translation": {
+          "en": "People say we are in deficit, but that is not the case.",
+          "de": "Es heißt, wir seien im Defizit, das ist aber nicht der Fall."
+        }
+      }
+    },
+    {
+      "id": "vraie-question",
+      "text": "La vraie question, me semble-t-il, est",
+      "openEnd": true,
+      "translations": {
+        "en": ["The real question, it seems to me, is"],
+        "de": ["Die eigentliche Frage ist, wie mir scheint,"]
+      },
+      "explanation": {
+        "en": "Reframes the debate. The aside me semble-t-il softens the move, which could otherwise sound like a lecture.",
+        "fr": "Recadre le débat. L’incise me semble-t-il adoucit le procédé, qui pourrait sinon passer pour une leçon.",
+        "de": "Lenkt die Debatte auf den Kern. Der Einschub me semble-t-il mildert ab, was sonst belehrend klingen könnte."
+      },
+      "example": {
+        "text": "La vraie question, me semble-t-il, est de savoir qui paiera.",
+        "translation": {
+          "en": "The real question, it seems to me, is who will pay.",
+          "de": "Die eigentliche Frage ist, wie mir scheint, wer zahlen wird."
+        }
+      }
+    },
+    {
+      "id": "recuse-alternative",
+      "text": "Je récuse cette alternative",
+      "openEnd": false,
+      "translations": {
+        "en": ["I reject that either/or choice"],
+        "de": ["Dieses Entweder-oder weise ich zurück"]
+      },
+      "explanation": {
+        "en": "Refuses a question that leaves you only two bad options. Here une alternative is a choice between two things. Firm and formal.",
+        "fr": "Refuse une question qui ne te laisse que deux mauvaises options. Une alternative est ici un choix entre deux possibilités. Ferme et formel.",
+        "de": "Weist eine Frage zurück, die dir nur zwei schlechte Möglichkeiten lässt. Une alternative ist hier die Wahl zwischen zwei Dingen. Bestimmt und förmlich."
+      },
+      "example": {
+        "text": "Fermer ou licencier ? Je récuse cette alternative.",
+        "translation": {
+          "en": "Close down or lay people off? I reject that either/or choice.",
+          "de": "Schließen oder entlassen? Dieses Entweder-oder weise ich zurück."
+        }
+      }
+    },
+    {
+      "id": "loin-de-moi",
+      "text": "Loin de moi l’idée d’esquiver la question",
+      "openEnd": false,
+      "translations": {
+        "en": ["Far be it from me to dodge the question"],
+        "de": ["Es liegt mir fern, der Frage auszuweichen"]
+      },
+      "explanation": {
+        "en": "Answers the suspicion that you are dodging. It convinces only if a real answer follows. Formal.",
+        "fr": "Répond au soupçon d’esquive. La formule ne convainc que si une vraie réponse suit. Formel.",
+        "de": "Begegnet dem Verdacht, dass du ausweichst. Es überzeugt nur, wenn eine echte Antwort folgt. Förmlich."
+      },
+      "example": {
+        "text": "Loin de moi l’idée d’esquiver la question : j’y viens.",
+        "translation": {
+          "en": "Far be it from me to dodge the question: I am coming to it.",
+          "de": "Es liegt mir fern, der Frage auszuweichen: Ich komme gleich dazu."
+        }
+      }
+    },
+    {
+      "id": "sur-le-fond",
+      "text": "Pour vous répondre sur le fond",
+      "openEnd": true,
+      "translations": {
+        "en": ["To answer you on the substance"],
+        "de": ["Um Ihnen in der Sache zu antworten"]
+      },
+      "explanation": {
+        "en": "Announces a real answer, with facts, once the trap has been set aside. Formal (vous).",
+        "fr": "Annonce une vraie réponse, avec des faits, une fois le piège écarté. Formel (vous).",
+        "de": "Kündigt eine echte Antwort mit Fakten an, sobald die Falle entschärft ist. Förmlich (vous)."
+      },
+      "example": {
+        "text": "Pour vous répondre sur le fond, le budget augmente de deux pour cent.",
+        "translation": {
+          "en": "To answer you on the substance, the budget is rising by two per cent.",
+          "de": "Um Ihnen in der Sache zu antworten: Das Budget steigt um zwei Prozent."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "presuppose",
+      "term": "présupposé",
+      "teachingForm": "un présupposé",
+      "translations": { "en": ["presupposition"], "de": ["stillschweigende Voraussetzung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: what a question takes for granted without saying so.",
+        "fr": "Nom masculin : ce qu’une question tient pour acquis sans le dire.",
+        "de": "Maskulines Nomen: was eine Frage als gegeben annimmt, ohne es zu sagen."
+      },
+      "example": {
+        "text": "Cette question repose sur un présupposé discutable.",
+        "translation": {
+          "en": "This question rests on a debatable presupposition.",
+          "de": "Diese Frage beruht auf einer fragwürdigen stillschweigenden Voraussetzung."
+        }
+      }
+    },
+    {
+      "id": "premisse",
+      "term": "prémisse",
+      "teachingForm": "une prémisse",
+      "translations": { "en": ["premise"], "de": ["Prämisse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a statement from which a line of reasoning starts.",
+        "fr": "Nom féminin : une affirmation dont part un raisonnement.",
+        "de": "Feminines Nomen: eine Aussage, von der eine Argumentation ausgeht."
+      },
+      "example": {
+        "text": "Votre raisonnement part d’une prémisse fausse.",
+        "translation": {
+          "en": "Your reasoning starts from a false premise.",
+          "de": "Ihre Argumentation geht von einer falschen Prämisse aus."
+        }
+      }
+    },
+    {
+      "id": "amalgame",
+      "term": "amalgame",
+      "teachingForm": "un amalgame",
+      "translations": { "en": ["conflation"], "de": ["unzulässige Gleichsetzung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: lumping different things together, often to discredit someone.",
+        "fr": "Nom masculin : le fait de confondre des choses différentes, souvent pour discréditer quelqu’un.",
+        "de": "Maskulines Nomen: das Vermengen verschiedener Dinge, oft um jemanden zu diskreditieren."
+      },
+      "example": {
+        "text": "Confondre retard et négligence, c’est faire un amalgame.",
+        "translation": {
+          "en": "To confuse delay with negligence is a conflation.",
+          "de": "Verspätung und Nachlässigkeit zu verwechseln, ist eine unzulässige Gleichsetzung."
+        }
+      }
+    },
+    {
+      "id": "tendancieux",
+      "term": "tendancieux",
+      "teachingForm": "tendancieux",
+      "translations": { "en": ["tendentious", "loaded"], "de": ["tendenziös"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: slanted so as to push a point of view. Feminine: tendancieuse.",
+        "fr": "Adjectif : orienté de façon à imposer un point de vue. Féminin : tendancieuse.",
+        "de": "Adjektiv: so gefärbt, dass eine Sichtweise nahegelegt wird. Feminin: tendancieuse."
+      },
+      "example": {
+        "text": "Le titre de l’article est tendancieux.",
+        "translation": {
+          "en": "The headline of the article is tendentious.",
+          "de": "Die Überschrift des Artikels ist tendenziös."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

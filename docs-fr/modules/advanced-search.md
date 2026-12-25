@@ -124,8 +124,8 @@ type de leçon, il renvoie vers cette page avec un filtre déjà mis, par exempl
    affiche « 21 to 40 of N ». Clique sur **Previous** ou sur un numéro de page pour bouger encore.
 6. **Filtres.** Sous **Kind**, coche **Grammar**. La liste change tout de suite, l'URL reçoit
    `kind=grammar`, et une puce **Grammar** apparaît au-dessus de la liste. Sous **Status**, coche
-   **Coming soon** : il ne reste que les leçons de grammaire pas encore écrites, grisées et pas
-   cliquables. Clique sur la puce **Coming soon** pour retirer ce filtre. Ouvre **Topics** et coche
+   **Not started** : une deuxième puce apparaît, et toutes les leçons de grammaire restent, car un
+   nouveau compte n'en a commencé aucune. Clique sur la puce **Not started** pour retirer ce filtre. Ouvre **Topics** et coche
    **Pronouns** : il ne reste que les leçons de grammaire sur les pronoms.
 7. **Recherche.** Clique sur **Clear filters**. Tape `etre` dans la zone « Search a title or a word ». Après
    une courte pause, la liste affiche « Le verbe être au présent » : les accents ne comptent pas. Tape
@@ -136,7 +136,8 @@ type de leçon, il renvoie vers cette page avec un filtre déjà mis, par exempl
    Finis d'abord une leçon pour la voir monter en haut.
 9. **Groupes.** Mets **Group** sur **Kind** : les lignes arrivent maintenant type par type, sous un titre
    **Grammar**. Les leçons de grammaire remplissent les premières pages ; la page 3 montre où commence le titre
-   **Vocabulary**. Mets-le sur **Status** : « Not started », puis « Coming soon ».
+   **Vocabulary**. Mets-le sur **Status** : avec un nouveau compte, toutes les leçons
+   sont sous « Not started ».
 10. **L'URL est la vue.** Copie l'URL, ouvre-la dans un nouvel onglet : les mêmes cases, listes déroulantes et
     lignes. Appuie sur **Back** dans le premier onglet : ça annule un changement.
 11. **Une URL modifiée à la main.** Ouvre `/en/learn/fr/lessons?sort=foo&page=0` : pas d'erreur, la vue par

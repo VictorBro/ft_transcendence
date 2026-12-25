@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-study-on-automation",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Studie zur Automatisierung lesen",
+  "objective": {
+    "en": "Read an institute's study on automation and jobs, and show how its results depend on the model's assumptions and what changes when one of them is dropped.",
+    "fr": "Lire l’étude d’un institut sur l’automatisation et l’emploi, et montrer comment ses résultats dépendent des hypothèses du modèle et ce qui change quand l’une d’elles tombe.",
+    "de": "Eine Institutsstudie zu Automatisierung und Arbeitsplätzen lesen und zeigen, wie ihre Ergebnisse von den Annahmen des Modells abhängen und was sich ändert, wenn eine Annahme fällt."
+  },
+  "estimatedMinutes": 13,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:01:04.219Z",
+    "inputHashes": { "outline": "d01f718460dfee83f8dfb57effadd970e1d70bc686297a66303d4e5ec1d28c86" }
+  },
+  "kind": "reading",
+  "theme": "daily_life",
+  "genre": "article",
+  "situation": {
+    "en": "A research institute publishes the short version of a report on automation. It wants the public to read its figures together with the assumptions behind them.",
+    "fr": "Un institut de recherche publie la version abrégée d’un rapport sur l’automatisation. Il veut que le public lise ses chiffres avec les hypothèses qui les sous-tendent.",
+    "de": "Ein Forschungsinstitut veröffentlicht die Kurzfassung eines Berichts über Automatisierung. Es möchte, dass die Öffentlichkeit die Zahlen zusammen mit den Annahmen dahinter liest."
+  },
+  "readerTask": {
+    "en": "Work out which result rests on which assumption, what changes when an assumption is dropped, and which findings hold in every calculation.",
+    "fr": "Dégager quel résultat repose sur quelle hypothèse, ce qui change quand une hypothèse tombe et quels constats valent dans tous les calculs.",
+    "de": "Herausarbeiten, welches Ergebnis auf welcher Annahme beruht, was sich ändert, wenn eine Annahme fällt, und welche Befunde in allen Rechnungen gelten."
+  },
+  "keywords": [
+    {
+      "id": "annahme",
+      "term": "die Annahme",
+      "translations": { "en": ["the assumption"], "fr": ["l’hypothèse", "l’hypothèse de départ"] },
+      "explanation": {
+        "en": "Something a model takes as given without proving it. If it changes, the result may change too.",
+        "fr": "Ce qu’un modèle tient pour acquis sans le démontrer. Si elle change, le résultat peut changer aussi.",
+        "de": "Etwas, das ein Modell voraussetzt, ohne es zu beweisen. Ändert es sich, kann sich auch das Ergebnis ändern."
+      }
+    },
+    {
+      "id": "substituierbarkeitspotenzial",
+      "term": "das Substituierbarkeitspotenzial",
+      "translations": {
+        "en": ["the substitution potential"],
+        "fr": ["le potentiel de substitution"]
+      },
+      "explanation": {
+        "en": "The share of an occupation's tasks that machines could technically take over. It says what is possible, not what will happen.",
+        "fr": "La part des tâches d’un métier que des machines pourraient techniquement assurer. Il dit ce qui est possible, pas ce qui arrivera.",
+        "de": "Der Anteil der Tätigkeiten eines Berufs, den Maschinen technisch übernehmen könnten. Es sagt, was möglich ist, nicht, was eintritt."
+      }
+    },
+    {
+      "id": "setzung",
+      "term": "die Setzung",
+      "translations": {
+        "en": ["the stipulation", "the arbitrary choice"],
+        "fr": ["le choix posé par convention", "la convention"]
+      },
+      "explanation": {
+        "en": "Something researchers fix by decision, such as a threshold. It is not measured and could have been fixed differently.",
+        "fr": "Ce que les chercheurs fixent par décision, par exemple un seuil. Cela n’est pas mesuré et aurait pu être fixé autrement.",
+        "de": "Etwas, das Forschende per Entscheidung festlegen, zum Beispiel ein Schwellenwert. Es ist nicht gemessen und könnte auch anders festgelegt sein."
+      }
+    },
+    {
+      "id": "nettoeffekt",
+      "term": "der Nettoeffekt",
+      "translations": { "en": ["the net effect"], "fr": ["l’effet net"] },
+      "explanation": {
+        "en": "What remains when losses and gains are set against each other. A small net effect can hide large movements.",
+        "fr": "Ce qui reste une fois les pertes et les gains mis en balance. Un petit effet net peut cacher de grands mouvements.",
+        "de": "Was übrig bleibt, wenn man Verluste und Gewinne verrechnet. Hinter einem kleinen Nettoeffekt können große Bewegungen stecken."
+      }
+    },
+    {
+      "id": "hinfaellig",
+      "term": "hinfällig",
+      "translations": { "en": ["no longer valid", "void"], "fr": ["caduc", "sans objet"] },
+      "explanation": {
+        "en": "Said of a plan, an argument or an assumption that no longer holds. Of a person, the word means frail.",
+        "fr": "Se dit d’un projet, d’un argument ou d’une hypothèse qui ne tient plus. Pour une personne, le mot signifie « affaibli par l’âge ».",
+        "de": "So nennt man einen Plan, ein Argument oder eine Annahme, die nicht mehr gilt. Bei Menschen bedeutet das Wort: gebrechlich."
+      }
+    },
+    {
+      "id": "sonst-gleich",
+      "term": "unter sonst gleichen Bedingungen",
+      "translations": {
+        "en": ["all else being equal", "other things being equal"],
+        "fr": ["toutes choses égales par ailleurs"]
+      },
+      "explanation": {
+        "en": "The German for ceteris paribus: one factor is changed and all the others are held constant.",
+        "fr": "L’équivalent allemand de ceteris paribus : on modifie un facteur et on maintient tous les autres constants.",
+        "de": "Deutsch für ceteris paribus: Man verändert einen Faktor und hält alle anderen konstant."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 634,
+      "contents": {
+        "en": "Short version of an institute's report on a model region with a million workers. The substitution potential (38 per cent) is not a forecast. The base scenario gives a net loss of 15,000 jobs and rests on three assumptions: immediate adoption (A), savings passed on in prices (B), successful retraining (C). Without A the loss is 5,000, without B 60,000, without C 55,000, without B and C 80,000. The negative sign and the sectors affected are robust; the scale is not.",
+        "fr": "Version abrégée du rapport d’un institut sur une région modèle d’un million d’actifs. Le potentiel de substitution (38 %) n’est pas une prévision. Le scénario de base donne une perte nette de 15 000 postes et repose sur trois hypothèses : adoption immédiate (A), économies répercutées sur les prix (B), reconversion réussie (C). Sans A, la perte est de 5 000, sans B de 60 000, sans C de 55 000, sans B ni C de 80 000. Le signe négatif et les secteurs touchés sont robustes, pas l’ampleur.",
+        "de": "Kurzfassung eines Institutsberichts über eine Modellregion mit einer Million Beschäftigten. Das Substituierbarkeitspotenzial (38 Prozent) ist keine Prognose. Das Basisszenario ergibt netto minus 15.000 Stellen und beruht auf drei Annahmen: sofortige Einführung (A), Weitergabe der Ersparnis über die Preise (B), gelingende Umschulung (C). Ohne A beträgt das Minus 5.000, ohne B 60.000, ohne C 55.000, ohne B und C 80.000. Robust sind das negative Vorzeichen und die betroffenen Bereiche, nicht das Ausmaß."
+      }
+    },
+    "exam": {
+      "targetWords": 291,
+      "contents": {
+        "en": "Short study on driverless lorries in a fictional country with 200,000 drivers. Main result: 60,000 jobs lost by 2045, assuming motorway use only, a constant volume of goods and no account taken of retirements. If the volume grows by a fifth, the loss is 32,000. Retirements could absorb the cuts on paper only. The first assumption was not tested for lack of data; if it falls, the results no longer apply.",
+        "fr": "Courte étude sur les camions sans conducteur dans un pays fictif comptant 200 000 conducteurs. Résultat principal : 60 000 postes perdus d’ici 2045, en supposant un usage limité aux autoroutes, un volume de marchandises constant et sans tenir compte des départs à la retraite. Si le volume croît d’un cinquième, la perte est de 32 000. Les retraites n’absorberaient la baisse que sur le papier. La première hypothèse n’a pas été testée, faute de données ; si elle tombe, les résultats sont sans objet.",
+        "de": "Kurzstudie über fahrerlose Lastwagen in einem fiktiven Land mit 200.000 Fahrerinnen und Fahrern. Hauptergebnis: 60.000 Stellen weniger bis 2045, bei Einsatz nur im Fernverkehr, gleichbleibender Gütermenge und ohne Berücksichtigung der Renteneintritte. Wächst die Gütermenge um ein Fünftel, sind es 32.000. Renteneintritte könnten den Abbau nur rechnerisch auffangen. Die erste Annahme wurde mangels Daten nicht geprüft; fällt sie, sind die Ergebnisse gegenstandslos."
+      }
+    }
+  },
+  "skim": { "focus": "purpose" },
+  "detailQuestions": [
+    {
+      "id": "q-potential",
+      "type": "reading_choice",
+      "focus": {
+        "en": "What the figure of 38 per cent does and does not say",
+        "fr": "Ce que dit et ne dit pas le chiffre de 38 %",
+        "de": "Was die Zahl von 38 Prozent aussagt und was nicht"
+      }
+    },
+    {
+      "id": "q-prices",
+      "type": "reading_choice",
+      "focus": {
+        "en": "Why the loss quadruples when assumption B is dropped",
+        "fr": "Pourquoi la perte quadruple quand l’hypothèse B tombe",
+        "de": "Warum sich der Verlust vervierfacht, wenn Annahme B fällt"
+      }
+    },
+    {
+      "id": "q-delay",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "Whether a slower introduction solves the problem",
+        "fr": "Si une adoption plus lente résout le problème",
+        "de": "Ob eine langsamere Einführung das Problem löst"
+      }
+    },
+    {
+      "id": "q-combined",
+      "type": "reading_choice",
+      "focus": {
+        "en": "Why the losses from B and C cannot simply be added up",
+        "fr": "Pourquoi les pertes liées à B et C ne s’additionnent pas simplement",
+        "de": "Warum sich die Verluste aus B und C nicht einfach addieren lassen"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

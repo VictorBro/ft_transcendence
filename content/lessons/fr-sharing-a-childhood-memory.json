@@ -1,0 +1,1450 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-sharing-a-childhood-memory",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Raconter un souvenir d’enfance",
+  "objective": {
+    "en": "Share a childhood memory in a few sentences (where you lived, who you played with, what you loved) and ask a friend what he was like as a child.",
+    "fr": "Raconter un souvenir d’enfance en quelques phrases (où on habitait, avec qui on jouait, ce qu’on adorait) et demander à un ami comment il était, petit.",
+    "de": "In ein paar Sätzen von der Kindheit erzählen (wo man wohnte, mit wem man spielte, was man liebte) und einen Freund fragen, wie er als Kind war."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:54:50.645Z",
+    "inputHashes": {
+      "outline": "7da851232803f4e7a3a3e908f5fa91b281bb002095b04d628d99382c84b35923",
+      "brief": "86c312d2d71a7c2bc3024c1f0febf23bdfc8d0d803cd376264a938c3dc991074"
+    }
+  },
+  "kind": "functions",
+  "theme": "personal_identification",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["cabane", "gouter", "betise", "doudou", "sage"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "quand-jetais-petit",
+                "on-habitait",
+                "je-jouais-avec",
+                "jadorais",
+                "mon-plus-beau-souvenir",
+                "et-toi-petit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "clara",
+                  "text": "Regarde cette photo ! Quand j’étais petite, j’avais toujours mon doudou.",
+                  "translation": {
+                    "en": "Look at this photo! When I was little, I always had my cuddly toy.",
+                    "de": "Schau dir dieses Foto an! Als ich klein war, hatte ich immer mein Kuscheltier dabei."
+                  },
+                  "note": {
+                    "en": "Clara is a woman, so she says petite, with an -e.",
+                    "fr": "Clara est une femme : elle dit petite, avec un -e.",
+                    "de": "Clara ist eine Frau, deshalb sagt sie petite, mit -e."
+                  },
+                  "expressionIds": ["quand-jetais-petit"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "hugo",
+                  "text": "C’est drôle ! Tu habitais où ?",
+                  "translation": {
+                    "en": "That’s funny! Where did you live?",
+                    "de": "Das ist lustig! Wo hast du gewohnt?"
+                  },
+                  "note": {
+                    "en": "Between friends, the question word can come at the end: Tu habitais où ?",
+                    "fr": "Entre amis, le mot interrogatif peut venir à la fin : Tu habitais où ?",
+                    "de": "Unter Freunden kann das Fragewort am Ende stehen: Tu habitais où ?"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "clara",
+                  "text": "On habitait dans un petit village, près de Nantes.",
+                  "translation": {
+                    "en": "We lived in a small village near Nantes.",
+                    "de": "Wir wohnten in einem kleinen Dorf bei Nantes."
+                  },
+                  "note": {
+                    "en": "On stands for Clara and her family.",
+                    "fr": "On, c’est Clara et sa famille.",
+                    "de": "On steht für Clara und ihre Familie."
+                  },
+                  "expressionIds": ["on-habitait"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "hugo",
+                  "text": "Et tu jouais avec qui ?",
+                  "translation": {
+                    "en": "And who did you play with?",
+                    "de": "Und mit wem hast du gespielt?"
+                  },
+                  "note": {
+                    "en": "Avec qui asks about the person.",
+                    "fr": "Avec qui pose une question sur la personne.",
+                    "de": "Avec qui fragt nach der Person."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "clara",
+                  "text": "Je jouais avec ma sœur et les voisins. On faisait souvent des bêtises !",
+                  "translation": {
+                    "en": "I played with my sister and the neighbours. We often did silly things!",
+                    "de": "Ich spielte mit meiner Schwester und den Nachbarn. Wir haben oft Dummheiten gemacht!"
+                  },
+                  "note": {
+                    "en": "The imperfect tells habits: jouais, faisait.",
+                    "fr": "L’imparfait raconte des habitudes : jouais, faisait.",
+                    "de": "Das Imparfait erzählt von Gewohnheiten: jouais, faisait."
+                  },
+                  "expressionIds": ["je-jouais-avec"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "hugo",
+                  "text": "Qu’est-ce que tu aimais ?",
+                  "translation": { "en": "What did you like?", "de": "Was mochtest du?" },
+                  "note": {
+                    "en": "Hugo asks about her tastes as a child.",
+                    "fr": "Hugo demande ce qu’elle aimait, enfant.",
+                    "de": "Hugo fragt, was sie als Kind mochte."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "clara",
+                  "text": "J’adorais les cabanes dans les arbres. Et toi, tu étais comment, petit ?",
+                  "translation": {
+                    "en": "I loved treehouses. And you, what were you like as a child?",
+                    "de": "Ich liebte Baumhäuser. Und du, wie warst du als Kind?"
+                  },
+                  "note": {
+                    "en": "She answers, then asks the question back with Et toi. Hugo is a man: petit.",
+                    "fr": "Elle répond, puis renvoie la question avec Et toi. Hugo est un homme : petit.",
+                    "de": "Sie antwortet und fragt dann mit Et toi zurück. Hugo ist ein Mann: petit."
+                  },
+                  "expressionIds": ["jadorais", "et-toi-petit"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "hugo",
+                  "text": "Moi, j’étais timide et très sage.",
+                  "translation": {
+                    "en": "I was shy and very well-behaved.",
+                    "de": "Ich war schüchtern und sehr brav."
+                  },
+                  "note": {
+                    "en": "To answer tu étais comment ?, use j’étais + an adjective.",
+                    "fr": "Pour répondre à tu étais comment ?, utilise j’étais + un adjectif.",
+                    "de": "Auf tu étais comment ? antwortest du mit j’étais + Adjektiv."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "clara",
+                  "text": "Toi, sage ? Et ton plus beau souvenir, c’est quoi ?",
+                  "translation": {
+                    "en": "You, well-behaved? And what’s your best memory?",
+                    "de": "Du und brav? Und was ist deine schönste Erinnerung?"
+                  },
+                  "note": {
+                    "en": "C’est quoi ? is an informal way to ask “What is it?”.",
+                    "fr": "C’est quoi ? est une question familière.",
+                    "de": "C’est quoi ? ist eine informelle Frage: „Was ist das?“"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "hugo",
+                  "text": "Mon plus beau souvenir, c’est le goûter chez ma grand-mère, tous les mercredis.",
+                  "translation": {
+                    "en": "My best memory is the afternoon snack at my grandmother’s, every Wednesday.",
+                    "de": "Meine schönste Erinnerung ist der Nachmittagssnack bei meiner Großmutter, jeden Mittwoch."
+                  },
+                  "note": {
+                    "en": "After c’est, he names the memory.",
+                    "fr": "Après c’est, il nomme le souvenir.",
+                    "de": "Nach c’est nennt er die Erinnerung."
+                  },
+                  "expressionIds": ["mon-plus-beau-souvenir"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "clara",
+                  "text": "Il y avait des gâteaux ?",
+                  "translation": { "en": "Were there cakes?", "de": "Gab es Kuchen?" },
+                  "note": {
+                    "en": "A short question shows that you are interested.",
+                    "fr": "Une petite question montre que tu t’intéresses à l’histoire.",
+                    "de": "Eine kurze Frage zeigt, dass du dich interessierst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "hugo",
+                  "text": "Oui, toujours ! C’était délicieux.",
+                  "translation": {
+                    "en": "Yes, always! It was delicious.",
+                    "de": "Ja, immer! Das war köstlich."
+                  },
+                  "note": {
+                    "en": "C’était + adjective gives your opinion of a past moment.",
+                    "fr": "C’était + adjectif donne ton avis sur un moment du passé.",
+                    "de": "C’était + Adjektiv sagt, wie du einen Moment der Vergangenheit fandest."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "quand-jetais-petit",
+                  "answerExplanation": {
+                    "en": "Opens a childhood memory. A woman says petite.",
+                    "fr": "Pour commencer un souvenir d’enfance. Une femme dit petite.",
+                    "de": "Leitet eine Kindheitserinnerung ein. Eine Frau sagt petite."
+                  }
+                },
+                {
+                  "id": "on-habitait",
+                  "answerExplanation": {
+                    "en": "On means “we” here: the family’s home.",
+                    "fr": "Ici, on veut dire « nous » : la maison de la famille.",
+                    "de": "On heißt hier „wir“: das Zuhause der Familie."
+                  }
+                },
+                {
+                  "id": "je-jouais-avec",
+                  "answerExplanation": {
+                    "en": "Avec introduces the person you played with.",
+                    "fr": "Avec présente la personne qui jouait avec toi.",
+                    "de": "Avec nennt die Person, mit der du gespielt hast."
+                  }
+                },
+                {
+                  "id": "jadorais",
+                  "answerExplanation": {
+                    "en": "Adorer is stronger than aimer.",
+                    "fr": "Adorer est plus fort qu’aimer.",
+                    "de": "Adorer ist stärker als aimer."
+                  }
+                },
+                {
+                  "id": "mon-plus-beau-souvenir",
+                  "answerExplanation": {
+                    "en": "Un souvenir is a memory; le plus beau is the one you like best.",
+                    "fr": "Un souvenir, c’est un moment du passé ; le plus beau est celui que tu préfères.",
+                    "de": "Un souvenir ist hier eine Erinnerung; le plus beau ist die schönste."
+                  }
+                },
+                {
+                  "id": "et-toi-petit",
+                  "answerExplanation": {
+                    "en": "Asks a friend about his childhood (tu).",
+                    "fr": "Pour interroger un ami sur son enfance (tu).",
+                    "de": "Fragt einen Freund nach seiner Kindheit (tu)."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "cabane",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une cabane.",
+                    "fr": "Nom féminin : une cabane.",
+                    "de": "Feminines Nomen: une cabane."
+                  }
+                },
+                {
+                  "id": "gouter",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un goûter.",
+                    "fr": "Nom masculin : un goûter.",
+                    "de": "Maskulines Nomen: un goûter."
+                  }
+                },
+                {
+                  "id": "betise",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une bêtise.",
+                    "fr": "Nom féminin : une bêtise.",
+                    "de": "Feminines Nomen: une bêtise."
+                  }
+                },
+                {
+                  "id": "doudou",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un doudou.",
+                    "fr": "Nom masculin : un doudou.",
+                    "de": "Maskulines Nomen: un doudou."
+                  }
+                },
+                {
+                  "id": "sage",
+                  "answerExplanation": {
+                    "en": "Adjective, the same for a boy and a girl.",
+                    "fr": "Adjectif, le même pour un garçon et une fille.",
+                    "de": "Adjektiv, gleich für Jungen und Mädchen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["cabane", "gouter", "betise", "doudou"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "quand-jetais-petit",
+              "context": { "roleId": "clara", "text": "Tu aimes les animaux ?" },
+              "roleId": "hugo",
+              "before": "Oui !",
+              "after": ", j’avais un chien et deux chats.",
+              "choiceExpressionIds": [
+                "on-habitait",
+                "quand-jetais-petit",
+                "jadorais",
+                "je-jouais-avec"
+              ],
+              "answerExplanation": {
+                "en": "Before the comma, Hugo says when: Quand j’étais petit.",
+                "fr": "Avant la virgule, Hugo dit quand : Quand j’étais petit.",
+                "de": "Vor dem Komma sagt Hugo, wann: Quand j’étais petit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "on-habitait",
+              "context": { "roleId": "clara", "text": "Ta maison était où ?" },
+              "roleId": "hugo",
+              "before": "",
+              "after": "à la campagne, près de Lyon.",
+              "choiceExpressionIds": ["je-jouais-avec", "jadorais", "on-habitait", "et-toi-petit"],
+              "answerExplanation": {
+                "en": "The question is about the place: On habitait + a place.",
+                "fr": "La question porte sur le lieu : On habitait + un lieu.",
+                "de": "Die Frage betrifft den Ort: On habitait + ein Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "je-jouais-avec",
+              "context": { "roleId": "hugo", "text": "Tu étais souvent seule ?" },
+              "roleId": "clara",
+              "before": "Non.",
+              "after": "mes cousins dans la cour.",
+              "choiceExpressionIds": [
+                "je-jouais-avec",
+                "on-habitait",
+                "et-toi-petit",
+                "quand-jetais-petit"
+              ],
+              "answerExplanation": {
+                "en": "Clara was not alone: she played with her cousins.",
+                "fr": "Clara n’était pas seule : elle jouait avec ses cousins.",
+                "de": "Clara war nicht allein: Sie spielte mit ihren Cousins."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "jadorais",
+              "context": { "roleId": "hugo", "text": "Tu aimais quels jeux ?" },
+              "roleId": "clara",
+              "before": "",
+              "after": "jouer à cache-cache.",
+              "choiceExpressionIds": [
+                "quand-jetais-petit",
+                "on-habitait",
+                "je-jouais-avec",
+                "jadorais"
+              ],
+              "answerExplanation": {
+                "en": "J’adorais can stand before a verb in the infinitive: jouer.",
+                "fr": "J’adorais peut se mettre devant un verbe à l’infinitif : jouer.",
+                "de": "J’adorais kann vor einem Verb im Infinitiv stehen: jouer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "mon-plus-beau-souvenir",
+              "context": { "roleId": "clara", "text": "Tu as un souvenir de vacances ?" },
+              "roleId": "hugo",
+              "before": "Oui !",
+              "after": "notre voyage en Italie.",
+              "choiceExpressionIds": [
+                "on-habitait",
+                "mon-plus-beau-souvenir",
+                "quand-jetais-petit",
+                "je-jouais-avec"
+              ],
+              "answerExplanation": {
+                "en": "Clara asks for a memory, and Hugo names it after c’est.",
+                "fr": "Clara demande un souvenir, et Hugo le nomme après c’est.",
+                "de": "Clara fragt nach einer Erinnerung, und Hugo nennt sie nach c’est."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "et-toi-petit",
+              "context": { "roleId": "hugo", "text": "Alors, tu étais timide ?" },
+              "roleId": "clara",
+              "before": "Oui, très timide.",
+              "after": "",
+              "choiceExpressionIds": ["jadorais", "je-jouais-avec", "et-toi-petit", "on-habitait"],
+              "answerExplanation": {
+                "en": "Clara answers, then asks the question back. The other expressions need something after them.",
+                "fr": "Clara répond, puis renvoie la question. Les autres expressions demandent une suite.",
+                "de": "Clara antwortet und fragt dann zurück. Die anderen Ausdrücke brauchen eine Fortsetzung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "quand-jetais-petit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Quand" },
+                { "tokenId": "t2", "text": "j’étais" },
+                { "tokenId": "t3", "text": "petit," },
+                { "tokenId": "t4", "text": "j’avais" },
+                { "tokenId": "t5", "text": "un vélo rouge." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the time, then a comma, then the memory.",
+                "fr": "D’abord le moment, puis une virgule, puis le souvenir.",
+                "de": "Zuerst die Zeit, dann ein Komma, dann die Erinnerung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "on-habitait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On" },
+                { "tokenId": "t2", "text": "habitait" },
+                { "tokenId": "t3", "text": "dans" },
+                { "tokenId": "t4", "text": "une ferme" },
+                { "tokenId": "t5", "text": "près de Dijon." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "On habitait comes first, then the home, then the area.",
+                "fr": "On habitait vient d’abord, puis la maison, puis la région.",
+                "de": "Zuerst On habitait, dann das Zuhause, dann die Gegend."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "je-jouais-avec",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "jouais" },
+                { "tokenId": "t3", "text": "avec" },
+                { "tokenId": "t4", "text": "mon frère" },
+                { "tokenId": "t5", "text": "dans la rue." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Je jouais avec + the person, then the place, which ends the sentence.",
+                "fr": "Je jouais avec + la personne, puis le lieu, qui termine la phrase.",
+                "de": "Je jouais avec + die Person, dann der Ort, der den Satz beendet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "jadorais",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’adorais" },
+                { "tokenId": "t2", "text": "regarder" },
+                { "tokenId": "t3", "text": "les dessins animés" },
+                { "tokenId": "t4", "text": "le dimanche." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "J’adorais + infinitive + what you watched, then the day.",
+                "fr": "J’adorais + infinitif + ce que tu regardais, puis le jour.",
+                "de": "J’adorais + Infinitiv + was du geschaut hast, dann der Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "mon-plus-beau-souvenir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mon" },
+                { "tokenId": "t2", "text": "plus beau" },
+                { "tokenId": "t3", "text": "souvenir," },
+                { "tokenId": "t4", "text": "c’est" },
+                { "tokenId": "t5", "text": "Noël" },
+                { "tokenId": "t6", "text": "chez mes grands-parents." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Plus beau stands before souvenir; c’est introduces the memory.",
+                "fr": "Plus beau se place devant souvenir ; c’est présente le souvenir.",
+                "de": "Plus beau steht vor souvenir; c’est führt die Erinnerung ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "et-toi-petit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et toi," },
+                { "tokenId": "t2", "text": "tu" },
+                { "tokenId": "t3", "text": "étais" },
+                { "tokenId": "t4", "text": "comment," },
+                { "tokenId": "t5", "text": "petit" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In this informal question, comment follows the verb and petit comes last.",
+                "fr": "Dans cette question familière, comment suit le verbe et petit vient à la fin.",
+                "de": "In dieser informellen Frage folgt comment auf das Verb, und petit steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "quand-jetais-petit",
+              "context": { "roleId": "clara", "text": "C’est toi, sur la photo ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "On habitait à Marseille." },
+                {
+                  "optionId": "o2",
+                  "text": "Oui. Quand j’étais petit, j’avais les cheveux longs."
+                },
+                { "optionId": "o3", "text": "J’adorais le chocolat." },
+                { "optionId": "o4", "text": "Je jouais avec ma cousine." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Hugo says yes and explains how he looked when he was little.",
+                "fr": "Hugo dit oui et explique comment il était, petit.",
+                "de": "Hugo sagt ja und erklärt, wie er als Kind aussah."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "on-habitait",
+              "context": { "roleId": "hugo", "text": "Où est-ce que tu habitais, enfant ?" },
+              "roleId": "clara",
+              "options": [
+                { "optionId": "o1", "text": "Je jouais avec mes voisines." },
+                { "optionId": "o2", "text": "J’adorais les histoires de ma grand-mère." },
+                { "optionId": "o3", "text": "J’étais plutôt sage." },
+                { "optionId": "o4", "text": "On habitait à Bordeaux, près de la gare." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Où asks for a place: On habitait à Bordeaux.",
+                "fr": "Où demande un lieu : On habitait à Bordeaux.",
+                "de": "Où fragt nach einem Ort: On habitait à Bordeaux."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "je-jouais-avec",
+              "context": { "roleId": "clara", "text": "Tu jouais avec qui, à l’école ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Je jouais avec mon copain Karim." },
+                { "optionId": "o2", "text": "On habitait près de l’école." },
+                { "optionId": "o3", "text": "Mon plus beau souvenir, c’est la mer." },
+                { "optionId": "o4", "text": "J’adorais les dessins animés." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Avec qui asks for a person: Karim.",
+                "fr": "Avec qui demande une personne : Karim.",
+                "de": "Avec qui fragt nach einer Person: Karim."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "jadorais",
+              "context": { "roleId": "hugo", "text": "Qu’est-ce que tu aimais manger, petite ?" },
+              "roleId": "clara",
+              "options": [
+                { "optionId": "o1", "text": "Je jouais avec ma poupée." },
+                { "optionId": "o2", "text": "On habitait au deuxième étage." },
+                { "optionId": "o3", "text": "J’adorais les crêpes au chocolat." },
+                { "optionId": "o4", "text": "J’avais deux frères." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The question is about food, and crêpes are food.",
+                "fr": "La question porte sur la nourriture, et les crêpes se mangent.",
+                "de": "Die Frage betrifft das Essen, und Crêpes kann man essen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "mon-plus-beau-souvenir",
+              "context": {
+                "roleId": "clara",
+                "text": "C’est quoi, ton plus beau souvenir d’enfance ?"
+              },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "On habitait en Belgique." },
+                { "optionId": "o2", "text": "Mon plus beau souvenir, c’est mon premier vélo." },
+                { "optionId": "o3", "text": "J’étais sage à l’école." },
+                { "optionId": "o4", "text": "Et toi, tu habitais où ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ton plus beau souvenir becomes mon plus beau souvenir in the answer.",
+                "fr": "Ton plus beau souvenir devient mon plus beau souvenir dans la réponse.",
+                "de": "Ton plus beau souvenir wird in der Antwort zu mon plus beau souvenir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "et-toi-petit",
+              "context": { "roleId": "hugo", "text": "Tu étais une enfant sage, toi ?" },
+              "roleId": "clara",
+              "options": [
+                { "optionId": "o1", "text": "Avec ma cousine Julie." },
+                { "optionId": "o2", "text": "Au bord de la mer." },
+                { "optionId": "o3", "text": "Tous les dimanches." },
+                { "optionId": "o4", "text": "Oui, très sage. Et toi, tu étais comment, petit ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Clara answers yes, then asks Hugo the same kind of question.",
+                "fr": "Clara répond oui, puis pose le même genre de question à Hugo.",
+                "de": "Clara antwortet mit Ja und stellt Hugo dann eine ähnliche Frage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-cabane",
+              "wordId": "cabane",
+              "prompt": { "en": "den, hut (cab…)", "de": "Hütte (cab…)" },
+              "accepted": { "answers": ["une cabane", "la cabane"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une cabane.",
+                "fr": "Nom féminin : une cabane.",
+                "de": "Feminines Nomen: une cabane."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gouter",
+              "wordId": "gouter",
+              "prompt": { "en": "afternoon snack (g…)", "de": "Nachmittagssnack (g…)" },
+              "accepted": { "answers": ["un goûter", "le goûter", "un gouter", "le gouter"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un goûter. The spelling gouter also exists.",
+                "fr": "Nom masculin : un goûter. L’orthographe gouter existe aussi.",
+                "de": "Maskulines Nomen: un goûter. Die Schreibung gouter gibt es auch."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-betise",
+              "wordId": "betise",
+              "prompt": {
+                "en": "silly thing a child does (bê…)",
+                "de": "Dummheit, die ein Kind macht (bê…)"
+              },
+              "accepted": { "answers": ["une bêtise", "la bêtise"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une bêtise, with an accent circonflexe on the first e.",
+                "fr": "Nom féminin : une bêtise, avec un accent circonflexe sur le premier e.",
+                "de": "Feminines Nomen: une bêtise, mit Accent circonflexe auf dem ersten e."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-doudou",
+              "wordId": "doudou",
+              "prompt": {
+                "en": "cuddly toy, comforter (d…)",
+                "de": "Kuscheltier, Schmusetuch (d…)"
+              },
+              "accepted": { "answers": ["un doudou", "le doudou"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un doudou.",
+                "fr": "Nom masculin : un doudou.",
+                "de": "Maskulines Nomen: un doudou."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sage",
+              "wordId": "sage",
+              "prompt": { "en": "well-behaved (sa…)", "de": "brav (sa…)" },
+              "accepted": { "answers": ["sage"] },
+              "answerExplanation": {
+                "en": "Adjective: sage, for a boy or a girl.",
+                "fr": "Adjectif : sage, pour un garçon ou une fille.",
+                "de": "Adjektiv: sage, für Jungen und Mädchen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "quand-jetais-petit",
+              "context": { "roleId": "clara", "text": "Tu avais un animal, Hugo ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Quand" },
+                { "tokenId": "t2", "text": "j’étais" },
+                { "tokenId": "t3", "text": "petit," },
+                { "tokenId": "t4", "text": "j’avais" },
+                { "tokenId": "t5", "text": "un lapin blanc." },
+                { "tokenId": "t6", "text": "petite," },
+                { "tokenId": "t7", "text": "j’ai" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Hugo is a man, so petit; the memory is in the imperfect: j’avais.",
+                "fr": "Hugo est un homme, donc petit ; le souvenir est à l’imparfait : j’avais.",
+                "de": "Hugo ist ein Mann, also petit; die Erinnerung steht im Imparfait: j’avais."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "on-habitait",
+              "context": { "roleId": "hugo", "text": "Vous habitiez où, avec tes parents ?" },
+              "roleId": "clara",
+              "tokens": [
+                { "tokenId": "t1", "text": "On" },
+                { "tokenId": "t2", "text": "habitait" },
+                { "tokenId": "t3", "text": "dans un village de montagne." },
+                { "tokenId": "t5", "text": "habitions" },
+                { "tokenId": "t6", "text": "habitaient" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "On means “we” here, but its verb ends in -ait, as with il or elle.",
+                "fr": "On veut dire « nous » ici, mais son verbe finit en -ait, comme avec il ou elle.",
+                "de": "On heißt hier „wir“, aber das Verb endet auf -ait, wie bei il oder elle."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "je-jouais-avec",
+              "context": { "roleId": "clara", "text": "Avec qui est-ce que tu jouais ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "jouais" },
+                { "tokenId": "t3", "text": "avec" },
+                { "tokenId": "t4", "text": "les enfants du quartier." },
+                { "tokenId": "t6", "text": "jouait" },
+                { "tokenId": "t7", "text": "à" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With je the verb ends in -ais; avec introduces the people, à a game.",
+                "fr": "Avec je, le verbe finit en -ais ; avec présente les personnes, à présente un jeu.",
+                "de": "Bei je endet das Verb auf -ais; avec steht vor Personen, à vor einem Spiel."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "et-toi-petit",
+              "context": { "roleId": "hugo", "text": "Tu étais timide, à l’école ?" },
+              "roleId": "clara",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, très ! Et toi," },
+                { "tokenId": "t2", "text": "tu" },
+                { "tokenId": "t3", "text": "étais comment, petit ?" },
+                { "tokenId": "t5", "text": "était comment, petit ?" },
+                { "tokenId": "t6", "text": "étais comment, petite ?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "With tu the verb is étais; Clara is talking to Hugo, so petit.",
+                "fr": "Avec tu, le verbe est étais ; Clara parle à Hugo, donc petit.",
+                "de": "Bei tu heißt das Verb étais; Clara spricht mit Hugo, also petit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "hugo",
+                  "before": "Tu as grandi ici, Clara ?",
+                  "translation": {
+                    "en": "Did you grow up here, Clara?",
+                    "de": "Bist du hier aufgewachsen, Clara?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "clara",
+                  "before": "Non.",
+                  "translation": {
+                    "en": "No. We lived in Toulouse, in a small flat.",
+                    "de": "Nein. Wir wohnten in Toulouse, in einer kleinen Wohnung."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "on-habitait",
+                    "accepted": {
+                      "answers": ["On habitait", "Nous habitions", "On vivait", "Nous vivions"]
+                    },
+                    "answerExplanation": {
+                      "en": "She says where the family lived: On habitait + a place.",
+                      "fr": "Elle dit où la famille habitait : On habitait + un lieu.",
+                      "de": "Sie sagt, wo die Familie wohnte: On habitait + ein Ort."
+                    }
+                  },
+                  "after": "à Toulouse, dans un petit appartement."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "hugo",
+                  "before": "Tu avais des frères et sœurs ?",
+                  "translation": {
+                    "en": "Did you have any brothers or sisters?",
+                    "de": "Hattest du Geschwister?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "clara",
+                  "before": "Oui, une sœur.",
+                  "translation": {
+                    "en": "Yes, a sister. I used to play with her every day.",
+                    "de": "Ja, eine Schwester. Ich spielte jeden Tag mit ihr."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-jouais-avec",
+                    "accepted": { "answers": ["Je jouais avec"] },
+                    "answerExplanation": {
+                      "en": "A habit in the past: Je jouais avec + the person.",
+                      "fr": "Une habitude du passé : Je jouais avec + la personne.",
+                      "de": "Eine Gewohnheit in der Vergangenheit: Je jouais avec + die Person."
+                    }
+                  },
+                  "after": "elle tous les jours."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "hugo",
+                  "before": "Et le week-end, vous faisiez quoi ?",
+                  "translation": {
+                    "en": "And what did you do at weekends?",
+                    "de": "Und was habt ihr am Wochenende gemacht?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "clara",
+                  "before": "On allait au parc.",
+                  "translation": {
+                    "en": "We used to go to the park. I loved the swings!",
+                    "de": "Wir gingen in den Park. Ich liebte die Schaukeln!"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "jadorais",
+                    "accepted": { "answers": ["J’adorais", "J’aimais beaucoup", "J’aimais"] },
+                    "answerExplanation": {
+                      "en": "She says what she loved: J’adorais + the thing.",
+                      "fr": "Elle dit ce qu’elle aimait beaucoup : J’adorais + la chose.",
+                      "de": "Sie sagt, was sie sehr mochte: J’adorais + die Sache."
+                    }
+                  },
+                  "after": "les balançoires !"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "hugo",
+                  "before": "Quelle chance !",
+                  "translation": { "en": "Lucky you!", "de": "Was für ein Glück!" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "clara",
+                  "before": "Oui, c’était super.",
+                  "translation": {
+                    "en": "Yes, it was great. And you, what were you like as a child?",
+                    "de": "Ja, es war toll. Und du, wie warst du als Kind?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "et-toi-petit",
+                    "accepted": {
+                      "answers": [
+                        "Et toi, tu étais comment, petit",
+                        "Et toi, tu étais comment petit",
+                        "Et toi, comment tu étais, petit",
+                        "Et toi, comment étais-tu, petit",
+                        "Et toi, comment étais-tu petit",
+                        "Et toi, comment est-ce que tu étais, petit",
+                        "Et toi, tu étais comment quand tu étais petit",
+                        "Et toi, comment étais-tu quand tu étais petit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks Hugo the question back: Et toi, tu étais comment, petit ?",
+                      "fr": "Elle renvoie la question à Hugo : Et toi, tu étais comment, petit ?",
+                      "de": "Sie gibt die Frage an Hugo zurück: Et toi, tu étais comment, petit ?"
+                    }
+                  },
+                  "after": "? (petit)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "hugo",
+                  "before": "Pas très sage !",
+                  "translation": {
+                    "en": "Not very well-behaved! When I was little, I did a lot of silly things.",
+                    "de": "Nicht sehr brav! Als ich klein war, habe ich viele Dummheiten gemacht."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "quand-jetais-petit",
+                    "accepted": {
+                      "answers": [
+                        "Quand j’étais petit",
+                        "Lorsque j’étais petit",
+                        "Quand j’étais enfant",
+                        "Lorsque j’étais enfant"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Hugo sets the time of the memory; he is a man, so petit.",
+                      "fr": "Hugo situe le souvenir dans le temps ; c’est un homme, donc petit.",
+                      "de": "Hugo gibt die Zeit der Erinnerung an; er ist ein Mann, also petit."
+                    }
+                  },
+                  "after": ", je faisais beaucoup de bêtises."
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "clara",
+                  "before": "C’est vrai ? Raconte-moi un souvenir !",
+                  "translation": {
+                    "en": "Really? Tell me a memory!",
+                    "de": "Wirklich? Erzähl mir eine Erinnerung!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "hugo",
+                  "before": "D’accord.",
+                  "translation": {
+                    "en": "All right. My best memory is my den in the garden.",
+                    "de": "Einverstanden. Meine schönste Erinnerung ist meine Hütte im Garten."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "mon-plus-beau-souvenir",
+                    "accepted": {
+                      "answers": [
+                        "Mon plus beau souvenir, c’est",
+                        "Mon meilleur souvenir, c’est",
+                        "Mon plus beau souvenir est",
+                        "Mon meilleur souvenir est",
+                        "Mon plus beau souvenir c’est",
+                        "Mon meilleur souvenir c’est"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He names his favourite memory: Mon plus beau souvenir, c’est …",
+                      "fr": "Il nomme son souvenir préféré : Mon plus beau souvenir, c’est …",
+                      "de": "Er nennt seine liebste Erinnerung: Mon plus beau souvenir, c’est …"
+                    }
+                  },
+                  "after": "ma cabane dans le jardin."
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "clara",
+                  "before": "Une cabane ? C’est génial !",
+                  "translation": {
+                    "en": "A den? That’s brilliant!",
+                    "de": "Eine Hütte? Das ist ja toll!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

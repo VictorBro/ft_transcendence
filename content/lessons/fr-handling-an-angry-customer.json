@@ -1,0 +1,1493 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-handling-an-angry-customer",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "« C’est inadmissible ! » : calmer un client mécontent",
+  "objective": {
+    "en": "Defuse an unhappy customer’s anger, take charge of the problem and offer a solution or a goodwill gesture.",
+    "fr": "Désamorcer la colère d’un client mécontent, prendre son problème en charge et proposer une solution ou un geste commercial.",
+    "de": "Die Wut eines unzufriedenen Kunden entschärfen, sich des Problems annehmen und eine Lösung oder Kulanz anbieten."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:53:01.240Z",
+    "inputHashes": {
+      "outline": "941256fe2d5419e372fdaef9a5d83b57f1bd057373fdcda1b0e09be529ef82cd",
+      "brief": "488c345899f9bc12862faff1aede0a676e53cddaa56636023602bd66039fac08"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["defaillance", "negligence", "desagrement", "dedommagement"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "je-comprends",
+                "en-droit",
+                "je-men-charge",
+                "voici-ce-que",
+                "a-titre-de",
+                "vous-conviendrait"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "cliente",
+                  "text": "C’est inadmissible ! J’ai attendu mon lave-linge toute la journée et personne n’est venu !",
+                  "translation": {
+                    "en": "This is unacceptable! I waited all day for my washing machine and nobody came!",
+                    "de": "Das ist unerhört! Ich habe den ganzen Tag auf meine Waschmaschine gewartet und niemand ist gekommen!"
+                  },
+                  "note": {
+                    "en": "C’est inadmissible ! expresses strong but still correct indignation.",
+                    "fr": "C’est inadmissible ! exprime une indignation forte, mais encore correcte.",
+                    "de": "C’est inadmissible ! drückt starke, aber noch korrekte Empörung aus."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "responsable",
+                  "text": "Je comprends tout à fait votre agacement, madame. Racontez-moi ce qui s’est passé.",
+                  "translation": {
+                    "en": "I completely understand your annoyance, madam. Tell me what happened.",
+                    "de": "Ich verstehe Ihre Verärgerung vollkommen. Erzählen Sie mir, was passiert ist."
+                  },
+                  "note": {
+                    "en": "He acknowledges the emotion first, then lets her speak.",
+                    "fr": "Il reconnaît d’abord l’émotion, puis il la laisse parler.",
+                    "de": "Er erkennt zuerst das Gefühl an und lässt sie dann reden."
+                  },
+                  "expressionIds": ["je-comprends"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "cliente",
+                  "text": "La livraison était prévue hier entre huit heures et midi. J’avais même posé une journée de congé !",
+                  "translation": {
+                    "en": "The delivery was due yesterday between eight and noon. I had even taken a day off!",
+                    "de": "Die Lieferung war für gestern zwischen acht und zwölf Uhr geplant. Ich hatte mir sogar einen Tag freigenommen!"
+                  },
+                  "note": {
+                    "en": "Poser une journée de congé: to put in for a day off.",
+                    "fr": "Poser une journée de congé : demander un jour de congé à son employeur.",
+                    "de": "Poser une journée de congé: einen Tag Urlaub nehmen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "responsable",
+                  "text": "Vous êtes en droit d’attendre un service fiable, et nous n’avons pas été à la hauteur.",
+                  "translation": {
+                    "en": "You are entitled to expect a reliable service, and we fell short.",
+                    "de": "Sie dürfen zu Recht einen zuverlässigen Service erwarten, und wir sind dem nicht gerecht geworden."
+                  },
+                  "note": {
+                    "en": "Ne pas être à la hauteur: he admits the fault without making excuses.",
+                    "fr": "Ne pas être à la hauteur : il admet la faute sans se chercher d’excuses.",
+                    "de": "Ne pas être à la hauteur: Er gibt den Fehler zu, ohne Ausreden zu suchen."
+                  },
+                  "expressionIds": ["en-droit"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "cliente",
+                  "text": "Et au téléphone, on m’a raccroché au nez. C’est de la négligence !",
+                  "translation": {
+                    "en": "And on the phone, someone hung up on me. That’s sheer carelessness!",
+                    "de": "Und am Telefon hat man einfach aufgelegt. Das ist Nachlässigkeit!"
+                  },
+                  "note": {
+                    "en": "Raccrocher au nez de quelqu’un: to hang up on somebody.",
+                    "fr": "Raccrocher au nez de quelqu’un : mettre fin à l’appel brutalement.",
+                    "de": "Raccrocher au nez de quelqu’un: mitten im Gespräch einfach auflegen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "responsable",
+                  "text": "Je suis navré de ce désagrément. Une défaillance informatique a effacé votre commande du planning.",
+                  "translation": {
+                    "en": "I am very sorry for this inconvenience. A computer failure wiped your order from the schedule.",
+                    "de": "Diese Unannehmlichkeit tut mir sehr leid. Ein Computerausfall hat Ihre Bestellung aus dem Plan gelöscht."
+                  },
+                  "note": {
+                    "en": "He apologises first and explains briefly afterwards.",
+                    "fr": "Il s’excuse d’abord et explique brièvement ensuite.",
+                    "de": "Er entschuldigt sich zuerst und erklärt dann kurz."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "cliente",
+                  "text": "Ce n’est pas mon problème. Qui va enfin s’occuper de mon dossier ?",
+                  "translation": {
+                    "en": "That’s not my problem. Who is finally going to deal with my case?",
+                    "de": "Das ist nicht mein Problem. Wer kümmert sich endlich um meinen Fall?"
+                  },
+                  "note": {
+                    "en": "Enfin shows her impatience here.",
+                    "fr": "Enfin marque ici son impatience.",
+                    "de": "Enfin zeigt hier ihre Ungeduld."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "responsable",
+                  "text": "Je m’en charge personnellement. Voici ce que je peux vous proposer : une livraison demain matin, avant neuf heures.",
+                  "translation": {
+                    "en": "I’ll take care of it personally. Here is what I can offer you: delivery tomorrow morning, before nine.",
+                    "de": "Ich kümmere mich persönlich darum. Folgendes kann ich Ihnen anbieten: eine Lieferung morgen früh, vor neun Uhr."
+                  },
+                  "note": {
+                    "en": "He takes responsibility, then makes a precise offer.",
+                    "fr": "Il prend la responsabilité, puis fait une offre précise.",
+                    "de": "Er übernimmt die Verantwortung und macht dann ein genaues Angebot."
+                  },
+                  "expressionIds": ["je-men-charge", "voici-ce-que"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "cliente",
+                  "text": "C’est la moindre des choses. Et ma journée de congé perdue ?",
+                  "translation": {
+                    "en": "That’s the least you can do. And what about my wasted day off?",
+                    "de": "Das ist ja wohl das Mindeste. Und mein verlorener Urlaubstag?"
+                  },
+                  "note": {
+                    "en": "C’est la moindre des choses: here, she finds the offer normal but not sufficient.",
+                    "fr": "C’est la moindre des choses : ici, elle trouve l’offre normale, mais insuffisante.",
+                    "de": "C’est la moindre des choses: Hier findet sie das Angebot normal, aber nicht ausreichend."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "responsable",
+                  "text": "À titre de geste commercial, nous vous remboursons les frais de livraison. Est-ce que cette solution vous conviendrait ?",
+                  "translation": {
+                    "en": "As a goodwill gesture, we will refund your delivery costs. Would this solution suit you?",
+                    "de": "Aus Kulanz erstatten wir Ihnen die Lieferkosten. Wäre diese Lösung für Sie in Ordnung?"
+                  },
+                  "note": {
+                    "en": "He adds a gesture, then asks for her agreement in the conditional.",
+                    "fr": "Il ajoute un geste, puis demande son accord au conditionnel.",
+                    "de": "Er kommt ihr entgegen und fragt dann im Konditional nach ihrem Einverständnis."
+                  },
+                  "expressionIds": ["a-titre-de", "vous-conviendrait"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "cliente",
+                  "text": "Bon, d’accord. Mais je veux une confirmation écrite.",
+                  "translation": {
+                    "en": "All right, then. But I want written confirmation.",
+                    "de": "Na gut, einverstanden. Aber ich will eine schriftliche Bestätigung."
+                  },
+                  "note": {
+                    "en": "Bon, d’accord shows that her anger is subsiding.",
+                    "fr": "Bon, d’accord montre que sa colère retombe.",
+                    "de": "Bon, d’accord zeigt, dass ihre Wut nachlässt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "responsable",
+                  "text": "Bien sûr. Vous la recevrez par mail dans l’heure, avec mon numéro direct.",
+                  "translation": {
+                    "en": "Of course. You will receive it by email within the hour, with my direct number.",
+                    "de": "Natürlich. Sie erhalten sie innerhalb der nächsten Stunde per E-Mail, mit meiner Durchwahl."
+                  },
+                  "note": {
+                    "en": "Dans l’heure means within the next hour. A precise commitment reassures.",
+                    "fr": "Dans l’heure signifie en moins d’une heure. Un engagement précis rassure.",
+                    "de": "Dans l’heure bedeutet innerhalb einer Stunde. Eine genaue Zusage beruhigt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-comprends",
+                  "answerExplanation": {
+                    "en": "Agacement is annoyance; tout à fait means completely.",
+                    "fr": "L’agacement est une forme d’irritation ; tout à fait signifie complètement.",
+                    "de": "Agacement ist Verärgerung; tout à fait heißt vollkommen."
+                  }
+                },
+                {
+                  "id": "en-droit",
+                  "answerExplanation": {
+                    "en": "Être en droit de + infinitive: to be entitled to do something.",
+                    "fr": "Être en droit de + infinitif : avoir une raison légitime de faire quelque chose.",
+                    "de": "Être en droit de + Infinitiv: etwas zu Recht tun dürfen."
+                  }
+                },
+                {
+                  "id": "je-men-charge",
+                  "answerExplanation": {
+                    "en": "Se charger de quelque chose: to take care of something.",
+                    "fr": "Se charger de quelque chose : en prendre la responsabilité.",
+                    "de": "Se charger de quelque chose: sich um etwas kümmern."
+                  }
+                },
+                {
+                  "id": "voici-ce-que",
+                  "answerExplanation": {
+                    "en": "Voici ce que announces what follows: the offer.",
+                    "fr": "Voici ce que annonce ce qui suit : l’offre.",
+                    "de": "Voici ce que kündigt an, was folgt: das Angebot."
+                  }
+                },
+                {
+                  "id": "a-titre-de",
+                  "answerExplanation": {
+                    "en": "À titre de means by way of; un geste commercial is a goodwill gesture.",
+                    "fr": "À titre de signifie en tant que ; un geste commercial est un avantage accordé au client.",
+                    "de": "À titre de heißt als; un geste commercial ist ein Entgegenkommen aus Kulanz."
+                  }
+                },
+                {
+                  "id": "vous-conviendrait",
+                  "answerExplanation": {
+                    "en": "Convenir à quelqu’un: to suit somebody, here in the conditional.",
+                    "fr": "Convenir à quelqu’un : être acceptable pour lui, ici au conditionnel.",
+                    "de": "Convenir à quelqu’un: jemandem passen, hier im Konditional."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "defaillance",
+                  "answerExplanation": {
+                    "en": "Une défaillance: a system or a device stops working properly.",
+                    "fr": "Une défaillance : un système ou un appareil ne fonctionne plus correctement.",
+                    "de": "Une défaillance: Ein System oder Gerät funktioniert nicht mehr richtig."
+                  }
+                },
+                {
+                  "id": "negligence",
+                  "answerExplanation": {
+                    "en": "Une négligence: somebody did not take enough care.",
+                    "fr": "Une négligence : quelqu’un a manqué de soin.",
+                    "de": "Une négligence: Jemand war nicht sorgfältig genug."
+                  }
+                },
+                {
+                  "id": "desagrement",
+                  "answerExplanation": {
+                    "en": "Un désagrément: the trouble the customer suffers.",
+                    "fr": "Un désagrément : la gêne que subit le client.",
+                    "de": "Un désagrément: der Ärger, den der Kunde hat."
+                  }
+                },
+                {
+                  "id": "dedommagement",
+                  "answerExplanation": {
+                    "en": "Un dédommagement makes up for a loss; the word contains dommage.",
+                    "fr": "Un dédommagement compense une perte ; le mot contient dommage.",
+                    "de": "Un dédommagement gleicht einen Verlust aus; im Wort steckt dommage."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["defaillance", "negligence", "desagrement", "dedommagement"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "je-comprends",
+              "context": {
+                "roleId": "cliente",
+                "text": "C’est la troisième fois que je reviens pour le même problème !"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "C’est effectivement une fois de trop.",
+              "choiceExpressionIds": [
+                "voici-ce-que",
+                "je-comprends",
+                "vous-conviendrait",
+                "a-titre-de"
+              ],
+              "answerExplanation": {
+                "en": "He first acknowledges her anger; no solution has been mentioned yet.",
+                "fr": "Il reconnaît d’abord sa colère ; aucune solution n’a encore été évoquée.",
+                "de": "Er erkennt zuerst ihren Ärger an; von einer Lösung war noch keine Rede."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "en-droit",
+              "context": {
+                "roleId": "cliente",
+                "text": "À ce prix-là, votre appareil tombe en panne au bout d’une semaine !"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "une qualité irréprochable, madame.",
+              "choiceExpressionIds": ["en-droit", "voici-ce-que", "je-comprends", "a-titre-de"],
+              "answerExplanation": {
+                "en": "Attendre takes a direct object: attendre une qualité irréprochable.",
+                "fr": "Attendre prend un complément direct : attendre une qualité irréprochable.",
+                "de": "Attendre steht mit direktem Objekt: attendre une qualité irréprochable."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "je-men-charge",
+              "context": {
+                "roleId": "cliente",
+                "text": "Et qui va suivre mon dossier, cette fois ?"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": "Vous aurez ma réponse avant ce soir.",
+              "choiceExpressionIds": [
+                "vous-conviendrait",
+                "en-droit",
+                "voici-ce-que",
+                "je-men-charge"
+              ],
+              "answerExplanation": {
+                "en": "She asks who: he answers that he is taking charge himself.",
+                "fr": "Elle demande qui : il répond qu’il s’en occupe lui-même.",
+                "de": "Sie fragt, wer: Er antwortet, dass er sich selbst darum kümmert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "voici-ce-que",
+              "context": {
+                "roleId": "cliente",
+                "text": "Alors, qu’est-ce que vous comptez faire pour moi ?"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": ": un échange aujourd’hui même ou un remboursement intégral.",
+              "choiceExpressionIds": [
+                "je-men-charge",
+                "vous-conviendrait",
+                "voici-ce-que",
+                "je-comprends"
+              ],
+              "answerExplanation": {
+                "en": "The colon introduces the offers that voici ce que announces.",
+                "fr": "Les deux-points introduisent les offres annoncées par voici ce que.",
+                "de": "Der Doppelpunkt leitet die Angebote ein, die voici ce que ankündigt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "a-titre-de",
+              "context": {
+                "roleId": "cliente",
+                "text": "Vous me remplacez l’appareil, très bien. Mais j’ai perdu deux matinées !"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": ", nous prolongeons votre garantie d’un an.",
+              "choiceExpressionIds": [
+                "en-droit",
+                "a-titre-de",
+                "je-men-charge",
+                "vous-conviendrait"
+              ],
+              "answerExplanation": {
+                "en": "The longer guarantee is an extra: a goodwill gesture.",
+                "fr": "La garantie prolongée est un avantage en plus : un geste commercial.",
+                "de": "Die verlängerte Garantie ist ein zusätzliches Entgegenkommen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "vous-conviendrait",
+              "context": {
+                "roleId": "cliente",
+                "text": "Je ne veux surtout pas rester sans réfrigérateur ce week-end."
+              },
+              "roleId": "responsable",
+              "before": "Nous pouvons vous en prêter un jusqu’à lundi.",
+              "after": "",
+              "choiceExpressionIds": [
+                "a-titre-de",
+                "voici-ce-que",
+                "en-droit",
+                "vous-conviendrait"
+              ],
+              "answerExplanation": {
+                "en": "The offer has been made; he now asks whether it suits her. The other choices are unfinished sentences.",
+                "fr": "L’offre est faite ; il demande maintenant si elle convient. Les autres choix sont des phrases inachevées.",
+                "de": "Das Angebot ist gemacht; nun fragt er, ob es ihr passt. Die anderen Möglichkeiten sind unvollständige Sätze."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "je-comprends",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "comprends" },
+                { "tokenId": "t3", "text": "tout à fait" },
+                { "tokenId": "t4", "text": "votre agacement" },
+                { "tokenId": "t5", "text": "après" },
+                { "tokenId": "t6", "text": "une telle attente." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Tout à fait follows the verb it strengthens.",
+                "fr": "Tout à fait suit le verbe qu’il renforce.",
+                "de": "Tout à fait steht nach dem Verb, das es verstärkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "en-droit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "êtes" },
+                { "tokenId": "t3", "text": "en droit" },
+                { "tokenId": "t4", "text": "d’attendre" },
+                { "tokenId": "t5", "text": "une réponse" },
+                { "tokenId": "t6", "text": "rapide." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Être en droit de is followed by the infinitive, then its object.",
+                "fr": "Être en droit de est suivi de l’infinitif, puis de son complément.",
+                "de": "Auf être en droit de folgt der Infinitiv, dann sein Objekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "je-men-charge",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ne vous inquiétez pas," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "m’en" },
+                { "tokenId": "t4", "text": "charge" },
+                { "tokenId": "t5", "text": "personnellement." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The pronouns m’en stand before the verb, the adverb after it.",
+                "fr": "Les pronoms m’en se placent avant le verbe, l’adverbe après.",
+                "de": "Die Pronomen m’en stehen vor dem Verb, das Adverb danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "voici-ce-que",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Voici" },
+                { "tokenId": "t2", "text": "ce que" },
+                { "tokenId": "t3", "text": "je" },
+                { "tokenId": "t4", "text": "peux" },
+                { "tokenId": "t5", "text": "vous" },
+                { "tokenId": "t6", "text": "proposer" },
+                { "tokenId": "t7", "text": "pour ce soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Vous stands just before the infinitive proposer.",
+                "fr": "Vous se place juste avant l’infinitif proposer.",
+                "de": "Vous steht direkt vor dem Infinitiv proposer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "a-titre-de",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À titre de" },
+                { "tokenId": "t2", "text": "geste" },
+                { "tokenId": "t3", "text": "commercial," },
+                { "tokenId": "t4", "text": "nous" },
+                { "tokenId": "t5", "text": "vous" },
+                { "tokenId": "t6", "text": "offrons" },
+                { "tokenId": "t7", "text": "un bon d’achat." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The opening phrase ends with a comma; then come the subject, vous and the verb.",
+                "fr": "La formule d’ouverture se termine par une virgule ; viennent ensuite le sujet, vous et le verbe.",
+                "de": "Die einleitende Formel endet mit einem Komma; dann folgen Subjekt, vous und Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "vous-conviendrait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Est-ce que" },
+                { "tokenId": "t2", "text": "cette" },
+                { "tokenId": "t3", "text": "solution" },
+                { "tokenId": "t4", "text": "vous" },
+                { "tokenId": "t5", "text": "conviendrait" },
+                { "tokenId": "t6", "text": "mieux ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After est-ce que, the subject comes before the verb; vous is the object of convenir.",
+                "fr": "Après est-ce que, le sujet précède le verbe ; vous est le complément de convenir.",
+                "de": "Nach est-ce que steht das Subjekt vor dem Verb; vous ist das Objekt von convenir."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that calms the customer.",
+            "fr": "Écoute, puis choisis la réponse qui apaise la cliente.",
+            "de": "Hör zu und wähle dann die Antwort, die die Kundin beruhigt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "je-comprends",
+              "context": {
+                "roleId": "cliente",
+                "text": "J’ai passé une heure au téléphone pour rien, j’en ai assez !"
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Calmez-vous, une heure, ce n’est rien." },
+                { "optionId": "o2", "text": "Je suis ravi que tout se soit bien passé." },
+                {
+                  "optionId": "o3",
+                  "text": "Je comprends tout à fait votre agacement, je vais vous aider."
+                },
+                { "optionId": "o4", "text": "C’est votre faute, il fallait envoyer un mail." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He acknowledges her feelings. The other replies play down the problem, miss the point or blame her.",
+                "fr": "Il reconnaît son émotion. Les autres réponses minimisent le problème, sont hors sujet ou l’accusent.",
+                "de": "Er erkennt ihr Gefühl an. Die anderen Antworten spielen das Problem herunter, gehen daran vorbei oder geben ihr die Schuld."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that calms the customer.",
+            "fr": "Écoute, puis choisis la réponse qui apaise la cliente.",
+            "de": "Hör zu und wähle dann die Antwort, die die Kundin beruhigt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "en-droit",
+              "context": {
+                "roleId": "cliente",
+                "text": "Un canapé neuf livré avec une déchirure, vous trouvez ça normal ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Non, vous êtes en droit d’attendre un produit impeccable."
+                },
+                { "optionId": "o2", "text": "Oui, cela arrive tous les jours, il faut s’y faire." },
+                { "optionId": "o3", "text": "Non, la livraison est prévue pour demain." },
+                { "optionId": "o4", "text": "Tant mieux, je suis content qu’il vous plaise." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He admits that her demand is legitimate.",
+                "fr": "Il admet que son exigence est légitime.",
+                "de": "Er räumt ein, dass ihre Forderung berechtigt ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that calms the customer.",
+            "fr": "Écoute, puis choisis la réponse qui apaise la cliente.",
+            "de": "Hör zu und wähle dann die Antwort, die die Kundin beruhigt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "je-men-charge",
+              "context": {
+                "roleId": "cliente",
+                "text": "On me renvoie d’un service à l’autre. Qui va régler ça ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Rappelez le standard, ce n’est pas mon service." },
+                { "optionId": "o2", "text": "Vous avez réglé par carte, si je ne me trompe." },
+                { "optionId": "o3", "text": "Le service est compris dans le prix." },
+                {
+                  "optionId": "o4",
+                  "text": "Je m’en charge personnellement, vous n’aurez plus à rappeler."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She wants one person in charge: he takes on the problem himself.",
+                "fr": "Elle veut un seul responsable : il prend lui-même le problème en main.",
+                "de": "Sie möchte eine zuständige Person: Er nimmt das Problem selbst in die Hand."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that calms the customer.",
+            "fr": "Écoute, puis choisis la réponse qui apaise la cliente.",
+            "de": "Hör zu und wähle dann die Antwort, die die Kundin beruhigt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "voici-ce-que",
+              "context": {
+                "roleId": "cliente",
+                "text": "Concrètement, quelle solution avez-vous pour ma commande perdue ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "C’est à vous de trouver une solution." },
+                {
+                  "optionId": "o2",
+                  "text": "Voici ce que je peux vous proposer : un nouvel envoi dès ce soir."
+                },
+                { "optionId": "o3", "text": "Votre commande est bien arrivée chez vous." },
+                { "optionId": "o4", "text": "Concrètement, je n’ai rien à vous dire." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks for something concrete: he announces a precise offer.",
+                "fr": "Elle demande du concret : il annonce une offre précise.",
+                "de": "Sie will etwas Konkretes: Er kündigt ein genaues Angebot an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that calms the customer.",
+            "fr": "Écoute, puis choisis la réponse qui apaise la cliente.",
+            "de": "Hör zu und wähle dann die Antwort, die die Kundin beruhigt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "a-titre-de",
+              "context": {
+                "roleId": "cliente",
+                "text": "Le remboursement, c’est normal. Mais pour tout ce temps perdu ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Pour le remboursement, il me faut votre ticket de caisse."
+                },
+                { "optionId": "o2", "text": "Le temps perdu ne nous regarde pas." },
+                {
+                  "optionId": "o3",
+                  "text": "À titre de geste commercial, je vous offre un bon d’achat de trente euros."
+                },
+                { "optionId": "o4", "text": "Nous fermons à dix-neuf heures, vous avez le temps." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The voucher makes up for the lost time, on top of the refund.",
+                "fr": "Le bon d’achat compense le temps perdu, en plus du remboursement.",
+                "de": "Der Gutschein gleicht die verlorene Zeit aus, zusätzlich zur Rückerstattung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that calms the customer.",
+            "fr": "Écoute, puis choisis la réponse qui apaise la cliente.",
+            "de": "Hör zu und wähle dann die Antwort, die die Kundin beruhigt."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "vous-conviendrait",
+              "context": {
+                "roleId": "cliente",
+                "text": "Je pars en vacances samedi, il me faut ma valise avant !"
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je peux la faire livrer vendredi. Est-ce que cette solution vous conviendrait ?"
+                },
+                { "optionId": "o2", "text": "Nous vous la livrerons lundi, sans faute." },
+                { "optionId": "o3", "text": "Reportez votre départ, c’est plus simple." },
+                { "optionId": "o4", "text": "Bonnes vacances, et à bientôt !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Friday is before her departure, and he asks for her agreement.",
+                "fr": "Vendredi, c’est avant son départ, et il lui demande son accord.",
+                "de": "Freitag liegt vor ihrer Abreise, und er fragt nach ihrem Einverständnis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-defaillance",
+              "wordId": "defaillance",
+              "prompt": {
+                "en": "failure of a system (défail…)",
+                "de": "Ausfall eines Systems (défail…)"
+              },
+              "accepted": { "answers": ["une défaillance", "la défaillance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une défaillance.",
+                "fr": "Nom féminin : une défaillance.",
+                "de": "Feminines Nomen: une défaillance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-negligence",
+              "wordId": "negligence",
+              "prompt": { "en": "carelessness (nég…)", "de": "Nachlässigkeit (nég…)" },
+              "accepted": { "answers": ["une négligence", "la négligence"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une négligence.",
+                "fr": "Nom féminin : une négligence.",
+                "de": "Feminines Nomen: une négligence."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-desagrement",
+              "wordId": "desagrement",
+              "prompt": { "en": "inconvenience (désag…)", "de": "Unannehmlichkeit (désag…)" },
+              "accepted": { "answers": ["un désagrément", "le désagrément"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un désagrément.",
+                "fr": "Nom masculin : un désagrément.",
+                "de": "Maskulines Nomen: un désagrément."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-dedommagement",
+              "wordId": "dedommagement",
+              "prompt": { "en": "compensation (dédo…)", "de": "Entschädigung (dédo…)" },
+              "accepted": { "answers": ["un dédommagement", "le dédommagement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un dédommagement.",
+                "fr": "Nom masculin : un dédommagement.",
+                "de": "Maskulines Nomen: un dédommagement."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "en-droit",
+              "context": {
+                "roleId": "cliente",
+                "text": "Ma table est arrivée avec un pied cassé, c’est une honte !"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "êtes" },
+                { "tokenId": "t3", "text": "en droit" },
+                { "tokenId": "t4", "text": "d’attendre" },
+                { "tokenId": "t5", "text": "un meuble en parfait état." },
+                { "tokenId": "t6", "text": "au droit" },
+                { "tokenId": "t7", "text": "d’attente" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The set phrase is être en droit de + infinitive: not au droit, and not the noun attente.",
+                "fr": "La locution est être en droit de + infinitif : ni au droit, ni le nom attente.",
+                "de": "Die feste Wendung ist être en droit de + Infinitiv: weder au droit noch das Nomen attente."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "je-men-charge",
+              "context": {
+                "roleId": "cliente",
+                "text": "J’ai déjà parlé à trois vendeurs, et personne n’a réglé mon problème !"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "m’en" },
+                { "tokenId": "t3", "text": "charge personnellement dès aujourd’hui." },
+                { "tokenId": "t5", "text": "me" },
+                { "tokenId": "t6", "text": "charger personnellement dès aujourd’hui." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Se charger de needs en for the problem, and after je the verb is conjugated: charge.",
+                "fr": "Se charger de exige en pour reprendre le problème, et après je le verbe est conjugué : charge.",
+                "de": "Se charger de braucht en für das Problem, und nach je wird das Verb konjugiert: charge."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "a-titre-de",
+              "context": {
+                "roleId": "cliente",
+                "text": "Vous réparez mon vélo, d’accord, mais j’ai dû prendre le taxi pendant une semaine !"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "À titre de" },
+                { "tokenId": "t2", "text": "geste commercial," },
+                { "tokenId": "t3", "text": "nous" },
+                { "tokenId": "t5", "text": "vous remboursons" },
+                { "tokenId": "t6", "text": "ces trajets." },
+                { "tokenId": "t7", "text": "En titre de" },
+                { "tokenId": "t8", "text": "vous rembourse" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The set phrase is à titre de, and with nous the verb ends in -ons.",
+                "fr": "La locution est à titre de, et avec nous le verbe finit en -ons.",
+                "de": "Die feste Wendung ist à titre de, und mit nous endet das Verb auf -ons."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "vous-conviendrait",
+              "context": {
+                "roleId": "cliente",
+                "text": "Donc, vous me livreriez une cuisinière neuve samedi, si j’ai bien compris."
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est exact. Est-ce que" },
+                { "tokenId": "t2", "text": "cette solution" },
+                { "tokenId": "t4", "text": "vous conviendrait ?" },
+                { "tokenId": "t5", "text": "votre" },
+                { "tokenId": "t6", "text": "vous conviendriez ?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "The subject is cette solution, so the verb is conviendrait; vous is its object, while votre needs a noun.",
+                "fr": "Le sujet est cette solution, d’où conviendrait ; vous est le complément, alors que votre exige un nom.",
+                "de": "Das Subjekt ist cette solution, daher conviendrait; vous ist das Objekt, während votre ein Nomen verlangt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "cliente",
+                  "before": "C’est scandaleux ! Ma machine à café est encore tombée en panne !",
+                  "translation": {
+                    "en": "This is outrageous! My coffee machine has broken down again!",
+                    "de": "Das ist ein Skandal! Meine Kaffeemaschine ist schon wieder kaputt!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "responsable",
+                  "before": "",
+                  "translation": {
+                    "en": "I completely understand your annoyance, madam.",
+                    "de": "Ich verstehe Ihre Verärgerung vollkommen."
+                  },
+                  "gap": {
+                    "gapId": "gap-e1",
+                    "expressionId": "je-comprends",
+                    "accepted": { "answers": ["Je comprends tout à fait votre agacement"] },
+                    "answerExplanation": {
+                      "en": "He acknowledges her anger first: Je comprends tout à fait votre agacement.",
+                      "fr": "Il reconnaît d’abord sa colère : Je comprends tout à fait votre agacement.",
+                      "de": "Er erkennt zuerst ihren Ärger an: Je comprends tout à fait votre agacement."
+                    }
+                  },
+                  "after": ", madame. (comprendre, tout à fait, agacement)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "cliente",
+                  "before": "Pour une machine à six cents euros, c’est une plaisanterie !",
+                  "translation": {
+                    "en": "For a six-hundred-euro machine, it’s a joke!",
+                    "de": "Bei einer Maschine für sechshundert Euro ist das ein Witz!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "responsable",
+                  "before": "C’est vrai.",
+                  "translation": {
+                    "en": "That’s true. You are entitled to expect a reliable appliance.",
+                    "de": "Das stimmt. Sie dürfen zu Recht ein zuverlässiges Gerät erwarten."
+                  },
+                  "gap": {
+                    "gapId": "gap-e2",
+                    "expressionId": "en-droit",
+                    "accepted": { "answers": ["Vous êtes en droit d’attendre"] },
+                    "answerExplanation": {
+                      "en": "Être en droit de + infinitive: Vous êtes en droit d’attendre.",
+                      "fr": "Être en droit de + infinitif : Vous êtes en droit d’attendre.",
+                      "de": "Être en droit de + Infinitiv: Vous êtes en droit d’attendre."
+                    }
+                  },
+                  "after": "un appareil fiable. (être en droit, attendre)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "cliente",
+                  "before": "Et je ne veux plus avoir affaire à dix personnes différentes.",
+                  "translation": {
+                    "en": "And I don’t want to deal with ten different people any more.",
+                    "de": "Und ich will nicht mehr mit zehn verschiedenen Leuten zu tun haben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "responsable",
+                  "before": "",
+                  "translation": {
+                    "en": "I’ll take care of it personally, from start to finish.",
+                    "de": "Ich kümmere mich persönlich darum, von Anfang bis Ende."
+                  },
+                  "gap": {
+                    "gapId": "gap-e3",
+                    "expressionId": "je-men-charge",
+                    "accepted": {
+                      "answers": [
+                        "Je m’en charge personnellement",
+                        "Je m’en chargerai personnellement",
+                        "Je vais m’en charger personnellement",
+                        "Je vais personnellement m’en charger"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He takes responsibility: Je m’en charge personnellement. The future is also possible.",
+                      "fr": "Il prend la responsabilité : Je m’en charge personnellement. Le futur est aussi possible.",
+                      "de": "Er übernimmt die Verantwortung: Je m’en charge personnellement. Das Futur ist auch möglich."
+                    }
+                  },
+                  "after": ", du début à la fin. (s’en charger, personnellement)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "cliente",
+                  "before": "Très bien, mais qu’est-ce que je vais obtenir, concrètement ?",
+                  "translation": {
+                    "en": "Fine, but what am I actually going to get?",
+                    "de": "Gut, aber was bekomme ich konkret?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "responsable",
+                  "before": "",
+                  "translation": {
+                    "en": "Here is what I can offer you: a new machine, today.",
+                    "de": "Folgendes kann ich Ihnen anbieten: ein neues Gerät, noch heute."
+                  },
+                  "gap": {
+                    "gapId": "gap-e4",
+                    "expressionId": "voici-ce-que",
+                    "accepted": {
+                      "answers": [
+                        "Voici ce que je peux vous proposer",
+                        "Voici ce que nous pouvons vous proposer",
+                        "Voici ce que je pourrais vous proposer",
+                        "Voici ce que nous pourrions vous proposer"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He announces his offer: Voici ce que je peux vous proposer.",
+                      "fr": "Il annonce son offre : Voici ce que je peux vous proposer.",
+                      "de": "Er kündigt sein Angebot an: Voici ce que je peux vous proposer."
+                    }
+                  },
+                  "after": ": un appareil neuf, dès aujourd’hui. (voici, pouvoir, proposer)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "cliente",
+                  "before": "Un appareil neuf, oui, mais du même modèle.",
+                  "translation": {
+                    "en": "A new machine, yes, but the same model.",
+                    "de": "Ein neues Gerät, ja, aber das gleiche Modell."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "responsable",
+                  "before": "Du même modèle, bien sûr.",
+                  "translation": {
+                    "en": "The same model, of course. Would this solution suit you?",
+                    "de": "Das gleiche Modell, natürlich. Wäre diese Lösung für Sie in Ordnung?"
+                  },
+                  "gap": {
+                    "gapId": "gap-e5",
+                    "expressionId": "vous-conviendrait",
+                    "accepted": {
+                      "answers": [
+                        "Est-ce que cette solution vous conviendrait",
+                        "Cette solution vous conviendrait-elle",
+                        "Cette solution vous conviendrait"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He checks that she agrees, in the conditional: Est-ce que cette solution vous conviendrait ?",
+                      "fr": "Il vérifie son accord, au conditionnel : Est-ce que cette solution vous conviendrait ?",
+                      "de": "Er prüft ihr Einverständnis, im Konditional: Est-ce que cette solution vous conviendrait ?"
+                    }
+                  },
+                  "after": "? (cette solution, convenir, conditionnel présent)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "cliente",
+                  "before": "Oui, ça me va. Merci de m’avoir écoutée.",
+                  "translation": {
+                    "en": "Yes, that’s fine with me. Thank you for listening to me.",
+                    "de": "Ja, das passt mir. Danke, dass Sie mir zugehört haben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "responsable",
+                  "before": "C’est bien normal, madame. Bonne journée !",
+                  "translation": {
+                    "en": "Not at all, madam. Have a good day!",
+                    "de": "Das ist doch selbstverständlich. Einen schönen Tag noch!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1697 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-buying-clothes",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Acheter un vêtement",
+  "objective": {
+    "en": "Buy a piece of clothing: say what you are looking for, ask for a size, a colour and the price, try it on, then take it or say no.",
+    "fr": "Acheter un vêtement : dire ce que tu cherches, demander une taille, une couleur et le prix, essayer, puis accepter ou refuser.",
+    "de": "Ein Kleidungsstück kaufen: sagen, was du suchst, nach Größe, Farbe und Preis fragen, anprobieren und dann zusagen oder ablehnen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:08:08.405Z",
+    "inputHashes": {
+      "outline": "7c2aced4898bc76f8331160bab97a63ad6de11f2e6e5c3d618fd250020018a46",
+      "brief": "d0fd3756520b7f1d893b6cbe845f0f479b45acd1bf43da1741091e018dc429d0"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["taille", "cabine", "prix", "miroir"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "je-cherche",
+                "quelle-taille",
+                "je-fais-du",
+                "vous-lavez-en",
+                "je-peux-lessayer",
+                "il-coute-combien",
+                "je-le-prends",
+                "non-merci"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "vendeuse",
+                  "text": "Bonjour, monsieur. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Hello, sir. Can I help you?",
+                    "de": "Guten Tag. Kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "Shop assistants often start with Je peux vous aider ?",
+                    "fr": "Dans un magasin, on commence souvent par Je peux vous aider ?",
+                    "de": "Im Geschäft beginnt das Gespräch oft mit Je peux vous aider ?"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "client",
+                  "text": "Bonjour, madame. Je cherche un pantalon.",
+                  "translation": {
+                    "en": "Hello, madam. I’m looking for a pair of trousers.",
+                    "de": "Guten Tag. Ich suche eine Hose."
+                  },
+                  "note": {
+                    "en": "Je cherche + the garment. In French, un pantalon is singular.",
+                    "fr": "Je cherche + le vêtement. Un pantalon est au singulier.",
+                    "de": "Je cherche + das Kleidungsstück. Un pantalon ist maskulin."
+                  },
+                  "expressionIds": ["je-cherche"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "vendeuse",
+                  "text": "D’accord. Vous faites quelle taille ?",
+                  "translation": {
+                    "en": "All right. What size are you?",
+                    "de": "In Ordnung. Welche Größe haben Sie?"
+                  },
+                  "note": {
+                    "en": "French uses the verb faire to talk about sizes.",
+                    "fr": "On utilise le verbe faire pour parler de la taille.",
+                    "de": "Für die Größe benutzt man auf Französisch das Verb faire."
+                  },
+                  "expressionIds": ["quelle-taille"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "client",
+                  "text": "Je fais du 42.",
+                  "translation": { "en": "I’m a size 42.", "de": "Ich habe Größe 42." },
+                  "note": {
+                    "en": "Je fais du + the number of your size.",
+                    "fr": "Je fais du + le nombre de ta taille.",
+                    "de": "Je fais du + die Zahl deiner Größe."
+                  },
+                  "expressionIds": ["je-fais-du"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "vendeuse",
+                  "text": "Voilà un pantalon gris en 42.",
+                  "translation": {
+                    "en": "Here is a grey pair of trousers in size 42.",
+                    "de": "Hier ist eine graue Hose in Größe 42."
+                  },
+                  "note": {
+                    "en": "En comes before the size: en 42.",
+                    "fr": "On met en devant la taille : en 42.",
+                    "de": "Vor der Größe steht en: en 42."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "client",
+                  "text": "Il est joli, mais je n’aime pas le gris. Vous l’avez en bleu ?",
+                  "translation": {
+                    "en": "They’re nice, but I don’t like grey. Do you have them in blue?",
+                    "de": "Sie ist hübsch, aber ich mag kein Grau. Haben Sie sie in Blau?"
+                  },
+                  "note": {
+                    "en": "L’ stands for le pantalon. En comes before the colour.",
+                    "fr": "L’ remplace le pantalon. On met en devant la couleur.",
+                    "de": "L’ steht für le pantalon. Vor der Farbe steht en."
+                  },
+                  "expressionIds": ["vous-lavez-en"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "vendeuse",
+                  "text": "Oui, voilà le pantalon bleu.",
+                  "translation": {
+                    "en": "Yes, here are the blue trousers.",
+                    "de": "Ja, hier ist die blaue Hose."
+                  },
+                  "note": {
+                    "en": "The colour comes after the noun: le pantalon bleu.",
+                    "fr": "La couleur se place après le nom : le pantalon bleu.",
+                    "de": "Die Farbe steht nach dem Nomen: le pantalon bleu."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "client",
+                  "text": "Merci. Je peux l’essayer ?",
+                  "translation": {
+                    "en": "Thank you. Can I try them on?",
+                    "de": "Danke. Kann ich sie anprobieren?"
+                  },
+                  "note": {
+                    "en": "The customer asks before he goes to the fitting room.",
+                    "fr": "Le client demande avant d’aller dans la cabine.",
+                    "de": "Der Kunde fragt, bevor er in die Kabine geht."
+                  },
+                  "expressionIds": ["je-peux-lessayer"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "vendeuse",
+                  "text": "Bien sûr. La cabine d’essayage est à gauche, avec un grand miroir.",
+                  "translation": {
+                    "en": "Of course. The fitting room is on the left, with a big mirror.",
+                    "de": "Natürlich. Die Umkleidekabine ist links, mit einem großen Spiegel."
+                  },
+                  "note": {
+                    "en": "People often just say la cabine.",
+                    "fr": "On dit souvent simplement la cabine.",
+                    "de": "Oft sagt man einfach la cabine."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "client",
+                  "text": "Il est parfait ! Il coûte combien ?",
+                  "translation": {
+                    "en": "They’re perfect! How much do they cost?",
+                    "de": "Sie ist perfekt! Wie viel kostet sie?"
+                  },
+                  "note": {
+                    "en": "Il stands for le pantalon, a masculine noun.",
+                    "fr": "Il remplace le pantalon, un nom masculin.",
+                    "de": "Il steht für le pantalon, ein maskulines Nomen."
+                  },
+                  "expressionIds": ["il-coute-combien"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "vendeuse",
+                  "text": "Quarante-cinq euros, monsieur.",
+                  "translation": { "en": "Forty-five euros, sir.", "de": "Fünfundvierzig Euro." },
+                  "note": {
+                    "en": "The shop assistant gives the price.",
+                    "fr": "La vendeuse donne le prix.",
+                    "de": "Die Verkäuferin nennt den Preis."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "client",
+                  "text": "D’accord, je le prends.",
+                  "translation": {
+                    "en": "All right, I’ll take them.",
+                    "de": "In Ordnung, ich nehme sie."
+                  },
+                  "note": {
+                    "en": "Le stands for le pantalon. The customer decides to buy.",
+                    "fr": "Le remplace le pantalon. Le client décide d’acheter.",
+                    "de": "Le steht für le pantalon. Der Kunde entscheidet sich zum Kauf."
+                  },
+                  "expressionIds": ["je-le-prends"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "vendeuse",
+                  "text": "Très bien. Vous voulez aussi une chemise ?",
+                  "translation": {
+                    "en": "Very good. Would you like a shirt too?",
+                    "de": "Sehr gut. Möchten Sie auch ein Hemd?"
+                  },
+                  "note": {
+                    "en": "The shop assistant offers something else.",
+                    "fr": "La vendeuse propose autre chose.",
+                    "de": "Die Verkäuferin bietet noch etwas an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "client",
+                  "text": "Non, merci. C’est tout. Au revoir, madame !",
+                  "translation": {
+                    "en": "No, thank you. That’s all. Goodbye, madam!",
+                    "de": "Nein, danke. Das ist alles. Auf Wiedersehen!"
+                  },
+                  "note": {
+                    "en": "Non alone sounds abrupt: add merci.",
+                    "fr": "Non tout seul est un peu sec : ajoute merci.",
+                    "de": "Non allein klingt schroff: Füge merci hinzu."
+                  },
+                  "expressionIds": ["non-merci"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-cherche",
+                  "answerExplanation": {
+                    "en": "Says what you want to buy: Je cherche + the garment.",
+                    "fr": "Pour dire ce que tu veux acheter : Je cherche + le vêtement.",
+                    "de": "Damit sagst du, was du kaufen möchtest: Je cherche + das Kleidungsstück."
+                  }
+                },
+                {
+                  "id": "quelle-taille",
+                  "answerExplanation": {
+                    "en": "The shop assistant’s polite question about your size (vous).",
+                    "fr": "La question polie de la vendeuse sur ta taille (vous).",
+                    "de": "Die höfliche Frage der Verkäuferin nach deiner Größe (vous)."
+                  }
+                },
+                {
+                  "id": "je-fais-du",
+                  "answerExplanation": {
+                    "en": "Gives your size: Je fais du + the number.",
+                    "fr": "Pour donner ta taille : Je fais du + le nombre.",
+                    "de": "Damit nennst du deine Größe: Je fais du + die Zahl."
+                  }
+                },
+                {
+                  "id": "vous-lavez-en",
+                  "answerExplanation": {
+                    "en": "Asks for another colour or size: Vous l’avez en + colour or size.",
+                    "fr": "Pour demander une autre couleur ou une autre taille : Vous l’avez en + couleur ou taille.",
+                    "de": "Fragt nach einer anderen Farbe oder Größe: Vous l’avez en + Farbe oder Größe."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-peux-lessayer",
+                  "answerExplanation": {
+                    "en": "Essayer means to try on; l’ stands for the garment.",
+                    "fr": "Tu demandes à essayer ; l’ remplace le vêtement.",
+                    "de": "Essayer heißt anprobieren; l’ steht für das Kleidungsstück."
+                  }
+                },
+                {
+                  "id": "il-coute-combien",
+                  "answerExplanation": {
+                    "en": "Combien asks about the price; il stands for a masculine item.",
+                    "fr": "Combien demande le prix ; il remplace un article masculin.",
+                    "de": "Combien fragt nach dem Preis; il steht für ein maskulines Nomen."
+                  }
+                },
+                {
+                  "id": "je-le-prends",
+                  "answerExplanation": {
+                    "en": "You decide to buy; le stands for a masculine item.",
+                    "fr": "Tu décides d’acheter ; le remplace un article masculin.",
+                    "de": "Du entscheidest dich zum Kauf; le steht für ein maskulines Nomen."
+                  }
+                },
+                {
+                  "id": "non-merci",
+                  "answerExplanation": {
+                    "en": "Refuses politely.",
+                    "fr": "Pour refuser poliment.",
+                    "de": "Damit lehnst du höflich ab."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "taille",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une taille.",
+                    "fr": "Nom féminin : une taille.",
+                    "de": "Feminines Nomen: une taille."
+                  }
+                },
+                {
+                  "id": "cabine",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une cabine d’essayage.",
+                    "fr": "Nom féminin : une cabine d’essayage.",
+                    "de": "Feminines Nomen: une cabine d’essayage."
+                  }
+                },
+                {
+                  "id": "prix",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un prix.",
+                    "fr": "Nom masculin : un prix.",
+                    "de": "Maskulines Nomen: un prix."
+                  }
+                },
+                {
+                  "id": "miroir",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un miroir.",
+                    "fr": "Nom masculin : un miroir.",
+                    "de": "Maskulines Nomen: un miroir."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["taille", "cabine", "prix", "miroir"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "je-cherche",
+              "context": {
+                "roleId": "vendeuse",
+                "text": "Bonjour, monsieur. Je peux vous aider ?"
+              },
+              "roleId": "client",
+              "before": "Oui, merci.",
+              "after": "un manteau noir.",
+              "choiceExpressionIds": ["je-cherche", "je-fais-du", "vous-lavez-en", "non-merci"],
+              "answerExplanation": {
+                "en": "He says what he wants: Je cherche + the garment.",
+                "fr": "Il dit ce qu’il veut : Je cherche + le vêtement.",
+                "de": "Er sagt, was er möchte: Je cherche + das Kleidungsstück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "quelle-taille",
+              "context": {
+                "roleId": "client",
+                "text": "Bonjour, madame. Je cherche une chemise blanche."
+              },
+              "roleId": "vendeuse",
+              "before": "Bien sûr, monsieur.",
+              "after": "",
+              "choiceExpressionIds": [
+                "je-le-prends",
+                "quelle-taille",
+                "je-peux-lessayer",
+                "je-fais-du"
+              ],
+              "answerExplanation": {
+                "en": "To find the shirt, the shop assistant needs his size.",
+                "fr": "Pour trouver la chemise, la vendeuse a besoin de sa taille.",
+                "de": "Um das Hemd zu finden, braucht die Verkäuferin seine Größe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "je-fais-du",
+              "context": { "roleId": "vendeuse", "text": "Quelle est votre taille, monsieur ?" },
+              "roleId": "client",
+              "before": "",
+              "after": "44, madame.",
+              "choiceExpressionIds": [
+                "je-cherche",
+                "je-peux-lessayer",
+                "je-fais-du",
+                "je-le-prends"
+              ],
+              "answerExplanation": {
+                "en": "He gives his size: Je fais du + the number.",
+                "fr": "Il donne sa taille : Je fais du + le nombre.",
+                "de": "Er nennt seine Größe: Je fais du + die Zahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "vous-lavez-en",
+              "context": { "roleId": "vendeuse", "text": "Voilà le pull en gris." },
+              "roleId": "client",
+              "before": "Je n’aime pas le gris.",
+              "after": "vert ?",
+              "choiceExpressionIds": [
+                "je-cherche",
+                "je-fais-du",
+                "je-peux-lessayer",
+                "vous-lavez-en"
+              ],
+              "answerExplanation": {
+                "en": "He asks for another colour: Vous l’avez en + colour.",
+                "fr": "Il demande une autre couleur : Vous l’avez en + couleur.",
+                "de": "Er fragt nach einer anderen Farbe: Vous l’avez en + Farbe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "je-peux-lessayer",
+              "context": { "roleId": "vendeuse", "text": "Voilà le manteau en 50, monsieur." },
+              "roleId": "client",
+              "before": "Il est joli.",
+              "after": "La cabine d’essayage est où ?",
+              "choiceExpressionIds": [
+                "quelle-taille",
+                "je-peux-lessayer",
+                "je-cherche",
+                "non-merci"
+              ],
+              "answerExplanation": {
+                "en": "He asks for the fitting room because he wants to try the coat on.",
+                "fr": "Il demande la cabine parce qu’il veut essayer le manteau.",
+                "de": "Er fragt nach der Kabine, weil er den Mantel anprobieren möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "il-coute-combien",
+              "context": {
+                "roleId": "vendeuse",
+                "text": "Le pull est parfait pour vous, monsieur !"
+              },
+              "roleId": "client",
+              "before": "Merci, mais je ne vois pas le prix.",
+              "after": "",
+              "choiceExpressionIds": [
+                "il-coute-combien",
+                "je-peux-lessayer",
+                "vous-lavez-en",
+                "je-fais-du"
+              ],
+              "answerExplanation": {
+                "en": "He cannot see the price, so he asks for it.",
+                "fr": "Il ne voit pas le prix, alors il le demande.",
+                "de": "Er sieht den Preis nicht, also fragt er danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "je-le-prends",
+              "context": { "roleId": "vendeuse", "text": "Le manteau coûte quatre-vingts euros." },
+              "roleId": "client",
+              "before": "Il est parfait et c’est un bon prix.",
+              "after": "",
+              "choiceExpressionIds": [
+                "non-merci",
+                "il-coute-combien",
+                "je-le-prends",
+                "quelle-taille"
+              ],
+              "answerExplanation": {
+                "en": "He likes the coat and the price, so he buys it.",
+                "fr": "Il aime le manteau et le prix, alors il l’achète.",
+                "de": "Mantel und Preis gefallen ihm, also kauft er ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "non-merci",
+              "context": {
+                "roleId": "vendeuse",
+                "text": "Vous voulez essayer ce chapeau, monsieur ?"
+              },
+              "roleId": "client",
+              "before": "",
+              "after": "Je n’aime pas les chapeaux.",
+              "choiceExpressionIds": [
+                "je-le-prends",
+                "je-peux-lessayer",
+                "il-coute-combien",
+                "non-merci"
+              ],
+              "answerExplanation": {
+                "en": "He does not like hats, so he refuses politely.",
+                "fr": "Il n’aime pas les chapeaux, alors il refuse poliment.",
+                "de": "Er mag keine Hüte, also lehnt er höflich ab."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "je-cherche",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "cherche" },
+                { "tokenId": "t3", "text": "une chemise" },
+                { "tokenId": "t4", "text": "blanche" },
+                { "tokenId": "t5", "text": "pour mon père." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Je cherche, then the garment, then its colour.",
+                "fr": "Je cherche, puis le vêtement, puis sa couleur.",
+                "de": "Je cherche, dann das Kleidungsstück, dann die Farbe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "quelle-taille",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour ce pantalon," },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "faites" },
+                { "tokenId": "t4", "text": "quelle" },
+                { "tokenId": "t5", "text": "taille ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Here quelle taille comes after the verb: vous faites quelle taille ?",
+                "fr": "Ici, quelle taille vient après le verbe : vous faites quelle taille ?",
+                "de": "Hier steht quelle taille nach dem Verb: vous faites quelle taille ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "je-fais-du",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "En général," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "fais" },
+                { "tokenId": "t4", "text": "du" },
+                { "tokenId": "t5", "text": "40." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Du comes just before the number: je fais du 40.",
+                "fr": "Du se place juste avant le nombre : je fais du 40.",
+                "de": "Du steht direkt vor der Zahl: je fais du 40."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "vous-lavez-en",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce pull," },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "l’avez" },
+                { "tokenId": "t4", "text": "en" },
+                { "tokenId": "t5", "text": "rouge ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Name the garment, then ask: vous l’avez en + colour ?",
+                "fr": "Tu nommes le vêtement, puis tu demandes : vous l’avez en + couleur ?",
+                "de": "Nenne das Kleidungsstück und frag dann: vous l’avez en + Farbe ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "je-peux-lessayer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce manteau est joli." },
+                { "tokenId": "t2", "text": "Je" },
+                { "tokenId": "t3", "text": "peux" },
+                { "tokenId": "t4", "text": "l’essayer ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "L’ stands just before essayer: Je peux l’essayer ?",
+                "fr": "L’ se place juste avant essayer : Je peux l’essayer ?",
+                "de": "L’ steht direkt vor essayer: Je peux l’essayer ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "il-coute-combien",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le pull noir," },
+                { "tokenId": "t2", "text": "il" },
+                { "tokenId": "t3", "text": "coûte" },
+                { "tokenId": "t4", "text": "combien ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Name the garment first, then ask il coûte combien ?",
+                "fr": "Tu nommes d’abord le vêtement, puis tu demandes il coûte combien ?",
+                "de": "Nenne zuerst das Kleidungsstück und frag dann il coûte combien ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "je-le-prends",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il est parfait," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "le" },
+                { "tokenId": "t4", "text": "prends." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Le stands before the verb: je le prends.",
+                "fr": "Le se place avant le verbe : je le prends.",
+                "de": "Le steht vor dem Verb: je le prends."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "non-merci",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Non," },
+                { "tokenId": "t2", "text": "merci," },
+                { "tokenId": "t3", "text": "il est" },
+                { "tokenId": "t4", "text": "trop" },
+                { "tokenId": "t5", "text": "petit." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Refuse politely first, then give the reason.",
+                "fr": "Tu refuses d’abord poliment, puis tu donnes la raison.",
+                "de": "Lehne zuerst höflich ab und nenne dann den Grund."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "je-cherche",
+              "context": { "roleId": "vendeuse", "text": "Bonjour, monsieur. Vous désirez ?" },
+              "roleId": "client",
+              "options": [
+                { "optionId": "o1", "text": "Je fais du 42." },
+                { "optionId": "o2", "text": "Bonjour. Je cherche un pull gris." },
+                { "optionId": "o3", "text": "Je le prends." },
+                { "optionId": "o4", "text": "Il coûte combien ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks what he wants: he answers with Je cherche.",
+                "fr": "Elle demande ce qu’il veut : il répond avec Je cherche.",
+                "de": "Sie fragt, was er möchte: Er antwortet mit Je cherche."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "quelle-taille",
+              "context": {
+                "roleId": "client",
+                "text": "Je cherche un pantalon noir, s’il vous plaît."
+              },
+              "roleId": "vendeuse",
+              "options": [
+                { "optionId": "o1", "text": "Très bien. Vous faites quelle taille ?" },
+                { "optionId": "o2", "text": "Non, merci, monsieur." },
+                { "optionId": "o3", "text": "Je peux l’essayer ?" },
+                { "optionId": "o4", "text": "D’accord, je le prends." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The shop assistant asks for his size to find the trousers.",
+                "fr": "La vendeuse demande sa taille pour trouver le pantalon.",
+                "de": "Die Verkäuferin fragt nach seiner Größe, um die Hose zu finden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "je-fais-du",
+              "context": { "roleId": "vendeuse", "text": "Vous faites quelle taille ?" },
+              "roleId": "client",
+              "options": [
+                { "optionId": "o1", "text": "Je cherche un manteau." },
+                { "optionId": "o2", "text": "Non, merci." },
+                { "optionId": "o3", "text": "Il coûte combien ?" },
+                { "optionId": "o4", "text": "Je fais du 40, madame." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for his size: he gives a number after Je fais du.",
+                "fr": "Elle demande sa taille : il donne un nombre après Je fais du.",
+                "de": "Sie fragt nach seiner Größe: Er nennt nach Je fais du eine Zahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "vous-lavez-en",
+              "context": { "roleId": "vendeuse", "text": "Voilà le manteau, en noir." },
+              "roleId": "client",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour, je cherche un manteau." },
+                { "optionId": "o2", "text": "Oui, la cabine est à gauche." },
+                { "optionId": "o3", "text": "Merci. Vous l’avez en marron ?" },
+                { "optionId": "o4", "text": "Vous faites quelle taille ?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She shows a black coat: he asks for another colour.",
+                "fr": "Elle montre un manteau noir : il demande une autre couleur.",
+                "de": "Sie zeigt einen schwarzen Mantel: Er fragt nach einer anderen Farbe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "je-peux-lessayer",
+              "context": { "roleId": "vendeuse", "text": "Voilà le pull en taille M." },
+              "roleId": "client",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour, je cherche un pull." },
+                { "optionId": "o2", "text": "Il est joli. Je peux l’essayer ?" },
+                { "optionId": "o3", "text": "Vous faites quelle taille ?" },
+                { "optionId": "o4", "text": "Quarante euros, monsieur." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He has the jumper in his size: he asks to try it on.",
+                "fr": "Il a le pull à sa taille : il demande à l’essayer.",
+                "de": "Er hat den Pullover in seiner Größe: Er möchte ihn anprobieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "il-coute-combien",
+              "context": { "roleId": "vendeuse", "text": "Ce manteau est parfait pour vous !" },
+              "roleId": "client",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour, je cherche un manteau." },
+                { "optionId": "o2", "text": "Vous faites quelle taille ?" },
+                { "optionId": "o3", "text": "La cabine est à droite." },
+                { "optionId": "o4", "text": "C’est vrai. Il coûte combien ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He agrees and asks the price.",
+                "fr": "Il est d’accord et demande le prix.",
+                "de": "Er stimmt zu und fragt nach dem Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "je-le-prends",
+              "context": {
+                "roleId": "vendeuse",
+                "text": "Alors, monsieur, le pantalon est bien ?"
+              },
+              "roleId": "client",
+              "options": [
+                { "optionId": "o1", "text": "Oui, je le prends." },
+                { "optionId": "o2", "text": "Oui, je cherche un pantalon." },
+                { "optionId": "o3", "text": "Oui, vous faites quelle taille ?" },
+                { "optionId": "o4", "text": "Non, il est à gauche." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The trousers are fine, so he buys them.",
+                "fr": "Le pantalon est bien, alors il l’achète.",
+                "de": "Die Hose passt, also kauft er sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "non-merci",
+              "context": { "roleId": "vendeuse", "text": "Vous voulez aussi cette chemise ?" },
+              "roleId": "client",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour, madame." },
+                { "optionId": "o2", "text": "La cabine est à gauche." },
+                { "optionId": "o3", "text": "Non, merci. C’est tout." },
+                { "optionId": "o4", "text": "Oui, je cherche un pull." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She offers a shirt: he refuses politely.",
+                "fr": "Elle propose une chemise : il refuse poliment.",
+                "de": "Sie bietet ein Hemd an: Er lehnt höflich ab."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-taille",
+              "wordId": "taille",
+              "prompt": { "en": "size (of clothes)", "de": "Größe (bei Kleidung)" },
+              "accepted": { "answers": ["une taille", "la taille"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une taille.",
+                "fr": "Nom féminin : une taille.",
+                "de": "Feminines Nomen: une taille."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-cabine",
+              "wordId": "cabine",
+              "prompt": { "en": "fitting room (in a shop)", "de": "Umkleidekabine (im Geschäft)" },
+              "accepted": {
+                "answers": [
+                  "une cabine d’essayage",
+                  "la cabine d’essayage",
+                  "une cabine",
+                  "la cabine",
+                  "un salon d’essayage",
+                  "le salon d’essayage"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: une cabine d’essayage, or just une cabine.",
+                "fr": "Nom féminin : une cabine d’essayage, ou simplement une cabine.",
+                "de": "Feminines Nomen: une cabine d’essayage oder einfach une cabine."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-prix",
+              "wordId": "prix",
+              "prompt": { "en": "price (of a garment)", "de": "Preis (eines Kleidungsstücks)" },
+              "accepted": { "answers": ["un prix", "le prix"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un prix, with a silent x.",
+                "fr": "Nom masculin : un prix, avec un x muet.",
+                "de": "Maskulines Nomen: un prix, mit stummem x."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-miroir",
+              "wordId": "miroir",
+              "prompt": { "en": "mirror", "de": "Spiegel" },
+              "accepted": { "answers": ["un miroir", "le miroir", "une glace", "la glace"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un miroir. Une glace is also correct.",
+                "fr": "Nom masculin : un miroir. Une glace est aussi correct.",
+                "de": "Maskulines Nomen: un miroir. Une glace ist auch richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "quelle-taille",
+              "context": { "roleId": "client", "text": "Je cherche un manteau gris, madame." },
+              "roleId": "vendeuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "faites" },
+                { "tokenId": "t3", "text": "quelle" },
+                { "tokenId": "t4", "text": "taille, monsieur ?" },
+                { "tokenId": "t5", "text": "fais" },
+                { "tokenId": "t6", "text": "quel" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Vous goes with faites; taille is feminine, so quelle.",
+                "fr": "Avec vous, on dit faites ; taille est féminin, donc quelle.",
+                "de": "Zu vous gehört faites; taille ist feminin, also quelle."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "vous-lavez-en",
+              "context": { "roleId": "vendeuse", "text": "Voilà le pull en jaune." },
+              "roleId": "client",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "l’avez" },
+                { "tokenId": "t3", "text": "en" },
+                { "tokenId": "t4", "text": "blanc, madame ?" },
+                { "tokenId": "t5", "text": "l’a" },
+                { "tokenId": "t6", "text": "de" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Vous goes with avez, and en comes before the colour.",
+                "fr": "Avec vous, on dit avez, et on met en devant la couleur.",
+                "de": "Zu vous gehört avez, und vor der Farbe steht en."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "je-peux-lessayer",
+              "context": { "roleId": "vendeuse", "text": "Voilà le pantalon en 40." },
+              "roleId": "client",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "peux" },
+                { "tokenId": "t3", "text": "l’essayer, s’il vous plaît ?" },
+                { "tokenId": "t4", "text": "peut" },
+                { "tokenId": "t5", "text": "fais" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "With je, the form is peux, with -x: Je peux l’essayer ?",
+                "fr": "Avec je, la forme est peux, avec -x : Je peux l’essayer ?",
+                "de": "Mit je heißt die Form peux, mit -x: Je peux l’essayer ?"
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "il-coute-combien",
+              "context": { "roleId": "vendeuse", "text": "C’est parfait pour vous, monsieur !" },
+              "roleId": "client",
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "coûte" },
+                { "tokenId": "t3", "text": "combien, ce chapeau ?" },
+                { "tokenId": "t4", "text": "Elle" },
+                { "tokenId": "t5", "text": "coûtes" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Chapeau is masculine, so il; with il the verb is coûte.",
+                "fr": "Chapeau est masculin, donc il ; avec il, le verbe est coûte.",
+                "de": "Chapeau ist maskulin, also il; mit il heißt das Verb coûte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 212,
+          "timeLimitS": 318,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the verb in brackets when there is one.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise le verbe entre parenthèses quand il y en a un.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze das Verb in Klammern, wenn eines dasteht."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "vendeuse",
+                  "before": "Bonsoir, monsieur. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Good evening, sir. Can I help you?",
+                    "de": "Guten Abend. Kann ich Ihnen helfen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "client",
+                  "before": "Bonsoir, madame.",
+                  "translation": {
+                    "en": "Good evening, madam. I’m looking for a coat.",
+                    "de": "Guten Abend. Ich suche einen Mantel."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "je-cherche",
+                    "accepted": { "answers": ["Je cherche", "Je recherche"] },
+                    "answerExplanation": {
+                      "en": "He says what he wants to buy: Je cherche + the garment.",
+                      "fr": "Il dit ce qu’il veut acheter : Je cherche + le vêtement.",
+                      "de": "Er sagt, was er kaufen möchte: Je cherche + das Kleidungsstück."
+                    }
+                  },
+                  "after": "un manteau."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "vendeuse",
+                  "before": "D’accord. Quelle est votre taille ?",
+                  "translation": {
+                    "en": "All right. What is your size?",
+                    "de": "In Ordnung. Was ist Ihre Größe?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "client",
+                  "before": "",
+                  "translation": { "en": "I’m a size 50.", "de": "Ich habe Größe 50." },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-fais-du",
+                    "accepted": {
+                      "answers": [
+                        "Je fais du",
+                        "Je fais un",
+                        "Je fais une taille",
+                        "Je fais la taille"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives his size: Je fais du + the number.",
+                      "fr": "Il donne sa taille : Je fais du + le nombre.",
+                      "de": "Er nennt seine Größe: Je fais du + die Zahl."
+                    }
+                  },
+                  "after": "50. (faire)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "vendeuse",
+                  "before": "Voilà un manteau noir en 50.",
+                  "translation": {
+                    "en": "Here is a black coat in size 50.",
+                    "de": "Hier ist ein schwarzer Mantel in Größe 50."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "client",
+                  "before": "Il est joli, mais je n’aime pas le noir.",
+                  "translation": {
+                    "en": "It’s nice, but I don’t like black. Do you have it in grey?",
+                    "de": "Er ist hübsch, aber ich mag kein Schwarz. Haben Sie ihn in Grau?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "vous-lavez-en",
+                    "accepted": {
+                      "answers": ["Vous l’avez en", "Est-ce que vous l’avez en", "L’avez-vous en"]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for another colour: Vous l’avez en + colour.",
+                      "fr": "Il demande une autre couleur : Vous l’avez en + couleur.",
+                      "de": "Er fragt nach einer anderen Farbe: Vous l’avez en + Farbe."
+                    }
+                  },
+                  "after": "gris ? (avoir)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "vendeuse",
+                  "before": "Oui, voilà le manteau gris. La cabine d’essayage est à droite.",
+                  "translation": {
+                    "en": "Yes, here is the grey coat. The fitting room is on the right.",
+                    "de": "Ja, hier ist der graue Mantel. Die Umkleidekabine ist rechts."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "client",
+                  "before": "Merci. Le miroir est où ?",
+                  "translation": {
+                    "en": "Thank you. Where is the mirror?",
+                    "de": "Danke. Wo ist der Spiegel?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "vendeuse",
+                  "before": "Il est à gauche. Alors, le manteau est bien ?",
+                  "translation": {
+                    "en": "It’s on the left. So, is the coat all right?",
+                    "de": "Er ist links. Und, ist der Mantel gut?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "client",
+                  "before": "Oui, il est parfait.",
+                  "translation": {
+                    "en": "Yes, it’s perfect. I’ll take it.",
+                    "de": "Ja, er ist perfekt. Ich nehme ihn."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "je-le-prends",
+                    "accepted": { "answers": ["Je le prends"] },
+                    "answerExplanation": {
+                      "en": "Le stands for le manteau and comes before the verb.",
+                      "fr": "Le remplace le manteau et se place avant le verbe.",
+                      "de": "Le steht für le manteau und kommt vor das Verb."
+                    }
+                  },
+                  "after": ". (prendre, présent)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "vendeuse",
+                  "before": "Très bien, monsieur. Vous voulez aussi un chapeau ?",
+                  "translation": {
+                    "en": "Very good, sir. Would you like a hat too?",
+                    "de": "Sehr gut. Möchten Sie auch einen Hut?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "client",
+                  "before": "",
+                  "translation": {
+                    "en": "No, thank you. Just the coat.",
+                    "de": "Nein, danke. Nur den Mantel."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "non-merci",
+                    "accepted": { "answers": ["Non, merci", "Non merci", "Non, je vous remercie"] },
+                    "answerExplanation": {
+                      "en": "He refuses the hat politely: Non, merci.",
+                      "fr": "Il refuse poliment le chapeau : Non, merci.",
+                      "de": "Er lehnt den Hut höflich ab: Non, merci."
+                    }
+                  },
+                  "after": ". Juste le manteau."
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "vendeuse",
+                  "before": "Ça fait quatre-vingt-dix euros, s’il vous plaît.",
+                  "translation": {
+                    "en": "That’s ninety euros, please.",
+                    "de": "Das macht neunzig Euro, bitte."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "client",
+                  "before": "Voilà. Merci, madame, au revoir !",
+                  "translation": {
+                    "en": "Here you are. Thank you, madam, goodbye!",
+                    "de": "Bitte schön. Danke, auf Wiedersehen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

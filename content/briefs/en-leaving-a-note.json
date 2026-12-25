@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 2,
+  "id": "en-leaving-a-note",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Leaving a note: I’m at the gym, back at six",
+  "objective": {
+    "en": "Leave a short note to say where you are, when you will be back and where dinner is.",
+    "fr": "Laisser un petit mot pour dire où tu es, quand tu rentres et où est le dîner.",
+    "de": "Eine kurze Notiz hinterlassen: wo du bist, wann du zurück bist und wo das Abendessen ist."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:02:06.865Z",
+    "inputHashes": { "outline": "529c55bb327ca37cce4c2890f4b229e92547a54d111174a0b02e2c738a26e61d" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "A mother and her son Ben leave notes for each other on the kitchen table.",
+    "fr": "Une mère et son fils Ben se laissent des petits mots sur la table de la cuisine.",
+    "de": "Eine Mutter und ihr Sohn Ben hinterlassen sich Notizen auf dem Küchentisch."
+  },
+  "coverageNotes": {
+    "en": "Saying where you are (I’m at), when you will be back (Back at), where the food is (Your dinner is in), offering help (Call me if you need anything.) and ending the note (See you tonight.).",
+    "fr": "Dire où l’on est (I’m at), quand on rentre (Back at), où est le repas (Your dinner is in), proposer son aide (Call me if you need anything.) et terminer le mot (See you tonight.).",
+    "de": "Sagen, wo man ist (I’m at), wann man zurück ist (Back at), wo das Essen ist (Your dinner is in), Hilfe anbieten (Call me if you need anything.) und die Notiz beenden (See you tonight.)."
+  },
+  "prerequisites": [
+    {
+      "en": "The verb be, clock times and simple imperatives.",
+      "fr": "Le verbe be, l’heure et les impératifs simples.",
+      "de": "Das Verb be, die Uhrzeit und einfache Imperative."
+    }
+  ],
+  "roles": [
+    {
+      "id": "mother",
+      "label": "the mother",
+      "translation": { "fr": "la mère", "de": "die Mutter" }
+    },
+    { "id": "son", "label": "the son", "translation": { "fr": "le fils", "de": "der Sohn" } }
+  ],
+  "expressions": [
+    {
+      "id": "im-at",
+      "text": "I’m at",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je suis à", "Je suis au"],
+        "de": ["Ich bin in", "Ich bin bei", "Ich bin im"]
+      },
+      "explanation": {
+        "en": "Says where you are: I’m at + the place.",
+        "fr": "Pour dire où tu es : I’m at + le lieu.",
+        "de": "Sagt, wo du bist: I’m at + Ort."
+      },
+      "example": {
+        "text": "I’m at the gym.",
+        "translation": { "fr": "Je suis à la salle de sport.", "de": "Ich bin im Fitnessstudio." }
+      }
+    },
+    {
+      "id": "back-at",
+      "text": "Back at",
+      "openEnd": true,
+      "translations": { "fr": ["De retour à"], "de": ["Zurück um"] },
+      "explanation": {
+        "en": "Says when you will be home again: Back at + the time. It is a short form for notes; the full form is I’ll be back at.",
+        "fr": "Pour dire quand tu rentres : Back at + l’heure. C’est une forme courte pour les petits mots ; la forme complète est I’ll be back at.",
+        "de": "Sagt, wann du wieder da bist: Back at + Uhrzeit. Das ist eine Kurzform für Notizen; die volle Form ist I’ll be back at."
+      },
+      "example": {
+        "text": "Back at six.",
+        "translation": { "fr": "De retour à six heures.", "de": "Zurück um sechs." }
+      }
+    },
+    {
+      "id": "your-dinner",
+      "text": "Your dinner is in",
+      "openEnd": true,
+      "translations": { "fr": ["Ton dîner est dans"], "de": ["Dein Abendessen ist in"] },
+      "explanation": {
+        "en": "Tells someone where their food is: Your dinner is in + the place.",
+        "fr": "Pour dire à quelqu’un où est son repas : Your dinner is in + l’endroit.",
+        "de": "Sagt jemandem, wo sein Essen ist: Your dinner is in + Ort."
+      },
+      "example": {
+        "text": "Your dinner is in the fridge.",
+        "translation": {
+          "fr": "Ton dîner est dans le frigo.",
+          "de": "Dein Abendessen ist im Kühlschrank."
+        }
+      }
+    },
+    {
+      "id": "call-me",
+      "text": "Call me if you need anything.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Appelle-moi si tu as besoin de quelque chose."],
+        "de": ["Ruf mich an, wenn du etwas brauchst."]
+      },
+      "explanation": {
+        "en": "A friendly way to offer help by phone.",
+        "fr": "Une façon gentille de proposer ton aide par téléphone.",
+        "de": "Eine freundliche Art, Hilfe am Telefon anzubieten."
+      },
+      "example": {
+        "text": "I’m at work. Call me if you need anything.",
+        "translation": {
+          "fr": "Je suis au travail. Appelle-moi si tu as besoin de quelque chose.",
+          "de": "Ich bin bei der Arbeit. Ruf mich an, wenn du etwas brauchst."
+        }
+      }
+    },
+    {
+      "id": "see-you-tonight",
+      "text": "See you tonight.",
+      "openEnd": false,
+      "translations": { "fr": ["À ce soir."], "de": ["Bis heute Abend."] },
+      "explanation": {
+        "en": "Ends a note when you will meet again this evening. Use it with family and friends.",
+        "fr": "Termine un petit mot quand vous vous retrouvez le soir même. À utiliser avec la famille et les amis.",
+        "de": "Beendet eine Notiz, wenn ihr euch am selben Abend wiederseht. Für Familie und Freunde."
+      },
+      "example": {
+        "text": "I’m at school now. See you tonight.",
+        "translation": {
+          "fr": "Je suis à l’école maintenant. À ce soir.",
+          "de": "Ich bin jetzt in der Schule. Bis heute Abend."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "note",
+      "term": "note",
+      "teachingForm": "note",
+      "translations": { "fr": ["petit mot", "mot"], "de": ["Notiz", "Zettel"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A short written message for someone.",
+        "fr": "Un court message écrit pour quelqu’un.",
+        "de": "Eine kurze schriftliche Nachricht für jemanden."
+      },
+      "example": {
+        "text": "The note is for Ben.",
+        "translation": { "fr": "Le petit mot est pour Ben.", "de": "Die Notiz ist für Ben." }
+      }
+    },
+    {
+      "id": "gym",
+      "term": "gym",
+      "teachingForm": "gym",
+      "translations": { "fr": ["salle de sport"], "de": ["Fitnessstudio"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A place where you do exercise.",
+        "fr": "Un lieu où l’on fait de l’exercice.",
+        "de": "Ein Ort, an dem man trainiert."
+      },
+      "example": {
+        "text": "The gym is open today.",
+        "translation": {
+          "fr": "La salle de sport est ouverte aujourd’hui.",
+          "de": "Das Fitnessstudio ist heute geöffnet."
+        }
+      }
+    },
+    {
+      "id": "fridge",
+      "term": "fridge",
+      "teachingForm": "fridge",
+      "translations": { "fr": ["frigo", "réfrigérateur"], "de": ["Kühlschrank"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "It keeps food cold. Fridge is the everyday word for refrigerator.",
+        "fr": "Il garde les aliments au froid. Fridge est le mot courant pour refrigerator.",
+        "de": "Er hält Lebensmittel kalt. Fridge ist das Alltagswort für refrigerator."
+      },
+      "example": {
+        "text": "The milk is in the fridge.",
+        "translation": { "fr": "Le lait est dans le frigo.", "de": "Die Milch ist im Kühlschrank." }
+      }
+    },
+    {
+      "id": "microwave",
+      "term": "microwave",
+      "teachingForm": "microwave",
+      "translations": { "fr": ["micro-ondes", "four à micro-ondes"], "de": ["Mikrowelle"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "It makes food hot quickly.",
+        "fr": "Il réchauffe vite les aliments.",
+        "de": "Sie macht Essen schnell warm."
+      },
+      "example": {
+        "text": "The microwave is new.",
+        "translation": { "fr": "Le micro-ondes est neuf.", "de": "Die Mikrowelle ist neu." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

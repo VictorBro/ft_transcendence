@@ -1,0 +1,1539 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-countering-with-a-question",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Et si l’on retournait la question ? Répondre à une objection",
+  "objective": {
+    "en": "Answer an objection with a question that exposes its limits: ask for evidence, a definition or an alternative, or test the reasoning on another case.",
+    "fr": "Répondre à une objection par une question qui en montre les limites : demander une preuve, une définition, une autre solution, ou tester le raisonnement sur un autre cas.",
+    "de": "Auf einen Einwand mit einer Frage antworten, die seine Grenzen zeigt: Belege, eine Definition oder eine Alternative verlangen oder die Logik an einem anderen Fall prüfen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:07:07.561Z",
+    "inputHashes": {
+      "outline": "0ccce2538163c7514d2fe08feea3c0dc43af96efd14010bffb14933c2b16dec0",
+      "brief": "ccc2551024e09cb00ed328cd0b3c6c28089d3f15478b4a1ac119c5edd9646e95"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["contre-exemple", "generalisation", "incoherence"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["raisonnement", "affirmer", "pour-autant", "entendez", "raison", "place"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "commercant",
+                  "text": "Votre projet de rue piétonne est absurde : sans voitures, nos boutiques vont mourir.",
+                  "translation": {
+                    "en": "Your plan for a pedestrian street is absurd: without cars, our shops will die.",
+                    "de": "Ihr Plan für eine Fußgängerstraße ist absurd: Ohne Autos werden unsere Läden sterben."
+                  },
+                  "note": {
+                    "en": "He presents a prediction as if it were a fact.",
+                    "fr": "Il présente une prédiction comme un fait.",
+                    "de": "Er stellt eine Vorhersage als Tatsache hin."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "adjointe",
+                  "text": "Qu’est-ce qui vous permet de l’affirmer ? Avez-vous des chiffres ?",
+                  "translation": {
+                    "en": "What is your basis for saying that? Do you have any figures?",
+                    "de": "Worauf stützen Sie diese Behauptung? Haben Sie Zahlen?"
+                  },
+                  "note": {
+                    "en": "She does not contradict him: she asks for evidence.",
+                    "fr": "Elle ne le contredit pas : elle lui demande une preuve.",
+                    "de": "Sie widerspricht ihm nicht: Sie verlangt einen Beleg."
+                  },
+                  "expressionIds": ["affirmer"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "commercant",
+                  "text": "Dans la ville de mon frère, deux magasins ont fermé après les travaux.",
+                  "translation": {
+                    "en": "In my brother’s town, two shops closed after the works.",
+                    "de": "In der Stadt meines Bruders haben nach den Bauarbeiten zwei Geschäfte geschlossen."
+                  },
+                  "note": {
+                    "en": "Two cases are not enough to prove a general rule.",
+                    "fr": "Deux cas ne suffisent pas à prouver une règle générale.",
+                    "de": "Zwei Fälle reichen nicht, um eine allgemeine Regel zu beweisen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "adjointe",
+                  "text": "Je le déplore. Faut-il pour autant en conclure que toutes les rues piétonnes échouent ?",
+                  "translation": {
+                    "en": "I’m sorry to hear it. Does that mean we should conclude that all pedestrian streets fail?",
+                    "de": "Das bedauere ich. Muss man daraus deshalb gleich schließen, dass alle Fußgängerstraßen scheitern?"
+                  },
+                  "note": {
+                    "en": "She accepts the fact, then questions the generalisation.",
+                    "fr": "Elle admet le fait, puis met en doute la généralisation.",
+                    "de": "Sie räumt die Tatsache ein und stellt dann die Verallgemeinerung infrage."
+                  },
+                  "expressionIds": ["pour-autant"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "commercant",
+                  "text": "Toutes, non. Mais on ne change pas une rue qui fonctionne.",
+                  "translation": {
+                    "en": "Not all of them, no. But you don’t change a street that works.",
+                    "de": "Alle nicht. Aber eine Straße, die funktioniert, verändert man nicht."
+                  },
+                  "note": {
+                    "en": "He gives ground, then moves on to a general principle.",
+                    "fr": "Il recule, puis passe à un principe général.",
+                    "de": "Er gibt nach und wechselt dann zu einem allgemeinen Prinzip."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "adjointe",
+                  "text": "Et si l’on appliquait ce raisonnement à votre propre boutique ? Vous ne l’auriez jamais rénovée.",
+                  "translation": {
+                    "en": "What if we applied that reasoning to your own shop? You would never have renovated it.",
+                    "de": "Und wenn wir diese Logik einmal auf Ihren eigenen Laden übertragen? Sie hätten ihn nie renoviert."
+                  },
+                  "note": {
+                    "en": "Applied to his own case, the principle no longer holds.",
+                    "fr": "Appliqué à son propre cas, le principe ne tient plus.",
+                    "de": "Auf seinen eigenen Fall angewandt, hält das Prinzip nicht mehr stand."
+                  },
+                  "expressionIds": ["raisonnement"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "commercant",
+                  "text": "Ce n’est pas comparable : moi, j’ai avancé à un rythme raisonnable.",
+                  "translation": {
+                    "en": "It’s not comparable: I went ahead at a reasonable pace.",
+                    "de": "Das ist nicht vergleichbar: Ich bin in einem vernünftigen Tempo vorgegangen."
+                  },
+                  "note": {
+                    "en": "Raisonnable is vague: it judges without saying anything precise.",
+                    "fr": "Raisonnable est vague : il juge sans rien dire de précis.",
+                    "de": "Raisonnable ist vage: Es wertet, ohne etwas Genaues zu sagen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "adjointe",
+                  "text": "Qu’entendez-vous au juste par « un rythme raisonnable » ? Un an, deux ans ?",
+                  "translation": {
+                    "en": "What exactly do you mean by “a reasonable pace”? One year, two years?",
+                    "de": "Was genau verstehen Sie unter „einem vernünftigen Tempo“? Ein Jahr, zwei Jahre?"
+                  },
+                  "note": {
+                    "en": "She quotes his words and asks him to define them.",
+                    "fr": "Elle cite ses mots et lui demande de les définir.",
+                    "de": "Sie zitiert seine Worte und bittet ihn, sie zu definieren."
+                  },
+                  "expressionIds": ["entendez"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "commercant",
+                  "text": "Deux ans au moins. Et puis le quartier est déjà à moitié désert le samedi !",
+                  "translation": {
+                    "en": "Two years at least. And besides, the area is already half deserted on Saturdays!",
+                    "de": "Mindestens zwei Jahre. Und außerdem ist das Viertel samstags schon halb leer!"
+                  },
+                  "note": {
+                    "en": "Et puis adds one more objection.",
+                    "fr": "Et puis ajoute une objection de plus.",
+                    "de": "Et puis fügt einen weiteren Einwand hinzu."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "adjointe",
+                  "text": "N’est-ce pas justement une raison de le rendre plus agréable ?",
+                  "translation": {
+                    "en": "Isn’t that precisely a reason to make it more pleasant?",
+                    "de": "Ist das nicht gerade ein Grund, es angenehmer zu gestalten?"
+                  },
+                  "note": {
+                    "en": "The objection becomes an argument in favour of the project.",
+                    "fr": "L’objection devient un argument en faveur du projet.",
+                    "de": "Der Einwand wird zu einem Argument für das Projekt."
+                  },
+                  "expressionIds": ["raison"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "commercant",
+                  "text": "Peut-être, mais pas de cette manière. Je m’y opposerai.",
+                  "translation": {
+                    "en": "Perhaps, but not in this way. I will oppose it.",
+                    "de": "Vielleicht, aber nicht auf diese Weise. Ich werde mich dagegen wehren."
+                  },
+                  "note": {
+                    "en": "He refuses without offering anything else.",
+                    "fr": "Il refuse sans rien offrir d’autre.",
+                    "de": "Er lehnt ab, ohne etwas anderes anzubieten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "adjointe",
+                  "text": "Soit. Que proposez-vous à la place ?",
+                  "translation": {
+                    "en": "Very well. What do you suggest instead?",
+                    "de": "Na gut. Was schlagen Sie stattdessen vor?"
+                  },
+                  "note": {
+                    "en": "Soit (the final t is pronounced) accepts the point before the question.",
+                    "fr": "Soit (on prononce le t final) admet le point avant la question.",
+                    "de": "Soit (das t am Ende wird gesprochen) nimmt den Punkt vor der Frage hin."
+                  },
+                  "expressionIds": ["place"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "commercant",
+                  "text": "Un essai de six mois, avec un bilan chiffré.",
+                  "translation": {
+                    "en": "A six-month trial, with an assessment backed by figures.",
+                    "de": "Einen sechsmonatigen Versuch mit einer Bilanz in Zahlen."
+                  },
+                  "note": {
+                    "en": "The question has led him from refusal to a proposal.",
+                    "fr": "La question l’a fait passer du refus à une proposition.",
+                    "de": "Die Frage hat ihn von der Ablehnung zu einem Vorschlag geführt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "adjointe",
+                  "text": "Voilà une bonne base de discussion.",
+                  "translation": {
+                    "en": "Now that’s a good basis for discussion.",
+                    "de": "Das ist eine gute Gesprächsgrundlage."
+                  },
+                  "note": {
+                    "en": "She closes by acknowledging his contribution.",
+                    "fr": "Elle conclut en saluant son apport.",
+                    "de": "Sie schließt, indem sie seinen Beitrag würdigt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "raisonnement",
+                  "answerExplanation": {
+                    "en": "Tests the logic on another case: si + imparfait.",
+                    "fr": "Teste la logique sur un autre cas : si + imparfait.",
+                    "de": "Prüft die Logik an einem anderen Fall: si + Imparfait."
+                  }
+                },
+                {
+                  "id": "affirmer",
+                  "answerExplanation": {
+                    "en": "Asks what a claim is based on.",
+                    "fr": "Demande sur quoi repose une affirmation.",
+                    "de": "Fragt, worauf eine Behauptung beruht."
+                  }
+                },
+                {
+                  "id": "pour-autant",
+                  "answerExplanation": {
+                    "en": "Accepts the fact but questions the conclusion.",
+                    "fr": "Admet le fait, mais met en doute la conclusion.",
+                    "de": "Räumt die Tatsache ein, bezweifelt aber den Schluss."
+                  }
+                },
+                {
+                  "id": "entendez",
+                  "answerExplanation": {
+                    "en": "Asks for the definition of a word: entendre par.",
+                    "fr": "Demande la définition d’un mot : entendre par.",
+                    "de": "Fragt nach der Definition eines Wortes: entendre par."
+                  }
+                },
+                {
+                  "id": "raison",
+                  "answerExplanation": {
+                    "en": "Turns the objection into an argument for your side.",
+                    "fr": "Fait de l’objection un argument pour ton camp.",
+                    "de": "Macht den Einwand zum Argument für deine Seite."
+                  }
+                },
+                {
+                  "id": "place",
+                  "answerExplanation": {
+                    "en": "Asks for another solution: à la place means “instead”.",
+                    "fr": "Demande une autre solution : à la place introduit un remplacement.",
+                    "de": "Fragt nach einer anderen Lösung: à la place heißt „stattdessen“."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "contre-exemple",
+                  "answerExplanation": {
+                    "en": "A case that contradicts a general claim.",
+                    "fr": "Un cas qui contredit une affirmation générale.",
+                    "de": "Ein Fall, der einer allgemeinen Behauptung widerspricht."
+                  }
+                },
+                {
+                  "id": "generalisation",
+                  "answerExplanation": {
+                    "en": "A conclusion extended from a few cases to all.",
+                    "fr": "Une conclusion étendue de quelques cas à tous.",
+                    "de": "Ein Schluss von einigen Fällen auf alle."
+                  }
+                },
+                {
+                  "id": "incoherence",
+                  "answerExplanation": {
+                    "en": "A point where an argument does not hold together.",
+                    "fr": "Un point où le raisonnement ne se tient pas.",
+                    "de": "Eine Stelle, an der die Argumentation nicht stimmig ist."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["contre-exemple", "generalisation", "incoherence"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "affirmer",
+              "context": {
+                "roleId": "commercant",
+                "text": "Les habitants détestent ce projet, tout le monde le sait."
+              },
+              "roleId": "adjointe",
+              "before": "Tout le monde ?",
+              "after": "Avez-vous mené une enquête ?",
+              "choiceExpressionIds": ["place", "affirmer", "raisonnement", "pour-autant"],
+              "answerExplanation": {
+                "en": "He claims something without proof, and she goes on to mention a survey: she is asking for evidence.",
+                "fr": "Il affirme sans preuve, et elle parle ensuite d’une enquête : elle demande ce qui fonde l’affirmation.",
+                "de": "Er behauptet etwas ohne Beleg, und sie spricht danach von einer Umfrage: Sie fragt nach der Grundlage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "raisonnement",
+              "context": {
+                "roleId": "commercant",
+                "text": "On a toujours vécu sans piste cyclable, donc c’est inutile."
+              },
+              "roleId": "adjointe",
+              "before": "",
+              "after": "l’eau courante ? Nos ancêtres s’en passaient aussi.",
+              "choiceExpressionIds": ["pour-autant", "raison", "raisonnement", "affirmer"],
+              "answerExplanation": {
+                "en": "She moves his logic to another case, named by a noun after à.",
+                "fr": "Elle transpose sa logique à un autre cas, désigné par un nom après à.",
+                "de": "Sie überträgt seine Logik auf einen anderen Fall, den ein Nomen nach à benennt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "pour-autant",
+              "context": {
+                "roleId": "commercant",
+                "text": "La première réunion a été houleuse, je vous le rappelle."
+              },
+              "roleId": "adjointe",
+              "before": "C’est vrai.",
+              "after": "annuler toutes les suivantes ?",
+              "choiceExpressionIds": ["pour-autant", "raisonnement", "affirmer", "place"],
+              "answerExplanation": {
+                "en": "She accepts the fact (C’est vrai), then questions its consequence with an infinitive.",
+                "fr": "Elle admet le fait (C’est vrai), puis met en doute la conséquence avec un infinitif.",
+                "de": "Sie räumt die Tatsache ein (C’est vrai) und bezweifelt dann mit einem Infinitiv die Folge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "entendez",
+              "context": {
+                "roleId": "commercant",
+                "text": "Ces travaux vont durer une éternité !"
+              },
+              "roleId": "adjointe",
+              "before": "",
+              "after": "« une éternité » ? Trois mois, six mois ?",
+              "choiceExpressionIds": ["raison", "pour-autant", "raisonnement", "entendez"],
+              "answerExplanation": {
+                "en": "She quotes his vague word and asks for a precise meaning.",
+                "fr": "Elle cite son mot vague et demande un sens précis.",
+                "de": "Sie zitiert sein vages Wort und fragt nach der genauen Bedeutung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "raison",
+              "context": {
+                "roleId": "commercant",
+                "text": "Plus personne ne se promène ici, la place est trop laide."
+              },
+              "roleId": "adjointe",
+              "before": "",
+              "after": "la réaménager ?",
+              "choiceExpressionIds": ["entendez", "raison", "affirmer", "raisonnement"],
+              "answerExplanation": {
+                "en": "The ugliness he complains of is an argument for redesigning the square.",
+                "fr": "La laideur dont il se plaint est un argument pour réaménager la place.",
+                "de": "Die Hässlichkeit, über die er klagt, spricht für die Umgestaltung des Platzes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "place",
+              "context": {
+                "roleId": "commercant",
+                "text": "Votre plan de stationnement, je n’en veux pas, un point c’est tout."
+              },
+              "roleId": "adjointe",
+              "before": "J’entends bien.",
+              "after": "Nous étudierons toute autre solution.",
+              "choiceExpressionIds": ["affirmer", "entendez", "place", "raison"],
+              "answerExplanation": {
+                "en": "He refuses outright; she asks him for another solution.",
+                "fr": "Il refuse net ; elle lui demande une autre solution.",
+                "de": "Er lehnt rundweg ab; sie fragt ihn nach einer anderen Lösung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "raisonnement",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et si" },
+                { "tokenId": "t2", "text": "l’on" },
+                { "tokenId": "t3", "text": "appliquait" },
+                { "tokenId": "t4", "text": "ce raisonnement" },
+                { "tokenId": "t5", "text": "à" },
+                { "tokenId": "t6", "text": "vos propres" },
+                { "tokenId": "t7", "text": "dépenses ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Et si + subject + imparfait, then the reasoning, then à + the new case.",
+                "fr": "Et si + sujet + imparfait, puis le raisonnement, puis à + le nouveau cas.",
+                "de": "Et si + Subjekt + Imparfait, dann ce raisonnement, dann à + der neue Fall."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "affirmer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce qui" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "permet" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "l’affirmer" },
+                { "tokenId": "t6", "text": "avec une telle assurance ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Qu’est-ce qui is the subject; vous stands before permet, and de introduces the infinitive.",
+                "fr": "Qu’est-ce qui est le sujet ; vous se place avant permet, et de introduit l’infinitif.",
+                "de": "Qu’est-ce qui ist das Subjekt; vous steht vor permet, und de leitet den Infinitiv ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "pour-autant",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Faut-il" },
+                { "tokenId": "t2", "text": "pour autant" },
+                { "tokenId": "t3", "text": "renoncer" },
+                { "tokenId": "t4", "text": "à toute" },
+                { "tokenId": "t5", "text": "réforme ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t1", "t3", "t2", "t4", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "Pour autant usually follows Faut-il directly; it can also stand after the infinitive.",
+                "fr": "Pour autant suit d’ordinaire Faut-il ; il peut aussi se placer après l’infinitif.",
+                "de": "Pour autant folgt meist direkt auf Faut-il; es kann auch nach dem Infinitiv stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "entendez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’entendez-vous" },
+                { "tokenId": "t2", "text": "au juste" },
+                { "tokenId": "t3", "text": "par" },
+                { "tokenId": "t4", "text": "« concertation" },
+                { "tokenId": "t5", "text": "de façade » ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Au juste follows the verb; par introduces the words you quote.",
+                "fr": "Au juste suit le verbe ; par introduit les mots que tu cites.",
+                "de": "Au juste folgt auf das Verb; par leitet die zitierten Worte ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "raison",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "N’est-ce pas" },
+                { "tokenId": "t2", "text": "justement une" },
+                { "tokenId": "t3", "text": "raison" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "poursuivre" },
+                { "tokenId": "t6", "text": "le dialogue ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Une raison de is followed by an infinitive.",
+                "fr": "Une raison de est suivi d’un infinitif.",
+                "de": "Auf une raison de folgt ein Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "place",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Que" },
+                { "tokenId": "t2", "text": "proposez-vous" },
+                { "tokenId": "t3", "text": "à la place" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "ce calendrier ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "À la place can be completed by de + what you want to replace.",
+                "fr": "À la place peut se compléter par de + ce qu’on veut remplacer.",
+                "de": "À la place lässt sich mit de + dem, was ersetzt werden soll, ergänzen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "affirmer",
+              "context": {
+                "roleId": "commercant",
+                "text": "Cette réforme fera fuir tous les médecins, c’est certain."
+              },
+              "roleId": "adjointe",
+              "options": [
+                { "optionId": "o1", "text": "Qu’entendez-vous au juste par « trop cher » ?" },
+                {
+                  "optionId": "o2",
+                  "text": "Certain, dites-vous ? Qu’est-ce qui vous permet de l’affirmer ?"
+                },
+                { "optionId": "o3", "text": "Faut-il pour autant interdire les voitures ?" },
+                { "optionId": "o4", "text": "Vous refusez la fête. Que proposez-vous à la place ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He says he is certain, without proof: she asks what his claim is based on.",
+                "fr": "Il se dit certain, sans preuve : elle demande ce qui fonde son affirmation.",
+                "de": "Er gibt sich sicher, ohne Beleg: Sie fragt, worauf seine Behauptung beruht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "raisonnement",
+              "context": {
+                "roleId": "commercant",
+                "text": "Un usager s’est plaint, donc tout le service est mauvais."
+              },
+              "roleId": "adjointe",
+              "options": [
+                { "optionId": "o1", "text": "Qu’entendez-vous au juste par « trop lent » ?" },
+                {
+                  "optionId": "o2",
+                  "text": "Vous ne voulez plus du marché. Que proposez-vous à la place ?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "N’est-ce pas justement une raison de planter des arbres ?"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Et si l’on appliquait ce raisonnement à votre boutique ? Un client déçu, et il faudrait fermer ?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She applies his hasty generalisation to his own shop.",
+                "fr": "Elle applique sa généralisation hâtive à sa propre boutique.",
+                "de": "Sie überträgt seine voreilige Verallgemeinerung auf seinen eigenen Laden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "pour-autant",
+              "context": {
+                "roleId": "commercant",
+                "text": "Le nouveau tramway est tombé en panne dès le premier jour."
+              },
+              "roleId": "adjointe",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Une panne, certes. Faut-il pour autant supprimer la ligne ?"
+                },
+                { "optionId": "o2", "text": "Qu’entendez-vous au juste par « trop bruyant » ?" },
+                {
+                  "optionId": "o3",
+                  "text": "Vous rejetez le tramway gratuit. Que proposez-vous à la place ?"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "N’est-ce pas justement une raison de rouvrir la piscine ?"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She admits the breakdown but rejects an excessive conclusion.",
+                "fr": "Elle admet la panne, mais refuse une conclusion excessive.",
+                "de": "Sie räumt die Panne ein, lehnt aber einen überzogenen Schluss ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "entendez",
+              "context": {
+                "roleId": "commercant",
+                "text": "Votre consultation n’était pas vraiment démocratique."
+              },
+              "roleId": "adjointe",
+              "options": [
+                { "optionId": "o1", "text": "Faut-il pour autant reboucher la piscine ?" },
+                {
+                  "optionId": "o2",
+                  "text": "N’est-ce pas justement une raison de garder les lampadaires ?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Qu’entendez-vous au juste par « démocratique » ? Chacun pouvait voter."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Vous ne voulez pas de parking. Que proposez-vous à la place ?"
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She picks up his word démocratique and asks him to define it.",
+                "fr": "Elle reprend son mot démocratique et lui demande de le définir.",
+                "de": "Sie greift sein Wort démocratique auf und bittet ihn, es zu definieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "raison",
+              "context": {
+                "roleId": "commercant",
+                "text": "Les jeunes s’ennuient dans ce quartier, ils ne pensent qu’à partir."
+              },
+              "roleId": "adjointe",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ils adorent donc le quartier. Qu’est-ce qui leur plaît tant ?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "N’est-ce pas justement une raison de leur ouvrir un lieu à eux ?"
+                },
+                { "optionId": "o3", "text": "Qu’entendez-vous au juste par « trop cher » ?" },
+                { "optionId": "o4", "text": "Faut-il pour autant démolir la gare ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Their boredom becomes an argument for opening a place for them.",
+                "fr": "Leur ennui devient un argument pour leur ouvrir un lieu.",
+                "de": "Ihre Langeweile wird zum Argument dafür, ihnen einen Ort zu schaffen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "place",
+              "context": { "roleId": "commercant", "text": "Votre budget, je le rejette en bloc." },
+              "roleId": "adjointe",
+              "options": [
+                { "optionId": "o1", "text": "C’est votre droit. Que proposez-vous à la place ?" },
+                {
+                  "optionId": "o2",
+                  "text": "Vous l’approuvez donc. Qu’est-ce qui vous a convaincu ?"
+                },
+                { "optionId": "o3", "text": "Faut-il pour autant fermer la piscine ?" },
+                { "optionId": "o4", "text": "Qu’entendez-vous au juste par « trop bruyant » ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He rejects everything: she asks for his own proposal.",
+                "fr": "Il rejette tout : elle lui demande sa propre proposition.",
+                "de": "Er lehnt alles ab: Sie fragt nach seinem eigenen Vorschlag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-contre-exemple",
+              "wordId": "contre-exemple",
+              "prompt": { "en": "counterexample", "de": "Gegenbeispiel" },
+              "accepted": { "answers": ["un contre-exemple", "un contrexemple"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un contre-exemple.",
+                "fr": "Nom masculin : un contre-exemple.",
+                "de": "Maskulines Nomen: un contre-exemple."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-generalisation",
+              "wordId": "generalisation",
+              "prompt": { "en": "generalisation", "de": "Verallgemeinerung" },
+              "accepted": { "answers": ["une généralisation"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une généralisation.",
+                "fr": "Nom féminin : une généralisation.",
+                "de": "Feminines Nomen: une généralisation."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-incoherence",
+              "wordId": "incoherence",
+              "prompt": { "en": "inconsistency (incoh…)", "de": "Inkonsistenz (incoh…)" },
+              "accepted": { "answers": ["une incohérence"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une incohérence.",
+                "fr": "Nom féminin : une incohérence.",
+                "de": "Feminines Nomen: une incohérence."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "affirmer",
+              "context": {
+                "roleId": "commercant",
+                "text": "Ce parc attirera forcément des délinquants."
+              },
+              "roleId": "adjointe",
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce qui" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "permet" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "l’affirmer sans preuve ?" },
+                { "tokenId": "t7", "text": "Qu’est-ce que" },
+                { "tokenId": "t8", "text": "permettent" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Qu’est-ce qui is the subject, so the verb is singular: permet.",
+                "fr": "Qu’est-ce qui est le sujet, donc le verbe est au singulier : permet.",
+                "de": "Qu’est-ce qui ist das Subjekt, also steht das Verb im Singular: permet."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "raisonnement",
+              "context": {
+                "roleId": "commercant",
+                "text": "Un accident a eu lieu sur cette piste : il faut donc la fermer."
+              },
+              "roleId": "adjointe",
+              "tokens": [
+                { "tokenId": "t1", "text": "Et si" },
+                { "tokenId": "t2", "text": "l’on" },
+                { "tokenId": "t3", "text": "appliquait" },
+                { "tokenId": "t4", "text": "ce raisonnement" },
+                { "tokenId": "t5", "text": "à" },
+                { "tokenId": "t6", "text": "l’autoroute ?" },
+                { "tokenId": "t7", "text": "appliquerait" },
+                { "tokenId": "t8", "text": "au" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Et si takes the imparfait here, not the conditional; à does not contract before l’.",
+                "fr": "Et si demande ici l’imparfait, pas le conditionnel ; à ne se contracte pas devant l’.",
+                "de": "Et si verlangt hier das Imparfait, nicht das Conditionnel; à wird vor l’ nicht zusammengezogen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "pour-autant",
+              "context": {
+                "roleId": "commercant",
+                "text": "Le prototype est tombé en panne deux fois."
+              },
+              "roleId": "adjointe",
+              "tokens": [
+                { "tokenId": "t1", "text": "Faut-il pour" },
+                { "tokenId": "t2", "text": "autant" },
+                { "tokenId": "t3", "text": "renoncer" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "tout le projet ?" },
+                { "tokenId": "t6", "text": "tant" },
+                { "tokenId": "t7", "text": "de" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed expression is pour autant, and renoncer takes à.",
+                "fr": "L’expression figée est pour autant, et renoncer se construit avec à.",
+                "de": "Die feste Wendung lautet pour autant, und renoncer steht mit à."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "raison",
+              "context": {
+                "roleId": "commercant",
+                "text": "Les trottoirs sont trop étroits pour les poussettes."
+              },
+              "roleId": "adjointe",
+              "tokens": [
+                { "tokenId": "t1", "text": "N’est-ce pas" },
+                { "tokenId": "t2", "text": "justement une" },
+                { "tokenId": "t3", "text": "raison" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "les" },
+                { "tokenId": "t6", "text": "élargir ?" },
+                { "tokenId": "t7", "text": "raisonnement" },
+                { "tokenId": "t8", "text": "à" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Une raison is feminine and takes de + infinitive here; raisonnement is masculine.",
+                "fr": "Une raison est féminin et se construit ici avec de + infinitif ; raisonnement est masculin.",
+                "de": "Une raison ist feminin und steht hier mit de + Infinitiv; raisonnement ist maskulin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 212,
+          "timeLimitS": 318,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson that uses the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon qui contient les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion, der die Wörter in Klammern enthält."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "commercant",
+                  "before": "Éteindre les lampadaires à minuit, c’est offrir la rue aux voleurs !",
+                  "translation": {
+                    "en": "Switching off the street lights at midnight means handing the street over to thieves!",
+                    "de": "Die Straßenlaternen um Mitternacht auszuschalten heißt, die Straße den Dieben zu überlassen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "adjointe",
+                  "before": "Aux voleurs ?",
+                  "translation": {
+                    "en": "To thieves? What is your basis for saying that?",
+                    "de": "Den Dieben? Worauf stützen Sie diese Behauptung?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "affirmer",
+                    "accepted": {
+                      "answers": [
+                        "Qu’est-ce qui vous permet de l’affirmer",
+                        "Qu’est-ce qui vous permet d’affirmer cela",
+                        "Qu’est-ce qui vous permet d’affirmer ça",
+                        "Qu’est-ce qui vous permet d’affirmer une telle chose",
+                        "Qu’est-ce qui vous permet d’affirmer une chose pareille"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for evidence: Qu’est-ce qui vous permet de l’affirmer ?",
+                      "fr": "Elle demande une preuve : Qu’est-ce qui vous permet de l’affirmer ?",
+                      "de": "Sie verlangt einen Beleg: Qu’est-ce qui vous permet de l’affirmer ?"
+                    }
+                  },
+                  "after": "? (permettre, affirmer)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "commercant",
+                  "before": "Il y a eu un cambriolage dans ma rue, une nuit de panne.",
+                  "translation": {
+                    "en": "There was a burglary in my street one night during a power cut.",
+                    "de": "In meiner Straße gab es in einer Nacht mit Stromausfall einen Einbruch."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "adjointe",
+                  "before": "C’est regrettable.",
+                  "translation": {
+                    "en": "That’s regrettable. Does that mean we should light the whole town until morning?",
+                    "de": "Das ist bedauerlich. Muss man deshalb gleich die ganze Stadt bis zum Morgen beleuchten?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "pour-autant",
+                    "accepted": {
+                      "answers": [
+                        "Faut-il pour autant",
+                        "Est-ce qu’il faut pour autant",
+                        "Pour autant, faut-il",
+                        "Pour autant, est-ce qu’il faut",
+                        "Faudrait-il pour autant",
+                        "Est-ce qu’il faudrait pour autant",
+                        "Pour autant, faudrait-il"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She accepts the fact but not the conclusion: Faut-il pour autant + infinitive.",
+                      "fr": "Elle admet le fait, mais pas la conclusion : Faut-il pour autant + infinitif.",
+                      "de": "Sie räumt die Tatsache ein, aber nicht den Schluss: Faut-il pour autant + Infinitiv."
+                    }
+                  },
+                  "after": "éclairer toute la ville jusqu’au matin ? (falloir, autant)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "commercant",
+                  "before": "En tout cas, votre plan n’est pas raisonnable.",
+                  "translation": {
+                    "en": "In any case, your plan isn’t reasonable.",
+                    "de": "Jedenfalls ist Ihr Plan nicht vernünftig."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "adjointe",
+                  "before": "",
+                  "translation": {
+                    "en": "What exactly do you mean by “reasonable”?",
+                    "de": "Was genau verstehen Sie unter „vernünftig“?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "entendez",
+                    "accepted": {
+                      "answers": [
+                        "Qu’entendez-vous au juste par",
+                        "Qu’est-ce que vous entendez au juste par",
+                        "Au juste, qu’entendez-vous par",
+                        "Au juste, qu’est-ce que vous entendez par",
+                        "Vous entendez quoi au juste par"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks him to define his word: Qu’entendez-vous au juste par … ?",
+                      "fr": "Elle lui demande de définir son mot : Qu’entendez-vous au juste par … ?",
+                      "de": "Sie bittet ihn, sein Wort zu definieren: Qu’entendez-vous au juste par … ?"
+                    }
+                  },
+                  "after": "« raisonnable » ? (entendre, au juste)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "commercant",
+                  "before": "Je veux dire que les gens rentrent tard et qu’ils ont peur dans le noir.",
+                  "translation": {
+                    "en": "I mean that people come home late and are afraid in the dark.",
+                    "de": "Ich meine, dass die Leute spät nach Hause kommen und im Dunkeln Angst haben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "adjointe",
+                  "before": "C’est pourquoi nous garderons des lampes allumées près des arrêts de bus.",
+                  "translation": {
+                    "en": "That’s why we will keep some lamps on near the bus stops.",
+                    "de": "Deshalb lassen wir in der Nähe der Bushaltestellen einige Lampen an."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "commercant",
+                  "before": "Cela ne suffira pas. Je refuse ce plan tout entier.",
+                  "translation": {
+                    "en": "That won’t be enough. I reject the entire plan.",
+                    "de": "Das wird nicht reichen. Ich lehne den gesamten Plan ab."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "adjointe",
+                  "before": "Très bien.",
+                  "translation": {
+                    "en": "Very well. What do you suggest instead?",
+                    "de": "Nun gut. Was schlagen Sie stattdessen vor?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "place",
+                    "accepted": {
+                      "answers": [
+                        "Que proposez-vous à la place",
+                        "Qu’est-ce que vous proposez à la place",
+                        "Et que proposez-vous à la place",
+                        "Et qu’est-ce que vous proposez à la place",
+                        "À la place, que proposez-vous",
+                        "Que nous proposez-vous à la place",
+                        "Qu’est-ce que vous nous proposez à la place",
+                        "Vous proposez quoi à la place"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for another solution: Que proposez-vous à la place ?",
+                      "fr": "Elle demande une autre solution : Que proposez-vous à la place ?",
+                      "de": "Sie fragt nach einer anderen Lösung: Que proposez-vous à la place ?"
+                    }
+                  },
+                  "after": "? (proposer, à la place)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "commercant",
+                  "before": "Ne touchez à rien : on a toujours éclairé la ville ainsi.",
+                  "translation": {
+                    "en": "Don’t touch anything: the town has always been lit this way.",
+                    "de": "Ändern Sie nichts: Die Stadt wurde schon immer so beleuchtet."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "adjointe",
+                  "before": "",
+                  "translation": {
+                    "en": "What if we applied that reasoning to gas lighting? We would still have it.",
+                    "de": "Und wenn wir diese Logik einmal auf die Gasbeleuchtung übertragen? Wir hätten sie noch heute."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "raisonnement",
+                    "accepted": {
+                      "answers": [
+                        "Et si l’on appliquait ce raisonnement à",
+                        "Et si on appliquait ce raisonnement à",
+                        "Et si nous appliquions ce raisonnement à",
+                        "Si l’on appliquait ce raisonnement à",
+                        "Si on appliquait ce raisonnement à",
+                        "Si nous appliquions ce raisonnement à",
+                        "Et si l’on appliquait un tel raisonnement à",
+                        "Et si on appliquait un tel raisonnement à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She tests his logic on another case: Et si l’on appliquait ce raisonnement à … ?",
+                      "fr": "Elle teste sa logique sur un autre cas : Et si l’on appliquait ce raisonnement à … ?",
+                      "de": "Sie prüft seine Logik an einem anderen Fall: Et si l’on appliquait ce raisonnement à … ?"
+                    }
+                  },
+                  "after": "l’éclairage au gaz ? Nous l’aurions encore. (appliquer, raisonnement)"
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "commercant",
+                  "before": "Vous marquez un point. Mettons l’idée à l’essai pendant l’hiver.",
+                  "translation": {
+                    "en": "You have a point there. Let’s give the idea a trial over the winter.",
+                    "de": "Der Punkt geht an Sie. Probieren wir die Idee im Winter aus."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "adjointe",
+                  "before": "Entendu. Nous ferons le bilan ensemble au printemps.",
+                  "translation": {
+                    "en": "Agreed. We’ll review the results together in the spring.",
+                    "de": "Einverstanden. Im Frühling ziehen wir gemeinsam Bilanz."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1630 @@
+{
+  "schemaVersion": 2,
+  "id": "en-escalating-a-complaint",
+  "lang": "en",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "This is the third time I’ve raised it: escalating a complaint",
+  "objective": {
+    "en": "Take a complaint to a rail company or an airline further: reject a weak answer, say what you want, set a deadline and ask for a manager.",
+    "fr": "Faire avancer une réclamation auprès d’une compagnie ferroviaire ou aérienne : refuser une réponse insuffisante, dire ce que tu veux, fixer un délai et demander un responsable.",
+    "de": "Eine Beschwerde bei einer Bahn- oder Fluggesellschaft weiterverfolgen: eine schwache Antwort ablehnen, sagen, was du willst, eine Frist setzen und eine höhere Stelle verlangen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:54:00.799Z",
+    "inputHashes": {
+      "outline": "381f40a6fd4c74579c18d784f7864b33d1a8a42949bb7f71e6e57ce288a8c37a",
+      "brief": "4d472d09b9be477361ee95c46563ee3c1dda2961ea668c9d039af0df47fa6c60"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["ombudsman", "goodwill-gesture", "backlog"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "third-time",
+                "doesnt-address",
+                "not-prepared",
+                "asking-for",
+                "escalate",
+                "unless",
+                "no-choice",
+                "in-writing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "agent",
+                  "text": "Northway Trains, customer relations, Daniel speaking. How can I help?",
+                  "translation": {
+                    "fr": "Northway Trains, service client, Daniel à l’appareil. En quoi puis-je vous aider ?",
+                    "de": "Northway Trains, Kundenservice, Daniel am Apparat. Wie kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "Customer relations is the department that deals with complaints. Note the agent’s name: it may be useful later.",
+                    "fr": "Customer relations est le service qui traite les réclamations. Note le nom du conseiller : il peut te servir plus tard.",
+                    "de": "Customer relations ist die Abteilung für Beschwerden. Notiere dir den Namen des Beraters: Er kann später nützlich sein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "passenger",
+                  "text": "Hello, it’s Claire Hale. This is the third time I’ve raised the same complaint, and I still haven’t had a proper answer.",
+                  "translation": {
+                    "fr": "Bonjour, Claire Hale à l’appareil. C’est la troisième fois que je signale le même problème, et je n’ai toujours pas eu de vraie réponse.",
+                    "de": "Guten Tag, hier ist Claire Hale. Das ist das dritte Mal, dass ich dieselbe Beschwerde anspreche, und ich habe immer noch keine richtige Antwort."
+                  },
+                  "note": {
+                    "en": "She states the history first. This shows that the case is not new.",
+                    "fr": "Elle rappelle d’abord l’historique. Cela montre que le dossier n’est pas nouveau.",
+                    "de": "Sie nennt zuerst die Vorgeschichte. Das zeigt, dass der Fall nicht neu ist."
+                  },
+                  "expressionIds": ["third-time"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "agent",
+                  "text": "I’m sorry to hear that, Ms Hale. I can see we’ve sent you a £10 voucher as a goodwill gesture.",
+                  "translation": {
+                    "fr": "J’en suis désolé, madame Hale. Je vois que nous vous avons envoyé un bon de 10 livres à titre de geste commercial.",
+                    "de": "Das tut mir leid, Frau Hale. Ich sehe, dass wir Ihnen aus Kulanz einen Gutschein über 10 Pfund geschickt haben."
+                  },
+                  "note": {
+                    "en": "By calling it a goodwill gesture, the company avoids saying that it owes her money.",
+                    "fr": "En parlant de geste commercial, l’entreprise évite de dire qu’elle lui doit de l’argent.",
+                    "de": "Mit dem Wort goodwill gesture vermeidet die Firma zu sagen, dass sie ihr Geld schuldet."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "passenger",
+                  "text": "That doesn’t address the problem. Your last train was cancelled and I had to pay £90 for a taxi.",
+                  "translation": {
+                    "fr": "Cela ne répond pas au problème. Votre dernier train a été annulé et j’ai dû payer 90 livres de taxi.",
+                    "de": "Das ist keine Antwort auf das Problem. Ihr letzter Zug fiel aus und ich musste 90 Pfund für ein Taxi bezahlen."
+                  },
+                  "note": {
+                    "en": "She rejects the answer, then gives facts and a figure instead of getting angry.",
+                    "fr": "Elle rejette la réponse, puis donne des faits et un montant au lieu de se fâcher.",
+                    "de": "Sie weist die Antwort zurück und nennt dann Fakten und einen Betrag, statt wütend zu werden."
+                  },
+                  "expressionIds": ["doesnt-address"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "agent",
+                  "text": "I do understand, but the voucher is the most I can offer.",
+                  "translation": {
+                    "fr": "Je comprends tout à fait, mais ce bon est le maximum que je puisse proposer.",
+                    "de": "Ich verstehe Sie durchaus, aber mehr als den Gutschein kann ich nicht anbieten."
+                  },
+                  "note": {
+                    "en": "The most I can offer hints that someone else may be able to offer more.",
+                    "fr": "The most I can offer laisse entendre que quelqu’un d’autre peut peut-être proposer plus.",
+                    "de": "The most I can offer deutet an, dass jemand anderes vielleicht mehr anbieten kann."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "passenger",
+                  "text": "I’m not prepared to accept a voucher. What I’m asking for is a full refund of the taxi fare.",
+                  "translation": {
+                    "fr": "Je ne suis pas disposée à accepter un bon. Ce que je demande, c’est le remboursement intégral du taxi.",
+                    "de": "Ich bin nicht bereit, einen Gutschein zu akzeptieren. Was ich verlange, ist die volle Erstattung der Taxikosten."
+                  },
+                  "note": {
+                    "en": "Two steps that work well together: refuse the offer, then name the solution you want.",
+                    "fr": "Deux étapes qui vont bien ensemble : refuse l’offre, puis nomme la solution que tu veux.",
+                    "de": "Zwei Schritte, die gut zusammenpassen: Lehne das Angebot ab und nenne dann die gewünschte Lösung."
+                  },
+                  "expressionIds": ["not-prepared", "asking-for"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "agent",
+                  "text": "I’m afraid I don’t have the authority to approve that.",
+                  "translation": {
+                    "fr": "Je crains de ne pas être habilité à l’accorder.",
+                    "de": "Ich bin leider nicht befugt, das zu genehmigen."
+                  },
+                  "note": {
+                    "en": "This is the right moment to escalate: he cannot decide, so you need someone who can.",
+                    "fr": "C’est le bon moment pour faire remonter : il ne peut pas décider, il te faut donc quelqu’un qui le peut.",
+                    "de": "Das ist der richtige Moment zum Eskalieren: Er kann nicht entscheiden, also brauchst du jemanden, der es kann."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "passenger",
+                  "text": "In that case, I’d like to escalate this to someone who does.",
+                  "translation": {
+                    "fr": "Dans ce cas, je voudrais faire remonter ce problème à quelqu’un qui l’est.",
+                    "de": "In diesem Fall möchte ich mich damit an jemanden wenden, der dazu befugt ist."
+                  },
+                  "note": {
+                    "en": "Someone who does means someone who does have the authority.",
+                    "fr": "Someone who does signifie « quelqu’un qui est habilité à le faire ».",
+                    "de": "Someone who does heißt: jemand, der diese Befugnis hat."
+                  },
+                  "expressionIds": ["escalate"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "agent",
+                  "text": "I can pass it to my manager, but there’s a backlog, so it may take a few weeks.",
+                  "translation": {
+                    "fr": "Je peux transmettre à ma responsable, mais il y a du retard accumulé ; cela peut donc prendre quelques semaines.",
+                    "de": "Ich kann es an meine Vorgesetzte weitergeben, aber es gibt einen Rückstand, es kann also ein paar Wochen dauern."
+                  },
+                  "note": {
+                    "en": "A vague time such as a few weeks is a good reason to set your own deadline.",
+                    "fr": "Un délai vague comme a few weeks est une bonne raison de fixer ta propre échéance.",
+                    "de": "Eine vage Angabe wie a few weeks ist ein guter Grund, selbst eine Frist zu setzen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "passenger",
+                  "text": "Unless this is resolved by the end of the month, I’ll have no choice but to go to the ombudsman.",
+                  "translation": {
+                    "fr": "Si ce n’est pas réglé d’ici la fin du mois, je n’aurai pas d’autre choix que de saisir le médiateur.",
+                    "de": "Wenn das nicht bis Ende des Monats geklärt wird, bleibt mir nichts anderes übrig, als mich an den Ombudsmann zu wenden."
+                  },
+                  "note": {
+                    "en": "A complete ultimatum: condition, deadline, consequence. Only announce a step you would really take.",
+                    "fr": "Un ultimatum complet : condition, délai, conséquence. N’annonce qu’une mesure que tu prendrais vraiment.",
+                    "de": "Ein vollständiges Ultimatum: Bedingung, Frist, Folge. Kündige nur an, was du wirklich tun würdest."
+                  },
+                  "expressionIds": ["unless", "no-choice"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "agent",
+                  "text": "Understood. My manager will call you by Friday.",
+                  "translation": {
+                    "fr": "C’est noté. Ma responsable vous appellera d’ici vendredi.",
+                    "de": "Verstanden. Meine Vorgesetzte ruft Sie bis Freitag an."
+                  },
+                  "note": {
+                    "en": "By Friday means on Friday at the latest.",
+                    "fr": "By Friday signifie « vendredi au plus tard ».",
+                    "de": "By Friday heißt „spätestens am Freitag“."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "passenger",
+                  "text": "Thank you. Could you put that in writing?",
+                  "translation": {
+                    "fr": "Merci. Pourriez-vous me le confirmer par écrit ?",
+                    "de": "Danke. Könnten Sie mir das schriftlich geben?"
+                  },
+                  "note": {
+                    "en": "She stays polite to the end and makes sure she has proof of the promise.",
+                    "fr": "Elle reste polie jusqu’au bout et s’assure d’avoir une preuve de la promesse.",
+                    "de": "Sie bleibt bis zum Schluss höflich und sichert sich einen Beleg für die Zusage."
+                  },
+                  "expressionIds": ["in-writing"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "third-time",
+                  "answerExplanation": {
+                    "en": "To raise an issue is to bring it up formally.",
+                    "fr": "To raise an issue, c’est signaler un problème de façon assez formelle.",
+                    "de": "To raise an issue heißt, ein Problem förmlich anzusprechen."
+                  }
+                },
+                {
+                  "id": "doesnt-address",
+                  "answerExplanation": {
+                    "en": "To address a problem is to deal with it. Here, the answer fails to do so.",
+                    "fr": "To address a problem, c’est traiter un problème. Ici, la réponse ne le fait pas.",
+                    "de": "To address a problem heißt, auf ein Problem einzugehen. Hier tut die Antwort das nicht."
+                  }
+                },
+                {
+                  "id": "not-prepared",
+                  "answerExplanation": {
+                    "en": "Prepared to means willing to here: a firm refusal.",
+                    "fr": "Ici, prepared to signifie « disposé à » : c’est un refus ferme.",
+                    "de": "Prepared to heißt hier „bereit zu“: eine klare Ablehnung."
+                  }
+                },
+                {
+                  "id": "asking-for",
+                  "answerExplanation": {
+                    "en": "Introduces the exact solution you want.",
+                    "fr": "Introduit la solution précise que tu veux.",
+                    "de": "Leitet genau die Lösung ein, die du willst."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "escalate",
+                  "answerExplanation": {
+                    "en": "To escalate a complaint is to take it to someone with more authority.",
+                    "fr": "To escalate a complaint, c’est la porter devant quelqu’un qui a plus de pouvoir.",
+                    "de": "To escalate a complaint heißt, sich damit an jemanden mit mehr Befugnissen zu wenden."
+                  }
+                },
+                {
+                  "id": "unless",
+                  "answerExplanation": {
+                    "en": "Unless means if not: it sets the condition of the ultimatum.",
+                    "fr": "Unless signifie « si… ne… pas » : il pose la condition de l’ultimatum.",
+                    "de": "Unless heißt „wenn nicht“: Es nennt die Bedingung des Ultimatums."
+                  }
+                },
+                {
+                  "id": "no-choice",
+                  "answerExplanation": {
+                    "en": "Announces a step you say you are forced to take.",
+                    "fr": "Annonce une mesure que tu te dis obligé de prendre.",
+                    "de": "Kündigt einen Schritt an, zu dem du dich gezwungen siehst."
+                  }
+                },
+                {
+                  "id": "in-writing",
+                  "answerExplanation": {
+                    "en": "In writing means on paper or by email, not just spoken.",
+                    "fr": "In writing signifie « par écrit », sur papier ou par e-mail.",
+                    "de": "In writing heißt „schriftlich“, auf Papier oder per E-Mail."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "ombudsman",
+                  "answerExplanation": {
+                    "en": "An independent official or body that settles disputes with companies.",
+                    "fr": "Une personne ou un organisme indépendant qui règle les litiges avec les entreprises.",
+                    "de": "Eine unabhängige Person oder Stelle, die Streit mit Firmen schlichtet."
+                  }
+                },
+                {
+                  "id": "goodwill-gesture",
+                  "answerExplanation": {
+                    "en": "Something offered to keep a customer happy.",
+                    "fr": "Ce que l’on offre pour satisfaire un client.",
+                    "de": "Etwas, das man anbietet, um Kunden zufriedenzustellen."
+                  }
+                },
+                {
+                  "id": "backlog",
+                  "answerExplanation": {
+                    "en": "Work that has piled up and is still waiting.",
+                    "fr": "Du travail qui s’est accumulé et qui attend encore.",
+                    "de": "Arbeit, die sich angesammelt hat und noch wartet."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-page-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-1",
+              "expressionId": "third-time",
+              "context": {
+                "roleId": "agent",
+                "text": "Is this the first time you’ve contacted us about your seat?"
+              },
+              "roleId": "passenger",
+              "before": "No, it isn’t.",
+              "after": "it, and nobody has called me back.",
+              "choiceExpressionIds": ["third-time", "asking-for", "unless", "escalate"],
+              "answerExplanation": {
+                "en": "She corrects the agent: it is the third time. Raised needs an object, here it.",
+                "fr": "Elle corrige le conseiller : c’est la troisième fois. Raised demande un complément, ici it.",
+                "de": "Sie korrigiert den Berater: Es ist das dritte Mal. Raised braucht ein Objekt, hier it."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-2",
+              "expressionId": "doesnt-address",
+              "context": {
+                "roleId": "agent",
+                "text": "We’ve sent you a list of our opening hours."
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "the question I asked about my lost luggage.",
+              "choiceExpressionIds": ["doesnt-address", "escalate", "unless", "no-choice"],
+              "answerExplanation": {
+                "en": "The answer is off the point. Address is followed directly by its object: the question.",
+                "fr": "La réponse est hors sujet. Address est suivi directement de son complément : the question.",
+                "de": "Die Antwort geht am Thema vorbei. Auf address folgt direkt das Objekt: the question."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-3",
+              "expressionId": "not-prepared",
+              "context": {
+                "roleId": "agent",
+                "text": "All we can offer is a £20 voucher for your £300 flight."
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "such a small amount.",
+              "choiceExpressionIds": ["not-prepared", "escalate", "unless", "no-choice"],
+              "answerExplanation": {
+                "en": "She refuses the offer: accept + such a small amount.",
+                "fr": "Elle refuse l’offre : accept + such a small amount.",
+                "de": "Sie lehnt das Angebot ab: accept + such a small amount."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-4",
+              "expressionId": "asking-for",
+              "context": {
+                "roleId": "agent",
+                "text": "What would put this right, as far as you’re concerned?"
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "a written apology and my money back.",
+              "choiceExpressionIds": ["asking-for", "escalate", "unless", "no-choice"],
+              "answerExplanation": {
+                "en": "The agent asks for her solution, so she names it after What I’m asking for is.",
+                "fr": "Le conseiller lui demande sa solution : elle la nomme après What I’m asking for is.",
+                "de": "Der Berater fragt nach ihrer Lösung, also nennt sie sie nach What I’m asking for is."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-5",
+              "expressionId": "escalate",
+              "context": {
+                "roleId": "agent",
+                "text": "I’m afraid I can’t authorise a refund of that size."
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "to somebody who can.",
+              "choiceExpressionIds": ["escalate", "third-time", "doesnt-address", "not-prepared"],
+              "answerExplanation": {
+                "en": "You escalate something to somebody with more authority.",
+                "fr": "On dit escalate something to somebody, vers quelqu’un qui a plus de pouvoir.",
+                "de": "Man sagt escalate something to somebody, also an jemanden mit mehr Befugnissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-6",
+              "expressionId": "unless",
+              "context": { "roleId": "agent", "text": "We’ll look into it when we have time." },
+              "roleId": "passenger",
+              "before": "",
+              "after": "by Monday, I’ll contact the regulator.",
+              "choiceExpressionIds": ["unless", "third-time", "doesnt-address", "asking-for"],
+              "answerExplanation": {
+                "en": "A deadline and a consequence follow, so the sentence needs a condition: Unless this is resolved.",
+                "fr": "Un délai et une conséquence suivent : il faut donc une condition, Unless this is resolved.",
+                "de": "Es folgen Frist und Konsequenz, also braucht der Satz eine Bedingung: Unless this is resolved."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-7",
+              "expressionId": "no-choice",
+              "context": {
+                "roleId": "agent",
+                "text": "We won’t be changing our decision, I’m afraid."
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "take legal advice.",
+              "choiceExpressionIds": ["no-choice", "not-prepared", "asking-for", "third-time"],
+              "answerExplanation": {
+                "en": "But to is followed by the base form take.",
+                "fr": "But to est suivi de la base verbale take.",
+                "de": "Auf but to folgt die Grundform take."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-8",
+              "expressionId": "in-writing",
+              "context": {
+                "roleId": "agent",
+                "text": "You’ll have the full refund within five days, Ms Hale."
+              },
+              "roleId": "passenger",
+              "before": "That’s good to hear.",
+              "after": "",
+              "choiceExpressionIds": ["in-writing", "unless", "doesnt-address", "asking-for"],
+              "answerExplanation": {
+                "en": "She is happy with the promise and wants proof of it. The other expressions need something after them.",
+                "fr": "La promesse lui convient et elle en veut une preuve. Les autres expressions demandent une suite.",
+                "de": "Sie ist mit der Zusage zufrieden und möchte einen Beleg. Die anderen Ausdrücke brauchen eine Fortsetzung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "third-time",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "This is" },
+                { "tokenId": "t2", "text": "the third time" },
+                { "tokenId": "t3", "text": "I’ve raised" },
+                { "tokenId": "t4", "text": "the matter" },
+                { "tokenId": "t5", "text": "with" },
+                { "tokenId": "t6", "text": "your airline." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "You raise a matter with somebody: the object comes first, then with.",
+                "fr": "On dit raise a matter with somebody : d’abord le complément, puis with.",
+                "de": "Man sagt raise a matter with somebody: erst das Objekt, dann with."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "doesnt-address",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "That" },
+                { "tokenId": "t2", "text": "doesn’t" },
+                { "tokenId": "t3", "text": "address" },
+                { "tokenId": "t4", "text": "the reason" },
+                { "tokenId": "t5", "text": "for" },
+                { "tokenId": "t6", "text": "my complaint." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Address takes its object directly: the reason for my complaint.",
+                "fr": "Address est suivi directement de son complément : the reason for my complaint.",
+                "de": "Auf address folgt direkt das Objekt: the reason for my complaint."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "not-prepared",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m not" },
+                { "tokenId": "t2", "text": "prepared" },
+                { "tokenId": "t3", "text": "to accept" },
+                { "tokenId": "t4", "text": "another" },
+                { "tokenId": "t5", "text": "generic" },
+                { "tokenId": "t6", "text": "reply." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Prepared is followed by to + verb; another comes before the adjective.",
+                "fr": "Prepared est suivi de to + verbe ; another se place avant l’adjectif.",
+                "de": "Auf prepared folgt to + Verb; another steht vor dem Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "asking-for",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "I’m" },
+                { "tokenId": "t3", "text": "asking for" },
+                { "tokenId": "t4", "text": "is" },
+                { "tokenId": "t5", "text": "a refund" },
+                { "tokenId": "t6", "text": "of both tickets." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "For stays with asking, and is links the phrase to the solution.",
+                "fr": "For reste avec asking, et is relie la formule à la solution.",
+                "de": "For bleibt bei asking, und is verbindet die Wendung mit der Lösung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "escalate",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d like to" },
+                { "tokenId": "t2", "text": "escalate" },
+                { "tokenId": "t3", "text": "this" },
+                { "tokenId": "t4", "text": "to your" },
+                { "tokenId": "t5", "text": "head of" },
+                { "tokenId": "t6", "text": "customer relations." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Escalate + this + to + the person with more authority.",
+                "fr": "Escalate + this + to + la personne qui a plus de pouvoir.",
+                "de": "Escalate + this + to + die Person mit mehr Befugnissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "unless",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Unless" },
+                { "tokenId": "t2", "text": "this is" },
+                { "tokenId": "t3", "text": "resolved" },
+                { "tokenId": "t4", "text": "by tomorrow," },
+                { "tokenId": "t5", "text": "I’ll" },
+                { "tokenId": "t6", "text": "complain to" },
+                { "tokenId": "t7", "text": "the regulator." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Condition and deadline first, then a comma and the consequence with I’ll.",
+                "fr": "D’abord la condition et le délai, puis une virgule et la conséquence avec I’ll.",
+                "de": "Erst Bedingung und Frist, dann ein Komma und die Folge mit I’ll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "no-choice",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’ll have" },
+                { "tokenId": "t2", "text": "no choice" },
+                { "tokenId": "t3", "text": "but to" },
+                { "tokenId": "t4", "text": "share" },
+                { "tokenId": "t5", "text": "my story" },
+                { "tokenId": "t6", "text": "with the press." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "No choice but to is a fixed phrase, followed by the base form share.",
+                "fr": "No choice but to est une formule figée, suivie de la base verbale share.",
+                "de": "No choice but to ist eine feste Wendung, danach steht die Grundform share."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "in-writing",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I see." },
+                { "tokenId": "t2", "text": "Could you" },
+                { "tokenId": "t3", "text": "put" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "in" },
+                { "tokenId": "t6", "text": "writing?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Put something in writing: the object that comes before in writing.",
+                "fr": "Put something in writing : le complément that se place avant in writing.",
+                "de": "Put something in writing: Das Objekt that steht vor in writing."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "third-time",
+              "context": { "roleId": "agent", "text": "Have you reported this to us before?" },
+              "roleId": "passenger",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Yes. This is the third time I’ve raised the problem."
+                },
+                { "optionId": "o2", "text": "Yes. By bank transfer, please." },
+                { "optionId": "o3", "text": "No. I’d prefer a window seat." },
+                { "optionId": "o4", "text": "Yes. You can call me tomorrow." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The agent asks about earlier contact; she says how often she has complained.",
+                "fr": "Le conseiller demande s’il y a eu d’autres contacts ; elle dit combien de fois elle s’est plainte.",
+                "de": "Der Berater fragt nach früheren Kontakten; sie sagt, wie oft sie sich schon beschwert hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "doesnt-address",
+              "context": {
+                "roleId": "agent",
+                "text": "We’ve already explained how to book online, madam."
+              },
+              "roleId": "passenger",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "That doesn’t address my complaint about the cancelled train."
+                },
+                { "optionId": "o2", "text": "Great, so you’ve paid the refund." },
+                { "optionId": "o3", "text": "Yes, I’d like an aisle seat." },
+                { "optionId": "o4", "text": "Then I’ll collect my case from the desk." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The agent talks about booking, but her complaint is about a cancelled train.",
+                "fr": "Le conseiller parle de réservation, mais sa réclamation porte sur un train annulé.",
+                "de": "Der Berater spricht vom Buchen, aber in ihrer Beschwerde geht es um einen ausgefallenen Zug."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "not-prepared",
+              "context": {
+                "roleId": "agent",
+                "text": "Would you take a free coffee as compensation?"
+              },
+              "roleId": "passenger",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "No. I’m not prepared to accept a coffee for a six-hour delay."
+                },
+                { "optionId": "o2", "text": "Yes. The café was closed all day." },
+                { "optionId": "o3", "text": "No. I asked for the coffee without milk." },
+                { "optionId": "o4", "text": "Yes. I’ve never been offered anything." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She turns the offer down and says why it is too small.",
+                "fr": "Elle refuse l’offre et dit pourquoi elle est insuffisante.",
+                "de": "Sie lehnt das Angebot ab und sagt, warum es zu gering ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "asking-for",
+              "context": { "roleId": "agent", "text": "What exactly do you want us to do?" },
+              "roleId": "passenger",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "What I’m asking for is my money back, not a voucher."
+                },
+                { "optionId": "o2", "text": "I usually travel on the early train." },
+                { "optionId": "o3", "text": "It happened at platform four." },
+                { "optionId": "o4", "text": "You did it very quickly, thank you." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The agent asks what she wants; she names the solution.",
+                "fr": "Le conseiller demande ce qu’elle veut ; elle nomme la solution.",
+                "de": "Der Berater fragt, was sie will; sie nennt die Lösung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "escalate",
+              "context": {
+                "roleId": "agent",
+                "text": "That’s our team’s final decision, I’m afraid."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Then I’d like to escalate this to a senior manager." },
+                { "optionId": "o2", "text": "No, I haven’t contacted you before." },
+                { "optionId": "o3", "text": "The booking was for two adults." },
+                { "optionId": "o4", "text": "Yes, the train is on time today." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The team will not move, so she asks for someone more senior.",
+                "fr": "L’équipe ne cédera pas : elle demande donc quelqu’un de plus haut placé.",
+                "de": "Das Team gibt nicht nach, also verlangt sie jemanden in höherer Position."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "unless",
+              "context": { "roleId": "agent", "text": "I can’t say when you’ll hear from us." },
+              "roleId": "passenger",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Unless this is resolved within a week, I’ll write to the ombudsman."
+                },
+                { "optionId": "o2", "text": "Perfect, I’ll expect your call at noon." },
+                { "optionId": "o3", "text": "I heard the announcement very clearly." },
+                { "optionId": "o4", "text": "Yes, I can hear you now, thanks." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The agent gives no date, so she sets a deadline herself.",
+                "fr": "Le conseiller ne donne pas de date : elle fixe donc elle-même un délai.",
+                "de": "Der Berater nennt keinen Termin, also setzt sie selbst eine Frist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "no-choice",
+              "context": { "roleId": "agent", "text": "And if we refuse to pay?" },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Then I’ll have no choice but to go to court." },
+                { "optionId": "o2", "text": "Then I’ll pay you by card." },
+                { "optionId": "o3", "text": "Then the train was two hours late." },
+                { "optionId": "o4", "text": "Then you must have received my payment." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She answers with the consequence of a refusal.",
+                "fr": "Elle répond en annonçant la conséquence d’un refus.",
+                "de": "Sie antwortet mit der Folge einer Weigerung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "in-writing",
+              "context": { "roleId": "agent", "text": "I can confirm we’ll refund the full fare." },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Good. Could you put that in writing?" },
+                { "optionId": "o2", "text": "Good. So you’re refusing to pay?" },
+                { "optionId": "o3", "text": "Really? Why won’t you refund me?" },
+                { "optionId": "o4", "text": "Fine. Then I’ll pay the fare again." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The agent agrees to pay; she asks for written proof.",
+                "fr": "Le conseiller accepte de payer ; elle demande une preuve écrite.",
+                "de": "Der Berater sagt die Zahlung zu; sie bittet um einen schriftlichen Beleg."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ombudsman",
+              "wordId": "ombudsman",
+              "prompt": {
+                "fr": "médiateur qui règle les litiges entre clients et entreprises (om…)",
+                "de": "unabhängiger Schlichter zwischen Kunden und Firmen (om…)"
+              },
+              "accepted": {
+                "answers": [
+                  "ombudsman",
+                  "an ombudsman",
+                  "the ombudsman",
+                  "ombudsperson",
+                  "an ombudsperson"
+                ]
+              },
+              "answerExplanation": {
+                "en": "The ombudsman settles disputes between customers and companies.",
+                "fr": "L’ombudsman règle les litiges entre clients et entreprises.",
+                "de": "Der ombudsman schlichtet Streit zwischen Kunden und Firmen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-goodwill-gesture",
+              "wordId": "goodwill-gesture",
+              "prompt": {
+                "fr": "geste commercial (g…)",
+                "de": "Geste des guten Willens, Kulanzleistung (g…)"
+              },
+              "accepted": {
+                "answers": [
+                  "goodwill gesture",
+                  "a goodwill gesture",
+                  "gesture of goodwill",
+                  "a gesture of goodwill",
+                  "good will gesture",
+                  "a good will gesture",
+                  "gesture of good will",
+                  "a gesture of good will"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Goodwill gesture, or gesture of goodwill: something offered to keep a customer happy.",
+                "fr": "Goodwill gesture, ou gesture of goodwill : ce que l’on offre pour satisfaire un client.",
+                "de": "Goodwill gesture oder gesture of goodwill: etwas, das man anbietet, um Kunden zufriedenzustellen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-backlog",
+              "wordId": "backlog",
+              "prompt": {
+                "fr": "retard accumulé, dossiers en attente (b…)",
+                "de": "Bearbeitungsrückstand (b…)"
+              },
+              "accepted": { "answers": ["backlog", "a backlog", "the backlog"] },
+              "answerExplanation": {
+                "en": "A backlog is work that has piled up and is still waiting.",
+                "fr": "Un backlog, c’est du travail qui s’est accumulé et qui attend encore.",
+                "de": "Ein backlog ist Arbeit, die sich angesammelt hat und noch wartet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "doesnt-address",
+              "context": {
+                "roleId": "agent",
+                "text": "Our website lists all the baggage allowances, madam."
+              },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "That" },
+                { "tokenId": "t2", "text": "doesn’t" },
+                { "tokenId": "t3", "text": "address" },
+                { "tokenId": "t4", "text": "the damage to my" },
+                { "tokenId": "t5", "text": "suitcase." },
+                { "tokenId": "t6", "text": "don’t" },
+                { "tokenId": "t7", "text": "reply" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "That takes doesn’t, and address needs no preposition; reply would need to.",
+                "fr": "Avec that, on met doesn’t, et address se passe de préposition ; reply demanderait to.",
+                "de": "Zu that gehört doesn’t, und address braucht keine Präposition; reply bräuchte to."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "not-prepared",
+              "context": { "roleId": "agent", "text": "The best we can do is 500 air miles." },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m not" },
+                { "tokenId": "t2", "text": "prepared to" },
+                { "tokenId": "t3", "text": "accept" },
+                { "tokenId": "t4", "text": "air miles." },
+                { "tokenId": "t5", "text": "prepare to" },
+                { "tokenId": "t6", "text": "agree" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After I’m not, use prepared to. You accept an offer; agree would need to before air miles.",
+                "fr": "Après I’m not, on met prepared to. On dit accept an offer ; agree demanderait to devant air miles.",
+                "de": "Nach I’m not steht prepared to. Man sagt accept an offer; agree bräuchte to vor air miles."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "asking-for",
+              "context": { "roleId": "agent", "text": "So what would you like from us, Ms Hale?" },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "I’m asking" },
+                { "tokenId": "t3", "text": "for is" },
+                { "tokenId": "t4", "text": "the full cost of my" },
+                { "tokenId": "t5", "text": "hotel room." },
+                { "tokenId": "t6", "text": "That" },
+                { "tokenId": "t7", "text": "I’m ask" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The phrase starts with What, not That, and I’m takes the -ing form asking.",
+                "fr": "La formule commence par What, pas par That, et I’m est suivi de la forme en -ing : asking.",
+                "de": "Die Wendung beginnt mit What, nicht mit That, und nach I’m steht die -ing-Form asking."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "in-writing",
+              "context": {
+                "roleId": "agent",
+                "text": "We’ll pay the full amount by the end of June."
+              },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "Fine, but could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "put" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "in writing?" },
+                { "tokenId": "t6", "text": "make" },
+                { "tokenId": "t7", "text": "by" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is put something in writing: not make, and no by.",
+                "fr": "La formule figée est put something in writing : ni make, ni by.",
+                "de": "Die feste Wendung ist put something in writing: weder make noch by."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "agent",
+                  "before": "Skylark Air, customer relations. Tom speaking.",
+                  "translation": {
+                    "fr": "Skylark Air, service client. Tom à l’appareil.",
+                    "de": "Skylark Air, Kundenservice. Tom am Apparat."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "passenger",
+                  "before": "Hello, it’s Claire Hale.",
+                  "translation": {
+                    "fr": "Bonjour, Claire Hale à l’appareil. C’est la troisième fois que je signale le problème de ma valise disparue.",
+                    "de": "Guten Tag, hier ist Claire Hale. Das ist das dritte Mal, dass ich das Problem mit meinem verschwundenen Koffer anspreche."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "third-time",
+                    "accepted": {
+                      "answers": [
+                        "This is the third time I’ve raised",
+                        "This is the third time I have raised",
+                        "This is the third time that I’ve raised",
+                        "This is the third time that I have raised"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "After This is the third time, use the present perfect: I’ve raised.",
+                      "fr": "Après This is the third time, on emploie le present perfect : I’ve raised.",
+                      "de": "Nach This is the third time steht das Present Perfect: I’ve raised."
+                    }
+                  },
+                  "after": "the problem of my missing suitcase. (this, time, raise)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "agent",
+                  "before": "I’m sorry, Ms Hale. We’re still looking for it.",
+                  "translation": {
+                    "fr": "Je suis désolé, madame Hale. Nous la cherchons toujours.",
+                    "de": "Es tut mir leid, Frau Hale. Wir suchen ihn noch."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "passenger",
+                  "before": "You said that last week.",
+                  "translation": {
+                    "fr": "Vous l’avez déjà dit la semaine dernière. Je voudrais faire remonter ce problème à votre responsable.",
+                    "de": "Das haben Sie letzte Woche schon gesagt. Ich möchte mich damit an Ihre Vorgesetzte wenden."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "escalate",
+                    "accepted": {
+                      "answers": [
+                        "I’d like to escalate this",
+                        "I would like to escalate this",
+                        "I’d like to escalate this problem",
+                        "I would like to escalate this problem",
+                        "I’d like to escalate this issue",
+                        "I would like to escalate this issue",
+                        "I’d like to escalate this matter",
+                        "I would like to escalate this matter"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for a more senior person: I’d like to escalate this to your manager.",
+                      "fr": "Elle demande quelqu’un de plus haut placé : I’d like to escalate this to your manager.",
+                      "de": "Sie verlangt jemanden in höherer Position: I’d like to escalate this to your manager."
+                    }
+                  },
+                  "after": "to your manager. (like, escalate, this)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "agent",
+                  "before": "She’s away until Thursday, I’m afraid.",
+                  "translation": {
+                    "fr": "Elle est malheureusement absente jusqu’à jeudi.",
+                    "de": "Sie ist leider bis Donnerstag nicht da."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "passenger",
+                  "before": "I’ve waited long enough.",
+                  "translation": {
+                    "fr": "J’ai assez attendu. Si ce n’est pas réglé d’ici vendredi, je vous signalerai à l’autorité de régulation.",
+                    "de": "Ich habe lange genug gewartet. Wenn das nicht bis Freitag geklärt wird, melde ich Sie der Aufsichtsbehörde."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "unless",
+                    "accepted": { "answers": ["Unless this is resolved"] },
+                    "answerExplanation": {
+                      "en": "Unless already means if not, so the verb stays positive: Unless this is resolved.",
+                      "fr": "Unless contient déjà la négation, donc le verbe reste affirmatif : Unless this is resolved.",
+                      "de": "Unless enthält die Verneinung schon, deshalb bleibt das Verb positiv: Unless this is resolved."
+                    }
+                  },
+                  "after": "by Friday, I’ll report you to the regulator. (unless, this is, resolve)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "agent",
+                  "before": "And if the suitcase never turns up?",
+                  "translation": {
+                    "fr": "Et si la valise ne réapparaît jamais ?",
+                    "de": "Und wenn der Koffer nie wieder auftaucht?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "passenger",
+                  "before": "Then",
+                  "translation": {
+                    "fr": "Alors je n’aurai pas d’autre choix que de vous réclamer sa valeur totale.",
+                    "de": "Dann bleibt mir nichts anderes übrig, als den vollen Wert von Ihnen zu fordern."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "no-choice",
+                    "accepted": {
+                      "answers": [
+                        "I’ll have no choice but to",
+                        "I will have no choice but to",
+                        "I’ll have no other choice but to",
+                        "I will have no other choice but to",
+                        "I shall have no choice but to",
+                        "I shall have no other choice but to"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "No choice but to is followed by the base form claim.",
+                      "fr": "No choice but to est suivi de la base verbale claim.",
+                      "de": "Auf no choice but to folgt die Grundform claim."
+                    }
+                  },
+                  "after": "claim its full value from you. (have, no, choice, but)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "agent",
+                  "before": "I understand. I’ll ask her to ring you on Thursday morning.",
+                  "translation": {
+                    "fr": "Je comprends. Je lui demanderai de vous appeler jeudi matin.",
+                    "de": "Ich verstehe. Ich bitte sie, Sie am Donnerstagvormittag anzurufen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "passenger",
+                  "before": "Thank you. I’ll be waiting for her call.",
+                  "translation": {
+                    "fr": "Merci. J’attendrai son appel.",
+                    "de": "Danke. Ich warte auf ihren Anruf."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

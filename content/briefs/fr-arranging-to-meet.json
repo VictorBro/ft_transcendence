@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-arranging-to-meet",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "On se retrouve où ? Fixer et déplacer un rendez-vous",
+  "objective": {
+    "en": "Agree with a friend on a day, a time and a place to meet, then move the meeting when something comes up.",
+    "fr": "Te mettre d’accord avec un ami sur un jour, une heure et un lieu, puis déplacer le rendez-vous en cas d’empêchement.",
+    "de": "Mit einem Freund Tag, Uhrzeit und Ort vereinbaren und die Verabredung verschieben, wenn etwas dazwischenkommt."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:34:53.435Z",
+    "inputHashes": { "outline": "0157fd57402f27ac686e0a33aae7ce624fedde156458ccf6fdf758dc5cf7563f" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Two friends, Inès and Hugo, arrange to meet at the weekend; then one of them has to change the day.",
+    "fr": "Deux amis, Inès et Hugo, fixent un rendez-vous pour le week-end ; ensuite, l’un des deux doit changer de jour.",
+    "de": "Zwei Freunde, Inès und Hugo, verabreden sich fürs Wochenende; dann muss einer von beiden den Tag ändern."
+  },
+  "coverageNotes": {
+    "en": "Day (Ça t’irait…, Plutôt…), time (Vers quelle heure ?), place (On se retrouve où ?), agreeing (Ça marche !), then moving the meeting (J’ai un empêchement, On peut décaler…). The words name the meeting and common meeting points.",
+    "fr": "Le jour (Ça t’irait…, Plutôt…), l’heure (Vers quelle heure ?), le lieu (On se retrouve où ?), l’accord (Ça marche !), puis le changement (J’ai un empêchement, On peut décaler…). Les mots nomment le rendez-vous et des lieux où se retrouver.",
+    "de": "Tag (Ça t’irait…, Plutôt…), Uhrzeit (Vers quelle heure ?), Ort (On se retrouve où ?), Zustimmung (Ça marche !), dann das Verschieben (J’ai un empêchement, On peut décaler…). Die Wörter benennen die Verabredung und typische Treffpunkte."
+  },
+  "prerequisites": [
+    {
+      "en": "The days of the week and telling the time.",
+      "fr": "Les jours de la semaine et l’heure.",
+      "de": "Die Wochentage und die Uhrzeit."
+    },
+    {
+      "en": "Inviting, accepting and refusing.",
+      "fr": "Inviter, accepter et refuser.",
+      "de": "Einladen, zusagen und absagen."
+    }
+  ],
+  "roles": [
+    { "id": "ines", "label": "Inès", "translation": { "en": "Inès", "de": "Inès" } },
+    { "id": "hugo", "label": "Hugo", "translation": { "en": "Hugo", "de": "Hugo" } }
+  ],
+  "expressions": [
+    {
+      "id": "ca-tirait",
+      "text": "Ça t’irait",
+      "openEnd": true,
+      "translations": { "en": ["Would … suit you?"], "de": ["Würde dir … passen?"] },
+      "explanation": {
+        "en": "Suggests a day or a time gently: Ça t’irait + samedi, demain soir… Informal (tu); with vous, say Ça vous irait.",
+        "fr": "Pour proposer un jour ou une heure en douceur : Ça t’irait + samedi, demain soir… Avec tu ; avec vous, on dit Ça vous irait.",
+        "de": "Schlägt behutsam einen Tag oder eine Uhrzeit vor: Ça t’irait + samedi, demain soir… Informell (tu); mit vous sagt man Ça vous irait."
+      },
+      "example": {
+        "text": "Ça t’irait vendredi soir ?",
+        "translation": {
+          "en": "Would Friday evening suit you?",
+          "de": "Würde dir Freitagabend passen?"
+        }
+      }
+    },
+    {
+      "id": "plutot",
+      "text": "Plutôt",
+      "openEnd": true,
+      "translations": { "en": ["… instead"], "de": ["Lieber"] },
+      "explanation": {
+        "en": "Suggests another day, time or place in place of the first one: Plutôt dimanche. Works with tu and vous.",
+        "fr": "Pour proposer un autre jour, une autre heure ou un autre lieu : Plutôt dimanche. S’utilise avec tu et avec vous.",
+        "de": "Schlägt einen anderen Tag, eine andere Uhrzeit oder einen anderen Ort vor: Plutôt dimanche. Geht mit tu und mit vous."
+      },
+      "example": {
+        "text": "Plutôt jeudi, parce que mercredi, je travaille.",
+        "translation": {
+          "en": "Thursday instead, because I’m working on Wednesday.",
+          "de": "Lieber Donnerstag, denn am Mittwoch arbeite ich."
+        }
+      }
+    },
+    {
+      "id": "on-se-retrouve-ou",
+      "text": "On se retrouve où ?",
+      "openEnd": false,
+      "translations": { "en": ["Where shall we meet?"], "de": ["Wo treffen wir uns?"] },
+      "explanation": {
+        "en": "Asks for the meeting place. On means “we” here; où at the end is usual in conversation.",
+        "fr": "Pour demander le lieu du rendez-vous. Ici, on veut dire « nous » ; où à la fin est courant à l’oral.",
+        "de": "Fragt nach dem Treffpunkt. On bedeutet hier „wir“; où am Ende ist im Gespräch üblich."
+      },
+      "example": {
+        "text": "On se retrouve où ? Au café ?",
+        "translation": {
+          "en": "Where shall we meet? At the café?",
+          "de": "Wo treffen wir uns? Im Café?"
+        }
+      }
+    },
+    {
+      "id": "vers-quelle-heure",
+      "text": "Vers quelle heure ?",
+      "openEnd": false,
+      "translations": { "en": ["Around what time?"], "de": ["Gegen wie viel Uhr?"] },
+      "explanation": {
+        "en": "Asks for an approximate time. You can answer with vers too: vers midi.",
+        "fr": "Pour demander une heure approximative. Tu peux aussi répondre avec vers : vers midi.",
+        "de": "Fragt nach einer ungefähren Uhrzeit. Du kannst auch mit vers antworten: vers midi."
+      },
+      "example": {
+        "text": "On mange ensemble demain ? Vers quelle heure ?",
+        "translation": {
+          "en": "Are we eating together tomorrow? Around what time?",
+          "de": "Essen wir morgen zusammen? Gegen wie viel Uhr?"
+        }
+      }
+    },
+    {
+      "id": "ca-marche",
+      "text": "Ça marche !",
+      "openEnd": false,
+      "translations": { "en": ["That works!"], "de": ["Geht klar!"] },
+      "explanation": {
+        "en": "Accepts a plan. Informal: good with friends and close colleagues.",
+        "fr": "Pour accepter une proposition. Familier : à utiliser avec des amis ou des collègues proches.",
+        "de": "Nimmt einen Vorschlag an. Umgangssprachlich: gut unter Freunden und mit vertrauten Kollegen."
+      },
+      "example": {
+        "text": "Samedi à midi ? Ça marche !",
+        "translation": {
+          "en": "Saturday at noon? That works!",
+          "de": "Samstag um zwölf? Geht klar!"
+        }
+      }
+    },
+    {
+      "id": "jai-un-empechement",
+      "text": "J’ai un empêchement",
+      "openEnd": false,
+      "translations": { "en": ["Something’s come up"], "de": ["Mir ist etwas dazwischengekommen"] },
+      "explanation": {
+        "en": "Says that you can’t come, without having to give the reason. Works with tu and vous.",
+        "fr": "Pour dire que tu ne peux pas venir, sans devoir donner la raison. S’utilise avec tu et avec vous.",
+        "de": "Sagt, dass du nicht kommen kannst, ohne dass du den Grund nennen musst. Geht mit tu und mit vous."
+      },
+      "example": {
+        "text": "J’ai un empêchement ce soir, je ne peux pas venir.",
+        "translation": {
+          "en": "Something’s come up this evening, I can’t come.",
+          "de": "Mir ist heute Abend etwas dazwischengekommen, ich kann nicht kommen."
+        }
+      }
+    },
+    {
+      "id": "on-peut-decaler",
+      "text": "On peut décaler",
+      "openEnd": true,
+      "translations": { "en": ["Can we move it"], "de": ["Können wir es verschieben"] },
+      "explanation": {
+        "en": "Asks to move a meeting: On peut décaler + à + the new day or time. Common in conversation.",
+        "fr": "Pour demander de déplacer un rendez-vous : On peut décaler + à + le nouveau jour ou la nouvelle heure. Courant à l’oral.",
+        "de": "Bittet darum, eine Verabredung zu verschieben: On peut décaler + à + neuer Tag oder neue Uhrzeit. Im Gespräch üblich."
+      },
+      "example": {
+        "text": "On peut décaler à mardi ?",
+        "translation": {
+          "en": "Can we move it to Tuesday?",
+          "de": "Können wir es auf Dienstag verschieben?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "rendez-vous",
+      "term": "rendez-vous",
+      "teachingForm": "un rendez-vous",
+      "translations": {
+        "en": ["appointment", "arranged meeting"],
+        "de": ["Verabredung", "Termin"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un rendez-vous. With friends or at the doctor’s. The plural looks the same.",
+        "fr": "Nom masculin : un rendez-vous. Avec des amis ou chez le médecin. Le pluriel s’écrit de la même façon.",
+        "de": "Maskulines Nomen: un rendez-vous. Mit Freunden oder beim Arzt. Der Plural sieht gleich aus."
+      },
+      "example": {
+        "text": "Mon rendez-vous avec Léa est à midi.",
+        "translation": {
+          "en": "My meeting with Léa is at noon.",
+          "de": "Meine Verabredung mit Léa ist um zwölf Uhr."
+        }
+      }
+    },
+    {
+      "id": "entree",
+      "term": "entrée",
+      "teachingForm": "une entrée",
+      "translations": { "en": ["entrance"], "de": ["Eingang"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une entrée, but l’entrée with the definite article.",
+        "fr": "Nom féminin : une entrée, mais l’entrée avec l’article défini.",
+        "de": "Feminines Nomen: une entrée, aber l’entrée mit dem bestimmten Artikel."
+      },
+      "example": {
+        "text": "L’entrée du musée est à gauche.",
+        "translation": {
+          "en": "The museum entrance is on the left.",
+          "de": "Der Eingang des Museums ist links."
+        }
+      }
+    },
+    {
+      "id": "fontaine",
+      "term": "fontaine",
+      "teachingForm": "une fontaine",
+      "translations": { "en": ["fountain"], "de": ["Springbrunnen", "Brunnen"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une fontaine. A handy meeting point in a square or a park.",
+        "fr": "Nom féminin : une fontaine. Un point de rendez-vous pratique sur une place ou dans un parc.",
+        "de": "Feminines Nomen: une fontaine. Ein praktischer Treffpunkt auf einem Platz oder im Park."
+      },
+      "example": {
+        "text": "La fontaine est au milieu de la place.",
+        "translation": {
+          "en": "The fountain is in the middle of the square.",
+          "de": "Der Springbrunnen ist mitten auf dem Platz."
+        }
+      }
+    },
+    {
+      "id": "banc",
+      "term": "banc",
+      "teachingForm": "un banc",
+      "translations": { "en": ["bench"], "de": ["Sitzbank", "Bank"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un banc. The final c is silent.",
+        "fr": "Nom masculin : un banc. Le c final ne se prononce pas.",
+        "de": "Maskulines Nomen: un banc. Das c am Ende ist stumm."
+      },
+      "example": {
+        "text": "Il y a un banc devant l’école.",
+        "translation": {
+          "en": "There is a bench in front of the school.",
+          "de": "Vor der Schule steht eine Bank."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

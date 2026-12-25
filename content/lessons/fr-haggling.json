@@ -1,0 +1,1704 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-haggling",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Marché conclu ! Négocier un prix",
+  "objective": {
+    "en": "Haggle at a flea market or with a private seller: ask for a price, say it is too much, make an offer and close the deal.",
+    "fr": "Négocier dans une brocante ou avec un particulier : demander un prix, dire que c’est cher, faire une offre et conclure.",
+    "de": "Auf dem Trödelmarkt oder mit einem Privatverkäufer handeln: nach dem Preis fragen, ihn zu hoch finden, ein Angebot machen und sich einigen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:46:24.363Z",
+    "inputHashes": {
+      "outline": "df66a0f5a163ec1f187092553404f60e3c480567794cbf31242dca89ca3a4b41",
+      "brief": "83cbc7e1892e71d9b79dc9b8a43f2c5cbcb0d8b353769a2defc67b2af4832732"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["brocante", "particulier", "affaire", "defaut", "marchander"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "faites-a-combien",
+                "un-peu-cher",
+                "je-vous-en-donne",
+                "marche-conclu",
+                "dernier-prix",
+                "faire-un-geste",
+                "je-vous-le-laisse",
+                "couper-la-poire"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "acheteuse",
+                  "text": "Bonjour, monsieur. J’aime beaucoup ce miroir. Vous me le faites à combien ?",
+                  "translation": {
+                    "en": "Hello. I really like this mirror. How much will you let me have it for?",
+                    "de": "Guten Tag. Dieser Spiegel gefällt mir sehr. Für wie viel geben Sie ihn mir?"
+                  },
+                  "note": {
+                    "en": "Le stands for ce miroir, a masculine noun.",
+                    "fr": "Le remplace ce miroir, un nom masculin.",
+                    "de": "Le steht für ce miroir, ein maskulines Nomen."
+                  },
+                  "expressionIds": ["faites-a-combien"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "vendeur",
+                  "text": "Bonjour, madame. Soixante euros. Il est ancien et en très bon état.",
+                  "translation": {
+                    "en": "Hello. Sixty euros. It’s old and in very good condition.",
+                    "de": "Guten Tag. Sechzig Euro. Er ist alt und in sehr gutem Zustand."
+                  },
+                  "note": {
+                    "en": "The seller gives a first price and justifies it.",
+                    "fr": "Le vendeur donne un premier prix et le justifie.",
+                    "de": "Der Verkäufer nennt einen ersten Preis und begründet ihn."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "acheteuse",
+                  "text": "C’est un peu cher. Regardez, il a un petit défaut, ici.",
+                  "translation": {
+                    "en": "It’s a bit expensive. Look, it has a small flaw here.",
+                    "de": "Das ist ein bisschen teuer. Sehen Sie, er hat hier einen kleinen Mangel."
+                  },
+                  "note": {
+                    "en": "She stays polite and gives a reason: un défaut.",
+                    "fr": "Elle reste polie et donne une raison : un défaut.",
+                    "de": "Sie bleibt höflich und nennt einen Grund: un défaut."
+                  },
+                  "expressionIds": ["un-peu-cher"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "vendeur",
+                  "text": "C’est normal, il a presque cent ans !",
+                  "translation": {
+                    "en": "That’s normal, it’s almost a hundred years old!",
+                    "de": "Das ist normal, er ist fast hundert Jahre alt!"
+                  },
+                  "note": {
+                    "en": "In French, age is given with avoir: il a cent ans.",
+                    "fr": "On donne l’âge avec avoir : il a cent ans.",
+                    "de": "Das Alter nennt man im Französischen mit avoir: il a cent ans."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "acheteuse",
+                  "text": "Oui, mais vous pouvez faire un geste ?",
+                  "translation": {
+                    "en": "Yes, but can you knock a bit off the price?",
+                    "de": "Ja, aber können Sie mir preislich entgegenkommen?"
+                  },
+                  "note": {
+                    "en": "She asks for a reduction without naming a figure.",
+                    "fr": "Elle demande une réduction sans donner de chiffre.",
+                    "de": "Sie bittet um einen Nachlass, ohne eine Zahl zu nennen."
+                  },
+                  "expressionIds": ["faire-un-geste"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "vendeur",
+                  "text": "Bon, je vous le laisse à cinquante euros.",
+                  "translation": {
+                    "en": "All right, I’ll let you have it for fifty euros.",
+                    "de": "Na gut, ich überlasse ihn Ihnen für fünfzig Euro."
+                  },
+                  "note": {
+                    "en": "Laisser à + price: the seller comes down to fifty.",
+                    "fr": "Laisser à + prix : le vendeur descend à cinquante.",
+                    "de": "Laisser à + Preis: Der Verkäufer geht auf fünfzig herunter."
+                  },
+                  "expressionIds": ["je-vous-le-laisse"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "acheteuse",
+                  "text": "Je vous en donne trente euros. Je paie en espèces.",
+                  "translation": {
+                    "en": "I’ll give you thirty euros for it. I’m paying in cash.",
+                    "de": "Ich gebe Ihnen dafür dreißig Euro. Ich zahle bar."
+                  },
+                  "note": {
+                    "en": "The buyer makes her offer. En means “for it” here.",
+                    "fr": "L’acheteuse fait son offre. En remplace le miroir.",
+                    "de": "Die Käuferin macht ihr Angebot. En heißt hier „dafür“."
+                  },
+                  "expressionIds": ["je-vous-en-donne"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "vendeur",
+                  "text": "Trente ? Ah non, ce n’est pas assez !",
+                  "translation": {
+                    "en": "Thirty? Oh no, that’s not enough!",
+                    "de": "Dreißig? Oh nein, das ist nicht genug!"
+                  },
+                  "note": {
+                    "en": "The seller refuses, but the discussion goes on.",
+                    "fr": "Le vendeur refuse, mais la discussion continue.",
+                    "de": "Der Verkäufer lehnt ab, aber das Gespräch geht weiter."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "acheteuse",
+                  "text": "Alors, on coupe la poire en deux ? Quarante euros ?",
+                  "translation": {
+                    "en": "Shall we meet halfway, then? Forty euros?",
+                    "de": "Treffen wir uns dann in der Mitte? Vierzig Euro?"
+                  },
+                  "note": {
+                    "en": "Forty is halfway between thirty and fifty.",
+                    "fr": "Quarante est au milieu, entre trente et cinquante.",
+                    "de": "Vierzig liegt in der Mitte zwischen dreißig und fünfzig."
+                  },
+                  "expressionIds": ["couper-la-poire"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "vendeur",
+                  "text": "D’accord, quarante euros. Mais c’est mon dernier prix.",
+                  "translation": {
+                    "en": "OK, forty euros. But that’s my final price.",
+                    "de": "Einverstanden, vierzig Euro. Aber das ist mein letzter Preis."
+                  },
+                  "note": {
+                    "en": "He accepts, but he will not go any lower.",
+                    "fr": "Il accepte, mais il ne descendra pas plus bas.",
+                    "de": "Er ist einverstanden, geht aber nicht weiter herunter."
+                  },
+                  "expressionIds": ["dernier-prix"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "acheteuse",
+                  "text": "Marché conclu ! Voilà quarante euros.",
+                  "translation": {
+                    "en": "It’s a deal! Here’s forty euros.",
+                    "de": "Abgemacht! Hier sind vierzig Euro."
+                  },
+                  "note": {
+                    "en": "Both agree: the deal is done.",
+                    "fr": "Tout le monde est d’accord : l’affaire est faite.",
+                    "de": "Beide sind sich einig: Das Geschäft ist gemacht."
+                  },
+                  "expressionIds": ["marche-conclu"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "vendeur",
+                  "text": "Merci, madame. Vous avez fait une affaire !",
+                  "translation": {
+                    "en": "Thank you. You’ve got yourself a bargain!",
+                    "de": "Danke. Sie haben ein Schnäppchen gemacht!"
+                  },
+                  "note": {
+                    "en": "Faire une affaire means to buy at a very good price.",
+                    "fr": "Faire une affaire, c’est acheter à un prix très intéressant.",
+                    "de": "Faire une affaire heißt, zu einem sehr guten Preis zu kaufen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "faites-a-combien",
+                  "answerExplanation": {
+                    "en": "À combien asks for the price the seller will accept.",
+                    "fr": "À combien demande le prix que le vendeur accepte.",
+                    "de": "À combien fragt nach dem Preis, den der Verkäufer akzeptiert."
+                  }
+                },
+                {
+                  "id": "un-peu-cher",
+                  "answerExplanation": {
+                    "en": "Un peu softens the criticism of the price.",
+                    "fr": "Un peu adoucit la critique du prix.",
+                    "de": "Un peu mildert die Kritik am Preis."
+                  }
+                },
+                {
+                  "id": "je-vous-en-donne",
+                  "answerExplanation": {
+                    "en": "The buyer’s offer: donner + the sum, with en for the object.",
+                    "fr": "L’offre de l’acheteur : donner + la somme, avec en pour l’objet.",
+                    "de": "Das Angebot des Käufers: donner + Summe, mit en für den Gegenstand."
+                  }
+                },
+                {
+                  "id": "marche-conclu",
+                  "answerExplanation": {
+                    "en": "Un marché is also a deal; conclu means concluded.",
+                    "fr": "Un marché est aussi un accord ; conclu vient de conclure.",
+                    "de": "Un marché ist auch ein Geschäft; conclu heißt abgeschlossen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "dernier-prix",
+                  "answerExplanation": {
+                    "en": "Dernier: after this price, there is no lower one.",
+                    "fr": "Dernier : après ce prix, il n’y en a pas de plus bas.",
+                    "de": "Dernier: Nach diesem Preis kommt kein niedrigerer."
+                  }
+                },
+                {
+                  "id": "faire-un-geste",
+                  "answerExplanation": {
+                    "en": "Here, faire un geste means to lower the price a little.",
+                    "fr": "Ici, faire un geste veut dire baisser un peu le prix.",
+                    "de": "Hier heißt faire un geste, den Preis etwas zu senken."
+                  }
+                },
+                {
+                  "id": "je-vous-le-laisse",
+                  "answerExplanation": {
+                    "en": "The seller’s offer: laisser à + price.",
+                    "fr": "L’offre du vendeur : laisser à + prix.",
+                    "de": "Das Angebot des Verkäufers: laisser à + Preis."
+                  }
+                },
+                {
+                  "id": "couper-la-poire",
+                  "answerExplanation": {
+                    "en": "Cutting the pear in two means that each side gives way a little.",
+                    "fr": "Couper la poire en deux : chacun fait un effort.",
+                    "de": "Die Birne durchschneiden heißt: Jeder gibt ein Stück nach."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "brocante",
+                  "answerExplanation": {
+                    "en": "Une brocante sells old and second-hand objects.",
+                    "fr": "Dans une brocante, on vend des objets anciens ou d’occasion.",
+                    "de": "Auf une brocante werden alte und gebrauchte Dinge verkauft."
+                  }
+                },
+                {
+                  "id": "particulier",
+                  "answerExplanation": {
+                    "en": "Un particulier is not a professional seller.",
+                    "fr": "Un particulier n’est pas un vendeur professionnel.",
+                    "de": "Un particulier ist kein professioneller Händler."
+                  }
+                },
+                {
+                  "id": "affaire",
+                  "answerExplanation": {
+                    "en": "Une affaire is something bought at a very good price.",
+                    "fr": "Une affaire, c’est un achat à un prix très intéressant.",
+                    "de": "Une affaire ist ein Kauf zu einem sehr guten Preis."
+                  }
+                },
+                {
+                  "id": "defaut",
+                  "answerExplanation": {
+                    "en": "Un défaut is something wrong with an object.",
+                    "fr": "Un défaut, c’est ce qui ne va pas sur un objet.",
+                    "de": "Un défaut ist etwas, das an einem Gegenstand nicht in Ordnung ist."
+                  }
+                },
+                {
+                  "id": "marchander",
+                  "answerExplanation": {
+                    "en": "Marchander means to discuss a price in order to pay less.",
+                    "fr": "Marchander, c’est discuter un prix pour payer moins cher.",
+                    "de": "Marchander heißt, über einen Preis zu verhandeln, um weniger zu bezahlen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["brocante", "particulier", "affaire", "defaut"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "faites-a-combien",
+              "context": { "roleId": "vendeur", "text": "Ce vase vous plaît, madame ?" },
+              "roleId": "acheteuse",
+              "before": "Oui, beaucoup.",
+              "after": "Je ne vois pas le prix.",
+              "choiceExpressionIds": [
+                "faites-a-combien",
+                "marche-conclu",
+                "dernier-prix",
+                "couper-la-poire"
+              ],
+              "answerExplanation": {
+                "en": "She does not know the price yet, so she asks for it.",
+                "fr": "Elle ne connaît pas encore le prix, donc elle le demande.",
+                "de": "Sie kennt den Preis noch nicht, also fragt sie danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "un-peu-cher",
+              "context": { "roleId": "vendeur", "text": "Ce tableau est à deux cents euros." },
+              "roleId": "acheteuse",
+              "before": "",
+              "after": "Je n’ai que cent euros.",
+              "choiceExpressionIds": [
+                "marche-conclu",
+                "un-peu-cher",
+                "je-vous-le-laisse",
+                "je-vous-en-donne"
+              ],
+              "answerExplanation": {
+                "en": "She has only half the sum: the price is too high for her.",
+                "fr": "Elle n’a que la moitié de la somme : le prix est trop élevé pour elle.",
+                "de": "Sie hat nur die Hälfte der Summe: Der Preis ist ihr zu hoch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "je-vous-en-donne",
+              "context": { "roleId": "vendeur", "text": "Le miroir coûte cinquante euros." },
+              "roleId": "acheteuse",
+              "before": "",
+              "after": "quarante euros si je paie en espèces.",
+              "choiceExpressionIds": [
+                "je-vous-le-laisse",
+                "faites-a-combien",
+                "je-vous-en-donne",
+                "marche-conclu"
+              ],
+              "answerExplanation": {
+                "en": "The buyer gives money: je vous en donne. Je vous le laisse à is what the seller says.",
+                "fr": "L’acheteuse donne de l’argent : je vous en donne. C’est le vendeur qui dit je vous le laisse à.",
+                "de": "Die Käuferin gibt Geld: je vous en donne. Je vous le laisse à sagt der Verkäufer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "marche-conclu",
+              "context": {
+                "roleId": "vendeur",
+                "text": "D’accord, je vous le laisse à vingt euros."
+              },
+              "roleId": "acheteuse",
+              "before": "Parfait.",
+              "after": "Voilà vingt euros.",
+              "choiceExpressionIds": [
+                "un-peu-cher",
+                "dernier-prix",
+                "faites-a-combien",
+                "marche-conclu"
+              ],
+              "answerExplanation": {
+                "en": "She accepts the price and pays: the deal is done.",
+                "fr": "Elle accepte le prix et paie : l’affaire est faite.",
+                "de": "Sie nimmt den Preis an und zahlt: Das Geschäft ist gemacht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "dernier-prix",
+              "context": { "roleId": "acheteuse", "text": "Vous pouvez descendre encore un peu ?" },
+              "roleId": "vendeur",
+              "before": "Non, désolé.",
+              "after": "Je ne peux pas descendre plus bas.",
+              "choiceExpressionIds": [
+                "dernier-prix",
+                "couper-la-poire",
+                "marche-conclu",
+                "faites-a-combien"
+              ],
+              "answerExplanation": {
+                "en": "He refuses to go lower, so this is his final price.",
+                "fr": "Il refuse de descendre plus bas : c’est donc son dernier prix.",
+                "de": "Er geht nicht weiter herunter, also ist das sein letzter Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "faire-un-geste",
+              "context": { "roleId": "vendeur", "text": "Le fauteuil est à quatre-vingts euros." },
+              "roleId": "acheteuse",
+              "before": "Il a un défaut.",
+              "after": "Soixante-dix euros, par exemple ?",
+              "choiceExpressionIds": [
+                "marche-conclu",
+                "je-vous-le-laisse",
+                "faire-un-geste",
+                "dernier-prix"
+              ],
+              "answerExplanation": {
+                "en": "She points out a flaw and asks for a small reduction.",
+                "fr": "Elle montre un défaut et demande une petite réduction.",
+                "de": "Sie weist auf einen Mangel hin und bittet um einen kleinen Nachlass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "je-vous-le-laisse",
+              "context": { "roleId": "acheteuse", "text": "Vous me faites un prix pour ce vase ?" },
+              "roleId": "vendeur",
+              "before": "D’accord.",
+              "after": "vingt-cinq euros au lieu de trente.",
+              "choiceExpressionIds": [
+                "je-vous-en-donne",
+                "je-vous-le-laisse",
+                "un-peu-cher",
+                "marche-conclu"
+              ],
+              "answerExplanation": {
+                "en": "The seller lowers his price: je vous le laisse à. Je vous en donne is what the buyer says.",
+                "fr": "Le vendeur baisse son prix : je vous le laisse à. C’est l’acheteuse qui dit je vous en donne.",
+                "de": "Der Verkäufer senkt seinen Preis: je vous le laisse à. Je vous en donne sagt die Käuferin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "couper-la-poire",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Vous dites vingt euros, moi je dis trente."
+              },
+              "roleId": "acheteuse",
+              "before": "",
+              "after": "Ça ferait vingt-cinq euros.",
+              "choiceExpressionIds": [
+                "je-vous-en-donne",
+                "marche-conclu",
+                "je-vous-le-laisse",
+                "couper-la-poire"
+              ],
+              "answerExplanation": {
+                "en": "Twenty-five is halfway between twenty and thirty.",
+                "fr": "Vingt-cinq est au milieu, entre vingt et trente.",
+                "de": "Fünfundzwanzig liegt in der Mitte zwischen zwanzig und dreißig."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "faites-a-combien",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce fauteuil," },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "le" },
+                { "tokenId": "t5", "text": "faites" },
+                { "tokenId": "t6", "text": "à combien ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Me comes before le, and both stand before the verb.",
+                "fr": "Me se place avant le, et les deux sont devant le verbe.",
+                "de": "Me steht vor le, und beide stehen vor dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "un-peu-cher",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "un peu" },
+                { "tokenId": "t3", "text": "cher" },
+                { "tokenId": "t4", "text": "pour" },
+                { "tokenId": "t5", "text": "un vieux vase." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Un peu goes before the adjective cher; pour introduces the object.",
+                "fr": "Un peu se place devant l’adjectif cher ; pour introduit l’objet.",
+                "de": "Un peu steht vor dem Adjektiv cher; pour leitet den Gegenstand ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "je-vous-en-donne",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "en" },
+                { "tokenId": "t4", "text": "donne" },
+                { "tokenId": "t5", "text": "vingt euros," },
+                { "tokenId": "t6", "text": "pas plus." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "En comes after vous, just before the verb.",
+                "fr": "En se place après vous, juste devant le verbe.",
+                "de": "En steht nach vous, direkt vor dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "marche-conclu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Marché" },
+                { "tokenId": "t2", "text": "conclu," },
+                { "tokenId": "t3", "text": "je le" },
+                { "tokenId": "t4", "text": "prends" },
+                { "tokenId": "t5", "text": "à ce prix." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First you accept, then you say that you are taking the object.",
+                "fr": "Tu acceptes d’abord, puis tu dis que tu prends l’objet.",
+                "de": "Erst stimmst du zu, dann sagst du, dass du den Gegenstand nimmst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "dernier-prix",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Désolé," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "mon" },
+                { "tokenId": "t4", "text": "dernier" },
+                { "tokenId": "t5", "text": "prix," },
+                { "tokenId": "t6", "text": "madame." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Dernier comes before prix here.",
+                "fr": "Dernier se place ici devant prix.",
+                "de": "Dernier steht hier vor prix."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "faire-un-geste",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il est abîmé," },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "pouvez" },
+                { "tokenId": "t4", "text": "faire" },
+                { "tokenId": "t5", "text": "un geste ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Give the reason first, then ask: pouvoir + infinitive.",
+                "fr": "Donne d’abord la raison, puis demande : pouvoir + infinitif.",
+                "de": "Nenne erst den Grund, dann frag: pouvoir + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "je-vous-le-laisse",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "le" },
+                { "tokenId": "t4", "text": "laisse" },
+                { "tokenId": "t5", "text": "à" },
+                { "tokenId": "t6", "text": "quinze euros." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Vous comes before le; à introduces the price.",
+                "fr": "Vous se place avant le ; à introduit le prix.",
+                "de": "Vous steht vor le; à leitet den Preis ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "couper-la-poire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Alors," },
+                { "tokenId": "t2", "text": "on" },
+                { "tokenId": "t3", "text": "coupe" },
+                { "tokenId": "t4", "text": "la poire" },
+                { "tokenId": "t5", "text": "en deux ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed expression is couper la poire en deux.",
+                "fr": "L’expression figée est couper la poire en deux.",
+                "de": "Die feste Wendung lautet couper la poire en deux."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "faites-a-combien",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Bonjour, madame. Ce tableau vous intéresse ?"
+              },
+              "roleId": "acheteuse",
+              "options": [
+                { "optionId": "o1", "text": "Non, c’est mon dernier prix." },
+                { "optionId": "o2", "text": "Oui, vous me le faites à combien ?" },
+                { "optionId": "o3", "text": "Je vous le laisse à dix euros." },
+                { "optionId": "o4", "text": "Merci, vous aussi." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She is interested and asks for the price.",
+                "fr": "Elle est intéressée et demande le prix.",
+                "de": "Sie ist interessiert und fragt nach dem Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "un-peu-cher",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Ce vieux fauteuil coûte trois cents euros."
+              },
+              "roleId": "acheteuse",
+              "options": [
+                { "optionId": "o1", "text": "Je vous le laisse à deux cents euros." },
+                { "optionId": "o2", "text": "Oui, c’est mon dernier prix." },
+                { "optionId": "o3", "text": "Non, il n’est pas à vendre." },
+                { "optionId": "o4", "text": "Trois cents ? C’est un peu cher pour moi." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She reacts to the high price. The other replies belong to a seller.",
+                "fr": "Elle réagit au prix élevé. Les autres réponses sont celles d’un vendeur.",
+                "de": "Sie reagiert auf den hohen Preis. Die anderen Antworten passen zu einem Verkäufer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "je-vous-en-donne",
+              "context": { "roleId": "vendeur", "text": "Vous m’en donnez combien, alors ?" },
+              "roleId": "acheteuse",
+              "options": [
+                { "optionId": "o1", "text": "Je vous en donne soixante euros." },
+                { "optionId": "o2", "text": "Je vous le laisse à soixante euros." },
+                { "optionId": "o3", "text": "J’en ai deux chez moi." },
+                { "optionId": "o4", "text": "Marché conclu, merci !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The seller asks for her offer: she answers with donner and a sum.",
+                "fr": "Le vendeur lui demande son offre : elle répond avec donner et une somme.",
+                "de": "Der Verkäufer fragt nach ihrem Angebot: Sie antwortet mit donner und einer Summe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "marche-conclu",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Trente-cinq euros, et je vous l’emballe. Ça vous va ?"
+              },
+              "roleId": "acheteuse",
+              "options": [
+                { "optionId": "o1", "text": "Non, je l’ai déjà vendu." },
+                { "optionId": "o2", "text": "Je vous en donne quarante euros." },
+                { "optionId": "o3", "text": "Marché conclu ! Je le prends." },
+                { "optionId": "o4", "text": "Oui, je vends aussi des tableaux." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She accepts the price. Offering forty would mean paying more than he asks.",
+                "fr": "Elle accepte le prix. Proposer quarante, ce serait payer plus que ce qu’il demande.",
+                "de": "Sie nimmt den Preis an. Mit vierzig würde sie mehr zahlen, als er verlangt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "dernier-prix",
+              "context": {
+                "roleId": "acheteuse",
+                "text": "Vous ne pouvez vraiment pas baisser le prix ?"
+              },
+              "roleId": "vendeur",
+              "options": [
+                { "optionId": "o1", "text": "Oui, c’est trop cher pour moi." },
+                { "optionId": "o2", "text": "Non, vraiment, c’est mon dernier prix." },
+                { "optionId": "o3", "text": "Je vous en donne dix euros." },
+                { "optionId": "o4", "text": "Non, marché conclu !" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The seller refuses to go any lower.",
+                "fr": "Le vendeur refuse de descendre plus bas.",
+                "de": "Der Verkäufer geht nicht weiter herunter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "faire-un-geste",
+              "context": { "roleId": "vendeur", "text": "Ce miroir est à quatre-vingt-dix euros." },
+              "roleId": "acheteuse",
+              "options": [
+                { "optionId": "o1", "text": "Il est rayé. Vous pouvez faire un geste ?" },
+                { "optionId": "o2", "text": "D’accord, je vous le laisse à ce prix." },
+                { "optionId": "o3", "text": "Non, je ne vends rien." },
+                { "optionId": "o4", "text": "Oui, c’est mon dernier prix." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She mentions the scratches to get a reduction.",
+                "fr": "Elle parle des rayures pour obtenir une réduction.",
+                "de": "Sie erwähnt die Kratzer, um einen Nachlass zu bekommen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "je-vous-le-laisse",
+              "context": {
+                "roleId": "acheteuse",
+                "text": "C’est un peu cher. Vous me faites un prix ?"
+              },
+              "roleId": "vendeur",
+              "options": [
+                { "optionId": "o1", "text": "Bon, je vous en donne douze euros." },
+                { "optionId": "o2", "text": "Moi aussi, je cherche un vase." },
+                { "optionId": "o3", "text": "Oui, vous me le faites à combien ?" },
+                { "optionId": "o4", "text": "Bon, je vous le laisse à douze euros." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The seller gives a new price with laisser à.",
+                "fr": "Le vendeur donne un nouveau prix avec laisser à.",
+                "de": "Der Verkäufer nennt mit laisser à einen neuen Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "couper-la-poire",
+              "context": {
+                "roleId": "vendeur",
+                "text": "Vous proposez quarante, je demande soixante. On fait comment ?"
+              },
+              "roleId": "acheteuse",
+              "options": [
+                { "optionId": "o1", "text": "Marché conclu ! Soixante-dix euros." },
+                { "optionId": "o2", "text": "Je vous le laisse à trente euros." },
+                { "optionId": "o3", "text": "On coupe la poire en deux ? Cinquante euros ?" },
+                { "optionId": "o4", "text": "Non, ce n’est pas une brocante." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Fifty is halfway between forty and sixty.",
+                "fr": "Cinquante est au milieu, entre quarante et soixante.",
+                "de": "Fünfzig liegt in der Mitte zwischen vierzig und sechzig."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-brocante",
+              "wordId": "brocante",
+              "prompt": { "en": "flea market (broc…)", "de": "Trödelmarkt (broc…)" },
+              "accepted": { "answers": ["une brocante"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une brocante.",
+                "fr": "Nom féminin : une brocante.",
+                "de": "Feminines Nomen: une brocante."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-particulier",
+              "wordId": "particulier",
+              "prompt": { "en": "private individual (part…)", "de": "Privatperson (part…)" },
+              "accepted": { "answers": ["un particulier"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un particulier.",
+                "fr": "Nom masculin : un particulier.",
+                "de": "Maskulines Nomen: un particulier."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-affaire",
+              "wordId": "affaire",
+              "prompt": { "en": "bargain, good deal (aff…)", "de": "Schnäppchen (aff…)" },
+              "accepted": { "answers": ["une affaire", "une bonne affaire"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une affaire, or une bonne affaire.",
+                "fr": "Nom féminin : une affaire, ou une bonne affaire.",
+                "de": "Feminines Nomen: une affaire oder une bonne affaire."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-defaut",
+              "wordId": "defaut",
+              "prompt": {
+                "en": "flaw (déf…, 6 letters)",
+                "de": "Mangel, Fehler (déf…, 6 Buchstaben)"
+              },
+              "accepted": { "answers": ["un défaut"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un défaut, with an accent aigu on the e.",
+                "fr": "Nom masculin : un défaut, avec un accent aigu sur le e.",
+                "de": "Maskulines Nomen: un défaut, mit Accent aigu auf dem e."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-marchander",
+              "wordId": "marchander",
+              "prompt": { "en": "to haggle (march…)", "de": "feilschen (march…)" },
+              "accepted": { "answers": ["marchander"] },
+              "answerExplanation": {
+                "en": "Regular -er verb: marchander.",
+                "fr": "Verbe régulier en -er : marchander.",
+                "de": "Regelmäßiges Verb auf -er: marchander."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "faites-a-combien",
+              "context": { "roleId": "vendeur", "text": "Ce petit tableau est à vendre, madame." },
+              "roleId": "acheteuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "me le" },
+                { "tokenId": "t3", "text": "faites" },
+                { "tokenId": "t4", "text": "à combien ?" },
+                { "tokenId": "t5", "text": "le me" },
+                { "tokenId": "t6", "text": "me la" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Tableau is masculine, so le; and me comes before le.",
+                "fr": "Tableau est masculin, donc le ; et me se place avant le.",
+                "de": "Tableau ist maskulin, also le; und me steht vor le."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "je-vous-le-laisse",
+              "context": {
+                "roleId": "acheteuse",
+                "text": "Vous pouvez baisser le prix de ce miroir ?"
+              },
+              "roleId": "vendeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous le" },
+                { "tokenId": "t3", "text": "laisse" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "trente-cinq euros." },
+                { "tokenId": "t6", "text": "le vous" },
+                { "tokenId": "t7", "text": "en" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Vous comes before le, and the price follows à.",
+                "fr": "Vous se place avant le, et le prix vient après à.",
+                "de": "Vous steht vor le, und der Preis folgt auf à."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "dernier-prix",
+              "context": {
+                "roleId": "acheteuse",
+                "text": "Vous ne pouvez pas descendre à vingt-cinq euros ?"
+              },
+              "roleId": "vendeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Trente euros, c’est" },
+                { "tokenId": "t2", "text": "mon" },
+                { "tokenId": "t3", "text": "dernier prix." },
+                { "tokenId": "t4", "text": "ma" },
+                { "tokenId": "t5", "text": "prix dernier." }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Prix is masculine, so mon; dernier comes before prix here.",
+                "fr": "Prix est masculin, donc mon ; dernier se place ici devant prix.",
+                "de": "Prix ist maskulin, also mon; dernier steht hier vor prix."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "couper-la-poire",
+              "context": {
+                "roleId": "acheteuse",
+                "text": "Vous demandez cinquante euros, je vous en propose trente."
+              },
+              "roleId": "vendeur",
+              "tokens": [
+                { "tokenId": "t1", "text": "On" },
+                { "tokenId": "t2", "text": "coupe" },
+                { "tokenId": "t3", "text": "la poire" },
+                { "tokenId": "t4", "text": "en deux ?" },
+                { "tokenId": "t5", "text": "le poire" },
+                { "tokenId": "t6", "text": "en demi ?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Poire is feminine, and the fixed expression ends in en deux.",
+                "fr": "Poire est féminin, et l’expression figée se termine par en deux.",
+                "de": "Poire ist feminin, und die feste Wendung endet auf en deux."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "vendeur",
+                  "before": "Bonjour, madame. Voilà le vélo de l’annonce.",
+                  "translation": {
+                    "en": "Hello. Here’s the bike from the advert.",
+                    "de": "Guten Tag. Hier ist das Fahrrad aus der Anzeige."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "acheteuse",
+                  "before": "Bonjour. Il est joli ! Il coûte combien ?",
+                  "translation": {
+                    "en": "Hello. It’s lovely! How much does it cost?",
+                    "de": "Guten Tag. Das ist aber schön! Wie viel kostet es?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "vendeur",
+                  "before": "Cent cinquante euros. Il a seulement deux ans.",
+                  "translation": {
+                    "en": "A hundred and fifty euros. It’s only two years old.",
+                    "de": "Hundertfünfzig Euro. Es ist erst zwei Jahre alt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "acheteuse",
+                  "before": "Cent cinquante euros ?",
+                  "translation": {
+                    "en": "A hundred and fifty euros? It’s a bit expensive for a second-hand bike.",
+                    "de": "Hundertfünfzig Euro? Das ist ein bisschen teuer für ein gebrauchtes Fahrrad."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "un-peu-cher",
+                    "accepted": {
+                      "answers": [
+                        "C’est un peu cher",
+                        "Ça fait un peu cher",
+                        "C’est un petit peu cher",
+                        "Il est un peu cher"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She finds the price too high and says so politely: C’est un peu cher.",
+                      "fr": "Elle trouve le prix trop élevé et le dit poliment : C’est un peu cher.",
+                      "de": "Sie findet den Preis zu hoch und sagt es höflich: C’est un peu cher."
+                    }
+                  },
+                  "after": "pour un vélo d’occasion. (peu, cher)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "vendeur",
+                  "before": "Il roule très bien, vous savez.",
+                  "translation": {
+                    "en": "It rides very well, you know.",
+                    "de": "Es fährt sehr gut, wissen Sie."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "acheteuse",
+                  "before": "Oui, mais les freins sont usés.",
+                  "translation": {
+                    "en": "Yes, but the brakes are worn. Can you knock a bit off the price?",
+                    "de": "Ja, aber die Bremsen sind abgenutzt. Können Sie mir preislich entgegenkommen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "faire-un-geste",
+                    "accepted": {
+                      "answers": [
+                        "Vous pouvez faire un geste",
+                        "Pouvez-vous faire un geste",
+                        "Est-ce que vous pouvez faire un geste",
+                        "Vous pourriez faire un geste",
+                        "Pourriez-vous faire un geste",
+                        "Est-ce que vous pourriez faire un geste"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for a reduction: Vous pouvez faire un geste ? The conditional vous pourriez is even more polite.",
+                      "fr": "Elle demande une réduction : Vous pouvez faire un geste ? Le conditionnel vous pourriez est encore plus poli.",
+                      "de": "Sie bittet um einen Nachlass: Vous pouvez faire un geste ? Der Konditional vous pourriez ist noch höflicher."
+                    }
+                  },
+                  "after": "? (pouvoir, faire un geste)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "vendeur",
+                  "before": "D’accord. Cent trente euros, alors.",
+                  "translation": {
+                    "en": "All right. A hundred and thirty euros, then.",
+                    "de": "Einverstanden. Dann hundertdreißig Euro."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "acheteuse",
+                  "before": "",
+                  "translation": {
+                    "en": "I’ll give you a hundred and ten euros for it.",
+                    "de": "Ich gebe Ihnen dafür hundertzehn Euro."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "je-vous-en-donne",
+                    "accepted": { "answers": ["Je vous en donne", "Moi, je vous en donne"] },
+                    "answerExplanation": {
+                      "en": "She makes an offer: Je vous en donne + the sum. En stands for the bike.",
+                      "fr": "Elle fait une offre : Je vous en donne + la somme. En remplace le vélo.",
+                      "de": "Sie macht ein Angebot: Je vous en donne + Summe. En steht für das Fahrrad."
+                    }
+                  },
+                  "after": "cent dix euros. (en, donner au présent)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "vendeur",
+                  "before": "Non, cent vingt euros.",
+                  "translation": {
+                    "en": "No, a hundred and twenty euros. That’s my final price.",
+                    "de": "Nein, hundertzwanzig Euro. Das ist mein letzter Preis."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "dernier-prix",
+                    "accepted": { "answers": ["C’est mon dernier prix"] },
+                    "answerExplanation": {
+                      "en": "He will not go any lower: C’est mon dernier prix.",
+                      "fr": "Il ne descendra pas plus bas : C’est mon dernier prix.",
+                      "de": "Er geht nicht weiter herunter: C’est mon dernier prix."
+                    }
+                  },
+                  "after": ". (ce, être, dernier)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "acheteuse",
+                  "before": "D’accord pour cent vingt euros.",
+                  "translation": {
+                    "en": "A hundred and twenty euros is fine. It’s a deal!",
+                    "de": "Hundertzwanzig Euro sind in Ordnung. Abgemacht!"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "marche-conclu",
+                    "accepted": { "answers": ["Marché conclu", "Le marché est conclu"] },
+                    "answerExplanation": {
+                      "en": "She accepts the price: Marché conclu !",
+                      "fr": "Elle accepte le prix : Marché conclu !",
+                      "de": "Sie nimmt den Preis an: Marché conclu !"
+                    }
+                  },
+                  "after": "! (marché)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "vendeur",
+                  "before": "Parfait ! Vous payez comment ?",
+                  "translation": {
+                    "en": "Perfect! How are you paying?",
+                    "de": "Perfekt! Wie zahlen Sie?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "acheteuse",
+                  "before": "En espèces. Voilà cent vingt euros.",
+                  "translation": {
+                    "en": "In cash. Here’s a hundred and twenty euros.",
+                    "de": "Bar. Hier sind hundertzwanzig Euro."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

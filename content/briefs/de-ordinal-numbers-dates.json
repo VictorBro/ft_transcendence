@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 2,
+  "id": "de-ordinal-numbers-dates",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ordnungszahlen und Datum",
+  "objective": {
+    "en": "Form ordinal numbers with -te and -ste, including the special forms, and give the date with der and am.",
+    "fr": "Former les nombres ordinaux avec -te et -ste, y compris les formes particulières, et donner la date avec der et am.",
+    "de": "Ordnungszahlen mit -te und -ste bilden, auch die Sonderformen, und das Datum mit der und am angeben."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:34:07.476Z",
+    "inputHashes": { "outline": "645a17790f8d86c3061ea049cd8c16b6165ef4192b20c999cb92751e746e64a8" }
+  },
+  "kind": "grammar",
+  "topic": "comparison_and_quantity",
+  "scopeBoundaries": {
+    "en": "Covers ordinal numbers from 1st to 31st after der, and dates with der (-e) and am (-en). Excludes the accusative (den dritten Mai), dates with the year in words and other adjective endings.",
+    "fr": "Couvre les nombres ordinaux de 1 à 31 après der et la date avec der (-e) et am (-en). Exclut l'accusatif (den dritten Mai), la date avec l'année en lettres et les autres terminaisons de l'adjectif.",
+    "de": "Behandelt die Ordnungszahlen von 1 bis 31 nach der und das Datum mit der (-e) und am (-en). Ausgeschlossen sind der Akkusativ (den dritten Mai), das Datum mit Jahreszahl in Worten und andere Adjektivendungen."
+  },
+  "prerequisites": [
+    {
+      "en": "Numbers from 0 to 31",
+      "fr": "Les nombres de 0 à 31",
+      "de": "Die Zahlen von 0 bis 31"
+    },
+    { "en": "The names of the months", "fr": "Les noms des mois", "de": "Die Monatsnamen" }
+  ],
+  "rules": [
+    {
+      "id": "rule-te",
+      "summary": {
+        "en": "Up to 19, add -te to the number: vierte, zehnte, neunzehnte.",
+        "fr": "Jusqu'à 19, on ajoute -te au nombre : vierte, zehnte, neunzehnte.",
+        "de": "Bis 19 hängt man -te an die Zahl: vierte, zehnte, neunzehnte."
+      }
+    },
+    {
+      "id": "rule-ste",
+      "summary": {
+        "en": "From 20, add -ste to the number: zwanzigste, einunddreißigste.",
+        "fr": "À partir de 20, on ajoute -ste au nombre : zwanzigste, einunddreißigste.",
+        "de": "Ab 20 hängt man -ste an die Zahl: zwanzigste, einunddreißigste."
+      }
+    },
+    {
+      "id": "rule-special",
+      "summary": {
+        "en": "Special forms: erste, dritte, siebte, achte.",
+        "fr": "Formes particulières : erste, dritte, siebte, achte.",
+        "de": "Sonderformen: erste, dritte, siebte, achte."
+      }
+    },
+    {
+      "id": "rule-date-der",
+      "summary": {
+        "en": "To say what the date is: der + ordinal in -e: Heute ist der zweite Mai.",
+        "fr": "Pour dire quel jour on est : der + ordinal en -e : Heute ist der zweite Mai.",
+        "de": "Das Datum nennen: der + Ordnungszahl auf -e: Heute ist der zweite Mai."
+      }
+    },
+    {
+      "id": "rule-date-am",
+      "summary": {
+        "en": "To say when something happens: am + ordinal in -en: am dritten Juli.",
+        "fr": "Pour dire quand quelque chose a lieu : am + ordinal en -en : am dritten Juli.",
+        "de": "Sagen, wann etwas ist: am + Ordnungszahl auf -en: am dritten Juli."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-forms",
+      "title": {
+        "en": "Ordinal numbers: -te and -ste",
+        "fr": "Les nombres ordinaux : -te et -ste",
+        "de": "Ordnungszahlen: -te und -ste"
+      },
+      "ruleIds": ["rule-te", "rule-ste", "rule-special"],
+      "explanationPlan": {
+        "en": "Show how to form ordinals: -te up to 19, -ste from 20. Present the four special forms erste, dritte, siebte, achte. Explain the full stop after the figure.",
+        "fr": "Montrer la formation des ordinaux : -te jusqu'à 19, -ste à partir de 20. Présenter les quatre formes particulières erste, dritte, siebte, achte. Expliquer le point après le chiffre.",
+        "de": "Die Bildung der Ordnungszahlen zeigen: -te bis 19, -ste ab 20. Die vier Sonderformen erste, dritte, siebte, achte vorstellen. Den Punkt nach der Ziffer erklären."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Der Januar ist der erste Monat.",
+          "translation": {
+            "en": "January is the first month.",
+            "fr": "Janvier est le premier mois."
+          }
+        },
+        {
+          "text": "Der Dezember ist der zwölfte Monat.",
+          "translation": {
+            "en": "December is the twelfth month.",
+            "fr": "Décembre est le douzième mois."
+          }
+        },
+        {
+          "text": "Heute ist der fünfundzwanzigste Mai.",
+          "translation": {
+            "en": "Today is the twenty-fifth of May.",
+            "fr": "Aujourd'hui, c'est le 25 mai."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Achte has only one t before the final e: acht + -te becomes achte.",
+          "fr": "Achte n'a qu'un seul t avant le e final : acht + -te devient achte.",
+          "de": "Achte hat nur ein t vor dem e am Ende: acht + -te wird zu achte."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-forms-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-te", "rule-ste", "rule-special"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-forms-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-te", "rule-ste", "rule-special"],
+          "estimatedDurationS": 90
+        },
+        {
+          "id": "ex-forms-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-te", "rule-ste", "rule-special"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-date",
+      "title": {
+        "en": "The date: der zweite Mai, am dritten Juli",
+        "fr": "La date : der zweite Mai, am dritten Juli",
+        "de": "Das Datum: der zweite Mai, am dritten Juli"
+      },
+      "ruleIds": ["rule-date-der", "rule-date-am"],
+      "explanationPlan": {
+        "en": "Contrast Heute ist der zweite Mai (what the date is, ending -e) with am dritten Juli (when something happens, ending -en). Point out that the month follows directly.",
+        "fr": "Opposer Heute ist der zweite Mai (quel jour on est, terminaison -e) et am dritten Juli (quand quelque chose a lieu, terminaison -en). Signaler que le mois suit directement.",
+        "de": "Heute ist der zweite Mai (welches Datum ist, Endung -e) und am dritten Juli (wann etwas ist, Endung -en) gegenüberstellen. Darauf hinweisen, dass der Monat direkt folgt."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Heute ist der zweite Mai.",
+          "translation": {
+            "en": "Today is the second of May.",
+            "fr": "Aujourd'hui, c'est le 2 mai."
+          }
+        },
+        {
+          "text": "Ich habe am dritten Juli Geburtstag.",
+          "translation": {
+            "en": "My birthday is on the third of July.",
+            "fr": "Mon anniversaire est le 3 juillet."
+          }
+        },
+        {
+          "text": "Die Party ist am zwanzigsten Juni.",
+          "translation": {
+            "en": "The party is on the twentieth of June.",
+            "fr": "La fête est le 20 juin."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "After am, do not forget the -n: am dritten Juli, not am dritte Juli.",
+          "fr": "Après am, n'oublie pas le -n : am dritten Juli, et non am dritte Juli.",
+          "de": "Vergiss nach am das -n nicht: am dritten Juli, nicht am dritte Juli."
+        },
+        {
+          "en": "German reads the day as an ordinal number: der zweite Mai, not der zwei Mai.",
+          "fr": "En allemand, le jour se lit comme un ordinal, et pas seulement le premier du mois : der zweite Mai, et non der zwei Mai.",
+          "de": "Den Tag liest man als Ordnungszahl: der zweite Mai, nicht der zwei Mai."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-date-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-date-der", "rule-date-am"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-date-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-date-der", "rule-date-am"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-date-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-date-der", "rule-date-am"],
+          "estimatedDurationS": 90
+        },
+        {
+          "id": "ex-date-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-date-der", "rule-date-am"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-der",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-te", "rule-ste", "rule-special", "rule-date-der"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-am",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-te", "rule-ste", "rule-special", "rule-date-am"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-date-der", "rule-date-am"],
+        "estimatedDurationS": 66,
+        "timeLimitS": 110
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

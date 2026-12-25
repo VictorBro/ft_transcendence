@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-noun-endings-and-gender",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Masculin ou féminin ? Les terminaisons",
+  "objective": {
+    "en": "Guess the gender of a noun from its ending: -tion, -té, -ure are often feminine; -ment, -age, -eau are often masculine, with the common exceptions.",
+    "fr": "Deviner le genre d'un nom grâce à sa terminaison : -tion, -té, -ure souvent féminins ; -ment, -age, -eau souvent masculins, avec les exceptions courantes.",
+    "de": "Das Genus eines Nomens an der Endung erkennen: -tion, -té, -ure sind oft feminin; -ment, -age, -eau sind oft maskulin, mit den häufigen Ausnahmen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:30:22.571Z",
+    "inputHashes": { "outline": "ee2c3e570bd8f694c3fcc736875a5d32e4b46afcb82c0093e651ddf52ac0bf1b" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers six noun endings and seven common exceptions, with articles, ce/cet/cette and adjectives. Excludes other endings and the feminine of job names.",
+    "fr": "Couvre six terminaisons et sept exceptions courantes, avec les articles, ce/cet/cette et les adjectifs. Exclut les autres terminaisons et le féminin des métiers.",
+    "de": "Behandelt sechs Endungen und sieben häufige Ausnahmen, mit Artikeln, ce/cet/cette und Adjektiven. Ausgeschlossen sind andere Endungen und weibliche Berufsbezeichnungen."
+  },
+  "prerequisites": [
+    {
+      "en": "The articles un, une, le, la, l'",
+      "fr": "Les articles un, une, le, la, l'",
+      "de": "Die Artikel un, une, le, la, l'"
+    },
+    {
+      "en": "The demonstratives ce, cet, cette and basic adjective agreement",
+      "fr": "Les démonstratifs ce, cet, cette et l'accord simple de l'adjectif",
+      "de": "Die Demonstrativbegleiter ce, cet, cette und die einfache Angleichung der Adjektive"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-feminine-endings",
+      "summary": {
+        "en": "Nouns in -tion, -té and -ure are usually feminine: une station, la santé, une voiture.",
+        "fr": "Les noms en -tion, -té et -ure sont souvent féminins : une station, la santé, une voiture.",
+        "de": "Nomen auf -tion, -té und -ure sind meistens feminin: une station, la santé, une voiture."
+      }
+    },
+    {
+      "id": "rule-masculine-endings",
+      "summary": {
+        "en": "Nouns in -ment, -age and -eau are usually masculine: un monument, un voyage, un bateau.",
+        "fr": "Les noms en -ment, -age et -eau sont souvent masculins : un monument, un voyage, un bateau.",
+        "de": "Nomen auf -ment, -age und -eau sind meistens maskulin: un monument, un voyage, un bateau."
+      }
+    },
+    {
+      "id": "rule-exceptions",
+      "summary": {
+        "en": "Common exceptions: la page, la plage, une image, l'eau and la peau are feminine; un été and le côté are masculine.",
+        "fr": "Exceptions courantes : la page, la plage, une image, l'eau et la peau sont féminins ; un été et le côté sont masculins.",
+        "de": "Häufige Ausnahmen: la page, la plage, une image, l'eau und la peau sind feminin; un été und le côté sind maskulin."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-feminine",
+      "title": {
+        "en": "Often feminine: -tion, -té, -ure",
+        "fr": "Souvent féminins : -tion, -té, -ure",
+        "de": "Oft feminin: -tion, -té, -ure"
+      },
+      "ruleIds": ["rule-feminine-endings"],
+      "explanationPlan": {
+        "en": "Show that the ending often reveals the gender. Present -tion, -té and -ure with two nouns each, then the feminine words around the noun. Point out that l' hides the gender.",
+        "fr": "Montrer que la terminaison révèle souvent le genre. Présenter -tion, -té et -ure avec deux noms chacune, puis les mots féminins autour du nom. Signaler que l' cache le genre.",
+        "de": "Zeigen, dass die Endung oft das Genus verrät. -tion, -té und -ure mit je zwei Nomen vorstellen, dann die femininen Begleiter. Darauf hinweisen, dass l' das Genus verdeckt."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "La natation est bonne pour la santé.",
+          "translation": {
+            "en": "Swimming is good for your health.",
+            "de": "Schwimmen ist gut für die Gesundheit."
+          }
+        },
+        {
+          "text": "Nous cherchons une solution.",
+          "translation": { "en": "We are looking for a solution.", "de": "Wir suchen eine Lösung." }
+        },
+        {
+          "text": "Ta voiture est trop petite.",
+          "translation": { "en": "Your car is too small.", "de": "Dein Auto ist zu klein." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "L' does not show the gender: l'addition is feminine, so the adjective is feminine too.",
+          "fr": "L' ne montre pas le genre : l'addition est féminin, donc l'adjectif est aussi au féminin.",
+          "de": "L' zeigt das Genus nicht: l'addition ist feminin, also ist auch das Adjektiv feminin."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-fem-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-feminine-endings"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-fem-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-feminine-endings"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-fem-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-feminine-endings"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-masculine",
+      "title": {
+        "en": "Often masculine: -ment, -age, -eau",
+        "fr": "Souvent masculins : -ment, -age, -eau",
+        "de": "Oft maskulin: -ment, -age, -eau"
+      },
+      "ruleIds": ["rule-masculine-endings", "rule-feminine-endings"],
+      "explanationPlan": {
+        "en": "Present -ment, -age and -eau with two nouns each, then the masculine words around the noun. Recall that ce becomes cet before a vowel. The exercises mix these endings with the feminine ones.",
+        "fr": "Présenter -ment, -age et -eau avec deux noms chacune, puis les mots masculins autour du nom. Rappeler que ce devient cet devant une voyelle. Les exercices mélangent ces terminaisons et les féminines.",
+        "de": "-ment, -age und -eau mit je zwei Nomen vorstellen, dann die maskulinen Begleiter. Daran erinnern, dass ce vor Vokal zu cet wird. Die Übungen mischen diese Endungen mit den femininen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Cet appartement est trop cher.",
+          "translation": {
+            "en": "This flat is too expensive.",
+            "de": "Diese Wohnung ist zu teuer."
+          }
+        },
+        {
+          "text": "Nous avons visité un beau village.",
+          "translation": {
+            "en": "We visited a beautiful village.",
+            "de": "Wir haben ein schönes Dorf besichtigt."
+          }
+        },
+        {
+          "text": "Ce bateau part à huit heures.",
+          "translation": {
+            "en": "This boat leaves at eight o'clock.",
+            "de": "Dieses Schiff fährt um acht Uhr ab."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Cet sounds like cette, but it is masculine: cet appartement.",
+          "fr": "Cet se prononce comme cette, mais il est masculin : cet appartement.",
+          "de": "Cet klingt wie cette, ist aber maskulin: cet appartement."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-masc-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-masculine-endings", "rule-feminine-endings"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-masc-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-masculine-endings", "rule-feminine-endings"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-masc-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-masculine-endings", "rule-feminine-endings"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-exceptions",
+      "title": {
+        "en": "Common exceptions",
+        "fr": "Les exceptions courantes",
+        "de": "Häufige Ausnahmen"
+      },
+      "ruleIds": ["rule-exceptions", "rule-masculine-endings"],
+      "explanationPlan": {
+        "en": "Present the common exceptions by ending: -age and -eau nouns that are feminine, -té nouns that are masculine. Advise learning each one with its article or an adjective.",
+        "fr": "Présenter les exceptions courantes par terminaison : noms féminins en -age et -eau, noms masculins en -té. Conseiller d'apprendre chacun avec son article ou un adjectif.",
+        "de": "Die häufigen Ausnahmen nach Endung vorstellen: feminine Nomen auf -age und -eau, maskuline auf -té. Raten, jedes mit Artikel oder Adjektiv zu lernen."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "L'eau est froide ce matin.",
+          "translation": {
+            "en": "The water is cold this morning.",
+            "de": "Das Wasser ist heute Morgen kalt."
+          }
+        },
+        {
+          "text": "Cette plage est très belle.",
+          "translation": {
+            "en": "This beach is very beautiful.",
+            "de": "Dieser Strand ist sehr schön."
+          }
+        },
+        {
+          "text": "Nous avons passé un bel été en Bretagne.",
+          "translation": {
+            "en": "We had a lovely summer in Brittany.",
+            "de": "Wir haben einen schönen Sommer in der Bretagne verbracht."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Not every noun in -age is an exception: un voyage, un message and le fromage are masculine.",
+          "fr": "Tous les noms en -age ne sont pas des exceptions : un voyage, un message et le fromage sont masculins.",
+          "de": "Nicht jedes Nomen auf -age ist eine Ausnahme: un voyage, un message und le fromage sind maskulin."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-exc-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-exceptions", "rule-masculine-endings"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-exc-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-exceptions"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-exc-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-exceptions"],
+          "estimatedDurationS": 45
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-un-une",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-feminine-endings", "rule-masculine-endings", "rule-exceptions"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-le-la",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-feminine-endings", "rule-masculine-endings", "rule-exceptions"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-adjectives",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-feminine-endings", "rule-masculine-endings", "rule-exceptions"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

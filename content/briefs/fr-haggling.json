@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-haggling",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Marché conclu ! Négocier un prix",
+  "objective": {
+    "en": "Haggle at a flea market or with a private seller: ask for a price, say it is too much, make an offer and close the deal.",
+    "fr": "Négocier dans une brocante ou avec un particulier : demander un prix, dire que c’est cher, faire une offre et conclure.",
+    "de": "Auf dem Trödelmarkt oder mit einem Privatverkäufer handeln: nach dem Preis fragen, ihn zu hoch finden, ein Angebot machen und sich einigen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:46:24.363Z",
+    "inputHashes": { "outline": "df66a0f5a163ec1f187092553404f60e3c480567794cbf31242dca89ca3a4b41" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "At a flea market, a buyer haggles with a seller over the price of an old mirror.",
+    "fr": "Dans une brocante, une acheteuse négocie avec un vendeur le prix d’un miroir ancien.",
+    "de": "Auf einem Trödelmarkt handelt eine Käuferin mit einem Verkäufer den Preis eines alten Spiegels aus."
+  },
+  "coverageNotes": {
+    "en": "The four expressions of the outline (asking for a price, finding it expensive, making an offer, closing the deal), plus the usual moves between them: asking for a reduction, the seller’s new price, splitting the difference and the final price. The exam moves to a private seller and a second-hand bike.",
+    "fr": "Les quatre expressions du plan (demander un prix, le trouver cher, faire une offre, conclure), plus les étapes habituelles entre elles : demander une réduction, le nouveau prix du vendeur, couper la poire en deux et le dernier prix. L’examen passe à un particulier et à un vélo d’occasion.",
+    "de": "Die vier Ausdrücke des Plans (nach dem Preis fragen, ihn teuer finden, ein Angebot machen, sich einigen) und die üblichen Schritte dazwischen: um einen Nachlass bitten, der neue Preis des Verkäufers, sich in der Mitte treffen und der letzte Preis. In der Prüfung geht es um einen Privatverkäufer und ein gebrauchtes Fahrrad."
+  },
+  "prerequisites": [
+    {
+      "en": "Numbers and prices in euros",
+      "fr": "Les nombres et les prix en euros",
+      "de": "Zahlen und Preise in Euro"
+    },
+    {
+      "en": "Two pronouns together and the pronoun en",
+      "fr": "Les doubles pronoms et le pronom en",
+      "de": "Zwei Pronomen zusammen und das Pronomen en"
+    }
+  ],
+  "roles": [
+    {
+      "id": "vendeur",
+      "label": "le vendeur",
+      "translation": { "en": "the seller", "de": "der Verkäufer" }
+    },
+    {
+      "id": "acheteuse",
+      "label": "l’acheteuse",
+      "translation": { "en": "the buyer", "de": "die Käuferin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "faites-a-combien",
+      "text": "Vous me le faites à combien ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How much will you let me have it for?"],
+        "de": ["Für wie viel geben Sie es mir?"]
+      },
+      "explanation": {
+        "en": "Asks for a price and shows you are ready to haggle. Spoken, with vous. Le stands for a masculine object; say la for a feminine one.",
+        "fr": "Pour demander un prix en montrant que tu es prêt à négocier. À l’oral, avec vous. Le remplace un objet masculin ; dis la pour un objet féminin.",
+        "de": "Fragt nach dem Preis und zeigt, dass du handeln möchtest. Mündlich, mit vous. Le steht für einen maskulinen Gegenstand, la für einen femininen."
+      },
+      "example": {
+        "text": "Ce vase, vous me le faites à combien ?",
+        "translation": {
+          "en": "This vase, how much will you let me have it for?",
+          "de": "Diese Vase, für wie viel geben Sie sie mir?"
+        }
+      }
+    },
+    {
+      "id": "un-peu-cher",
+      "text": "C’est un peu cher.",
+      "openEnd": false,
+      "translations": { "en": ["It’s a bit expensive."], "de": ["Das ist ein bisschen teuer."] },
+      "explanation": {
+        "en": "A polite way to say that the price is too high for you. Un peu softens the criticism.",
+        "fr": "Une façon polie de dire que le prix est trop élevé pour toi. Un peu adoucit la critique.",
+        "de": "So sagst du höflich, dass dir der Preis zu hoch ist. Un peu mildert die Kritik."
+      },
+      "example": {
+        "text": "C’est un peu cher pour une vieille chaise.",
+        "translation": {
+          "en": "It’s a bit expensive for an old chair.",
+          "de": "Das ist ein bisschen teuer für einen alten Stuhl."
+        }
+      }
+    },
+    {
+      "id": "je-vous-en-donne",
+      "text": "Je vous en donne",
+      "openEnd": true,
+      "translations": { "en": ["I’ll give you … for it"], "de": ["Ich gebe Ihnen dafür"] },
+      "explanation": {
+        "en": "The buyer makes an offer: Je vous en donne + a price. En stands for the object: this much for it.",
+        "fr": "L’acheteur fait une offre : Je vous en donne + un prix. En remplace l’objet que tu veux acheter.",
+        "de": "Der Käufer macht ein Angebot: Je vous en donne + Preis. En steht für den Gegenstand: so viel dafür."
+      },
+      "example": {
+        "text": "Je vous en donne trente euros, d’accord ?",
+        "translation": {
+          "en": "I’ll give you thirty euros for it, all right?",
+          "de": "Ich gebe Ihnen dafür dreißig Euro, einverstanden?"
+        }
+      }
+    },
+    {
+      "id": "marche-conclu",
+      "text": "Marché conclu !",
+      "openEnd": false,
+      "translations": { "en": ["It’s a deal!"], "de": ["Abgemacht!"] },
+      "explanation": {
+        "en": "Said when both sides agree on the price. Either the buyer or the seller can say it.",
+        "fr": "Se dit quand les deux personnes sont d’accord sur le prix. L’acheteur ou le vendeur peut le dire.",
+        "de": "Sagt man, wenn sich beide über den Preis einig sind. Käufer oder Verkäufer können es sagen."
+      },
+      "example": {
+        "text": "Vingt euros ? Marché conclu !",
+        "translation": { "en": "Twenty euros? It’s a deal!", "de": "Zwanzig Euro? Abgemacht!" }
+      }
+    },
+    {
+      "id": "dernier-prix",
+      "text": "C’est mon dernier prix.",
+      "openEnd": false,
+      "translations": { "en": ["That’s my final price."], "de": ["Das ist mein letzter Preis."] },
+      "explanation": {
+        "en": "The seller says that he will not go any lower.",
+        "fr": "Le vendeur dit qu’il ne baissera plus le prix.",
+        "de": "Der Verkäufer sagt, dass er nicht weiter heruntergeht."
+      },
+      "example": {
+        "text": "Soixante euros, c’est mon dernier prix.",
+        "translation": {
+          "en": "Sixty euros, that’s my final price.",
+          "de": "Sechzig Euro, das ist mein letzter Preis."
+        }
+      }
+    },
+    {
+      "id": "faire-un-geste",
+      "text": "Vous pouvez faire un geste ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can you knock a bit off the price?"],
+        "de": ["Können Sie mir preislich entgegenkommen?"]
+      },
+      "explanation": {
+        "en": "A polite way to ask for a reduction without naming a figure. Here, faire un geste means to lower the price a little.",
+        "fr": "Pour demander poliment une réduction sans donner de chiffre. Ici, faire un geste veut dire baisser un peu le prix.",
+        "de": "So bittest du höflich um einen Nachlass, ohne eine Zahl zu nennen. Faire un geste heißt hier: den Preis etwas senken."
+      },
+      "example": {
+        "text": "Le tiroir est cassé. Vous pouvez faire un geste ?",
+        "translation": {
+          "en": "The drawer is broken. Can you knock a bit off the price?",
+          "de": "Die Schublade ist kaputt. Können Sie mir preislich entgegenkommen?"
+        }
+      }
+    },
+    {
+      "id": "je-vous-le-laisse",
+      "text": "Je vous le laisse à",
+      "openEnd": true,
+      "translations": { "en": ["I’ll let you have it for"], "de": ["Ich überlasse es Ihnen für"] },
+      "explanation": {
+        "en": "The seller offers a price, often a lower one: Je vous le laisse à + price. Le stands for a masculine object.",
+        "fr": "Le vendeur propose un prix, souvent plus bas : Je vous le laisse à + prix. Le remplace un objet masculin.",
+        "de": "Der Verkäufer bietet einen Preis an, oft einen niedrigeren: Je vous le laisse à + Preis. Le steht für einen maskulinen Gegenstand."
+      },
+      "example": {
+        "text": "C’est la fin de la journée : je vous le laisse à dix euros.",
+        "translation": {
+          "en": "It’s the end of the day: I’ll let you have it for ten euros.",
+          "de": "Der Tag ist fast vorbei: Ich überlasse es Ihnen für zehn Euro."
+        }
+      }
+    },
+    {
+      "id": "couper-la-poire",
+      "text": "On coupe la poire en deux ?",
+      "openEnd": false,
+      "translations": { "en": ["Shall we meet halfway?"], "de": ["Treffen wir uns in der Mitte?"] },
+      "explanation": {
+        "en": "Literally “shall we cut the pear in two?”: you suggest a price halfway between the two offers. Informal but polite.",
+        "fr": "Une image : tu proposes un prix au milieu, entre les deux offres. C’est familier mais poli.",
+        "de": "Wörtlich „Schneiden wir die Birne durch?“: Du schlägst einen Preis in der Mitte zwischen beiden Angeboten vor. Locker, aber höflich."
+      },
+      "example": {
+        "text": "Vous dites dix, je dis vingt : on coupe la poire en deux ?",
+        "translation": {
+          "en": "You say ten, I say twenty: shall we meet halfway?",
+          "de": "Sie sagen zehn, ich sage zwanzig: Treffen wir uns in der Mitte?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "brocante",
+      "term": "brocante",
+      "teachingForm": "une brocante",
+      "translations": {
+        "en": ["flea market", "second-hand market"],
+        "de": ["Trödelmarkt", "Flohmarkt"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a market where old and second-hand objects are sold.",
+        "fr": "Nom féminin : un marché où l’on vend des objets anciens ou d’occasion.",
+        "de": "Feminines Nomen: ein Markt, auf dem alte und gebrauchte Dinge verkauft werden."
+      },
+      "example": {
+        "text": "Il y a une brocante sur la place dimanche.",
+        "translation": {
+          "en": "There is a flea market in the square on Sunday.",
+          "de": "Am Sonntag ist auf dem Platz ein Trödelmarkt."
+        }
+      }
+    },
+    {
+      "id": "particulier",
+      "term": "particulier",
+      "teachingForm": "un particulier",
+      "translations": { "en": ["private individual", "private seller"], "de": ["Privatperson"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a person who buys or sells privately, not as a business.",
+        "fr": "Nom masculin : une personne qui achète ou vend à titre privé, pas un professionnel.",
+        "de": "Maskulines Nomen: jemand, der privat kauft oder verkauft, nicht als Händler."
+      },
+      "example": {
+        "text": "J’ai acheté ce vélo à un particulier.",
+        "translation": {
+          "en": "I bought this bike from a private individual.",
+          "de": "Ich habe dieses Fahrrad von einer Privatperson gekauft."
+        }
+      }
+    },
+    {
+      "id": "affaire",
+      "term": "affaire",
+      "teachingForm": "une affaire",
+      "translations": { "en": ["bargain", "good deal"], "de": ["Schnäppchen"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: here, something bought at a very good price. People also say une bonne affaire.",
+        "fr": "Nom féminin : ici, un achat à un prix très intéressant. On dit aussi une bonne affaire.",
+        "de": "Feminines Nomen: hier ein Kauf zu einem sehr guten Preis. Man sagt auch une bonne affaire."
+      },
+      "example": {
+        "text": "À ce prix-là, c’est une affaire !",
+        "translation": {
+          "en": "At that price, it’s a bargain!",
+          "de": "Zu dem Preis ist das ein Schnäppchen!"
+        }
+      }
+    },
+    {
+      "id": "defaut",
+      "term": "défaut",
+      "teachingForm": "un défaut",
+      "translations": { "en": ["flaw", "defect"], "de": ["Mangel", "Fehler"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: something wrong with an object. It is a good argument for a lower price.",
+        "fr": "Nom masculin : ce qui ne va pas sur un objet. C’est un bon argument pour faire baisser le prix.",
+        "de": "Maskulines Nomen: etwas, das an einem Gegenstand nicht in Ordnung ist. Ein gutes Argument für einen niedrigeren Preis."
+      },
+      "example": {
+        "text": "Le vendeur m’a montré un défaut sur la table.",
+        "translation": {
+          "en": "The seller showed me a flaw on the table.",
+          "de": "Der Verkäufer hat mir einen Mangel am Tisch gezeigt."
+        }
+      }
+    },
+    {
+      "id": "marchander",
+      "term": "marchander",
+      "teachingForm": "marchander",
+      "translations": { "en": ["to haggle", "to bargain"], "de": ["feilschen", "handeln"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Regular -er verb: to discuss a price in order to pay less.",
+        "fr": "Verbe régulier en -er : discuter un prix pour payer moins cher.",
+        "de": "Regelmäßiges Verb auf -er: über einen Preis verhandeln, um weniger zu bezahlen."
+      },
+      "example": {
+        "text": "Mon père adore marchander.",
+        "translation": {
+          "en": "My father loves to haggle.",
+          "de": "Mein Vater liebt es zu feilschen."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

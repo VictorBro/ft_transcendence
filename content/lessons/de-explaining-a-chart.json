@@ -1,0 +1,1656 @@
+{
+  "schemaVersion": 2,
+  "id": "de-explaining-a-chart",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Grafik erklären",
+  "objective": {
+    "en": "Explain a chart in a seminar: say what it shows, describe changes, point out striking results and draw a conclusion.",
+    "fr": "Expliquer un graphique en cours : dire ce qu’il montre, décrire des évolutions, souligner ce qui frappe et conclure.",
+    "de": "Eine Grafik im Seminar erläutern: sagen, was sie zeigt, Veränderungen beschreiben, Auffälliges hervorheben und ein Fazit ziehen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:42:52.905Z",
+    "inputHashes": {
+      "outline": "5d3390af1e737702f093843e1fde65039d1c101065dad59035118a8af1c55bcc",
+      "brief": "bba832c83edc43afeabb5b71137d919c87b8f57db4195f6a51d98a862f4214e7"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["rueckgang", "anstieg", "entwicklung", "zeitraum", "jahrzehnt"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "die-grafik-zeigt",
+                "an-erster-stelle-steht",
+                "ist-gestiegen",
+                "im-vergleich-zu",
+                "was-faellt-ihnen-auf",
+                "auffaellig-ist",
+                "insgesamt-laesst-sich-sagen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "dozent",
+                  "text": "Frau Keller, was ist auf Ihrer Folie zu sehen?",
+                  "translation": {
+                    "en": "Ms Keller, what can we see on your slide?",
+                    "fr": "Madame Keller, que voit-on sur votre diapositive ?"
+                  },
+                  "note": {
+                    "en": "The lecturer invites her to present the chart, using Sie.",
+                    "fr": "L’enseignant l’invite à présenter le graphique, en la vouvoyant.",
+                    "de": "Der Dozent bittet sie mit Sie, die Grafik vorzustellen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "studentin",
+                  "text": "Die Grafik zeigt, wie Jugendliche ihre Freizeit verbringen.",
+                  "translation": {
+                    "en": "The chart shows how young people spend their free time.",
+                    "fr": "Le graphique montre comment les jeunes passent leur temps libre."
+                  },
+                  "note": {
+                    "en": "Start with the topic. In the wie clause the verb goes to the end.",
+                    "fr": "Commence par le sujet. Dans la subordonnée avec wie, le verbe va à la fin.",
+                    "de": "Beginne mit dem Thema. Im Nebensatz mit wie steht das Verb am Ende."
+                  },
+                  "expressionIds": ["die-grafik-zeigt"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "dozent",
+                  "text": "Und welche Aktivität ist am beliebtesten?",
+                  "translation": {
+                    "en": "And which activity is the most popular?",
+                    "fr": "Et quelle activité est la plus appréciée ?"
+                  },
+                  "note": {
+                    "en": "He asks for the highest value.",
+                    "fr": "Il demande la valeur la plus élevée.",
+                    "de": "Er fragt nach dem höchsten Wert."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "studentin",
+                  "text": "An erster Stelle steht mit 62 Prozent das Treffen mit Freunden.",
+                  "translation": {
+                    "en": "In first place, at 62 per cent, is meeting friends.",
+                    "fr": "En première position, avec 62 %, on trouve les rencontres entre amis."
+                  },
+                  "note": {
+                    "en": "Mit + percentage gives the value.",
+                    "fr": "Mit + pourcentage donne la valeur.",
+                    "de": "Mit + Prozentzahl nennt den Wert."
+                  },
+                  "expressionIds": ["an-erster-stelle-steht"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "dozent",
+                  "text": "Was hat sich im letzten Jahrzehnt verändert?",
+                  "translation": {
+                    "en": "What has changed in the last decade?",
+                    "fr": "Qu’est-ce qui a changé au cours de la dernière décennie ?"
+                  },
+                  "note": {
+                    "en": "The question moves from ranking to change over time.",
+                    "fr": "La question passe du classement à l’évolution dans le temps.",
+                    "de": "Die Frage führt von der Rangfolge zur zeitlichen Veränderung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "studentin",
+                  "text": "Im Vergleich zu 2014 streamen mehr Jugendliche Serien: Der Anteil ist von 20 auf 35 Prozent gestiegen.",
+                  "translation": {
+                    "en": "Compared with 2014, more young people stream series: the share has risen from 20 to 35 per cent.",
+                    "fr": "Par rapport à 2014, plus de jeunes regardent des séries en streaming : le pourcentage est passé de 20 à 35 %."
+                  },
+                  "note": {
+                    "en": "First the comparison, then the exact figures with von … auf.",
+                    "fr": "D’abord la comparaison, puis les chiffres exacts avec von … auf.",
+                    "de": "Erst der Vergleich, dann die genauen Zahlen mit von … auf."
+                  },
+                  "expressionIds": ["im-vergleich-zu", "ist-gestiegen"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "dozent",
+                  "text": "Das ist ein starker Anstieg. Was fällt Ihnen besonders auf?",
+                  "translation": {
+                    "en": "That is a sharp increase. What strikes you in particular?",
+                    "fr": "C’est une forte hausse. Qu’est-ce qui vous frappe particulièrement ?"
+                  },
+                  "note": {
+                    "en": "He asks her to interpret the chart, not just read out figures.",
+                    "fr": "Il lui demande d’interpréter le graphique, pas seulement de lire des chiffres.",
+                    "de": "Er möchte, dass sie die Grafik deutet und nicht nur Zahlen vorliest."
+                  },
+                  "expressionIds": ["was-faellt-ihnen-auf"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "studentin",
+                  "text": "Auffällig ist der Rückgang beim Lesen. Nur noch 19 Prozent lesen regelmäßig.",
+                  "translation": {
+                    "en": "What is striking is the decline in reading. Only 19 per cent still read regularly.",
+                    "fr": "Ce qui est frappant, c’est le recul de la lecture. Seuls 19 % lisent encore régulièrement."
+                  },
+                  "note": {
+                    "en": "She highlights a result and supports it with a figure.",
+                    "fr": "Elle souligne un résultat et l’appuie avec un chiffre.",
+                    "de": "Sie hebt ein Ergebnis hervor und belegt es mit einer Zahl."
+                  },
+                  "expressionIds": ["auffaellig-ist"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "dozent",
+                  "text": "Und was schließen Sie daraus?",
+                  "translation": {
+                    "en": "And what do you conclude from that?",
+                    "fr": "Et qu’en concluez-vous ?"
+                  },
+                  "note": {
+                    "en": "Schließen aus means to conclude from.",
+                    "fr": "Schließen aus veut dire conclure de quelque chose.",
+                    "de": "Schließen aus bedeutet: eine Schlussfolgerung ziehen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "studentin",
+                  "text": "Insgesamt lässt sich sagen, dass digitale Angebote wichtiger geworden sind.",
+                  "translation": {
+                    "en": "Overall, it can be said that digital services have become more important.",
+                    "fr": "Dans l’ensemble, on peut dire que les offres numériques ont gagné en importance."
+                  },
+                  "note": {
+                    "en": "The conclusion sums up the chart in one sentence.",
+                    "fr": "La conclusion résume le graphique en une phrase.",
+                    "de": "Das Fazit fasst die Grafik in einem Satz zusammen."
+                  },
+                  "expressionIds": ["insgesamt-laesst-sich-sagen"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "dozent",
+                  "text": "Danke, das war sehr anschaulich.",
+                  "translation": {
+                    "en": "Thank you, that was very clear and vivid.",
+                    "fr": "Merci, c’était très parlant."
+                  },
+                  "note": {
+                    "en": "Anschaulich praises an explanation that is easy to picture.",
+                    "fr": "Anschaulich est un compliment pour une explication claire et concrète.",
+                    "de": "Anschaulich lobt eine Erklärung, die man sich gut vorstellen kann."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "studentin",
+                  "text": "Gern. Gibt es noch Fragen zur Grafik?",
+                  "translation": {
+                    "en": "You’re welcome. Are there any more questions about the chart?",
+                    "fr": "Je vous en prie. Y a-t-il encore des questions sur le graphique ?"
+                  },
+                  "note": {
+                    "en": "A polite way to open the discussion.",
+                    "fr": "Une façon polie d’ouvrir la discussion.",
+                    "de": "So eröffnest du höflich die Diskussion."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "die-grafik-zeigt",
+                  "answerExplanation": {
+                    "en": "Introduces the topic of the chart.",
+                    "fr": "Présente le sujet du graphique.",
+                    "de": "Führt das Thema der Grafik ein."
+                  }
+                },
+                {
+                  "id": "an-erster-stelle-steht",
+                  "answerExplanation": {
+                    "en": "Names the highest value in a ranking.",
+                    "fr": "Nomme la valeur la plus élevée d’un classement.",
+                    "de": "Nennt den höchsten Wert einer Rangfolge."
+                  }
+                },
+                {
+                  "id": "ist-gestiegen",
+                  "answerExplanation": {
+                    "en": "Von gives the starting value, auf the final value.",
+                    "fr": "Von donne la valeur de départ, auf la valeur finale.",
+                    "de": "Von nennt den Anfangswert, auf den Endwert."
+                  }
+                },
+                {
+                  "id": "im-vergleich-zu",
+                  "answerExplanation": {
+                    "en": "Compares with another year or group; zu takes the dative.",
+                    "fr": "Compare avec une autre année ou un autre groupe ; zu demande le datif.",
+                    "de": "Vergleicht mit einem anderen Jahr oder einer anderen Gruppe; zu verlangt den Dativ."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "was-faellt-ihnen-auf",
+                  "answerExplanation": {
+                    "en": "A formal question about what stands out (auffallen).",
+                    "fr": "Une question formelle sur ce qui ressort (auffallen).",
+                    "de": "Eine formelle Frage danach, was heraussticht (auffallen)."
+                  }
+                },
+                {
+                  "id": "auffaellig-ist",
+                  "answerExplanation": {
+                    "en": "Highlights a striking result.",
+                    "fr": "Met en valeur un résultat frappant.",
+                    "de": "Hebt ein auffälliges Ergebnis hervor."
+                  }
+                },
+                {
+                  "id": "insgesamt-laesst-sich-sagen",
+                  "answerExplanation": {
+                    "en": "Introduces the conclusion.",
+                    "fr": "Introduit la conclusion.",
+                    "de": "Leitet das Fazit ein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "rueckgang",
+                  "answerExplanation": {
+                    "en": "From zurückgehen: something becomes less.",
+                    "fr": "De zurückgehen : quelque chose diminue.",
+                    "de": "Von zurückgehen: Etwas wird weniger."
+                  }
+                },
+                {
+                  "id": "anstieg",
+                  "answerExplanation": {
+                    "en": "From ansteigen: something becomes more.",
+                    "fr": "De ansteigen : quelque chose augmente.",
+                    "de": "Von ansteigen: Etwas wird mehr."
+                  }
+                },
+                {
+                  "id": "entwicklung",
+                  "answerExplanation": {
+                    "en": "From sich entwickeln: how something changes over time.",
+                    "fr": "De sich entwickeln : la manière dont quelque chose change avec le temps.",
+                    "de": "Von sich entwickeln: wie sich etwas mit der Zeit verändert."
+                  }
+                },
+                {
+                  "id": "zeitraum",
+                  "answerExplanation": {
+                    "en": "Zeit + Raum: a stretch of time.",
+                    "fr": "Zeit + Raum : un espace de temps.",
+                    "de": "Zeit + Raum: ein Abschnitt der Zeit."
+                  }
+                },
+                {
+                  "id": "jahrzehnt",
+                  "answerExplanation": {
+                    "en": "Jahr + zehn: ten years.",
+                    "fr": "Jahr + zehn : dix ans.",
+                    "de": "Jahr + zehn: zehn Jahre."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["rueckgang", "anstieg", "entwicklung", "zeitraum", "jahrzehnt"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-page-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-1",
+              "expressionId": "die-grafik-zeigt",
+              "context": { "roleId": "dozent", "text": "Was genau ist hier dargestellt?" },
+              "roleId": "studentin",
+              "before": "",
+              "after": "den täglichen Medienkonsum von Kindern.",
+              "choiceExpressionIds": [
+                "auffaellig-ist",
+                "die-grafik-zeigt",
+                "im-vergleich-zu",
+                "an-erster-stelle-steht"
+              ],
+              "answerExplanation": {
+                "en": "Den täglichen Medienkonsum is accusative: zeigen takes an accusative object.",
+                "fr": "Den täglichen Medienkonsum est à l’accusatif : zeigen demande un complément à l’accusatif.",
+                "de": "Den täglichen Medienkonsum ist Akkusativ: Zeigen verlangt ein Akkusativobjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-2",
+              "expressionId": "an-erster-stelle-steht",
+              "context": {
+                "roleId": "dozent",
+                "text": "Welches Hobby wird am häufigsten genannt?"
+              },
+              "roleId": "studentin",
+              "before": "",
+              "after": "der Sport, gefolgt von der Musik.",
+              "choiceExpressionIds": [
+                "die-grafik-zeigt",
+                "im-vergleich-zu",
+                "an-erster-stelle-steht",
+                "insgesamt-laesst-sich-sagen"
+              ],
+              "answerExplanation": {
+                "en": "She names the top of the ranking; der Sport is the subject, in the nominative.",
+                "fr": "Elle nomme la première place du classement ; der Sport est le sujet, au nominatif.",
+                "de": "Sie nennt den ersten Platz der Rangfolge; der Sport ist das Subjekt im Nominativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-3",
+              "expressionId": "ist-gestiegen",
+              "context": {
+                "roleId": "dozent",
+                "text": "Wie hat sich das Interesse an Onlinekursen entwickelt?"
+              },
+              "roleId": "studentin",
+              "before": "Der Anteil der Teilnehmer",
+              "after": "und wächst weiter.",
+              "choiceExpressionIds": [
+                "ist-gestiegen",
+                "auffaellig-ist",
+                "was-faellt-ihnen-auf",
+                "im-vergleich-zu"
+              ],
+              "answerExplanation": {
+                "en": "The subject der Anteil needs a verb: ist … gestiegen.",
+                "fr": "Le sujet der Anteil a besoin d’un verbe : ist … gestiegen.",
+                "de": "Das Subjekt der Anteil braucht ein Verb: ist … gestiegen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-4",
+              "expressionId": "im-vergleich-zu",
+              "context": {
+                "roleId": "dozent",
+                "text": "Hat sich beim Zeitunglesen etwas verändert?"
+              },
+              "roleId": "studentin",
+              "before": "",
+              "after": "2010 lesen heute weniger Jugendliche Zeitung.",
+              "choiceExpressionIds": [
+                "insgesamt-laesst-sich-sagen",
+                "die-grafik-zeigt",
+                "auffaellig-ist",
+                "im-vergleich-zu"
+              ],
+              "answerExplanation": {
+                "en": "She compares today with 2010; the verb lesen follows the whole phrase.",
+                "fr": "Elle compare aujourd’hui avec 2010 ; le verbe lesen suit tout le groupe.",
+                "de": "Sie vergleicht heute mit 2010; das Verb lesen folgt auf die ganze Angabe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-5",
+              "expressionId": "was-faellt-ihnen-auf",
+              "context": {
+                "roleId": "studentin",
+                "text": "Hier sind die Ergebnisse der letzten Umfrage."
+              },
+              "roleId": "dozent",
+              "before": "Danke.",
+              "after": "",
+              "choiceExpressionIds": [
+                "die-grafik-zeigt",
+                "was-faellt-ihnen-auf",
+                "insgesamt-laesst-sich-sagen",
+                "auffaellig-ist"
+              ],
+              "answerExplanation": {
+                "en": "This is the one complete sentence; the other three need a continuation.",
+                "fr": "C’est la seule phrase complète ; les trois autres ont besoin d’une suite.",
+                "de": "Das ist der einzige vollständige Satz; die drei anderen brauchen eine Fortsetzung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-6",
+              "expressionId": "auffaellig-ist",
+              "context": { "roleId": "dozent", "text": "Gibt es etwas, das heraussticht?" },
+              "roleId": "studentin",
+              "before": "",
+              "after": "der starke Anstieg beim Streaming.",
+              "choiceExpressionIds": [
+                "im-vergleich-zu",
+                "insgesamt-laesst-sich-sagen",
+                "auffaellig-ist",
+                "die-grafik-zeigt"
+              ],
+              "answerExplanation": {
+                "en": "Der starke Anstieg is nominative, so it fits Auffällig ist; after zeigt it would be den starken Anstieg.",
+                "fr": "Der starke Anstieg est au nominatif, il va donc avec Auffällig ist ; après zeigt, on aurait den starken Anstieg.",
+                "de": "Der starke Anstieg ist Nominativ und passt zu Auffällig ist; nach zeigt hieße es den starken Anstieg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-7",
+              "expressionId": "insgesamt-laesst-sich-sagen",
+              "context": {
+                "roleId": "dozent",
+                "text": "Können Sie Ihre Ergebnisse kurz zusammenfassen?"
+              },
+              "roleId": "studentin",
+              "before": "",
+              "after": "junge Menschen ihre Freizeit immer digitaler gestalten.",
+              "choiceExpressionIds": [
+                "insgesamt-laesst-sich-sagen",
+                "im-vergleich-zu",
+                "die-grafik-zeigt",
+                "auffaellig-ist"
+              ],
+              "answerExplanation": {
+                "en": "The verb gestalten is at the end, so the clause needs dass.",
+                "fr": "Le verbe gestalten est à la fin : il faut donc dass.",
+                "de": "Das Verb gestalten steht am Ende, also braucht der Satz dass."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "die-grafik-zeigt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Die Grafik" },
+                { "tokenId": "t2", "text": "zeigt," },
+                { "tokenId": "t3", "text": "wie oft" },
+                { "tokenId": "t4", "text": "junge Leute" },
+                { "tokenId": "t5", "text": "Sport" },
+                { "tokenId": "t6", "text": "treiben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In the wie oft clause the verb treiben goes to the end.",
+                "fr": "Dans la subordonnée avec wie oft, le verbe treiben va à la fin.",
+                "de": "Im Nebensatz mit wie oft steht das Verb treiben am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "an-erster-stelle-steht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "An erster" },
+                { "tokenId": "t2", "text": "Stelle" },
+                { "tokenId": "t3", "text": "steht" },
+                { "tokenId": "t4", "text": "mit großem Abstand" },
+                { "tokenId": "t5", "text": "das Smartphone." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb is in second position; the subject das Smartphone comes at the end.",
+                "fr": "Le verbe est en deuxième position ; le sujet das Smartphone vient à la fin.",
+                "de": "Das Verb steht auf Position 2; das Subjekt das Smartphone kommt am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "ist-gestiegen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Der Anteil" },
+                { "tokenId": "t2", "text": "der Vegetarier" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "von 20" },
+                { "tokenId": "t5", "text": "auf 35 Prozent" },
+                { "tokenId": "t6", "text": "gestiegen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First von + starting value, then auf + final value; the participle closes the sentence.",
+                "fr": "D’abord von + valeur de départ, puis auf + valeur finale ; le participe termine la phrase.",
+                "de": "Erst von + Anfangswert, dann auf + Endwert; das Partizip schließt den Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "im-vergleich-zu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Im Vergleich" },
+                { "tokenId": "t2", "text": "zu 2015" },
+                { "tokenId": "t3", "text": "sehen" },
+                { "tokenId": "t4", "text": "Jugendliche heute" },
+                { "tokenId": "t5", "text": "weniger" },
+                { "tokenId": "t6", "text": "fern." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Im Vergleich zu 2015 fills position 1, so the verb sehen comes next; fern goes to the end.",
+                "fr": "Im Vergleich zu 2015 occupe la position 1, donc le verbe sehen suit ; fern va à la fin.",
+                "de": "Im Vergleich zu 2015 besetzt Position 1, deshalb folgt das Verb sehen; fern steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "was-faellt-ihnen-auf",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Schauen Sie genau hin:" },
+                { "tokenId": "t2", "text": "Was" },
+                { "tokenId": "t3", "text": "fällt" },
+                { "tokenId": "t4", "text": "Ihnen" },
+                { "tokenId": "t5", "text": "besonders" },
+                { "tokenId": "t6", "text": "auf?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Auffallen is separable: fällt in second position, auf at the end.",
+                "fr": "Auffallen est séparable : fällt en deuxième position, auf à la fin.",
+                "de": "Auffallen ist trennbar: fällt auf Position 2, auf am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "auffaellig-ist",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Auffällig" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "der große Unterschied" },
+                { "tokenId": "t4", "text": "zwischen" },
+                { "tokenId": "t5", "text": "Stadt und Land." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Auffällig opens the sentence for emphasis; the subject follows the verb.",
+                "fr": "Auffällig ouvre la phrase pour insister ; le sujet suit le verbe.",
+                "de": "Auffällig steht zur Betonung am Anfang; das Subjekt folgt auf das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "insgesamt-laesst-sich-sagen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Insgesamt" },
+                { "tokenId": "t2", "text": "lässt sich" },
+                { "tokenId": "t3", "text": "sagen," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "das Interesse an Politik" },
+                { "tokenId": "t6", "text": "wächst." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After dass the verb wächst goes to the end.",
+                "fr": "Après dass, le verbe wächst va à la fin.",
+                "de": "Nach dass steht das Verb wächst am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "die-grafik-zeigt",
+              "context": { "roleId": "dozent", "text": "Worum geht es in Ihrer Grafik?" },
+              "roleId": "studentin",
+              "options": [
+                { "optionId": "o1", "text": "Im Vergleich zu 2014 sind es weniger." },
+                { "optionId": "o2", "text": "Die Grafik zeigt, womit Kinder am liebsten spielen." },
+                { "optionId": "o3", "text": "An erster Stelle steht der Fußball." },
+                { "optionId": "o4", "text": "Er ist um fünf Prozent gesunken." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about the topic; the other replies give single results.",
+                "fr": "Il demande le sujet ; les autres réponses donnent des résultats isolés.",
+                "de": "Er fragt nach dem Thema; die anderen Antworten nennen einzelne Ergebnisse."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "an-erster-stelle-steht",
+              "context": { "roleId": "dozent", "text": "Was machen die Befragten am liebsten?" },
+              "roleId": "studentin",
+              "options": [
+                { "optionId": "o1", "text": "Die Grafik zeigt die letzten zehn Jahre." },
+                { "optionId": "o2", "text": "Der Anteil ist leicht gestiegen." },
+                { "optionId": "o3", "text": "Die Zahlen stammen aus dem Jahr 2024." },
+                { "optionId": "o4", "text": "An erster Stelle steht das Musikhören." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Am liebsten asks for the favourite activity, so she names first place.",
+                "fr": "Am liebsten demande l’activité préférée : elle nomme donc la première place.",
+                "de": "Am liebsten fragt nach der Lieblingsaktivität, also nennt sie den ersten Platz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "ist-gestiegen",
+              "context": {
+                "roleId": "dozent",
+                "text": "Wie hat sich der Anteil der Nichtraucher entwickelt?"
+              },
+              "roleId": "studentin",
+              "options": [
+                { "optionId": "o1", "text": "Er ist von 20 auf 35 Prozent gestiegen." },
+                { "optionId": "o2", "text": "An erster Stelle steht die Gesundheit." },
+                { "optionId": "o3", "text": "Die Umfrage war anonym." },
+                { "optionId": "o4", "text": "Die Grafik zeigt drei Altersgruppen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks how the share has changed; only this reply describes a change.",
+                "fr": "Il demande comment le pourcentage a évolué ; seule cette réponse décrit une évolution.",
+                "de": "Er fragt, wie sich der Anteil verändert hat; nur diese Antwort beschreibt eine Veränderung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "im-vergleich-zu",
+              "context": {
+                "roleId": "dozent",
+                "text": "Lesen Jugendliche heute mehr oder weniger als früher?"
+              },
+              "roleId": "studentin",
+              "options": [
+                { "optionId": "o1", "text": "An erster Stelle stehen Krimis." },
+                { "optionId": "o2", "text": "Die Umfrage lief über das Internet." },
+                { "optionId": "o3", "text": "Im Vergleich zu 2010 lesen sie deutlich weniger." },
+                { "optionId": "o4", "text": "Befragt wurden 800 Personen." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for a comparison with the past.",
+                "fr": "Il demande une comparaison avec le passé.",
+                "de": "Er fragt nach einem Vergleich mit früher."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "was-faellt-ihnen-auf",
+              "context": {
+                "roleId": "studentin",
+                "text": "Ich habe mir die Grafik jetzt genau angeschaut."
+              },
+              "roleId": "dozent",
+              "options": [
+                { "optionId": "o1", "text": "Haben Sie die Grafik schon gesehen?" },
+                { "optionId": "o2", "text": "Gut. Was fällt Ihnen besonders auf?" },
+                { "optionId": "o3", "text": "Dann schauen Sie sie sich bitte zuerst an." },
+                { "optionId": "o4", "text": "Warum haben Sie sie noch nicht angeschaut?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She has already studied the chart, so he asks what stands out; the other replies ignore what she said.",
+                "fr": "Elle a déjà étudié le graphique, il demande donc ce qui ressort ; les autres réponses ignorent ce qu’elle a dit.",
+                "de": "Sie hat die Grafik schon studiert, also fragt er, was heraussticht; die anderen Antworten passen nicht zu ihrer Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "auffaellig-ist",
+              "context": {
+                "roleId": "dozent",
+                "text": "Welches Ergebnis hat Sie am meisten überrascht?"
+              },
+              "roleId": "studentin",
+              "options": [
+                { "optionId": "o1", "text": "Die Umfrage dauerte zwei Wochen." },
+                { "optionId": "o2", "text": "Befragt wurden nur Studierende." },
+                { "optionId": "o3", "text": "Die Werte sind in Prozent angegeben." },
+                { "optionId": "o4", "text": "Auffällig ist der Rückgang beim Vereinssport." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks for a surprising result; the other replies describe how the survey or chart was made.",
+                "fr": "Il demande un résultat surprenant ; les autres réponses décrivent la réalisation de l’enquête ou du graphique.",
+                "de": "Er fragt nach einem überraschenden Ergebnis; die anderen Antworten beschreiben, wie Umfrage oder Grafik gemacht sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "insgesamt-laesst-sich-sagen",
+              "context": { "roleId": "dozent", "text": "Was ist Ihr Fazit?" },
+              "roleId": "studentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Insgesamt lässt sich sagen, dass Freunde wichtiger sind als Medien."
+                },
+                { "optionId": "o2", "text": "Die Daten stammen aus einer Umfrage." },
+                { "optionId": "o3", "text": "Auf der linken Achse stehen die Prozentwerte." },
+                { "optionId": "o4", "text": "Die Grafik besteht aus zwei Teilen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Das Fazit is the conclusion; Insgesamt lässt sich sagen, dass introduces it.",
+                "fr": "Das Fazit est la conclusion ; Insgesamt lässt sich sagen, dass l’introduit.",
+                "de": "Das Fazit ist die Schlussfolgerung; Insgesamt lässt sich sagen, dass leitet es ein."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rueckgang",
+              "wordId": "rueckgang",
+              "prompt": { "en": "decline, decrease (Rü…)", "fr": "recul, baisse (Rü…)" },
+              "accepted": { "answers": ["der Rückgang"] },
+              "answerExplanation": {
+                "en": "Masculine noun, from zurückgehen: der Rückgang.",
+                "fr": "Nom masculin, de zurückgehen : der Rückgang.",
+                "de": "Maskulines Nomen, von zurückgehen: der Rückgang."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-anstieg",
+              "wordId": "anstieg",
+              "prompt": { "en": "increase, rise (Anst…)", "fr": "hausse, augmentation (Anst…)" },
+              "accepted": { "answers": ["der Anstieg"] },
+              "answerExplanation": {
+                "en": "Masculine noun, from ansteigen: der Anstieg.",
+                "fr": "Nom masculin, de ansteigen : der Anstieg.",
+                "de": "Maskulines Nomen, von ansteigen: der Anstieg."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-entwicklung",
+              "wordId": "entwicklung",
+              "prompt": { "en": "development (Entw…)", "fr": "évolution, développement (Entw…)" },
+              "accepted": { "answers": ["die Entwicklung"] },
+              "answerExplanation": {
+                "en": "Feminine noun with -ung: die Entwicklung.",
+                "fr": "Nom féminin en -ung : die Entwicklung.",
+                "de": "Feminines Nomen mit -ung: die Entwicklung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zeitraum",
+              "wordId": "zeitraum",
+              "prompt": { "en": "period of time (Zeitr…)", "fr": "période (Zeitr…)" },
+              "accepted": { "answers": ["der Zeitraum"] },
+              "answerExplanation": {
+                "en": "Masculine like der Raum: der Zeitraum.",
+                "fr": "Masculin comme der Raum : der Zeitraum.",
+                "de": "Maskulin wie der Raum: der Zeitraum."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-jahrzehnt",
+              "wordId": "jahrzehnt",
+              "prompt": { "en": "decade (J…)", "fr": "décennie (J…)" },
+              "accepted": { "answers": ["das Jahrzehnt"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Jahrzehnt.",
+                "fr": "Nom neutre : das Jahrzehnt.",
+                "de": "Neutrales Nomen: das Jahrzehnt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "ist-gestiegen",
+              "context": {
+                "roleId": "dozent",
+                "text": "Wie hat sich der Anteil der Radfahrer an der Uni entwickelt?"
+              },
+              "roleId": "studentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Der Anteil" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "von 20 auf" },
+                { "tokenId": "t4", "text": "35 Prozent" },
+                { "tokenId": "t5", "text": "gestiegen." },
+                { "tokenId": "t6", "text": "hat" },
+                { "tokenId": "t7", "text": "von 20 bis" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Steigen forms the perfect with sein, and the final value takes auf, not bis.",
+                "fr": "Steigen forme son parfait avec sein, et la valeur finale prend auf, pas bis.",
+                "de": "Steigen bildet das Perfekt mit sein, und der Endwert steht mit auf, nicht mit bis."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "an-erster-stelle-steht",
+              "context": {
+                "roleId": "dozent",
+                "text": "Welches Verkehrsmittel nutzen die Studierenden am häufigsten?"
+              },
+              "roleId": "studentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "An erster" },
+                { "tokenId": "t2", "text": "Stelle" },
+                { "tokenId": "t3", "text": "steht" },
+                { "tokenId": "t4", "text": "das Fahrrad." },
+                { "tokenId": "t5", "text": "An erste" },
+                { "tokenId": "t6", "text": "stellt" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Stehen describes a position, so an takes the dative: an erster Stelle.",
+                "fr": "Stehen décrit une position, donc an demande le datif : an erster Stelle.",
+                "de": "Stehen beschreibt eine Position, deshalb steht nach an der Dativ: an erster Stelle."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "im-vergleich-zu",
+              "context": {
+                "roleId": "dozent",
+                "text": "Kommen heute mehr oder weniger Studierende mit dem Auto?"
+              },
+              "roleId": "studentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Im Vergleich" },
+                { "tokenId": "t2", "text": "zu" },
+                { "tokenId": "t3", "text": "2015" },
+                { "tokenId": "t4", "text": "sind es" },
+                { "tokenId": "t5", "text": "deutlich weniger." },
+                { "tokenId": "t6", "text": "es sind" },
+                { "tokenId": "t7", "text": "als" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Im Vergleich is followed by zu, not als, and the verb comes before es.",
+                "fr": "Im Vergleich est suivi de zu, pas de als, et le verbe vient avant es.",
+                "de": "Auf Im Vergleich folgt zu, nicht als, und das Verb steht vor es."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "insgesamt-laesst-sich-sagen",
+              "context": { "roleId": "dozent", "text": "Wie lautet also Ihr Fazit?" },
+              "roleId": "studentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Insgesamt" },
+                { "tokenId": "t2", "text": "lässt sich" },
+                { "tokenId": "t3", "text": "sagen," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "das Auto" },
+                { "tokenId": "t6", "text": "an Bedeutung verliert." },
+                { "tokenId": "t7", "text": "lassen sich" },
+                { "tokenId": "t8", "text": "ob" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The verb is singular, lässt sich, and a statement is introduced by dass, not ob.",
+                "fr": "Le verbe est au singulier, lässt sich, et une affirmation s’introduit par dass, pas par ob.",
+                "de": "Das Verb steht im Singular, lässt sich, und eine Aussage wird mit dass eingeleitet, nicht mit ob."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "dozent",
+                  "before": "Frau Keller, bitte erklären Sie uns Ihre Grafik.",
+                  "translation": {
+                    "en": "Ms Keller, please explain your chart to us.",
+                    "fr": "Madame Keller, expliquez-nous votre graphique, s’il vous plaît."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "studentin",
+                  "before": "Gern.",
+                  "translation": {
+                    "en": "Certainly. The chart shows young people’s news consumption.",
+                    "fr": "Volontiers. Le graphique montre la consommation d’informations des jeunes."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "die-grafik-zeigt",
+                    "accepted": {
+                      "answers": [
+                        "Die Grafik zeigt",
+                        "Das Diagramm zeigt",
+                        "Das Schaubild zeigt",
+                        "Die Abbildung zeigt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She introduces the topic: Die Grafik zeigt + accusative.",
+                      "fr": "Elle présente le sujet : Die Grafik zeigt + accusatif.",
+                      "de": "Sie führt das Thema ein: Die Grafik zeigt + Akkusativ."
+                    }
+                  },
+                  "after": "den Nachrichtenkonsum junger Menschen."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "dozent",
+                  "before": "Woher bekommen die meisten ihre Nachrichten?",
+                  "translation": {
+                    "en": "Where do most of them get their news?",
+                    "fr": "D’où la plupart tirent-ils leurs informations ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "studentin",
+                  "before": "",
+                  "translation": {
+                    "en": "In first place is the internet, followed by television.",
+                    "fr": "En première position, on trouve Internet, suivi de la télévision."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "an-erster-stelle-steht",
+                    "accepted": {
+                      "answers": [
+                        "An erster Stelle steht",
+                        "An erster Stelle kommt",
+                        "An erster Stelle liegt",
+                        "An erster Stelle ist",
+                        "An erster Stelle findet sich",
+                        "An erster Stelle befindet sich",
+                        "An erster Stelle findet man",
+                        "An erster Stelle finden wir"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names the highest value: An erster Stelle steht.",
+                      "fr": "Elle nomme la valeur la plus élevée : An erster Stelle steht.",
+                      "de": "Sie nennt den höchsten Wert: An erster Stelle steht."
+                    }
+                  },
+                  "after": "das Internet, gefolgt vom Fernsehen. (Stelle)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "dozent",
+                  "before": "Und welche Rolle spielt die gedruckte Zeitung?",
+                  "translation": {
+                    "en": "And what role does the printed newspaper play?",
+                    "fr": "Et quel rôle joue le journal papier ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "studentin",
+                  "before": "",
+                  "translation": {
+                    "en": "Compared with 2012, it has become much less important.",
+                    "fr": "Par rapport à 2012, il a beaucoup perdu en importance."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "im-vergleich-zu",
+                    "accepted": {
+                      "answers": [
+                        "Im Vergleich zu",
+                        "Im Vergleich mit",
+                        "Verglichen mit",
+                        "Gegenüber"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She compares with an earlier year: Im Vergleich zu 2012.",
+                      "fr": "Elle compare avec une année passée : Im Vergleich zu 2012.",
+                      "de": "Sie vergleicht mit einem früheren Jahr: Im Vergleich zu 2012."
+                    }
+                  },
+                  "after": "2012 hat sie stark an Bedeutung verloren."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "dozent",
+                  "before": "Interessant.",
+                  "translation": {
+                    "en": "Interesting. What strikes you in particular?",
+                    "fr": "Intéressant. Qu’est-ce qui vous frappe particulièrement ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "was-faellt-ihnen-auf",
+                    "accepted": {
+                      "answers": [
+                        "Was fällt Ihnen besonders auf",
+                        "Was fällt Ihnen vor allem auf",
+                        "Was fällt Ihnen insbesondere auf",
+                        "Was finden Sie besonders auffällig",
+                        "Was sticht Ihnen besonders ins Auge",
+                        "Was springt Ihnen besonders ins Auge"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Auffallen is separable and takes the dative: Was fällt Ihnen besonders auf?",
+                      "fr": "Auffallen est séparable et demande le datif : Was fällt Ihnen besonders auf?",
+                      "de": "Auffallen ist trennbar und steht mit Dativ: Was fällt Ihnen besonders auf?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "studentin",
+                  "before": "",
+                  "translation": {
+                    "en": "What is striking is the decline among the youngest.",
+                    "fr": "Ce qui est frappant, c’est le recul chez les plus jeunes."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-5",
+                    "expressionId": "auffaellig-ist",
+                    "accepted": {
+                      "answers": [
+                        "Auffällig ist",
+                        "Auffallend ist",
+                        "Bemerkenswert ist",
+                        "Was auffällt, ist",
+                        "Was auffällig ist, ist",
+                        "Frappierend ist",
+                        "Ins Auge fällt",
+                        "Ins Auge sticht"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She highlights a result: Auffällig ist + nominative.",
+                      "fr": "Elle souligne un résultat : Auffällig ist + nominatif.",
+                      "de": "Sie hebt ein Ergebnis hervor: Auffällig ist + Nominativ."
+                    }
+                  },
+                  "after": "der Rückgang bei den Jüngsten."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "dozent",
+                  "before": "Wie würden Sie diese Entwicklung zusammenfassen?",
+                  "translation": {
+                    "en": "How would you sum up this development?",
+                    "fr": "Comment résumeriez-vous cette évolution ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "studentin",
+                  "before": "",
+                  "translation": {
+                    "en": "Overall, it can be said that young people today get their news differently from before.",
+                    "fr": "Dans l’ensemble, on peut dire que les jeunes s’informent aujourd’hui autrement qu’avant."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-6",
+                    "expressionId": "insgesamt-laesst-sich-sagen",
+                    "accepted": {
+                      "answers": [
+                        "Insgesamt lässt sich sagen, dass",
+                        "Insgesamt kann man sagen, dass",
+                        "Insgesamt kann gesagt werden, dass",
+                        "Insgesamt lässt sich festhalten, dass",
+                        "Insgesamt lässt sich feststellen, dass",
+                        "Insgesamt kann man festhalten, dass",
+                        "Man kann insgesamt sagen, dass",
+                        "Es lässt sich insgesamt sagen, dass"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She introduces her conclusion; the position of the verb informieren shows that dass is needed.",
+                      "fr": "Elle introduit sa conclusion ; la place du verbe informieren montre qu’il faut dass.",
+                      "de": "Sie leitet ihr Fazit ein; die Stellung des Verbs informieren zeigt, dass dass nötig ist."
+                    }
+                  },
+                  "after": "sich junge Menschen heute anders informieren als früher. (insgesamt)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "dozent",
+                  "before": "Vielen Dank für die klare Erklärung.",
+                  "translation": {
+                    "en": "Thank you very much for the clear explanation.",
+                    "fr": "Merci beaucoup pour cette explication claire."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "studentin",
+                  "before": "Ich danke Ihnen für Ihr Interesse.",
+                  "translation": {
+                    "en": "Thank you for your interest.",
+                    "fr": "Je vous remercie de votre intérêt."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

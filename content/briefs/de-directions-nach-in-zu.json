@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 2,
+  "id": "de-directions-nach-in-zu",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Wohin? Nach, in, zu",
+  "objective": {
+    "en": "Answer the question wohin? with nach, in + accusative and zu: nach Wien, in die Stadt, zum Arzt.",
+    "fr": "Répondre à la question wohin ? avec nach, in + accusatif et zu : nach Wien, in die Stadt, zum Arzt.",
+    "de": "Auf die Frage wohin? mit nach, in + Akkusativ und zu antworten: nach Wien, in die Stadt, zum Arzt."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:16:54.822Z",
+    "inputHashes": { "outline": "2ba8ca8afd25d6163a2c26ecaefd143ebb8de4197412b762c713e762497042c3" }
+  },
+  "kind": "grammar",
+  "topic": "prepositions_and_case",
+  "scopeBoundaries": {
+    "en": "Covers destinations with nach, in + accusative and zu (zum, zur). Leaves out location with in + dative, the full dative after prepositions, and an and auf.",
+    "fr": "Couvre la destination avec nach, in + accusatif et zu (zum, zur). Exclut le lieu avec in + datif, le datif complet après les prépositions, ainsi que an et auf.",
+    "de": "Behandelt Ziele mit nach, in + Akkusativ und zu (zum, zur). Nicht behandelt werden der Ort mit in + Dativ, der ganze Dativ nach Präpositionen sowie an und auf."
+  },
+  "prerequisites": [
+    {
+      "en": "The accusative of the definite article: den, die, das",
+      "fr": "L'accusatif de l'article défini : den, die, das",
+      "de": "Der Akkusativ des bestimmten Artikels: den, die, das"
+    },
+    {
+      "en": "Places in town and their gender: der Park, die Post, das Kino",
+      "fr": "Les lieux de la ville et leur genre : der Park, die Post, das Kino",
+      "de": "Orte in der Stadt mit Genus: der Park, die Post, das Kino"
+    },
+    {
+      "en": "The present tense of gehen, fahren and kommen",
+      "fr": "Le présent de gehen, fahren et kommen",
+      "de": "Das Präsens von gehen, fahren und kommen"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-nach",
+      "summary": {
+        "en": "nach goes with cities and with countries that have no article: nach Wien, nach Italien. Fixed phrase: nach Hause (where to), but zu Hause (where).",
+        "fr": "nach s'emploie avec les villes et les pays sans article : nach Wien, nach Italien. Expression fixe : nach Hause (destination), mais zu Hause (lieu).",
+        "de": "nach steht bei Städten und bei Ländern ohne Artikel: nach Wien, nach Italien. Feste Wendung: nach Hause (wohin), aber zu Hause (wo)."
+      }
+    },
+    {
+      "id": "rule-in-akkusativ",
+      "summary": {
+        "en": "For a destination, in takes the accusative: in den Park, in die Stadt, ins Kino. Also with countries that have an article: in die Schweiz.",
+        "fr": "Pour une destination, in est suivi de l'accusatif : in den Park, in die Stadt, ins Kino. Aussi avec les pays à article : in die Schweiz.",
+        "de": "Bei einem Ziel steht in mit Akkusativ: in den Park, in die Stadt, ins Kino. Auch bei Ländern mit Artikel: in die Schweiz."
+      }
+    },
+    {
+      "id": "rule-zu",
+      "summary": {
+        "en": "zu goes with people and with places as a destination: zu Anna, zum Arzt, zur Post. zu + dem = zum, zu + der = zur.",
+        "fr": "zu s'emploie avec les personnes et avec les lieux comme but : zu Anna, zum Arzt, zur Post. zu + dem = zum, zu + der = zur.",
+        "de": "zu steht bei Personen und bei Orten als Ziel: zu Anna, zum Arzt, zur Post. zu + dem = zum, zu + der = zur."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-nach",
+      "title": {
+        "en": "nach: cities, countries, home",
+        "fr": "nach : villes, pays, maison",
+        "de": "nach: Städte, Länder, nach Hause"
+      },
+      "ruleIds": ["rule-nach"],
+      "explanationPlan": {
+        "en": "Introduce the question wohin? and nach with cities and countries without an article. Teach nach Hause and contrast it with zu Hause. Show that the time comes before the destination.",
+        "fr": "Présenter la question wohin ? et nach avec les villes et les pays sans article. Enseigner nach Hause et l'opposer à zu Hause. Montrer que le temps se place avant la destination.",
+        "de": "Die Frage wohin? und nach bei Städten und Ländern ohne Artikel einführen. nach Hause zeigen und von zu Hause abgrenzen. Zeigen, dass die Zeit vor dem Ziel steht."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich fahre nach Wien.",
+          "translation": { "en": "I'm going to Vienna.", "fr": "Je vais à Vienne." }
+        },
+        {
+          "text": "Wir fliegen morgen nach Italien.",
+          "translation": {
+            "en": "We're flying to Italy tomorrow.",
+            "fr": "Nous prenons l'avion pour l'Italie demain."
+          }
+        },
+        {
+          "text": "Sie geht jetzt nach Hause.",
+          "translation": {
+            "en": "She's going home now.",
+            "fr": "Elle rentre à la maison maintenant."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "nach Hause says where you are going, zu Hause says where you are.",
+          "fr": "nach Hause dit où tu vas, zu Hause dit où tu es.",
+          "de": "nach Hause sagt, wohin du gehst, zu Hause sagt, wo du bist."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-nach-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nach"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-nach-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-nach"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-in",
+      "title": {
+        "en": "in + accusative: in den, in die, ins",
+        "fr": "in + accusatif : in den, in die, ins",
+        "de": "in + Akkusativ: in den, in die, ins"
+      },
+      "ruleIds": ["rule-in-akkusativ"],
+      "explanationPlan": {
+        "en": "Show in + accusative for a place you go into, with all three genders, and the short form ins. Add countries with an article, such as die Schweiz and die Türkei.",
+        "fr": "Montrer in + accusatif pour un lieu où l'on entre, aux trois genres, et la forme courte ins. Ajouter les pays à article comme die Schweiz et die Türkei.",
+        "de": "in + Akkusativ für einen Ort zeigen, in den man hineingeht, mit allen drei Genera und der Kurzform ins. Länder mit Artikel wie die Schweiz und die Türkei ergänzen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Wir gehen in den Park.",
+          "translation": { "en": "We're going to the park.", "fr": "Nous allons au parc." }
+        },
+        {
+          "text": "Ich fahre in die Stadt.",
+          "translation": { "en": "I'm going into town.", "fr": "Je vais en ville." }
+        },
+        {
+          "text": "Gehst du heute ins Kino?",
+          "translation": {
+            "en": "Are you going to the cinema today?",
+            "fr": "Tu vas au cinéma aujourd'hui ?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Countries with an article take in, not nach: in die Schweiz.",
+          "fr": "Les pays à article prennent in et non nach : in die Schweiz.",
+          "de": "Bei Ländern mit Artikel steht in, nicht nach: in die Schweiz."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-in-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-in-akkusativ"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-in-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-in-akkusativ"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-zu",
+      "title": {
+        "en": "zu: people and places, and the three together",
+        "fr": "zu : personnes et lieux, et les trois ensemble",
+        "de": "zu: Personen und Orte, und alle drei zusammen"
+      },
+      "ruleIds": ["rule-zu", "rule-nach", "rule-in-akkusativ"],
+      "explanationPlan": {
+        "en": "Teach zu with names and people, then zum and zur with people and places. Compare in (you go inside) with zu (you go as far as the place), then sum up nach, in and zu.",
+        "fr": "Enseigner zu avec les noms et les personnes, puis zum et zur avec les personnes et les lieux. Comparer in (on entre) et zu (on va jusqu'au lieu), puis résumer nach, in et zu.",
+        "de": "zu bei Namen und Personen zeigen, dann zum und zur bei Personen und Orten. in (man geht hinein) mit zu (man geht bis zum Ort) vergleichen, dann nach, in und zu zusammenfassen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Er geht zum Arzt.",
+          "translation": { "en": "He's going to the doctor's.", "fr": "Il va chez le médecin." }
+        },
+        {
+          "text": "Ich gehe zur Post.",
+          "translation": { "en": "I'm going to the post office.", "fr": "Je vais à la poste." }
+        },
+        {
+          "text": "Wir fahren zu Anna.",
+          "translation": { "en": "We're going to Anna's.", "fr": "Nous allons chez Anna." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "With people, use zu, not nach or in: zum Arzt, zu Anna.",
+          "fr": "Avec les personnes, emploie zu, pas nach ni in : zum Arzt, zu Anna.",
+          "de": "Bei Personen steht zu, nicht nach oder in: zum Arzt, zu Anna."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-zu-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-zu"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-zu-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-zu"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-mix-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nach", "rule-in-akkusativ", "rule-zu"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-mix-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-nach", "rule-in-akkusativ", "rule-zu"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "fliegen", "translations": { "en": "to fly", "fr": "voler, aller en avion" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-nach-in",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-nach", "rule-in-akkusativ"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-zu",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-zu"],
+        "estimatedDurationS": 45,
+        "timeLimitS": 75
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-nach", "rule-in-akkusativ", "rule-zu"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

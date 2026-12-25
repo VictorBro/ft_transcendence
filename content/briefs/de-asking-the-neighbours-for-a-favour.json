@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-the-neighbours-for-a-favour",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Die Nachbarn um einen Gefallen bitten",
+  "objective": {
+    "en": "Politely ask a neighbour for a favour, offer help yourself, and let the neighbours know about a party.",
+    "fr": "Demander poliment un service à un voisin, proposer ton aide et prévenir les voisins d’une fête.",
+    "de": "Nachbarn höflich um einen Gefallen bitten, selbst Hilfe anbieten und vor einer Feier Bescheid geben."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:51:38.496Z",
+    "inputHashes": { "outline": "1bea1ac32239a164f7febc4ddfebb1335e2d86e09f8189aa0bb3eacc9c336797" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "Ms Keller and Mr Sahin are neighbours. They meet in the stairwell, ask for favours and share news.",
+    "fr": "Mme Keller et M. Sahin sont voisins. Ils se croisent dans l’escalier, se demandent des services et se préviennent.",
+    "de": "Frau Keller und Herr Sahin sind Nachbarn. Sie treffen sich im Treppenhaus, bitten um Gefallen und geben Bescheid."
+  },
+  "coverageNotes": {
+    "en": "Asking for a favour (Könnten Sie …), agreeing (Das mache ich gern.), thanking (Das ist sehr nett von Ihnen.), offering help (Kann ich Ihnen helfen?), giving notice (Ich möchte Ihnen kurz Bescheid geben., Es wird vielleicht etwas lauter.). All with Sie.",
+    "fr": "Demander un service (Könnten Sie …), accepter (Das mache ich gern.), remercier (Das ist sehr nett von Ihnen.), proposer son aide (Kann ich Ihnen helfen?), prévenir (Ich möchte Ihnen kurz Bescheid geben., Es wird vielleicht etwas lauter.). Toujours avec Sie.",
+    "de": "Um einen Gefallen bitten (Könnten Sie …), zusagen (Das mache ich gern.), danken (Das ist sehr nett von Ihnen.), Hilfe anbieten (Kann ich Ihnen helfen?), Bescheid geben (Ich möchte Ihnen kurz Bescheid geben., Es wird vielleicht etwas lauter.). Alles mit Sie."
+  },
+  "prerequisites": [
+    {
+      "en": "Polite requests with könnte",
+      "fr": "Les demandes polies avec könnte",
+      "de": "Höfliche Bitten mit könnte"
+    },
+    {
+      "en": "Dative pronouns: Ihnen",
+      "fr": "Les pronoms au datif : Ihnen",
+      "de": "Dativpronomen: Ihnen"
+    }
+  ],
+  "roles": [
+    {
+      "id": "nachbarin",
+      "label": "Frau Keller",
+      "translation": { "en": "Ms Keller", "fr": "Mme Keller" }
+    },
+    {
+      "id": "nachbar",
+      "label": "Herr Sahin",
+      "translation": { "en": "Mr Sahin", "fr": "M. Sahin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "koennten-sie",
+      "text": "Könnten Sie",
+      "openEnd": true,
+      "translations": { "en": ["Could you"], "fr": ["Pourriez-vous"] },
+      "explanation": {
+        "en": "A polite request with Sie. The second verb goes to the end: Könnten Sie mein Paket annehmen?",
+        "fr": "Une demande polie avec Sie. Le deuxième verbe va à la fin : Könnten Sie mein Paket annehmen?",
+        "de": "Eine höfliche Bitte mit Sie. Das zweite Verb steht am Ende: Könnten Sie mein Paket annehmen?"
+      },
+      "example": {
+        "text": "Könnten Sie am Montag meine Blumen gießen?",
+        "translation": {
+          "en": "Could you water my flowers on Monday?",
+          "fr": "Pourriez-vous arroser mes fleurs lundi ?"
+        }
+      }
+    },
+    {
+      "id": "das-mache-ich-gern",
+      "text": "Das mache ich gern.",
+      "openEnd": false,
+      "translations": { "en": ["I’m happy to do that."], "fr": ["Je le fais volontiers."] },
+      "explanation": {
+        "en": "A friendly yes when somebody asks you for a favour. It works with Sie and with du.",
+        "fr": "Un oui aimable quand on te demande un service. Cela marche avec Sie et avec du.",
+        "de": "Ein freundliches Ja, wenn dich jemand um einen Gefallen bittet. Es passt zu Sie und zu du."
+      },
+      "example": {
+        "text": "Ihre Blumen gießen? Das mache ich gern.",
+        "translation": {
+          "en": "Water your flowers? I’m happy to do that.",
+          "fr": "Arroser vos fleurs ? Je le fais volontiers."
+        }
+      }
+    },
+    {
+      "id": "sehr-nett-von-ihnen",
+      "text": "Das ist sehr nett von Ihnen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["That’s very kind of you."],
+        "fr": ["C’est très gentil de votre part."]
+      },
+      "explanation": {
+        "en": "Thanks somebody for their help. Formal: von Ihnen. With du you say von dir.",
+        "fr": "Pour remercier quelqu’un de son aide. Formel : von Ihnen. Avec du, on dit von dir.",
+        "de": "Damit dankst du für Hilfe. Formell: von Ihnen. Mit du sagt man von dir."
+      },
+      "example": {
+        "text": "Danke für Ihre Hilfe. Das ist sehr nett von Ihnen.",
+        "translation": {
+          "en": "Thank you for your help. That’s very kind of you.",
+          "fr": "Merci pour votre aide. C’est très gentil de votre part."
+        }
+      }
+    },
+    {
+      "id": "kann-ich-helfen",
+      "text": "Kann ich Ihnen helfen?",
+      "openEnd": false,
+      "translations": { "en": ["Can I help you?"], "fr": ["Je peux vous aider ?"] },
+      "explanation": {
+        "en": "Offers help politely. Helfen takes the dative: Ihnen, not Sie.",
+        "fr": "Pour proposer poliment ton aide. Helfen demande le datif : Ihnen, pas Sie.",
+        "de": "Damit bietest du höflich Hilfe an. Helfen steht mit Dativ: Ihnen, nicht Sie."
+      },
+      "example": {
+        "text": "Die Tasche ist schwer. Kann ich Ihnen helfen?",
+        "translation": {
+          "en": "The bag is heavy. Can I help you?",
+          "fr": "Le sac est lourd. Je peux vous aider ?"
+        }
+      }
+    },
+    {
+      "id": "bescheid-geben",
+      "text": "Ich möchte Ihnen kurz Bescheid geben.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d just like to let you know."],
+        "fr": ["Je voudrais juste vous prévenir."]
+      },
+      "explanation": {
+        "en": "Announces some news politely. Then you say what is going to happen.",
+        "fr": "Pour annoncer poliment une nouvelle. Ensuite, tu dis ce qui va se passer.",
+        "de": "Damit kündigst du höflich eine Information an. Danach sagst du, was passiert."
+      },
+      "example": {
+        "text": "Ich möchte Ihnen kurz Bescheid geben. Am Montag streichen wir die Küche.",
+        "translation": {
+          "en": "I’d just like to let you know. We’re painting the kitchen on Monday.",
+          "fr": "Je voudrais juste vous prévenir. Lundi, nous peignons la cuisine."
+        }
+      }
+    },
+    {
+      "id": "etwas-lauter",
+      "text": "Es wird vielleicht etwas lauter.",
+      "openEnd": false,
+      "translations": {
+        "en": ["It might get a bit noisy."],
+        "fr": ["Il y aura peut-être un peu plus de bruit."]
+      },
+      "explanation": {
+        "en": "Warns the neighbours about noise. Vielleicht and etwas make it sound softer.",
+        "fr": "Pour prévenir les voisins du bruit. Vielleicht et etwas adoucissent la phrase.",
+        "de": "Damit warnst du die Nachbarn vor Lärm. Vielleicht und etwas machen den Satz weicher."
+      },
+      "example": {
+        "text": "Heute Abend kommen Gäste. Es wird vielleicht etwas lauter.",
+        "translation": {
+          "en": "We have guests coming this evening. It might get a bit noisy.",
+          "fr": "Des invités viennent ce soir. Il y aura peut-être un peu plus de bruit."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "gefallen",
+      "term": "Gefallen",
+      "teachingForm": "der Gefallen",
+      "translations": { "en": ["favour"], "fr": ["service"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun. You say: jemandem einen Gefallen tun (to do somebody a favour).",
+        "fr": "Nom masculin. On dit : jemandem einen Gefallen tun (rendre un service à quelqu’un).",
+        "de": "Maskulines Nomen. Man sagt: jemandem einen Gefallen tun."
+      },
+      "example": {
+        "text": "Könnten Sie mir einen Gefallen tun?",
+        "translation": {
+          "en": "Could you do me a favour?",
+          "fr": "Pourriez-vous me rendre un service ?"
+        }
+      }
+    },
+    {
+      "id": "feier",
+      "term": "Feier",
+      "teachingForm": "die Feier",
+      "translations": { "en": ["celebration", "party"], "fr": ["fête"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun. The verb is feiern: Wir feiern am Samstag.",
+        "fr": "Nom féminin. Le verbe est feiern : Wir feiern am Samstag.",
+        "de": "Feminines Nomen. Das Verb ist feiern: Wir feiern am Samstag."
+      },
+      "example": {
+        "text": "Die Feier beginnt um sieben Uhr.",
+        "translation": {
+          "en": "The celebration starts at seven o’clock.",
+          "fr": "La fête commence à sept heures."
+        }
+      }
+    },
+    {
+      "id": "werkzeug",
+      "term": "Werkzeug",
+      "teachingForm": "das Werkzeug",
+      "translations": { "en": ["tools"], "fr": ["outils"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun. The singular can mean all your tools together.",
+        "fr": "Nom neutre. Le singulier peut désigner tous les outils ensemble.",
+        "de": "Neutrales Nomen. Der Singular kann alle Werkzeuge zusammen meinen."
+      },
+      "example": {
+        "text": "Ich brauche Werkzeug für mein Regal.",
+        "translation": {
+          "en": "I need tools for my shelf.",
+          "fr": "J’ai besoin d’outils pour mon étagère."
+        }
+      }
+    },
+    {
+      "id": "annehmen",
+      "term": "annehmen",
+      "teachingForm": "annehmen",
+      "translations": { "en": ["to accept (a parcel)"], "fr": ["accepter (un colis)"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb: Ich nehme das Paket an.",
+        "fr": "Verbe à particule séparable : Ich nehme das Paket an.",
+        "de": "Trennbares Verb: Ich nehme das Paket an."
+      },
+      "example": {
+        "text": "Können Sie das Paket für mich annehmen?",
+        "translation": {
+          "en": "Can you accept the parcel for me?",
+          "fr": "Pouvez-vous accepter le colis pour moi ?"
+        }
+      }
+    },
+    {
+      "id": "giessen",
+      "term": "gießen",
+      "teachingForm": "gießen",
+      "translations": { "en": ["to water (plants)"], "fr": ["arroser (des plantes)"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "You use it for plants: die Blumen gießen. Perfect: ich habe gegossen.",
+        "fr": "On l’emploie pour les plantes : die Blumen gießen. Parfait : ich habe gegossen.",
+        "de": "Man benutzt es für Pflanzen: die Blumen gießen. Perfekt: ich habe gegossen."
+      },
+      "example": {
+        "text": "Im Sommer muss ich die Blumen jeden Tag gießen.",
+        "translation": {
+          "en": "In summer I have to water the flowers every day.",
+          "fr": "En été, je dois arroser les fleurs tous les jours."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

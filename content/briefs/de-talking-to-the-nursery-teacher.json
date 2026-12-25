@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "id": "de-talking-to-the-nursery-teacher",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Mit der Erzieherin sprechen",
+  "objective": {
+    "en": "Make short arrangements with the nursery teacher: mention an appointment, say who is picking up your child and when, and ask about the parents’ evening.",
+    "fr": "Faire de petits arrangements avec l’éducatrice : signaler un rendez-vous, dire qui vient chercher ton enfant et quand, et te renseigner sur la réunion de parents.",
+    "de": "Kurze Absprachen in der Kita treffen: einen Termin nennen, sagen, wer das Kind wann abholt, und nach dem Elternabend fragen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:52:56.075Z",
+    "inputHashes": { "outline": "ccf16dc5790f5a7d445e794391da21d53a525b500c753a16949c26d2d23ca795" }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "situation": {
+    "en": "In the morning at the nursery, Lea’s father, Mr Kaya, talks to the nursery teacher, Ms Berger.",
+    "fr": "Le matin à la crèche, le père de Lea, M. Kaya, parle avec l’éducatrice, Mme Berger.",
+    "de": "Am Morgen in der Kita spricht Leas Vater, Herr Kaya, mit der Erzieherin, Frau Berger."
+  },
+  "coverageNotes": {
+    "en": "Mentioning an appointment (Lea hat heute einen Arzttermin), arranging an early pick-up (Ich hole sie schon um zwei ab), naming another person (Ihre Oma holt sie morgen ab), asking about the parents’ evening, checking that a plan is all right, and understanding the teacher’s question Wer holt Lea heute ab?",
+    "fr": "Signaler un rendez-vous (Lea hat heute einen Arzttermin), annoncer un départ plus tôt (Ich hole sie schon um zwei ab), nommer une autre personne (Ihre Oma holt sie morgen ab), se renseigner sur la réunion de parents, vérifier que cela convient et comprendre la question de l’éducatrice Wer holt Lea heute ab ?",
+    "de": "Einen Termin nennen (Lea hat heute einen Arzttermin), früheres Abholen ankündigen (Ich hole sie schon um zwei ab), eine andere Person nennen (Ihre Oma holt sie morgen ab), nach dem Elternabend fragen, nachfragen, ob etwas in Ordnung ist, und die Frage der Erzieherin verstehen: Wer holt Lea heute ab?"
+  },
+  "prerequisites": [
+    {
+      "en": "Separable verbs in the present tense",
+      "fr": "Les verbes à particule séparable au présent",
+      "de": "Trennbare Verben im Präsens"
+    },
+    { "en": "Telling the time", "fr": "Dire l’heure", "de": "Die Uhrzeit" }
+  ],
+  "roles": [
+    {
+      "id": "rolle-erzieherin",
+      "label": "die Erzieherin",
+      "translation": { "en": "the nursery teacher", "fr": "l’éducatrice" }
+    },
+    {
+      "id": "rolle-vater",
+      "label": "der Vater",
+      "translation": { "en": "the father", "fr": "le père" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "hat-arzttermin",
+      "text": "Lea hat heute einen Arzttermin.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Lea has a doctor’s appointment today."],
+        "fr": ["Lea a rendez-vous chez le médecin aujourd’hui."]
+      },
+      "explanation": {
+        "en": "Tells the teacher why today is different. Put your own child’s name first.",
+        "fr": "Explique à l’éducatrice pourquoi aujourd’hui est différent. Mets le prénom de ton enfant au début.",
+        "de": "So erklärst du, warum heute etwas anders ist. Am Anfang steht der Name deines Kindes."
+      },
+      "example": {
+        "text": "Lea hat heute einen Arzttermin.",
+        "translation": {
+          "en": "Lea has a doctor’s appointment today.",
+          "fr": "Lea a rendez-vous chez le médecin aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "ich-hole-sie",
+      "text": "Ich hole sie schon um zwei ab.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m picking her up early, at two."],
+        "fr": ["Je viens la chercher dès deux heures."]
+      },
+      "explanation": {
+        "en": "Announces an early pick-up. Schon shows that two o’clock is earlier than usual; for a boy, say ihn instead of sie.",
+        "fr": "Annonce que tu viens plus tôt. Schon montre que deux heures, c’est plus tôt que d’habitude ; pour un garçon, dis ihn au lieu de sie.",
+        "de": "So kündigst du an, dass du früher kommst. Schon zeigt: Zwei Uhr ist früher als sonst. Bei einem Jungen sagst du ihn statt sie."
+      },
+      "example": {
+        "text": "Ich hole sie schon um zwei ab.",
+        "translation": {
+          "en": "I’m picking her up early, at two.",
+          "fr": "Je viens la chercher dès deux heures."
+        }
+      }
+    },
+    {
+      "id": "ihre-oma",
+      "text": "Ihre Oma holt sie morgen ab.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Her grandma is picking her up tomorrow."],
+        "fr": ["Sa mamie vient la chercher demain."]
+      },
+      "explanation": {
+        "en": "Says that another person is coming. Ihre means “her” here: Lea’s grandma. For a boy: Seine Oma holt ihn morgen ab.",
+        "fr": "Dit qu’une autre personne vient. Ihre veut dire ici « sa » : la mamie de Lea. Pour un garçon : Seine Oma holt ihn morgen ab.",
+        "de": "So sagst du, dass eine andere Person kommt. Ihre bedeutet hier: Leas Oma. Bei einem Jungen: Seine Oma holt ihn morgen ab."
+      },
+      "example": {
+        "text": "Ihre Oma holt sie morgen ab.",
+        "translation": {
+          "en": "Her grandma is picking her up tomorrow.",
+          "fr": "Sa mamie vient la chercher demain."
+        }
+      }
+    },
+    {
+      "id": "wann-elternabend",
+      "text": "Wann ist der nächste Elternabend?",
+      "openEnd": false,
+      "translations": {
+        "en": ["When is the next parents’ evening?"],
+        "fr": ["Quand a lieu la prochaine réunion de parents ?"]
+      },
+      "explanation": {
+        "en": "Asks for the date of the next meeting for parents.",
+        "fr": "Demande la date de la prochaine réunion pour les parents.",
+        "de": "So fragst du nach dem Datum des nächsten Treffens für Eltern."
+      },
+      "example": {
+        "text": "Entschuldigung, wann ist der nächste Elternabend?",
+        "translation": {
+          "en": "Excuse me, when is the next parents’ evening?",
+          "fr": "Excusez-moi, quand a lieu la prochaine réunion de parents ?"
+        }
+      }
+    },
+    {
+      "id": "wer-holt-ab",
+      "text": "Wer holt Lea heute ab?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Who is picking Lea up today?"],
+        "fr": ["Qui vient chercher Lea aujourd’hui ?"]
+      },
+      "explanation": {
+        "en": "The teacher’s question about who is coming. Answer with the person: Ich hole sie ab, or Ihre Oma holt sie ab.",
+        "fr": "La question de l’éducatrice pour savoir qui vient. Réponds avec la personne : Ich hole sie ab, ou Ihre Oma holt sie ab.",
+        "de": "So fragt die Erzieherin, wer kommt. Nenne in der Antwort die Person: Ich hole sie ab oder Ihre Oma holt sie ab."
+      },
+      "example": {
+        "text": "Wer holt Lea heute ab?",
+        "translation": {
+          "en": "Who is picking Lea up today?",
+          "fr": "Qui vient chercher Lea aujourd’hui ?"
+        }
+      }
+    },
+    {
+      "id": "in-ordnung",
+      "text": "Ist das in Ordnung?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Is that all right?"],
+        "fr": ["Est-ce que ça vous convient ?", "C’est d’accord ?"]
+      },
+      "explanation": {
+        "en": "Checks politely that the other person agrees with your plan. It works with both Sie and du.",
+        "fr": "Vérifie poliment que l’autre personne est d’accord avec ton plan. Convient avec Sie comme avec du.",
+        "de": "So fragst du höflich, ob dein Plan für die andere Person passt. Es geht mit Sie und mit du."
+      },
+      "example": {
+        "text": "Ich komme heute erst um fünf. Ist das in Ordnung?",
+        "translation": {
+          "en": "I’m not coming until five today. Is that all right?",
+          "fr": "Je ne viens qu’à cinq heures aujourd’hui. Est-ce que ça vous convient ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "kita",
+      "term": "Kita",
+      "teachingForm": "die Kita",
+      "translations": { "en": ["nursery"], "fr": ["crèche", "jardin d’enfants"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Kita. Short for Kindertagesstätte, a place for children before school age.",
+        "fr": "Nom féminin : die Kita. Forme courte de Kindertagesstätte, un lieu pour les enfants avant l’école.",
+        "de": "Feminines Nomen: die Kita. Kurz für Kindertagesstätte, ein Ort für Kinder vor der Schulzeit."
+      },
+      "example": {
+        "text": "Lea geht gern in die Kita.",
+        "translation": { "en": "Lea likes going to nursery.", "fr": "Lea aime aller à la crèche." }
+      }
+    },
+    {
+      "id": "erzieherin",
+      "term": "Erzieherin",
+      "teachingForm": "die Erzieherin",
+      "translations": { "en": ["nursery teacher"], "fr": ["éducatrice"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Erzieherin. A man is der Erzieher.",
+        "fr": "Nom féminin : die Erzieherin. Pour un homme : der Erzieher.",
+        "de": "Feminines Nomen: die Erzieherin. Ein Mann ist der Erzieher."
+      },
+      "example": {
+        "text": "Die Erzieherin heißt Frau Berger.",
+        "translation": {
+          "en": "The nursery teacher is called Ms Berger.",
+          "fr": "L’éducatrice s’appelle Mme Berger."
+        }
+      }
+    },
+    {
+      "id": "arzttermin",
+      "term": "Arzttermin",
+      "teachingForm": "der Arzttermin",
+      "translations": { "en": ["doctor’s appointment"], "fr": ["rendez-vous chez le médecin"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Arzttermin, from der Arzt and der Termin.",
+        "fr": "Nom masculin : der Arzttermin, formé de der Arzt et der Termin.",
+        "de": "Maskulines Nomen: der Arzttermin, aus der Arzt und der Termin."
+      },
+      "example": {
+        "text": "Der Arzttermin ist um drei Uhr.",
+        "translation": {
+          "en": "The doctor’s appointment is at three o’clock.",
+          "fr": "Le rendez-vous chez le médecin est à trois heures."
+        }
+      }
+    },
+    {
+      "id": "abholen",
+      "term": "abholen",
+      "teachingForm": "abholen",
+      "translations": { "en": ["to pick up"], "fr": ["venir chercher"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb: ich hole ab, sie holt ab. In a main clause, ab goes to the end.",
+        "fr": "Verbe à particule séparable : ich hole ab, sie holt ab. Dans une principale, ab va à la fin.",
+        "de": "Trennbares Verb: ich hole ab, sie holt ab. Im Hauptsatz steht ab am Ende."
+      },
+      "example": {
+        "text": "Kannst du Lea heute abholen?",
+        "translation": {
+          "en": "Can you pick Lea up today?",
+          "fr": "Tu peux venir chercher Lea aujourd’hui ?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 2,
+  "id": "en-wrapping-up-a-meeting",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Wrapping up a meeting",
+  "objective": {
+    "en": "Close a meeting: check that nothing is missing, sum up what was agreed, propose the next step and share out the tasks.",
+    "fr": "Conclure une réunion : vérifier que rien ne manque, résumer ce qui a été convenu, proposer la prochaine étape et répartir les tâches.",
+    "de": "Eine Besprechung abschließen: prüfen, ob nichts fehlt, Vereinbartes zusammenfassen, den nächsten Schritt vorschlagen und Aufgaben verteilen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:41:04.446Z",
+    "inputHashes": { "outline": "33fbf172c8bfb87c62a4c9c8dbb57c114946828f79d5558cfe06434c2e117a8b" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "At the end of a team meeting, Helen, the chair, sums up the decisions with Omar, a member of the team.",
+    "fr": "À la fin d’une réunion d’équipe, Helen, l’animatrice, résume les décisions avec Omar, un membre de l’équipe.",
+    "de": "Am Ende einer Teambesprechung fasst die Leiterin Helen mit Omar, einem Teammitglied, die Beschlüsse zusammen."
+  },
+  "coverageNotes": {
+    "en": "Summing up (So, just to recap, We’ve agreed that), proposing next steps (The next step is to), sharing out tasks (Who’s going to take care of), and closing the meeting (Have we covered everything?, Let’s leave it there). The words name what a meeting produces or follows: agenda, minutes, action point, deadline, draft.",
+    "fr": "Résumer (So, just to recap, We’ve agreed that), proposer la suite (The next step is to), répartir les tâches (Who’s going to take care of) et clore la réunion (Have we covered everything?, Let’s leave it there). Les mots nomment ce qu’une réunion suit ou produit : agenda, minutes, action point, deadline, draft.",
+    "de": "Zusammenfassen (So, just to recap, We’ve agreed that), nächste Schritte vorschlagen (The next step is to), Aufgaben verteilen (Who’s going to take care of) und die Besprechung beenden (Have we covered everything?, Let’s leave it there). Die Wörter benennen, was zu einer Besprechung gehört: agenda, minutes, action point, deadline, draft."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "chair",
+      "label": "the chair",
+      "translation": { "fr": "l’animatrice de la réunion", "de": "die Besprechungsleiterin" }
+    },
+    {
+      "id": "member",
+      "label": "the team member",
+      "translation": { "fr": "le membre de l’équipe", "de": "das Teammitglied" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "covered-everything",
+      "text": "Have we covered everything?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Avons-nous tout abordé ?", "Est-ce qu’on a tout abordé ?"],
+        "de": ["Haben wir alles besprochen?"]
+      },
+      "explanation": {
+        "en": "Checks that no topic has been forgotten before the meeting ends. To cover a topic is to deal with it.",
+        "fr": "Pour vérifier qu’aucun sujet n’a été oublié avant la fin de la réunion. To cover a topic signifie traiter un sujet.",
+        "de": "Damit prüfst du vor dem Ende, ob kein Thema vergessen wurde. To cover a topic heißt, ein Thema zu behandeln."
+      },
+      "example": {
+        "text": "Have we covered everything? I don’t want to forget anything.",
+        "translation": {
+          "fr": "Avons-nous tout abordé ? Je ne veux rien oublier.",
+          "de": "Haben wir alles besprochen? Ich möchte nichts vergessen."
+        }
+      }
+    },
+    {
+      "id": "just-to-recap",
+      "text": "So, just to recap",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Donc, juste pour récapituler"],
+        "de": ["Also, nur um kurz zusammenzufassen"]
+      },
+      "explanation": {
+        "en": "Introduces a short summary of the main points. Recap is short for recapitulate and suits most meetings.",
+        "fr": "Introduit un court résumé des points principaux. Recap est l’abréviation de recapitulate et convient à la plupart des réunions.",
+        "de": "Leitet eine kurze Zusammenfassung der wichtigsten Punkte ein. Recap ist die Kurzform von recapitulate und passt in die meisten Besprechungen."
+      },
+      "example": {
+        "text": "So, just to recap, the shop will be closed for two weeks.",
+        "translation": {
+          "fr": "Donc, juste pour récapituler, le magasin sera fermé pendant deux semaines.",
+          "de": "Also, nur um kurz zusammenzufassen: Das Geschäft bleibt zwei Wochen geschlossen."
+        }
+      }
+    },
+    {
+      "id": "weve-agreed",
+      "text": "We’ve agreed that",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Nous avons convenu que", "On a convenu que"],
+        "de": ["Wir haben vereinbart, dass"]
+      },
+      "explanation": {
+        "en": "States a shared decision. A full clause follows: We’ve agreed that + subject + verb.",
+        "fr": "Énonce une décision commune. Une proposition complète suit : We’ve agreed that + sujet + verbe.",
+        "de": "Nennt einen gemeinsamen Beschluss. Danach folgt ein ganzer Satz: We’ve agreed that + Subjekt + Verb."
+      },
+      "example": {
+        "text": "We’ve agreed that the meetings will be shorter.",
+        "translation": {
+          "fr": "Nous avons convenu que les réunions seront plus courtes.",
+          "de": "Wir haben vereinbart, dass die Besprechungen kürzer werden."
+        }
+      }
+    },
+    {
+      "id": "next-step",
+      "text": "The next step is to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["La prochaine étape est de"],
+        "de": ["Der nächste Schritt ist, zu"]
+      },
+      "explanation": {
+        "en": "Says what has to happen now. The base form of a verb follows: The next step is to call them.",
+        "fr": "Dit ce qu’il faut faire maintenant. La base verbale suit : The next step is to call them.",
+        "de": "Sagt, was jetzt zu tun ist. Danach steht die Grundform des Verbs: The next step is to call them."
+      },
+      "example": {
+        "text": "The next step is to compare the prices.",
+        "translation": {
+          "fr": "La prochaine étape est de comparer les prix.",
+          "de": "Der nächste Schritt ist, die Preise zu vergleichen."
+        }
+      }
+    },
+    {
+      "id": "take-care-of",
+      "text": "Who’s going to take care of",
+      "openEnd": true,
+      "translations": { "fr": ["Qui va s’occuper de"], "de": ["Wer kümmert sich um"] },
+      "explanation": {
+        "en": "Asks who will be responsible for a task. A noun, a pronoun or an -ing form follows of.",
+        "fr": "Demande qui sera responsable d’une tâche. Après of, on met un nom, un pronom ou une forme en -ing.",
+        "de": "Fragt, wer für eine Aufgabe zuständig sein wird. Nach of steht ein Nomen, ein Pronomen oder eine -ing-Form."
+      },
+      "example": {
+        "text": "Who’s going to take care of the travel arrangements?",
+        "translation": {
+          "fr": "Qui va s’occuper de l’organisation du voyage ?",
+          "de": "Wer kümmert sich um die Reiseplanung?"
+        }
+      }
+    },
+    {
+      "id": "leave-it-there",
+      "text": "Let’s leave it there.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Restons-en là.", "Arrêtons-nous là."],
+        "de": ["Belassen wir es dabei.", "Machen wir hier Schluss."]
+      },
+      "explanation": {
+        "en": "Ends the meeting in a friendly way. It means: let’s stop at this point.",
+        "fr": "Met fin à la réunion de façon aimable. Cela veut dire : arrêtons-nous à ce point.",
+        "de": "Beendet die Besprechung auf freundliche Art. Es bedeutet: Hören wir an dieser Stelle auf."
+      },
+      "example": {
+        "text": "We’re all tired. Let’s leave it there.",
+        "translation": {
+          "fr": "Nous sommes tous fatigués. Restons-en là.",
+          "de": "Wir sind alle müde. Belassen wir es dabei."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "agenda",
+      "term": "agenda",
+      "teachingForm": "agenda",
+      "translations": { "fr": ["ordre du jour"], "de": ["Tagesordnung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The list of topics to discuss at a meeting. It is not a diary.",
+        "fr": "La liste des sujets à aborder en réunion. Attention, ce n’est pas un agenda, qui se dit diary.",
+        "de": "Die Liste der Themen einer Besprechung. Ein Terminkalender heißt dagegen diary."
+      },
+      "example": {
+        "text": "There are six items on the agenda.",
+        "translation": {
+          "fr": "Il y a six points à l’ordre du jour.",
+          "de": "Es stehen sechs Punkte auf der Tagesordnung."
+        }
+      }
+    },
+    {
+      "id": "minutes",
+      "term": "minutes",
+      "teachingForm": "minutes",
+      "translations": { "fr": ["compte rendu", "procès-verbal"], "de": ["Protokoll"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The written record of a meeting. In this sense the noun is plural: The minutes are ready.",
+        "fr": "Le compte rendu écrit d’une réunion. Dans ce sens, le nom est pluriel : The minutes are ready.",
+        "de": "Die schriftliche Aufzeichnung einer Besprechung. In dieser Bedeutung steht das Nomen im Plural: The minutes are ready."
+      },
+      "example": {
+        "text": "The minutes of the last meeting are in your inbox.",
+        "translation": {
+          "fr": "Le compte rendu de la dernière réunion est dans ta boîte de réception.",
+          "de": "Das Protokoll der letzten Besprechung ist in deinem Posteingang."
+        }
+      }
+    },
+    {
+      "id": "action-point",
+      "term": "action point",
+      "teachingForm": "action point",
+      "translations": {
+        "fr": ["action à mener", "tâche à effectuer"],
+        "de": ["vereinbarte Aufgabe", "To-do"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A task decided at a meeting, usually given to a named person.",
+        "fr": "Une tâche décidée en réunion, en général confiée à une personne précise.",
+        "de": "Eine Aufgabe, die in einer Besprechung beschlossen und meist einer bestimmten Person gegeben wird."
+      },
+      "example": {
+        "text": "Each action point has a name next to it.",
+        "translation": {
+          "fr": "Chaque action à mener a un nom à côté d’elle.",
+          "de": "Neben jeder vereinbarten Aufgabe steht ein Name."
+        }
+      }
+    },
+    {
+      "id": "deadline",
+      "term": "deadline",
+      "teachingForm": "deadline",
+      "translations": { "fr": ["date limite", "échéance"], "de": ["Frist", "Abgabetermin"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The latest date or time for finishing something. You meet or miss a deadline.",
+        "fr": "La date ou l’heure limite pour finir quelque chose. On dit meet a deadline (la respecter) ou miss a deadline (la dépasser).",
+        "de": "Der späteste Zeitpunkt, um etwas fertigzustellen. Man sagt meet a deadline (einhalten) oder miss a deadline (verpassen)."
+      },
+      "example": {
+        "text": "The deadline for the report is Thursday.",
+        "translation": {
+          "fr": "La date limite pour le rapport est jeudi.",
+          "de": "Die Frist für den Bericht ist Donnerstag."
+        }
+      }
+    },
+    {
+      "id": "draft",
+      "term": "draft",
+      "teachingForm": "draft",
+      "translations": { "fr": ["première version", "ébauche", "brouillon"], "de": ["Entwurf"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "An early version of a text or plan that can still be changed.",
+        "fr": "Une première version d’un texte ou d’un plan, que l’on peut encore modifier.",
+        "de": "Eine frühe Fassung eines Textes oder Plans, die man noch ändern kann."
+      },
+      "example": {
+        "text": "This is only a draft, so please send me your comments.",
+        "translation": {
+          "fr": "Ce n’est qu’une première version, alors envoie-moi tes commentaires.",
+          "de": "Das ist nur ein Entwurf, also schick mir bitte deine Anmerkungen."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

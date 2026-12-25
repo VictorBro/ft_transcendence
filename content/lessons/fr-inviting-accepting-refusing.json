@@ -1,0 +1,1460 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-inviting-accepting-refusing",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Tu veux venir ? Inviter, accepter, refuser",
+  "objective": {
+    "en": "Invite a friend out, accept with pleasure, or refuse politely with a simple excuse.",
+    "fr": "Inviter un ami à une sortie, accepter avec plaisir ou refuser poliment avec une excuse simple.",
+    "de": "Einen Freund zu einer Unternehmung einladen, gern annehmen oder höflich mit einer einfachen Begründung ablehnen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:22:24.704Z",
+    "inputHashes": {
+      "outline": "72b63e16d09cb44c24fd52423021d1e3f453147c29a722e92700baffb8188a38",
+      "brief": "47d4a8bb79714e2a350403599a642398d7c5a51e0ba292c3b841e69e9038f77c"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["invitation", "pique-nique", "jeu-de-societe"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "tu-es-libre",
+                "tu-veux-venir",
+                "avec-plaisir",
+                "bonne-idee",
+                "desole",
+                "je-dois",
+                "une-autre-fois"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "lea",
+                  "text": "Salut, Hugo ! Tu es libre ce soir ?",
+                  "translation": {
+                    "en": "Hi, Hugo! Are you free tonight?",
+                    "de": "Hallo, Hugo! Hast du heute Abend Zeit?"
+                  },
+                  "note": {
+                    "en": "Léa first asks if Hugo has time.",
+                    "fr": "Léa demande d’abord si Hugo a du temps.",
+                    "de": "Léa fragt zuerst, ob Hugo Zeit hat."
+                  },
+                  "expressionIds": ["tu-es-libre"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "hugo",
+                  "text": "Salut, Léa ! Ce soir ? Pourquoi ?",
+                  "translation": {
+                    "en": "Hi, Léa! Tonight? Why?",
+                    "de": "Hallo, Léa! Heute Abend? Warum?"
+                  },
+                  "note": {
+                    "en": "Hugo wants to know more before he answers.",
+                    "fr": "Hugo veut en savoir plus avant de répondre.",
+                    "de": "Hugo möchte mehr wissen, bevor er antwortet."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "lea",
+                  "text": "Je vais au cinéma. Tu veux venir avec moi ?",
+                  "translation": {
+                    "en": "I’m going to the cinema. Do you want to come with me?",
+                    "de": "Ich gehe ins Kino. Willst du mitkommen?"
+                  },
+                  "note": {
+                    "en": "Tu veux venir + avec moi: the invitation itself.",
+                    "fr": "Tu veux venir + avec moi : c’est l’invitation.",
+                    "de": "Tu veux venir + avec moi: die eigentliche Einladung."
+                  },
+                  "expressionIds": ["tu-veux-venir"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "hugo",
+                  "text": "Désolé, je ne peux pas. Je dois travailler.",
+                  "translation": {
+                    "en": "Sorry, I can’t. I have to work.",
+                    "de": "Tut mir leid, ich kann nicht. Ich muss arbeiten."
+                  },
+                  "note": {
+                    "en": "A polite refusal, then a simple excuse with Je dois + infinitive.",
+                    "fr": "Un refus poli, puis une excuse simple avec Je dois + infinitif.",
+                    "de": "Eine höfliche Absage, dann eine einfache Begründung mit Je dois + Infinitiv."
+                  },
+                  "expressionIds": ["desole", "je-dois"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "lea",
+                  "text": "Dommage ! Une autre fois, peut-être.",
+                  "translation": {
+                    "en": "What a shame! Another time, maybe.",
+                    "de": "Schade! Ein anderes Mal vielleicht."
+                  },
+                  "note": {
+                    "en": "Dommage ! shows that you are a little disappointed.",
+                    "fr": "Dommage ! montre que tu es un peu déçu.",
+                    "de": "Dommage ! zeigt, dass du ein wenig enttäuscht bist."
+                  },
+                  "expressionIds": ["une-autre-fois"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "hugo",
+                  "text": "Oui ! Et samedi ? Il y a un pique-nique au parc.",
+                  "translation": {
+                    "en": "Yes! What about Saturday? There’s a picnic in the park.",
+                    "de": "Ja! Und am Samstag? Es gibt ein Picknick im Park."
+                  },
+                  "note": {
+                    "en": "Et + a day suggests another date.",
+                    "fr": "Et + un jour propose une autre date.",
+                    "de": "Et + Tag schlägt einen anderen Termin vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "lea",
+                  "text": "Bonne idée ! À quelle heure ?",
+                  "translation": {
+                    "en": "Good idea! At what time?",
+                    "de": "Gute Idee! Um wie viel Uhr?"
+                  },
+                  "note": {
+                    "en": "Léa says yes, then asks for the time.",
+                    "fr": "Léa dit oui, puis demande l’heure.",
+                    "de": "Léa sagt Ja und fragt dann nach der Uhrzeit."
+                  },
+                  "expressionIds": ["bonne-idee"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "hugo",
+                  "text": "À midi. Et le soir, tu veux venir chez moi ? J’ai un jeu de société.",
+                  "translation": {
+                    "en": "At noon. And in the evening, do you want to come to my place? I have a board game.",
+                    "de": "Um zwölf Uhr. Und willst du am Abend zu mir kommen? Ich habe ein Gesellschaftsspiel."
+                  },
+                  "note": {
+                    "en": "Chez moi means at my home.",
+                    "fr": "Chez moi veut dire dans ma maison ou mon appartement.",
+                    "de": "Chez moi heißt bei mir oder zu mir nach Hause."
+                  },
+                  "expressionIds": ["tu-veux-venir"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "lea",
+                  "text": "Avec plaisir ! Merci pour l’invitation.",
+                  "translation": {
+                    "en": "With pleasure! Thank you for the invitation.",
+                    "de": "Sehr gern! Danke für die Einladung."
+                  },
+                  "note": {
+                    "en": "A warm yes, then a thank-you.",
+                    "fr": "Un oui chaleureux, puis un merci.",
+                    "de": "Ein herzliches Ja, dann ein Dankeschön."
+                  },
+                  "expressionIds": ["avec-plaisir"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "hugo",
+                  "text": "De rien. À samedi, Léa !",
+                  "translation": {
+                    "en": "You’re welcome. See you on Saturday, Léa!",
+                    "de": "Gern geschehen. Bis Samstag, Léa!"
+                  },
+                  "note": {
+                    "en": "À + a day: see you on that day.",
+                    "fr": "À + un jour : on se voit ce jour-là.",
+                    "de": "À + Tag: bis zu diesem Tag."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "tu-es-libre",
+                  "answerExplanation": {
+                    "en": "Libre means free: you ask if your friend has time.",
+                    "fr": "Libre veut dire que tu as du temps : tu demandes si ton ami est disponible.",
+                    "de": "Libre heißt frei: Du fragst, ob dein Freund Zeit hat."
+                  }
+                },
+                {
+                  "id": "tu-veux-venir",
+                  "answerExplanation": {
+                    "en": "Veux comes from vouloir (to want), venir is to come.",
+                    "fr": "Veux vient de vouloir ; venir est à l’infinitif.",
+                    "de": "Veux kommt von vouloir (wollen), venir heißt kommen."
+                  }
+                },
+                {
+                  "id": "avec-plaisir",
+                  "answerExplanation": {
+                    "en": "A warm and polite yes.",
+                    "fr": "Un oui chaleureux et poli.",
+                    "de": "Ein herzliches, höfliches Ja."
+                  }
+                },
+                {
+                  "id": "bonne-idee",
+                  "answerExplanation": {
+                    "en": "Says yes to a suggestion.",
+                    "fr": "Pour dire oui à une proposition.",
+                    "de": "Sagt Ja zu einem Vorschlag."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "desole",
+                  "answerExplanation": {
+                    "en": "Refuses politely; peux comes from pouvoir (can).",
+                    "fr": "Pour refuser poliment ; peux vient de pouvoir.",
+                    "de": "Lehnt höflich ab; peux kommt von pouvoir (können)."
+                  }
+                },
+                {
+                  "id": "je-dois",
+                  "answerExplanation": {
+                    "en": "Dois comes from devoir (to have to); an infinitive follows.",
+                    "fr": "Dois vient de devoir ; un infinitif suit.",
+                    "de": "Dois kommt von devoir (müssen); danach steht ein Infinitiv."
+                  }
+                },
+                {
+                  "id": "une-autre-fois",
+                  "answerExplanation": {
+                    "en": "Autre means other, peut-être means maybe.",
+                    "fr": "Une autre fois, c’est un autre jour ; peut-être veut dire que ce n’est pas sûr.",
+                    "de": "Autre heißt andere, peut-être heißt vielleicht."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "invitation",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une invitation.",
+                    "fr": "Nom féminin : une invitation.",
+                    "de": "Feminines Nomen: une invitation."
+                  }
+                },
+                {
+                  "id": "pique-nique",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un pique-nique.",
+                    "fr": "Nom masculin : un pique-nique.",
+                    "de": "Maskulines Nomen: un pique-nique."
+                  }
+                },
+                {
+                  "id": "jeu-de-societe",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un jeu de société.",
+                    "fr": "Nom masculin : un jeu de société.",
+                    "de": "Maskulines Nomen: un jeu de société."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["invitation", "pique-nique", "jeu-de-societe"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "tu-es-libre",
+              "context": { "roleId": "hugo", "text": "Salut, Léa ! Ça va ?" },
+              "roleId": "lea",
+              "before": "Oui, merci.",
+              "after": "dimanche après-midi ?",
+              "choiceExpressionIds": ["je-dois", "tu-es-libre", "avec-plaisir", "desole"],
+              "answerExplanation": {
+                "en": "Léa asks if Hugo has time: Tu es libre + the moment.",
+                "fr": "Léa demande si Hugo a du temps : Tu es libre + le moment.",
+                "de": "Léa fragt, ob Hugo Zeit hat: Tu es libre + Zeitpunkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "tu-veux-venir",
+              "context": { "roleId": "hugo", "text": "Qu’est-ce que tu fais samedi ?" },
+              "roleId": "lea",
+              "before": "Je vais au théâtre.",
+              "after": "avec moi ?",
+              "choiceExpressionIds": ["tu-veux-venir", "tu-es-libre", "je-dois", "bonne-idee"],
+              "answerExplanation": {
+                "en": "Léa invites Hugo: Tu veux venir avec moi ?",
+                "fr": "Léa invite Hugo : Tu veux venir avec moi ?",
+                "de": "Léa lädt Hugo ein: Tu veux venir avec moi ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "avec-plaisir",
+              "context": {
+                "roleId": "lea",
+                "text": "Tu veux venir au restaurant avec moi ce soir ?"
+              },
+              "roleId": "hugo",
+              "before": "",
+              "after": "J’adore le restaurant. À ce soir !",
+              "choiceExpressionIds": ["desole", "une-autre-fois", "avec-plaisir", "je-dois"],
+              "answerExplanation": {
+                "en": "À ce soir ! shows that Hugo is coming, so he says yes.",
+                "fr": "À ce soir ! montre que Hugo vient : il dit donc oui.",
+                "de": "À ce soir ! zeigt, dass Hugo kommt: Er sagt also Ja."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "bonne-idee",
+              "context": { "roleId": "hugo", "text": "Il fait beau. On fait un pique-nique ?" },
+              "roleId": "lea",
+              "before": "",
+              "after": "J’ai du pain et du fromage. On mange au parc à midi !",
+              "choiceExpressionIds": ["tu-es-libre", "une-autre-fois", "desole", "bonne-idee"],
+              "answerExplanation": {
+                "en": "Léa has food and gives a time, so she likes the suggestion.",
+                "fr": "Léa a de quoi manger et donne une heure : elle aime la proposition.",
+                "de": "Léa hat etwas zu essen und nennt eine Uhrzeit: Ihr gefällt der Vorschlag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "desole",
+              "context": { "roleId": "lea", "text": "Tu veux venir à la fête demain soir ?" },
+              "roleId": "hugo",
+              "before": "",
+              "after": "J’ai un rendez-vous demain soir.",
+              "choiceExpressionIds": ["avec-plaisir", "desole", "bonne-idee", "tu-es-libre"],
+              "answerExplanation": {
+                "en": "Hugo already has an appointment, so he refuses politely.",
+                "fr": "Hugo a déjà un rendez-vous : il refuse poliment.",
+                "de": "Hugo hat schon einen Termin: Er lehnt höflich ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "je-dois",
+              "context": { "roleId": "lea", "text": "Tu viens au concert ce soir ?" },
+              "roleId": "hugo",
+              "before": "Non, je suis désolé.",
+              "after": "faire les courses avec ma mère.",
+              "choiceExpressionIds": ["une-autre-fois", "avec-plaisir", "tu-es-libre", "je-dois"],
+              "answerExplanation": {
+                "en": "Hugo gives an excuse: Je dois + the infinitive faire.",
+                "fr": "Hugo donne une excuse : Je dois + l’infinitif faire.",
+                "de": "Hugo gibt einen Grund an: Je dois + Infinitiv faire."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "une-autre-fois",
+              "context": { "roleId": "hugo", "text": "Je ne peux pas venir. Je dois travailler." },
+              "roleId": "lea",
+              "before": "Dommage !",
+              "after": "Bon travail !",
+              "choiceExpressionIds": ["avec-plaisir", "une-autre-fois", "je-dois", "tu-es-libre"],
+              "answerExplanation": {
+                "en": "Hugo cannot come, so Léa thinks of another day.",
+                "fr": "Hugo ne peut pas venir : Léa pense à un autre jour.",
+                "de": "Hugo kann nicht kommen: Léa denkt an einen anderen Tag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "tu-es-libre",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "libre" },
+                { "tokenId": "t4", "text": "vendredi soir ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Tu es libre comes first, then the moment.",
+                "fr": "Tu es libre vient d’abord, puis le moment.",
+                "de": "Zuerst Tu es libre, dann der Zeitpunkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "tu-veux-venir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "veux" },
+                { "tokenId": "t3", "text": "venir" },
+                { "tokenId": "t4", "text": "au théâtre" },
+                { "tokenId": "t5", "text": "avec moi ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The infinitive venir follows veux, then come the place and avec moi.",
+                "fr": "L’infinitif venir suit veux, puis viennent le lieu et avec moi.",
+                "de": "Der Infinitiv venir folgt auf veux, dann kommen der Ort und avec moi."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "avec-plaisir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "viens" },
+                { "tokenId": "t4", "text": "avec" },
+                { "tokenId": "t5", "text": "plaisir !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Avec plaisir can also follow a verb: je viens avec plaisir.",
+                "fr": "Avec plaisir peut aussi suivre un verbe : je viens avec plaisir.",
+                "de": "Avec plaisir kann auch nach einem Verb stehen: je viens avec plaisir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "bonne-idee",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "une" },
+                { "tokenId": "t3", "text": "bonne" },
+                { "tokenId": "t4", "text": "idée !" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Bonne stands before the noun idée.",
+                "fr": "Bonne se place avant le nom idée.",
+                "de": "Bonne steht vor dem Nomen idée."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "desole",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Désolé," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "ne" },
+                { "tokenId": "t4", "text": "peux" },
+                { "tokenId": "t5", "text": "pas" },
+                { "tokenId": "t6", "text": "demain soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ne and pas stand around the verb peux.",
+                "fr": "Ne et pas entourent le verbe peux.",
+                "de": "Ne und pas umschließen das Verb peux."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "je-dois",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "dois" },
+                { "tokenId": "t3", "text": "dîner" },
+                { "tokenId": "t4", "text": "avec ma sœur." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The infinitive dîner follows Je dois.",
+                "fr": "L’infinitif dîner suit Je dois.",
+                "de": "Der Infinitiv dîner folgt auf Je dois."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "une-autre-fois",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Alors," },
+                { "tokenId": "t2", "text": "une" },
+                { "tokenId": "t3", "text": "autre" },
+                { "tokenId": "t4", "text": "fois," },
+                { "tokenId": "t5", "text": "peut-être." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Autre stands before fois; peut-être comes at the end here.",
+                "fr": "Autre se place avant fois ; peut-être vient ici à la fin.",
+                "de": "Autre steht vor fois; peut-être steht hier am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "tu-es-libre",
+              "context": { "roleId": "hugo", "text": "Bonjour, Léa ! Ça va ?" },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Avec plaisir !" },
+                { "optionId": "o2", "text": "Ça va, merci. Tu es libre demain ?" },
+                { "optionId": "o3", "text": "Une autre fois, peut-être." },
+                { "optionId": "o4", "text": "Bonne idée !" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Léa answers Ça va ? and then asks if Hugo is free.",
+                "fr": "Léa répond à Ça va ?, puis demande si Hugo est libre.",
+                "de": "Léa antwortet auf Ça va ? und fragt dann, ob Hugo Zeit hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "tu-veux-venir",
+              "context": { "roleId": "hugo", "text": "Qu’est-ce que tu fais ce soir ?" },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Je vais au concert. Tu veux venir ?" },
+                { "optionId": "o2", "text": "Bonne idée !" },
+                { "optionId": "o3", "text": "Avec plaisir !" },
+                { "optionId": "o4", "text": "Une autre fois, peut-être." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Léa says what she is doing and invites Hugo.",
+                "fr": "Léa dit ce qu’elle fait et invite Hugo.",
+                "de": "Léa sagt, was sie macht, und lädt Hugo ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "avec-plaisir",
+              "context": { "roleId": "lea", "text": "Tu veux venir dîner chez moi samedi ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Désolé, je ne peux pas. À samedi !" },
+                { "optionId": "o2", "text": "Dommage ! Tu dois travailler." },
+                { "optionId": "o3", "text": "Ça va, merci. Et toi ?" },
+                { "optionId": "o4", "text": "Avec plaisir ! À samedi !" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Hugo accepts, so he can say À samedi ! After a refusal, it does not fit.",
+                "fr": "Hugo accepte, il peut donc dire À samedi ! Après un refus, cela ne va pas.",
+                "de": "Hugo nimmt an, also kann er À samedi ! sagen. Nach einer Absage passt das nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "bonne-idee",
+              "context": { "roleId": "hugo", "text": "On joue à un jeu de société ce soir ?" },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Une autre fois, peut-être. À ce soir !" },
+                { "optionId": "o2", "text": "Ça va, merci. Et toi ?" },
+                { "optionId": "o3", "text": "Bonne idée ! J’adore jouer." },
+                { "optionId": "o4", "text": "Dommage ! Tu ne peux pas." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Hugo makes a suggestion and Léa likes it.",
+                "fr": "Hugo fait une proposition et Léa l’aime bien.",
+                "de": "Hugo macht einen Vorschlag und er gefällt Léa."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "desole",
+              "context": {
+                "roleId": "lea",
+                "text": "Tu es libre dimanche ? Il y a un pique-nique."
+              },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Avec plaisir ! Je dois travailler dimanche." },
+                { "optionId": "o2", "text": "Désolé, je ne peux pas. Je dois travailler." },
+                { "optionId": "o3", "text": "Bonne idée ! Je ne suis pas libre." },
+                { "optionId": "o4", "text": "Oui, je suis libre. Je ne peux pas." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The refusal and the excuse go together; the other replies say yes and no at once.",
+                "fr": "Le refus et l’excuse vont ensemble ; les autres réponses disent oui et non à la fois.",
+                "de": "Absage und Begründung passen zusammen; die anderen Antworten sagen zugleich Ja und Nein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "je-dois",
+              "context": { "roleId": "lea", "text": "Pourquoi est-ce que tu ne peux pas venir ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Avec plaisir !" },
+                { "optionId": "o2", "text": "Bonne idée !" },
+                { "optionId": "o3", "text": "Je dois aller chez le médecin." },
+                { "optionId": "o4", "text": "Tu veux venir ?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Pourquoi asks for a reason: Hugo gives it with Je dois.",
+                "fr": "Pourquoi demande une raison : Hugo la donne avec Je dois.",
+                "de": "Pourquoi fragt nach dem Grund: Hugo nennt ihn mit Je dois."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "une-autre-fois",
+              "context": {
+                "roleId": "hugo",
+                "text": "Je ne peux pas venir ce soir. Je suis malade."
+              },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Dommage ! Une autre fois, peut-être." },
+                { "optionId": "o2", "text": "Avec plaisir ! À ce soir !" },
+                { "optionId": "o3", "text": "Bonne idée ! J’adore danser." },
+                { "optionId": "o4", "text": "Merci pour l’invitation !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Hugo is ill, so Léa suggests another time.",
+                "fr": "Hugo est malade : Léa propose une autre fois.",
+                "de": "Hugo ist krank: Léa schlägt ein anderes Mal vor."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-invitation",
+              "wordId": "invitation",
+              "prompt": { "en": "invitation", "de": "Einladung" },
+              "accepted": { "answers": ["une invitation"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une invitation.",
+                "fr": "Nom féminin : une invitation.",
+                "de": "Feminines Nomen: une invitation."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-pique-nique",
+              "wordId": "pique-nique",
+              "prompt": { "en": "picnic", "de": "Picknick" },
+              "accepted": { "answers": ["un pique-nique", "un piquenique"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un pique-nique.",
+                "fr": "Nom masculin : un pique-nique.",
+                "de": "Maskulines Nomen: un pique-nique."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-jeu-de-societe",
+              "wordId": "jeu-de-societe",
+              "prompt": { "en": "board game", "de": "Gesellschaftsspiel" },
+              "accepted": { "answers": ["un jeu de société", "un jeu de plateau"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un jeu de société.",
+                "fr": "Nom masculin : un jeu de société.",
+                "de": "Maskulines Nomen: un jeu de société."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "tu-es-libre",
+              "context": { "roleId": "hugo", "text": "Salut, Léa ! Comment ça va ?" },
+              "roleId": "lea",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ça va. Tu" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "libre" },
+                { "tokenId": "t4", "text": "jeudi soir ?" },
+                { "tokenId": "t5", "text": "est" },
+                { "tokenId": "t6", "text": "libres" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With tu, être is es; one person is libre, without -s.",
+                "fr": "Avec tu, être donne es ; une seule personne est libre, sans -s.",
+                "de": "Mit tu heißt être es; eine Person ist libre, ohne -s."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "tu-veux-venir",
+              "context": { "roleId": "hugo", "text": "Qu’est-ce que tu fais dimanche ?" },
+              "roleId": "lea",
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "veux" },
+                { "tokenId": "t3", "text": "venir" },
+                { "tokenId": "t4", "text": "au musée avec moi ?" },
+                { "tokenId": "t5", "text": "veut" },
+                { "tokenId": "t6", "text": "venez" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Tu veux ends in -x, and the infinitive venir follows.",
+                "fr": "Tu veux finit par -x, et l’infinitif venir suit.",
+                "de": "Tu veux endet auf -x, danach steht der Infinitiv venir."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "desole",
+              "context": { "roleId": "lea", "text": "Tu veux venir à la piscine avec moi ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Désolé, je ne" },
+                { "tokenId": "t2", "text": "peux" },
+                { "tokenId": "t3", "text": "pas aujourd’hui." },
+                { "tokenId": "t4", "text": "peut" },
+                { "tokenId": "t5", "text": "pouvez" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "With je, pouvoir is peux, between ne and pas.",
+                "fr": "Avec je, pouvoir donne peux, entre ne et pas.",
+                "de": "Mit je heißt pouvoir peux, zwischen ne und pas."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "je-dois",
+              "context": {
+                "roleId": "lea",
+                "text": "Pourquoi est-ce que tu n’es pas libre ce soir ?"
+              },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "dois" },
+                { "tokenId": "t3", "text": "préparer" },
+                { "tokenId": "t4", "text": "un examen." },
+                { "tokenId": "t5", "text": "doit" },
+                { "tokenId": "t6", "text": "préparez" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Je dois ends in -s, and the infinitive préparer follows.",
+                "fr": "Je dois finit par -s, et l’infinitif préparer suit.",
+                "de": "Je dois endet auf -s, danach steht der Infinitiv préparer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "lea",
+                  "before": "Bonjour, Hugo ! Je fais un pique-nique demain avec Emma.",
+                  "translation": {
+                    "en": "Hello, Hugo! I’m having a picnic tomorrow with Emma. Do you want to come with us?",
+                    "de": "Hallo, Hugo! Ich mache morgen mit Emma ein Picknick. Willst du mit uns mitkommen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "tu-veux-venir",
+                    "accepted": {
+                      "answers": [
+                        "Tu veux venir",
+                        "Est-ce que tu veux venir",
+                        "Veux-tu venir",
+                        "Tu voudrais venir",
+                        "Est-ce que tu voudrais venir",
+                        "Voudrais-tu venir"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Léa invites Hugo: Tu veux venir avec nous ?",
+                      "fr": "Léa invite Hugo : Tu veux venir avec nous ?",
+                      "de": "Léa lädt Hugo ein: Tu veux venir avec nous ?"
+                    }
+                  },
+                  "after": "avec nous ? (vouloir)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "hugo",
+                  "before": "Demain, ce n’est pas possible.",
+                  "translation": {
+                    "en": "Tomorrow isn’t possible. I have to work.",
+                    "de": "Morgen geht es nicht. Ich muss arbeiten."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "je-dois",
+                    "accepted": { "answers": ["Je dois", "Je suis obligé de"] },
+                    "answerExplanation": {
+                      "en": "Hugo gives a simple excuse: Je dois + infinitive.",
+                      "fr": "Hugo donne une excuse simple : Je dois + infinitif.",
+                      "de": "Hugo gibt eine einfache Begründung: Je dois + Infinitiv."
+                    }
+                  },
+                  "after": "travailler."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "lea",
+                  "before": "Je comprends.",
+                  "translation": {
+                    "en": "I understand. Another time, maybe.",
+                    "de": "Ich verstehe. Ein anderes Mal vielleicht."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "une-autre-fois",
+                    "accepted": {
+                      "answers": [
+                        "Une autre fois, peut-être",
+                        "Une autre fois peut-être",
+                        "Peut-être une autre fois"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Léa stays friendly: Une autre fois, peut-être.",
+                      "fr": "Léa reste gentille : Une autre fois, peut-être.",
+                      "de": "Léa bleibt freundlich: Une autre fois, peut-être."
+                    }
+                  },
+                  "after": ". (autre)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "hugo",
+                  "before": "Et dimanche ? On va au cinéma à dix-huit heures ?",
+                  "translation": {
+                    "en": "What about Sunday? Shall we go to the cinema at six p.m.?",
+                    "de": "Und am Sonntag? Gehen wir um achtzehn Uhr ins Kino?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "lea",
+                  "before": "",
+                  "translation": {
+                    "en": "Good idea! I love the cinema.",
+                    "de": "Gute Idee! Ich liebe Kino."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "bonne-idee",
+                    "accepted": {
+                      "answers": ["Bonne idée", "C’est une bonne idée", "Quelle bonne idée"]
+                    },
+                    "answerExplanation": {
+                      "en": "Léa says yes to the suggestion: Bonne idée !",
+                      "fr": "Léa dit oui à la proposition : Bonne idée !",
+                      "de": "Léa sagt Ja zu dem Vorschlag: Bonne idée !"
+                    }
+                  },
+                  "after": "! J’adore le cinéma."
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "hugo",
+                  "before": "Super ! Et après le film,",
+                  "translation": {
+                    "en": "Great! And after the film, are you free to have dinner with me?",
+                    "de": "Super! Und hast du nach dem Film Zeit, mit mir zu Abend zu essen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "tu-es-libre",
+                    "accepted": {
+                      "answers": ["tu es libre", "est-ce que tu es libre", "es-tu libre"]
+                    },
+                    "answerExplanation": {
+                      "en": "Hugo asks if Léa has time: tu es libre ?",
+                      "fr": "Hugo demande si Léa a du temps : tu es libre ?",
+                      "de": "Hugo fragt, ob Léa Zeit hat: tu es libre ?"
+                    }
+                  },
+                  "after": "pour dîner avec moi ? (libre)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "lea",
+                  "before": "",
+                  "translation": {
+                    "en": "With pleasure! Thank you, that’s kind.",
+                    "de": "Sehr gern! Danke, das ist nett."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "avec-plaisir",
+                    "accepted": {
+                      "answers": [
+                        "Avec plaisir",
+                        "Avec grand plaisir",
+                        "Oui, avec plaisir",
+                        "Volontiers",
+                        "Très volontiers",
+                        "Oui, volontiers",
+                        "Avec joie"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Léa accepts warmly: Avec plaisir !",
+                      "fr": "Léa accepte chaleureusement : Avec plaisir !",
+                      "de": "Léa nimmt herzlich an: Avec plaisir !"
+                    }
+                  },
+                  "after": "! Merci, c’est gentil."
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "hugo",
+                  "before": "De rien. Tu aimes la cuisine italienne ?",
+                  "translation": {
+                    "en": "You’re welcome. Do you like Italian food?",
+                    "de": "Gern geschehen. Magst du italienisches Essen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "lea",
+                  "before": "Oui, beaucoup. À dimanche, Hugo !",
+                  "translation": {
+                    "en": "Yes, a lot. See you on Sunday, Hugo!",
+                    "de": "Ja, sehr. Bis Sonntag, Hugo!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "hugo",
+                  "before": "À dimanche, Léa !",
+                  "translation": { "en": "See you on Sunday, Léa!", "de": "Bis Sonntag, Léa!" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

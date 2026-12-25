@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-short-biography",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Kurzbiografie lesen",
+  "objective": {
+    "en": "Read the short biography of a famous person and find the main events of their life with the years: birth, studies, marriage, success and death.",
+    "fr": "Lire la courte biographie d’une personne célèbre et retrouver les grandes étapes de sa vie avec les années : naissance, études, mariage, succès et mort.",
+    "de": "Die kurze Biografie einer bekannten Person lesen und die wichtigsten Lebensstationen mit Jahreszahlen finden: Geburt, Studium, Heirat, Erfolg und Tod."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:51:18.273Z",
+    "inputHashes": {
+      "outline": "5d8507fbce1925c9998f91389b00a505a8e9469b28c256216f07675abe21c6fb",
+      "brief": "be14cb13f986b00ce16e8e1b18fbc32f6581775204c8d65900a624e7a86b7bce"
+    }
+  },
+  "kind": "reading",
+  "theme": "personal_identification",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Marie Curie",
+      "meta": ["Serie: Bekannte Menschen"],
+      "paragraphs": [
+        "Marie Curie wurde 1867 in Warschau geboren. Ihre Eltern waren Lehrer. Nach der Schule arbeitete sie einige Jahre als Privatlehrerin, denn sie hatte wenig Geld.",
+        "1891 ging sie nach Paris und studierte dort Physik und Mathematik. In Paris lernte sie auch den Physiker Pierre Curie kennen. 1895 heiratete sie ihn. Das Paar hatte zwei Töchter, Irène und Ève.",
+        "Marie Curie war eine berühmte Forscherin. 1903 bekam sie zusammen mit ihrem Mann und einem Kollegen den Nobelpreis für Physik. 1906 starb Pierre bei einem Unfall. Danach arbeitete Marie weiter und unterrichtete als erste Frau an der Universität Sorbonne. 1911 bekam sie einen zweiten Nobelpreis, diesmal für Chemie.",
+        "Marie Curie starb 1934 in Frankreich. Sie war 66 Jahre alt."
+      ],
+      "highlights": [
+        { "keywordId": "wurde-geboren", "text": "wurde 1867 in Warschau geboren" },
+        { "keywordId": "studierte", "text": "studierte" },
+        { "keywordId": "heiratete", "text": "heiratete" },
+        { "keywordId": "die-forscherin", "text": "Forscherin" },
+        { "keywordId": "bekam", "text": "bekam" },
+        { "keywordId": "starb", "text": "starb" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Otto Lilienthal",
+      "meta": ["Serie: Bekannte Menschen"],
+      "paragraphs": [
+        "Otto Lilienthal wurde 1848 in Anklam geboren. Die Stadt liegt im Norden von Deutschland. Er studierte in Berlin und wurde Ingenieur. 1878 heiratete er Agnes Fischer. Sie hatten vier Kinder.",
+        "Lilienthal wollte fliegen wie ein Vogel. 1891 machte er seine ersten Flüge. 1896 hatte er beim Fliegen einen Unfall. Einen Tag später starb er in Berlin."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "wurde-geboren",
+                "studierte",
+                "heiratete",
+                "die-forscherin",
+                "bekam",
+                "starb"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "wurde-geboren",
+                "studierte",
+                "heiratete",
+                "die-forscherin",
+                "bekam",
+                "starb"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 105,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 85
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Was für ein Text ist das?",
+              "options": [
+                { "optionId": "o1", "text": "Ein Interview mit einer Forscherin" },
+                { "optionId": "o2", "text": "Eine Kurzbiografie" },
+                { "optionId": "o3", "text": "Ein persönlicher Brief" },
+                { "optionId": "o4", "text": "Eine Stellenanzeige" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The text tells a person’s life from birth (wurde 1867 geboren) to death (starb 1934), with many years: it is a short biography.",
+                "fr": "Le texte raconte la vie d’une personne, de la naissance (wurde 1867 geboren) à la mort (starb 1934), avec beaucoup d’années : c’est une courte biographie.",
+                "de": "Der Text erzählt ein Leben von der Geburt (wurde 1867 geboren) bis zum Tod (starb 1934), mit vielen Jahreszahlen: Das ist eine Kurzbiografie."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-birthplace",
+              "question": "Wo wurde Marie Curie geboren?",
+              "options": [
+                { "optionId": "o1", "text": "In Paris" },
+                { "optionId": "o2", "text": "In Wien" },
+                { "optionId": "o3", "text": "In Warschau" },
+                { "optionId": "o4", "text": "In Berlin" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The text says: wurde 1867 in Warschau geboren. She only went to Paris in 1891.",
+                "fr": "Le texte dit : wurde 1867 in Warschau geboren. Elle n’est allée à Paris qu’en 1891.",
+                "de": "Im Text steht: wurde 1867 in Warschau geboren. Nach Paris ging sie erst 1891."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-marriage",
+              "question": "In welchem Jahr heirateten Marie und Pierre?",
+              "options": [
+                { "optionId": "o1", "text": "1895" },
+                { "optionId": "o2", "text": "1891" },
+                { "optionId": "o3", "text": "1903" },
+                { "optionId": "o4", "text": "1906" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "1895 heiratete sie ihn. In 1891 she went to Paris, in 1903 they received the Nobel Prize, and in 1906 Pierre died.",
+                "fr": "1895 heiratete sie ihn. En 1891, elle est allée à Paris, en 1903, ils ont reçu le prix Nobel, et en 1906, Pierre est mort.",
+                "de": "1895 heiratete sie ihn. 1891 ging sie nach Paris, 1903 bekamen sie den Nobelpreis und 1906 starb Pierre."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-1911",
+              "question": "Was passierte 1911?",
+              "options": [
+                { "optionId": "o1", "text": "Marie ging nach Paris." },
+                { "optionId": "o2", "text": "Marie bekam den Nobelpreis für Physik." },
+                { "optionId": "o3", "text": "Pierre hatte einen Unfall." },
+                { "optionId": "o4", "text": "Marie bekam den Nobelpreis für Chemie." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "1911 bekam sie einen zweiten Nobelpreis, diesmal für Chemie. The prize for physics was in 1903.",
+                "fr": "1911 bekam sie einen zweiten Nobelpreis, diesmal für Chemie. Le prix de physique, c’était en 1903.",
+                "de": "1911 bekam sie einen zweiten Nobelpreis, diesmal für Chemie. Den Preis für Physik bekam sie 1903."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-death",
+              "statement": "Pierre Curie starb früher als seine Frau.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Pierre died in 1906 (1906 starb Pierre), Marie in 1934.",
+                "fr": "Vrai : Pierre est mort en 1906 (1906 starb Pierre), Marie en 1934.",
+                "de": "Richtig: Pierre starb 1906, Marie erst 1934."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the events of Marie Curie’s life in order, from first to last.",
+            "fr": "Remets les étapes de la vie de Marie Curie dans l’ordre, de la première à la dernière.",
+            "de": "Bring die Stationen im Leben von Marie Curie in die richtige Reihenfolge, von der ersten bis zur letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Sie heiratete Pierre Curie." },
+                { "pieceId": "p5", "text": "Sie bekam den Nobelpreis für Chemie." },
+                { "pieceId": "p1", "text": "Sie arbeitete als Privatlehrerin." },
+                { "pieceId": "p4", "text": "Ihr Mann starb bei einem Unfall." },
+                { "pieceId": "p2", "text": "Sie ging zum Studium nach Paris." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First she worked as a private teacher (nach der Schule), then came Paris (1891), the marriage (1895), Pierre’s death (1906) and the Nobel Prize in Chemistry (1911).",
+                "fr": "D’abord, elle a travaillé comme professeure particulière (nach der Schule), puis il y a eu Paris (1891), le mariage (1895), la mort de Pierre (1906) et le prix Nobel de chimie (1911).",
+                "de": "Zuerst arbeitete sie als Privatlehrerin (nach der Schule), dann kamen Paris (1891), die Heirat (1895), der Tod von Pierre (1906) und der Nobelpreis für Chemie (1911)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 141,
+          "timeLimitS": 215,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-birth",
+              "question": "In welchem Jahr wurde Otto Lilienthal geboren?",
+              "options": [
+                { "optionId": "o1", "text": "1878" },
+                { "optionId": "o2", "text": "1848" },
+                { "optionId": "o3", "text": "1891" },
+                { "optionId": "o4", "text": "1896" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The text says: wurde 1848 in Anklam geboren.",
+                "fr": "Le texte dit : wurde 1848 in Anklam geboren.",
+                "de": "Im Text steht: wurde 1848 in Anklam geboren."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-study",
+              "question": "Wo studierte Lilienthal?",
+              "options": [
+                { "optionId": "o1", "text": "In Anklam" },
+                { "optionId": "o2", "text": "In Hamburg" },
+                { "optionId": "o3", "text": "In Wien" },
+                { "optionId": "o4", "text": "In Berlin" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Er studierte in Berlin. Anklam is the town where he was born.",
+                "fr": "Er studierte in Berlin. Anklam est la ville où il est né.",
+                "de": "Er studierte in Berlin. In Anklam wurde er geboren."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-job",
+              "question": "Was war Lilienthal von Beruf?",
+              "options": [
+                { "optionId": "o1", "text": "Ingenieur" },
+                { "optionId": "o2", "text": "Lehrer" },
+                { "optionId": "o3", "text": "Arzt" },
+                { "optionId": "o4", "text": "Koch" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "After his studies he became an engineer: Er studierte in Berlin und wurde Ingenieur.",
+                "fr": "Après ses études, il est devenu ingénieur : Er studierte in Berlin und wurde Ingenieur.",
+                "de": "Im Text steht: Er studierte in Berlin und wurde Ingenieur."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-1878",
+              "question": "Was machte Lilienthal 1878?",
+              "options": [
+                { "optionId": "o1", "text": "Er machte seine ersten Flüge." },
+                { "optionId": "o2", "text": "Er hatte einen Unfall." },
+                { "optionId": "o3", "text": "Er heiratete." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "1878 heiratete er Agnes Fischer. The first flights were in 1891, the accident in 1896.",
+                "fr": "1878 heiratete er Agnes Fischer. Les premiers vols, c’était en 1891, l’accident en 1896.",
+                "de": "1878 heiratete er Agnes Fischer. Die ersten Flüge waren 1891, der Unfall war 1896."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-death",
+              "statement": "Lilienthal starb in Anklam.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: he was born in Anklam, but he died in Berlin (starb er in Berlin).",
+                "fr": "Faux : il est né à Anklam, mais il est mort à Berlin (starb er in Berlin).",
+                "de": "Falsch: Er wurde in Anklam geboren, aber er starb in Berlin."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

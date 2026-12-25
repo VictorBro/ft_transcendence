@@ -1,0 +1,1540 @@
+{
+  "schemaVersion": 2,
+  "id": "de-coping-with-a-hotline",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Mit einer Hotline zurechtkommen",
+  "objective": {
+    "en": "Describe your problem briefly to a hotline, get a case number and pin down what you have been promised.",
+    "fr": "Exposer brièvement ton problème à une hotline, obtenir un numéro de dossier et faire confirmer les engagements pris.",
+    "de": "Bei einer Hotline das Anliegen knapp schildern, eine Vorgangsnummer bekommen und Zusagen festhalten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:35:52.550Z",
+    "inputHashes": {
+      "outline": "1c380701ed2498bf1eb33163d093e785695814cec69e18bce9c534d59d994ebd",
+      "brief": "f4739a2404c26cd245f8acdd7a89e2168949f3efd1a3a904165cb50e400b5f98"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["anliegen", "warteschleife", "zusage", "rueckruf", "zustaendig"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "es-geht-um",
+                "dreimal",
+                "nummer",
+                "rueckruf-wann",
+                "festhalten",
+                "bestaetigen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mitarbeiter",
+                  "text": "Kundenservice, mein Name ist Jan Berger. Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Customer service, my name is Jan Berger. What can I do for you?",
+                    "fr": "Service client, Jan Berger à l’appareil. Que puis-je faire pour vous ?"
+                  },
+                  "note": {
+                    "en": "Note down the name: it helps if you have to call again.",
+                    "fr": "Note le nom : c’est utile si tu dois rappeler.",
+                    "de": "Notiere dir den Namen: Das hilft, wenn du noch einmal anrufen musst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "anruferin",
+                  "text": "Guten Tag, Petra Lindner. Es geht um meinen Internetanschluss: Er funktioniert seit Montag nicht.",
+                  "translation": {
+                    "en": "Hello, this is Petra Lindner. It’s about my internet connection: it hasn’t worked since Monday.",
+                    "fr": "Bonjour, Petra Lindner. Il s’agit de ma connexion Internet : elle ne fonctionne pas depuis lundi."
+                  },
+                  "note": {
+                    "en": "Topic, problem, since when: one short sentence says it all.",
+                    "fr": "Le sujet, le problème, depuis quand : une phrase courte dit tout.",
+                    "de": "Thema, Problem, seit wann: Ein kurzer Satz sagt alles."
+                  },
+                  "expressionIds": ["es-geht-um"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mitarbeiter",
+                  "text": "Das tut mir leid. Dafür ist eigentlich die Technik zuständig. Ich verbinde Sie.",
+                  "translation": {
+                    "en": "I’m sorry about that. Technical support is actually responsible for that. I’ll put you through.",
+                    "fr": "Je suis désolé. C’est en fait le service technique qui est responsable de cela. Je vous mets en relation."
+                  },
+                  "note": {
+                    "en": "Die Technik here means the technical department.",
+                    "fr": "Die Technik désigne ici le service technique.",
+                    "de": "Die Technik bedeutet hier: die technische Abteilung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "anruferin",
+                  "text": "Moment, bitte! Ich wurde schon dreimal weiterverbunden. Können Sie mein Anliegen nicht selbst aufnehmen?",
+                  "translation": {
+                    "en": "One moment, please! I’ve already been transferred three times. Can’t you take down my request yourself?",
+                    "fr": "Un instant, s’il vous plaît ! On m’a déjà transférée trois fois. Ne pouvez-vous pas enregistrer ma demande vous-même ?"
+                  },
+                  "note": {
+                    "en": "She states a fact, then proposes a solution: firm, but polite.",
+                    "fr": "Elle énonce un fait, puis propose une solution : ferme, mais polie.",
+                    "de": "Sie nennt eine Tatsache und schlägt dann eine Lösung vor: bestimmt, aber höflich."
+                  },
+                  "expressionIds": ["dreimal"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mitarbeiter",
+                  "text": "Das verstehe ich. Gut, ich nehme die Störung auf und gebe sie an die Technik weiter.",
+                  "translation": {
+                    "en": "I understand. All right, I’ll log the fault and pass it on to technical support.",
+                    "fr": "Je comprends. Bon, j’enregistre la panne et je la transmets au service technique."
+                  },
+                  "note": {
+                    "en": "Eine Störung aufnehmen means to log a fault.",
+                    "fr": "Eine Störung aufnehmen signifie enregistrer une panne.",
+                    "de": "Eine Störung aufnehmen heißt: sie im System notieren."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "anruferin",
+                  "text": "Danke. Wie lautet die Vorgangsnummer?",
+                  "translation": {
+                    "en": "Thank you. What is the case number?",
+                    "fr": "Merci. Quel est le numéro de dossier ?"
+                  },
+                  "note": {
+                    "en": "With this number you need not explain everything again next time.",
+                    "fr": "Avec ce numéro, tu n’as pas besoin de tout réexpliquer la prochaine fois.",
+                    "de": "Mit dieser Nummer musst du beim nächsten Mal nicht alles neu erklären."
+                  },
+                  "expressionIds": ["nummer"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mitarbeiter",
+                  "text": "Das ist die 48 20 17. Die Technik meldet sich dann bei Ihnen.",
+                  "translation": {
+                    "en": "It’s 48 20 17. Technical support will then get in touch with you.",
+                    "fr": "C’est le 48 20 17. Le service technique vous contactera ensuite."
+                  },
+                  "note": {
+                    "en": "Sich melden is vague: it gives no time. That is why she asks.",
+                    "fr": "Sich melden reste vague : aucun moment n’est indiqué. C’est pourquoi elle pose la question.",
+                    "de": "Sich melden ist vage: Es fehlt ein Zeitpunkt. Deshalb fragt sie nach."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "anruferin",
+                  "text": "Wann ruft man mich zurück? Ich möchte nicht wieder in der Warteschleife landen.",
+                  "translation": {
+                    "en": "When will someone call me back? I don’t want to end up in the hold queue again.",
+                    "fr": "Quand est-ce qu’on me rappellera ? Je ne veux pas me retrouver encore dans la file d’attente téléphonique."
+                  },
+                  "note": {
+                    "en": "Zurückrufen is separable: ruft … zurück.",
+                    "fr": "Zurückrufen est séparable : ruft … zurück.",
+                    "de": "Zurückrufen ist trennbar: ruft … zurück."
+                  },
+                  "expressionIds": ["rueckruf-wann"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "mitarbeiter",
+                  "text": "Morgen zwischen neun und zwölf Uhr.",
+                  "translation": {
+                    "en": "Tomorrow between nine and twelve o’clock.",
+                    "fr": "Demain entre neuf heures et midi."
+                  },
+                  "note": {
+                    "en": "Now there is a definite time slot.",
+                    "fr": "Il y a maintenant un créneau précis.",
+                    "de": "Jetzt gibt es ein festes Zeitfenster."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "anruferin",
+                  "text": "Ich halte also fest: Die Störung ist gemeldet, und der Rückruf kommt morgen Vormittag.",
+                  "translation": {
+                    "en": "So, to confirm: the fault has been reported, and the callback will come tomorrow morning.",
+                    "fr": "Je récapitule donc : la panne est signalée et le rappel aura lieu demain matin."
+                  },
+                  "note": {
+                    "en": "She repeats the promises so that he can correct them if necessary.",
+                    "fr": "Elle répète les engagements pour qu’il puisse les corriger si nécessaire.",
+                    "de": "Sie wiederholt die Zusagen, damit er sie notfalls korrigieren kann."
+                  },
+                  "expressionIds": ["festhalten"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "mitarbeiter",
+                  "text": "Genau. Die Zusage steht auch so im System.",
+                  "translation": {
+                    "en": "Exactly. The commitment is recorded like that in the system too.",
+                    "fr": "Exactement. L’engagement est aussi noté comme ça dans le système."
+                  },
+                  "note": {
+                    "en": "Steht im System means: it is recorded there.",
+                    "fr": "Steht im System signifie : c’est enregistré.",
+                    "de": "Steht im System heißt: Es ist dort notiert."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "anruferin",
+                  "text": "Können Sie mir das schriftlich bestätigen? Eine kurze E-Mail genügt.",
+                  "translation": {
+                    "en": "Can you confirm that for me in writing? A short email is enough.",
+                    "fr": "Pouvez-vous me le confirmer par écrit ? Un court e-mail suffit."
+                  },
+                  "note": {
+                    "en": "She makes it easy for him: a short email is enough.",
+                    "fr": "Elle lui facilite la tâche : un court e-mail suffit.",
+                    "de": "Sie macht es ihm leicht: Eine kurze E-Mail reicht."
+                  },
+                  "expressionIds": ["bestaetigen"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "mitarbeiter",
+                  "text": "Natürlich, die E-Mail geht gleich raus.",
+                  "translation": {
+                    "en": "Of course, the email will go out right away.",
+                    "fr": "Bien sûr, l’e-mail part tout de suite."
+                  },
+                  "note": {
+                    "en": "Geht raus is informal for: is sent.",
+                    "fr": "Geht raus est familier pour : est envoyé.",
+                    "de": "Geht raus ist umgangssprachlich für: wird abgeschickt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "anruferin",
+                  "text": "Vielen Dank, Herr Berger. Auf Wiederhören!",
+                  "translation": {
+                    "en": "Thank you very much, Mr Berger. Goodbye!",
+                    "fr": "Merci beaucoup, monsieur Berger. Au revoir !"
+                  },
+                  "note": {
+                    "en": "Auf Wiederhören is the polite goodbye on the phone.",
+                    "fr": "Auf Wiederhören est la formule polie pour prendre congé au téléphone.",
+                    "de": "Auf Wiederhören ist der höfliche Abschied am Telefon."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "es-geht-um",
+                  "answerExplanation": {
+                    "en": "Es geht um + accusative names the topic.",
+                    "fr": "Es geht um + accusatif nomme le sujet.",
+                    "de": "Es geht um + Akkusativ nennt das Thema."
+                  }
+                },
+                {
+                  "id": "dreimal",
+                  "answerExplanation": {
+                    "en": "Weiterverbinden means to transfer a caller to someone else.",
+                    "fr": "Weiterverbinden signifie transférer un appel à quelqu’un d’autre.",
+                    "de": "Weiterverbinden heißt: einen Anruf an jemand anderen geben."
+                  }
+                },
+                {
+                  "id": "nummer",
+                  "answerExplanation": {
+                    "en": "Der Vorgang is the case; die Vorgangsnummer is its number.",
+                    "fr": "Der Vorgang est le dossier ; die Vorgangsnummer est son numéro.",
+                    "de": "Der Vorgang ist der Fall, die Vorgangsnummer ist seine Nummer."
+                  }
+                },
+                {
+                  "id": "rueckruf-wann",
+                  "answerExplanation": {
+                    "en": "Wann asks for the time; zurückrufen means to call back.",
+                    "fr": "Wann demande le moment ; zurückrufen signifie rappeler.",
+                    "de": "Wann fragt nach dem Zeitpunkt, zurückrufen heißt: jemanden anrufen, der vorher selbst angerufen hat."
+                  }
+                },
+                {
+                  "id": "festhalten",
+                  "answerExplanation": {
+                    "en": "Etwas festhalten here means to state clearly what has been agreed.",
+                    "fr": "Etwas festhalten signifie ici dire clairement ce qui est convenu.",
+                    "de": "Etwas festhalten heißt hier: klar sagen, was vereinbart ist."
+                  }
+                },
+                {
+                  "id": "bestaetigen",
+                  "answerExplanation": {
+                    "en": "Schriftlich means in writing, for example by email or letter.",
+                    "fr": "Schriftlich signifie par écrit, par exemple par e-mail ou par lettre.",
+                    "de": "Schriftlich heißt: als Text, zum Beispiel per E-Mail oder Brief."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "anliegen",
+                  "answerExplanation": {
+                    "en": "Das Anliegen is the matter you are calling about.",
+                    "fr": "Das Anliegen est la raison de ton appel.",
+                    "de": "Das Anliegen ist die Sache, wegen der du anrufst."
+                  }
+                },
+                {
+                  "id": "warteschleife",
+                  "answerExplanation": {
+                    "en": "Warten (to wait) + die Schleife (loop).",
+                    "fr": "Warten (attendre) + die Schleife (boucle).",
+                    "de": "Warten + die Schleife."
+                  }
+                },
+                {
+                  "id": "zusage",
+                  "answerExplanation": {
+                    "en": "It belongs to the verb zusagen: to promise something.",
+                    "fr": "Il correspond au verbe zusagen : promettre quelque chose.",
+                    "de": "Es gehört zum Verb zusagen: etwas versprechen."
+                  }
+                },
+                {
+                  "id": "rueckruf",
+                  "answerExplanation": {
+                    "en": "It belongs to the verb zurückrufen: to call back.",
+                    "fr": "Il correspond au verbe zurückrufen : rappeler.",
+                    "de": "Es gehört zum Verb zurückrufen."
+                  }
+                },
+                {
+                  "id": "zustaendig",
+                  "answerExplanation": {
+                    "en": "Whoever is zuständig has the job of dealing with something.",
+                    "fr": "Une personne zuständig est chargée de s’occuper de quelque chose.",
+                    "de": "Wer zuständig ist, hat die Aufgabe, sich um etwas zu kümmern."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["anliegen", "warteschleife", "zusage", "rueckruf"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "es-geht-um",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Guten Tag, was kann ich für Sie tun?"
+              },
+              "roleId": "anruferin",
+              "before": "Guten Tag.",
+              "after": "eine Mahnung, die ich nicht verstehe.",
+              "choiceExpressionIds": ["es-geht-um", "festhalten", "nummer", "dreimal"],
+              "answerExplanation": {
+                "en": "She names her topic: Es geht um + accusative (eine Mahnung, a payment reminder).",
+                "fr": "Elle nomme le sujet : Es geht um + accusatif (eine Mahnung, un rappel de paiement).",
+                "de": "Sie nennt ihr Thema: Es geht um + Akkusativ (eine Mahnung)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "dreimal",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Einen Moment, ich verbinde Sie mit einer anderen Abteilung."
+              },
+              "roleId": "anruferin",
+              "before": "Bitte nicht!",
+              "after": "Kann mir denn niemand direkt helfen?",
+              "choiceExpressionIds": ["nummer", "dreimal", "es-geht-um", "festhalten"],
+              "answerExplanation": {
+                "en": "She explains why she does not want to be transferred again.",
+                "fr": "Elle explique pourquoi elle ne veut pas être transférée encore une fois.",
+                "de": "Sie erklärt, warum sie nicht noch einmal verbunden werden will."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "nummer",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Ich habe Ihren Fall jetzt im System angelegt."
+              },
+              "roleId": "anruferin",
+              "before": "Gut, ich schreibe mit.",
+              "after": "Ich brauche sie für den nächsten Anruf.",
+              "choiceExpressionIds": ["rueckruf-wann", "bestaetigen", "nummer", "dreimal"],
+              "answerExplanation": {
+                "en": "Sie in the next sentence refers to die Vorgangsnummer.",
+                "fr": "Sie, dans la phrase suivante, renvoie à die Vorgangsnummer.",
+                "de": "Sie im nächsten Satz bezieht sich auf die Vorgangsnummer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "rueckruf-wann",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Unsere Technikerin meldet sich telefonisch bei Ihnen."
+              },
+              "roleId": "anruferin",
+              "before": "",
+              "after": "Ich bin nur vormittags erreichbar.",
+              "choiceExpressionIds": ["nummer", "es-geht-um", "dreimal", "rueckruf-wann"],
+              "answerExplanation": {
+                "en": "She says when she can be reached, so she is asking about the time of the call.",
+                "fr": "Elle dit quand elle est joignable : elle demande donc le moment de l’appel.",
+                "de": "Sie sagt, wann sie erreichbar ist, also fragt sie nach dem Zeitpunkt des Anrufs."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "festhalten",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Wir überweisen Ihnen den Betrag bis Freitag zurück."
+              },
+              "roleId": "anruferin",
+              "before": "Schön.",
+              "after": ": Das Geld ist bis Freitag auf meinem Konto.",
+              "choiceExpressionIds": ["festhalten", "nummer", "rueckruf-wann", "dreimal"],
+              "answerExplanation": {
+                "en": "She repeats the promise in her own words: Ich halte also fest: …",
+                "fr": "Elle répète l’engagement avec ses propres mots : Ich halte also fest: …",
+                "de": "Sie wiederholt die Zusage mit eigenen Worten: Ich halte also fest: …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "bestaetigen",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Sie müssen die Gebühr nicht bezahlen, das verspreche ich Ihnen."
+              },
+              "roleId": "anruferin",
+              "before": "Das freut mich.",
+              "after": "Eine E-Mail reicht völlig.",
+              "choiceExpressionIds": ["dreimal", "festhalten", "bestaetigen", "es-geht-um"],
+              "answerExplanation": {
+                "en": "An email is a written confirmation of the promise.",
+                "fr": "Un e-mail est une confirmation écrite de l’engagement.",
+                "de": "Eine E-Mail ist eine schriftliche Bestätigung der Zusage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "es-geht-um",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Es" },
+                { "tokenId": "t2", "text": "geht" },
+                { "tokenId": "t3", "text": "um" },
+                { "tokenId": "t4", "text": "einen Fehler" },
+                { "tokenId": "t5", "text": "in meiner Rechnung." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Es geht um comes first, then the topic in the accusative: einen Fehler.",
+                "fr": "D’abord Es geht um, puis le sujet à l’accusatif : einen Fehler.",
+                "de": "Zuerst Es geht um, dann das Thema im Akkusativ: einen Fehler."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "dreimal",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "wurde" },
+                { "tokenId": "t3", "text": "schon dreimal" },
+                { "tokenId": "t4", "text": "weiterverbunden" },
+                { "tokenId": "t5", "text": "und warte" },
+                { "tokenId": "t6", "text": "seit einer Stunde." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Wurde is in position 2, and the participle weiterverbunden closes the first clause.",
+                "fr": "Wurde est en position 2 et le participe weiterverbunden ferme la première proposition.",
+                "de": "Wurde steht auf Position 2, das Partizip weiterverbunden schließt den ersten Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "nummer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "lautet" },
+                { "tokenId": "t3", "text": "die Vorgangsnummer" },
+                { "tokenId": "t4", "text": "für meine" },
+                { "tokenId": "t5", "text": "Beschwerde?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Question word, verb, subject; für meine Beschwerde says which case it is.",
+                "fr": "Mot interrogatif, verbe, sujet ; für meine Beschwerde précise de quel dossier il s’agit.",
+                "de": "Fragewort, Verb, Subjekt; für meine Beschwerde sagt, um welchen Vorgang es geht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "rueckruf-wann",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sagen Sie" },
+                { "tokenId": "t2", "text": "mir" },
+                { "tokenId": "t3", "text": "bitte noch:" },
+                { "tokenId": "t4", "text": "Wann" },
+                { "tokenId": "t5", "text": "ruft" },
+                { "tokenId": "t6", "text": "man" },
+                { "tokenId": "t7", "text": "mich" },
+                { "tokenId": "t8", "text": "zurück?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "After the colon comes a direct question: ruft in position 2, zurück at the end.",
+                "fr": "Après les deux-points vient une question directe : ruft en position 2, zurück à la fin.",
+                "de": "Nach dem Doppelpunkt steht eine direkte Frage: ruft auf Position 2, zurück am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "festhalten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "halte" },
+                { "tokenId": "t3", "text": "also" },
+                { "tokenId": "t4", "text": "fest:" },
+                { "tokenId": "t5", "text": "Sie prüfen" },
+                { "tokenId": "t6", "text": "den Vertrag" },
+                { "tokenId": "t7", "text": "bis Montag." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Festhalten is separable: halte … fest. The promise follows the colon.",
+                "fr": "Festhalten est séparable : halte … fest. L’engagement vient après les deux-points.",
+                "de": "Festhalten ist trennbar: halte … fest. Nach dem Doppelpunkt folgt die Zusage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "bestaetigen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Können" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "mir das" },
+                { "tokenId": "t4", "text": "schriftlich" },
+                { "tokenId": "t5", "text": "bestätigen," },
+                { "tokenId": "t6", "text": "am besten per E-Mail?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The infinitive bestätigen closes the question; the addition follows the comma.",
+                "fr": "L’infinitif bestätigen ferme la question ; la précision vient après la virgule.",
+                "de": "Der Infinitiv bestätigen schließt die Frage; nach dem Komma folgt der Zusatz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "es-geht-um",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Kundenservice, guten Tag. Wie kann ich Ihnen helfen?"
+              },
+              "roleId": "anruferin",
+              "options": [
+                { "optionId": "o1", "text": "Guten Tag, es geht um eine doppelte Abbuchung." },
+                { "optionId": "o2", "text": "Ja, eine kurze E-Mail genügt mir." },
+                { "optionId": "o3", "text": "Nein, morgen Vormittag bin ich nicht da." },
+                { "optionId": "o4", "text": "Danke, dann warte ich auf den Rückruf." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks how he can help, so she names her concern: a double debit.",
+                "fr": "Il demande comment il peut aider : elle nomme donc son problème, un double prélèvement.",
+                "de": "Er fragt, wie er helfen kann, also nennt sie ihr Anliegen: eine doppelte Abbuchung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "dreimal",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Da sind Sie hier leider falsch. Ich stelle Sie zu einem Kollegen durch."
+              },
+              "roleId": "anruferin",
+              "options": [
+                { "optionId": "o1", "text": "Gern geschehen, auf Wiederhören!" },
+                { "optionId": "o2", "text": "Ja, schicken Sie mir die E-Mail bitte heute noch." },
+                {
+                  "optionId": "o3",
+                  "text": "Nicht schon wieder! Ich wurde schon dreimal weiterverbunden."
+                },
+                { "optionId": "o4", "text": "Nein, die Rechnung ist schon bezahlt." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Durchstellen means to put someone through: she objects to yet another transfer.",
+                "fr": "Durchstellen signifie mettre en relation : elle proteste contre un nouveau transfert.",
+                "de": "Durchstellen heißt: am Telefon verbinden. Sie wehrt sich dagegen, wieder verbunden zu werden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "nummer",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "So, Ihre Beschwerde ist jetzt bei uns registriert."
+              },
+              "roleId": "anruferin",
+              "options": [
+                { "optionId": "o1", "text": "Guten Tag, ich möchte mich beschweren." },
+                { "optionId": "o2", "text": "Sehr gut. Wie lautet die Vorgangsnummer?" },
+                { "optionId": "o3", "text": "Doch, ich habe lange genug gewartet." },
+                { "optionId": "o4", "text": "Schade, dass Sie sie nicht annehmen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The complaint is registered, so there is now a case number to ask for.",
+                "fr": "La réclamation est enregistrée : il y a donc maintenant un numéro de dossier à demander.",
+                "de": "Die Beschwerde ist registriert, also kann sie jetzt nach der Vorgangsnummer fragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "rueckruf-wann",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Das kann nur die Fachabteilung klären. Die meldet sich bei Ihnen."
+              },
+              "roleId": "anruferin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, ich habe sie gestern zurückgerufen." },
+                { "optionId": "o2", "text": "Nein, ich rufe zum ersten Mal an." },
+                { "optionId": "o3", "text": "Dann bestätige ich Ihnen das schriftlich." },
+                { "optionId": "o4", "text": "Gut. Wann ruft man mich zurück?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He gives no time for the call, so she asks for one.",
+                "fr": "Il ne précise pas quand on l’appellera : elle demande donc un moment.",
+                "de": "Er nennt keinen Zeitpunkt, also fragt sie danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "festhalten",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Der Techniker kommt am Dienstag, und das kostet Sie nichts."
+              },
+              "roleId": "anruferin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ich halte also fest: Termin am Donnerstag, keine Kosten."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ich halte also fest: Termin am Dienstag, keine Kosten."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Ich halte also fest: Termin am Dienstag, die Kosten trage ich."
+                },
+                { "optionId": "o4", "text": "Ich halte also fest: Am Dienstag rufen Sie mich an." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Only this summary has both details right: Tuesday, and free of charge.",
+                "fr": "Seul ce résumé reprend correctement les deux informations : mardi, et gratuit.",
+                "de": "Nur diese Zusammenfassung gibt beides richtig wieder: Dienstag und kostenlos."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "bestaetigen",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Wir verlängern die Frist für Sie um zwei Wochen."
+              },
+              "roleId": "anruferin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Sehr gut. Können Sie mir das schriftlich bestätigen?"
+                },
+                { "optionId": "o2", "text": "Schade, dass Sie die Frist nicht verlängern können." },
+                { "optionId": "o3", "text": "Zwei Tage sind mir leider zu wenig." },
+                { "optionId": "o4", "text": "Nein, ich habe keinen Vertrag bei Ihnen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He makes a promise, and she wants it in writing.",
+                "fr": "Il prend un engagement et elle veut l’avoir par écrit.",
+                "de": "Er macht eine Zusage, und sie möchte sie schriftlich haben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The letters in brackets help you.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les lettres entre parenthèses t’aident.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die Buchstaben in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-anliegen",
+              "wordId": "anliegen",
+              "prompt": {
+                "en": "concern, request: the matter you are calling about (Anl…)",
+                "fr": "demande, requête : la raison de ton appel (Anl…)"
+              },
+              "accepted": { "answers": ["das Anliegen", "ein Anliegen"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Anliegen.",
+                "fr": "Nom neutre : das Anliegen.",
+                "de": "Neutrales Nomen: das Anliegen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-warteschleife",
+              "wordId": "warteschleife",
+              "prompt": {
+                "en": "hold queue, on the phone (…schleife)",
+                "fr": "file d’attente téléphonique (…schleife)"
+              },
+              "accepted": { "answers": ["die Warteschleife", "eine Warteschleife"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Warteschleife.",
+                "fr": "Nom féminin : die Warteschleife.",
+                "de": "Feminines Nomen: die Warteschleife."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zusage",
+              "wordId": "zusage",
+              "prompt": {
+                "en": "commitment, promise (Zusa…)",
+                "fr": "engagement, promesse (Zusa…)"
+              },
+              "accepted": { "answers": ["die Zusage", "eine Zusage"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Zusage.",
+                "fr": "Nom féminin : die Zusage.",
+                "de": "Feminines Nomen: die Zusage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rueckruf",
+              "wordId": "rueckruf",
+              "prompt": {
+                "en": "callback, by phone (Rückr…)",
+                "fr": "rappel téléphonique (Rückr…)"
+              },
+              "accepted": { "answers": ["der Rückruf", "ein Rückruf"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Rückruf.",
+                "fr": "Nom masculin : der Rückruf.",
+                "de": "Maskulines Nomen: der Rückruf."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zustaendig",
+              "wordId": "zustaendig",
+              "prompt": {
+                "en": "responsible, in charge of a matter (zust…)",
+                "fr": "compétent, chargé d’une affaire (zust…)"
+              },
+              "accepted": { "answers": ["zuständig"] },
+              "answerExplanation": {
+                "en": "Adjective: zuständig für + accusative.",
+                "fr": "Adjectif : zuständig für + accusatif.",
+                "de": "Adjektiv: zuständig für + Akkusativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "es-geht-um",
+              "context": { "roleId": "mitarbeiter", "text": "Guten Tag, worum geht es bitte?" },
+              "roleId": "anruferin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Es" },
+                { "tokenId": "t2", "text": "geht" },
+                { "tokenId": "t3", "text": "um" },
+                { "tokenId": "t4", "text": "einen Vertrag," },
+                { "tokenId": "t5", "text": "den ich" },
+                { "tokenId": "t6", "text": "gekündigt habe." },
+                { "tokenId": "t7", "text": "über" },
+                { "tokenId": "t8", "text": "dem ich" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The expression is es geht um, not über. Einen Vertrag kündigen takes the accusative: den ich gekündigt habe.",
+                "fr": "L’expression est es geht um, pas über. Einen Vertrag kündigen demande l’accusatif : den ich gekündigt habe.",
+                "de": "Der Ausdruck heißt es geht um, nicht über. Einen Vertrag kündigen steht mit Akkusativ: den ich gekündigt habe."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "dreimal",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Dann verbinde ich Sie jetzt mit der Buchhaltung."
+              },
+              "roleId": "anruferin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "wurde schon dreimal" },
+                { "tokenId": "t4", "text": "weiterverbunden" },
+                { "tokenId": "t5", "text": "und möchte" },
+                { "tokenId": "t6", "text": "endlich eine Antwort." },
+                { "tokenId": "t7", "text": "wird schon dreimal" },
+                { "tokenId": "t8", "text": "weiterverbinden" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Passive in the past: ich wurde + participle (weiterverbunden). Wird does not go with ich.",
+                "fr": "Passif au prétérit : ich wurde + participe (weiterverbunden). Wird ne va pas avec ich.",
+                "de": "Passiv Präteritum: ich wurde + Partizip (weiterverbunden). Wird passt nicht zu ich."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "festhalten",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Wir sperren die alte Karte und schicken Ihnen bis Mittwoch eine neue."
+              },
+              "roleId": "anruferin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "halte" },
+                { "tokenId": "t3", "text": "also fest:" },
+                { "tokenId": "t4", "text": "Die neue Karte" },
+                { "tokenId": "t5", "text": "kommt bis Mittwoch." },
+                { "tokenId": "t7", "text": "behalte" },
+                { "tokenId": "t8", "text": "kommen bis Mittwoch." }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb is festhalten: ich halte … fest. Die neue Karte is singular, so kommt.",
+                "fr": "Le verbe est festhalten : ich halte … fest. Die neue Karte est au singulier, donc kommt.",
+                "de": "Das Verb ist festhalten: ich halte … fest. Die neue Karte ist Singular, also kommt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "bestaetigen",
+              "context": {
+                "roleId": "mitarbeiter",
+                "text": "Die Gebühr entfällt für Sie komplett."
+              },
+              "roleId": "anruferin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Können" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "mir das" },
+                { "tokenId": "t4", "text": "schriftlich bestätigen," },
+                { "tokenId": "t5", "text": "bevor wir" },
+                { "tokenId": "t6", "text": "auflegen?" },
+                { "tokenId": "t7", "text": "mich das" },
+                { "tokenId": "t8", "text": "schriftlich bestätigt," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Jemandem etwas bestätigen: the person is in the dative (mir). After können comes the infinitive.",
+                "fr": "Jemandem etwas bestätigen : la personne est au datif (mir). Après können vient l’infinitif.",
+                "de": "Jemandem etwas bestätigen: Die Person steht im Dativ (mir). Zu können gehört der Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "mitarbeiter",
+                  "before": "Energie Nord, Kundenservice, mein Name ist Tobias Keller. Guten Tag!",
+                  "translation": {
+                    "en": "Energie Nord, customer service, my name is Tobias Keller. Hello!",
+                    "fr": "Energie Nord, service client, Tobias Keller à l’appareil. Bonjour !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "anruferin",
+                  "before": "Guten Tag, Miriam Vogt.",
+                  "translation": {
+                    "en": "Hello, this is Miriam Vogt. It’s about my electricity bill: the amount is far too high.",
+                    "fr": "Bonjour, Miriam Vogt. Il s’agit de ma facture d’électricité : le montant est beaucoup trop élevé."
+                  },
+                  "gap": {
+                    "gapId": "gap-e1",
+                    "expressionId": "es-geht-um",
+                    "accepted": {
+                      "answers": ["Es geht um", "Es geht mir um", "Es geht nämlich um"]
+                    },
+                    "answerExplanation": {
+                      "en": "She names her topic: Es geht um + accusative.",
+                      "fr": "Elle nomme le sujet : Es geht um + accusatif.",
+                      "de": "Sie nennt ihr Thema: Es geht um + Akkusativ."
+                    }
+                  },
+                  "after": "meine Stromrechnung: Der Betrag ist viel zu hoch. (es, gehen)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "mitarbeiter",
+                  "before": "Für Rechnungen ist eine andere Abteilung zuständig. Ich verbinde Sie.",
+                  "translation": {
+                    "en": "Another department is responsible for bills. I’ll put you through.",
+                    "fr": "C’est un autre service qui est responsable des factures. Je vous mets en relation."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "anruferin",
+                  "before": "Nein, bitte warten Sie!",
+                  "translation": {
+                    "en": "No, please wait! I’ve already been transferred three times.",
+                    "fr": "Non, attendez, s’il vous plaît ! On m’a déjà transférée trois fois."
+                  },
+                  "gap": {
+                    "gapId": "gap-e2",
+                    "expressionId": "dreimal",
+                    "accepted": {
+                      "answers": [
+                        "Ich wurde schon dreimal weiterverbunden",
+                        "Ich wurde schon drei Mal weiterverbunden",
+                        "Schon dreimal wurde ich weiterverbunden",
+                        "Schon drei Mal wurde ich weiterverbunden"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Passive in the past: ich wurde … weiterverbunden.",
+                      "fr": "Passif au prétérit : ich wurde … weiterverbunden.",
+                      "de": "Passiv Präteritum: ich wurde … weiterverbunden."
+                    }
+                  },
+                  "after": ". (wurde, schon, weiterverbinden)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "mitarbeiter",
+                  "before": "Das tut mir leid. Dann nehme ich Ihre Beschwerde selbst auf. So, sie ist gespeichert.",
+                  "translation": {
+                    "en": "I’m sorry about that. Then I’ll take down your complaint myself. There, it’s been saved.",
+                    "fr": "Je suis désolé. Je vais donc enregistrer votre réclamation moi-même. Voilà, elle est sauvegardée."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "anruferin",
+                  "before": "Vielen Dank.",
+                  "translation": {
+                    "en": "Thank you very much. What is the case number?",
+                    "fr": "Merci beaucoup. Quel est le numéro de dossier ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-e3",
+                    "expressionId": "nummer",
+                    "accepted": {
+                      "answers": [
+                        "Wie lautet die Vorgangsnummer",
+                        "Wie lautet meine Vorgangsnummer",
+                        "Wie lautet denn die Vorgangsnummer"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "With lauten you ask Wie …?: Wie lautet die Vorgangsnummer?",
+                      "fr": "Avec lauten, on demande Wie … ? : Wie lautet die Vorgangsnummer?",
+                      "de": "Mit lauten fragt man Wie …?: Wie lautet die Vorgangsnummer?"
+                    }
+                  },
+                  "after": "? (lauten, Vorgangs…)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "mitarbeiter",
+                  "before": "73 15 08. Die Kollegen prüfen das und melden sich telefonisch.",
+                  "translation": {
+                    "en": "73 15 08. My colleagues will check it and get in touch by phone.",
+                    "fr": "73 15 08. Mes collègues vont vérifier et vous contacteront par téléphone."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "anruferin",
+                  "before": "Einverstanden.",
+                  "translation": {
+                    "en": "All right. When will someone call me back?",
+                    "fr": "D’accord. Quand est-ce qu’on me rappellera ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-e4",
+                    "expressionId": "rueckruf-wann",
+                    "accepted": {
+                      "answers": [
+                        "Wann ruft man mich zurück",
+                        "Wann wird man mich zurückrufen",
+                        "Wann ruft man mich denn zurück",
+                        "Wann wird man mich denn zurückrufen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Zurückrufen is separable and takes the accusative: ruft man mich zurück.",
+                      "fr": "Zurückrufen est séparable et demande l’accusatif : ruft man mich zurück.",
+                      "de": "Zurückrufen ist trennbar und steht mit Akkusativ: ruft man mich zurück."
+                    }
+                  },
+                  "after": "? (man, zurückrufen)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "mitarbeiter",
+                  "before": "Spätestens am Donnerstag. Und bis dahin müssen Sie nichts bezahlen.",
+                  "translation": {
+                    "en": "On Thursday at the latest. And until then you don’t have to pay anything.",
+                    "fr": "Jeudi au plus tard. Et d’ici là, vous n’avez rien à payer."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "anruferin",
+                  "before": "Das beruhigt mich.",
+                  "translation": {
+                    "en": "That’s a relief. Can you confirm that for me in writing?",
+                    "fr": "Cela me rassure. Pouvez-vous me le confirmer par écrit ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-e5",
+                    "expressionId": "bestaetigen",
+                    "accepted": {
+                      "answers": [
+                        "Können Sie mir das schriftlich bestätigen",
+                        "Könnten Sie mir das schriftlich bestätigen",
+                        "Können Sie mir das bitte schriftlich bestätigen",
+                        "Könnten Sie mir das bitte schriftlich bestätigen",
+                        "Können Sie mir das auch schriftlich bestätigen",
+                        "Könnten Sie mir das auch schriftlich bestätigen",
+                        "Können Sie mir das bitte auch schriftlich bestätigen",
+                        "Könnten Sie mir das bitte auch schriftlich bestätigen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She wants the promise in writing: mir (dative) + das + schriftlich bestätigen.",
+                      "fr": "Elle veut l’engagement par écrit : mir (datif) + das + schriftlich bestätigen.",
+                      "de": "Sie möchte die Zusage schriftlich: mir (Dativ) + das + schriftlich bestätigen."
+                    }
+                  },
+                  "after": "? (können, mir das, bestätigen)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "mitarbeiter",
+                  "before": "Selbstverständlich, Sie bekommen gleich eine E-Mail.",
+                  "translation": {
+                    "en": "Of course, you’ll get an email in a moment.",
+                    "fr": "Bien entendu, vous allez recevoir un e-mail tout de suite."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "anruferin",
+                  "before": "Danke für Ihre Hilfe, Herr Keller. Auf Wiederhören!",
+                  "translation": {
+                    "en": "Thank you for your help, Mr Keller. Goodbye!",
+                    "fr": "Merci pour votre aide, monsieur Keller. Au revoir !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

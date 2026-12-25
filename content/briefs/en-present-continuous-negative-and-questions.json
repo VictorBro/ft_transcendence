@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 2,
+  "id": "en-present-continuous-negative-and-questions",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Present continuous: I'm not working, are you working?",
+  "objective": {
+    "en": "Say what isn't happening now and ask what is happening: I'm not listening. Are you working? What are you doing?",
+    "fr": "Dire ce qui n'est pas en train de se passer et demander ce qui se passe : I'm not listening. Are you working? What are you doing?",
+    "de": "Sagen, was gerade nicht passiert, und fragen, was gerade passiert: I'm not listening. Are you working? What are you doing?"
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:21:29.477Z",
+    "inputHashes": { "outline": "deae3a3719fd5b7d4a74b565e786c2b57f0df736ec5fb98da1da61135565b0b7" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers negatives, yes/no questions with short answers, and wh- questions in the present continuous. Leaves out the choice between present simple and present continuous, and future use.",
+    "fr": "Couvre la négation, les questions fermées avec réponses courtes et les questions avec mot interrogatif au present continuous. Exclut le choix entre present simple et present continuous et l'emploi au futur.",
+    "de": "Behandelt Verneinung, Ja/Nein-Fragen mit Kurzantworten und Fragen mit Fragewort im Present Continuous. Nicht behandelt werden die Wahl zwischen Present Simple und Present Continuous und der Gebrauch für die Zukunft."
+  },
+  "prerequisites": [
+    {
+      "en": "The present continuous in positive sentences: I'm working, she's sitting",
+      "fr": "Le present continuous à la forme affirmative : I'm working, she's sitting",
+      "de": "Das Present Continuous in Aussagesätzen: I'm working, she's sitting"
+    },
+    {
+      "en": "Be in negatives and questions: I'm not, isn't, are you?",
+      "fr": "Be à la forme négative et interrogative : I'm not, isn't, are you?",
+      "de": "Be in Verneinung und Frage: I'm not, isn't, are you?"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-negative",
+      "summary": {
+        "en": "Negative: am, is or are + not + -ing (I'm not listening, they aren't watching TV).",
+        "fr": "Négation : am, is ou are + not + -ing (I'm not listening, they aren't watching TV).",
+        "de": "Verneinung: am, is oder are + not + -ing (I'm not listening, they aren't watching TV)."
+      }
+    },
+    {
+      "id": "rule-yes-no",
+      "summary": {
+        "en": "Yes/no question: Am, Is or Are + subject + -ing (Are you working? Yes, I am.).",
+        "fr": "Question fermée : Am, Is ou Are + sujet + -ing (Are you working? Yes, I am.).",
+        "de": "Ja/Nein-Frage: Am, Is oder Are + Subjekt + -ing (Are you working? Yes, I am.)."
+      }
+    },
+    {
+      "id": "rule-wh",
+      "summary": {
+        "en": "Wh- question: question word + am, is or are + subject + -ing (What are you doing?).",
+        "fr": "Question avec mot interrogatif : mot interrogatif + am, is ou are + sujet + -ing (What are you doing?).",
+        "de": "Frage mit Fragewort: Fragewort + am, is oder are + Subjekt + -ing (What are you doing?)."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-negative",
+      "title": {
+        "en": "Negatives: I'm not listening",
+        "fr": "La négation : I'm not listening",
+        "de": "Verneinung: I'm not listening"
+      },
+      "ruleIds": ["rule-negative"],
+      "explanationPlan": {
+        "en": "Show that not goes after am, is or are and the verb keeps -ing. Give the short forms for each subject.",
+        "fr": "Montrer que not se place après am, is ou are et que le verbe garde -ing. Donner les formes courtes pour chaque sujet.",
+        "de": "Zeigen, dass not nach am, is oder are steht und das Verb -ing behält. Die Kurzformen für jedes Subjekt nennen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "I'm not listening.",
+          "translation": { "fr": "Je n'écoute pas.", "de": "Ich höre gerade nicht zu." }
+        },
+        {
+          "text": "She isn't working.",
+          "translation": {
+            "fr": "Elle ne travaille pas en ce moment.",
+            "de": "Sie arbeitet gerade nicht."
+          }
+        },
+        {
+          "text": "They aren't watching TV.",
+          "translation": {
+            "fr": "Ils ne regardent pas la télé en ce moment.",
+            "de": "Sie sehen gerade nicht fern."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Don't put don't or doesn't before the -ing form: they aren't watching, not they don't watching.",
+          "fr": "Ne mets pas don't ou doesn't devant la forme en -ing : they aren't watching, et non they don't watching.",
+          "de": "Setz nicht don't oder doesn't vor die -ing-Form: they aren't watching, nicht they don't watching."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-neg-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-negative"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-neg-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-negative"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-neg-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-negative"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-yes-no",
+      "title": {
+        "en": "Yes/no questions: Are you working?",
+        "fr": "Les questions fermées : Are you working?",
+        "de": "Ja/Nein-Fragen: Are you working?"
+      },
+      "ruleIds": ["rule-yes-no"],
+      "explanationPlan": {
+        "en": "Show how am, is or are moves in front of the subject. Add the short answers Yes, I am and No, I'm not.",
+        "fr": "Montrer comment am, is ou are passe devant le sujet. Ajouter les réponses courtes Yes, I am et No, I'm not.",
+        "de": "Zeigen, wie am, is oder are vor das Subjekt rückt. Die Kurzantworten Yes, I am und No, I'm not ergänzen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Are you working?",
+          "translation": { "fr": "Tu travailles en ce moment ?", "de": "Arbeitest du gerade?" }
+        },
+        {
+          "text": "Is she sleeping?",
+          "translation": { "fr": "Est-ce qu'elle dort ?", "de": "Schläft sie gerade?" }
+        },
+        {
+          "text": "Am I sitting on your coat?",
+          "translation": {
+            "fr": "Est-ce que je suis assis sur ton manteau ?",
+            "de": "Sitze ich auf deinem Mantel?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Don't use do or does: Are you working?, not Do you working?",
+          "fr": "N'utilise pas do ou does : Are you working?, et non Do you working?",
+          "de": "Verwende nicht do oder does: Are you working?, nicht Do you working?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-yn-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-yes-no"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-yn-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-yes-no"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-yn-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-yes-no"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-wh",
+      "title": {
+        "en": "Wh- questions: What are you doing?",
+        "fr": "Les questions avec what, where, why : What are you doing?",
+        "de": "Fragen mit Fragewort: What are you doing?"
+      },
+      "ruleIds": ["rule-wh"],
+      "explanationPlan": {
+        "en": "Put the question word first, then am, is or are, then the subject and the -ing form. Mention the short forms what's and where's.",
+        "fr": "Placer le mot interrogatif en premier, puis am, is ou are, puis le sujet et la forme en -ing. Mentionner les formes courtes what's et where's.",
+        "de": "Zuerst das Fragewort, dann am, is oder are, dann Subjekt und -ing-Form. Die Kurzformen what's und where's erwähnen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "What are you doing?",
+          "translation": { "fr": "Qu'est-ce que tu fais ?", "de": "Was machst du gerade?" }
+        },
+        {
+          "text": "Where is he going?",
+          "translation": { "fr": "Où est-ce qu'il va ?", "de": "Wohin geht er?" }
+        },
+        {
+          "text": "Why are you wearing a coat?",
+          "translation": {
+            "fr": "Pourquoi est-ce que tu portes un manteau ?",
+            "de": "Warum trägst du einen Mantel?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Keep am, is or are before the subject: What are you doing?, not What you are doing?",
+          "fr": "Garde am, is ou are devant le sujet : What are you doing?, et non What you are doing?",
+          "de": "Lass am, is oder are vor dem Subjekt: What are you doing?, nicht What you are doing?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-wh-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-wh"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-wh-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-wh"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-wh-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-wh"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-negative",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-negative"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-yes-no", "rule-wh"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-questions",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-yes-no", "rule-wh"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

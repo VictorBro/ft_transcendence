@@ -1,0 +1,1218 @@
+{
+  "schemaVersion": 2,
+  "id": "en-checking-you-understand",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Checking you understand",
+  "objective": {
+    "en": "Show that you are following, check what you heard and make sure you have understood correctly.",
+    "fr": "Montrer que tu suis, vérifier ce que tu as entendu et t’assurer que tu as bien compris.",
+    "de": "Zeigen, dass du folgst, nachfragen, was du gehört hast, und sicherstellen, dass du richtig verstanden hast."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:46:45.046Z",
+    "inputHashes": {
+      "outline": "b50ffa7e32017fc50ad382e5b8f1c0f82aa185c0cd5dd6ad485e49af2c6585eb",
+      "brief": "4882561f7096df987ee039f732219ec4f944fcb6473960856696be175a0c494e"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["explain", "confirm", "beginner", "certificate"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["i-see", "did-you-say", "so-you-mean", "is-that-right", "thats-right"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "receptionist",
+                  "text": "Hello. Your English class is on Tuesday evening.",
+                  "translation": {
+                    "fr": "Bonjour. Votre cours d’anglais est le mardi soir.",
+                    "de": "Guten Tag. Ihr Englischkurs ist am Dienstagabend."
+                  },
+                  "note": {
+                    "en": "The receptionist gives the day of the class.",
+                    "fr": "Le réceptionniste donne le jour du cours.",
+                    "de": "Der Rezeptionist nennt den Kurstag."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "student",
+                  "text": "Sorry, did you say Tuesday?",
+                  "translation": {
+                    "fr": "Pardon, vous avez dit mardi ?",
+                    "de": "Entschuldigung, haben Sie Dienstag gesagt?"
+                  },
+                  "note": {
+                    "en": "She repeats the word she wants to check.",
+                    "fr": "Elle répète le mot qu’elle veut vérifier.",
+                    "de": "Sie wiederholt das Wort, das sie überprüfen möchte."
+                  },
+                  "expressionIds": ["did-you-say"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "receptionist",
+                  "text": "Yes, Tuesday at six. It’s a class for beginners.",
+                  "translation": {
+                    "fr": "Oui, mardi à six heures. C’est un cours pour débutants.",
+                    "de": "Ja, Dienstag um sechs. Es ist ein Kurs für Anfänger."
+                  },
+                  "note": {
+                    "en": "He says the day again and adds the time.",
+                    "fr": "Il répète le jour et ajoute l’heure.",
+                    "de": "Er wiederholt den Tag und nennt noch die Uhrzeit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "student",
+                  "text": "Right, I see. And where is it?",
+                  "translation": {
+                    "fr": "D’accord, je vois. Et c’est où ?",
+                    "de": "Gut, ich verstehe. Und wo ist er?"
+                  },
+                  "note": {
+                    "en": "Right, I see shows that she is following. Then she asks her next question.",
+                    "fr": "Right, I see montre qu’elle suit. Ensuite, elle pose une autre question.",
+                    "de": "Right, I see zeigt, dass sie folgt. Dann stellt sie die nächste Frage."
+                  },
+                  "expressionIds": ["i-see"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "receptionist",
+                  "text": "In room twelve. First you pay here, and then you get your student card.",
+                  "translation": {
+                    "fr": "Dans la salle douze. D’abord, vous payez ici, et ensuite vous recevez votre carte d’étudiante.",
+                    "de": "In Raum zwölf. Zuerst bezahlen Sie hier und dann bekommen Sie Ihren Kursausweis."
+                  },
+                  "note": {
+                    "en": "First and then put the steps in order.",
+                    "fr": "First et then donnent l’ordre des étapes.",
+                    "de": "First und then geben die Reihenfolge an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "student",
+                  "text": "So you mean I need to pay now?",
+                  "translation": {
+                    "fr": "Donc, vous voulez dire que je dois payer maintenant ?",
+                    "de": "Sie meinen also, dass ich jetzt bezahlen muss?"
+                  },
+                  "note": {
+                    "en": "She says the idea in her own words to check the meaning.",
+                    "fr": "Elle redit l’idée avec ses propres mots pour vérifier le sens.",
+                    "de": "Sie sagt es mit eigenen Worten, um die Bedeutung zu klären."
+                  },
+                  "expressionIds": ["so-you-mean"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "receptionist",
+                  "text": "That’s right. You can pay by card.",
+                  "translation": {
+                    "fr": "C’est exact. Vous pouvez payer par carte.",
+                    "de": "Das ist richtig. Sie können mit Karte bezahlen."
+                  },
+                  "note": {
+                    "en": "That’s right tells her that she has understood.",
+                    "fr": "That’s right lui dit qu’elle a bien compris.",
+                    "de": "That’s right sagt ihr, dass sie richtig verstanden hat."
+                  },
+                  "expressionIds": ["thats-right"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "student",
+                  "text": "OK. And I get a certificate at the end. Is that right?",
+                  "translation": {
+                    "fr": "D’accord. Et je reçois un certificat à la fin. C’est bien ça ?",
+                    "de": "Okay. Und am Ende bekomme ich ein Zertifikat. Stimmt das?"
+                  },
+                  "note": {
+                    "en": "First the information, then the question Is that right?",
+                    "fr": "D’abord l’information, puis la question Is that right?",
+                    "de": "Zuerst die Information, dann die Frage Is that right?"
+                  },
+                  "expressionIds": ["is-that-right"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "receptionist",
+                  "text": "Yes, after the last class. I’ll confirm everything by email.",
+                  "translation": {
+                    "fr": "Oui, après le dernier cours. Je vous confirmerai tout par e-mail.",
+                    "de": "Ja, nach der letzten Stunde. Ich bestätige Ihnen alles per E-Mail."
+                  },
+                  "note": {
+                    "en": "I’ll confirm is a promise: she will get the details in writing.",
+                    "fr": "I’ll confirm est une promesse : elle recevra les détails par écrit.",
+                    "de": "I’ll confirm ist ein Versprechen: Sie bekommt die Angaben schriftlich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "student",
+                  "text": "Great. Thanks for your help!",
+                  "translation": {
+                    "fr": "Super. Merci pour votre aide !",
+                    "de": "Super. Danke für Ihre Hilfe!"
+                  },
+                  "note": {
+                    "en": "Everything is clear, so she thanks him.",
+                    "fr": "Tout est clair, alors elle le remercie.",
+                    "de": "Alles ist klar, deshalb bedankt sie sich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "i-see",
+                  "answerExplanation": {
+                    "en": "I see shows that you are following.",
+                    "fr": "I see montre que tu suis.",
+                    "de": "I see zeigt, dass du folgst."
+                  }
+                },
+                {
+                  "id": "did-you-say",
+                  "answerExplanation": {
+                    "en": "Did you say checks a word you heard.",
+                    "fr": "Did you say vérifie un mot entendu.",
+                    "de": "Did you say überprüft ein gehörtes Wort."
+                  }
+                },
+                {
+                  "id": "so-you-mean",
+                  "answerExplanation": {
+                    "en": "So you mean checks the meaning.",
+                    "fr": "So you mean vérifie le sens.",
+                    "de": "So you mean klärt die Bedeutung."
+                  }
+                },
+                {
+                  "id": "is-that-right",
+                  "answerExplanation": {
+                    "en": "This is the question: is comes before that.",
+                    "fr": "C’est la question : is vient avant that.",
+                    "de": "Das ist die Frage: is steht vor that."
+                  }
+                },
+                {
+                  "id": "thats-right",
+                  "answerExplanation": {
+                    "en": "This is the answer: that comes before is (’s).",
+                    "fr": "C’est la réponse : that vient avant is (’s).",
+                    "de": "Das ist die Antwort: that steht vor is (’s)."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "explain",
+                  "answerExplanation": {
+                    "en": "You explain something to make it clear.",
+                    "fr": "On explique quelque chose pour le rendre clair.",
+                    "de": "Man erklärt etwas, damit es klar wird."
+                  }
+                },
+                {
+                  "id": "confirm",
+                  "answerExplanation": {
+                    "en": "You confirm something when you say it is correct.",
+                    "fr": "On confirme quelque chose quand on dit que c’est exact.",
+                    "de": "Man bestätigt etwas, wenn man sagt, dass es richtig ist."
+                  }
+                },
+                {
+                  "id": "beginner",
+                  "answerExplanation": {
+                    "en": "Beginner comes from the verb begin.",
+                    "fr": "Beginner vient du verbe begin (commencer).",
+                    "de": "Beginner kommt vom Verb begin (anfangen)."
+                  }
+                },
+                {
+                  "id": "certificate",
+                  "answerExplanation": {
+                    "en": "A certificate is an official paper.",
+                    "fr": "Un certificat est un document officiel.",
+                    "de": "Ein Zertifikat ist ein offizielles Dokument."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "did-you-say",
+              "context": { "roleId": "receptionist", "text": "The class starts at seven thirty." },
+              "roleId": "student",
+              "before": "Sorry,",
+              "after": "seven thirty?",
+              "choiceExpressionIds": ["i-see", "did-you-say", "is-that-right", "thats-right"],
+              "answerExplanation": {
+                "en": "She checks the time she heard: did you say + the time.",
+                "fr": "Elle vérifie l’heure entendue : did you say + l’heure.",
+                "de": "Sie überprüft die gehörte Uhrzeit: did you say + Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "i-see",
+              "context": {
+                "roleId": "receptionist",
+                "text": "The teacher is ill, so there’s no class today."
+              },
+              "roleId": "student",
+              "before": "Right,",
+              "after": "Thank you for telling me.",
+              "choiceExpressionIds": ["so-you-mean", "is-that-right", "i-see", "did-you-say"],
+              "answerExplanation": {
+                "en": "She has understood the news: Right, I see.",
+                "fr": "Elle a compris la nouvelle : Right, I see.",
+                "de": "Sie hat die Nachricht verstanden: Right, I see."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "so-you-mean",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Please leave your phone here before the test."
+              },
+              "roleId": "student",
+              "before": "",
+              "after": "that I can’t use it in the test?",
+              "choiceExpressionIds": ["so-you-mean", "thats-right", "i-see", "is-that-right"],
+              "answerExplanation": {
+                "en": "She checks the meaning in her own words. The sentence continues after the gap, so it needs So you mean.",
+                "fr": "Elle vérifie le sens avec ses propres mots. La phrase continue après le trou : il faut So you mean.",
+                "de": "Sie klärt die Bedeutung mit eigenen Worten. Der Satz geht nach der Lücke weiter, also passt So you mean."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "is-that-right",
+              "context": { "roleId": "receptionist", "text": "Hello. Can I help you?" },
+              "roleId": "student",
+              "before": "My class is in room nine.",
+              "after": "Or is it room ten?",
+              "choiceExpressionIds": ["did-you-say", "i-see", "so-you-mean", "is-that-right"],
+              "answerExplanation": {
+                "en": "She is not sure about the room, so she asks: Is that right?",
+                "fr": "Elle n’est pas sûre de la salle, alors elle demande : Is that right?",
+                "de": "Sie ist sich beim Raum nicht sicher und fragt deshalb: Is that right?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "thats-right",
+              "context": { "roleId": "student", "text": "So the lesson is at six?" },
+              "roleId": "receptionist",
+              "before": "Yes,",
+              "after": "Please come at ten to six.",
+              "choiceExpressionIds": ["is-that-right", "thats-right", "did-you-say", "i-see"],
+              "answerExplanation": {
+                "en": "She has understood the time, and he confirms it: Yes, that’s right.",
+                "fr": "Elle a bien compris l’heure et il la confirme : Yes, that’s right.",
+                "de": "Sie hat die Uhrzeit richtig verstanden und er bestätigt sie: Yes, that’s right."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "i-see",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh" },
+                { "tokenId": "t2", "text": "right," },
+                { "tokenId": "t3", "text": "I" },
+                { "tokenId": "t4", "text": "see" },
+                { "tokenId": "t5", "text": "now." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Oh right comes first, then I see. Now goes at the end.",
+                "fr": "Oh right vient d’abord, puis I see. Now se place à la fin.",
+                "de": "Zuerst Oh right, dann I see. Now steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "did-you-say",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry," },
+                { "tokenId": "t2", "text": "did" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "say" },
+                { "tokenId": "t5", "text": "Monday" },
+                { "tokenId": "t6", "text": "morning?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Question order: did + you + say, then the words you are checking.",
+                "fr": "Ordre de la question : did + you + say, puis les mots que tu vérifies.",
+                "de": "Wortstellung der Frage: did + you + say, dann die Wörter, die du überprüfst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "so-you-mean",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "So" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "mean" },
+                { "tokenId": "t4", "text": "it’s" },
+                { "tokenId": "t5", "text": "too" },
+                { "tokenId": "t6", "text": "late" },
+                { "tokenId": "t7", "text": "now?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "So you mean comes first, then a full sentence: it’s too late now.",
+                "fr": "So you mean vient d’abord, puis une phrase complète : it’s too late now.",
+                "de": "Zuerst So you mean, dann ein ganzer Satz: it’s too late now."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "is-that-right",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The test" },
+                { "tokenId": "t2", "text": "is" },
+                { "tokenId": "t3", "text": "on Friday." },
+                { "tokenId": "t4", "text": "Is" },
+                { "tokenId": "t5", "text": "that" },
+                { "tokenId": "t6", "text": "right?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First say what you understood, then ask Is that right?",
+                "fr": "Dis d’abord ce que tu as compris, puis demande Is that right?",
+                "de": "Sag zuerst, was du verstanden hast, und frag dann Is that right?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "thats-right",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes," },
+                { "tokenId": "t2", "text": "that’s" },
+                { "tokenId": "t3", "text": "right," },
+                { "tokenId": "t4", "text": "it’s" },
+                { "tokenId": "t5", "text": "in" },
+                { "tokenId": "t6", "text": "room four." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Confirm first with Yes, that’s right, then repeat the information.",
+                "fr": "Confirme d’abord avec Yes, that’s right, puis répète l’information.",
+                "de": "Bestätige zuerst mit Yes, that’s right und wiederhole dann die Information."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "i-see",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Room five is upstairs, next to the library."
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "Sorry, did you say Thursday?" },
+                { "optionId": "o2", "text": "Right, I see. Thank you." },
+                { "optionId": "o3", "text": "So you mean it’s free?" },
+                { "optionId": "o4", "text": "Yes, I’m a beginner." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He tells her where the room is. She shows that she has understood.",
+                "fr": "Il lui dit où est la salle. Elle montre qu’elle a compris.",
+                "de": "Er sagt ihr, wo der Raum ist. Sie zeigt, dass sie verstanden hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "did-you-say",
+              "context": { "roleId": "receptionist", "text": "Your first class is on Thursday." },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "Sorry, did you say room two?" },
+                { "optionId": "o2", "text": "So you mean it’s upstairs?" },
+                { "optionId": "o3", "text": "Yes, that’s my teacher." },
+                { "optionId": "o4", "text": "Sorry, did you say Thursday?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He talks about a day, so she checks the day.",
+                "fr": "Il parle d’un jour, alors elle vérifie le jour.",
+                "de": "Er spricht von einem Tag, also überprüft sie den Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "so-you-mean",
+              "context": {
+                "roleId": "receptionist",
+                "text": "The course is free for new students."
+              },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "So you mean I don’t need to pay?" },
+                { "optionId": "o2", "text": "So you mean the course is full?" },
+                { "optionId": "o3", "text": "Sorry, did you say Sunday?" },
+                { "optionId": "o4", "text": "Right, it’s on the left." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Free means that you don’t pay. She checks this in her own words.",
+                "fr": "Free veut dire ici gratuit. Elle le vérifie avec ses propres mots.",
+                "de": "Free heißt hier kostenlos. Sie fragt mit eigenen Worten nach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "is-that-right",
+              "context": { "roleId": "receptionist", "text": "Do you know where your class is?" },
+              "roleId": "student",
+              "options": [
+                { "optionId": "o1", "text": "I think it’s at six o’clock. Is that right?" },
+                { "optionId": "o2", "text": "Yes, I see. It’s on Monday." },
+                { "optionId": "o3", "text": "I think it’s in room six. Is that right?" },
+                { "optionId": "o4", "text": "Sorry, did you say your name?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Where asks for a place: she names the room and checks it.",
+                "fr": "Where demande un lieu : elle nomme la salle et vérifie.",
+                "de": "Where fragt nach einem Ort: Sie nennt den Raum und fragt nach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "thats-right",
+              "context": {
+                "roleId": "student",
+                "text": "So I need to bring a photo. Is that right?"
+              },
+              "roleId": "receptionist",
+              "options": [
+                { "optionId": "o1", "text": "No, it starts at nine." },
+                { "optionId": "o2", "text": "That’s right. Just one photo, please." },
+                { "optionId": "o3", "text": "Sorry, did you say Monday?" },
+                { "optionId": "o4", "text": "Yes, I’m from Spain." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She checks the photo, and he confirms it.",
+                "fr": "Elle vérifie pour la photo et il confirme.",
+                "de": "Sie fragt wegen des Fotos nach und er bestätigt es."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-explain",
+              "wordId": "explain",
+              "prompt": { "fr": "expliquer (une règle)", "de": "erklären (eine Regel)" },
+              "accepted": { "answers": ["explain", "to explain"] },
+              "answerExplanation": {
+                "en": "Explain: to make something clear.",
+                "fr": "Explain : rendre quelque chose clair.",
+                "de": "Explain: etwas verständlich machen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-confirm",
+              "wordId": "confirm",
+              "prompt": { "fr": "confirmer (un rendez-vous)", "de": "bestätigen (einen Termin)" },
+              "accepted": { "answers": ["confirm", "to confirm"] },
+              "answerExplanation": {
+                "en": "Confirm: to say that something is correct or certain.",
+                "fr": "Confirm : dire que quelque chose est exact ou certain.",
+                "de": "Confirm: sagen, dass etwas richtig oder sicher ist."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beginner",
+              "wordId": "beginner",
+              "prompt": {
+                "fr": "débutant (dans un cours de langue)",
+                "de": "Anfänger (im Sprachkurs)"
+              },
+              "accepted": { "answers": ["beginner", "a beginner"] },
+              "answerExplanation": {
+                "en": "Beginner, with a double n, comes from begin.",
+                "fr": "Beginner, avec deux n, vient de begin.",
+                "de": "Beginner, mit zwei n in der Mitte, kommt von begin."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-certificate",
+              "wordId": "certificate",
+              "prompt": { "fr": "certificat", "de": "Zertifikat" },
+              "accepted": { "answers": ["certificate", "a certificate"] },
+              "answerExplanation": {
+                "en": "Certificate starts with c and ends in -ate.",
+                "fr": "Certificate se termine par -ate en anglais.",
+                "de": "Certificate schreibt man mit c am Anfang und -ate am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "did-you-say",
+              "context": { "roleId": "receptionist", "text": "Your test is on Wednesday at ten." },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry, did" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "say" },
+                { "tokenId": "t4", "text": "Wednesday?" },
+                { "tokenId": "t5", "text": "said" },
+                { "tokenId": "t6", "text": "says" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After did, the verb stays in its base form: say, not said or says.",
+                "fr": "Après did, le verbe reste à la forme de base : say, pas said ni says.",
+                "de": "Nach did steht das Verb in der Grundform: say, nicht said oder says."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "so-you-mean",
+              "context": {
+                "roleId": "receptionist",
+                "text": "There are no more places in this class."
+              },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "So you" },
+                { "tokenId": "t2", "text": "mean" },
+                { "tokenId": "t3", "text": "it’s" },
+                { "tokenId": "t4", "text": "full?" },
+                { "tokenId": "t5", "text": "means" },
+                { "tokenId": "t6", "text": "it" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "You mean has no -s, and full needs the verb be: it’s full.",
+                "fr": "You mean ne prend pas de -s, et full a besoin du verbe be : it’s full.",
+                "de": "You mean hat kein -s, und full braucht das Verb be: it’s full."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "is-that-right",
+              "context": { "roleId": "receptionist", "text": "Do you know when your class is?" },
+              "roleId": "student",
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s on Monday. Is" },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "right?" },
+                { "tokenId": "t4", "text": "does" },
+                { "tokenId": "t5", "text": "are" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "The question is Is that right? It already has the verb is, so does and are do not fit.",
+                "fr": "La question est Is that right? Elle a déjà le verbe is : does et are ne conviennent pas.",
+                "de": "Die Frage heißt Is that right? Sie hat schon das Verb is, deshalb passen does und are nicht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "thats-right",
+              "context": { "roleId": "student", "text": "So I pay at the end of the month?" },
+              "roleId": "receptionist",
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes, that’s" },
+                { "tokenId": "t2", "text": "right, you" },
+                { "tokenId": "t3", "text": "pay then." },
+                { "tokenId": "t5", "text": "pays" },
+                { "tokenId": "t6", "text": "paying" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "That’s right confirms it. After you, the present simple is pay.",
+                "fr": "That’s right confirme. Après you, le présent simple est pay.",
+                "de": "That’s right bestätigt es. Nach you heißt es im Präsens pay."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "receptionist",
+                  "before": "Good morning. Your English course starts on the thirtieth of June.",
+                  "translation": {
+                    "fr": "Bonjour. Votre cours d’anglais commence le trente juin.",
+                    "de": "Guten Morgen. Ihr Englischkurs beginnt am dreißigsten Juni."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "student",
+                  "before": "Sorry,",
+                  "translation": {
+                    "fr": "Pardon, vous avez dit le treize ?",
+                    "de": "Entschuldigung, haben Sie den Dreizehnten gesagt?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "did-you-say",
+                    "accepted": { "answers": ["did you say"] },
+                    "answerExplanation": {
+                      "en": "She checks the date she heard: did you say + the date.",
+                      "fr": "Elle vérifie la date entendue : did you say + la date.",
+                      "de": "Sie überprüft das gehörte Datum: did you say + Datum."
+                    }
+                  },
+                  "after": "the thirteenth? (did, say)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "receptionist",
+                  "before": "No, the thirtieth. The class is for beginners.",
+                  "translation": {
+                    "fr": "Non, le trente. Le cours est pour les débutants.",
+                    "de": "Nein, den Dreißigsten. Der Kurs ist für Anfänger."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "student",
+                  "before": "Right,",
+                  "translation": {
+                    "fr": "D’accord, je vois. Et c’est dans quelle salle ?",
+                    "de": "Gut, ich verstehe. Und in welchem Raum ist er?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "i-see",
+                    "accepted": { "answers": ["I see"] },
+                    "answerExplanation": {
+                      "en": "She shows that she is following: Right, I see.",
+                      "fr": "Elle montre qu’elle suit : Right, I see.",
+                      "de": "Sie zeigt, dass sie folgt: Right, I see."
+                    }
+                  },
+                  "after": ". And which room is it in? (see)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "receptionist",
+                  "before": "Room three. Please bring your passport on the first day.",
+                  "translation": {
+                    "fr": "Salle trois. Apportez votre passeport le premier jour, s’il vous plaît.",
+                    "de": "In Raum drei. Bitte bringen Sie am ersten Tag Ihren Pass mit."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "student",
+                  "before": "",
+                  "translation": {
+                    "fr": "Donc, vous voulez dire que je ne peux pas utiliser ma carte d’étudiante ?",
+                    "de": "Sie meinen also, dass ich meinen Kursausweis nicht benutzen kann?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "so-you-mean",
+                    "accepted": {
+                      "answers": [
+                        "So you mean",
+                        "So you mean that",
+                        "So, you mean",
+                        "So, you mean that",
+                        "So do you mean",
+                        "So do you mean that",
+                        "So, do you mean",
+                        "So, do you mean that"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She checks the meaning in her own words: So you mean …?",
+                      "fr": "Elle vérifie le sens avec ses propres mots : So you mean …?",
+                      "de": "Sie klärt die Bedeutung mit eigenen Worten: So you mean …?"
+                    }
+                  },
+                  "after": "I can’t use my student card? (so, mean)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "receptionist",
+                  "before": "",
+                  "translation": {
+                    "fr": "C’est exact. Il nous faut votre passeport.",
+                    "de": "Das ist richtig. Wir brauchen Ihren Pass."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "thats-right",
+                    "accepted": { "answers": ["That’s right", "That is right"] },
+                    "answerExplanation": {
+                      "en": "She has understood correctly, so he says That’s right.",
+                      "fr": "Elle a bien compris, alors il dit That’s right.",
+                      "de": "Sie hat richtig verstanden, deshalb sagt er That’s right."
+                    }
+                  },
+                  "after": ". We need your passport. (that, right)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "student",
+                  "before": "OK. And the course is four weeks long.",
+                  "translation": {
+                    "fr": "D’accord. Et le cours dure quatre semaines. C’est bien ça ?",
+                    "de": "Okay. Und der Kurs dauert vier Wochen. Stimmt das?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "is-that-right",
+                    "accepted": { "answers": ["Is that right"] },
+                    "answerExplanation": {
+                      "en": "She says what she understood, then asks: Is that right?",
+                      "fr": "Elle dit ce qu’elle a compris, puis demande : Is that right?",
+                      "de": "Sie sagt, was sie verstanden hat, und fragt dann: Is that right?"
+                    }
+                  },
+                  "after": "? (is, that, right)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "receptionist",
+                  "before": "Yes, four weeks. You get your certificate on the last day.",
+                  "translation": {
+                    "fr": "Oui, quatre semaines. Vous recevez votre certificat le dernier jour.",
+                    "de": "Ja, vier Wochen. Ihr Zertifikat bekommen Sie am letzten Tag."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "student",
+                  "before": "Great. Thank you very much!",
+                  "translation": { "fr": "Super. Merci beaucoup !", "de": "Super. Vielen Dank!" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

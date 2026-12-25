@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-making-a-formal-apology",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Au nom de toute l’entreprise : présenter des excuses officielles",
+  "objective": {
+    "en": "Apologise on behalf of a company, accept responsibility for a mistake and offer the customer compensation.",
+    "fr": "Présenter des excuses au nom d’une entreprise, assumer une erreur et proposer une réparation au client.",
+    "de": "Sich im Namen eines Unternehmens entschuldigen, die Verantwortung für einen Fehler übernehmen und eine Entschädigung anbieten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:19:53.673Z",
+    "inputHashes": { "outline": "2a2968959cecd11406714b509a0de0b0584a381a3c11d81ac32a42ad03272bf7" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A customer service manager phones a customer whose order is very late and apologises on behalf of the company.",
+    "fr": "La responsable du service clients appelle un client dont la commande a beaucoup de retard et s’excuse au nom de l’entreprise.",
+    "de": "Die Leiterin des Kundenservice ruft einen Kunden an, dessen Bestellung stark verspätet ist, und entschuldigt sich im Namen des Unternehmens."
+  },
+  "coverageNotes": {
+    "en": "Apologising for a company (Nous vous prions de bien vouloir nous excuser, Nous regrettons vivement), accepting blame (Ce retard nous est imputable, Nous assumons l’entière responsabilité de), making amends (En dédommagement, Nous nous engageons à).",
+    "fr": "S’excuser au nom d’une entreprise (Nous vous prions de bien vouloir nous excuser, Nous regrettons vivement), assumer (Ce retard nous est imputable, Nous assumons l’entière responsabilité de), réparer (En dédommagement, Nous nous engageons à).",
+    "de": "Sich für ein Unternehmen entschuldigen (Nous vous prions de bien vouloir nous excuser, Nous regrettons vivement), Verantwortung übernehmen (Ce retard nous est imputable, Nous assumons l’entière responsabilité de), Wiedergutmachung anbieten (En dédommagement, Nous nous engageons à)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "responsable",
+      "label": "la responsable du service clients",
+      "translation": {
+        "en": "the customer service manager",
+        "de": "die Leiterin des Kundenservice"
+      }
+    },
+    {
+      "id": "client",
+      "label": "le client",
+      "translation": { "en": "the customer", "de": "der Kunde" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "nous-vous-prions",
+      "text": "Nous vous prions de bien vouloir nous excuser",
+      "openEnd": true,
+      "translations": {
+        "en": ["We kindly ask you to excuse us", "Please accept our apologies"],
+        "de": ["Wir bitten Sie höflich, uns zu entschuldigen", "Wir bitten Sie um Entschuldigung"]
+      },
+      "explanation": {
+        "en": "A very formal apology (vous), spoken or written. Add pour + noun to name the fault.",
+        "fr": "Des excuses très formelles (vous), à l’oral ou à l’écrit. Ajoute pour + nom pour nommer la faute.",
+        "de": "Eine sehr förmliche Entschuldigung (vous), mündlich oder schriftlich. Mit pour + Nomen nennst du den Fehler."
+      },
+      "example": {
+        "text": "Nous vous prions de bien vouloir nous excuser pour cette erreur de facturation.",
+        "translation": {
+          "en": "We kindly ask you to excuse us for this billing error.",
+          "de": "Wir bitten Sie höflich, diesen Abrechnungsfehler zu entschuldigen."
+        }
+      }
+    },
+    {
+      "id": "nous-est-imputable",
+      "text": "Ce retard nous est imputable",
+      "openEnd": false,
+      "translations": {
+        "en": ["This delay is attributable to us", "We are to blame for this delay"],
+        "de": [
+          "Diese Verspätung ist uns zuzuschreiben",
+          "Diese Verspätung haben wir zu verantworten"
+        ]
+      },
+      "explanation": {
+        "en": "Formally admits that the fault is yours. The structure is être imputable à quelqu’un, so nous stands before est.",
+        "fr": "Reconnaît formellement que la faute vient de vous. La structure est être imputable à quelqu’un : nous se place donc devant est.",
+        "de": "Gibt förmlich zu, dass der Fehler bei euch liegt. Die Struktur ist être imputable à quelqu’un, daher steht nous vor est."
+      },
+      "example": {
+        "text": "Ce retard nous est imputable et nous ne cherchons pas à le justifier.",
+        "translation": {
+          "en": "This delay is attributable to us and we are not trying to justify it.",
+          "de": "Diese Verspätung ist uns zuzuschreiben, und wir versuchen nicht, sie zu rechtfertigen."
+        }
+      }
+    },
+    {
+      "id": "en-dedommagement",
+      "text": "En dédommagement",
+      "openEnd": true,
+      "translations": {
+        "en": ["By way of compensation", "As compensation"],
+        "de": ["Als Entschädigung", "Zur Entschädigung"]
+      },
+      "explanation": {
+        "en": "Introduces what you offer to make up for the harm: a refund, a discount, a gift.",
+        "fr": "Introduit ce que tu proposes pour réparer le tort : un remboursement, une remise, un cadeau.",
+        "de": "Leitet ein, was du zur Wiedergutmachung anbietest: eine Erstattung, einen Rabatt, ein Geschenk."
+      },
+      "example": {
+        "text": "En dédommagement, nous vous offrons les frais de port.",
+        "translation": {
+          "en": "By way of compensation, we are waiving the postage costs.",
+          "de": "Als Entschädigung erlassen wir Ihnen die Versandkosten."
+        }
+      }
+    },
+    {
+      "id": "nous-assumons",
+      "text": "Nous assumons l’entière responsabilité de",
+      "openEnd": true,
+      "translations": {
+        "en": ["We take full responsibility for"],
+        "de": ["Wir übernehmen die volle Verantwortung für"]
+      },
+      "explanation": {
+        "en": "Accepts the blame without looking for excuses. Formal; followed by de + noun.",
+        "fr": "Accepte la faute sans chercher d’excuses. Formel ; suivi de de + nom.",
+        "de": "Übernimmt die Schuld, ohne Ausreden zu suchen. Förmlich; danach steht de + Nomen."
+      },
+      "example": {
+        "text": "Nous assumons l’entière responsabilité de cette défaillance.",
+        "translation": {
+          "en": "We take full responsibility for this failure.",
+          "de": "Wir übernehmen die volle Verantwortung für diesen Ausfall."
+        }
+      }
+    },
+    {
+      "id": "nous-regrettons",
+      "text": "Nous regrettons vivement",
+      "openEnd": true,
+      "translations": {
+        "en": ["We deeply regret"],
+        "de": ["Wir bedauern zutiefst", "Wir bedauern sehr"]
+      },
+      "explanation": {
+        "en": "Expresses strong, formal regret. Followed by a noun, de + infinitive, or que + subjunctive.",
+        "fr": "Exprime un regret fort et formel. Suivi d’un nom, de de + infinitif ou de que + subjonctif.",
+        "de": "Drückt starkes, förmliches Bedauern aus. Danach steht ein Nomen, de + Infinitiv oder que + Subjonctif."
+      },
+      "example": {
+        "text": "Nous regrettons vivement la gêne occasionnée.",
+        "translation": {
+          "en": "We deeply regret the inconvenience caused.",
+          "de": "Wir bedauern die entstandenen Unannehmlichkeiten zutiefst."
+        }
+      }
+    },
+    {
+      "id": "nous-nous-engageons",
+      "text": "Nous nous engageons à",
+      "openEnd": true,
+      "translations": {
+        "en": ["We undertake to", "We commit to"],
+        "de": ["Wir verpflichten uns dazu", "Wir sichern zu"]
+      },
+      "explanation": {
+        "en": "A firm, formal promise in the company’s name: s’engager à + infinitive.",
+        "fr": "Une promesse ferme et formelle au nom de l’entreprise : s’engager à + infinitif.",
+        "de": "Ein festes, förmliches Versprechen im Namen des Unternehmens: s’engager à + Infinitiv."
+      },
+      "example": {
+        "text": "Nous nous engageons à vous rembourser sous huit jours.",
+        "translation": {
+          "en": "We undertake to refund you within a week.",
+          "de": "Wir verpflichten uns, Ihnen das Geld innerhalb einer Woche zu erstatten."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "desagrement",
+      "term": "désagrément",
+      "teachingForm": "un désagrément",
+      "translations": { "en": ["inconvenience"], "de": ["Unannehmlichkeit"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: an annoyance caused to someone. Often plural in formal apologies.",
+        "fr": "Nom masculin : une gêne causée à quelqu’un. Souvent au pluriel dans les excuses formelles.",
+        "de": "Maskulines Nomen: eine Störung, die man jemandem verursacht. In förmlichen Entschuldigungen oft im Plural."
+      },
+      "example": {
+        "text": "Ces travaux ont causé de nombreux désagréments aux clients.",
+        "translation": {
+          "en": "This building work caused customers a lot of inconvenience.",
+          "de": "Diese Bauarbeiten haben den Kunden viele Unannehmlichkeiten bereitet."
+        }
+      }
+    },
+    {
+      "id": "prejudice",
+      "term": "préjudice",
+      "teachingForm": "un préjudice",
+      "translations": {
+        "en": ["harm suffered", "damage"],
+        "de": ["erlittener Schaden", "Schaden"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: harm that someone suffers. Do not confuse it with un préjugé (a prejudice).",
+        "fr": "Nom masculin : un tort que quelqu’un subit. Ne le confonds pas avec un préjugé.",
+        "de": "Maskulines Nomen: ein Schaden, den jemand erleidet. Verwechsle es nicht mit un préjugé (ein Vorurteil)."
+      },
+      "example": {
+        "text": "L’entreprise a reconnu le préjudice subi par ses clients.",
+        "translation": {
+          "en": "The company acknowledged the harm suffered by its customers.",
+          "de": "Das Unternehmen hat den Schaden anerkannt, den seine Kunden erlitten haben."
+        }
+      }
+    },
+    {
+      "id": "geste-commercial",
+      "term": "geste commercial",
+      "teachingForm": "un geste commercial",
+      "translations": { "en": ["goodwill gesture"], "de": ["Kulanzleistung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a favour, such as a discount, that a company grants to keep a customer happy.",
+        "fr": "Nom masculin : une faveur, par exemple une remise, qu’une entreprise accorde pour satisfaire un client.",
+        "de": "Maskulines Nomen: ein Entgegenkommen, zum Beispiel ein Rabatt, mit dem ein Unternehmen einen Kunden zufriedenstellt."
+      },
+      "example": {
+        "text": "Le magasin a fait un geste commercial après ma réclamation.",
+        "translation": {
+          "en": "The shop made a goodwill gesture after my complaint.",
+          "de": "Das Geschäft hat mir nach meiner Reklamation eine Kulanzleistung gewährt."
+        }
+      }
+    },
+    {
+      "id": "defaillance",
+      "term": "défaillance",
+      "teachingForm": "une défaillance",
+      "translations": { "en": ["failure (of a system)", "failure"], "de": ["Ausfall", "Versagen"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the moment when a machine, a system or a service stops working properly.",
+        "fr": "Nom féminin : le moment où une machine, un système ou un service ne fonctionne plus correctement.",
+        "de": "Feminines Nomen: wenn eine Maschine, ein System oder ein Dienst nicht mehr richtig funktioniert."
+      },
+      "example": {
+        "text": "Une défaillance informatique a bloqué toutes les commandes.",
+        "translation": {
+          "en": "A computer failure blocked all the orders.",
+          "de": "Ein Computerausfall hat alle Bestellungen blockiert."
+        }
+      }
+    },
+    {
+      "id": "avoir-note",
+      "term": "avoir",
+      "teachingForm": "un avoir",
+      "translations": { "en": ["credit note"], "de": ["Gutschrift"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a sum the shop owes you, which you can spend on a later purchase.",
+        "fr": "Nom masculin : une somme que le magasin te doit et que tu peux utiliser pour un autre achat.",
+        "de": "Maskulines Nomen: ein Betrag, den dir das Geschäft schuldet und den du bei einem späteren Kauf einlösen kannst."
+      },
+      "example": {
+        "text": "Vous pouvez utiliser cet avoir dans tous nos magasins.",
+        "translation": {
+          "en": "You can use this credit note in all our shops.",
+          "de": "Sie können diese Gutschrift in allen unseren Geschäften einlösen."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
